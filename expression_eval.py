@@ -25,16 +25,17 @@ class Unsupported(Exception):
     pass
 
 
-def parse(question, *, variable=None):
+def parse(question, *, variable=None, bindings=()):
     if not isinstance(question,str) or not 1<=len(question)<=384:
         raise Unsupported("length")
     source=PREFIX.sub("",question.strip()).rstrip("?").strip()
     if source.endswith(".") and not source.endswith(".."):
         # A prose terminator versus '7.' has the same numerical effect.
         source=source[:-1].rstrip()
-    if variable is not None and not re.fullmatch(r"[a-z]",variable):
+    names=set(bindings) | ({variable} if variable is not None else set())
+    if any(not isinstance(n,str) or not re.fullmatch(r"[a-z]",n) for n in names):
         raise Unsupported("variable")
-    if not ALLOWED.fullmatch(source if variable is None else source.replace(variable,"0")):
+    if not ALLOWED.fullmatch(source.translate(str.maketrans({n:"0" for n in names}))):
         raise Unsupported("unsupported_characters")
     try:
         tree=ast.parse(source,mode="eval").body
@@ -49,8 +50,8 @@ def parse(question, *, variable=None):
             if not literal or not LITERAL.fullmatch(literal):
                 raise Unsupported("literal")
             tokens.append(("number",literal))
-        elif isinstance(node,ast.Name) and node.id==variable:
-            tokens.append(("variable",variable))
+        elif isinstance(node,ast.Name) and node.id in names:
+            tokens.append(("variable",node.id))
         elif isinstance(node,ast.UnaryOp) and type(node.op) in (ast.UAdd,ast.USub):
             emit(node.operand,depth+1)
             tokens.append(("unary","-" if isinstance(node.op,ast.USub) else "+"))

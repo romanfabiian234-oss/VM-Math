@@ -1,0 +1,104 @@
+{
+  "module": "linear_1d_composed",
+  "runs": {
+    "53197": {
+      "source": {
+        "seed": 53197,
+        "dropped": 1,
+        "sha256": "4e0d39cda19fa7405c175d16953e83a805e01714f5450f8e5e39583368abbf2c",
+        "sympy_version": "1.14.0",
+        "numpy_version": "1.26.4"
+      },
+      "methods": {
+        "strict": {
+          "counts": {
+            "total": 160,
+            "refused": 160,
+            "why_unsupported_envelope": 160
+          },
+          "cpu_s": 0.00014918200000002546
+        },
+        "drop_prefix": {
+          "counts": {
+            "total": 160,
+            "refused": 160,
+            "why_unsupported_characters": 160
+          },
+          "cpu_s": 0.0038891259999999095
+        },
+        "let_only": {
+          "counts": {
+            "total": 160,
+            "refused": 127,
+            "why_unsupported_suppose": 72,
+            "correct": 33,
+            "why_unsupported_let": 55
+          },
+          "cpu_s": 0.0049235109999999915
+        },
+        "scalar_assumptions": {
+          "counts": {
+            "total": 160,
+            "refused": 100,
+            "why_unsupported_suppose": 44,
+            "correct": 60,
+            "why_unsupported_let": 56
+          },
+          "cpu_s": 0.008884834000000064
+        }
+      }
+    },
+    "62843": {
+      "source": {
+        "seed": 62843,
+        "dropped": 3,
+        "sha256": "8cb73e7278f079254686267fe1b817321d30edcc7112bd48af7c3561e2ce9526",
+        "sympy_version": "1.14.0",
+        "numpy_version": "1.26.4"
+      },
+      "methods": {
+        "strict": {
+          "counts": {
+            "total": 160,
+            "refused": 160,
+            "why_unsupported_envelope": 160
+          },
+          "cpu_s": 0.0001322070000000508
+        },
+        "drop_prefix": {
+          "counts": {
+            "total": 160,
+            "refused": 160,
+            "why_unsupported_characters": 160
+          },
+          "cpu_s": 0.0015103130000000409
+        },
+        "let_only": {
+          "counts": {
+            "total": 160,
+            "refused": 123,
+            "why_unsupported_suppose": 84,
+            "why_unsupported_let": 39,
+            "correct": 37
+          },
+          "cpu_s": 0.004600090999999917
+        },
+        "scalar_assumptions": {
+          "counts": {
+            "total": 160,
+            "refused": 93,
+            "why_unsupported_let": 44,
+            "correct": 67,
+            "why_unsupported_suppose": 49
+          },
+          "cpu_s": 0.010345832999999915
+        }
+      }
+    }
+  },
+  "manual_audit": {
+    "match": 14
+  },
+  "cpu_s": 1.07637105,
+  "rss_mib": 67.07421875
+}
