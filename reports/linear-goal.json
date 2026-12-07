@@ -1,0 +1,201 @@
+{
+  "linear": {
+    "counts": {
+      "split_proved": 151,
+      "full_proved": 151,
+      "split_underdetermined": 89,
+      "full_underdetermined": 89,
+      "split_inconsistent": 60,
+      "full_inconsistent": 60
+    },
+    "seconds": {
+      "sympy": 1.2264930049896066,
+      "split": 0.10150409699781449,
+      "full": 0.08953866299998481
+    },
+    "scale": {
+      "4": {
+        "seconds": {
+          "split": 0.005107664002935053,
+          "full": 0.005683474000761635
+        },
+        "rows": 16
+      },
+      "16": {
+        "seconds": {
+          "split": 0.017326844003036967,
+          "full": 0.018788357998346328
+        },
+        "rows": 64
+      },
+      "52": {
+        "seconds": {
+          "split": 0.05773611399672518,
+          "full": 0.09256957400248211
+        },
+        "rows": 208
+      }
+    },
+    "peak_rss_kib": 58136
+  },
+  "typed": {
+    "counts": {
+      "proved": 180,
+      "certificate_1_rows": 60,
+      "lexical_1_correct": 60,
+      "lexical_1_incorrect": 0,
+      "certificate_1_sufficient": 60,
+      "lexical_2_correct": 60,
+      "lexical_2_incorrect": 0,
+      "certificate_2_sufficient": 60,
+      "lexical_3_correct": 127,
+      "lexical_3_incorrect": 0,
+      "certificate_3_sufficient": 180,
+      "certificate_3_rows": 120,
+      "underdetermined": 60,
+      "inconsistent": 60,
+      "unsupported": 60,
+      "same_number_change_unit_detected": 60
+    },
+    "wall_s": 0.21981260900065536,
+    "peak_rss_kib": 10624
+  },
+  "linear-reuse": {
+    "rows": {
+      "8/1": {
+        "seconds": {
+          "warm_answer": 0.004766818999996758,
+          "warm_verify": 0.0014428590002353303,
+          "cold_answer": 0.0044085340014135,
+          "cold_verify": 0.0013746479999099392
+        },
+        "counts": {
+          "proved": 6
+        }
+      },
+      "8/8": {
+        "seconds": {
+          "warm_answer": 0.007905814998593996,
+          "warm_verify": 0.01224820099741919,
+          "cold_answer": 0.037569779002296855,
+          "cold_verify": 0.011787954997998895
+        },
+        "counts": {
+          "proved": 36,
+          "underdetermined": 12
+        }
+      },
+      "24/24": {
+        "seconds": {
+          "warm_answer": 0.03393159200095397,
+          "warm_verify": 0.10097369299910497,
+          "cold_answer": 0.3304611319963442,
+          "cold_verify": 0.10284572899945488
+        },
+        "counts": {
+          "proved": 108,
+          "underdetermined": 36
+        }
+      },
+      "48/48": {
+        "seconds": {
+          "warm_answer": 0.09708108700215234,
+          "warm_verify": 0.40581199299958826,
+          "cold_answer": 1.3311647689988604,
+          "cold_verify": 0.430456324998886
+        },
+        "counts": {
+          "proved": 216,
+          "underdetermined": 72
+        }
+      }
+    },
+    "peak_rss_kib": 11776
+  },
+  "linear-verify": {
+    "reports": {
+      "16/1": {
+        "seconds": {
+          "<lambda>": 0.001971795996723813
+        },
+        "stats": {
+          "checks": 8,
+          "rejected": 0
+        }
+      },
+      "32/8": {
+        "seconds": {
+          "<lambda>": 0.017120488999353256
+        },
+        "stats": {
+          "checks": 64,
+          "rejected": 6
+        }
+      },
+      "96/48": {
+        "seconds": {
+          "<lambda>": 0.2708227210023324
+        },
+        "stats": {
+          "checks": 384,
+          "rejected": 34
+        }
+      },
+      "192/96": {
+        "seconds": {
+          "<lambda>": 1.0746711020001385
+        },
+        "stats": {
+          "checks": 768,
+          "rejected": 70
+        }
+      }
+    },
+    "peak_rss_kib": 11392
+  },
+  "linear-verified": {
+    "reports": {
+      "16/1": {
+        "seconds": {
+          "batch": 0.0009038659954967443,
+          "independent": 0.0028085029989597388
+        },
+        "stats": {
+          "checks": 8,
+          "rejected": 0
+        }
+      },
+      "32/8": {
+        "seconds": {
+          "batch": 0.003815621999819996,
+          "independent": 0.01538423100100772
+        },
+        "stats": {
+          "checks": 64,
+          "rejected": 6
+        }
+      },
+      "96/48": {
+        "seconds": {
+          "batch": 0.04379002299901913,
+          "independent": 0.2507799650011293
+        },
+        "stats": {
+          "checks": 384,
+          "rejected": 34
+        }
+      },
+      "192/96": {
+        "seconds": {
+          "batch": 0.12871939299657242,
+          "independent": 0.9498848939965683
+        },
+        "stats": {
+          "checks": 768,
+          "rejected": 70
+        }
+      }
+    },
+    "peak_rss_kib": 10880
+  }
+}
