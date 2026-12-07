@@ -28,7 +28,7 @@ def checked(lhs,rhs):
     return got
 
 
-def compile_premises(text, mode="scalar_assumptions"):
+def compile_premises(text, mode="scalar_assumptions", *, system_solver=None):
     if len(text)>384 or "\n" in text:
         raise Unsupported("length")
     if mode not in ("let_only","scalar_assumptions"):
@@ -60,6 +60,12 @@ def compile_premises(text, mode="scalar_assumptions"):
                 if key==target:
                     raise Unsupported("premise_binds_target")
                 v=checked(bind(l,known,key),bind(r,known,key))
+            elif part.startswith("Suppose ") and "," in part and system_solver is not None:
+                solved=system_solver(part[len("Suppose "):],known,target)
+                for name,amount in solved.items():
+                    known[name]=amount
+                    evidence.append({"step":i+1,"symbol":name,"value":str(amount)})
+                continue
             elif part.startswith("Let "):
                 raise Unsupported("unsupported_let")
             elif part.startswith("Suppose "):

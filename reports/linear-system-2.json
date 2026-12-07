@@ -1,0 +1,78 @@
+{
+  "linear_2d": {
+    "source": {
+      "seed": 41921,
+      "dropped": 0,
+      "sha256": "ffab88fb7fe2efab760baefbcdff768aba26dd5b29d5ba0b0d46802cf3291810",
+      "sympy_version": "1.14.0",
+      "numpy_version": "1.26.4"
+    },
+    "solve": {
+      "counts": {
+        "total": 180,
+        "correct": 180
+      },
+      "cpu_s": 0.03197573399999998
+    }
+  },
+  "composed": {
+    "81929": {
+      "source": {
+        "seed": 81929,
+        "dropped": 2,
+        "sha256": "ac467b343bdea5d9632f7a82ea59b10ddf20ff0041dee29416285721efce862f",
+        "sympy_version": "1.14.0",
+        "numpy_version": "1.26.4"
+      },
+      "base": {
+        "counts": {
+          "total": 160,
+          "correct": 57,
+          "refused": 103,
+          "why_unsupported_suppose": 57,
+          "why_unsupported_let": 46
+        },
+        "cpu_s": 0.010184554000000068
+      },
+      "2x2": {
+        "counts": {
+          "total": 160,
+          "correct": 110,
+          "refused": 50,
+          "why_unsupported_let": 50
+        },
+        "cpu_s": 0.03549247599999994
+      }
+    },
+    "16487": {
+      "source": {
+        "seed": 16487,
+        "dropped": 3,
+        "sha256": "932c5aa8fa530f7504a46f9cea2c38e7d51a98f05450bb5c9578d33cfa0d0b89",
+        "sympy_version": "1.14.0",
+        "numpy_version": "1.26.4"
+      },
+      "base": {
+        "counts": {
+          "total": 160,
+          "refused": 106,
+          "why_unsupported_let": 54,
+          "why_unsupported_suppose": 52,
+          "correct": 54
+        },
+        "cpu_s": 0.008162110999999861
+      },
+      "2x2": {
+        "counts": {
+          "total": 160,
+          "refused": 56,
+          "why_unsupported_let": 56,
+          "correct": 104
+        },
+        "cpu_s": 0.025132021000000115
+      }
+    }
+  },
+  "cpu_s": 1.3180619269999998,
+  "rss_mib": 67.6015625
+}
