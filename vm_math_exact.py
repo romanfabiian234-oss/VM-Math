@@ -15,6 +15,7 @@ from narrative_interface import run as narrative_run
 from delivery_probability import solve as delivery_solve
 from expression_eval import Unsupported,execute,parse
 from parcel_word import solve as parcel_solve
+from percent_chain import solve as percent_solve
 from pronto_certificate import build,check
 from pronto_oxford import parse_ground
 from pronto_sat import Cap,problem,prove
@@ -25,7 +26,7 @@ from swap_probability import conditional,distribution
 
 
 DOMAINS=('arithmetic','parcel-price','delivery-probability','scanner-expectation',
-         'affine-balance','swap-origins','logic-proof','logic-owa','linear-observe','ledger-events','linear-exact','poly-region','poly-extrema','box-min')
+         'affine-balance','swap-origins','logic-proof','logic-owa','linear-observe','ledger-events','linear-exact','poly-region','poly-extrema','box-min','percent-chain')
 MAX_INPUT=24_000
 RATIONAL=re.compile(r'[+-]?[0-9]{1,25}(?:/[1-9][0-9]{0,24}|\.[0-9]{1,20})?')
 
@@ -81,6 +82,16 @@ def solve(domain,text):
         if domain=='ledger-events':
             x=obj(text,('mode','context','query'))
             return dict(domain=domain,**narrative_run(x))
+        if domain=='percent-chain':
+            x=obj(text,('amount','stages'),('known',))
+            rows=x['stages']
+            if not isinstance(rows,list) or not 1<=len(rows)<=32 or any(
+                    not isinstance(r,list) or len(r)!=2 or not isinstance(r[1],str) for r in rows):
+                raise ValueError('each stage is [signed percent, base]')
+            r=percent_solve(tuple((number(a),b) for a,b in rows),number(x['amount']),
+                            known=x.get('known','initial'),cap=256)
+            return dict(domain=domain,status='unresolved' if r.status=='resource_bound' else r.status,
+                        possible=[str(v) for v in r.values])
         if domain=='box-min':
             x=obj(text,('terms','box'),('constraints','squares','tolerance','budget'))
             return dict(domain=domain,**box_run(x,number))

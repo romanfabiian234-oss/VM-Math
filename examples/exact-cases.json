@@ -473,5 +473,37 @@
         "1/2"
       ]
     }
+  },
+  {
+    "name": "два значения из-за неуказанной базы процента",
+    "domain": "percent-chain",
+    "input": "{\"amount\":100,\"stages\":[[-20,\"current\"],[20,\"either\"]],\"known\":\"initial\"}",
+    "expect": {
+      "status": "ambiguous",
+      "possible": [
+        "96",
+        "100"
+      ]
+    }
+  },
+  {
+    "name": "нулевой итог не определяет исходное значение",
+    "domain": "percent-chain",
+    "input": "{\"amount\":0,\"stages\":[[-100,\"current\"]],\"known\":\"final\"}",
+    "expect": {
+      "status": "unidentified_positive",
+      "possible": []
+    }
+  },
+  {
+    "name": "обратный расчёт при известной базе",
+    "domain": "percent-chain",
+    "input": "{\"amount\":96,\"stages\":[[-20,\"current\"],[20,\"current\"]],\"known\":\"final\"}",
+    "expect": {
+      "status": "proved",
+      "possible": [
+        "100"
+      ]
+    }
   }
 ]
