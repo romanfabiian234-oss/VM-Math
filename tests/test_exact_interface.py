@@ -33,3 +33,12 @@ class ExactInterfaceTest(unittest.TestCase):
         bad=subprocess.run(cmd,input='x'*25000,text=True,capture_output=True)
         self.assertEqual(bad.returncode,1)
         self.assertEqual(json.loads(bad.stdout)['status'],'unsupported')
+
+    def test_logic_has_proof_witness_or_a_disclosed_boundary(self):
+        q=lambda c,g: solve('logic-proof',json.dumps(dict(context=c,query=g)))
+        a=q('Every dog is large. Ada is not large.','Prove: Ada is not a dog.')
+        self.assertEqual((a['status'],a['verified']),('proved',True))
+        b=q('Ada is a dog. Ada is not a dog.','Prove: Ada is blue.')
+        self.assertEqual((b['status'],b['verified']),('inconsistent',True))
+        c=q('Ada is a dog.','Prove: Bea is a dog.')
+        self.assertEqual((c['status'],c['verified']),('undetermined',True))

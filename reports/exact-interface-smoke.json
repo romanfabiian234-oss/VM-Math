@@ -1,5 +1,5 @@
 {
-  "passed": 7,
+  "passed": 10,
   "cases": [
     {
       "name": "точная дробь",
@@ -87,6 +87,42 @@
         "evidence": null,
         "probability": null,
         "status": "unsupported"
+      }
+    },
+    {
+      "name": "вывод от противного",
+      "domain": "logic-proof",
+      "checked": true,
+      "result": {
+        "domain": "logic-proof",
+        "proof_nodes": 6,
+        "reason": "negated conclusion impossible",
+        "status": "proved",
+        "verified": true
+      }
+    },
+    {
+      "name": "исходные факты конфликтуют",
+      "domain": "logic-proof",
+      "checked": true,
+      "result": {
+        "domain": "logic-proof",
+        "proof_nodes": 2,
+        "reason": "no model of the premises",
+        "status": "inconsistent",
+        "verified": true
+      }
+    },
+    {
+      "name": "нет сведений о предмете",
+      "domain": "logic-proof",
+      "checked": true,
+      "result": {
+        "domain": "logic-proof",
+        "proof_nodes": 9,
+        "reason": "both readings have models",
+        "status": "undetermined",
+        "verified": true
       }
     }
   ]

@@ -10,12 +10,15 @@ from affine_text import solve as affine_solve
 from delivery_probability import solve as delivery_solve
 from expression_eval import Unsupported,execute,parse
 from parcel_word import solve as parcel_solve
+from pronto_certificate import build,check
+from pronto_oxford import parse_ground
+from pronto_sat import Cap,problem,prove
 from scanner_stories import solve as scanner_solve
 from swap_probability import conditional,distribution
 
 
 DOMAINS=('arithmetic','parcel-price','delivery-probability','scanner-expectation',
-         'affine-balance','swap-origins')
+         'affine-balance','swap-origins','logic-proof')
 MAX_INPUT=24_000
 RATIONAL=re.compile(r'[+-]?[0-9]{1,25}(?:/[1-9][0-9]{0,24}|\.[0-9]{1,20})?')
 
@@ -68,6 +71,27 @@ def solve(domain,text):
             a=scanner_solve(text)
             return dict(domain=domain,status=a.status,evidence=rational_text(a.evidence),
                         expected_credits=rational_text(a.mean),variance=rational_text(a.variance))
+        if domain=='logic-proof':
+            x=obj(text,('context','query'))
+            verdict=prove(x['context'],x['query'],ground_parser=parse_ground)
+            if verdict.status not in ('proved','refuted','inconsistent','undetermined'):
+                return dict(domain=domain,status=verdict.status,reason=verdict.reasons,verified=False)
+            premises,yes,no,n=problem(x['context'],x['query'],ground_parser=parse_ground)
+            obligations={
+                'proved':((premises,True),(premises+no,False)),
+                'refuted':((premises,True),(premises+yes,False)),
+                'undetermined':((premises+yes,True),(premises+no,True)),
+                'inconsistent':((premises,False),),
+            }[verdict.status]
+            total=0
+            for cnf,wanted in obligations:
+                cert=build(cnf,n)
+                if cert.satisfied!=wanted or not check(cnf,n,cert):
+                    return dict(domain=domain,status='unresolved',verified=False,
+                                reason='certificate did not match verdict')
+                total+=cert.nodes
+            return dict(domain=domain,status=verdict.status,verified=True,
+                        proof_nodes=total,reason=verdict.reasons)
         if domain=='affine-balance':
             x=obj(text,('initial','events','query'),('subtract',))
             if (not isinstance(x['initial'],dict) or not isinstance(x['events'],list)
@@ -104,6 +128,8 @@ def solve(domain,text):
             out=dist.masses
         return dict(domain=domain,status=status,evidence=rational_text(weight),
                     outcomes=[{'origins':list(k),'probability':str(v)} for k,v in sorted(out.items())])
+    except Cap:
+        return dict(domain=domain,status='unresolved',reason='certificate budget exceeded')
     except (ValueError,Unsupported,TypeError,ArithmeticError,KeyError,IndexError,RecursionError):
         return unsupported
 

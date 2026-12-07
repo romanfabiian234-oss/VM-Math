@@ -76,5 +76,32 @@
     "expect": {
       "status": "unsupported"
     }
+  },
+  {
+    "name": "вывод от противного",
+    "domain": "logic-proof",
+    "input": "{\"context\": \"Every cat is small. Ada is not small.\", \"query\": \"Prove: Ada is not a cat.\"}",
+    "expect": {
+      "status": "proved",
+      "verified": true
+    }
+  },
+  {
+    "name": "исходные факты конфликтуют",
+    "domain": "logic-proof",
+    "input": "{\"context\": \"Ada is a cat. Ada is not a cat.\", \"query\": \"Prove: Ada is red.\"}",
+    "expect": {
+      "status": "inconsistent",
+      "verified": true
+    }
+  },
+  {
+    "name": "нет сведений о предмете",
+    "domain": "logic-proof",
+    "input": "{\"context\": \"Ada is a cat. Every cat is small.\", \"query\": \"Prove: Bea is small.\"}",
+    "expect": {
+      "status": "undetermined",
+      "verified": true
+    }
   }
 ]
