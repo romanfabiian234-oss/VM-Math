@@ -1,0 +1,73 @@
+{
+  "cpu_s": 0.595422883,
+  "excluded_theory_ids": [
+    "AttNoneg-OWA-D3-1633",
+    "AttNonegNatLang-OWA-291",
+    "RelNeg-OWA-D3-1384",
+    "RelNeg-OWA-D3-1407",
+    "RelNeg-OWA-D3-156",
+    "RelNeg-OWA-D3-279",
+    "RelNeg-OWA-D3-713",
+    "RelNeg-OWA-D3-82",
+    "RelNeg-OWA-D3-994",
+    "RelNoneg-OWA-D3-1555",
+    "RelNoneg-OWA-D3-1592",
+    "RelNoneg-OWA-D3-794",
+    "RelNoneg-OWA-D3-810",
+    "RelNoneg-OWA-D3-898"
+  ],
+  "panels": {
+    "depth3": {
+      "attempted_error_ids": {},
+      "counts": {
+        "correct": 20346,
+        "proved": 5620,
+        "questions": 20346,
+        "refuted": 5620,
+        "theories": 1405,
+        "unknown": 9106
+      },
+      "excluding_inspected": {
+        "correct": 20146,
+        "proved": 5568,
+        "questions": 20146,
+        "refuted": 5568,
+        "unknown": 9010
+      },
+      "matrix": {
+        "proved->proved": 5620,
+        "refuted->refuted": 5620,
+        "unknown->unknown": 9106
+      },
+      "sha256": "bec7afffdb4662ce61859acdf397edba12e3ae7bfad1c12ade1629a8bf3b39d6",
+      "unsupported_causes": {}
+    },
+    "natlang": {
+      "attempted_error_ids": {},
+      "counts": {
+        "correct": 0,
+        "questions": 8008,
+        "theories": 482,
+        "unsupported": 8008
+      },
+      "excluding_inspected": {
+        "correct": 0,
+        "questions": 7992,
+        "unsupported": 7992
+      },
+      "matrix": {
+        "proved->unsupported": 2002,
+        "refuted->unsupported": 2002,
+        "unknown->unsupported": 4004
+      },
+      "sha256": "2be19f980e9ccde1ff26e7a0787b61f0c85264a400cad501866df575accade2b",
+      "unsupported_causes": {
+        "ambiguous coordination": 2828,
+        "unsupported attribute": 1836,
+        "unsupported fact or clause": 3344
+      }
+    }
+  },
+  "peak_mib": 13.625,
+  "wall_s": 0.5954633390010713
+}
