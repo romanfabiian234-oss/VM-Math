@@ -1,0 +1,313 @@
+{
+  "cases": {
+    "train": 384,
+    "dev": 192,
+    "test": 288,
+    "unsupported": 36
+  },
+  "score": {
+    "fixed_regex_loose": {
+      "valid": 288,
+      "correct": 16,
+      "wrong": 32,
+      "missed": 240,
+      "invalid": 36,
+      "false_accept": 4,
+      "all_four_correct": 0,
+      "question_groups": 72
+    },
+    "fixed_regex_verified": {
+      "valid": 288,
+      "correct": 48,
+      "wrong": 0,
+      "missed": 240,
+      "invalid": 36,
+      "false_accept": 0,
+      "all_four_correct": 0,
+      "question_groups": 72
+    },
+    "oracle_target_verified": {
+      "valid": 288,
+      "correct": 288,
+      "wrong": 0,
+      "missed": 0,
+      "invalid": 0,
+      "false_accept": 0,
+      "all_four_correct": 72,
+      "question_groups": 72
+    },
+    "learned_83": {
+      "raw": {
+        "valid": 288,
+        "correct": 193,
+        "wrong": 95,
+        "missed": 0,
+        "invalid": 36,
+        "false_accept": 0,
+        "all_four_correct": 24,
+        "question_groups": 72
+      },
+      "dev_candidates": [
+        [
+          0.0,
+          {
+            "valid": 192,
+            "correct": 168,
+            "wrong": 24,
+            "missed": 0,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 24,
+            "question_groups": 48
+          }
+        ],
+        [
+          0.45,
+          {
+            "valid": 192,
+            "correct": 144,
+            "wrong": 24,
+            "missed": 24,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 24,
+            "question_groups": 48
+          }
+        ],
+        [
+          0.6,
+          {
+            "valid": 192,
+            "correct": 120,
+            "wrong": 0,
+            "missed": 72,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 0,
+            "question_groups": 48
+          }
+        ],
+        [
+          0.75,
+          {
+            "valid": 192,
+            "correct": 72,
+            "wrong": 0,
+            "missed": 120,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 0,
+            "question_groups": 48
+          }
+        ],
+        [
+          0.9,
+          {
+            "valid": 192,
+            "correct": 0,
+            "wrong": 0,
+            "missed": 192,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 0,
+            "question_groups": 48
+          }
+        ]
+      ],
+      "chosen_threshold": 0.6,
+      "chosen": {
+        "valid": 288,
+        "correct": 120,
+        "wrong": 48,
+        "missed": 120,
+        "invalid": 36,
+        "false_accept": 0,
+        "all_four_correct": 0,
+        "question_groups": 72
+      }
+    },
+    "learned_247": {
+      "raw": {
+        "valid": 288,
+        "correct": 193,
+        "wrong": 95,
+        "missed": 0,
+        "invalid": 36,
+        "false_accept": 0,
+        "all_four_correct": 24,
+        "question_groups": 72
+      },
+      "dev_candidates": [
+        [
+          0.0,
+          {
+            "valid": 192,
+            "correct": 168,
+            "wrong": 24,
+            "missed": 0,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 24,
+            "question_groups": 48
+          }
+        ],
+        [
+          0.45,
+          {
+            "valid": 192,
+            "correct": 144,
+            "wrong": 24,
+            "missed": 24,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 24,
+            "question_groups": 48
+          }
+        ],
+        [
+          0.6,
+          {
+            "valid": 192,
+            "correct": 120,
+            "wrong": 0,
+            "missed": 72,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 0,
+            "question_groups": 48
+          }
+        ],
+        [
+          0.75,
+          {
+            "valid": 192,
+            "correct": 72,
+            "wrong": 0,
+            "missed": 120,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 0,
+            "question_groups": 48
+          }
+        ],
+        [
+          0.9,
+          {
+            "valid": 192,
+            "correct": 24,
+            "wrong": 0,
+            "missed": 168,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 0,
+            "question_groups": 48
+          }
+        ]
+      ],
+      "chosen_threshold": 0.6,
+      "chosen": {
+        "valid": 288,
+        "correct": 120,
+        "wrong": 48,
+        "missed": 120,
+        "invalid": 36,
+        "false_accept": 0,
+        "all_four_correct": 0,
+        "question_groups": 72
+      }
+    },
+    "learned_613": {
+      "raw": {
+        "valid": 288,
+        "correct": 193,
+        "wrong": 95,
+        "missed": 0,
+        "invalid": 36,
+        "false_accept": 0,
+        "all_four_correct": 24,
+        "question_groups": 72
+      },
+      "dev_candidates": [
+        [
+          0.0,
+          {
+            "valid": 192,
+            "correct": 168,
+            "wrong": 24,
+            "missed": 0,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 24,
+            "question_groups": 48
+          }
+        ],
+        [
+          0.45,
+          {
+            "valid": 192,
+            "correct": 144,
+            "wrong": 24,
+            "missed": 24,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 24,
+            "question_groups": 48
+          }
+        ],
+        [
+          0.6,
+          {
+            "valid": 192,
+            "correct": 120,
+            "wrong": 0,
+            "missed": 72,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 0,
+            "question_groups": 48
+          }
+        ],
+        [
+          0.75,
+          {
+            "valid": 192,
+            "correct": 72,
+            "wrong": 0,
+            "missed": 120,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 0,
+            "question_groups": 48
+          }
+        ],
+        [
+          0.9,
+          {
+            "valid": 192,
+            "correct": 0,
+            "wrong": 0,
+            "missed": 192,
+            "invalid": 0,
+            "false_accept": 0,
+            "all_four_correct": 0,
+            "question_groups": 48
+          }
+        ]
+      ],
+      "chosen_threshold": 0.6,
+      "chosen": {
+        "valid": 288,
+        "correct": 120,
+        "wrong": 48,
+        "missed": 120,
+        "invalid": 36,
+        "false_accept": 0,
+        "all_four_correct": 0,
+        "question_groups": 72
+      }
+    }
+  },
+  "cpu_s": 0.686235287,
+  "wall_s": 0.6914180440001019,
+  "rss_mib": 31.5625
+}
