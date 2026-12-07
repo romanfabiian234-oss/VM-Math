@@ -35,7 +35,7 @@ def statement(t,enhanced=False):
     return normalize(m[1],enhanced),re.sub(r"^the ","",m[2].lower().strip())
 
 
-def position(p,n):
+def position(p,n,relative_from_end=False):
     if p in ("leftmost","cheapest","oldest","first place","first"):
         return 0
     if p in ("rightmost","most expensive","newest","youngest","last place","last"):
@@ -46,6 +46,8 @@ def position(p,n):
         p=re.sub(r"^in (?:the )?","",p)
     for o,i in ORD.items():
         if i>=n:continue
+        if relative_from_end and i>=1 and p in (o+"-to-last",o+" to last"):
+            return n-1-i
         if p in (o,o+" place",o+" from the left",o+" cheapest",o+"-cheapest",
                  o+" oldest",o+"-oldest"):
             return i
@@ -70,7 +72,7 @@ def parse(text,n,enhanced=False):
     if len(set(names))!=n:
         raise ValueError("option_objects")
     ids={name:i for i,name in enumerate(names)}
-    pos=[(label,ids[name],position(predicate,n)) for label,name,predicate in options]
+    pos=[(label,ids[name],position(predicate,n,enhanced>=2)) for label,name,predicate in options]
     if len({p for _,_,p in pos})!=1:
         raise ValueError("option_must_ask_same_rank")
     sentences=[s.strip() for s in stem.strip().split(".") if s.strip()]
@@ -112,7 +114,7 @@ def parse(text,n,enhanced=False):
                 continue
             break
         else:
-            fixed.append((ids[a],position(predicate,n)))
+            fixed.append((ids[a],position(predicate,n,enhanced>=2)))
     return before,fixed,pos
 
 
