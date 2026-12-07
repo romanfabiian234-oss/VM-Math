@@ -1,0 +1,43 @@
+{
+  "cpu_s": 0.128463153,
+  "one_billion": {
+    "exact": true,
+    "products": 42,
+    "wall_s": 0.0008307170000989572
+  },
+  "peak_mib": 13.0,
+  "scales": [
+    {
+      "exact": true,
+      "matrix_products": 13,
+      "name": "sparse",
+      "power_s": 0.0005290680001053261,
+      "sequential_s": 0.012696056999629945,
+      "sequential_world_updates": 9597,
+      "steps": 3200
+    },
+    {
+      "exact": true,
+      "matrix_products": 12,
+      "name": "mixed",
+      "power_s": 0.0007418839995807502,
+      "sequential_s": 0.004257851000147639,
+      "sequential_world_updates": 6140,
+      "steps": 880
+    },
+    {
+      "exact": true,
+      "matrix_products": 16,
+      "name": "identity",
+      "power_s": 0.0005954369999017217,
+      "sequential_s": 0.016383152999878803,
+      "sequential_world_updates": 5000,
+      "steps": 5000
+    }
+  ],
+  "smoke": {
+    "cases": 288,
+    "exact": 288
+  },
+  "wall_s": 0.12848652000047878
+}

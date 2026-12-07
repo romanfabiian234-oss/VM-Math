@@ -1,0 +1,57 @@
+{
+  "cpu_s": 0.8185401419999999,
+  "peak_mib": 13.375,
+  "scale": [
+    {
+      "exact": true,
+      "folded": 4,
+      "mode": "adjacent",
+      "original_s": 0.004187554999589338,
+      "original_steps": 4377,
+      "raw": 1000,
+      "with_fold_s": 0.0035757129999183235,
+      "with_fold_steps": 8
+    },
+    {
+      "exact": true,
+      "folded": 4,
+      "mode": "commuting",
+      "original_s": 0.003942018999623542,
+      "original_steps": 4364,
+      "raw": 1000,
+      "with_fold_s": 0.0035310279999976046,
+      "with_fold_steps": 10
+    },
+    {
+      "exact": true,
+      "folded": 740,
+      "mode": "mixed",
+      "original_s": 0.03291857499971229,
+      "original_steps": 60266,
+      "raw": 1000,
+      "with_fold_s": 0.032171482000194374,
+      "with_fold_steps": 55167
+    }
+  ],
+  "tests": {
+    "adjacent": {
+      "cases": 168,
+      "exact": 168,
+      "steps_after": 646,
+      "steps_before": 4861
+    },
+    "commuting": {
+      "cases": 168,
+      "exact": 168,
+      "steps_after": 668,
+      "steps_before": 4900
+    },
+    "mixed": {
+      "cases": 168,
+      "exact": 168,
+      "steps_after": 3521,
+      "steps_before": 4737
+    }
+  },
+  "wall_s": 0.8192758009990939
+}
