@@ -1,0 +1,1914 @@
+{
+  "v0_parseable": 0,
+  "split_groups": [
+    32,
+    9,
+    17
+  ],
+  "freeze_sha256": "c2c38796ef6a88850a77591cd6ea4b3dce445b3c91328880eff7ff45e0f29f65",
+  "heuristic": {
+    "n": 272,
+    "supported": 224,
+    "exact": 224,
+    "returned": 224,
+    "unsupported": 48,
+    "unsupported_returned": 0,
+    "correct_reject": 48,
+    "route_accuracy": 272,
+    "groups": 17,
+    "failures": [],
+    "batch_end_to_end_s": 0.012521455000069182
+  },
+  "models": [
+    {
+      "role": false,
+      "seed": 7,
+      "cutoff": 0.4,
+      "ungated": {
+        "n": 272,
+        "supported": 224,
+        "exact": 80,
+        "returned": 208,
+        "unsupported": 48,
+        "unsupported_returned": 32,
+        "correct_reject": 16,
+        "route_accuracy": 80,
+        "groups": 17,
+        "failures": [
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "903",
+            "pred": "829"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "872",
+            "pred": "810"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "837",
+            "pred": "827"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "819",
+            "pred": "815"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "756",
+            "pred": "700"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "790",
+            "pred": "684"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "743",
+            "pred": "703"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "878",
+            "pred": "850"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1004",
+            "pred": "924"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "849",
+            "pred": "721"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "752",
+            "pred": "674"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "830",
+            "pred": "770"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "978",
+            "pred": "928"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "808",
+            "pred": "746"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1030",
+            "pred": "920"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "865",
+            "pred": "815"
+          },
+          {
+            "group": "2:mul:0",
+            "label": "mul",
+            "routed": "share",
+            "gold": "28480",
+            "pred": "89/5"
+          },
+          {
+            "group": "2:mul:0",
+            "label": "mul",
+            "routed": "share",
+            "gold": "23403",
+            "pred": "807/29"
+          },
+          {
+            "group": "2:mul:0",
+            "label": "mul",
+            "routed": "share",
+            "gold": "12816",
+            "pred": "801/16"
+          },
+          {
+            "group": "2:mul:0",
+            "label": "mul",
+            "routed": "share",
+            "gold": "12720",
+            "pred": "795/16"
+          }
+        ]
+      },
+      "gated": {
+        "n": 272,
+        "supported": 224,
+        "exact": 48,
+        "returned": 128,
+        "unsupported": 48,
+        "unsupported_returned": 0,
+        "correct_reject": 48,
+        "route_accuracy": 96,
+        "groups": 17,
+        "failures": [
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "903",
+            "pred": "829"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "872",
+            "pred": "810"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "837",
+            "pred": "827"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "819",
+            "pred": "815"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "756",
+            "pred": "700"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "790",
+            "pred": "684"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "743",
+            "pred": "703"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "878",
+            "pred": "850"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1004",
+            "pred": "924"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "849",
+            "pred": "721"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "752",
+            "pred": "674"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "830",
+            "pred": "770"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "978",
+            "pred": "928"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "808",
+            "pred": "746"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1030",
+            "pred": "920"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "865",
+            "pred": "815"
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "822",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "669",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "927",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "784",
+            "pred": null
+          }
+        ]
+      },
+      "end_to_end_test_s": 0.017191771000057088,
+      "train_wall_s": 0.09234179800000675,
+      "train_cpu_s": 0.092332775,
+      "peak_rss_mib": 27.8125
+    },
+    {
+      "role": false,
+      "seed": 23,
+      "cutoff": 0.0,
+      "ungated": {
+        "n": 272,
+        "supported": 224,
+        "exact": 64,
+        "returned": 208,
+        "unsupported": 48,
+        "unsupported_returned": 48,
+        "correct_reject": 0,
+        "route_accuracy": 64,
+        "groups": 17,
+        "failures": [
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "903",
+            "pred": "829"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "872",
+            "pred": "810"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "837",
+            "pred": "827"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "819",
+            "pred": "815"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "756",
+            "pred": "700"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "790",
+            "pred": "684"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "743",
+            "pred": "703"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "878",
+            "pred": "850"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1004",
+            "pred": "924"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "849",
+            "pred": "721"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "752",
+            "pred": "674"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "830",
+            "pred": "770"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "978",
+            "pred": "928"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "808",
+            "pred": "746"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1030",
+            "pred": "920"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "865",
+            "pred": "815"
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "822",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "669",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "927",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "784",
+            "pred": null
+          }
+        ]
+      },
+      "gated": {
+        "n": 272,
+        "supported": 224,
+        "exact": 64,
+        "returned": 208,
+        "unsupported": 48,
+        "unsupported_returned": 48,
+        "correct_reject": 0,
+        "route_accuracy": 64,
+        "groups": 17,
+        "failures": [
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "903",
+            "pred": "829"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "872",
+            "pred": "810"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "837",
+            "pred": "827"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "819",
+            "pred": "815"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "756",
+            "pred": "700"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "790",
+            "pred": "684"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "743",
+            "pred": "703"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "878",
+            "pred": "850"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1004",
+            "pred": "924"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "849",
+            "pred": "721"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "752",
+            "pred": "674"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "830",
+            "pred": "770"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "978",
+            "pred": "928"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "808",
+            "pred": "746"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1030",
+            "pred": "920"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "865",
+            "pred": "815"
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "822",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "669",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "927",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "784",
+            "pred": null
+          }
+        ]
+      },
+      "end_to_end_test_s": 0.016346851999969658,
+      "train_wall_s": 0.07854067699997813,
+      "train_cpu_s": 0.07854233500000002,
+      "peak_rss_mib": 28.28125
+    },
+    {
+      "role": false,
+      "seed": 47,
+      "cutoff": 0.55,
+      "ungated": {
+        "n": 272,
+        "supported": 224,
+        "exact": 64,
+        "returned": 192,
+        "unsupported": 48,
+        "unsupported_returned": 32,
+        "correct_reject": 16,
+        "route_accuracy": 64,
+        "groups": 17,
+        "failures": [
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "903",
+            "pred": "829"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "872",
+            "pred": "810"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "837",
+            "pred": "827"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "819",
+            "pred": "815"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "756",
+            "pred": "700"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "790",
+            "pred": "684"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "743",
+            "pred": "703"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "878",
+            "pred": "850"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1004",
+            "pred": "924"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "849",
+            "pred": "721"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "752",
+            "pred": "674"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "830",
+            "pred": "770"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "978",
+            "pred": "928"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "808",
+            "pred": "746"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1030",
+            "pred": "920"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "865",
+            "pred": "815"
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "822",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "669",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "927",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "reject",
+            "gold": "784",
+            "pred": null
+          }
+        ]
+      },
+      "gated": {
+        "n": 272,
+        "supported": 224,
+        "exact": 32,
+        "returned": 96,
+        "unsupported": 48,
+        "unsupported_returned": 0,
+        "correct_reject": 48,
+        "route_accuracy": 80,
+        "groups": 17,
+        "failures": [
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "864",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "949",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "837",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "979",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "769",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "984",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "744",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "784",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "903",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "982",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "791",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "925",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "839",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "990",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "985",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "1018",
+            "pred": null
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "903",
+            "pred": "829"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "872",
+            "pred": "810"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "837",
+            "pred": "827"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "819",
+            "pred": "815"
+          }
+        ]
+      },
+      "end_to_end_test_s": 0.0159717639999144,
+      "train_wall_s": 0.09665510100001029,
+      "train_cpu_s": 0.09665168699999999,
+      "peak_rss_mib": 28.28125
+    },
+    {
+      "role": true,
+      "seed": 7,
+      "cutoff": 0.55,
+      "ungated": {
+        "n": 272,
+        "supported": 224,
+        "exact": 80,
+        "returned": 208,
+        "unsupported": 48,
+        "unsupported_returned": 48,
+        "correct_reject": 0,
+        "route_accuracy": 80,
+        "groups": 17,
+        "failures": [
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "903",
+            "pred": "829"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "872",
+            "pred": "810"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "837",
+            "pred": "827"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "819",
+            "pred": "815"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "756",
+            "pred": "700"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "790",
+            "pred": "684"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "743",
+            "pred": "703"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "878",
+            "pred": "850"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1004",
+            "pred": "924"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "849",
+            "pred": "721"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "752",
+            "pred": "674"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "830",
+            "pred": "770"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "978",
+            "pred": "928"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "808",
+            "pred": "746"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1030",
+            "pred": "920"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "865",
+            "pred": "815"
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "tax",
+            "gold": "822",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "tax",
+            "gold": "669",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "tax",
+            "gold": "927",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "tax",
+            "gold": "784",
+            "pred": null
+          }
+        ]
+      },
+      "gated": {
+        "n": 272,
+        "supported": 224,
+        "exact": 16,
+        "returned": 32,
+        "unsupported": 48,
+        "unsupported_returned": 0,
+        "correct_reject": 48,
+        "route_accuracy": 64,
+        "groups": 17,
+        "failures": [
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "864",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "949",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "837",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "979",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "769",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "984",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "744",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "784",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "903",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "982",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "791",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "925",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "839",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "990",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "985",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "1018",
+            "pred": null
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "reject",
+            "gold": "903",
+            "pred": null
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "reject",
+            "gold": "872",
+            "pred": null
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "reject",
+            "gold": "837",
+            "pred": null
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "reject",
+            "gold": "819",
+            "pred": null
+          }
+        ]
+      },
+      "end_to_end_test_s": 0.03288348700004917,
+      "train_wall_s": 0.0918100860000095,
+      "train_cpu_s": 0.09173402500000005,
+      "peak_rss_mib": 28.28125
+    },
+    {
+      "role": true,
+      "seed": 23,
+      "cutoff": 0.0,
+      "ungated": {
+        "n": 272,
+        "supported": 224,
+        "exact": 64,
+        "returned": 208,
+        "unsupported": 48,
+        "unsupported_returned": 48,
+        "correct_reject": 0,
+        "route_accuracy": 64,
+        "groups": 17,
+        "failures": [
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "903",
+            "pred": "829"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "872",
+            "pred": "810"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "837",
+            "pred": "827"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "819",
+            "pred": "815"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "756",
+            "pred": "700"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "790",
+            "pred": "684"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "743",
+            "pred": "703"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "878",
+            "pred": "850"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1004",
+            "pred": "924"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "849",
+            "pred": "721"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "752",
+            "pred": "674"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "830",
+            "pred": "770"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "978",
+            "pred": "928"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "808",
+            "pred": "746"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1030",
+            "pred": "920"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "865",
+            "pred": "815"
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "tax",
+            "gold": "822",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "tax",
+            "gold": "669",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "tax",
+            "gold": "927",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "tax",
+            "gold": "784",
+            "pred": null
+          }
+        ]
+      },
+      "gated": {
+        "n": 272,
+        "supported": 224,
+        "exact": 64,
+        "returned": 208,
+        "unsupported": 48,
+        "unsupported_returned": 48,
+        "correct_reject": 0,
+        "route_accuracy": 64,
+        "groups": 17,
+        "failures": [
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "903",
+            "pred": "829"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "872",
+            "pred": "810"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "837",
+            "pred": "827"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "819",
+            "pred": "815"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "756",
+            "pred": "700"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "790",
+            "pred": "684"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "743",
+            "pred": "703"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "878",
+            "pred": "850"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1004",
+            "pred": "924"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "849",
+            "pred": "721"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "752",
+            "pred": "674"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "830",
+            "pred": "770"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "978",
+            "pred": "928"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "808",
+            "pred": "746"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1030",
+            "pred": "920"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "865",
+            "pred": "815"
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "tax",
+            "gold": "822",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "tax",
+            "gold": "669",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "tax",
+            "gold": "927",
+            "pred": null
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "tax",
+            "gold": "784",
+            "pred": null
+          }
+        ]
+      },
+      "end_to_end_test_s": 0.03347247500005324,
+      "train_wall_s": 0.09265438299996731,
+      "train_cpu_s": 0.09265162700000007,
+      "peak_rss_mib": 28.28125
+    },
+    {
+      "role": true,
+      "seed": 47,
+      "cutoff": 0.55,
+      "ungated": {
+        "n": 272,
+        "supported": 224,
+        "exact": 64,
+        "returned": 208,
+        "unsupported": 48,
+        "unsupported_returned": 32,
+        "correct_reject": 16,
+        "route_accuracy": 64,
+        "groups": 17,
+        "failures": [
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "903",
+            "pred": "829"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "872",
+            "pred": "810"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "837",
+            "pred": "827"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "819",
+            "pred": "815"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "756",
+            "pred": "700"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "790",
+            "pred": "684"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "743",
+            "pred": "703"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "878",
+            "pred": "850"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1004",
+            "pred": "924"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "849",
+            "pred": "721"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "752",
+            "pred": "674"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "830",
+            "pred": "770"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "978",
+            "pred": "928"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "808",
+            "pred": "746"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "1030",
+            "pred": "920"
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "sub",
+            "gold": "865",
+            "pred": "815"
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "add",
+            "gold": "822",
+            "pred": "942"
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "add",
+            "gold": "669",
+            "pred": "807"
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "add",
+            "gold": "927",
+            "pred": "1025"
+          },
+          {
+            "group": "2:sub:1",
+            "label": "sub",
+            "routed": "add",
+            "gold": "784",
+            "pred": "856"
+          }
+        ]
+      },
+      "gated": {
+        "n": 272,
+        "supported": 224,
+        "exact": 32,
+        "returned": 32,
+        "unsupported": 48,
+        "unsupported_returned": 0,
+        "correct_reject": 48,
+        "route_accuracy": 80,
+        "groups": 17,
+        "failures": [
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "864",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "949",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "837",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "979",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "769",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "984",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "744",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "784",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "903",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "982",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "791",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "925",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "839",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "990",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "985",
+            "pred": null
+          },
+          {
+            "group": "2:add:0",
+            "label": "add",
+            "routed": "reject",
+            "gold": "1018",
+            "pred": null
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "reject",
+            "gold": "903",
+            "pred": null
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "reject",
+            "gold": "872",
+            "pred": null
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "reject",
+            "gold": "837",
+            "pred": null
+          },
+          {
+            "group": "2:add:1",
+            "label": "add",
+            "routed": "reject",
+            "gold": "819",
+            "pred": null
+          }
+        ]
+      },
+      "end_to_end_test_s": 0.03336761799994292,
+      "train_wall_s": 0.09442336799997975,
+      "train_cpu_s": 0.09441199200000006,
+      "peak_rss_mib": 28.28125
+    }
+  ]
+}
