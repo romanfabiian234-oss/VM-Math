@@ -1,0 +1,348 @@
+{
+  "robust": {
+    "panels": {
+      "none": {
+        "counts": {
+          "enumerate_calls": 140,
+          "guided_calls": 160,
+          "matched": 20,
+          "repaired_scenarios": 140,
+          "multiple_ranges": 0
+        },
+        "times_s": {
+          "enumerate": 0.2810457740088168,
+          "guided": 0.32387545900019177
+        }
+      },
+      "one": {
+        "counts": {
+          "enumerate_calls": 140,
+          "guided_calls": 80,
+          "matched": 20,
+          "repaired_scenarios": 20,
+          "multiple_ranges": 0
+        },
+        "times_s": {
+          "enumerate": 0.15811788000246452,
+          "guided": 0.1104656130028161
+        }
+      },
+      "two": {
+        "counts": {
+          "enumerate_calls": 420,
+          "guided_calls": 268,
+          "matched": 20,
+          "repaired_scenarios": 40,
+          "multiple_ranges": 20
+        },
+        "times_s": {
+          "enumerate": 0.4163396339990868,
+          "guided": 0.2983082420014398
+        }
+      },
+      "unrelated": {
+        "counts": {
+          "enumerate_calls": 560,
+          "guided_calls": 240,
+          "matched": 20,
+          "repaired_scenarios": 140,
+          "multiple_ranges": 0
+        },
+        "times_s": {
+          "enumerate": 0.5602911240021058,
+          "guided": 0.3964113849979185
+        }
+      }
+    },
+    "peak_rss_kib": 12800
+  },
+  "rob-par": {
+    "panels": {
+      "parallel": {
+        "counts": {
+          "proof_core_projections": 140,
+          "proof_core_calls": 140,
+          "parallel_core_projections": 40,
+          "parallel_core_calls": 140,
+          "compared": 20
+        },
+        "times_s": {
+          "proof_core": 0.11324876900289382,
+          "parallel_core": 0.0486905210018449
+        }
+      },
+      "normal": {
+        "counts": {
+          "proof_core_projections": 260,
+          "proof_core_calls": 260,
+          "parallel_core_projections": 260,
+          "parallel_core_calls": 260,
+          "compared": 20
+        },
+        "times_s": {
+          "proof_core": 0.504715524999483,
+          "parallel_core": 0.4967685390056431
+        }
+      },
+      "conflict-in-exact": {
+        "counts": {
+          "proof_core_projections": 40,
+          "proof_core_calls": 40,
+          "parallel_core_projections": 0,
+          "parallel_core_calls": 20,
+          "compared": 20
+        },
+        "times_s": {
+          "proof_core": 0.024613324998426833,
+          "parallel_core": 0.0029454459945554845
+        }
+      }
+    },
+    "peak_rss_kib": 12288
+  },
+  "rob-v": {
+    "counts": {
+      "checked": 60,
+      "inconsistent": 3,
+      "possible": 57,
+      "cases_with_disjoint_goal_ranges": 17,
+      "surviving_scenarios": 656
+    },
+    "wall_s": 2.917940447001456,
+    "peak_rss_kib": 12672
+  },
+  "rob-demo": {
+    "passed": 18,
+    "cases": [
+      {
+        "name": "точная дробь",
+        "domain": "arithmetic",
+        "checked": true,
+        "result": {
+          "domain": "arithmetic",
+          "status": "exact",
+          "value": "15/2"
+        }
+      },
+      {
+        "name": "диапазон почтовой цены",
+        "domain": "parcel-price",
+        "checked": true,
+        "result": {
+          "domain": "parcel-price",
+          "range_cents": [
+            874,
+            1096
+          ],
+          "status": "ambiguous"
+        }
+      },
+      {
+        "name": "связанные доставки",
+        "domain": "delivery-probability",
+        "checked": true,
+        "result": {
+          "domain": "delivery-probability",
+          "evidence": "1/4",
+          "probability": "1",
+          "status": "exact"
+        }
+      },
+      {
+        "name": "сканер с шумом",
+        "domain": "scanner-expectation",
+        "checked": true,
+        "result": {
+          "domain": "scanner-expectation",
+          "evidence": "1/2",
+          "expected_credits": "4",
+          "status": "exact",
+          "variance": "16"
+        }
+      },
+      {
+        "name": "баланс из неполных сведений",
+        "domain": "affine-balance",
+        "checked": true,
+        "result": {
+          "domain": "affine-balance",
+          "maximum": "7/2",
+          "minimum": "7/2",
+          "status": "proved",
+          "unit": "credits"
+        }
+      },
+      {
+        "name": "совместная перестановка",
+        "domain": "swap-origins",
+        "checked": true,
+        "result": {
+          "domain": "swap-origins",
+          "evidence": "1/3",
+          "outcomes": [
+            {
+              "origins": [
+                0,
+                1
+              ],
+              "probability": "1"
+            }
+          ],
+          "status": "exact"
+        }
+      },
+      {
+        "name": "отказ неизвестной грамматике",
+        "domain": "delivery-probability",
+        "checked": true,
+        "result": {
+          "domain": "delivery-probability",
+          "evidence": null,
+          "probability": null,
+          "status": "unsupported"
+        }
+      },
+      {
+        "name": "вывод от противного",
+        "domain": "logic-proof",
+        "checked": true,
+        "result": {
+          "domain": "logic-proof",
+          "proof_nodes": 6,
+          "reason": "negated conclusion impossible",
+          "status": "proved",
+          "verified": true
+        }
+      },
+      {
+        "name": "исходные факты конфликтуют",
+        "domain": "logic-proof",
+        "checked": true,
+        "result": {
+          "domain": "logic-proof",
+          "proof_nodes": 2,
+          "reason": "no model of the premises",
+          "status": "inconsistent",
+          "verified": true
+        }
+      },
+      {
+        "name": "нет сведений о предмете",
+        "domain": "logic-proof",
+        "checked": true,
+        "result": {
+          "domain": "logic-proof",
+          "proof_nodes": 9,
+          "reason": "both readings have models",
+          "status": "undetermined",
+          "verified": true
+        }
+      },
+      {
+        "name": "именованная связь в открытом мире",
+        "domain": "logic-owa",
+        "checked": true,
+        "result": {
+          "checked_proof": true,
+          "domain": "logic-owa",
+          "proof_lengths": [
+            1
+          ],
+          "semantics": "open-world forward rules",
+          "status": "proved"
+        }
+      },
+      {
+        "name": "нет вывода от противного в открытом мире",
+        "domain": "logic-owa",
+        "checked": true,
+        "result": {
+          "checked_proof": false,
+          "domain": "logic-owa",
+          "proof_lengths": [],
+          "semantics": "open-world forward rules",
+          "status": "unknown"
+        }
+      },
+      {
+        "name": "совместная калибровка",
+        "domain": "linear-observe",
+        "checked": true,
+        "result": {
+          "domain": "linear-observe",
+          "maximum": "15/2",
+          "minimum": "13/2",
+          "status": "range",
+          "unit": "g",
+          "verified": true
+        }
+      },
+      {
+        "name": "точное наблюдение",
+        "domain": "linear-observe",
+        "checked": true,
+        "result": {
+          "domain": "linear-observe",
+          "status": "exact",
+          "unit": "g",
+          "value": "7",
+          "verified": true
+        }
+      },
+      {
+        "name": "разные смещения не сокращаются",
+        "domain": "linear-observe",
+        "checked": true,
+        "result": {
+          "domain": "linear-observe",
+          "status": "unbounded",
+          "unit": "g",
+          "verified": true
+        }
+      },
+      {
+        "name": "конфликт вне искомой величины",
+        "domain": "linear-observe",
+        "checked": true,
+        "result": {
+          "domain": "linear-observe",
+          "status": "inconsistent",
+          "unit": "g",
+          "verified": true
+        }
+      },
+      {
+        "name": "отрицательная погрешность",
+        "domain": "linear-observe",
+        "checked": true,
+        "result": {
+          "domain": "linear-observe",
+          "reason": "input does not match the declared domain",
+          "status": "unsupported"
+        }
+      },
+      {
+        "name": "явно разрешённый выброс, два отдельных интервала",
+        "domain": "linear-observe",
+        "checked": true,
+        "result": {
+          "allowed_outliers": 1,
+          "domain": "linear-observe",
+          "ranges": [
+            [
+              "1",
+              "3"
+            ],
+            [
+              "7",
+              "9"
+            ]
+          ],
+          "status": "possibilities",
+          "unit": "g",
+          "verified": true
+        }
+      }
+    ]
+  }
+}

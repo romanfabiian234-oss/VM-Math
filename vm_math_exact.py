@@ -75,7 +75,7 @@ def solve(domain,text):
             return dict(domain=domain,status=a.status,evidence=rational_text(a.evidence),
                         expected_credits=rational_text(a.mean),variance=rational_text(a.variance))
         if domain=='linear-observe':
-            x=obj(text,('variables','unit','observations','target'),('known',))
+            x=obj(text,('variables','unit','observations','target'),('known','bad_observations'))
             return dict(domain=domain,**observe_run(x,number))
         if domain=='logic-owa':
             x=obj(text,('context','query'))

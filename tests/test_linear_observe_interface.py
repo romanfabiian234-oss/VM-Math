@@ -40,3 +40,24 @@ class LinearObservationCLI(unittest.TestCase):
         self.assertEqual(self.get(q)["status"],"unsupported")
         q=self.spec([dict(terms={"x":1},reading=0,radius=-1)])
         self.assertEqual(self.get(q)["status"],"unsupported")
+
+    def test_outlier_budget_explicit_and_disjoint_ranges_kept(self):
+        items=[dict(terms={"x":1},reading=2,radius=1),dict(terms={"x":1},reading=8,radius=1)]
+        spec=self.spec(items)
+        self.assertEqual(self.get(spec)["status"],"inconsistent")
+        spec["bad_observations"]=1
+        got=self.get(spec)
+        self.assertEqual(got["ranges"],[["1","3"],["7","9"]])
+        self.assertEqual(got["allowed_outliers"],1)
+        self.assertTrue(got["verified"])
+
+    def test_known_equations_never_discarded(self):
+        spec=self.spec([dict(terms={"x":1},reading=5,radius=1)])
+        spec.update(known=[dict(terms={"x":1},equals=1),dict(terms={"x":1},equals=2)],
+                    bad_observations=1)
+        self.assertEqual(self.get(spec)["status"],"inconsistent")
+
+    def test_loss_of_only_measurement_leaves_all_values(self):
+        spec=self.spec([dict(terms={"x":1},reading=5,radius=1)])
+        spec["bad_observations"]=1
+        self.assertEqual(self.get(spec)["ranges"],[[None,None]])

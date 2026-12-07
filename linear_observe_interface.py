@@ -38,8 +38,22 @@ def run(spec,number):
         check(x,("terms","reading","radius"))
         measurements.append(Observation(co(x["terms"]),number(x["reading"]),number(x["radius"])))
     goal=co(spec["target"])
+    budget=spec.get("bad_observations",0)
+    if type(budget) is not int or not 0<=budget<=min(2,len(measurements)):
+        raise ValueError("explicit outlier budget up to two")
     try:
         n=len(v)
+        if budget:
+            from robust_observations import robust
+            out=robust(n,known,measurements,goal,budget,pairs_first=True,max_scenarios=150)
+            if out.status=="resource_bound":
+                return dict(status="unresolved",reason="work bound reached",verified=False)
+            if out.status=="inconsistent":
+                return dict(status="inconsistent",allowed_outliers=budget,verified=True,unit=types)
+            return dict(status="possibilities",ranges=[[str(a) if a is not None else None,
+                                                        str(b) if b is not None else None]
+                                                       for a,b in out.ranges],
+                        allowed_outliers=budget,verified=True,unit=types)
         result=project_goal(n,known,measurements,goal,cap=12000)
         if result.status=="resource_bound":
             return dict(status="unresolved",reason="work bound reached",verified=False)
