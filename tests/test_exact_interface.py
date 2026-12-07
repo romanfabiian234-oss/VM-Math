@@ -42,3 +42,11 @@ class ExactInterfaceTest(unittest.TestCase):
         self.assertEqual((b['status'],b['verified']),('inconsistent',True))
         c=q('Ada is a dog.','Prove: Bea is a dog.')
         self.assertEqual((c['status'],c['verified']),('undetermined',True))
+
+    def test_open_world_mode_does_not_use_classical_contraposition(self):
+        x=json.dumps(dict(context='If someone is cold then they are furry. Erin is not furry.',
+                          query='Erin is cold.'))
+        q=solve('logic-owa',x)
+        self.assertEqual((q['status'],q['checked_proof']),('unknown',False))
+        p=solve('logic-owa',x.replace('Erin is cold.','Erin is furry.'))
+        self.assertEqual((p['status'],p['checked_proof']),('refuted',True))

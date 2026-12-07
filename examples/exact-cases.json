@@ -103,5 +103,23 @@
       "status": "undetermined",
       "verified": true
     }
+  },
+  {
+    "name": "именованная связь в открытом мире",
+    "domain": "logic-owa",
+    "input": "{\"context\": \"If someone needs the bear then they chase the bear. The bald eagle needs the bear.\", \"query\": \"The bald eagle chases the bear.\"}",
+    "expect": {
+      "status": "proved",
+      "checked_proof": true
+    }
+  },
+  {
+    "name": "нет вывода от противного в открытом мире",
+    "domain": "logic-owa",
+    "input": "{\"context\": \"If someone is cold then they are furry. Erin is not furry.\", \"query\": \"Erin is cold.\"}",
+    "expect": {
+      "status": "unknown",
+      "checked_proof": false
+    }
   }
 ]

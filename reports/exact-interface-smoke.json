@@ -1,5 +1,5 @@
 {
-  "passed": 10,
+  "passed": 12,
   "cases": [
     {
       "name": "точная дробь",
@@ -123,6 +123,32 @@
         "reason": "both readings have models",
         "status": "undetermined",
         "verified": true
+      }
+    },
+    {
+      "name": "именованная связь в открытом мире",
+      "domain": "logic-owa",
+      "checked": true,
+      "result": {
+        "checked_proof": true,
+        "domain": "logic-owa",
+        "proof_lengths": [
+          1
+        ],
+        "semantics": "open-world forward rules",
+        "status": "proved"
+      }
+    },
+    {
+      "name": "нет вывода от противного в открытом мире",
+      "domain": "logic-owa",
+      "checked": true,
+      "result": {
+        "checked_proof": false,
+        "domain": "logic-owa",
+        "proof_lengths": [],
+        "semantics": "open-world forward rules",
+        "status": "unknown"
       }
     }
   ]

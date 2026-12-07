@@ -13,12 +13,14 @@ from parcel_word import solve as parcel_solve
 from pronto_certificate import build,check
 from pronto_oxford import parse_ground
 from pronto_sat import Cap,problem,prove
+from proofwriter_owa import parse_query as open_query,parse_theory as open_theory
+from proofwriter_why import explain as open_explain
 from scanner_stories import solve as scanner_solve
 from swap_probability import conditional,distribution
 
 
 DOMAINS=('arithmetic','parcel-price','delivery-probability','scanner-expectation',
-         'affine-balance','swap-origins','logic-proof')
+         'affine-balance','swap-origins','logic-proof','logic-owa')
 MAX_INPUT=24_000
 RATIONAL=re.compile(r'[+-]?[0-9]{1,25}(?:/[1-9][0-9]{0,24}|\.[0-9]{1,20})?')
 
@@ -71,6 +73,14 @@ def solve(domain,text):
             a=scanner_solve(text)
             return dict(domain=domain,status=a.status,evidence=rational_text(a.evidence),
                         expected_credits=rational_text(a.mean),variance=rational_text(a.variance))
+        if domain=='logic-owa':
+            x=obj(text,('context','query'))
+            facts,rules=open_theory(x['context'],wide=True)
+            target=open_query(x['query'],wide=True)
+            status,cert=open_explain(facts,rules,target)
+            return dict(domain=domain,status=status,semantics='open-world forward rules',
+                        checked_proof=status in ('proved','refuted','inconsistent'),
+                        proof_lengths=[len(y) for y in cert])
         if domain=='logic-proof':
             x=obj(text,('context','query'))
             verdict=prove(x['context'],x['query'],ground_parser=parse_ground)
