@@ -1,0 +1,381 @@
+{
+  "baseline": "Qwen2.5-3B-Instruct Q4_K_M",
+  "system": "Solve by tracking one exact rational running value per operation. For subtract X from Y, compute Y minus X. Do not round or use floating point. Show your steps, then put exactly one integer or reduced fraction on the last line as Final: value.",
+  "selection": "first n per frozen split",
+  "n": 20,
+  "resumed_prior_rows": 14,
+  "vm_math_correct": 15,
+  "baseline_correct": 7,
+  "baseline_seconds": 175.96339742700047,
+  "rows": [
+    {
+      "split": "unseen_operands",
+      "prompt": "Start at 10; divide the current value by -1; increase the result by 10",
+      "expected": "0",
+      "vm_math": "0",
+      "local": "0",
+      "raw": "Starting value: 10\n\n1. Divide the current value by -1:\n   \\[\n   10 \\div (-1) = -10\n   \\]\n\n2. Increase the result by 10:\n   \\[\n   -10 + 10 = 0\n   \\]\n\nFinal: 0",
+      "error": null,
+      "wall_seconds": 5.781007905000024,
+      "usage": {
+        "completion_tokens": 70,
+        "prompt_tokens": 86,
+        "total_tokens": 156,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "split": "unseen_operands",
+      "prompt": "Start at 7; form the quotient of -7 over the total; form the quotient of the total over 8",
+      "expected": "-1/8",
+      "vm_math": "-1/8",
+      "local": null,
+      "raw": "Starting value: 7\n\n1. Form the quotient of -7 over the total:\n   - The total is 7, so we compute: \\(-7 / 7 = -1\\)\n   - New total: -1\n\n2. Form the quotient of the total over 8:\n   - The new total is -1, so we compute: \\(-1 / 8\\)\n   - Since we are tracking exact rational values, we keep it as \\(-1/8\\)\n   - New total: \\(-1/8\\)\n\nFinal: \\(-1/8\\)",
+      "error": "not a bare exact answer",
+      "wall_seconds": 7.818526371000189,
+      "usage": {
+        "completion_tokens": 124,
+        "prompt_tokens": 89,
+        "total_tokens": 213,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "unseen_operands",
+      "prompt": "Start at 11; subtract the current value from -8; split 8 into the result number of equal parts and take one",
+      "expected": "-8/19",
+      "vm_math": "-8/19",
+      "local": "-2",
+      "raw": "Starting value: 11\n\nSubtract the current value (-8) from -8:\n-8 - 11 = -19\n\nResult after subtraction: -19\n\nSplit 8 into the result number of equal parts:\n-19 parts of 8\n\nTake one part:\n-19 / 8 = -2 (remainder -1)\n\nFinal: -2",
+      "error": null,
+      "wall_seconds": 5.523554761000014,
+      "usage": {
+        "completion_tokens": 80,
+        "prompt_tokens": 92,
+        "total_tokens": 172,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        }
+      }
+    },
+    {
+      "split": "unseen_operands",
+      "prompt": "Start at 10; split the result into 4 equal parts and take one; decrease the total by 4",
+      "expected": "-3/2",
+      "vm_math": "-3/2",
+      "local": "-3/2",
+      "raw": "Starting value: 10\n\n1. Split the result into 4 equal parts: \\( \\frac{10}{4} = 2.5 \\)\n2. Take one part: \\( 2.5 \\)\n\nTotal after taking one part: \\( 2.5 \\)\n\n3. Decrease the total by 4: \\( 2.5 - 4 = -1.5 \\)\n\nFinal: -1.5",
+      "error": null,
+      "wall_seconds": 6.151608357999976,
+      "usage": {
+        "completion_tokens": 92,
+        "prompt_tokens": 89,
+        "total_tokens": 181,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        }
+      }
+    },
+    {
+      "split": "new_phrasing",
+      "prompt": "Start at 21; find the product of -30 and the result; subtract whatever is in the register from -7",
+      "expected": "623",
+      "vm_math": "2",
+      "local": "18928",
+      "raw": "Starting value: 21\n\nStep 1: Multiply -30 by the current value (21)\n-30 * 21 = -630\n\nStep 2: Subtract the current value (21) from -7\n-7 - 21 = -28\n\nStep 3: Find the product of -30 and the result from Step 1 (-630)\n-30 * -630 = 18900\n\nStep 4: Subtract the result from Step 2 (-28) from the result from Step 3 (18900)\n18900 - (-28) = 18928\n\nFinal: 18928",
+      "error": null,
+      "wall_seconds": 10.331865910000033,
+      "usage": {
+        "completion_tokens": 158,
+        "prompt_tokens": 91,
+        "total_tokens": 249,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "new_phrasing",
+      "prompt": "Start at -21; form a ratio with 18 in the bottom; subtract whatever is in the register from 11",
+      "expected": "73/6",
+      "vm_math": "73/6",
+      "local": "32",
+      "raw": "Starting value: -21\nForm a ratio with 18 in the bottom:\n-21/18\nSubtract whatever is in the register (11) from 11:\n11 - (-21) = 11 + 21 = 32\nFinal: 32",
+      "error": null,
+      "wall_seconds": 4.333061493000059,
+      "usage": {
+        "completion_tokens": 67,
+        "prompt_tokens": 92,
+        "total_tokens": 159,
+        "prompt_tokens_details": {
+          "cached_tokens": 62
+        }
+      }
+    },
+    {
+      "split": "new_phrasing",
+      "prompt": "Start at 35; subtract 1 from whatever is in the register; raise the running result by -24",
+      "expected": "10",
+      "vm_math": "10",
+      "local": "10",
+      "raw": "Starting value: 35\n\n1. Subtract 1 from 35:\n   \\[\n   35 - 1 = 34\n   \\]\n\n2. Raise the running result by -24:\n   \\[\n   34 - 24 = 10\n   \\]\n\nFinal: 10",
+      "error": null,
+      "wall_seconds": 4.9857614529998955,
+      "usage": {
+        "completion_tokens": 71,
+        "prompt_tokens": 89,
+        "total_tokens": 160,
+        "prompt_tokens_details": {
+          "cached_tokens": 62
+        }
+      }
+    },
+    {
+      "split": "new_phrasing",
+      "prompt": "Start at 30; make the running result -34 times its previous size; subtract whatever is in the register from -26",
+      "expected": "994",
+      "vm_math": "994",
+      "local": "994",
+      "raw": "Starting value: 30\n\n1. Make the running result -34 times its previous size:\n   - Current result: 30 * -34 = -1020\n\n2. Subtract whatever is in the register from -26:\n   - Current register: -1020\n   - New result: -26 - (-1020) = -26 + 1020 = 994\n\nFinal: 994",
+      "error": null,
+      "wall_seconds": 7.2631484919998,
+      "usage": {
+        "completion_tokens": 102,
+        "prompt_tokens": 93,
+        "total_tokens": 195,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        }
+      }
+    },
+    {
+      "split": "compositional",
+      "prompt": "Start at -29; multiply whatever is in the register by -35; sum 12 and the result; divide 4 by whatever is in the register; add 15 to whatever is in the register",
+      "expected": "15409/1027",
+      "vm_math": "15409/1027",
+      "local": null,
+      "raw": "Starting value: -29\n\n1. Multiply by -35:\n   \\[\n   -29 \\times -35 = 1015\n   \\]\n   Register now holds: 1015\n\n2. Sum 12 and the result:\n   \\[\n   1015 + 12 = 1027\n   \\]\n   Register now holds: 1027\n\n3. Divide 4 by the result:\n   \\[\n   \\frac{4}{1027} \\approx 0.003895 \\quad \\text{(but we track exact values)}\n   \\]\n   Register now holds: \\(\\frac{4}{1027}\\)\n\n4. Add 15 to the result:\n   \\[\n   1027 + \\frac{4}{1027} = \\frac{1",
+      "error": "output limit",
+      "wall_seconds": 12.635336079000126,
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 110,
+        "total_tokens": 302,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        }
+      }
+    },
+    {
+      "split": "compositional",
+      "prompt": "Start at -15; make the running result 8 times its previous size; raise the running result by 30; use 14 as the numerator over the running result; subtract 2 from whatever is in the register",
+      "expected": "-97/45",
+      "vm_math": "-97/45",
+      "local": null,
+      "raw": "Starting value: -15\n\n1. Make the running result 8 times its previous size:\n   \\[\n   -15 \\times 8 = -120\n   \\]\n\n2. Raise the running result by 30:\n   \\[\n   -120 + 30 = -90\n   \\]\n\n3. Use 14 as the numerator over the running result:\n   \\[\n   \\frac{14}{-90} = -\\frac{14}{90} = -\\frac{7}{45}\n   \\]\n\n4. Subtract 2 from whatever is in the register:\n   \\[\n   -\\frac{7}{45} - 2 = -\\frac{7}{45} - \\frac{90}{45} = -\\frac{97}{45}\n   \\]\n\nFinal: value -\\(\\frac",
+      "error": "output limit",
+      "wall_seconds": 12.496015562999673,
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 112,
+        "total_tokens": 304,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "compositional",
+      "prompt": "Start at -19; raise the running result by 34; shave 12 off the running result; add 22 to whatever is in the register; subtract whatever is in the register from -22",
+      "expected": "-47",
+      "vm_math": "-47",
+      "local": "-47",
+      "raw": "Starting value: -19\n\n1. Raise the running result by 34:\n   -19 + 34 = 15\n\n2. Shave 12 off the running result:\n   15 - 12 = 3\n\n3. Add 22 to whatever is in the register:\n   3 + 22 = 25\n\n4. Subtract whatever is in the register from -22:\n   -22 - 25 = -47\n\nFinal: -47",
+      "error": null,
+      "wall_seconds": 7.208836813999824,
+      "usage": {
+        "completion_tokens": 112,
+        "prompt_tokens": 110,
+        "total_tokens": 222,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        }
+      }
+    },
+    {
+      "split": "compositional",
+      "prompt": "Start at 1; sum 15 and the result; take the running result off -8; use 18 as the numerator over the running result; compute the difference with 33 as minuend",
+      "expected": "135/4",
+      "vm_math": "-44",
+      "local": null,
+      "raw": "Starting value: 1\n\n1. Sum 15 and the result:\n   \\[\n   1 + 15 = 16\n   \\]\n\n2. Take the running result off -8:\n   \\[\n   16 - (-8) = 16 + 8 = 24\n   \\]\n\n3. Use 18 as the numerator over the running result:\n   \\[\n   \\frac{18}{24} = \\frac{3}{4}\n   \\]\n\n4. Compute the difference with 33 as minuend:\n   \\[\n   33 - \\frac{3}{4} = \\frac{132}{4} - \\frac{3}{4} = \\frac{129}{4}\n   \\]\n\nFinal: value is 129/4",
+      "error": "not a bare exact answer",
+      "wall_seconds": 11.377750961999936,
+      "usage": {
+        "completion_tokens": 179,
+        "prompt_tokens": 109,
+        "total_tokens": 288,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        }
+      }
+    },
+    {
+      "split": "large_signed",
+      "prompt": "Start at -252570; take the running result off -908203; shave -174994 off the running result; sum -905377 and the result",
+      "expected": "-1386016",
+      "vm_math": "-1386016",
+      "local": "-74750",
+      "raw": "Starting value: -252570\n\nStep 1: Take the running result off -908203\n-252570 - (-908203) = -252570 + 908203 = 655633\n\nStep 2: Shave -174994 off the running result\n655633 - (-174994) = 655633 + 174994 = 830627\n\nStep 3: Sum -905377 and the result\n830627 + (-905377) = 830627 - 905377 = -74750\n\nFinal: -74750",
+      "error": null,
+      "wall_seconds": 13.327043135000167,
+      "usage": {
+        "completion_tokens": 191,
+        "prompt_tokens": 112,
+        "total_tokens": 303,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "large_signed",
+      "prompt": "Start at -118698; compute the difference with 278545 as minuend; add -701545 to whatever is in the register; subtract 103256 from whatever is in the register",
+      "expected": "-407558",
+      "vm_math": "-95528547643/118698",
+      "local": "-1212044",
+      "raw": "Starting value: -118698\n\n1. Compute the difference with 278545 as minuend:\n   -118698 - 278545 = -397243\n\n   Register value: -397243\n\n2. Add -701545 to whatever is in the register:\n   -397243 + (-701545) = -1108788\n\n   Register value: -1108788\n\n3. Subtract 103256 from whatever is in the register:\n   -1108788 - 103256 = -1212044\n\n   Register value: -1212044\n\nFinal: -1212044",
+      "error": null,
+      "wall_seconds": 12.535169644999769,
+      "usage": {
+        "completion_tokens": 191,
+        "prompt_tokens": 120,
+        "total_tokens": 311,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "large_signed",
+      "prompt": "Start at 416136; compute the difference with -766523 as subtrahend; compute the difference with 894870 as minuend; form a ratio with -635654 in the top",
+      "expected": "635654/287789",
+      "vm_math": "447435/375880961993",
+      "local": null,
+      "raw": "Starting value: 416136\n\n1. Subtract -766523 (subtrahend):\n   \\[\n   416136 - (-766523) = 416136 + 766523 = 1182659\n   \\]\n\n2. Subtract 894870 (minuend):\n   \\[\n   1182659 - 894870 = 287789\n   \\]\n\n3. Form a ratio with -635654:\n   \\[\n   \\frac{287789}{-635654}\n   \\]\n\nFinal: value -2",
+      "error": "not a bare exact answer",
+      "wall_seconds": 12.147447226000168,
+      "usage": {
+        "completion_tokens": 168,
+        "prompt_tokens": 122,
+        "total_tokens": 290,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "split": "large_signed",
+      "prompt": "Start at 650279; divide 658876 by whatever is in the register; find the product of -630794 and the result; find the product of -728058 and the result",
+      "expected": "302591845723629552/650279",
+      "vm_math": "-883632260832/650279",
+      "local": null,
+      "raw": "Starting value in register: 650279\n\n1. Divide 658876 by 650279:\n   \\[\n   \\frac{658876}{650279} \\approx 1\n   \\]\n   (The exact division result is 1, as 658876 is very close to 650279 and the division yields an integer.)\n\n2. Find the product of -630794 and the result from step 1:\n   \\[\n   -630794 \\times 1 = -630794\n   \\]\n\n3. Find the product of -728058 and the result from step 2:\n   \\[\n   -728058 \\times -630794 = 4600",
+      "error": "output limit",
+      "wall_seconds": 12.686893283000245,
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 119,
+        "total_tokens": 311,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "order_minimal",
+      "prompt": "Start at -57; divide 103 by the value",
+      "expected": "-103/57",
+      "vm_math": "-103/57",
+      "local": "-57",
+      "raw": "Starting value: -57\n\nStep 1: Divide 103 by -57.\n\\[ \\text{Intermediate value} = \\frac{103}{-57} \\]\n\nStep 2: Track the intermediate value.\n\\[ \\text{Intermediate value} = -\\frac{103}{57} \\]\n\nStep 3: Final step, divide 103 by the intermediate value.\n\\[ \\text{Final value} = 103 \\div \\left(-\\frac{103}{57}\\right) \\]\n\nStep 4: Perform the division by multiplying by the reciprocal.\n\\[ \\text{Final value} = 103 \\times \\left(-\\frac{57}{103}\\right) \\]\n\nStep 5: Simplify.\n\\[ \\text{Final value} = -57 \\]\n\nFinal: -57",
+      "error": null,
+      "wall_seconds": 11.407720441000038,
+      "usage": {
+        "completion_tokens": 190,
+        "prompt_tokens": 79,
+        "total_tokens": 269,
+        "prompt_tokens_details": {
+          "cached_tokens": 62
+        }
+      }
+    },
+    {
+      "split": "order_minimal",
+      "prompt": "Start at -69; divide -47 by the value",
+      "expected": "47/69",
+      "vm_math": "47/69",
+      "local": null,
+      "raw": "Starting value: -69\n\nStep 1: Divide -47 by -69.\n\\[ \\text{Value} = \\frac{-47}{-69} \\]\n\\[ \\text{Value} = \\frac{47}{69} \\]\n\nStep 2: Subtract the result from -69.\n\\[ \\text{New Value} = -69 - \\frac{47}{69} \\]\n\nTo perform the subtraction, convert -69 to a fraction with the same denominator:\n\\[ -69 = \\frac{-69 \\times 69}{69} = \\frac{-4761}{69} \\]\n\nNow subtract:\n\\[ \\text{New Value} = \\frac{-4761}{69} - \\frac{47}{69} \\]\n\\[ \\text{New Value} = \\frac{-4761 -",
+      "error": "output limit",
+      "wall_seconds": 11.777544714000214,
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 78,
+        "total_tokens": 270,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "order_minimal",
+      "prompt": "Start at 87; subtract 1 from the value",
+      "expected": "86",
+      "vm_math": "86",
+      "local": "86",
+      "raw": "Starting value: 87\n\nStep 1: Subtract 1 from 87.\n\\[ 87 - 1 = 86 \\]\n\nFinal: 86",
+      "error": null,
+      "wall_seconds": 2.5707364340000822,
+      "usage": {
+        "completion_tokens": 38,
+        "prompt_tokens": 77,
+        "total_tokens": 115,
+        "prompt_tokens_details": {
+          "cached_tokens": 62
+        }
+      }
+    },
+    {
+      "split": "order_minimal",
+      "prompt": "Start at -20; divide 77 by the value",
+      "expected": "-77/20",
+      "vm_math": "-77/20",
+      "local": "-77/20",
+      "raw": "Starting value: -20\n\nStep 1: Divide 77 by -20.\n\\[ \\frac{77}{-20} = -3.85 \\]\n\nFinal: -3.85",
+      "error": null,
+      "wall_seconds": 3.604368388000239,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 78,
+        "total_tokens": 125,
+        "prompt_tokens_details": {
+          "cached_tokens": 62
+        }
+      }
+    }
+  ],
+  "model_identity": {
+    "tensors": 435,
+    "general.architecture": "qwen2",
+    "general.name": "qwen2.5-3b-instruct",
+    "general.finetune": "qwen2.5-3b-instruct",
+    "general.size_label": "3.4B",
+    "general.file_type": 15
+  },
+  "gguf_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+}

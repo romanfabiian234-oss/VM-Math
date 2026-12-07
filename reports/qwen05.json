@@ -1,0 +1,380 @@
+{
+  "baseline": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "system": "Solve the following arithmetic steps in order. The running value is the current result. Do not explain. Return only the exact final integer or reduced fraction.",
+  "selection": "first n per frozen split",
+  "n": 20,
+  "vm_math_correct": 15,
+  "baseline_correct": 0,
+  "baseline_seconds": 5.925164402000064,
+  "rows": [
+    {
+      "split": "unseen_operands",
+      "prompt": "Start at 10; divide the current value by -1; increase the result by 10",
+      "expected": "0",
+      "vm_math": "0",
+      "local": "10",
+      "raw": "10.0",
+      "error": null,
+      "wall_seconds": 0.30871254199996656,
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 65,
+        "total_tokens": 70,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "split": "unseen_operands",
+      "prompt": "Start at 7; form the quotient of -7 over the total; form the quotient of the total over 8",
+      "expected": "-1/8",
+      "vm_math": "-1/8",
+      "local": null,
+      "raw": "-7/8; 7/8",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.2771375300001182,
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 68,
+        "total_tokens": 78,
+        "prompt_tokens_details": {
+          "cached_tokens": 42
+        }
+      }
+    },
+    {
+      "split": "unseen_operands",
+      "prompt": "Start at 11; subtract the current value from -8; split 8 into the result number of equal parts and take one",
+      "expected": "-8/19",
+      "vm_math": "-8/19",
+      "local": "-11",
+      "raw": "-11.000000",
+      "error": null,
+      "wall_seconds": 0.2706817210000736,
+      "usage": {
+        "completion_tokens": 11,
+        "prompt_tokens": 71,
+        "total_tokens": 82,
+        "prompt_tokens_details": {
+          "cached_tokens": 42
+        }
+      }
+    },
+    {
+      "split": "unseen_operands",
+      "prompt": "Start at 10; split the result into 4 equal parts and take one; decrease the total by 4",
+      "expected": "-3/2",
+      "vm_math": "-3/2",
+      "local": "5/2",
+      "raw": "2.5",
+      "error": null,
+      "wall_seconds": 0.149380876999885,
+      "usage": {
+        "completion_tokens": 4,
+        "prompt_tokens": 68,
+        "total_tokens": 72,
+        "prompt_tokens_details": {
+          "cached_tokens": 43
+        }
+      }
+    },
+    {
+      "split": "new_phrasing",
+      "prompt": "Start at 21; find the product of -30 and the result; subtract whatever is in the register from -7",
+      "expected": "623",
+      "vm_math": "2",
+      "local": "-210",
+      "raw": "-210",
+      "error": null,
+      "wall_seconds": 0.17379355899993243,
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 70,
+        "total_tokens": 75,
+        "prompt_tokens_details": {
+          "cached_tokens": 42
+        }
+      }
+    },
+    {
+      "split": "new_phrasing",
+      "prompt": "Start at -21; form a ratio with 18 in the bottom; subtract whatever is in the register from 11",
+      "expected": "73/6",
+      "vm_math": "73/6",
+      "local": "-39",
+      "raw": "-39",
+      "error": null,
+      "wall_seconds": 0.1737092240000493,
+      "usage": {
+        "completion_tokens": 4,
+        "prompt_tokens": 71,
+        "total_tokens": 75,
+        "prompt_tokens_details": {
+          "cached_tokens": 41
+        }
+      }
+    },
+    {
+      "split": "new_phrasing",
+      "prompt": "Start at 35; subtract 1 from whatever is in the register; raise the running result by -24",
+      "expected": "10",
+      "vm_math": "10",
+      "local": "111",
+      "raw": "111",
+      "error": null,
+      "wall_seconds": 0.15206474399997205,
+      "usage": {
+        "completion_tokens": 4,
+        "prompt_tokens": 68,
+        "total_tokens": 72,
+        "prompt_tokens_details": {
+          "cached_tokens": 41
+        }
+      }
+    },
+    {
+      "split": "new_phrasing",
+      "prompt": "Start at 30; make the running result -34 times its previous size; subtract whatever is in the register from -26",
+      "expected": "994",
+      "vm_math": "994",
+      "local": "-108",
+      "raw": "-108",
+      "error": null,
+      "wall_seconds": 0.2001040729999204,
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 72,
+        "total_tokens": 77,
+        "prompt_tokens_details": {
+          "cached_tokens": 43
+        }
+      }
+    },
+    {
+      "split": "compositional",
+      "prompt": "Start at -29; multiply whatever is in the register by -35; sum 12 and the result; divide 4 by whatever is in the register; add 15 to whatever is in the register",
+      "expected": "15409/1027",
+      "vm_math": "15409/1027",
+      "local": "-1189",
+      "raw": "-1189",
+      "error": null,
+      "wall_seconds": 0.28065411600005064,
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 89,
+        "total_tokens": 95,
+        "prompt_tokens_details": {
+          "cached_tokens": 41
+        }
+      }
+    },
+    {
+      "split": "compositional",
+      "prompt": "Start at -15; make the running result 8 times its previous size; raise the running result by 30; use 14 as the numerator over the running result; subtract 2 from whatever is in the register",
+      "expected": "-97/45",
+      "vm_math": "-97/45",
+      "local": "-1500",
+      "raw": "-1500",
+      "error": null,
+      "wall_seconds": 0.381040578000011,
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 91,
+        "total_tokens": 97,
+        "prompt_tokens_details": {
+          "cached_tokens": 42
+        }
+      }
+    },
+    {
+      "split": "compositional",
+      "prompt": "Start at -19; raise the running result by 34; shave 12 off the running result; add 22 to whatever is in the register; subtract whatever is in the register from -22",
+      "expected": "-47",
+      "vm_math": "-47",
+      "local": null,
+      "raw": "-19 + 34 - 12 + 22 - (-22)",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.5631865840000501,
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 89,
+        "total_tokens": 110,
+        "prompt_tokens_details": {
+          "cached_tokens": 43
+        }
+      }
+    },
+    {
+      "split": "compositional",
+      "prompt": "Start at 1; sum 15 and the result; take the running result off -8; use 18 as the numerator over the running result; compute the difference with 33 as minuend",
+      "expected": "135/4",
+      "vm_math": "-44",
+      "local": null,
+      "raw": "15 - 8 = 7\n7 / 18 = 7/18\n7 - 33 = -26",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.7117697129999669,
+      "usage": {
+        "completion_tokens": 31,
+        "prompt_tokens": 88,
+        "total_tokens": 119,
+        "prompt_tokens_details": {
+          "cached_tokens": 41
+        }
+      }
+    },
+    {
+      "split": "large_signed",
+      "prompt": "Start at -252570; take the running result off -908203; shave -174994 off the running result; sum -905377 and the result",
+      "expected": "-1386016",
+      "vm_math": "-1386016",
+      "local": "-174994",
+      "raw": "-174994",
+      "error": null,
+      "wall_seconds": 0.2720261380000011,
+      "usage": {
+        "completion_tokens": 8,
+        "prompt_tokens": 91,
+        "total_tokens": 99,
+        "prompt_tokens_details": {
+          "cached_tokens": 43
+        }
+      }
+    },
+    {
+      "split": "large_signed",
+      "prompt": "Start at -118698; compute the difference with 278545 as minuend; add -701545 to whatever is in the register; subtract 103256 from whatever is in the register",
+      "expected": "-407558",
+      "vm_math": "-95528547643/118698",
+      "local": "-29134239",
+      "raw": "-29134239",
+      "error": null,
+      "wall_seconds": 0.32335686400006125,
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 99,
+        "total_tokens": 109,
+        "prompt_tokens_details": {
+          "cached_tokens": 43
+        }
+      }
+    },
+    {
+      "split": "large_signed",
+      "prompt": "Start at 416136; compute the difference with -766523 as subtrahend; compute the difference with 894870 as minuend; form a ratio with -635654 in the top",
+      "expected": "635654/287789",
+      "vm_math": "447435/375880961993",
+      "local": "-317827/208068",
+      "raw": "-635654/416136",
+      "error": null,
+      "wall_seconds": 0.45273287700001674,
+      "usage": {
+        "completion_tokens": 15,
+        "prompt_tokens": 101,
+        "total_tokens": 116,
+        "prompt_tokens_details": {
+          "cached_tokens": 41
+        }
+      }
+    },
+    {
+      "split": "large_signed",
+      "prompt": "Start at 650279; divide 658876 by whatever is in the register; find the product of -630794 and the result; find the product of -728058 and the result",
+      "expected": "302591845723629552/650279",
+      "vm_math": "-883632260832/650279",
+      "local": "-13488988240",
+      "raw": "-13488988240.0",
+      "error": null,
+      "wall_seconds": 0.3871607959999892,
+      "usage": {
+        "completion_tokens": 15,
+        "prompt_tokens": 98,
+        "total_tokens": 113,
+        "prompt_tokens_details": {
+          "cached_tokens": 42
+        }
+      }
+    },
+    {
+      "split": "order_minimal",
+      "prompt": "Start at -57; divide 103 by the value",
+      "expected": "-103/57",
+      "vm_math": "-103/57",
+      "local": "-57/10",
+      "raw": "-5.7",
+      "error": null,
+      "wall_seconds": 0.1276922919998924,
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 58,
+        "total_tokens": 63,
+        "prompt_tokens_details": {
+          "cached_tokens": 42
+        }
+      }
+    },
+    {
+      "split": "order_minimal",
+      "prompt": "Start at -69; divide -47 by the value",
+      "expected": "47/69",
+      "vm_math": "47/69",
+      "local": "-47",
+      "raw": "-47.000000",
+      "error": null,
+      "wall_seconds": 0.2146151249999093,
+      "usage": {
+        "completion_tokens": 11,
+        "prompt_tokens": 57,
+        "total_tokens": 68,
+        "prompt_tokens_details": {
+          "cached_tokens": 42
+        }
+      }
+    },
+    {
+      "split": "order_minimal",
+      "prompt": "Start at 87; subtract 1 from the value",
+      "expected": "86",
+      "vm_math": "86",
+      "local": "87",
+      "raw": "87",
+      "error": null,
+      "wall_seconds": 0.12056743200014353,
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 56,
+        "total_tokens": 59,
+        "prompt_tokens_details": {
+          "cached_tokens": 41
+        }
+      }
+    },
+    {
+      "split": "order_minimal",
+      "prompt": "Start at -20; divide 77 by the value",
+      "expected": "-77/20",
+      "vm_math": "-77/20",
+      "local": "-1042857142857143/50000000000000",
+      "raw": "-20.85714285714286",
+      "error": null,
+      "wall_seconds": 0.3847776170000543,
+      "usage": {
+        "completion_tokens": 19,
+        "prompt_tokens": 57,
+        "total_tokens": 76,
+        "prompt_tokens_details": {
+          "cached_tokens": 41
+        }
+      }
+    }
+  ],
+  "model_identity": {
+    "tensors": 291,
+    "general.architecture": "qwen2",
+    "general.name": "qwen2.5-0.5b-instruct",
+    "general.finetune": "qwen2.5-0.5b-instruct",
+    "general.size_label": "630M",
+    "general.file_type": 15
+  },
+  "gguf_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+}

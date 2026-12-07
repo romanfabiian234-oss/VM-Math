@@ -1,0 +1,380 @@
+{
+  "baseline": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "system": "Solve by tracking one exact rational running value per operation. For subtract X from Y, compute Y minus X. Do not round or use floating point. Show your steps, then put exactly one integer or reduced fraction on the last line as Final: value.",
+  "selection": "first n per frozen split",
+  "n": 20,
+  "vm_math_correct": 15,
+  "baseline_correct": 0,
+  "baseline_seconds": 24.16168571100002,
+  "rows": [
+    {
+      "split": "unseen_operands",
+      "prompt": "Start at 10; divide the current value by -1; increase the result by 10",
+      "expected": "0",
+      "vm_math": "0",
+      "local": "10",
+      "raw": "10\n-1\n10\n10\n10\nFinal: 10",
+      "error": null,
+      "wall_seconds": 0.5957535410000219,
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 86,
+        "total_tokens": 107,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "split": "unseen_operands",
+      "prompt": "Start at 7; form the quotient of -7 over the total; form the quotient of the total over 8",
+      "expected": "-1/8",
+      "vm_math": "-1/8",
+      "local": null,
+      "raw": "-7 / 7 = -1\n8 / 8 = 1\nFinal: value: -1",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.4775206850001723,
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 89,
+        "total_tokens": 113,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "unseen_operands",
+      "prompt": "Start at 11; subtract the current value from -8; split 8 into the result number of equal parts and take one",
+      "expected": "-8/19",
+      "vm_math": "-8/19",
+      "local": null,
+      "raw": "11 - (-8) = 11 + 8 = 19\n19 / 8 = 2 remainder 3\n2 / 8 = 1 remainder 2\nFinal: value: 2",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.8166611429999193,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 92,
+        "total_tokens": 140,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "unseen_operands",
+      "prompt": "Start at 10; split the result into 4 equal parts and take one; decrease the total by 4",
+      "expected": "-3/2",
+      "vm_math": "-3/2",
+      "local": "3/2",
+      "raw": "10 - 4 = 6\n6 / 4 = 1.5\nFinal: 1.5",
+      "error": null,
+      "wall_seconds": 0.4959330899998804,
+      "usage": {
+        "completion_tokens": 26,
+        "prompt_tokens": 89,
+        "total_tokens": 115,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        }
+      }
+    },
+    {
+      "split": "new_phrasing",
+      "prompt": "Start at 21; find the product of -30 and the result; subtract whatever is in the register from -7",
+      "expected": "623",
+      "vm_math": "2",
+      "local": null,
+      "raw": "-30 * 21 = -630\n-7 - (-630) = -7 + 630 = 623",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.6516827430000376,
+      "usage": {
+        "completion_tokens": 35,
+        "prompt_tokens": 91,
+        "total_tokens": 126,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "new_phrasing",
+      "prompt": "Start at -21; form a ratio with 18 in the bottom; subtract whatever is in the register from 11",
+      "expected": "73/6",
+      "vm_math": "73/6",
+      "local": null,
+      "raw": "-21: 18 - 11 = -10",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.3692429780001021,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 92,
+        "total_tokens": 108,
+        "prompt_tokens_details": {
+          "cached_tokens": 62
+        }
+      }
+    },
+    {
+      "split": "new_phrasing",
+      "prompt": "Start at 35; subtract 1 from whatever is in the register; raise the running result by -24",
+      "expected": "10",
+      "vm_math": "10",
+      "local": "-129",
+      "raw": "-129\nFinal: -129",
+      "error": null,
+      "wall_seconds": 0.3095783409999058,
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 89,
+        "total_tokens": 101,
+        "prompt_tokens_details": {
+          "cached_tokens": 62
+        }
+      }
+    },
+    {
+      "split": "new_phrasing",
+      "prompt": "Start at 30; make the running result -34 times its previous size; subtract whatever is in the register from -26",
+      "expected": "994",
+      "vm_math": "994",
+      "local": null,
+      "raw": "To solve this problem, we need to track one exact rational running value per operation. Let's break down the steps:\n\n1. **Start at 30:**\n   - Current value: 30\n   - Running value: 30\n\n2. **Make the running result -34 times its previous size:**\n   - Current value: 30\n   - Running value: 30 - 34 * 30 = 30 - 1020 = -1010\n\n3. **Subtract whatever is in the register from -26:**\n   - Current value: -1010\n   - Register value: -26\n   - Running value: -1010 - (-26) = -1010 + 26 = -984\n\n4. **Final: value: -984**\n\nSo, the",
+      "error": "output limit",
+      "wall_seconds": 3.735986425999954,
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 93,
+        "total_tokens": 285,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        }
+      }
+    },
+    {
+      "split": "compositional",
+      "prompt": "Start at -29; multiply whatever is in the register by -35; sum 12 and the result; divide 4 by whatever is in the register; add 15 to whatever is in the register",
+      "expected": "15409/1027",
+      "vm_math": "15409/1027",
+      "local": "19",
+      "raw": "-29\n-35\n-12\n4\n15\nFinal: 19",
+      "error": null,
+      "wall_seconds": 0.5798763280001822,
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 110,
+        "total_tokens": 133,
+        "prompt_tokens_details": {
+          "cached_tokens": 62
+        }
+      }
+    },
+    {
+      "split": "compositional",
+      "prompt": "Start at -15; make the running result 8 times its previous size; raise the running result by 30; use 14 as the numerator over the running result; subtract 2 from whatever is in the register",
+      "expected": "-97/45",
+      "vm_math": "-97/45",
+      "local": null,
+      "raw": "15\n8\n120\n14\n120\n120\n120\n-14",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.7496090960000856,
+      "usage": {
+        "completion_tokens": 28,
+        "prompt_tokens": 112,
+        "total_tokens": 140,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "compositional",
+      "prompt": "Start at -19; raise the running result by 34; shave 12 off the running result; add 22 to whatever is in the register; subtract whatever is in the register from -22",
+      "expected": "-47",
+      "vm_math": "-47",
+      "local": null,
+      "raw": "-19 + 34 - 12 + 22 - (-22) = 11",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.6292745140001443,
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 110,
+        "total_tokens": 135,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        }
+      }
+    },
+    {
+      "split": "compositional",
+      "prompt": "Start at 1; sum 15 and the result; take the running result off -8; use 18 as the numerator over the running result; compute the difference with 33 as minuend",
+      "expected": "135/4",
+      "vm_math": "-44",
+      "local": null,
+      "raw": "15 - 8 = 7\n7 - (-8) = 7 + 8 = 15\n18 / 15 = 18/15\n18 - 33 = -15",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.9483020579998538,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 109,
+        "total_tokens": 159,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "large_signed",
+      "prompt": "Start at -252570; take the running result off -908203; shave -174994 off the running result; sum -905377 and the result",
+      "expected": "-1386016",
+      "vm_math": "-1386016",
+      "local": null,
+      "raw": "-252570 - 908203 = -1430203\n-1430203 - 174994 = -1447702\n-1447702 + 905377 = -542325\n-542325 + 1447702 = -1005377\n-1005377 + 1447702 = -442328\n-442328 + 1447702 = -1005372\n-1005372 + 1447702 = -442370\n-442370 + 144",
+      "error": "output limit",
+      "wall_seconds": 3.309961514999941,
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 112,
+        "total_tokens": 304,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        }
+      }
+    },
+    {
+      "split": "large_signed",
+      "prompt": "Start at -118698; compute the difference with 278545 as minuend; add -701545 to whatever is in the register; subtract 103256 from whatever is in the register",
+      "expected": "-407558",
+      "vm_math": "-95528547643/118698",
+      "local": "-701545",
+      "raw": "-118698 - 278545 = -465533\n-701545 - 103256 = -804801\n-804801 + 103256 = -701545\n\nFinal: -701545",
+      "error": null,
+      "wall_seconds": 1.5374701050000112,
+      "usage": {
+        "completion_tokens": 82,
+        "prompt_tokens": 120,
+        "total_tokens": 202,
+        "prompt_tokens_details": {
+          "cached_tokens": 64
+        }
+      }
+    },
+    {
+      "split": "large_signed",
+      "prompt": "Start at 416136; compute the difference with -766523 as subtrahend; compute the difference with 894870 as minuend; form a ratio with -635654 in the top",
+      "expected": "635654/287789",
+      "vm_math": "447435/375880961993",
+      "local": null,
+      "raw": "To solve the problem, we need to follow these steps:\n\n1. Compute the difference between the minuend (416136) and the subtrahend (-766523).\n2. Compute the difference between the result from step 1 and the minuend (894870).\n3. Form a ratio with -635654 in the top.\n\nLet's start with the first step:\n\n1. Compute the difference between the minuend and the subtrahend:\n   \\[\n   416136 - (-766523) = 416136 + 766523 = 1282649\n   \\]\n\n2. Compute the difference between the result from step 1 and the minuend:\n   \\[\n   1282649 - ",
+      "error": "output limit",
+      "wall_seconds": 3.4958382479999273,
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 122,
+        "total_tokens": 314,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "large_signed",
+      "prompt": "Start at 650279; divide 658876 by whatever is in the register; find the product of -630794 and the result; find the product of -728058 and the result",
+      "expected": "302591845723629552/650279",
+      "vm_math": "-883632260832/650279",
+      "local": null,
+      "raw": "To solve the problem, we need to follow these steps:\n\n1. Start at 650279.\n2. Divide 658876 by whatever is in the register.\n3. Find the product of -630794 and the result from step 2.\n4. Find the product of -728058 and the result from step 3.\n5. Add the final two products together.\n\nLet's go through each step in detail:\n\n1. Start at 650279.\n2. Divide 658876 by whatever is in the register. Let's call this unknown value \\( x \\). So, \\( 658876 \\div x = 650279 \\).\n3. Find the product of -630794 and the result from step 2. The result from step 2 is ",
+      "error": "output limit",
+      "wall_seconds": 3.703380283999877,
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 119,
+        "total_tokens": 311,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "order_minimal",
+      "prompt": "Start at -57; divide 103 by the value",
+      "expected": "-103/57",
+      "vm_math": "-103/57",
+      "local": null,
+      "raw": "-57; 103 / -57 = -2.083333333333333",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.5613252770001509,
+      "usage": {
+        "completion_tokens": 32,
+        "prompt_tokens": 79,
+        "total_tokens": 111,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "order_minimal",
+      "prompt": "Start at -69; divide -47 by the value",
+      "expected": "47/69",
+      "vm_math": "47/69",
+      "local": null,
+      "raw": "-69; divide -47 by -69: 47/69 = 0.7062258693258693",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.643651041999874,
+      "usage": {
+        "completion_tokens": 40,
+        "prompt_tokens": 78,
+        "total_tokens": 118,
+        "prompt_tokens_details": {
+          "cached_tokens": 63
+        }
+      }
+    },
+    {
+      "split": "order_minimal",
+      "prompt": "Start at 87; subtract 1 from the value",
+      "expected": "86",
+      "vm_math": "86",
+      "local": null,
+      "raw": "87 - 1 = 86",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.20655402900001718,
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 77,
+        "total_tokens": 87,
+        "prompt_tokens_details": {
+          "cached_tokens": 62
+        }
+      }
+    },
+    {
+      "split": "order_minimal",
+      "prompt": "Start at -20; divide 77 by the value",
+      "expected": "-77/20",
+      "vm_math": "-77/20",
+      "local": null,
+      "raw": "-20; divide 77 by the value 77.",
+      "error": "not a bare exact answer",
+      "wall_seconds": 0.3440842679999605,
+      "usage": {
+        "completion_tokens": 16,
+        "prompt_tokens": 78,
+        "total_tokens": 94,
+        "prompt_tokens_details": {
+          "cached_tokens": 62
+        }
+      }
+    }
+  ],
+  "model_identity": {
+    "tensors": 291,
+    "general.architecture": "qwen2",
+    "general.name": "qwen2.5-0.5b-instruct",
+    "general.finetune": "qwen2.5-0.5b-instruct",
+    "general.size_label": "630M",
+    "general.file_type": 15
+  },
+  "gguf_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+}

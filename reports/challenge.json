@@ -1,0 +1,392 @@
+[
+  {
+    "kind": "new_words_structured",
+    "prompt": "Start with 27; make the value 5 smaller; work out the ratio with the result below 11",
+    "expected": "1/2",
+    "answer": "146",
+    "program": [
+      [
+        "mul",
+        5
+      ],
+      [
+        "add",
+        11
+      ]
+    ],
+    "confidence": [
+      1.0,
+      1.0
+    ],
+    "depth": [
+      3,
+      3
+    ],
+    "correct": false,
+    "returned_answer": true
+  },
+  {
+    "kind": "new_words_structured",
+    "prompt": "Start at 4; decrease 15 by the value; take one 3rd of the result",
+    "expected": "11/3",
+    "error": "every step must contain exactly one signed integer",
+    "correct": false,
+    "returned_answer": false
+  },
+  {
+    "kind": "new_words_structured",
+    "prompt": "Start with -3; add a further -8 to the total; use 7 as the numerator over the total",
+    "expected": "-7/11",
+    "answer": "-7/11",
+    "program": [
+      [
+        "add",
+        -8
+      ],
+      [
+        "rdiv",
+        7
+      ]
+    ],
+    "confidence": [
+      1.0,
+      1.0
+    ],
+    "depth": [
+      3,
+      3
+    ],
+    "correct": true,
+    "returned_answer": true
+  },
+  {
+    "kind": "new_words_structured",
+    "prompt": "Start at 32; remove 13 from the tally; multiply the remainder by -4",
+    "expected": "-76",
+    "answer": "-76",
+    "program": [
+      [
+        "sub",
+        13
+      ],
+      [
+        "mul",
+        -4
+      ]
+    ],
+    "confidence": [
+      0.99983,
+      1.0
+    ],
+    "depth": [
+      3,
+      3
+    ],
+    "correct": true,
+    "returned_answer": true
+  },
+  {
+    "kind": "new_words_structured",
+    "prompt": "Start with -5; take 3 minus the current result; find the result per 8",
+    "expected": "1",
+    "answer": "0",
+    "program": [
+      [
+        "sub",
+        3
+      ],
+      [
+        "add",
+        8
+      ]
+    ],
+    "confidence": [
+      0.92582,
+      0.99979
+    ],
+    "depth": [
+      3,
+      3
+    ],
+    "correct": false,
+    "returned_answer": true
+  },
+  {
+    "kind": "new_words_structured",
+    "prompt": "Start at 18; add the signed adjustment -25; take the product with 9",
+    "expected": "-63",
+    "answer": "16",
+    "program": [
+      [
+        "add",
+        -25
+      ],
+      [
+        "rsub",
+        9
+      ]
+    ],
+    "confidence": [
+      1.0,
+      0.6153
+    ],
+    "depth": [
+      3,
+      3
+    ],
+    "correct": false,
+    "returned_answer": true
+  },
+  {
+    "kind": "new_words_structured",
+    "prompt": "Start with 14; use the value as denominator underneath 8; add -2 to that",
+    "expected": "-10/7",
+    "answer": "-1/4",
+    "program": [
+      [
+        "div",
+        8
+      ],
+      [
+        "add",
+        -2
+      ]
+    ],
+    "confidence": [
+      0.99705,
+      1.0
+    ],
+    "depth": [
+      3,
+      3
+    ],
+    "correct": false,
+    "returned_answer": true
+  },
+  {
+    "kind": "new_words_structured",
+    "prompt": "Start with 7; put 15 over the current number in a ratio; subtract 3 from that",
+    "expected": "-6/7",
+    "answer": "-6/7",
+    "program": [
+      [
+        "rdiv",
+        15
+      ],
+      [
+        "sub",
+        3
+      ]
+    ],
+    "confidence": [
+      1.0,
+      1.0
+    ],
+    "depth": [
+      3,
+      3
+    ],
+    "correct": true,
+    "returned_answer": true
+  },
+  {
+    "kind": "new_words_structured",
+    "prompt": "Start at 31; subtract the result from 7; scale by the multiplier -5",
+    "expected": "120",
+    "answer": "120",
+    "program": [
+      [
+        "rsub",
+        7
+      ],
+      [
+        "mul",
+        -5
+      ]
+    ],
+    "confidence": [
+      1.0,
+      0.99981
+    ],
+    "depth": [
+      3,
+      3
+    ],
+    "correct": true,
+    "returned_answer": true
+  },
+  {
+    "kind": "new_words_structured",
+    "prompt": "Start with 9; add -4 onto the balance; then divide the balance by 11",
+    "expected": "5/11",
+    "answer": "5/11",
+    "program": [
+      [
+        "add",
+        -4
+      ],
+      [
+        "div",
+        11
+      ]
+    ],
+    "confidence": [
+      0.99999,
+      1.0
+    ],
+    "depth": [
+      3,
+      3
+    ],
+    "correct": true,
+    "returned_answer": true
+  },
+  {
+    "kind": "new_words_structured",
+    "prompt": "Start at 22; split the value into 7 equal shares and choose one; remove -9 from that",
+    "expected": "85/7",
+    "answer": "-85/7",
+    "program": [
+      [
+        "div",
+        7
+      ],
+      [
+        "rsub",
+        -9
+      ]
+    ],
+    "confidence": [
+      0.99999,
+      0.99646
+    ],
+    "depth": [
+      3,
+      3
+    ],
+    "correct": false,
+    "returned_answer": true
+  },
+  {
+    "kind": "new_words_structured",
+    "prompt": "Start at -12; compute 5 minus the present value; then multiply the answer by 3",
+    "expected": "51",
+    "answer": "-21",
+    "program": [
+      [
+        "add",
+        5
+      ],
+      [
+        "mul",
+        3
+      ]
+    ],
+    "confidence": [
+      0.65641,
+      1.0
+    ],
+    "depth": [
+      3,
+      3
+    ],
+    "correct": false,
+    "returned_answer": true
+  },
+  {
+    "kind": "natural_question",
+    "prompt": "A jar had 42 marbles. Eleven went missing and 9 were returned. How many are there now?",
+    "expected": "40",
+    "error": "expected 'Start at <integer>; <step>; ...' (1\u20136 steps)",
+    "correct": false,
+    "returned_answer": false
+  },
+  {
+    "kind": "natural_question",
+    "prompt": "Solve 3x - 5 = 22 for x.",
+    "expected": "9",
+    "error": "expected 'Start at <integer>; <step>; ...' (1\u20136 steps)",
+    "correct": false,
+    "returned_answer": false
+  },
+  {
+    "kind": "natural_question",
+    "prompt": "What is the least common multiple of 18 and 42?",
+    "expected": "126",
+    "error": "expected 'Start at <integer>; <step>; ...' (1\u20136 steps)",
+    "correct": false,
+    "returned_answer": false
+  },
+  {
+    "kind": "natural_question",
+    "prompt": "What is the sum of all integers from 1 to 20 inclusive?",
+    "expected": "210",
+    "error": "expected 'Start at <integer>; <step>; ...' (1\u20136 steps)",
+    "correct": false,
+    "returned_answer": false
+  },
+  {
+    "kind": "natural_question",
+    "prompt": "A fair coin is flipped three times. What is the probability of exactly two heads?",
+    "expected": "3/8",
+    "error": "expected 'Start at <integer>; <step>; ...' (1\u20136 steps)",
+    "correct": false,
+    "returned_answer": false
+  },
+  {
+    "kind": "natural_question",
+    "prompt": "A square has perimeter 60 cm. What is its area in square centimeters?",
+    "expected": "225",
+    "error": "expected 'Start at <integer>; <step>; ...' (1\u20136 steps)",
+    "correct": false,
+    "returned_answer": false
+  },
+  {
+    "kind": "natural_question",
+    "prompt": "Give the remainder when 2 to the tenth power is divided by 7.",
+    "expected": "2",
+    "error": "expected 'Start at <integer>; <step>; ...' (1\u20136 steps)",
+    "correct": false,
+    "returned_answer": false
+  },
+  {
+    "kind": "natural_question",
+    "prompt": "What is the positive root of x^2 - 81 = 0?",
+    "expected": "9",
+    "error": "expected 'Start at <integer>; <step>; ...' (1\u20136 steps)",
+    "correct": false,
+    "returned_answer": false
+  },
+  {
+    "kind": "natural_question",
+    "prompt": "One item costs 80 dollars before a 15 percent discount. Give the discounted price.",
+    "expected": "68",
+    "error": "expected 'Start at <integer>; <step>; ...' (1\u20136 steps)",
+    "correct": false,
+    "returned_answer": false
+  },
+  {
+    "kind": "natural_question",
+    "prompt": "What is the exact value of 1/6 + 3/4?",
+    "expected": "11/12",
+    "error": "expected 'Start at <integer>; <step>; ...' (1\u20136 steps)",
+    "correct": false,
+    "returned_answer": false
+  },
+  {
+    "kind": "natural_question",
+    "prompt": "A worker takes 3 hours and another takes 6 hours for the same job. How many hours together?",
+    "expected": "2",
+    "error": "expected 'Start at <integer>; <step>; ...' (1\u20136 steps)",
+    "correct": false,
+    "returned_answer": false
+  },
+  {
+    "kind": "natural_question",
+    "prompt": "The sequence is 4, 12, 36, 108. Give the next term under the geometric rule.",
+    "expected": "324",
+    "error": "expected 'Start at <integer>; <step>; ...' (1\u20136 steps)",
+    "correct": false,
+    "returned_answer": false
+  }
+]

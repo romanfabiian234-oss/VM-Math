@@ -1,0 +1,71 @@
+{
+  "modulus": 17,
+  "seed": 7,
+  "steps": 1800,
+  "experts": true,
+  "full_pairs": true,
+  "parameters": 33233,
+  "train_seconds": 2.353731926999899,
+  "train_cpu_seconds": 2.3428221020000004,
+  "last_loss": 0.008344544097781181,
+  "peak_rss_mib_linux": 273.66015625,
+  "train_pairs": {
+    "n": 867,
+    "correct": 867
+  },
+  "holdout_pairs": {
+    "n": 0,
+    "correct": 0
+  },
+  "tree_tests": [
+    {
+      "depth": 2,
+      "n": 300,
+      "correct": 300,
+      "mode": "latent-probability",
+      "forward_s": 0.0015482050000628078,
+      "composition_nodes_per_problem": 3
+    },
+    {
+      "depth": 2,
+      "n": 300,
+      "correct": 300,
+      "mode": "greedy",
+      "forward_s": 0.001325824000105058,
+      "composition_nodes_per_problem": 3
+    },
+    {
+      "depth": 3,
+      "n": 300,
+      "correct": 300,
+      "mode": "latent-probability",
+      "forward_s": 0.0048001780000959116,
+      "composition_nodes_per_problem": 7
+    },
+    {
+      "depth": 3,
+      "n": 300,
+      "correct": 300,
+      "mode": "greedy",
+      "forward_s": 0.003636826000047222,
+      "composition_nodes_per_problem": 7
+    },
+    {
+      "depth": 4,
+      "n": 300,
+      "correct": 300,
+      "mode": "latent-probability",
+      "forward_s": 0.009329993000164905,
+      "composition_nodes_per_problem": 15
+    },
+    {
+      "depth": 4,
+      "n": 300,
+      "correct": 300,
+      "mode": "greedy",
+      "forward_s": 0.0075065080000058515,
+      "composition_nodes_per_problem": 15
+    }
+  ],
+  "weights_sha256": "0a2f26e9f5c18184c800cd715eceb0e4e4c015f1e443aedacf23052edec7089f"
+}
