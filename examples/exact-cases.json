@@ -227,5 +227,51 @@
         "11"
       ]
     }
+  },
+  {
+    "name": "возможное событие не считается фактом",
+    "domain": "ledger-events",
+    "input": "{\"mode\":\"presence\",\"context\":\"Mira started with 9 grams. Tova started with 8 grams. It is not known whether Mira gave Tova 2.5 grams. It is not known whether Mira gave Tova 1.5 grams.\",\"query\":\"What is the final amount for Mira in grams?\"}",
+    "expect": {
+      "status": "ambiguous",
+      "possible": [
+        "5",
+        "13/2",
+        "15/2",
+        "9"
+      ]
+    }
+  },
+  {
+    "name": "явная сумма неподтверждённых передач",
+    "domain": "ledger-events",
+    "input": "{\"mode\":\"presence\",\"context\":\"Mira started with 9 grams. Tova started with 8 grams. It is not known whether Mira gave Tova 2.5 grams. It is not known whether Mira gave Tova 1.5 grams. The total amount moved by unresolved occurrences was 2.5 grams.\",\"query\":\"What is the final amount for Mira in grams?\"}",
+    "expect": {
+      "status": "proved",
+      "possible": [
+        "13/2"
+      ]
+    }
+  },
+  {
+    "name": "два отчёта с одним ключом",
+    "domain": "ledger-events",
+    "input": "{\"mode\":\"identity\",\"context\":\"Mira started with 9 grams. Tova started with 8 grams. Event r1 was confirmed: Mira gave Tova 2 grams. Event r1 was confirmed: Mira gave Tova 2 grams.\",\"query\":\"What is the final amount for Mira in grams?\"}",
+    "expect": {
+      "status": "proved",
+      "possible": [
+        "7"
+      ],
+      "repeated_reports": 1
+    }
+  },
+  {
+    "name": "конфликт утверждения отчёта",
+    "domain": "ledger-events",
+    "input": "{\"mode\":\"identity\",\"context\":\"Mira started with 9 grams. Tova started with 8 grams. Event r1 was confirmed: Mira gave Tova 2 grams. Event r1 was denied: Mira gave Tova 2 grams.\",\"query\":\"What is the final amount for Mira in grams?\"}",
+    "expect": {
+      "status": "inconsistent",
+      "possible": []
+    }
   }
 ]

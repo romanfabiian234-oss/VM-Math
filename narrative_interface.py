@@ -5,14 +5,17 @@ from narrative_revisions import snapshot
 from narrative_joint_ledger import execute,check_arithmetic
 from narrative_ambiguity import compile_story,factored
 from narrative_ask import tagged,pick_question
+from event_presence_interface import run as event_run
 
 
 def run(spec):
     mode=spec["mode"]
     p,q=spec["context"],spec["query"]
     if not isinstance(p,str) or not isinstance(q,str) or mode not in (
-            "joint","dated","recorded","ambiguous"):
+            "joint","dated","recorded","ambiguous","presence","identity"):
         raise ValueError("explicit supported narrative mode")
+    if mode in ("presence","identity"):
+        return event_run(p,q,mode)
     if mode=="joint":
         x=execute(p,q)
         if x.status!="unsupported":
