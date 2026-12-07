@@ -1,0 +1,110 @@
+{
+  "body_to_query": {
+    "abstained->abstained": 12,
+    "right->right": 145,
+    "right->wrong": 12,
+    "wrong->right": 122,
+    "wrong->wrong": 709
+  },
+  "by_type": {
+    "Addition": {
+      "body_ablation": {
+        "abstained": 1,
+        "right": 47,
+        "wrong": 147
+      },
+      "first_pair_add": {
+        "abstained": 1,
+        "right": 77,
+        "wrong": 117
+      },
+      "query_program": {
+        "abstained": 1,
+        "right": 57,
+        "wrong": 137
+      }
+    },
+    "Common-Division": {
+      "body_ablation": {
+        "abstained": 6,
+        "right": 4,
+        "wrong": 155
+      },
+      "first_pair_add": {
+        "abstained": 6,
+        "wrong": 159
+      },
+      "query_program": {
+        "abstained": 6,
+        "right": 6,
+        "wrong": 153
+      }
+    },
+    "Common-Divison": {
+      "body_ablation": {
+        "wrong": 1
+      },
+      "first_pair_add": {
+        "wrong": 1
+      },
+      "query_program": {
+        "wrong": 1
+      }
+    },
+    "Multiplication": {
+      "body_ablation": {
+        "abstained": 3,
+        "right": 30,
+        "wrong": 75
+      },
+      "first_pair_add": {
+        "abstained": 3,
+        "wrong": 105
+      },
+      "query_program": {
+        "abstained": 3,
+        "right": 35,
+        "wrong": 70
+      }
+    },
+    "Subtraction": {
+      "body_ablation": {
+        "abstained": 2,
+        "right": 76,
+        "wrong": 453
+      },
+      "first_pair_add": {
+        "abstained": 2,
+        "right": 2,
+        "wrong": 527
+      },
+      "query_program": {
+        "abstained": 2,
+        "right": 169,
+        "wrong": 360
+      }
+    }
+  },
+  "cpu_s": 0.844076642,
+  "metrics": {
+    "body_ablation": {
+      "abstained": 12,
+      "right": 157,
+      "wrong": 831
+    },
+    "first_pair_add": {
+      "abstained": 12,
+      "right": 79,
+      "wrong": 909
+    },
+    "query_program": {
+      "abstained": 12,
+      "right": 267,
+      "wrong": 721
+    }
+  },
+  "n": 1000,
+  "peak_rss_mib": 14.25,
+  "query_changed_answer": 411,
+  "source_sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e"
+}
