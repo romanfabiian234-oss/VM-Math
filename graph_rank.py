@@ -14,22 +14,22 @@ from torch import nn
 MAX=9
 
 
-def graphs(seed,size,widths,extra_choices):
+def graphs(seed,size,widths,extra_choices,padded=MAX):
     r=random.Random(seed)
     samples=[]
     for i in range(size):
         n=widths[i%len(widths)]
         seq=r.sample(range(n),n)
         extra=extra_choices[i%len(extra_choices)]
-        a=np.zeros((MAX,MAX),np.float32)
+        a=np.zeros((padded,padded),np.float32)
         for j,u in enumerate(seq):
             for k in range(j+1,n):
                 if k==j+1 or r.random()<extra:
                     a[u,seq[k]]=1
         ins,outs=a.sum(0),a.sum(1)
-        mask=np.arange(MAX)<n
+        mask=np.arange(padded)<n
         x=np.stack([ins/(n-1),outs/(n-1),(ins==0)*mask,(outs==0)*mask,mask*(n/MAX),mask],axis=-1).astype(np.float32)
-        target=np.zeros(MAX,np.float32)
+        target=np.zeros(padded,np.float32)
         target[seq]=np.arange(n)/(n-1)
         samples.append((a,x,mask,target,seq))
     return samples

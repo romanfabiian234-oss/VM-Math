@@ -39,11 +39,11 @@ def train(base,edited,seed,reg):
 
 
 @torch.no_grad()
-def compare(model,base,edited):
+def compare(model,base,edited,depth=4):
     vals=[]
     for rows in (base,edited):
         a,x,m,_=tensors(rows)
-        vals.append(model(a,x,m,4).numpy())
+        vals.append(model(a,x,m,depth).numpy())
     d=Counter(n=len(base))
     dev=0.
     for a,b,ex in zip(*vals,base,strict=True):
