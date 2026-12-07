@@ -1,0 +1,1290 @@
+{
+  "numpy": "2.3.5",
+  "variants": {
+    "bag": {
+      "float32": {
+        "bytes": 109080,
+        "panels": {
+          "unseen_operands": {
+            "correct": 171,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 166
+          },
+          "new_phrasing": {
+            "correct": 40,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 38
+          },
+          "compositional": {
+            "correct": 6,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 5
+          },
+          "large_signed": {
+            "correct": 15,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 12
+          },
+          "order_minimal": {
+            "correct": 78,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 78
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 26,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 26
+          }
+        }
+      },
+      "int8_tensor": {
+        "bytes": 27588,
+        "panels": {
+          "unseen_operands": {
+            "correct": 171,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 166,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 38,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 38,
+            "programs_changed": 24,
+            "lost_correct": 2,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 6,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 5,
+            "programs_changed": 43,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 13,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 12,
+            "programs_changed": 24,
+            "lost_correct": 2,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 78,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 78,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 26,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 26,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "int8_channel": {
+        "bytes": 27984,
+        "panels": {
+          "unseen_operands": {
+            "correct": 171,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 166,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 40,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 38,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 6,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 5,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 15,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 12,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 78,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 78,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 26,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 26,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "int4_tensor": {
+        "bytes": 14004,
+        "panels": {
+          "unseen_operands": {
+            "correct": 160,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 157,
+            "programs_changed": 65,
+            "lost_correct": 33,
+            "gained_correct": 22
+          },
+          "new_phrasing": {
+            "correct": 52,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 49,
+            "programs_changed": 49,
+            "lost_correct": 2,
+            "gained_correct": 14
+          },
+          "compositional": {
+            "correct": 7,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 6,
+            "programs_changed": 89,
+            "lost_correct": 0,
+            "gained_correct": 1
+          },
+          "large_signed": {
+            "correct": 20,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 19,
+            "programs_changed": 40,
+            "lost_correct": 2,
+            "gained_correct": 7
+          },
+          "order_minimal": {
+            "correct": 88,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 87,
+            "programs_changed": 81,
+            "lost_correct": 35,
+            "gained_correct": 45
+          },
+          "handwritten_structured": {
+            "correct": 3,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 3,
+            "programs_changed": 2,
+            "lost_correct": 2,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 26,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 26,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "int4_channel": {
+        "bytes": 14400,
+        "panels": {
+          "unseen_operands": {
+            "correct": 170,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 167,
+            "programs_changed": 41,
+            "lost_correct": 18,
+            "gained_correct": 17
+          },
+          "new_phrasing": {
+            "correct": 42,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 39,
+            "programs_changed": 69,
+            "lost_correct": 9,
+            "gained_correct": 11
+          },
+          "compositional": {
+            "correct": 4,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 3,
+            "programs_changed": 127,
+            "lost_correct": 2,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 10,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 10,
+            "programs_changed": 58,
+            "lost_correct": 8,
+            "gained_correct": 3
+          },
+          "order_minimal": {
+            "correct": 88,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 87,
+            "programs_changed": 81,
+            "lost_correct": 35,
+            "gained_correct": 45
+          },
+          "handwritten_structured": {
+            "correct": 4,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 4,
+            "programs_changed": 1,
+            "lost_correct": 1,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 28,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 28,
+            "programs_changed": 62,
+            "lost_correct": 0,
+            "gained_correct": 2
+          }
+        }
+      }
+    },
+    "ordered": {
+      "float32": {
+        "bytes": 109080,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240
+          },
+          "new_phrasing": {
+            "correct": 86,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 85
+          },
+          "compositional": {
+            "correct": 36,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 36
+          },
+          "large_signed": {
+            "correct": 44,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 44
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160
+          },
+          "handwritten_structured": {
+            "correct": 6,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 6
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 43,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 41
+          }
+        }
+      },
+      "int8_tensor": {
+        "bytes": 27588,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 86,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 85,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 36,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 36,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 44,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 44,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 6,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 6,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 43,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 41,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "int8_channel": {
+        "bytes": 27984,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 86,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 85,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 36,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 36,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 44,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 44,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 6,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 6,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 43,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 41,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "int4_tensor": {
+        "bytes": 14004,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 86,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 85,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 36,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 36,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 44,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 44,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 6,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 6,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 43,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 41,
+            "programs_changed": 72,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "int4_channel": {
+        "bytes": 14400,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 86,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 85,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 36,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 36,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 44,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 44,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 6,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 6,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 43,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 41,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      }
+    },
+    "recurrent": {
+      "float32": {
+        "bytes": 109080,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240
+          },
+          "new_phrasing": {
+            "correct": 127,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 125
+          },
+          "compositional": {
+            "correct": 68,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 67
+          },
+          "large_signed": {
+            "correct": 64,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 64
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 23,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 20
+          }
+        }
+      },
+      "int8_tensor": {
+        "bytes": 27588,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 127,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 125,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 68,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 67,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 64,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 64,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 23,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 20,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "int8_channel": {
+        "bytes": 27984,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 127,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 125,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 68,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 67,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 64,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 64,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 23,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 20,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "int4_tensor": {
+        "bytes": 14004,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 127,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 125,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 68,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 67,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 64,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 64,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5,
+            "programs_changed": 1,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 23,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 20,
+            "programs_changed": 72,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "int4_channel": {
+        "bytes": 14400,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 127,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 125,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 68,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 67,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 64,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 64,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 23,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 20,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      }
+    },
+    "expanded": {
+      "float32": {
+        "bytes": 109080,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240
+          },
+          "new_phrasing": {
+            "correct": 101,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 101
+          },
+          "compositional": {
+            "correct": 52,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 52
+          },
+          "large_signed": {
+            "correct": 58,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 58
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 41,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 38
+          }
+        }
+      },
+      "int8_tensor": {
+        "bytes": 27588,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 101,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 101,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 52,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 52,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 58,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 58,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 41,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 38,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "int8_channel": {
+        "bytes": 27984,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 101,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 101,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 52,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 52,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 58,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 58,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 41,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 38,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "int4_tensor": {
+        "bytes": 14004,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 101,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 101,
+            "programs_changed": 25,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 52,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 52,
+            "programs_changed": 52,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 58,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 58,
+            "programs_changed": 19,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 41,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 38,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      },
+      "int4_channel": {
+        "bytes": 14400,
+        "panels": {
+          "unseen_operands": {
+            "correct": 240,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 240,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "new_phrasing": {
+            "correct": 101,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 101,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "compositional": {
+            "correct": 52,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 52,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "large_signed": {
+            "correct": 58,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 58,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "order_minimal": {
+            "correct": 160,
+            "cases": 160,
+            "refused": 0,
+            "correct_program": 160,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "handwritten_structured": {
+            "correct": 5,
+            "cases": 12,
+            "refused": 1,
+            "correct_program": 5,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          },
+          "fresh_structured_2_4_6": {
+            "correct": 41,
+            "cases": 240,
+            "refused": 0,
+            "correct_program": 38,
+            "programs_changed": 0,
+            "lost_correct": 0,
+            "gained_correct": 0
+          }
+        }
+      }
+    }
+  },
+  "cpu_seconds": 0.448274107
+}
