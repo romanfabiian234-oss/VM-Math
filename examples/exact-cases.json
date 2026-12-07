@@ -323,5 +323,75 @@
         }
       ]
     }
+  },
+  {
+    "name": "полюс после сокращения",
+    "domain": "poly-region",
+    "input": "{\"constraints\":[{\"numerator\":[1,-2,1],\"denominator\":[-1,1],\"op\":\">=\"}]}",
+    "expect": {
+      "status": "exact",
+      "open_cells": [
+        false,
+        true
+      ],
+      "verified": true
+    }
+  },
+  {
+    "name": "открытая и закрытая граница",
+    "domain": "poly-region",
+    "input": "{\"constraints\":[{\"numerator\":[-1,1],\"denominator\":[1],\"op\":\">=\"}],\"domain\":{\"lo\":1,\"hi\":2,\"right_closed\":true}}",
+    "expect": {
+      "status": "exact",
+      "open_cells": [
+        false,
+        true,
+        false
+      ],
+      "verified": true
+    }
+  },
+  {
+    "name": "минимум достигается при иррациональном корне",
+    "domain": "poly-extrema",
+    "input": "{\"numerator\":[4,0,-4,0,1],\"denominator\":[1],\"lo\":-3,\"hi\":3,\"candidate\":0,\"which\":\"min\"}",
+    "expect": {
+      "status": "optimal",
+      "attainment": "attained",
+      "value": "0",
+      "verified": true
+    }
+  },
+  {
+    "name": "инфимум без достижения",
+    "domain": "poly-extrema",
+    "input": "{\"numerator\":[0,0,0,1],\"denominator\":[0,1],\"lo\":-2,\"hi\":2,\"candidate\":0,\"which\":\"min\"}",
+    "expect": {
+      "status": "optimal",
+      "attainment": "unattained",
+      "value": "0",
+      "verified": true
+    }
+  },
+  {
+    "name": "настоящий полюс справа от границы",
+    "domain": "poly-extrema",
+    "input": "{\"numerator\":[1],\"denominator\":[-1,1],\"lo\":1,\"hi\":2}",
+    "expect": {
+      "status": "singular",
+      "unbounded_directions": [
+        1
+      ],
+      "verified": true
+    }
+  },
+  {
+    "name": "неверный кандидат экстремума",
+    "domain": "poly-extrema",
+    "input": "{\"numerator\":[4,0,-4,0,1],\"denominator\":[1],\"lo\":-3,\"hi\":3,\"candidate\":\"1/100\",\"which\":\"min\"}",
+    "expect": {
+      "status": "not_optimal",
+      "verified": true
+    }
   }
 ]
