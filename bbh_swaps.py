@@ -17,6 +17,8 @@ QUERY=re.compile(r"("+NAME+r") (?:has|holds|is holding|is dancing with|is paired
 OPTION=re.compile(r"\(([A-G])\)\s+(.+)")
 ASSIGN_PLUS=re.compile(ASSIGN.pattern.replace("(?:has|","(?:gets|has|"))
 MOVE_PLUS=re.compile(MOVE.pattern.replace("(?:swap|","(?:switch|swap|"))
+ASSIGN_SPORT=re.compile(ASSIGN_PLUS.pattern.replace("(?:gets|","(?:is playing|gets|"))
+QUERY_SPORT=re.compile(QUERY.pattern.replace("(?:has|","(?:is playing|has|"))
 SKIP=re.compile(r"^(?:as the |throughout the |during the |at various points|over the course of )",re.I)
 
 
@@ -48,7 +50,7 @@ def parse(q,n,enhanced=False):
         prefix,list_=s.split(":",1)
         if not re.search(r"\b(?:start|initially|beginning)\b",prefix,re.I):continue
         entries=re.split(r",\s*(?:and\s+)?|\s+and\s+",list_.strip())
-        m=[(ASSIGN_PLUS if enhanced else ASSIGN).fullmatch(a) for a in entries]
+        m=[(ASSIGN_SPORT if enhanced>=2 else ASSIGN_PLUS if enhanced else ASSIGN).fullmatch(a) for a in entries]
         if len(m)!=n or any(i is None for i in m):raise ValueError("initial_bindings")
         initial={i[1]:obj(i[2]) for i in m}
         if len(initial)!=n or set(initial.values())!={x for _,x in opts}:
@@ -68,7 +70,7 @@ def parse(q,n,enhanced=False):
             continue
         else:raise ValueError("transition_surface")
     if not moves:raise ValueError("no_moves")
-    query=QUERY.search(parts[-1])
+    query=(QUERY_SPORT if enhanced>=2 else QUERY).search(parts[-1])
     if query is None or query[1] not in initial:
         raise ValueError("query_surface")
     return initial,moves,query[1],opts
