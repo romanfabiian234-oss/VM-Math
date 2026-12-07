@@ -1,5 +1,8 @@
 """Opt-in rational bivariate polynomial minimization bridge."""
 from fractions import Fraction as Q
+from affine_box import minimize,verify
+from affine_convex import minimize as convex_min,verify as convex_verify
+from affine_slice_min import minimize as slice_min,verify as slice_verify
 from box_dispatch import choose
 from constrained_box import seek,check
 
@@ -49,13 +52,40 @@ def run(spec,number):
                 raise ValueError("invalid factor")
             out.append((number(row["weight"]),parse_poly(row["terms"],number)))
         parts=tuple(out)
+    affine=bool(cs) and all(i+j<=1 for g in cs for i,j in g if g[i,j])
+    quadratic=all(i+j<=2 for i,j in p if p[i,j])
     try:
-        if cs:
-            b=seek(p,box,cs,tol=tol,budget=budget)
-            if not check(p,box,cs,b,tol=tol):
-                return {"status":"unresolved","verified":False,"reason":"partition replay failed"}
-            lo,hi,pt=b.lower,b.upper,b.point
-            route="constrained_partition"
+        if affine and quadratic:
+            b=minimize(p,box,cs)
+            if not verify(p,box,cs,b):
+                return {"status":"unresolved","verified":False,"reason":"affine candidate replay failed"}
+            lo=hi=b.optimum
+            pt=b.point
+            route="constrained_quadratic"
+            status="exact" if pt is not None else "infeasible"
+            bad=False
+        elif cs:
+            thin=slice_min(p,box,cs,tol=tol) if affine else None
+            if thin is not None:
+                b=thin
+                if not slice_verify(p,box,cs,b,tol=tol):
+                    return {"status":"unresolved","verified":False,"reason":"slice replay failed"}
+                lo,hi,pt=b.lo,b.hi,b.point
+                route="constrained_slice"
+            else:
+                support=convex_min(p,box,cs,tol=tol) if affine else None
+                if support is not None and support.status=="enclosed":
+                    b=support
+                    if not convex_verify(p,box,cs,b,tol=tol):
+                        return {"status":"unresolved","verified":False,"reason":"support replay failed"}
+                    lo,hi,pt=b.lo,b.hi,b.point
+                    route="constrained_convex"
+                else:
+                    b=seek(p,box,cs,tol=tol,budget=budget)
+                    if not check(p,box,cs,b,tol=tol):
+                        return {"status":"unresolved","verified":False,"reason":"partition replay failed"}
+                    lo,hi,pt=b.lower,b.upper,b.point
+                    route="constrained_partition"
             status=b.status
             bad=False
         else:

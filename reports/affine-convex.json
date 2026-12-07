@@ -1,0 +1,50 @@
+{
+  "cases": 120,
+  "tolerance": "1/10000",
+  "groups": {
+    "inner": {
+      "counts": {
+        "never_enclosed": 40,
+        "always_enclosed": 40,
+        "lazy_enclosed": 40,
+        "generic_enclosed": 24,
+        "generic_budget": 16
+      },
+      "wall_ms": {
+        "never_": 457.33,
+        "always_": 549.83,
+        "lazy_": 448.74,
+        "generic_": 998.33
+      }
+    },
+    "new_edge": {
+      "counts": {
+        "never_valid_bound": 40,
+        "always_enclosed": 40,
+        "lazy_enclosed": 40,
+        "generic_budget": 40
+      },
+      "wall_ms": {
+        "never_": 418.48,
+        "always_": 476.46,
+        "lazy_": 492.4,
+        "generic_": 668.02
+      }
+    },
+    "vertex": {
+      "counts": {
+        "never_enclosed": 40,
+        "always_enclosed": 40,
+        "lazy_enclosed": 40,
+        "generic_budget": 40
+      },
+      "wall_ms": {
+        "never_": 418.94,
+        "always_": 428.74,
+        "lazy_": 416.46,
+        "generic_": 654.7
+      }
+    }
+  },
+  "cpu_seconds": 6.435091899000001
+}

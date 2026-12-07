@@ -14,8 +14,7 @@ class BoxInterface(unittest.TestCase):
 
     def test_no_number_without_feasibility_witness(self):
         z=self.cmd({"terms":[[1,0,1]],"box":[[-1,1],[-1,1]],"budget":1,
-                    "constraints":[[[1,0,1],[0,0,"-1/13"]],
-                                   [[1,0,-1],[0,0,"1/13"]]]})
+                    "constraints":[[[2,0,-1],[1,0,"2/13"],[0,0,"-1/169"]]]})
         self.assertEqual(z["status"],"feasibility_unknown")
         self.assertIsNone(z["feasible_upper"])
 

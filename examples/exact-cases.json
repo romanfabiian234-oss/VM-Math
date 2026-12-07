@@ -420,7 +420,7 @@
   {
     "name": "доказанного допустимого примера ещё нет",
     "domain": "box-min",
-    "input": "{\"terms\":[[1,0,1]],\"box\":[[-1,1],[-1,1]],\"budget\":1,\"constraints\":[[[1,0,1],[0,0,\"-1/13\"]],[[1,0,-1],[0,0,\"1/13\"]]]}",
+    "input": "{\"terms\":[[1,0,1]],\"box\":[[-1,1],[-1,1]],\"budget\":1,\"constraints\":[[[2,0,-1],[1,0,\"2/13\"],[0,0,\"-1/169\"]]]}",
     "expect": {
       "status": "feasibility_unknown",
       "feasible_upper": null,
@@ -436,6 +436,42 @@
       "minimum_lower": "0",
       "supplied_factorization_rejected": true,
       "verified": true
+    }
+  },
+  {
+    "name": "точный ответ на допустимом отрезке нулевой площади",
+    "domain": "box-min",
+    "input": "{\"terms\":[[1,0,1]],\"box\":[[-1,1],[-1,1]],\"budget\":1,\"constraints\":[[[1,0,1],[0,0,\"-1/13\"]],[[1,0,-1],[0,0,\"1/13\"]]]}",
+    "expect": {
+      "status": "exact",
+      "route": "constrained_quadratic",
+      "minimum_lower": "1/13",
+      "verified": true
+    }
+  },
+  {
+    "name": "четвёртая степень на наклонном отрезке",
+    "domain": "box-min",
+    "input": "{\"terms\":[[4,0,1],[2,0,-2],[0,2,1]],\"box\":[[-2,2],[-2,2]],\"constraints\":[[[1,0,1],[0,1,1],[0,0,\"-1/11\"]],[[1,0,-1],[0,1,-1],[0,0,\"1/11\"]]]}",
+    "expect": {
+      "status": "enclosed",
+      "route": "constrained_slice",
+      "verified": true
+    }
+  },
+  {
+    "name": "выпуклый минимум на границе треугольника",
+    "domain": "box-min",
+    "input": "{\"terms\":[[4,0,1],[0,4,1],[2,0,2],[0,2,2]],\"box\":[[-1,1],[-1,1]],\"constraints\":[[[1,0,1],[0,1,1],[0,0,-1]]],\"tolerance\":\"1/100000000\"}",
+    "expect": {
+      "status": "enclosed",
+      "route": "constrained_convex",
+      "verified": true,
+      "minimum_lower": "9/8",
+      "feasible_point": [
+        "1/2",
+        "1/2"
+      ]
     }
   }
 ]
