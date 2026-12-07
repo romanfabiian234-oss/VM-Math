@@ -1,0 +1,671 @@
+{
+  "mod": 61,
+  "trials": [
+    {
+      "n": 61,
+      "symbols_seed": 1790,
+      "group_split": "same unordered pair for both ops and directions",
+      "held": 2058,
+      "model": "dense",
+      "rank": 8,
+      "seed": 7,
+      "steps": 950,
+      "weight_params": 5605,
+      "train_wall_s": 0.6851586910000833,
+      "train_cpu_s": 0.6823295609999998,
+      "final_loss": 0.866159975528717,
+      "fit": {
+        "correct": 3469,
+        "n": 5384
+      },
+      "unseen_pairs": {
+        "correct": 1074,
+        "n": 2058
+      },
+      "trees": [
+        {
+          "depth": 2,
+          "route": "greedy",
+          "correct": 121,
+          "n": 512,
+          "forward_seconds": 0.0015972889999602558
+        },
+        {
+          "depth": 4,
+          "route": "greedy",
+          "correct": 11,
+          "n": 512,
+          "forward_seconds": 0.003326563999962673
+        },
+        {
+          "depth": 6,
+          "route": "greedy",
+          "correct": 7,
+          "n": 512,
+          "forward_seconds": 0.01484989300001871
+        }
+      ],
+      "peak_rss_mib_linux": 281.609375
+    },
+    {
+      "n": 61,
+      "symbols_seed": 1790,
+      "group_split": "same unordered pair for both ops and directions",
+      "held": 2058,
+      "model": "phase",
+      "rank": 1,
+      "seed": 7,
+      "steps": 950,
+      "weight_params": 61,
+      "train_wall_s": 0.4994709799999555,
+      "train_cpu_s": 0.49930192200000034,
+      "final_loss": 1.4182404279708862,
+      "fit": {
+        "correct": 5384,
+        "n": 5384
+      },
+      "unseen_pairs": {
+        "correct": 2058,
+        "n": 2058
+      },
+      "trees": [
+        {
+          "depth": 2,
+          "route": "greedy",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.0005430390000356056
+        },
+        {
+          "depth": 2,
+          "route": "latent",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.00019318800002565695
+        },
+        {
+          "depth": 2,
+          "route": "latent-project2",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.00017616299999190232
+        },
+        {
+          "depth": 4,
+          "route": "greedy",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.0016937420000431302
+        },
+        {
+          "depth": 4,
+          "route": "latent",
+          "correct": 511,
+          "n": 512,
+          "forward_seconds": 0.00027629099997739104
+        },
+        {
+          "depth": 4,
+          "route": "latent-project2",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.0006657609999365377
+        },
+        {
+          "depth": 6,
+          "route": "greedy",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.00876064499993845
+        },
+        {
+          "depth": 6,
+          "route": "latent",
+          "correct": 473,
+          "n": 512,
+          "forward_seconds": 0.0004893180000635766
+        },
+        {
+          "depth": 6,
+          "route": "latent-project2",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.002130994000026476
+        }
+      ],
+      "peak_rss_mib_linux": 283.91796875
+    },
+    {
+      "n": 61,
+      "symbols_seed": 1790,
+      "group_split": "same unordered pair for both ops and directions",
+      "held": 2058,
+      "model": "phase",
+      "rank": 8,
+      "seed": 7,
+      "steps": 950,
+      "weight_params": 488,
+      "train_wall_s": 0.5851001019999558,
+      "train_cpu_s": 0.585081255,
+      "final_loss": 0.05057116970419884,
+      "fit": {
+        "correct": 5352,
+        "n": 5384
+      },
+      "unseen_pairs": {
+        "correct": 2031,
+        "n": 2058
+      },
+      "trees": [
+        {
+          "depth": 2,
+          "route": "greedy",
+          "correct": 494,
+          "n": 512,
+          "forward_seconds": 0.0008576669999911246
+        },
+        {
+          "depth": 2,
+          "route": "latent",
+          "correct": 445,
+          "n": 512,
+          "forward_seconds": 0.00034972100002050865
+        },
+        {
+          "depth": 2,
+          "route": "latent-project2",
+          "correct": 445,
+          "n": 512,
+          "forward_seconds": 0.0002634119999811446
+        },
+        {
+          "depth": 4,
+          "route": "greedy",
+          "correct": 449,
+          "n": 512,
+          "forward_seconds": 0.0023954170000024533
+        },
+        {
+          "depth": 4,
+          "route": "latent",
+          "correct": 234,
+          "n": 512,
+          "forward_seconds": 0.0005465140000069368
+        },
+        {
+          "depth": 4,
+          "route": "latent-project2",
+          "correct": 261,
+          "n": 512,
+          "forward_seconds": 0.0012072069999931045
+        },
+        {
+          "depth": 6,
+          "route": "greedy",
+          "correct": 346,
+          "n": 512,
+          "forward_seconds": 0.010719011999981376
+        },
+        {
+          "depth": 6,
+          "route": "latent",
+          "correct": 61,
+          "n": 512,
+          "forward_seconds": 0.001417831999901864
+        },
+        {
+          "depth": 6,
+          "route": "latent-project2",
+          "correct": 86,
+          "n": 512,
+          "forward_seconds": 0.003988290000052075
+        }
+      ],
+      "peak_rss_mib_linux": 285.17578125
+    },
+    {
+      "n": 61,
+      "symbols_seed": 1790,
+      "group_split": "same unordered pair for both ops and directions",
+      "held": 2058,
+      "model": "dense",
+      "rank": 8,
+      "seed": 23,
+      "steps": 950,
+      "weight_params": 5605,
+      "train_wall_s": 0.6381898590000219,
+      "train_cpu_s": 0.6378048590000001,
+      "final_loss": 1.0555042028427124,
+      "fit": {
+        "correct": 2673,
+        "n": 5384
+      },
+      "unseen_pairs": {
+        "correct": 792,
+        "n": 2058
+      },
+      "trees": [
+        {
+          "depth": 2,
+          "route": "greedy",
+          "correct": 68,
+          "n": 512,
+          "forward_seconds": 0.000753651999957583
+        },
+        {
+          "depth": 4,
+          "route": "greedy",
+          "correct": 5,
+          "n": 512,
+          "forward_seconds": 0.0030083100000410923
+        },
+        {
+          "depth": 6,
+          "route": "greedy",
+          "correct": 12,
+          "n": 512,
+          "forward_seconds": 0.013965154999937113
+        }
+      ],
+      "peak_rss_mib_linux": 285.17578125
+    },
+    {
+      "n": 61,
+      "symbols_seed": 1790,
+      "group_split": "same unordered pair for both ops and directions",
+      "held": 2058,
+      "model": "phase",
+      "rank": 1,
+      "seed": 23,
+      "steps": 950,
+      "weight_params": 61,
+      "train_wall_s": 0.4758231660000547,
+      "train_cpu_s": 0.47579954299999994,
+      "final_loss": 1.4175251722335815,
+      "fit": {
+        "correct": 5384,
+        "n": 5384
+      },
+      "unseen_pairs": {
+        "correct": 2058,
+        "n": 2058
+      },
+      "trees": [
+        {
+          "depth": 2,
+          "route": "greedy",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.00047513699996670766
+        },
+        {
+          "depth": 2,
+          "route": "latent",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.00019209599997793703
+        },
+        {
+          "depth": 2,
+          "route": "latent-project2",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.00018939199992473732
+        },
+        {
+          "depth": 4,
+          "route": "greedy",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.001584388999958719
+        },
+        {
+          "depth": 4,
+          "route": "latent",
+          "correct": 511,
+          "n": 512,
+          "forward_seconds": 0.000296882000043297
+        },
+        {
+          "depth": 4,
+          "route": "latent-project2",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.0006458709999606072
+        },
+        {
+          "depth": 6,
+          "route": "greedy",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.008577142000035565
+        },
+        {
+          "depth": 6,
+          "route": "latent",
+          "correct": 448,
+          "n": 512,
+          "forward_seconds": 0.0004891979999683826
+        },
+        {
+          "depth": 6,
+          "route": "latent-project2",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.002177583000047889
+        }
+      ],
+      "peak_rss_mib_linux": 285.17578125
+    },
+    {
+      "n": 61,
+      "symbols_seed": 1790,
+      "group_split": "same unordered pair for both ops and directions",
+      "held": 2058,
+      "model": "phase",
+      "rank": 8,
+      "seed": 23,
+      "steps": 950,
+      "weight_params": 488,
+      "train_wall_s": 0.5554677159999528,
+      "train_cpu_s": 0.5553890030000002,
+      "final_loss": 0.0009668732527643442,
+      "fit": {
+        "correct": 5384,
+        "n": 5384
+      },
+      "unseen_pairs": {
+        "correct": 2053,
+        "n": 2058
+      },
+      "trees": [
+        {
+          "depth": 2,
+          "route": "greedy",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.0006964770000195131
+        },
+        {
+          "depth": 2,
+          "route": "latent",
+          "correct": 487,
+          "n": 512,
+          "forward_seconds": 0.0003190250000670858
+        },
+        {
+          "depth": 2,
+          "route": "latent-project2",
+          "correct": 487,
+          "n": 512,
+          "forward_seconds": 0.00026265099995725905
+        },
+        {
+          "depth": 4,
+          "route": "greedy",
+          "correct": 508,
+          "n": 512,
+          "forward_seconds": 0.0022779019999461525
+        },
+        {
+          "depth": 4,
+          "route": "latent",
+          "correct": 388,
+          "n": 512,
+          "forward_seconds": 0.0005486370000653551
+        },
+        {
+          "depth": 4,
+          "route": "latent-project2",
+          "correct": 373,
+          "n": 512,
+          "forward_seconds": 0.0010064589999956297
+        },
+        {
+          "depth": 6,
+          "route": "greedy",
+          "correct": 486,
+          "n": 512,
+          "forward_seconds": 0.01087460500002635
+        },
+        {
+          "depth": 6,
+          "route": "latent",
+          "correct": 214,
+          "n": 512,
+          "forward_seconds": 0.002182160000074873
+        },
+        {
+          "depth": 6,
+          "route": "latent-project2",
+          "correct": 168,
+          "n": 512,
+          "forward_seconds": 0.00407441800007291
+        }
+      ],
+      "peak_rss_mib_linux": 285.23828125
+    },
+    {
+      "n": 61,
+      "symbols_seed": 1790,
+      "group_split": "same unordered pair for both ops and directions",
+      "held": 2058,
+      "model": "dense",
+      "rank": 8,
+      "seed": 47,
+      "steps": 950,
+      "weight_params": 5605,
+      "train_wall_s": 0.6329135570000517,
+      "train_cpu_s": 0.6318797489999994,
+      "final_loss": 1.1008813381195068,
+      "fit": {
+        "correct": 2739,
+        "n": 5384
+      },
+      "unseen_pairs": {
+        "correct": 864,
+        "n": 2058
+      },
+      "trees": [
+        {
+          "depth": 2,
+          "route": "greedy",
+          "correct": 65,
+          "n": 512,
+          "forward_seconds": 0.0008217339999418982
+        },
+        {
+          "depth": 4,
+          "route": "greedy",
+          "correct": 8,
+          "n": 512,
+          "forward_seconds": 0.0027907060000416095
+        },
+        {
+          "depth": 6,
+          "route": "greedy",
+          "correct": 6,
+          "n": 512,
+          "forward_seconds": 0.013565992999929222
+        }
+      ],
+      "peak_rss_mib_linux": 285.23828125
+    },
+    {
+      "n": 61,
+      "symbols_seed": 1790,
+      "group_split": "same unordered pair for both ops and directions",
+      "held": 2058,
+      "model": "phase",
+      "rank": 1,
+      "seed": 47,
+      "steps": 950,
+      "weight_params": 61,
+      "train_wall_s": 0.4954753139999184,
+      "train_cpu_s": 0.495260762,
+      "final_loss": 4.261897563934326,
+      "fit": {
+        "correct": 96,
+        "n": 5384
+      },
+      "unseen_pairs": {
+        "correct": 34,
+        "n": 2058
+      },
+      "trees": [
+        {
+          "depth": 2,
+          "route": "greedy",
+          "correct": 9,
+          "n": 512,
+          "forward_seconds": 0.0004676760000847935
+        },
+        {
+          "depth": 2,
+          "route": "latent",
+          "correct": 10,
+          "n": 512,
+          "forward_seconds": 0.00021485999991455174
+        },
+        {
+          "depth": 2,
+          "route": "latent-project2",
+          "correct": 10,
+          "n": 512,
+          "forward_seconds": 0.00018285200007994717
+        },
+        {
+          "depth": 4,
+          "route": "greedy",
+          "correct": 9,
+          "n": 512,
+          "forward_seconds": 0.0016718800000035117
+        },
+        {
+          "depth": 4,
+          "route": "latent",
+          "correct": 11,
+          "n": 512,
+          "forward_seconds": 0.0002867169999944963
+        },
+        {
+          "depth": 4,
+          "route": "latent-project2",
+          "correct": 12,
+          "n": 512,
+          "forward_seconds": 0.0005799440000373579
+        },
+        {
+          "depth": 6,
+          "route": "greedy",
+          "correct": 6,
+          "n": 512,
+          "forward_seconds": 0.00790609500006667
+        },
+        {
+          "depth": 6,
+          "route": "latent",
+          "correct": 7,
+          "n": 512,
+          "forward_seconds": 0.000485303000004933
+        },
+        {
+          "depth": 6,
+          "route": "latent-project2",
+          "correct": 7,
+          "n": 512,
+          "forward_seconds": 0.0021678580000070724
+        }
+      ],
+      "peak_rss_mib_linux": 285.23828125
+    },
+    {
+      "n": 61,
+      "symbols_seed": 1790,
+      "group_split": "same unordered pair for both ops and directions",
+      "held": 2058,
+      "model": "phase",
+      "rank": 8,
+      "seed": 47,
+      "steps": 950,
+      "weight_params": 488,
+      "train_wall_s": 0.5859500510000544,
+      "train_cpu_s": 0.5856683669999994,
+      "final_loss": 0.003685710020363331,
+      "fit": {
+        "correct": 5384,
+        "n": 5384
+      },
+      "unseen_pairs": {
+        "correct": 2058,
+        "n": 2058
+      },
+      "trees": [
+        {
+          "depth": 2,
+          "route": "greedy",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.0006589619999886054
+        },
+        {
+          "depth": 2,
+          "route": "latent",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.0003167219999795634
+        },
+        {
+          "depth": 2,
+          "route": "latent-project2",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.00026504400000249007
+        },
+        {
+          "depth": 4,
+          "route": "greedy",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.0030078889999458625
+        },
+        {
+          "depth": 4,
+          "route": "latent",
+          "correct": 466,
+          "n": 512,
+          "forward_seconds": 0.0007277129999465615
+        },
+        {
+          "depth": 4,
+          "route": "latent-project2",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.0037422030000016093
+        },
+        {
+          "depth": 6,
+          "route": "greedy",
+          "correct": 512,
+          "n": 512,
+          "forward_seconds": 0.011100631999966026
+        },
+        {
+          "depth": 6,
+          "route": "latent",
+          "correct": 234,
+          "n": 512,
+          "forward_seconds": 0.0014878060000000914
+        },
+        {
+          "depth": 6,
+          "route": "latent-project2",
+          "correct": 511,
+          "n": 512,
+          "forward_seconds": 0.00427439499992488
+        }
+      ],
+      "peak_rss_mib_linux": 285.2890625
+    }
+  ]
+}
