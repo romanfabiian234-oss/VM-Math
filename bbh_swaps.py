@@ -15,6 +15,8 @@ ASSIGN=re.compile(r"^("+NAME+r") (?:has|holds|is holding|is dancing with|is pair
 MOVE=re.compile(r"^(?:(?:First|Second|Then|Next|Finally|Afterwards|After that), )?("+NAME+r") and ("+NAME+r") (?:swap|trade|exchange)(?: their)? (?:balls|books|partners|items|gifts|presents|positions|objects|cards|pets|shirts|baskets|toys)$")
 QUERY=re.compile(r"("+NAME+r") (?:has|holds|is holding|is dancing with|is paired with|is reading|owns|ends up with)(?: the| a| an|)?(?:\?|:)?$")
 OPTION=re.compile(r"\(([A-G])\)\s+(.+)")
+ASSIGN_PLUS=re.compile(ASSIGN.pattern.replace("(?:has|","(?:gets|has|"))
+MOVE_PLUS=re.compile(MOVE.pattern.replace("(?:swap|","(?:switch|swap|"))
 SKIP=re.compile(r"^(?:as the |throughout the |during the |at various points|over the course of )",re.I)
 
 
@@ -26,7 +28,7 @@ def obj(s):
     return w
 
 
-def parse(q,n):
+def parse(q,n,enhanced=False):
     if len(q)>5100 or q.count("Options:")!=1:
         raise ValueError("envelope")
     base,lines=q.split("Options:")
@@ -46,7 +48,7 @@ def parse(q,n):
         prefix,list_=s.split(":",1)
         if not re.search(r"\b(?:start|initially|beginning)\b",prefix,re.I):continue
         entries=re.split(r",\s*(?:and\s+)?|\s+and\s+",list_.strip())
-        m=[ASSIGN.fullmatch(a) for a in entries]
+        m=[(ASSIGN_PLUS if enhanced else ASSIGN).fullmatch(a) for a in entries]
         if len(m)!=n or any(i is None for i in m):raise ValueError("initial_bindings")
         initial={i[1]:obj(i[2]) for i in m}
         if len(initial)!=n or set(initial.values())!={x for _,x in opts}:
@@ -56,7 +58,7 @@ def parse(q,n):
     if start is None:raise ValueError("initial_envelope")
     moves=[]
     for s in parts[start+1:-1]:
-        m=MOVE.fullmatch(s)
+        m=(MOVE_PLUS if enhanced else MOVE).fullmatch(s)
         if m:
             a,b=m.groups()
             if a==b or a not in initial or b not in initial:raise ValueError("invalid_actor")
@@ -96,7 +98,7 @@ def pointer(values,moves,ask,weights):
     return read(ask)
 
 
-def run(data,weights_path):
+def run(data,weights_path,enhanced=False):
     start=time.process_time()
     with np.load(weights_path,allow_pickle=False) as z:w=z["s7_mask"]
     result={}
@@ -109,7 +111,7 @@ def run(data,weights_path):
         for example in rows:
             q=example["input"]
             try:
-                initial,moves,ask,options=parse(q,n)
+                initial,moves,ask,options=parse(q,n,enhanced)
                 ground=exact(initial,moves)[ask]
                 guess=pointer(initial,moves,ask,w)
                 code={v:"("+key+")" for key,v in options}
