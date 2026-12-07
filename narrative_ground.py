@@ -3,7 +3,6 @@ from collections import Counter
 from dataclasses import dataclass
 from fractions import Fraction as Q
 import re
-import numpy as np
 
 # Units produce base cents, grams and item counts. No implicit exchange rate.
 UNITS={"cent":("money",1),"cents":("money",1),"dollar":("money",100),
@@ -153,6 +152,7 @@ def lexical_features(clause,who,*,role_tokens=False,train_entities=()):
 
 
 def learn(clauses,seed,*,structure=False):
+    import numpy as np
     names=tuple(sorted({w for pkt,w,l in clauses}))
     blocks=[lexical_features(pkt,w,role_tokens=structure,train_entities=names) for pkt,w,l in clauses]
     words=tuple(sorted(set(k for row in blocks for k in row)))
@@ -167,6 +167,7 @@ def learn(clauses,seed,*,structure=False):
 
 
 def learned_prob(clause,who,m):
+    import numpy as np
     features=lexical_features(clause,who,role_tokens=m["structure"],
                               train_entities=m.get("train_entities",()))
     # Explicit vector: softmax outputs are scores, not verified semantics.

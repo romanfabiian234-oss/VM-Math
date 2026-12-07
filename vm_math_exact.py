@@ -8,6 +8,7 @@ import sys
 
 from affine_text import solve as affine_solve
 from linear_observe_interface import run as observe_run
+from narrative_interface import run as narrative_run
 from delivery_probability import solve as delivery_solve
 from expression_eval import Unsupported,execute,parse
 from parcel_word import solve as parcel_solve
@@ -21,7 +22,7 @@ from swap_probability import conditional,distribution
 
 
 DOMAINS=('arithmetic','parcel-price','delivery-probability','scanner-expectation',
-         'affine-balance','swap-origins','logic-proof','logic-owa','linear-observe')
+         'affine-balance','swap-origins','logic-proof','logic-owa','linear-observe','ledger-events')
 MAX_INPUT=24_000
 RATIONAL=re.compile(r'[+-]?[0-9]{1,25}(?:/[1-9][0-9]{0,24}|\.[0-9]{1,20})?')
 
@@ -74,6 +75,9 @@ def solve(domain,text):
             a=scanner_solve(text)
             return dict(domain=domain,status=a.status,evidence=rational_text(a.evidence),
                         expected_credits=rational_text(a.mean),variance=rational_text(a.variance))
+        if domain=='ledger-events':
+            x=obj(text,('mode','context','query'))
+            return dict(domain=domain,**narrative_run(x))
         if domain=='linear-observe':
             x=obj(text,('variables','unit','observations','target'),('known','bad_observations'))
             return dict(domain=domain,**observe_run(x,number))

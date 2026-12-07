@@ -188,5 +188,44 @@
         ]
       ]
     }
+  },
+  {
+    "name": "передача с проверкой остатков",
+    "domain": "ledger-events",
+    "input": "{\"mode\":\"joint\",\"context\":\"Tova started with 7 grams. Mira started with 8 grams. Tova gave Mira 3 grams.\",\"query\":\"What is the final amount for Mira in grams?\"}",
+    "expect": {
+      "status": "proved",
+      "value": "11"
+    }
+  },
+  {
+    "name": "граница датированного действия",
+    "domain": "ledger-events",
+    "input": "{\"mode\":\"dated\",\"context\":\"On day 3, Mira added 4 grams. On day 0, Mira started with 8 grams.\",\"query\":\"What is the amount for Mira in grams at the end of day 1?\"}",
+    "expect": {
+      "status": "proved",
+      "value": "8"
+    }
+  },
+  {
+    "name": "запись стала доступна позднее",
+    "domain": "ledger-events",
+    "input": "{\"mode\":\"recorded\",\"context\":\"Recorded day 0, entry a1 reports day 0: Mira started with 8 grams. Recorded day 6, entry a2 reports day 1: Mira received 3 grams.\",\"query\":\"How much did Mira have in grams by event day 1 using records through day 5?\"}",
+    "expect": {
+      "status": "proved",
+      "value": "8"
+    }
+  },
+  {
+    "name": "не указан отправитель",
+    "domain": "ledger-events",
+    "input": "{\"mode\":\"ambiguous\",\"context\":\"Mira started with 8 grams. Tova started with 9 grams. One of Mira and Tova gave 3 grams to the other.\",\"query\":\"What is the final amount for Mira in grams?\"}",
+    "expect": {
+      "status": "ambiguous",
+      "possible": [
+        "5",
+        "11"
+      ]
+    }
   }
 ]
