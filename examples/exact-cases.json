@@ -393,5 +393,49 @@
       "status": "not_optimal",
       "verified": true
     }
+  },
+  {
+    "name": "точный двумерный минимум",
+    "domain": "box-min",
+    "input": "{\"terms\":[[2,0,1],[0,2,1],[1,0,-1]],\"box\":[[0,1],[-1,1]]}",
+    "expect": {
+      "status": "exact",
+      "minimum_lower": "-1/4",
+      "feasible_point": [
+        "1/2",
+        "0"
+      ],
+      "verified": true
+    }
+  },
+  {
+    "name": "несовместимое ограничение",
+    "domain": "box-min",
+    "input": "{\"terms\":[[1,0,1]],\"box\":[[0,1],[0,1]],\"constraints\":[[[0,0,-1]]]}",
+    "expect": {
+      "status": "infeasible",
+      "verified": true
+    }
+  },
+  {
+    "name": "доказанного допустимого примера ещё нет",
+    "domain": "box-min",
+    "input": "{\"terms\":[[1,0,1]],\"box\":[[-1,1],[-1,1]],\"budget\":1,\"constraints\":[[[1,0,1],[0,0,\"-1/13\"]],[[1,0,-1],[0,0,\"1/13\"]]]}",
+    "expect": {
+      "status": "feasibility_unknown",
+      "feasible_upper": null,
+      "verified": true
+    }
+  },
+  {
+    "name": "неверная факторизация отвергнута",
+    "domain": "box-min",
+    "input": "{\"terms\":[[2,0,1],[0,2,1]],\"box\":[[-1,1],[-1,1]],\"squares\":{\"offset\":0,\"parts\":[{\"weight\":2,\"terms\":[[1,0,1]]},{\"weight\":1,\"terms\":[[0,1,1]]}]}}",
+    "expect": {
+      "status": "exact",
+      "minimum_lower": "0",
+      "supplied_factorization_rejected": true,
+      "verified": true
+    }
   }
 ]

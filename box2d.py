@@ -136,7 +136,7 @@ def monotone_face(grid):
 
 
 def seek(terms,rect,*,tol=Q(1,10000),budget=96,method="bernstein",
-         strategy="widest",agent=None,observer=None):
+         strategy="widest",agent=None,observer=None,starting=()):
     p,root=validated(terms,rect)
     if not 1<=budget<=1024 or not 0<tol<=1 or method not in ("interval","centered","bernstein","monotone"):
         raise ValueError("bounded method")
@@ -158,6 +158,16 @@ def seek(terms,rect,*,tol=Q(1,10000),budget=96,method="bernstein",
             q=evaluate(p,x,y)
             if q<best:
                 best,witness=q,(x,y)
+    if len(starting)>32:
+        raise ValueError("too many starting points")
+    for x in starting:
+        if (len(x)!=2 or any(type(v) not in (Q,int) or not a<=v<=b or
+                  max(Q(v).numerator.bit_length(),Q(v).denominator.bit_length())>512
+                  for (a,b),v in zip(root,x))):
+            raise ValueError("invalid starting point")
+        q=evaluate(p,*x)
+        if q<best:
+            best,witness=q,tuple(x)
     frontier=[(bound(root,array),(),root,array)]
     for step in range(budget):
         current,path,box,m=frontier[0]

@@ -7,6 +7,7 @@ import re
 import sys
 
 from affine_text import solve as affine_solve
+from box_min_interface import run as box_run
 from real_math_interface import signs as real_signs, extremes as real_extremes
 from algebra_exact_interface import run as linear_run
 from linear_observe_interface import run as observe_run
@@ -24,7 +25,7 @@ from swap_probability import conditional,distribution
 
 
 DOMAINS=('arithmetic','parcel-price','delivery-probability','scanner-expectation',
-         'affine-balance','swap-origins','logic-proof','logic-owa','linear-observe','ledger-events','linear-exact','poly-region','poly-extrema')
+         'affine-balance','swap-origins','logic-proof','logic-owa','linear-observe','ledger-events','linear-exact','poly-region','poly-extrema','box-min')
 MAX_INPUT=24_000
 RATIONAL=re.compile(r'[+-]?[0-9]{1,25}(?:/[1-9][0-9]{0,24}|\.[0-9]{1,20})?')
 
@@ -80,6 +81,9 @@ def solve(domain,text):
         if domain=='ledger-events':
             x=obj(text,('mode','context','query'))
             return dict(domain=domain,**narrative_run(x))
+        if domain=='box-min':
+            x=obj(text,('terms','box'),('constraints','squares','tolerance','budget'))
+            return dict(domain=domain,**box_run(x,number))
         if domain=='poly-region':
             x=obj(text,('constraints',),('domain',))
             return dict(domain=domain,**real_signs(x,number))
