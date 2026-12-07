@@ -1,0 +1,83 @@
+{
+  "cpu_s": 0.38762873200000003,
+  "panels": {
+    "dense": {
+      "cases": 192,
+      "cert_branch_work": 0,
+      "cert_budget_unresolved": 0,
+      "naive_budget_unresolved": 148,
+      "path:complete-prefix": 192,
+      "reference_branch_work": 25332,
+      "unexpected": 0
+    },
+    "general": {
+      "cases": 192,
+      "cert_branch_work": 50606,
+      "cert_budget_unresolved": 181,
+      "naive_budget_unresolved": 181,
+      "path:search": 192,
+      "reference_branch_work": 50606,
+      "unexpected": 0
+    },
+    "off-grid": {
+      "cases": 192,
+      "cert_branch_work": 0,
+      "cert_budget_unresolved": 0,
+      "naive_budget_unresolved": 180,
+      "path:gcd": 192,
+      "reference_branch_work": 49974,
+      "unexpected": 0
+    },
+    "sparse": {
+      "cases": 192,
+      "cert_branch_work": 52402,
+      "cert_budget_unresolved": 182,
+      "naive_budget_unresolved": 182,
+      "path:complete-prefix": 1,
+      "path:interval": 4,
+      "path:search": 187,
+      "reference_branch_work": 52432,
+      "unexpected": 0
+    }
+  },
+  "peak_mib": 11.5,
+  "scale": [
+    {
+      "bounded_dp_status": "unresolved",
+      "bounded_dp_time_s": 0.00012864200016338145,
+      "cert_path": "complete-prefix",
+      "cert_status": "proved",
+      "cert_time_s": 7.750600025246968e-05,
+      "n": 256,
+      "value": [
+        401,
+        401
+      ]
+    },
+    {
+      "bounded_dp_status": "unresolved",
+      "bounded_dp_time_s": 0.00018076000014843885,
+      "cert_path": "complete-prefix",
+      "cert_status": "proved",
+      "cert_time_s": 0.0001349909998680232,
+      "n": 512,
+      "value": [
+        785,
+        785
+      ]
+    },
+    {
+      "bounded_dp_status": "unresolved",
+      "bounded_dp_time_s": 0.0003779829999075446,
+      "cert_path": "complete-prefix",
+      "cert_status": "proved",
+      "cert_time_s": 0.0004869159997724637,
+      "n": 1536,
+      "value": [
+        2321,
+        2321
+      ]
+    }
+  ],
+  "wall_s": 0.38765019299989945
+}
