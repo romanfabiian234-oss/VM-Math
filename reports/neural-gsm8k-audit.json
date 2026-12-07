@@ -1,0 +1,80 @@
+{
+  "full": 1319,
+  "fixed_sample": 320,
+  "remainder": 999,
+  "simple_controls": {
+    "train_modal_answer": {
+      "all": 35,
+      "sample": 8,
+      "other": 27
+    },
+    "first_numeric_mention": {
+      "all": 22,
+      "sample": 3,
+      "other": 19
+    },
+    "last_numeric_mention": {
+      "all": 30,
+      "sample": 3,
+      "other": 27
+    }
+  },
+  "models": {
+    "answer": {
+      "all": {
+        "n": 1319,
+        "correct": 26,
+        "valid_numeric": 1318,
+        "unfinished": 1,
+        "indices_sha256": "341008cdd52e38be5038bcbbe3549c1bac3c98b34d5530179eb55c5754413531"
+      },
+      "sample": 7,
+      "other": 19,
+      "eval_wall_seconds": 5.432319829999869,
+      "weights_sha256": "4d874c5b1514f094232c12ed72f31af47b3c97038877f51cab4d40858fa67a46"
+    },
+    "aux": {
+      "all": {
+        "n": 1319,
+        "correct": 37,
+        "valid_numeric": 1316,
+        "unfinished": 3,
+        "indices_sha256": "341008cdd52e38be5038bcbbe3549c1bac3c98b34d5530179eb55c5754413531"
+      },
+      "sample": 7,
+      "other": 30,
+      "eval_wall_seconds": 4.889016912999978,
+      "weights_sha256": "8db4499cdbadeb800aea20b403aa48f05552c68cede0e2c492680c2ac65f3474"
+    },
+    "process": {
+      "all": {
+        "n": 1319,
+        "correct": 29,
+        "valid_numeric": 1318,
+        "unfinished": 0,
+        "indices_sha256": "341008cdd52e38be5038bcbbe3549c1bac3c98b34d5530179eb55c5754413531"
+      },
+      "sample": 8,
+      "other": 21,
+      "eval_wall_seconds": 4.5945094230000905,
+      "weights_sha256": "1910eb387e50514e6784ca40e75f6e83c912dad56636ac95b6bfc6631bda68a4"
+    }
+  },
+  "jointly_correct": {
+    "answer": {
+      "answer": 26,
+      "aux": 1,
+      "process": 0
+    },
+    "aux": {
+      "answer": 1,
+      "aux": 37,
+      "process": 4
+    },
+    "process": {
+      "answer": 0,
+      "aux": 4,
+      "process": 29
+    }
+  }
+}
