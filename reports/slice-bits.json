@@ -1,0 +1,83 @@
+{
+  "cpu_s": 1.627624009,
+  "peak_mib": 34.57421875,
+  "scale": [
+    {
+      "exact": true,
+      "full_forward_s": 4.698000066127861e-05,
+      "nominal_dual_head_bits": 4096,
+      "preprocess_s": 8.278299992525717e-05,
+      "repeated_backward_s": 0.00029704200005653547,
+      "shape": "sparse",
+      "single_back_s": 1.5112000255612656e-05,
+      "single_neural_s": 0.012689145999502216,
+      "steps": 500,
+      "width": 64
+    },
+    {
+      "exact": true,
+      "full_forward_s": 0.0001756209994709934,
+      "nominal_dual_head_bits": 4096,
+      "preprocess_s": 0.00015869600065343548,
+      "repeated_backward_s": 0.0015475129994229064,
+      "shape": "dense",
+      "single_back_s": 2.7721000151359476e-05,
+      "single_neural_s": 0.015151531999435974,
+      "steps": 500,
+      "width": 64
+    },
+    {
+      "exact": true,
+      "full_forward_s": 0.00017137499980890425,
+      "nominal_dual_head_bits": 25600,
+      "preprocess_s": 0.00031757200031279353,
+      "repeated_backward_s": 0.0023983199998838245,
+      "shape": "sparse",
+      "single_back_s": 1.843799964262871e-05,
+      "single_neural_s": 0.049525634000019636,
+      "steps": 1800,
+      "width": 160
+    },
+    {
+      "exact": true,
+      "full_forward_s": 0.0007366170002569561,
+      "nominal_dual_head_bits": 25600,
+      "preprocess_s": 0.0005822070006615832,
+      "repeated_backward_s": 0.016167945000233885,
+      "shape": "dense",
+      "single_back_s": 0.00010298300003341865,
+      "single_neural_s": 0.05670349800038821,
+      "steps": 1800,
+      "width": 160
+    },
+    {
+      "exact": true,
+      "full_forward_s": 0.0003718230000231415,
+      "nominal_dual_head_bits": 262144,
+      "preprocess_s": 0.0007596909999847412,
+      "repeated_backward_s": 0.027662091999445693,
+      "shape": "sparse",
+      "single_back_s": 0.00015364899991254788,
+      "single_neural_s": 0.10455281699978514,
+      "steps": 3000,
+      "width": 512
+    },
+    {
+      "exact": true,
+      "full_forward_s": 0.00163315000008879,
+      "nominal_dual_head_bits": 262144,
+      "preprocess_s": 0.0012994140006412636,
+      "repeated_backward_s": 0.0848781839995354,
+      "shape": "dense",
+      "single_back_s": 0.00019184499979019165,
+      "single_neural_s": 0.12056181600019045,
+      "steps": 3000,
+      "width": 512
+    }
+  ],
+  "smoke": {
+    "cases": 160,
+    "correct": 160
+  },
+  "wall_s": 1.6319214770001054
+}
