@@ -14,9 +14,9 @@ from group_phase import Phase,benchmark,tree_eval
 from train import atomic_npz
 
 
-def partitions(n):
-    sub,a,b,y,train,table,meta=benchmark(n)
-    g=torch.Generator().manual_seed(8321+n)
+def partitions(n, problem_seed=None):
+    sub,a,b,y,train,table,meta=benchmark(n,problem_seed)
+    g=torch.Generator().manual_seed(8321+n if problem_seed is None else problem_seed+6592)
     draw=torch.rand((n,n),generator=g)
     a1,b1=torch.minimum(a,b),torch.maximum(a,b)
     dev=train & (draw[a1,b1]<.18)
@@ -63,14 +63,15 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--weights-dir",type=Path)
-    p.add_argument("--mod",type=int,default=61,choices=(17,31,61))
+    p.add_argument("--mod",type=int,default=61,choices=(17,31,61,127))
     p.add_argument("--steps",type=int,default=2400)
+    p.add_argument("--problem-seed",type=int,help="New opaque ID permutation and pair grouping")
     args=p.parse_args()
     if not (100<=args.steps<=3200 and args.steps%4==0):
         p.error("steps must be divisible by four and between 100 and 3200")
     torch.set_num_threads(1)
-    split=partitions(args.mod)
-    result={"mod":args.mod,"steps_per_arm":args.steps,"group_rule":"unordered operand pair across both ops and orientations",
+    split=partitions(args.mod,args.problem_seed)
+    result={"mod":args.mod,"problem_seed":args.problem_seed,"steps_per_arm":args.steps,"group_rule":"unordered operand pair across both ops and orientations",
             "train_n":int(split[4].sum()),"dev_n":int(split[5].sum()),"test_n":int(split[6].sum()),"replicates":[]}
     for seed in (7,23,47,71,83,107):
         single,one=fit(args.mod,seed,args.steps,split)
@@ -85,7 +86,7 @@ def main():
         result["replicates"].append({"anchor_seed":seed,"single":one,"restart_selected":win,"restarts":short})
         if args.weights_dir:
             for tag,r,m in [("long",one,single),*((f"short{i}",r,m) for i,(r,m) in enumerate(zip(short,models)))]:
-                atomic_npz(args.weights_dir/f"restart-{args.mod}-{seed}-{tag}.npz",
+                atomic_npz(args.weights_dir/(f"restart-{args.mod}-{args.problem_seed}-{seed}-{tag}.npz" if args.problem_seed is not None else f"restart-{args.mod}-{seed}-{tag}.npz"),
                            {"angle":m.angle.detach().numpy(),"meta":json.dumps({"schema":1,"seed":r["seed"],"mod":args.mod,"arm":tag})})
         result["peak_rss_mib"]=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024
         args.out.write_text(json.dumps(result,indent=2)+"\n")

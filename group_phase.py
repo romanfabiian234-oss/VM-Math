@@ -38,9 +38,10 @@ class Dense(nn.Module):
         return self.f(torch.cat((self.emb(a),self.emb(b),sub.float()[...,None]),-1))
 
 
-def benchmark(n):
+def benchmark(n, problem_seed=None):
     # The model sees only permuted symbols. Numeric arithmetic here is oracle only.
-    generator=torch.Generator().manual_seed(1729+n)
+    problem_seed=1729+n if problem_seed is None else problem_seed
+    generator=torch.Generator().manual_seed(problem_seed)
     perm=torch.randperm(n,generator=generator)
     hold=torch.rand((n,n),generator=generator)<.27
     low,high=torch.meshgrid(torch.arange(n),torch.arange(n),indexing='ij')
@@ -49,7 +50,7 @@ def benchmark(n):
     table=perm[table]
     ops,a,b=torch.cartesian_prod(torch.arange(2),torch.arange(n),torch.arange(n)).T
     train=~held[a,b]
-    meta={'n':n,'symbols_seed':1729+n,'group_split':'same unordered pair for both ops and directions','held':int((~train).sum())}
+    meta={'n':n,'symbols_seed':problem_seed,'group_split':'same unordered pair for both ops and directions','held':int((~train).sum())}
     return ops.bool(),a,b,table[ops.long(),a,b],train,table,meta
 
 

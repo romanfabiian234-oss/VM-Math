@@ -1,0 +1,3159 @@
+{
+  "scaffolds_sha256": "c29974e7a84f60b1be8c0e6a92286d9fade886f18d05d161b693b066bf2175d4",
+  "dev_n": 67,
+  "test_n": 168,
+  "test_role_combinations": [
+    "",
+    "broken-contract",
+    "discount,shipping,irrelevant",
+    "discount,tax",
+    "discount,tax,shipping,irrelevant",
+    "tax,irrelevant"
+  ],
+  "rules": {
+    "n": 168,
+    "correct": 105,
+    "returned": 105,
+    "false_accept": 0,
+    "negative_count": 3,
+    "plan_hits": 105,
+    "fails": [
+      {
+        "group": "discount,tax",
+        "expected": "825/4",
+        "answer": "None",
+        "pred_roles": null,
+        "gold_roles": [
+          "quantity",
+          "tax",
+          "price",
+          "discount"
+        ]
+      },
+      {
+        "group": "discount,tax",
+        "expected": "165/4",
+        "answer": "None",
+        "pred_roles": null,
+        "gold_roles": [
+          "quantity",
+          "tax",
+          "price",
+          "discount"
+        ]
+      },
+      {
+        "group": "discount,tax",
+        "expected": "429/2",
+        "answer": "None",
+        "pred_roles": null,
+        "gold_roles": [
+          "quantity",
+          "tax",
+          "price",
+          "discount"
+        ]
+      },
+      {
+        "group": "discount,tax",
+        "expected": "503/4",
+        "answer": "None",
+        "pred_roles": null,
+        "gold_roles": [
+          "discount",
+          "quantity",
+          "tax",
+          "price"
+        ]
+      },
+      {
+        "group": "discount,tax",
+        "expected": "21629/400",
+        "answer": "None",
+        "pred_roles": null,
+        "gold_roles": [
+          "discount",
+          "quantity",
+          "tax",
+          "price"
+        ]
+      },
+      {
+        "group": "discount,tax",
+        "expected": "831459/8000",
+        "answer": "None",
+        "pred_roles": null,
+        "gold_roles": [
+          "discount",
+          "quantity",
+          "tax",
+          "price"
+        ]
+      },
+      {
+        "group": "discount,tax",
+        "expected": "477/5",
+        "answer": "None",
+        "pred_roles": null,
+        "gold_roles": [
+          "quantity",
+          "tax",
+          "discount",
+          "price"
+        ]
+      },
+      {
+        "group": "discount,tax",
+        "expected": "477/25",
+        "answer": "None",
+        "pred_roles": null,
+        "gold_roles": [
+          "quantity",
+          "tax",
+          "discount",
+          "price"
+        ]
+      },
+      {
+        "group": "discount,tax",
+        "expected": "12879/125",
+        "answer": "None",
+        "pred_roles": null,
+        "gold_roles": [
+          "quantity",
+          "tax",
+          "discount",
+          "price"
+        ]
+      },
+      {
+        "group": "discount,tax",
+        "expected": "3418/25",
+        "answer": "None",
+        "pred_roles": null,
+        "gold_roles": [
+          "quantity",
+          "price",
+          "tax",
+          "discount"
+        ]
+      }
+    ],
+    "wall_s": 0.0031740349998017336
+  },
+  "runs": [
+    {
+      "seed": 7,
+      "ordered": false,
+      "p": 0.25,
+      "margin": 0.0,
+      "train_cpu_s": 0.042128311,
+      "train_wall_s": 0.042128358000127264,
+      "selective_test_wall_s": 0.02411818000018684,
+      "greedy": {
+        "n": 168,
+        "correct": 0,
+        "returned": 0,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 0,
+        "fails": [
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "5137/10",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "quantity"
+            ],
+            "gold_roles": [
+              "quantity",
+              "price"
+            ]
+          }
+        ]
+      },
+      "constrained": {
+        "n": 168,
+        "correct": 132,
+        "returned": 165,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 132,
+        "fails": [
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "54689/100",
+            "answer": "7089/25",
+            "pred_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price",
+              "shipping"
+            ],
+            "gold_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "164067/1000",
+            "answer": "21267/250",
+            "pred_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price",
+              "shipping"
+            ],
+            "gold_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "399503/1000",
+            "answer": "115331/500",
+            "pred_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price",
+              "shipping"
+            ],
+            "gold_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "61999/100",
+            "answer": "4726/25",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "61999/500",
+            "answer": "4726/125",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "63389/125",
+            "answer": "93851/500",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "15723/50",
+            "answer": "3483/50",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "31446/625",
+            "answer": "6966/625",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "670041/2500",
+            "answer": "189961/2500",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "3848/25",
+            "answer": "4441/25",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          }
+        ]
+      },
+      "selected": {
+        "n": 168,
+        "correct": 0,
+        "returned": 0,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 0,
+        "fails": [
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "5137/10",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "quantity",
+              "price"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 23,
+      "ordered": false,
+      "p": 0.25,
+      "margin": 0.0,
+      "train_cpu_s": 0.024459181999999968,
+      "train_wall_s": 0.024456803000020955,
+      "selective_test_wall_s": 0.020339875999979995,
+      "greedy": {
+        "n": 168,
+        "correct": 0,
+        "returned": 0,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 0,
+        "fails": [
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "5137/10",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "quantity"
+            ],
+            "gold_roles": [
+              "quantity",
+              "price"
+            ]
+          }
+        ]
+      },
+      "constrained": {
+        "n": 168,
+        "correct": 138,
+        "returned": 165,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 138,
+        "fails": [
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "20388/25",
+            "answer": "10324/25",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "168201/625",
+            "answer": "85173/625",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "1430521/2500",
+            "answer": "819133/2500",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "15723/50",
+            "answer": "3483/50",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "31446/625",
+            "answer": "6966/625",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "670041/2500",
+            "answer": "189961/2500",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "3848/25",
+            "answer": "4441/25",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "36556/625",
+            "answer": "84379/1250",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "349601/2500",
+            "answer": "185771/1250",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "453/5",
+            "answer": "2369/10",
+            "pred_roles": [
+              "discount",
+              "price",
+              "irrelevant",
+              "shipping",
+              "quantity"
+            ],
+            "gold_roles": [
+              "discount",
+              "shipping",
+              "irrelevant",
+              "price",
+              "quantity"
+            ]
+          }
+        ]
+      },
+      "selected": {
+        "n": 168,
+        "correct": 0,
+        "returned": 0,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 0,
+        "fails": [
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "5137/10",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "quantity",
+              "price"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 47,
+      "ordered": false,
+      "p": 0.0,
+      "margin": 0.4,
+      "train_cpu_s": 0.023672643999999965,
+      "train_wall_s": 0.02367170399998031,
+      "selective_test_wall_s": 0.019684640999912517,
+      "greedy": {
+        "n": 168,
+        "correct": 0,
+        "returned": 0,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 0,
+        "fails": [
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "5137/10",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "quantity"
+            ],
+            "gold_roles": [
+              "quantity",
+              "price"
+            ]
+          }
+        ]
+      },
+      "constrained": {
+        "n": 168,
+        "correct": 138,
+        "returned": 165,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 138,
+        "fails": [
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "20388/25",
+            "answer": "10324/25",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "168201/625",
+            "answer": "85173/625",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "1430521/2500",
+            "answer": "819133/2500",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "15723/50",
+            "answer": "3483/50",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "31446/625",
+            "answer": "6966/625",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "670041/2500",
+            "answer": "189961/2500",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "3848/25",
+            "answer": "4441/25",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "36556/625",
+            "answer": "84379/1250",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "349601/2500",
+            "answer": "185771/1250",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "453/5",
+            "answer": "2369/10",
+            "pred_roles": [
+              "discount",
+              "price",
+              "irrelevant",
+              "shipping",
+              "quantity"
+            ],
+            "gold_roles": [
+              "discount",
+              "shipping",
+              "irrelevant",
+              "price",
+              "quantity"
+            ]
+          }
+        ]
+      },
+      "selected": {
+        "n": 168,
+        "correct": 99,
+        "returned": 126,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 99,
+        "fails": [
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "20388/25",
+            "answer": "10324/25",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "168201/625",
+            "answer": "85173/625",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "1430521/2500",
+            "answer": "819133/2500",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "3444/25",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "irrelevant",
+              "discount",
+              "shipping",
+              "quantity",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "44772/625",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "irrelevant",
+              "discount",
+              "shipping",
+              "quantity",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "93881/1250",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "irrelevant",
+              "discount",
+              "shipping",
+              "quantity",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "54689/100",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "164067/1000",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "399503/1000",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "61999/100",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 7,
+      "ordered": true,
+      "p": 0.0,
+      "margin": 0.4,
+      "train_cpu_s": 0.024305643999999904,
+      "train_wall_s": 0.024303636000013285,
+      "selective_test_wall_s": 0.030629491000127018,
+      "greedy": {
+        "n": 168,
+        "correct": 0,
+        "returned": 0,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 0,
+        "fails": [
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "tax"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "tax"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "tax"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "tax"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "tax"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "tax"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "5137/10",
+            "answer": "None",
+            "pred_roles": [
+              "tax",
+              "quantity"
+            ],
+            "gold_roles": [
+              "quantity",
+              "price"
+            ]
+          }
+        ]
+      },
+      "constrained": {
+        "n": 168,
+        "correct": 144,
+        "returned": 165,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 144,
+        "fails": [
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "54689/100",
+            "answer": "7089/25",
+            "pred_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price",
+              "shipping"
+            ],
+            "gold_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "164067/1000",
+            "answer": "21267/250",
+            "pred_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price",
+              "shipping"
+            ],
+            "gold_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "399503/1000",
+            "answer": "115331/500",
+            "pred_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price",
+              "shipping"
+            ],
+            "gold_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "61999/100",
+            "answer": "4726/25",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "61999/500",
+            "answer": "4726/125",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "63389/125",
+            "answer": "93851/500",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "18621/50",
+            "answer": "11529/100",
+            "pred_roles": [
+              "irrelevant",
+              "quantity",
+              "discount",
+              "price",
+              "shipping"
+            ],
+            "gold_roles": [
+              "irrelevant",
+              "quantity",
+              "discount",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "428283/5000",
+            "answer": "265167/10000",
+            "pred_roles": [
+              "irrelevant",
+              "quantity",
+              "discount",
+              "price",
+              "shipping"
+            ],
+            "gold_roles": [
+              "irrelevant",
+              "quantity",
+              "discount",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "1497867/5000",
+            "answer": "1301533/10000",
+            "pred_roles": [
+              "irrelevant",
+              "quantity",
+              "discount",
+              "price",
+              "shipping"
+            ],
+            "gold_roles": [
+              "irrelevant",
+              "quantity",
+              "discount",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "3603/10",
+            "answer": "3978/5",
+            "pred_roles": [
+              "irrelevant",
+              "shipping",
+              "quantity",
+              "discount",
+              "price"
+            ],
+            "gold_roles": [
+              "irrelevant",
+              "price",
+              "quantity",
+              "discount",
+              "shipping"
+            ]
+          }
+        ]
+      },
+      "selected": {
+        "n": 168,
+        "correct": 111,
+        "returned": 111,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 111,
+        "fails": [
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "54689/100",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "164067/1000",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "399503/1000",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "quantity",
+              "discount",
+              "irrelevant",
+              "shipping",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "61999/100",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "61999/500",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "63389/125",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "discount",
+              "irrelevant",
+              "price"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "15723/50",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "31446/625",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "670041/2500",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "3848/25",
+            "answer": "None",
+            "pred_roles": null,
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 23,
+      "ordered": true,
+      "p": 0.0,
+      "margin": 0.4,
+      "train_cpu_s": 0.02471600400000007,
+      "train_wall_s": 0.02471371599995109,
+      "selective_test_wall_s": 0.02977397699987705,
+      "greedy": {
+        "n": 168,
+        "correct": 0,
+        "returned": 0,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 0,
+        "fails": [
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "5137/10",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "quantity"
+            ],
+            "gold_roles": [
+              "quantity",
+              "price"
+            ]
+          }
+        ]
+      },
+      "constrained": {
+        "n": 168,
+        "correct": 138,
+        "returned": 165,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 138,
+        "fails": [
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "20388/25",
+            "answer": "10324/25",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "168201/625",
+            "answer": "85173/625",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "1430521/2500",
+            "answer": "819133/2500",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "15723/50",
+            "answer": "3483/50",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "31446/625",
+            "answer": "6966/625",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "670041/2500",
+            "answer": "189961/2500",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "3848/25",
+            "answer": "4441/25",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "36556/625",
+            "answer": "84379/1250",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "349601/2500",
+            "answer": "185771/1250",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "453/5",
+            "answer": "2369/10",
+            "pred_roles": [
+              "discount",
+              "price",
+              "irrelevant",
+              "shipping",
+              "quantity"
+            ],
+            "gold_roles": [
+              "discount",
+              "shipping",
+              "irrelevant",
+              "price",
+              "quantity"
+            ]
+          }
+        ]
+      },
+      "selected": {
+        "n": 168,
+        "correct": 117,
+        "returned": 144,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 117,
+        "fails": [
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "20388/25",
+            "answer": "10324/25",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "168201/625",
+            "answer": "85173/625",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "1430521/2500",
+            "answer": "819133/2500",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "15723/50",
+            "answer": "3483/50",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "31446/625",
+            "answer": "6966/625",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "670041/2500",
+            "answer": "189961/2500",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "3848/25",
+            "answer": "4441/25",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "36556/625",
+            "answer": "84379/1250",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "349601/2500",
+            "answer": "185771/1250",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "453/5",
+            "answer": "2369/10",
+            "pred_roles": [
+              "discount",
+              "price",
+              "irrelevant",
+              "shipping",
+              "quantity"
+            ],
+            "gold_roles": [
+              "discount",
+              "shipping",
+              "irrelevant",
+              "price",
+              "quantity"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 47,
+      "ordered": true,
+      "p": 0.0,
+      "margin": 0.4,
+      "train_cpu_s": 0.024625408999999987,
+      "train_wall_s": 0.02462501400009387,
+      "selective_test_wall_s": 0.030119533000060983,
+      "greedy": {
+        "n": 168,
+        "correct": 0,
+        "returned": 0,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 0,
+        "fails": [
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": [
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "2339/25",
+            "answer": "None",
+            "pred_roles": [
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "278/5",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "0",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "853/100",
+            "answer": "None",
+            "pred_roles": [
+              "quantity",
+              "quantity"
+            ],
+            "gold_roles": [
+              "price",
+              "quantity"
+            ]
+          },
+          {
+            "group": "",
+            "expected": "5137/10",
+            "answer": "None",
+            "pred_roles": [
+              "discount",
+              "quantity"
+            ],
+            "gold_roles": [
+              "quantity",
+              "price"
+            ]
+          }
+        ]
+      },
+      "constrained": {
+        "n": 168,
+        "correct": 138,
+        "returned": 165,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 138,
+        "fails": [
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "20388/25",
+            "answer": "10324/25",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "168201/625",
+            "answer": "85173/625",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "1430521/2500",
+            "answer": "819133/2500",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "15723/50",
+            "answer": "3483/50",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "31446/625",
+            "answer": "6966/625",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "670041/2500",
+            "answer": "189961/2500",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "3848/25",
+            "answer": "4441/25",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "36556/625",
+            "answer": "84379/1250",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "349601/2500",
+            "answer": "185771/1250",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "453/5",
+            "answer": "2369/10",
+            "pred_roles": [
+              "discount",
+              "price",
+              "irrelevant",
+              "shipping",
+              "quantity"
+            ],
+            "gold_roles": [
+              "discount",
+              "shipping",
+              "irrelevant",
+              "price",
+              "quantity"
+            ]
+          }
+        ]
+      },
+      "selected": {
+        "n": 168,
+        "correct": 138,
+        "returned": 165,
+        "false_accept": 0,
+        "negative_count": 3,
+        "plan_hits": 138,
+        "fails": [
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "20388/25",
+            "answer": "10324/25",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "168201/625",
+            "answer": "85173/625",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "1430521/2500",
+            "answer": "819133/2500",
+            "pred_roles": [
+              "quantity",
+              "irrelevant",
+              "price",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "15723/50",
+            "answer": "3483/50",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "31446/625",
+            "answer": "6966/625",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "670041/2500",
+            "answer": "189961/2500",
+            "pred_roles": [
+              "price",
+              "quantity",
+              "irrelevant",
+              "shipping",
+              "discount"
+            ],
+            "gold_roles": [
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "price",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "3848/25",
+            "answer": "4441/25",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "36556/625",
+            "answer": "84379/1250",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "349601/2500",
+            "answer": "185771/1250",
+            "pred_roles": [
+              "shipping",
+              "price",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ],
+            "gold_roles": [
+              "price",
+              "shipping",
+              "quantity",
+              "irrelevant",
+              "discount"
+            ]
+          },
+          {
+            "group": "discount,shipping,irrelevant",
+            "expected": "453/5",
+            "answer": "2369/10",
+            "pred_roles": [
+              "discount",
+              "price",
+              "irrelevant",
+              "shipping",
+              "quantity"
+            ],
+            "gold_roles": [
+              "discount",
+              "shipping",
+              "irrelevant",
+              "price",
+              "quantity"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "peak_rss_mib": 28.265625
+}
