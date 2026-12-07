@@ -1,0 +1,63 @@
+{
+  "cpu_s": 2.648380907,
+  "modules": {
+    "polynomial_roots": {
+      "metrics": {
+        "exact": {
+          "reason_factor_search_budget": 32,
+          "reason_factorization_request": 71,
+          "refused": 103,
+          "right": 97,
+          "total": 200
+        },
+        "sympy": {
+          "reason_factorization_request": 71,
+          "refused": 71,
+          "right": 129,
+          "total": 200
+        }
+      },
+      "source": {
+        "dropped": 56,
+        "numpy_version": "1.26.4",
+        "seed": 8481,
+        "sha256": "bae5c2191e404e804daa22c0ce2655bafb6bc954f663acf3c1f1e0f09e99c4b7",
+        "sympy_version": "1.14.0"
+      },
+      "wall_s": {
+        "exact": 0.12237328399737635,
+        "sympy": 0.13380085300059363
+      }
+    },
+    "polynomial_roots_composed": {
+      "metrics": {
+        "exact": {
+          "reason_factorization_request": 9,
+          "reason_unsupported_envelope": 105,
+          "refused": 114,
+          "right": 6,
+          "total": 120
+        },
+        "sympy": {
+          "reason_factorization_request": 9,
+          "reason_unsupported_envelope": 105,
+          "refused": 114,
+          "right": 6,
+          "total": 120
+        }
+      },
+      "source": {
+        "dropped": 31,
+        "numpy_version": "1.26.4",
+        "seed": 9327,
+        "sha256": "47a0a896182af8a98d61a98dccd3addacc739e9fbe47f9275ed9a37591e62ce4",
+        "sympy_version": "1.14.0"
+      },
+      "wall_s": {
+        "exact": 0.004607689000295068,
+        "sympy": 0.005836888999965595
+      }
+    }
+  },
+  "rss_mib": 74.4921875
+}
