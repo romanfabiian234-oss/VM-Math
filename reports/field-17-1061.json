@@ -1,0 +1,783 @@
+{
+  "p": 17,
+  "problem": 1061,
+  "zero_learned_id": 9,
+  "pairs_train_dev_test": [
+    179,
+    34,
+    76
+  ],
+  "trials": [
+    {
+      "seed": 71,
+      "kind": "dense",
+      "restarts": 1,
+      "steps_each": 1600,
+      "params": 2393,
+      "chosen": 0,
+      "dev_counts": [
+        1
+      ],
+      "test_ops_add_mul_sub_div": [
+        [
+          0,
+          76
+        ],
+        [
+          6,
+          76
+        ]
+      ],
+      "test_trees": {
+        "mixed-2": {
+          "valid_correct": 61,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-4": {
+          "valid_correct": 38,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-6": {
+          "valid_correct": 37,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-2": {
+          "valid_correct": 36,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-4": {
+          "valid_correct": 32,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-6": {
+          "valid_correct": 35,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        }
+      }
+    },
+    {
+      "seed": 71,
+      "kind": "dual",
+      "restarts": 1,
+      "steps_each": 1600,
+      "params": 33,
+      "chosen": 0,
+      "dev_counts": [
+        68
+      ],
+      "test_ops_add_mul_sub_div": [
+        [
+          76,
+          76
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          76,
+          76
+        ]
+      ],
+      "test_trees": {
+        "mixed-2": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-4": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-6": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-2": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-4": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-6": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "inverse-2": {
+          "valid_correct": 491,
+          "valid_n": 491,
+          "invalid_refused": 21,
+          "invalid_n": 21,
+          "false_refusals": 0
+        },
+        "inverse-4": {
+          "valid_correct": 434,
+          "valid_n": 434,
+          "invalid_refused": 78,
+          "invalid_n": 78,
+          "false_refusals": 0
+        },
+        "inverse-6": {
+          "valid_correct": 216,
+          "valid_n": 216,
+          "invalid_refused": 296,
+          "invalid_n": 296,
+          "false_refusals": 0
+        }
+      }
+    },
+    {
+      "seed": 71,
+      "kind": "dual",
+      "restarts": 4,
+      "steps_each": 400,
+      "params": 33,
+      "chosen": 0,
+      "dev_counts": [
+        68,
+        40,
+        68,
+        54
+      ],
+      "test_ops_add_mul_sub_div": [
+        [
+          76,
+          76
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          76,
+          76
+        ]
+      ],
+      "test_trees": {
+        "mixed-2": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-4": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-6": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-2": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-4": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-6": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "inverse-2": {
+          "valid_correct": 491,
+          "valid_n": 491,
+          "invalid_refused": 21,
+          "invalid_n": 21,
+          "false_refusals": 0
+        },
+        "inverse-4": {
+          "valid_correct": 434,
+          "valid_n": 434,
+          "invalid_refused": 78,
+          "invalid_n": 78,
+          "false_refusals": 0
+        },
+        "inverse-6": {
+          "valid_correct": 216,
+          "valid_n": 216,
+          "invalid_refused": 296,
+          "invalid_n": 296,
+          "false_refusals": 0
+        }
+      }
+    },
+    {
+      "seed": 133,
+      "kind": "dense",
+      "restarts": 1,
+      "steps_each": 1600,
+      "params": 2393,
+      "chosen": 0,
+      "dev_counts": [
+        5
+      ],
+      "test_ops_add_mul_sub_div": [
+        [
+          1,
+          76
+        ],
+        [
+          6,
+          76
+        ]
+      ],
+      "test_trees": {
+        "mixed-2": {
+          "valid_correct": 48,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-4": {
+          "valid_correct": 36,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-6": {
+          "valid_correct": 62,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-2": {
+          "valid_correct": 25,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-4": {
+          "valid_correct": 31,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-6": {
+          "valid_correct": 27,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        }
+      }
+    },
+    {
+      "seed": 133,
+      "kind": "dual",
+      "restarts": 1,
+      "steps_each": 1600,
+      "params": 33,
+      "chosen": 0,
+      "dev_counts": [
+        42
+      ],
+      "test_ops_add_mul_sub_div": [
+        [
+          76,
+          76
+        ],
+        [
+          10,
+          76
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          12,
+          76
+        ]
+      ],
+      "test_trees": {
+        "mixed-2": {
+          "valid_correct": 127,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-4": {
+          "valid_correct": 61,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-6": {
+          "valid_correct": 73,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-2": {
+          "valid_correct": 30,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-4": {
+          "valid_correct": 22,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-6": {
+          "valid_correct": 21,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "inverse-2": {
+          "valid_correct": 117,
+          "valid_n": 491,
+          "invalid_refused": 21,
+          "invalid_n": 21,
+          "false_refusals": 0
+        },
+        "inverse-4": {
+          "valid_correct": 42,
+          "valid_n": 434,
+          "invalid_refused": 71,
+          "invalid_n": 78,
+          "false_refusals": 11
+        },
+        "inverse-6": {
+          "valid_correct": 20,
+          "valid_n": 216,
+          "invalid_refused": 265,
+          "invalid_n": 296,
+          "false_refusals": 31
+        }
+      }
+    },
+    {
+      "seed": 133,
+      "kind": "dual",
+      "restarts": 4,
+      "steps_each": 400,
+      "params": 33,
+      "chosen": 1,
+      "dev_counts": [
+        38,
+        68,
+        68,
+        14
+      ],
+      "test_ops_add_mul_sub_div": [
+        [
+          76,
+          76
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          76,
+          76
+        ]
+      ],
+      "test_trees": {
+        "mixed-2": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-4": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-6": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-2": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-4": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-6": {
+          "valid_correct": 512,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "inverse-2": {
+          "valid_correct": 491,
+          "valid_n": 491,
+          "invalid_refused": 21,
+          "invalid_n": 21,
+          "false_refusals": 0
+        },
+        "inverse-4": {
+          "valid_correct": 434,
+          "valid_n": 434,
+          "invalid_refused": 78,
+          "invalid_n": 78,
+          "false_refusals": 0
+        },
+        "inverse-6": {
+          "valid_correct": 216,
+          "valid_n": 216,
+          "invalid_refused": 296,
+          "invalid_n": 296,
+          "false_refusals": 0
+        }
+      }
+    },
+    {
+      "seed": 419,
+      "kind": "dense",
+      "restarts": 1,
+      "steps_each": 1600,
+      "params": 2393,
+      "chosen": 0,
+      "dev_counts": [
+        2
+      ],
+      "test_ops_add_mul_sub_div": [
+        [
+          2,
+          76
+        ],
+        [
+          3,
+          76
+        ]
+      ],
+      "test_trees": {
+        "mixed-2": {
+          "valid_correct": 51,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-4": {
+          "valid_correct": 31,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-6": {
+          "valid_correct": 41,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-2": {
+          "valid_correct": 30,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-4": {
+          "valid_correct": 31,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-6": {
+          "valid_correct": 29,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        }
+      }
+    },
+    {
+      "seed": 419,
+      "kind": "dual",
+      "restarts": 1,
+      "steps_each": 1600,
+      "params": 33,
+      "chosen": 0,
+      "dev_counts": [
+        24
+      ],
+      "test_ops_add_mul_sub_div": [
+        [
+          4,
+          76
+        ],
+        [
+          25,
+          76
+        ],
+        [
+          6,
+          76
+        ],
+        [
+          43,
+          76
+        ]
+      ],
+      "test_trees": {
+        "mixed-2": {
+          "valid_correct": 63,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-4": {
+          "valid_correct": 42,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-6": {
+          "valid_correct": 39,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-2": {
+          "valid_correct": 26,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-4": {
+          "valid_correct": 23,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-6": {
+          "valid_correct": 26,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "inverse-2": {
+          "valid_correct": 66,
+          "valid_n": 491,
+          "invalid_refused": 18,
+          "invalid_n": 21,
+          "false_refusals": 0
+        },
+        "inverse-4": {
+          "valid_correct": 34,
+          "valid_n": 434,
+          "invalid_refused": 52,
+          "invalid_n": 78,
+          "false_refusals": 0
+        },
+        "inverse-6": {
+          "valid_correct": 18,
+          "valid_n": 216,
+          "invalid_refused": 205,
+          "invalid_n": 296,
+          "false_refusals": 0
+        }
+      }
+    },
+    {
+      "seed": 419,
+      "kind": "dual",
+      "restarts": 4,
+      "steps_each": 400,
+      "params": 33,
+      "chosen": 1,
+      "dev_counts": [
+        22,
+        42,
+        6,
+        42
+      ],
+      "test_ops_add_mul_sub_div": [
+        [
+          76,
+          76
+        ],
+        [
+          28,
+          76
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          36,
+          76
+        ]
+      ],
+      "test_trees": {
+        "mixed-2": {
+          "valid_correct": 253,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-4": {
+          "valid_correct": 104,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "mixed-6": {
+          "valid_correct": 82,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-2": {
+          "valid_correct": 69,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-4": {
+          "valid_correct": 39,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "alternating-6": {
+          "valid_correct": 27,
+          "valid_n": 512,
+          "invalid_refused": 0,
+          "invalid_n": 0,
+          "false_refusals": 0
+        },
+        "inverse-2": {
+          "valid_correct": 250,
+          "valid_n": 491,
+          "invalid_refused": 21,
+          "invalid_n": 21,
+          "false_refusals": 0
+        },
+        "inverse-4": {
+          "valid_correct": 81,
+          "valid_n": 434,
+          "invalid_refused": 71,
+          "invalid_n": 78,
+          "false_refusals": 12
+        },
+        "inverse-6": {
+          "valid_correct": 17,
+          "valid_n": 216,
+          "invalid_refused": 277,
+          "invalid_n": 296,
+          "false_refusals": 19
+        }
+      }
+    }
+  ],
+  "train_eval_cpu_s": 14.111819034,
+  "train_eval_wall_s": 14.276506417000064,
+  "peak_rss_mib": 282.78125
+}
