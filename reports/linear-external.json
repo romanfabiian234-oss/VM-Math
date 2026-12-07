@@ -1,0 +1,53 @@
+{
+  "experiment": {
+    "linear_1d": {
+      "seed": 91273,
+      "dropped": 0,
+      "sha256": "41a2c7e3748e000b4fa57c0c5fa535767bcf61d550616df8161394efa6511f7e",
+      "sympy_version": "1.14.0",
+      "numpy_version": "1.26.4",
+      "rational": {
+        "counts": {
+          "total": 240,
+          "correct": 240
+        },
+        "cpu_s": 0.018982729999999948
+      },
+      "sympy": {
+        "counts": {
+          "total": 240,
+          "correct": 240
+        },
+        "cpu_s": 0.13551542900000002
+      }
+    },
+    "linear_1d_composed": {
+      "seed": 36241,
+      "dropped": 2,
+      "sha256": "42e0371e86ea82bece7ce499b29aa834cde34af328619e8cd5d900c60b626824",
+      "sympy_version": "1.14.0",
+      "numpy_version": "1.26.4",
+      "rational": {
+        "counts": {
+          "total": 120,
+          "declined": 120,
+          "decline_unsupported_envelope": 120
+        },
+        "cpu_s": 0.00010946200000006012
+      },
+      "sympy": {
+        "counts": {
+          "total": 120,
+          "declined": 120,
+          "decline_unsupported_envelope": 120
+        },
+        "cpu_s": 9.566199999999636e-05
+      }
+    }
+  },
+  "boundary": {
+    "expected_refusal": 7
+  },
+  "cpu_s": 0.957415802,
+  "rss_mib": 67.6640625
+}

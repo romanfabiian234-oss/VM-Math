@@ -25,14 +25,16 @@ class Unsupported(Exception):
     pass
 
 
-def parse(question):
+def parse(question, *, variable=None):
     if not isinstance(question,str) or not 1<=len(question)<=384:
         raise Unsupported("length")
     source=PREFIX.sub("",question.strip()).rstrip("?").strip()
     if source.endswith(".") and not source.endswith(".."):
         # A prose terminator versus '7.' has the same numerical effect.
         source=source[:-1].rstrip()
-    if not ALLOWED.fullmatch(source):
+    if variable is not None and not re.fullmatch(r"[a-z]",variable):
+        raise Unsupported("variable")
+    if not ALLOWED.fullmatch(source if variable is None else source.replace(variable,"0")):
         raise Unsupported("unsupported_characters")
     try:
         tree=ast.parse(source,mode="eval").body
@@ -47,6 +49,8 @@ def parse(question):
             if not literal or not LITERAL.fullmatch(literal):
                 raise Unsupported("literal")
             tokens.append(("number",literal))
+        elif isinstance(node,ast.Name) and node.id==variable:
+            tokens.append(("variable",variable))
         elif isinstance(node,ast.UnaryOp) and type(node.op) in (ast.UAdd,ast.USub):
             emit(node.operand,depth+1)
             tokens.append(("unary","-" if isinstance(node.op,ast.USub) else "+"))
@@ -61,11 +65,15 @@ def parse(question):
     return tokens
 
 
-def execute(program,number):
+def execute(program,number,*,substitute=None):
     stack=[]
     for kind,value in program:
         if kind=="number":
             x=number(value)
+        elif kind=="variable":
+            if substitute is None:
+                raise Unsupported("unbound_variable")
+            x=substitute
         elif kind=="unary":
             x=stack.pop()
             x=-x if value=="-" else x
