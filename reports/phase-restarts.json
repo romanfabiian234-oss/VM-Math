@@ -1,0 +1,1037 @@
+{
+  "mod": 61,
+  "steps_per_arm": 2400,
+  "group_rule": "unordered operand pair across both ops and orientations",
+  "train_n": 4444,
+  "dev_n": 940,
+  "test_n": 2058,
+  "replicates": [
+    {
+      "anchor_seed": 7,
+      "single": {
+        "seed": 7,
+        "steps": 2400,
+        "train_wall_s": 1.3054735070001016,
+        "train_cpu_s": 1.305427069,
+        "dev_correct": 940,
+        "dev_loss": 1.4220153093338013,
+        "test_correct": 2058,
+        "test_n": 2058,
+        "deep_trees": [
+          {
+            "depth": 6,
+            "route": "greedy",
+            "correct": 512,
+            "n": 512,
+            "forward_seconds": 0.017107491000047048
+          },
+          {
+            "depth": 6,
+            "route": "latent",
+            "correct": 325,
+            "n": 512,
+            "forward_seconds": 0.000488607999955093
+          },
+          {
+            "depth": 6,
+            "route": "latent-project2",
+            "correct": 508,
+            "n": 512,
+            "forward_seconds": 0.002149059999965175
+          }
+        ]
+      },
+      "restart_selected": 3,
+      "restarts": [
+        {
+          "seed": 7,
+          "steps": 600,
+          "train_wall_s": 0.3237860400000727,
+          "train_cpu_s": 0.32300807399999965,
+          "dev_correct": 940,
+          "dev_loss": 1.4196457862854004,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.0074203880000141
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 422,
+              "n": 512,
+              "forward_seconds": 0.0006441389999736202
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.0026799099999834652
+            }
+          ]
+        },
+        {
+          "seed": 116,
+          "steps": 600,
+          "train_wall_s": 0.3229715469999519,
+          "train_cpu_s": 0.322948759,
+          "dev_correct": 940,
+          "dev_loss": 1.4199804067611694,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.008043336000014278
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 355,
+              "n": 512,
+              "forward_seconds": 0.0005424580000408241
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 509,
+              "n": 512,
+              "forward_seconds": 0.0020870469999181296
+            }
+          ]
+        },
+        {
+          "seed": 230,
+          "steps": 600,
+          "train_wall_s": 0.3200634459999492,
+          "train_cpu_s": 0.3200544900000004,
+          "dev_correct": 25,
+          "dev_loss": 4.123380661010742,
+          "test_correct": 43,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 6,
+              "n": 512,
+              "forward_seconds": 0.0071317179999823566
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 9,
+              "n": 512,
+              "forward_seconds": 0.0005234390000623534
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 10,
+              "n": 512,
+              "forward_seconds": 0.002032525999993595
+            }
+          ]
+        },
+        {
+          "seed": 314,
+          "steps": 600,
+          "train_wall_s": 0.3226928220000218,
+          "train_cpu_s": 0.32268479699999997,
+          "dev_correct": 940,
+          "dev_loss": 1.4191198348999023,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.006896349000044211
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 446,
+              "n": 512,
+              "forward_seconds": 0.0005308699999204691
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.0021490899999889734
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anchor_seed": 23,
+      "single": {
+        "seed": 23,
+        "steps": 2400,
+        "train_wall_s": 1.254008565999925,
+        "train_cpu_s": 1.2531739989999995,
+        "dev_correct": 939,
+        "dev_loss": 1.4222568273544312,
+        "test_correct": 2055,
+        "test_n": 2058,
+        "deep_trees": [
+          {
+            "depth": 6,
+            "route": "greedy",
+            "correct": 477,
+            "n": 512,
+            "forward_seconds": 0.010743456999989576
+          },
+          {
+            "depth": 6,
+            "route": "latent",
+            "correct": 263,
+            "n": 512,
+            "forward_seconds": 0.000561907000019346
+          },
+          {
+            "depth": 6,
+            "route": "latent-project2",
+            "correct": 440,
+            "n": 512,
+            "forward_seconds": 0.002380214000027081
+          }
+        ]
+      },
+      "restart_selected": 1,
+      "restarts": [
+        {
+          "seed": 23,
+          "steps": 600,
+          "train_wall_s": 0.3087600269999484,
+          "train_cpu_s": 0.30875269800000016,
+          "dev_correct": 940,
+          "dev_loss": 1.4187020063400269,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.007971931000042787
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 471,
+              "n": 512,
+              "forward_seconds": 0.0007593310000402198
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.002298161999988224
+            }
+          ]
+        },
+        {
+          "seed": 132,
+          "steps": 600,
+          "train_wall_s": 0.3049455579999858,
+          "train_cpu_s": 0.30494838900000065,
+          "dev_correct": 940,
+          "dev_loss": 1.4185093641281128,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.008023607999916749
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 503,
+              "n": 512,
+              "forward_seconds": 0.0005164589999822056
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.002239154999983839
+            }
+          ]
+        },
+        {
+          "seed": 246,
+          "steps": 600,
+          "train_wall_s": 0.3139382529999466,
+          "train_cpu_s": 0.31392410800000015,
+          "dev_correct": 13,
+          "dev_loss": 19.86581039428711,
+          "test_correct": 33,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 6,
+              "n": 512,
+              "forward_seconds": 0.008464333999995688
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 12,
+              "n": 512,
+              "forward_seconds": 0.0004851329999837617
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 12,
+              "n": 512,
+              "forward_seconds": 0.0020043149999082743
+            }
+          ]
+        },
+        {
+          "seed": 330,
+          "steps": 600,
+          "train_wall_s": 0.3176005589999704,
+          "train_cpu_s": 0.3176037909999998,
+          "dev_correct": 940,
+          "dev_loss": 1.4190770387649536,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.008171187999892027
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 451,
+              "n": 512,
+              "forward_seconds": 0.00048023499994087615
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.0032145320000154243
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anchor_seed": 47,
+      "single": {
+        "seed": 47,
+        "steps": 2400,
+        "train_wall_s": 1.3910782589999826,
+        "train_cpu_s": 1.390218795000001,
+        "dev_correct": 12,
+        "dev_loss": 4.321671009063721,
+        "test_correct": 32,
+        "test_n": 2058,
+        "deep_trees": [
+          {
+            "depth": 6,
+            "route": "greedy",
+            "correct": 6,
+            "n": 512,
+            "forward_seconds": 0.007395621999989999
+          },
+          {
+            "depth": 6,
+            "route": "latent",
+            "correct": 7,
+            "n": 512,
+            "forward_seconds": 0.00047978399993553467
+          },
+          {
+            "depth": 6,
+            "route": "latent-project2",
+            "correct": 6,
+            "n": 512,
+            "forward_seconds": 0.0019540399999868896
+          }
+        ]
+      },
+      "restart_selected": 2,
+      "restarts": [
+        {
+          "seed": 47,
+          "steps": 600,
+          "train_wall_s": 0.3106970879999835,
+          "train_cpu_s": 0.31067633400000005,
+          "dev_correct": 19,
+          "dev_loss": 4.267269611358643,
+          "test_correct": 29,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 8,
+              "n": 512,
+              "forward_seconds": 0.00663603200007401
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 6,
+              "n": 512,
+              "forward_seconds": 0.0004682070000399108
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 7,
+              "n": 512,
+              "forward_seconds": 0.0019329479999896648
+            }
+          ]
+        },
+        {
+          "seed": 156,
+          "steps": 600,
+          "train_wall_s": 0.31346674199994595,
+          "train_cpu_s": 0.31346943199999977,
+          "dev_correct": 21,
+          "dev_loss": 4.22997522354126,
+          "test_correct": 44,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 9,
+              "n": 512,
+              "forward_seconds": 0.006572968000000401
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 8,
+              "n": 512,
+              "forward_seconds": 0.0006481149999899571
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 16,
+              "n": 512,
+              "forward_seconds": 0.002086627000039698
+            }
+          ]
+        },
+        {
+          "seed": 270,
+          "steps": 600,
+          "train_wall_s": 0.31271642499996233,
+          "train_cpu_s": 0.31206831200000096,
+          "dev_correct": 940,
+          "dev_loss": 1.4188846349716187,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.00715312099998755
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 480,
+              "n": 512,
+              "forward_seconds": 0.0005067349999308135
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.002447083999982169
+            }
+          ]
+        },
+        {
+          "seed": 354,
+          "steps": 600,
+          "train_wall_s": 0.3031788520000873,
+          "train_cpu_s": 0.30316010200000143,
+          "dev_correct": 940,
+          "dev_loss": 1.4189739227294922,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.007269736000012017
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 447,
+              "n": 512,
+              "forward_seconds": 0.0004871759999787173
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.002251212000032865
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anchor_seed": 71,
+      "single": {
+        "seed": 71,
+        "steps": 2400,
+        "train_wall_s": 1.4805103080000208,
+        "train_cpu_s": 1.4685772959999994,
+        "dev_correct": 940,
+        "dev_loss": 1.4194470643997192,
+        "test_correct": 2058,
+        "test_n": 2058,
+        "deep_trees": [
+          {
+            "depth": 6,
+            "route": "greedy",
+            "correct": 512,
+            "n": 512,
+            "forward_seconds": 0.008067471000003934
+          },
+          {
+            "depth": 6,
+            "route": "latent",
+            "correct": 379,
+            "n": 512,
+            "forward_seconds": 0.00048194800001510885
+          },
+          {
+            "depth": 6,
+            "route": "latent-project2",
+            "correct": 512,
+            "n": 512,
+            "forward_seconds": 0.0021941469999546825
+          }
+        ]
+      },
+      "restart_selected": 2,
+      "restarts": [
+        {
+          "seed": 71,
+          "steps": 600,
+          "train_wall_s": 0.42680585800007975,
+          "train_cpu_s": 0.3957135899999997,
+          "dev_correct": 940,
+          "dev_loss": 1.4189985990524292,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.008067089999940436
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 420,
+              "n": 512,
+              "forward_seconds": 0.00048575399989658763
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.002261586000031457
+            }
+          ]
+        },
+        {
+          "seed": 180,
+          "steps": 600,
+          "train_wall_s": 0.36567948200001865,
+          "train_cpu_s": 0.3546609709999995,
+          "dev_correct": 17,
+          "dev_loss": 4.190741062164307,
+          "test_correct": 32,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 11,
+              "n": 512,
+              "forward_seconds": 0.007070075999990877
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 7,
+              "n": 512,
+              "forward_seconds": 0.0006220170000688086
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 9,
+              "n": 512,
+              "forward_seconds": 0.0020134180000468405
+            }
+          ]
+        },
+        {
+          "seed": 294,
+          "steps": 600,
+          "train_wall_s": 0.3363447389999692,
+          "train_cpu_s": 0.3357396819999998,
+          "dev_correct": 940,
+          "dev_loss": 1.4189934730529785,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.007947872999920946
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 429,
+              "n": 512,
+              "forward_seconds": 0.0004838410000047588
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.00210045699998318
+            }
+          ]
+        },
+        {
+          "seed": 378,
+          "steps": 600,
+          "train_wall_s": 0.34013590300003216,
+          "train_cpu_s": 0.34011485100000094,
+          "dev_correct": 940,
+          "dev_loss": 1.4192994832992554,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.010269729000015104
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 403,
+              "n": 512,
+              "forward_seconds": 0.0005873439999959373
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.002380274000074678
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anchor_seed": 83,
+      "single": {
+        "seed": 83,
+        "steps": 2400,
+        "train_wall_s": 1.3591894270000466,
+        "train_cpu_s": 1.3588791769999986,
+        "dev_correct": 940,
+        "dev_loss": 1.420357346534729,
+        "test_correct": 2058,
+        "test_n": 2058,
+        "deep_trees": [
+          {
+            "depth": 6,
+            "route": "greedy",
+            "correct": 512,
+            "n": 512,
+            "forward_seconds": 0.010997566000014558
+          },
+          {
+            "depth": 6,
+            "route": "latent",
+            "correct": 357,
+            "n": 512,
+            "forward_seconds": 0.000526935000038975
+          },
+          {
+            "depth": 6,
+            "route": "latent-project2",
+            "correct": 511,
+            "n": 512,
+            "forward_seconds": 0.0023041519999651427
+          }
+        ]
+      },
+      "restart_selected": 1,
+      "restarts": [
+        {
+          "seed": 83,
+          "steps": 600,
+          "train_wall_s": 0.3646834689999423,
+          "train_cpu_s": 0.36297122600000087,
+          "dev_correct": 940,
+          "dev_loss": 1.4198378324508667,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.010852940000063427
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 419,
+              "n": 512,
+              "forward_seconds": 0.0005696990000387814
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.0021250739999914003
+            }
+          ]
+        },
+        {
+          "seed": 192,
+          "steps": 600,
+          "train_wall_s": 0.36296516100003373,
+          "train_cpu_s": 0.3628425340000003,
+          "dev_correct": 940,
+          "dev_loss": 1.4183573722839355,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.00746055999991313
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 476,
+              "n": 512,
+              "forward_seconds": 0.0005062039999756962
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.0021337270000003628
+            }
+          ]
+        },
+        {
+          "seed": 306,
+          "steps": 600,
+          "train_wall_s": 0.33756462899998496,
+          "train_cpu_s": 0.3373698800000007,
+          "dev_correct": 940,
+          "dev_loss": 1.4189800024032593,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.00779996400001437
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 436,
+              "n": 512,
+              "forward_seconds": 0.0005072149999705289
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.0022827389999520165
+            }
+          ]
+        },
+        {
+          "seed": 390,
+          "steps": 600,
+          "train_wall_s": 0.32237491499995485,
+          "train_cpu_s": 0.32236822600000004,
+          "dev_correct": 940,
+          "dev_loss": 1.418829083442688,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.008209774999954789
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 444,
+              "n": 512,
+              "forward_seconds": 0.0006875939999417824
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.002448125999990225
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "anchor_seed": 107,
+      "single": {
+        "seed": 107,
+        "steps": 2400,
+        "train_wall_s": 1.28467437900008,
+        "train_cpu_s": 1.2783167099999986,
+        "dev_correct": 940,
+        "dev_loss": 1.4195820093154907,
+        "test_correct": 2058,
+        "test_n": 2058,
+        "deep_trees": [
+          {
+            "depth": 6,
+            "route": "greedy",
+            "correct": 512,
+            "n": 512,
+            "forward_seconds": 0.011308875999930024
+          },
+          {
+            "depth": 6,
+            "route": "latent",
+            "correct": 330,
+            "n": 512,
+            "forward_seconds": 0.0005373600000666556
+          },
+          {
+            "depth": 6,
+            "route": "latent-project2",
+            "correct": 505,
+            "n": 512,
+            "forward_seconds": 0.0022895289999951274
+          }
+        ]
+      },
+      "restart_selected": 3,
+      "restarts": [
+        {
+          "seed": 107,
+          "steps": 600,
+          "train_wall_s": 0.33171214899994084,
+          "train_cpu_s": 0.33171455600000144,
+          "dev_correct": 940,
+          "dev_loss": 1.419213056564331,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.007393037000042568
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 394,
+              "n": 512,
+              "forward_seconds": 0.0005105899999762187
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.002173766000055366
+            }
+          ]
+        },
+        {
+          "seed": 216,
+          "steps": 600,
+          "train_wall_s": 0.3041313700000501,
+          "train_cpu_s": 0.3040334799999975,
+          "dev_correct": 940,
+          "dev_loss": 1.4190706014633179,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.007904146999976547
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 454,
+              "n": 512,
+              "forward_seconds": 0.0004883870000185198
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.0022057639999957246
+            }
+          ]
+        },
+        {
+          "seed": 330,
+          "steps": 600,
+          "train_wall_s": 0.3040112499999168,
+          "train_cpu_s": 0.304002023999999,
+          "dev_correct": 940,
+          "dev_loss": 1.4190770387649536,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.007553165999979683
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 451,
+              "n": 512,
+              "forward_seconds": 0.0004796440000518487
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.002162950000069941
+            }
+          ]
+        },
+        {
+          "seed": 414,
+          "steps": 600,
+          "train_wall_s": 0.32459558699997615,
+          "train_cpu_s": 0.3245862800000019,
+          "dev_correct": 940,
+          "dev_loss": 1.418548345565796,
+          "test_correct": 2058,
+          "test_n": 2058,
+          "deep_trees": [
+            {
+              "depth": 6,
+              "route": "greedy",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.008039338999992651
+            },
+            {
+              "depth": 6,
+              "route": "latent",
+              "correct": 496,
+              "n": 512,
+              "forward_seconds": 0.0004857630000287827
+            },
+            {
+              "depth": 6,
+              "route": "latent-project2",
+              "correct": 512,
+              "n": 512,
+              "forward_seconds": 0.0024426669999684236
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "peak_rss_mib": 280.57421875
+}

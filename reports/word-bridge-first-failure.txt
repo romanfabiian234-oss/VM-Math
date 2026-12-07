@@ -21,7 +21,7 @@ test_no_scaffold_crosses_the_split (test_word_bridge.WordBridge.test_no_scaffold
 FAIL: test_gold_recipe_all_known_templates (test_word_bridge.WordBridge.test_gold_recipe_all_known_templates)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/workspace/scratch/2ea03fc532db/vm-math-words/tests/test_word_bridge.py", line 33, in test_gold_recipe_all_known_templates
+  File "tests/test_word_bridge.py", line 33, in test_gold_recipe_all_known_templates
     self.assertEqual(str(execute(e.label,n,p)),e.gold,e.text)
 AssertionError: 'None' != '102'
 - None
