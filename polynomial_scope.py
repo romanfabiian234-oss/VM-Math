@@ -10,6 +10,8 @@ import time
 
 from expression_eval import Unsupported, execute, parse
 from linear_external import sample
+from linear_system_2 import solve_system
+from composed_linear import checked
 from polynomial_hybrid import solve as old, from_own, from_sympy
 from polynomial_verified import ENVELOPES, add, horner, narrow
 
@@ -78,7 +80,7 @@ def polynomial(p,funcs):
     return st[0]
 
 
-def compile_scope(text):
+def compile_scope(text,assumptions=0):
     if not isinstance(text,str) or len(text)>384 or "\n" in text:
         raise Unsupported("length")
     parts=text.split(". ")
@@ -95,6 +97,26 @@ def compile_scope(text):
                 raise Unsupported("scope_collision")
             f=polynomial(code(expr,arg,scalars,funcs),funcs)
             funcs[name]=f if mode=="=" else diff(f,ORD.get(ordinal,1))
+            continue
+        if assumptions and premise.startswith("Suppose "):
+            body=premise[len("Suppose "):]
+            if "," in body:
+                if assumptions<2:
+                    raise Unsupported("system_disabled")
+                solution=solve_system(body,scalars,None)
+                if set(solution)&funcs.keys():
+                    raise Unsupported("scope_collision")
+                scalars.update(solution)
+                continue
+            if body.count("=")!=1:
+                raise Unsupported("premise_format")
+            lhs,rhs=body.split("=")
+            fresh=set(re.findall(r"\b[a-z]\b",body))-scalars.keys()
+            if len(fresh)!=1 or fresh&funcs.keys():
+                raise Unsupported("premise_not_unique_symbol")
+            name=next(iter(fresh))
+            value=checked(code(lhs,name,scalars,{}),code(rhs,name,scalars,{}))
+            scalars[name]=value
             continue
         m=LET.fullmatch(premise)
         if not m:
@@ -130,8 +152,8 @@ def compile_scope(text):
     raise Unsupported("goal_envelope")
 
 
-def solve(q):
-    p,v,funcs,l,r=compile_scope(q)
+def solve(q,assumptions=0):
+    p,v,funcs,l,r=compile_scope(q,assumptions)
     try:
         scale,cert=from_own(p)
     except Unsupported as e:
