@@ -29,7 +29,7 @@ def separate_square(q):
     return Q(square,den),n
 
 
-def quadratic(q):
+def quadratic(q,allow_unreduced=False):
     p,var,_,_,_=compile_scope(q,2)
     if var is not None or len(p)!=3:
         raise Unsupported("not_quadratic_equation")
@@ -43,7 +43,17 @@ def quadratic(q):
         if a*u*u+b*u+c or 2*a*u+b:
             raise RuntimeError("double-root certificate")
         return "rational",((u,2),)
-    k,d=separate_square(disc)
+    try:
+        k,d=separate_square(disc)
+    except Unsupported as e:
+        if not allow_unreduced or str(e)!="radical_reduction_budget":
+            raise
+        num=math.isqrt(disc.numerator)
+        den=math.isqrt(disc.denominator)
+        if num*num==disc.numerator and den*den==disc.denominator:
+            k,d=Q(num,den),1
+        else:
+            k,d=Q(1),disc
     v=k/abs(2*a)
     if 2*u!=-b/a or u*u-v*v*d!=c/a:
         raise RuntimeError("Vieta certificate")
