@@ -58,10 +58,10 @@ class Rank(nn.Module):
         return self.read(h).squeeze(-1)
 
 
-def train(data,seed,depth):
+def train(data,seed,depth,factory=Rank):
     torch.manual_seed(seed)
     a,x,m,y=tensors(data)
-    model=Rank()
+    model=factory()
     opt=torch.optim.AdamW(model.parameters(),lr=.012)
     t=time.perf_counter()
     for _ in range(40):
