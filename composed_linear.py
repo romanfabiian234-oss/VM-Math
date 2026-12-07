@@ -28,7 +28,7 @@ def checked(lhs,rhs):
     return got
 
 
-def compile_premises(text, mode="scalar_assumptions", *, system_solver=None):
+def compile_premises(text, mode="scalar_assumptions", *, system_solver=None, function_scope=None):
     if len(text)>384 or "\n" in text:
         raise Unsupported("length")
     if mode not in ("let_only","scalar_assumptions"):
@@ -46,22 +46,31 @@ def compile_premises(text, mode="scalar_assumptions", *, system_solver=None):
         let=LET.fullmatch(part)
         assume=ASSUME.fullmatch(part)
         try:
+            if function_scope is not None:
+                function=function_scope.declare(part,known,target)
+                if function is not None:
+                    name,arg=function
+                    evidence.append({"step":i+1,"function":name,"argument":arg})
+                    continue
             if let:
                 key,expr=let.groups()
-                if key==target or key in known:
+                if key==target or key in known or (function_scope is not None and key in function_scope.names):
                     raise Unsupported("redefined_symbol")
-                v=execute(bind(expr,known),Q)
+                v=(execute(bind(expr,known),Q) if function_scope is None
+                   else function_scope.evaluate(expr,known))
             elif assume and mode=="scalar_assumptions":
                 l,r=assume.groups()
                 fresh=set(SINGLE.findall(l+" "+r))-known.keys()
                 if len(fresh)!=1:
                     raise Unsupported("premise_not_one_new_symbol")
                 key=fresh.pop()
-                if key==target:
+                if key==target or (function_scope is not None and key in function_scope.names):
                     raise Unsupported("premise_binds_target")
                 v=checked(bind(l,known,key),bind(r,known,key))
             elif part.startswith("Suppose ") and "," in part and system_solver is not None:
                 solved=system_solver(part[len("Suppose "):],known,target)
+                if function_scope is not None and solved.keys() & function_scope.names:
+                    raise Unsupported("redefined_symbol")
                 for name,amount in solved.items():
                     known[name]=amount
                     evidence.append({"step":i+1,"symbol":name,"value":str(amount)})

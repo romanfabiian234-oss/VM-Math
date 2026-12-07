@@ -25,7 +25,7 @@ class Unsupported(Exception):
     pass
 
 
-def parse(question, *, variable=None, bindings=()):
+def parse(question, *, variable=None, bindings=(), functions=()):
     if not isinstance(question,str) or not 1<=len(question)<=384:
         raise Unsupported("length")
     source=PREFIX.sub("",question.strip()).rstrip("?").strip()
@@ -33,9 +33,10 @@ def parse(question, *, variable=None, bindings=()):
         # A prose terminator versus '7.' has the same numerical effect.
         source=source[:-1].rstrip()
     names=set(bindings) | ({variable} if variable is not None else set())
-    if any(not isinstance(n,str) or not re.fullmatch(r"[a-z]",n) for n in names):
+    function_names=set(functions)
+    if any(not isinstance(n,str) or not re.fullmatch(r"[a-z]",n) for n in names|function_names) or names&function_names:
         raise Unsupported("variable")
-    if not ALLOWED.fullmatch(source.translate(str.maketrans({n:"0" for n in names}))):
+    if not ALLOWED.fullmatch(source.translate(str.maketrans({n:"0" for n in names|function_names}))):
         raise Unsupported("unsupported_characters")
     try:
         tree=ast.parse(source,mode="eval").body
@@ -52,6 +53,10 @@ def parse(question, *, variable=None, bindings=()):
             tokens.append(("number",literal))
         elif isinstance(node,ast.Name) and node.id in names:
             tokens.append(("variable",node.id))
+        elif (isinstance(node,ast.Call) and isinstance(node.func,ast.Name)
+              and node.func.id in function_names and len(node.args)==1 and not node.keywords):
+            emit(node.args[0],depth+1)
+            tokens.append(("call",node.func.id))
         elif isinstance(node,ast.UnaryOp) and type(node.op) in (ast.UAdd,ast.USub):
             emit(node.operand,depth+1)
             tokens.append(("unary","-" if isinstance(node.op,ast.USub) else "+"))
@@ -66,7 +71,7 @@ def parse(question, *, variable=None, bindings=()):
     return tokens
 
 
-def execute(program,number,*,substitute=None):
+def execute(program,number,*,substitute=None,apply=None):
     stack=[]
     for kind,value in program:
         if kind=="number":
@@ -75,6 +80,10 @@ def execute(program,number,*,substitute=None):
             if substitute is None:
                 raise Unsupported("unbound_variable")
             x=substitute
+        elif kind=="call":
+            if apply is None:
+                raise Unsupported("unbound_function")
+            x=apply(value,stack.pop())
         elif kind=="unary":
             x=stack.pop()
             x=-x if value=="-" else x
