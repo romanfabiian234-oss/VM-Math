@@ -1,0 +1,80 @@
+[
+  {
+    "name": "точная дробь",
+    "domain": "arithmetic",
+    "input": "(2/3 + 1/6) * 9",
+    "expect": {
+      "status": "exact",
+      "value": "15/2"
+    }
+  },
+  {
+    "name": "диапазон почтовой цены",
+    "domain": "parcel-price",
+    "input": "Some of the listed parcels were shipped. Each listed parcel can be shipped at most once.\nParcel A7 weighs 250 g and costs $3.65 to ship.\nShipping parcel B2 costs $7.31; it weighs 0.500 kg.\nFor parcel C8, the postage is $5.09 and the weight is 500 g.\nExactly 2 parcels shipped, weighing 0.750 kg together.\nWhat is the total postage for the parcels that shipped?",
+    "expect": {
+      "status": "ambiguous",
+      "range_cents": [
+        874,
+        1096
+      ]
+    }
+  },
+  {
+    "name": "связанные доставки",
+    "domain": "delivery-probability",
+    "input": "The delivery groups act independently. Parcels in the same group arrive together.\nGroup G1 arrives with probability 1/2.\nGroup G2 arrives with probability 1/2.\nParcel P1 belongs to group G1 and is worth $5.00.\nParcel P2 belongs to group G1 and is worth $7.00.\nParcel P3 belongs to group G2 and is worth $10.00.\nRecord: exactly 1 parcels arrived.\nWhat is the chance the arrived parcels are worth at least $9.00?",
+    "expect": {
+      "status": "exact",
+      "evidence": "1/4",
+      "probability": "1"
+    }
+  },
+  {
+    "name": "сканер с шумом",
+    "domain": "scanner-expectation",
+    "input": "Shipments are independent. All scanners share the declared calibration error.\nShipment D1 brings 1 parcels worth 8 credits if it arrives; probability 1/2.\nShared error 0 has probability 1/2.\nShared error 1 has probability 1/2.\nScanner S1 reported 1 parcels.\nScanner S1 has private error 0 with probability 1.\nWhat is the expected total value of arrived shipments?",
+    "expect": {
+      "status": "exact",
+      "evidence": "1/2",
+      "expected_credits": "4",
+      "variance": "16"
+    }
+  },
+  {
+    "name": "баланс из неполных сведений",
+    "domain": "affine-balance",
+    "input": "{\"initial\": {\"Ada\": \"7/2\", \"Bea\": 3}, \"events\": [\"Only Bea's balance changes; its new balance is unknown.\"], \"query\": \"Ada\"}",
+    "expect": {
+      "status": "proved",
+      "minimum": "7/2",
+      "maximum": "7/2"
+    }
+  },
+  {
+    "name": "совместная перестановка",
+    "domain": "swap-origins",
+    "input": "{\"size\": 2, \"swaps\": [[0, 1, \"2/3\"]], \"query\": [0, 1], \"condition\": {\"index\": 1, \"origin\": 1}}",
+    "expect": {
+      "status": "exact",
+      "evidence": "1/3",
+      "outcomes": [
+        {
+          "origins": [
+            0,
+            1
+          ],
+          "probability": "1"
+        }
+      ]
+    }
+  },
+  {
+    "name": "отказ неизвестной грамматике",
+    "domain": "delivery-probability",
+    "input": "Choose a guess for this unknown process.",
+    "expect": {
+      "status": "unsupported"
+    }
+  }
+]
