@@ -1,0 +1,251 @@
+{
+  "quad": {
+    "panels": {
+      "bowls": {
+        "counts": {
+          "verified": 40,
+          "candidates": 281,
+          "general_budget": 40
+        },
+        "seconds": {
+          "quadratic": 0.03174214399768971,
+          "general": 0.3035777759978373
+        }
+      },
+      "indefinite": {
+        "counts": {
+          "verified": 40,
+          "candidates": 221,
+          "general_enclosed": 40
+        },
+        "seconds": {
+          "quadratic": 0.01982895399851259,
+          "general": 0.015136978006921709
+        }
+      },
+      "singular": {
+        "counts": {
+          "verified": 40,
+          "candidates": 234,
+          "general_budget": 40
+        },
+        "seconds": {
+          "quadratic": 0.02969850799854612,
+          "general": 0.312747500011028
+        }
+      }
+    },
+    "peak_rss_kib": 10752
+  },
+  "convex": {
+    "panels": {
+      "bowl": {
+        "counts": {
+          "convex_width_micro": 0.10651138011566559,
+          "convex_enclosed": 24,
+          "general_budget": 24,
+          "general_width_micro": 9036272.321428573
+        },
+        "seconds": {
+          "convex": 0.025265177002438577,
+          "general": 0.23816533900389913
+        }
+      },
+      "quartic": {
+        "counts": {
+          "convex_not_certified": 24,
+          "general_enclosed": 24,
+          "general_width_micro": 1606.30626092095
+        },
+        "seconds": {
+          "convex": 0.0045401960087474436,
+          "general": 0.6198514600000635
+        }
+      },
+      "saddle": {
+        "counts": {
+          "convex_not_certified": 24,
+          "general_enclosed": 24,
+          "general_width_micro": 0.0
+        },
+        "seconds": {
+          "convex": 0.0014702489897899795,
+          "general": 0.004157432002102723
+        }
+      }
+    },
+    "peak_rss_kib": 11136
+  },
+  "squares": {
+    "panels": {
+      "valley": {
+        "counts": {
+          "enclosed": 30,
+          "general_budget": 30,
+          "explicit_exact_zero": 30
+        },
+        "seconds": {
+          "squares": 0.018637130004208302,
+          "general": 0.5588326560064161
+        }
+      },
+      "wrong": {
+        "counts": {
+          "different_polynomial": 30,
+          "general_budget": 30
+        },
+        "seconds": {
+          "squares": 0.004388491004647221,
+          "general": 0.5213210120091389
+        }
+      },
+      "outside": {
+        "counts": {
+          "bound": 30,
+          "general_enclosed": 11,
+          "general_budget": 19
+        },
+        "seconds": {
+          "squares": 0.016515150979103055,
+          "general": 0.5206677409987606
+        }
+      }
+    },
+    "peak_rss_kib": 11008
+  },
+  "tiling": {
+    "panels": {
+      "bowl": {
+        "counts": {
+          "one-box_leaves": 0,
+          "one-box_enclosed": 24,
+          "tiled_leaves": 0,
+          "tiled_enclosed": 24,
+          "general_budget": 24
+        },
+        "times_s_including_verify": {
+          "one-box": 0.022727100007614354,
+          "tiled": 0.02183774599325261,
+          "general": 0.24275085099725402
+        }
+      },
+      "quartic": {
+        "counts": {
+          "one-box_not_certified": 24,
+          "tiled_leaves": 226,
+          "tiled_enclosed": 24,
+          "general_enclosed": 24
+        },
+        "times_s_including_verify": {
+          "one-box": 0.004013198009488406,
+          "tiled": 0.24607053200452356,
+          "general": 0.5968377210047038
+        }
+      },
+      "saddle": {
+        "counts": {
+          "one-box_not_certified": 24,
+          "tiled_not_certified": 24,
+          "general_enclosed": 24
+        },
+        "times_s_including_verify": {
+          "one-box": 0.0015243499947246164,
+          "tiled": 0.0025539719972584862,
+          "general": 0.004373218987893779
+        }
+      },
+      "almost-flat": {
+        "counts": {
+          "one-box_not_certified": 24,
+          "tiled_leaves": 214,
+          "tiled_enclosed": 24,
+          "general_enclosed": 24
+        },
+        "times_s_including_verify": {
+          "one-box": 0.004574990995024564,
+          "tiled": 0.26000277199273114,
+          "general": 0.4341285890150175
+        }
+      }
+    },
+    "peak_rss_kib": 11008
+  },
+  "box-dispatch": {
+    "panels": {
+      "bowl": {
+        "counts": {
+          "route_quadratic": 20,
+          "proof_rejected": 0,
+          "adaptive_exact": 20,
+          "adaptive_width_micro": 0.0,
+          "general_budget": 20,
+          "general_width_micro": 6359933.035714285
+        },
+        "seconds": {
+          "adaptive": 0.021300133001204813,
+          "general": 0.2075781960011227
+        }
+      },
+      "convex": {
+        "counts": {
+          "route_convex": 20,
+          "proof_rejected": 0,
+          "adaptive_enclosed": 20,
+          "adaptive_width_micro": 97.47041515536347,
+          "general_enclosed": 20,
+          "general_width_micro": 1371.143657038157
+        },
+        "seconds": {
+          "adaptive": 0.251744666005834,
+          "general": 0.49878648700541817
+        }
+      },
+      "multi": {
+        "counts": {
+          "route_partition": 20,
+          "proof_rejected": 0,
+          "adaptive_budget": 20,
+          "adaptive_width_micro": 156162.0803106399,
+          "general_budget": 20,
+          "general_width_micro": 156162.0803106399
+        },
+        "seconds": {
+          "adaptive": 0.5891417709863163,
+          "general": 0.576129495009809
+        }
+      },
+      "given": {
+        "counts": {
+          "route_given_factors": 20,
+          "proof_rejected": 0,
+          "adaptive_enclosed": 20,
+          "adaptive_width_micro": 0.0,
+          "general_budget": 19,
+          "general_width_micro": 95245.01665007498,
+          "general_enclosed": 1
+        },
+        "seconds": {
+          "adaptive": 0.013024028005020227,
+          "general": 0.36335587000576197
+        }
+      },
+      "incorrect": {
+        "counts": {
+          "route_partition": 20,
+          "proof_rejected": 20,
+          "adaptive_budget": 19,
+          "adaptive_width_micro": 95245.01665007498,
+          "general_budget": 19,
+          "general_width_micro": 95245.01665007498,
+          "adaptive_enclosed": 1,
+          "general_enclosed": 1
+        },
+        "seconds": {
+          "adaptive": 0.6813944569985324,
+          "general": 0.3641744020023907
+        }
+      }
+    },
+    "peak_rss_kib": 11264
+  }
+}
