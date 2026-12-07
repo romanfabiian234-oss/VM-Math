@@ -51,3 +51,15 @@ class NeuralScaling(unittest.TestCase):
         self.assertTrue(torch.equal(a[torch.arange(8)[:,None],s],m))
         self.assertTrue(torch.equal(a[torch.arange(8),t],q))
         self.assertEqual(tuple(Address("factor")(a,m).shape),(8,7,5))
+
+    def test_action_supervision_multiple_pointers(self):
+        from neural_trace_corpus import annotation
+        from learned_trace_planner import Planner, batch, loss
+        spans,trace=annotation("Ada had 4, spent 2 and got 4 more.","<<4-2=2>><<2+4=6>> #### 6")
+        self.assertEqual((len(spans),len(trace)),(3,2))
+        self.assertEqual(trace[0].left_slots,(0,2))
+        self.assertEqual(trace[1].left_slots,(1,3))
+        rows=[([2,7,8,9],(1,2,3),[(1,(0,2),(1,)),(0,(1,18),(0,2))])]
+        x,idx,valid,o,l,r=batch(rows,[0])
+        z=Planner(20,d=24)(x,idx,valid,3)
+        self.assertTrue(torch.isfinite(loss(*z,o,l,r)))
