@@ -1,0 +1,103 @@
+{
+  "source_sha256": "7344f30456a7aef3176d4866cc953b35b41bec44eda6b00cdbcfde2876b2f07a",
+  "original": {
+    "train.json": {
+      "total": 29837,
+      "gold_not_plain_number": 10359,
+      "options_not_all_plain_numbers": 1295,
+      "verified": 9712,
+      "does_not_match_option": 6282,
+      "step_bound": 92,
+      "option_format": 842,
+      "limited_sqrt_domain": 160,
+      "unsupported_operation": 590,
+      "argument_syntax": 200,
+      "limited_integer_domain": 223,
+      "ambiguous_options": 63,
+      "formula_bound": 1,
+      "ValueError": 2,
+      "ZeroDivisionError": 15,
+      "unbound_reference": 1
+    },
+    "dev.json": {
+      "total": 4475,
+      "verified": 1439,
+      "does_not_match_option": 962,
+      "options_not_all_plain_numbers": 199,
+      "gold_not_plain_number": 1549,
+      "option_format": 115,
+      "unsupported_operation": 87,
+      "step_bound": 15,
+      "limited_integer_domain": 38,
+      "argument_syntax": 33,
+      "limited_sqrt_domain": 30,
+      "ambiguous_options": 8
+    },
+    "test.json": {
+      "total": 2985,
+      "options_not_all_plain_numbers": 138,
+      "does_not_match_option": 661,
+      "verified": 941,
+      "gold_not_plain_number": 1058,
+      "unsupported_operation": 50,
+      "limited_sqrt_domain": 17,
+      "argument_syntax": 19,
+      "step_bound": 8,
+      "option_format": 66,
+      "ambiguous_options": 4,
+      "limited_integer_domain": 21,
+      "ZeroDivisionError": 2
+    },
+    "challenge_test.json": {
+      "total": 604,
+      "verified": 217,
+      "gold_not_plain_number": 184,
+      "options_not_all_plain_numbers": 34,
+      "does_not_match_option": 94,
+      "option_format": 52,
+      "ambiguous_options": 1,
+      "limited_sqrt_domain": 3,
+      "limited_integer_domain": 4,
+      "step_bound": 4,
+      "argument_syntax": 2,
+      "unsupported_operation": 9
+    }
+  },
+  "structural_split": {
+    "train": {
+      "n": 6787,
+      "n_families": 2012,
+      "n_text_groups": 3296,
+      "by_original": {
+        "train.json": 6787
+      }
+    },
+    "dev": {
+      "n": 802,
+      "n_families": 279,
+      "n_text_groups": 395,
+      "by_original": {
+        "train.json": 802
+      }
+    },
+    "structural_test": {
+      "n": 1700,
+      "n_families": 559,
+      "n_text_groups": 816,
+      "by_original": {
+        "train.json": 1700
+      }
+    },
+    "official_test_unseen_family": {
+      "n": 186,
+      "n_families": 182,
+      "n_text_groups": 186,
+      "by_original": {
+        "test.json": 186
+      }
+    }
+  },
+  "conflicting_masked_groups_in_official_train": 112,
+  "cpu_s": 1.7906922920000001,
+  "rss_mib": 77.546875
+}
