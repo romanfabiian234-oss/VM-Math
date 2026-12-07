@@ -1,0 +1,240 @@
+{
+  "measure": {
+    "metrics": {
+      "difference": {
+        "exact_optimal": 40,
+        "exact_identified": 40,
+        "exact_cost": 160,
+        "exact_visits": 495,
+        "direct_optimal": 0,
+        "direct_identified": 40,
+        "direct_cost": 320,
+        "direct_visits": 40,
+        "rank_optimal": 0,
+        "rank_identified": 40,
+        "rank_cost": 240,
+        "rank_visits": 160,
+        "greedy_optimal": 0,
+        "greedy_identified": 40,
+        "greedy_cost": 320,
+        "greedy_visits": 40
+      },
+      "chain": {
+        "exact_optimal": 40,
+        "exact_identified": 40,
+        "exact_cost": 200,
+        "exact_visits": 1053,
+        "direct_optimal": 0,
+        "direct_identified": 40,
+        "direct_cost": 480,
+        "direct_visits": 40,
+        "rank_optimal": 0,
+        "rank_identified": 40,
+        "rank_cost": 280,
+        "rank_visits": 200,
+        "greedy_optimal": 0,
+        "greedy_identified": 40,
+        "greedy_cost": 480,
+        "greedy_visits": 40
+      },
+      "known-quotient": {
+        "exact_optimal": 40,
+        "exact_identified": 40,
+        "exact_cost": 120,
+        "exact_visits": 200,
+        "direct_optimal": 40,
+        "direct_identified": 40,
+        "direct_cost": 120,
+        "direct_visits": 40,
+        "rank_optimal": 0,
+        "rank_identified": 40,
+        "rank_cost": 200,
+        "rank_visits": 120,
+        "greedy_optimal": 40,
+        "greedy_identified": 40,
+        "greedy_cost": 120,
+        "greedy_visits": 40
+      },
+      "unavailable": {
+        "exact_optimal": 40,
+        "exact_identified": 0,
+        "exact_cost": 0,
+        "exact_visits": 0,
+        "direct_optimal": 40,
+        "direct_identified": 0,
+        "direct_cost": 0,
+        "direct_visits": 0,
+        "rank_optimal": 40,
+        "rank_identified": 0,
+        "rank_cost": 0,
+        "rank_visits": 0,
+        "greedy_optimal": 40,
+        "greedy_identified": 0,
+        "greedy_cost": 0,
+        "greedy_visits": 0
+      },
+      "mixed": {
+        "exact_optimal": 40,
+        "exact_identified": 40,
+        "exact_cost": 360,
+        "exact_visits": 489,
+        "direct_optimal": 0,
+        "direct_identified": 40,
+        "direct_cost": 520,
+        "direct_visits": 40,
+        "rank_optimal": 0,
+        "rank_identified": 40,
+        "rank_cost": 600,
+        "rank_visits": 160,
+        "greedy_optimal": 0,
+        "greedy_identified": 40,
+        "greedy_cost": 520,
+        "greedy_visits": 40
+      }
+    },
+    "oracle_wall_s": 1.919520809997266,
+    "solver_wall_s": 0.16920449703320628,
+    "peak_rss_kib": 46424
+  },
+  "meas-prune": {
+    "panels": {
+      "difference": {
+        "timings": {
+          "pruned": 0.013198865000958904,
+          "original": 0.006865816003482905
+        },
+        "counts": {
+          "pruned_visits": 196,
+          "original_visits": 302,
+          "matched": 24
+        }
+      },
+      "chain": {
+        "timings": {
+          "pruned": 0.01907513400692551,
+          "original": 0.011120029994344804
+        },
+        "counts": {
+          "pruned_visits": 301,
+          "original_visits": 634,
+          "matched": 24
+        }
+      },
+      "known-quotient": {
+        "timings": {
+          "pruned": 0.003883322000547196,
+          "original": 0.0035508390046743443
+        },
+        "counts": {
+          "pruned_visits": 83,
+          "original_visits": 120,
+          "matched": 24
+        }
+      },
+      "unavailable": {
+        "timings": {
+          "pruned": 0.002309426998181152,
+          "original": 0.0024665010005264776
+        },
+        "counts": {
+          "pruned_visits": 0,
+          "original_visits": 0,
+          "matched": 24
+        }
+      },
+      "mixed": {
+        "timings": {
+          "pruned": 0.01589449200218951,
+          "original": 0.009294401001170627
+        },
+        "counts": {
+          "pruned_visits": 195,
+          "original_visits": 287,
+          "matched": 24
+        }
+      },
+      "proportional": {
+        "timings": {
+          "pruned": 0.004758117993333144,
+          "original": 0.010082957001941395
+        },
+        "counts": {
+          "pruned_visits": 72,
+          "original_visits": 251,
+          "matched": 24
+        }
+      },
+      "late-pivot": {
+        "timings": {
+          "pruned": 0.1971898119954858,
+          "original": 0.27770181599771604
+        },
+        "counts": {
+          "pruned_visits": 2679,
+          "original_visits": 23290,
+          "matched": 24
+        }
+      },
+      "noisy-sparse": {
+        "timings": {
+          "pruned": 0.14070774800347863,
+          "original": 0.6689353389956523
+        },
+        "counts": {
+          "pruned_visits": 340,
+          "original_visits": 17945,
+          "matched": 24
+        }
+      }
+    },
+    "peak_rss_kib": 45192
+  },
+  "range": {
+    "counts": {
+      "verified": 180,
+      "tried": 2880,
+      "narrower_than_coordinate_box": 173,
+      "true_point_retained": 180
+    },
+    "wall_s": 0.4401603940004861,
+    "peak_rss_kib": 10496
+  },
+  "bias": {
+    "counts": {
+      "shared_bias_covers_truth": 180,
+      "omitted_bias_misses_truth": 180,
+      "selected_fee": 720,
+      "direct_tight_sensor_fee": 1440,
+      "cases": 180,
+      "different_bias_unbounded": 180
+    },
+    "wall_s": 0.21832633499980147,
+    "peak_rss_kib": 10496
+  },
+  "feasible": {
+    "counts": {
+      "infeasible": 287,
+      "elimination_pairs": 4013,
+      "feasible": 73,
+      "orthogonal_conflict": 1
+    },
+    "run_s": 0.37867065300088143,
+    "peak_rss_kib": 11008
+  },
+  "project": {
+    "counts": {
+      "infeasible_d3": 29,
+      "dual_bounds_not_enough": 5,
+      "projected_d2": 124,
+      "projected_d3": 121,
+      "infeasible_d2": 26
+    },
+    "times_s": {
+      "project_d3": 3.5278329549946648,
+      "bound_d3": 2.9666312530061987,
+      "bound_d2": 0.2539589799962414,
+      "project_d2": 0.16870822700366261
+    },
+    "peak_rss_kib": 14204
+  }
+}
