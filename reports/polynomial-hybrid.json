@@ -1,0 +1,92 @@
+{
+  "cpu_s": 3.4117405240000003,
+  "modules": {
+    "polynomial_roots": {
+      "metrics": {
+        "hybrid": {
+          "factor": {
+            "fallback_used": 28,
+            "right": 88,
+            "total": 88
+          },
+          "root": {
+            "fallback_used": 38,
+            "right": 152,
+            "total": 152
+          }
+        },
+        "native": {
+          "factor": {
+            "fallback_used": 0,
+            "reason_factor_search_budget": 28,
+            "refused": 28,
+            "right": 60,
+            "total": 88
+          },
+          "root": {
+            "fallback_used": 0,
+            "reason_factor_search_budget": 38,
+            "refused": 38,
+            "right": 114,
+            "total": 152
+          }
+        }
+      },
+      "source": {
+        "dropped": 90,
+        "numpy_version": "1.26.4",
+        "seed": 51103,
+        "sha256": "347d781c7463caf7d8ac2bc5cb9b4696deba16ad8573ce4c3875fc0438c259dc",
+        "sympy_version": "1.14.0"
+      },
+      "wall_s": {
+        "hybrid": 0.23274506500024472,
+        "native": 0.2273951489994488
+      }
+    },
+    "polynomial_roots_composed": {
+      "metrics": {
+        "hybrid": {
+          "factor": {
+            "fallback_used": 0,
+            "right": 7,
+            "total": 7
+          },
+          "root": {
+            "fallback_used": 0,
+            "reason_unsupported_envelope": 103,
+            "refused": 103,
+            "right": 10,
+            "total": 113
+          }
+        },
+        "native": {
+          "factor": {
+            "fallback_used": 0,
+            "right": 7,
+            "total": 7
+          },
+          "root": {
+            "fallback_used": 0,
+            "reason_unsupported_envelope": 103,
+            "refused": 103,
+            "right": 10,
+            "total": 113
+          }
+        }
+      },
+      "source": {
+        "dropped": 49,
+        "numpy_version": "1.26.4",
+        "seed": 11819,
+        "sha256": "89f8e3f5ad2c112755b2fad0d706a288f32d81d8dc57700d350ce074a0e9c76b",
+        "sympy_version": "1.14.0"
+      },
+      "wall_s": {
+        "hybrid": 0.010256412001126591,
+        "native": 0.012029320999772608
+      }
+    }
+  },
+  "rss_mib": 75.59375
+}
