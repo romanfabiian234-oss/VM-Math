@@ -1,0 +1,238 @@
+{
+  "aggregate": {
+    "panels": {
+      "small": {
+        "counts": {
+          "final_ambiguous": 29,
+          "final_work": 56148,
+          "final_peak": 700,
+          "final_dense_backoff": 0,
+          "range_ambiguous": 29,
+          "range_work": 11028,
+          "range_peak": 144,
+          "range_dense_backoff": 0,
+          "suffix_ambiguous": 29,
+          "suffix_work": 6240,
+          "suffix_peak": 48,
+          "suffix_dense_backoff": 0,
+          "final_proved": 1,
+          "range_proved": 1,
+          "suffix_proved": 1
+        },
+        "times_s": {
+          "final": 0.08905751200290979,
+          "range": 0.01244697900256142,
+          "suffix": 0.008765334003328462
+        }
+      },
+      "distinct": {
+        "counts": {
+          "final_resource_bound": 30,
+          "final_work": 46170,
+          "final_peak": 512,
+          "final_dense_backoff": 0,
+          "range_resource_bound": 30,
+          "range_work": 46357,
+          "range_peak": 512,
+          "range_dense_backoff": 0,
+          "suffix_proved": 30,
+          "suffix_work": 1200,
+          "suffix_peak": 1,
+          "suffix_dense_backoff": 0
+        },
+        "times_s": {
+          "final": 0.08071571599975869,
+          "range": 0.08363512899813941,
+          "suffix": 0.003783677000683383
+        }
+      },
+      "regular": {
+        "counts": {
+          "final_resource_bound": 30,
+          "final_work": 45643,
+          "final_peak": 512,
+          "final_dense_backoff": 0,
+          "range_resource_bound": 30,
+          "range_work": 45652,
+          "range_peak": 512,
+          "range_dense_backoff": 0,
+          "suffix_resource_bound": 30,
+          "suffix_work": 45652,
+          "suffix_peak": 512,
+          "suffix_dense_backoff": 0
+        },
+        "times_s": {
+          "final": 0.08034564500121633,
+          "range": 0.08753792600873567,
+          "suffix": 0.08506901399778144
+        }
+      },
+      "wide": {
+        "counts": {
+          "final_resource_bound": 30,
+          "final_work": 46170,
+          "final_peak": 512,
+          "final_dense_backoff": 0,
+          "range_resource_bound": 30,
+          "range_work": 46170,
+          "range_peak": 512,
+          "range_dense_backoff": 0,
+          "suffix_resource_bound": 30,
+          "suffix_work": 46170,
+          "suffix_peak": 512,
+          "suffix_dense_backoff": 30
+        },
+        "times_s": {
+          "final": 0.08317570400140539,
+          "range": 0.08600727601151448,
+          "suffix": 0.08549967600083619
+        }
+      }
+    },
+    "peak_rss_kib": 10880
+  },
+  "divisor": {
+    "panels": {
+      "ascending": {
+        "counts": {
+          "range_resource_bound": 30,
+          "range_work": 92220,
+          "divisor_proved": 30,
+          "divisor_work": 1410
+        },
+        "times_s": {
+          "range": 0.15342475799297972,
+          "divisor": 0.0028910050004924415
+        }
+      },
+      "shuffled": {
+        "counts": {
+          "range_resource_bound": 28,
+          "range_work": 114037,
+          "divisor_resource_bound": 24,
+          "divisor_work": 115226,
+          "divisor_proved": 6,
+          "range_proved": 2
+        },
+        "times_s": {
+          "range": 0.16468405699743016,
+          "divisor": 0.1659745750039292
+        }
+      },
+      "mixed-divisors": {
+        "counts": {
+          "range_resource_bound": 28,
+          "range_work": 114033,
+          "divisor_resource_bound": 26,
+          "divisor_work": 120535,
+          "divisor_proved": 4,
+          "range_proved": 2
+        },
+        "times_s": {
+          "range": 0.15439675700145017,
+          "divisor": 0.16193574700082536
+        }
+      }
+    },
+    "peak_rss_kib": 11520
+  },
+  "adaptive": {
+    "panels": {
+      "wide-shuffled": {
+        "counts": {
+          "used_unique-subset": 30,
+          "adaptive_proved": 30,
+          "divisor_resource_bound": 26,
+          "divisor_proved": 4
+        },
+        "times_s": {
+          "adaptive": 0.004824267994990805,
+          "divisor": 0.0967461460022605
+        }
+      },
+      "held-dependency": {
+        "counts": {
+          "used_unique-subset": 30,
+          "adaptive_inconsistent": 22,
+          "divisor_inconsistent": 22,
+          "adaptive_proved": 8,
+          "divisor_proved": 8
+        },
+        "times_s": {
+          "adaptive": 0.001629625994610251,
+          "divisor": 0.0030484580020129215
+        }
+      },
+      "short-nonunique": {
+        "counts": {
+          "used_suffix": 30,
+          "adaptive_ambiguous": 30,
+          "divisor_ambiguous": 30
+        },
+        "times_s": {
+          "adaptive": 0.018582006996439304,
+          "divisor": 0.01892074299394153
+        }
+      }
+    },
+    "peak_rss_kib": 11008
+  },
+  "joint": {
+    "panels": {
+      "paired-realizable": {
+        "counts": {
+          "joint_ambiguous": 49,
+          "joint_nodes": 3376,
+          "joint_precomputed": 47018,
+          "marginal_ambiguous": 49,
+          "marginal_nodes": 9590,
+          "marginal_precomputed": 22581,
+          "independent_control": 70,
+          "joint_proved": 19,
+          "marginal_proved": 19,
+          "joint_inconsistent": 2,
+          "marginal_inconsistent": 2
+        },
+        "times_s": {
+          "joint": 0.01990523800122901,
+          "marginal": 0.014896119011609699
+        }
+      },
+      "individually-compatible": {
+        "counts": {
+          "joint_ambiguous": 15,
+          "joint_nodes": 1078,
+          "joint_precomputed": 42234,
+          "marginal_ambiguous": 15,
+          "marginal_nodes": 7662,
+          "marginal_precomputed": 23254,
+          "independent_control": 70,
+          "joint_inconsistent": 47,
+          "marginal_inconsistent": 47,
+          "joint_proved": 8,
+          "marginal_proved": 8
+        },
+        "times_s": {
+          "joint": 0.010032852991571417,
+          "marginal": 0.007503368007746758
+        }
+      },
+      "duplicated-bank": {
+        "counts": {
+          "joint_ambiguous": 70,
+          "joint_nodes": 35840,
+          "joint_precomputed": 8426,
+          "marginal_ambiguous": 70,
+          "marginal_nodes": 35840,
+          "marginal_precomputed": 16852,
+          "independent_control": 70
+        },
+        "times_s": {
+          "joint": 0.1490419759920769,
+          "marginal": 0.1504879320091277
+        }
+      }
+    },
+    "peak_rss_kib": 11008
+  }
+}
