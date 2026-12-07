@@ -1,0 +1,474 @@
+{
+  "cpu_s": 2.370918963,
+  "models": {
+    "s23_all_slots": {
+      "float16": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 1912,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.10040315000014743
+        },
+        "transition": {
+          "initial_correct": 10,
+          "initial_total": 12,
+          "project_every_step_induction": false,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "int4": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 498,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09242478700025458
+        },
+        "transition": {
+          "initial_correct": 8,
+          "initial_total": 12,
+          "project_every_step_induction": false,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "int8": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 976,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.08877637600016897
+        },
+        "transition": {
+          "initial_correct": 10,
+          "initial_total": 12,
+          "project_every_step_induction": false,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "original": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 3824,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09014558299986675
+        },
+        "transition": {
+          "initial_correct": 10,
+          "initial_total": 12,
+          "project_every_step_induction": false,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      }
+    },
+    "s23_unchanged_mask": {
+      "float16": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 1912,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.08702043599987519
+        },
+        "transition": {
+          "initial_correct": 12,
+          "initial_total": 12,
+          "project_every_step_induction": true,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "int4": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 498,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09265549000019746
+        },
+        "transition": {
+          "initial_correct": 12,
+          "initial_total": 12,
+          "project_every_step_induction": true,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "int8": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 976,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09129366099978142
+        },
+        "transition": {
+          "initial_correct": 12,
+          "initial_total": 12,
+          "project_every_step_induction": true,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "original": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 3824,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.08896172799995838
+        },
+        "transition": {
+          "initial_correct": 12,
+          "initial_total": 12,
+          "project_every_step_induction": true,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      }
+    },
+    "s41_all_slots": {
+      "float16": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 1912,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.08977686199978052
+        },
+        "transition": {
+          "initial_correct": 6,
+          "initial_total": 12,
+          "project_every_step_induction": false,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "int4": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 498,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09287662899987481
+        },
+        "transition": {
+          "initial_correct": 6,
+          "initial_total": 12,
+          "project_every_step_induction": false,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "int8": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 976,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.08846822299983614
+        },
+        "transition": {
+          "initial_correct": 6,
+          "initial_total": 12,
+          "project_every_step_induction": false,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "original": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 3824,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09074474299995927
+        },
+        "transition": {
+          "initial_correct": 6,
+          "initial_total": 12,
+          "project_every_step_induction": false,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      }
+    },
+    "s41_unchanged_mask": {
+      "float16": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 1912,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09119333199987523
+        },
+        "transition": {
+          "initial_correct": 12,
+          "initial_total": 12,
+          "project_every_step_induction": true,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "int4": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 498,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09218332599994028
+        },
+        "transition": {
+          "initial_correct": 12,
+          "initial_total": 12,
+          "project_every_step_induction": true,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "int8": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 976,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.08660472700012178
+        },
+        "transition": {
+          "initial_correct": 12,
+          "initial_total": 12,
+          "project_every_step_induction": true,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "original": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 3824,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09115108900004998
+        },
+        "transition": {
+          "initial_correct": 12,
+          "initial_total": 12,
+          "project_every_step_induction": true,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      }
+    },
+    "s7_all_slots": {
+      "float16": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 1912,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09819536100030746
+        },
+        "transition": {
+          "initial_correct": 8,
+          "initial_total": 12,
+          "project_every_step_induction": false,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "int4": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 498,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09460451399991143
+        },
+        "transition": {
+          "initial_correct": 6,
+          "initial_total": 12,
+          "project_every_step_induction": false,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "int8": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 976,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.1000739189998967
+        },
+        "transition": {
+          "initial_correct": 8,
+          "initial_total": 12,
+          "project_every_step_induction": false,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "original": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 3824,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09839321599974937
+        },
+        "transition": {
+          "initial_correct": 8,
+          "initial_total": 12,
+          "project_every_step_induction": false,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      }
+    },
+    "s7_unchanged_mask": {
+      "float16": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 1912,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09446171100034917
+        },
+        "transition": {
+          "initial_correct": 12,
+          "initial_total": 12,
+          "project_every_step_induction": true,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "int4": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 498,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09553904599988527
+        },
+        "transition": {
+          "initial_correct": 12,
+          "initial_total": 12,
+          "project_every_step_induction": true,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "int8": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 976,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09354050899992217
+        },
+        "transition": {
+          "initial_correct": 12,
+          "initial_total": 12,
+          "project_every_step_induction": true,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      },
+      "original": {
+        "certified_terminal": true,
+        "nominal_parameter_bytes": 3824,
+        "stress_projection_each": {
+          "exact_episode": 72,
+          "n": 72,
+          "slots_exact": 576,
+          "slots_total": 576,
+          "wall_s": 0.09913104499992187
+        },
+        "transition": {
+          "initial_correct": 12,
+          "initial_total": 12,
+          "project_every_step_induction": true,
+          "swap_correct": 144,
+          "swap_total": 144,
+          "untouched_correct": 12
+        }
+      }
+    }
+  },
+  "rss_mib": 208.03515625
+}
