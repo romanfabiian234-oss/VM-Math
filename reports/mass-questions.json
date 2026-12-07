@@ -1,0 +1,156 @@
+{
+  "questions": {
+    "data": {
+      "exact": {
+        "times_s": {
+          "two_optimal": 0.9027125920019898,
+          "two_greedy": 0.12011080001138907
+        },
+        "metrics": {
+          "theories": 150,
+          "baseline_distinct": 1467,
+          "random_worst": 507,
+          "random_mean": 435.2322801249433,
+          "random_uniquely_resolved": 18,
+          "near_worst": 300,
+          "near_mean": 295.35220736626235,
+          "near_uniquely_resolved": 0,
+          "worst_worst": 244,
+          "worst_mean": 196.2835770495478,
+          "worst_uniquely_resolved": 56,
+          "mean_worst": 244,
+          "mean_mean": 196.2835770495478,
+          "mean_uniquely_resolved": 56,
+          "entropy_worst": 556,
+          "entropy_mean": 399.21423189032294,
+          "entropy_uniquely_resolved": 3,
+          "worst_strictly_better_than_entropy": 137,
+          "two_optimal_worst": 164,
+          "two_optimal_mean": 157.27991027192508,
+          "two_optimal_states": 84830,
+          "two_greedy_worst": 164,
+          "two_greedy_mean": 157.27991027192508,
+          "two_greedy_states": 3966,
+          "lookahead_beats_greedy": 0
+        }
+      },
+      "binned": {
+        "times_s": {
+          "two_optimal": 0.6556048190032016,
+          "two_greedy": 0.15514656799496152
+        },
+        "metrics": {
+          "theories": 150,
+          "baseline_distinct": 1467,
+          "random_worst": 732,
+          "random_mean": 605.4674135044099,
+          "random_uniquely_resolved": 3,
+          "near_worst": 485,
+          "near_mean": 414.9094076060737,
+          "near_uniquely_resolved": 0,
+          "worst_worst": 413,
+          "worst_mean": 333.4739132670526,
+          "worst_uniquely_resolved": 6,
+          "mean_worst": 425,
+          "mean_mean": 330.94674315989164,
+          "mean_uniquely_resolved": 6,
+          "entropy_worst": 698,
+          "entropy_mean": 507.5270512882046,
+          "entropy_uniquely_resolved": 0,
+          "worst_strictly_better_than_entropy": 112,
+          "two_optimal_worst": 275,
+          "two_optimal_mean": 199.31047231054617,
+          "two_optimal_states": 47434,
+          "two_greedy_worst": 275,
+          "two_greedy_mean": 201.47937927219553,
+          "two_greedy_states": 3773,
+          "lookahead_beats_greedy": 23
+        }
+      },
+      "mixed-cost": {
+        "times_s": {
+          "two_optimal": 0.3081911619974562,
+          "two_greedy": 0.1553814360013348
+        },
+        "metrics": {
+          "theories": 150,
+          "baseline_distinct": 1467,
+          "random_worst": 740,
+          "random_mean": 590.6748855341096,
+          "random_uniquely_resolved": 2,
+          "near_worst": 578,
+          "near_mean": 473.7846577451859,
+          "near_uniquely_resolved": 1,
+          "worst_worst": 519,
+          "worst_mean": 418.21176476128403,
+          "worst_uniquely_resolved": 2,
+          "mean_worst": 534,
+          "mean_mean": 413.7051173850982,
+          "mean_uniquely_resolved": 2,
+          "entropy_worst": 738,
+          "entropy_mean": 554.5516776939739,
+          "entropy_uniquely_resolved": 0,
+          "worst_strictly_better_than_entropy": 83,
+          "two_optimal_worst": 347,
+          "two_optimal_mean": 259.02018623879144,
+          "two_optimal_states": 15561,
+          "two_greedy_worst": 362,
+          "two_greedy_mean": 273.019257215435,
+          "two_greedy_states": 2445,
+          "lookahead_beats_greedy": 21
+        }
+      }
+    },
+    "peak_rss_kib": 17280
+  },
+  "question-noise": {
+    "counts": {
+      "cases": 160,
+      "nominal_assumption_worst": 310,
+      "nominal_measured_worst": 602,
+      "robust_measured_worst": 544,
+      "damage_from_noise": 145,
+      "robust_strictly_improved": 40,
+      "lookahead_oracle_match": 160
+    },
+    "peak_rss_kib": 12416,
+    "wall_s": 0.4316008650002914
+  },
+  "question-joint": {
+    "small": {
+      "checks": 200,
+      "paths": 34920,
+      "joint_entries": 4311,
+      "visits": 70372
+    },
+    "small_wall_s": 0.3579901440007234,
+    "scale": {
+      "16": {
+        "history_count": 65536,
+        "joint_entries": 15,
+        "visits": 972,
+        "worst_distinct": 3,
+        "mean": "1353/512",
+        "wall_s": 0.0024899979998735944
+      },
+      "30": {
+        "history_count": 1073741824,
+        "joint_entries": 27,
+        "visits": 6082,
+        "worst_distinct": 3,
+        "mean": "21845/8192",
+        "wall_s": 0.011821363999843015
+      },
+      "60": {
+        "history_count": 1152921504606846976,
+        "joint_entries": 52,
+        "visits": 46812,
+        "worst_distinct": 3,
+        "mean": "2863311529/1073741824",
+        "wall_s": 0.1134557200002746
+      }
+    },
+    "limit_visits": 12287,
+    "peak_rss_kib": 13184
+  }
+}
