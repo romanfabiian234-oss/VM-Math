@@ -1,0 +1,113 @@
+{
+  "extrema": {
+    "panels": {
+      "surds": {
+        "counts": {
+          "horner_refinements": 1464,
+          "horner_exact_min": 24,
+          "taylor_refinements": 322,
+          "taylor_exact_min": 24,
+          "independent_cases": 60
+        },
+        "s": {
+          "horner": 0.20068440299291979,
+          "taylor": 0.1485443630044756
+        }
+      },
+      "cluster": {
+        "counts": {
+          "horner_refinements": 1124,
+          "horner_exact_min": 27,
+          "taylor_refinements": 75,
+          "taylor_exact_min": 27,
+          "independent_cases": 60
+        },
+        "s": {
+          "horner": 0.2325702129983256,
+          "taylor": 0.17075963000024785
+        }
+      },
+      "flat": {
+        "counts": {
+          "horner_refinements": 795,
+          "horner_exact_min": 36,
+          "taylor_refinements": 91,
+          "taylor_exact_min": 36,
+          "independent_cases": 60
+        },
+        "s": {
+          "horner": 0.14402366900321795,
+          "taylor": 0.10383086800175079
+        }
+      }
+    },
+    "peak_rss_kib": 54748
+  },
+  "ratext": {
+    "counts": {
+      "singular": 120,
+      "two_sided_unbounded": 48,
+      "removable_at_other_root": 93,
+      "finite": 60
+    },
+    "wall_s": 0.7777253839994955,
+    "peak_rss_kib": 49112
+  },
+  "ratext-cert": {
+    "counts": {
+      "singular": 120,
+      "two_sided_unbounded": 48,
+      "removable_at_other_root": 93,
+      "finite": 60
+    },
+    "wall_s": 0.9160747030000493,
+    "peak_rss_kib": 49120
+  },
+  "stationary": {
+    "panels": {
+      "quartic": {
+        "counts": {
+          "taylor_splits": 995,
+          "stationary_splits": 965,
+          "cases": 60
+        },
+        "seconds": {
+          "taylor": 0.24987193999731971,
+          "stationary": 0.22502836699459294
+        }
+      },
+      "flat": {
+        "counts": {
+          "taylor_splits": 0,
+          "stationary_splits": 163,
+          "cases": 60
+        },
+        "seconds": {
+          "taylor": 0.09840213499774109,
+          "stationary": 0.10446791899448726
+        }
+      },
+      "cancellation": {
+        "counts": {
+          "taylor_splits": 982,
+          "stationary_splits": 982,
+          "cases": 60
+        },
+        "seconds": {
+          "taylor": 0.3424640439952782,
+          "stationary": 0.30786575099591573
+        }
+      }
+    },
+    "peak_rss_kib": 50604
+  },
+  "opt": {
+    "counts": {
+      "irrational_critical_rational_min": 220,
+      "hole_attainment_separated": 220,
+      "verified_max": 220
+    },
+    "wall_s": 7.47277374800251,
+    "peak_rss_kib": 11392
+  }
+}
