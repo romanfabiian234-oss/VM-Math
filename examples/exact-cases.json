@@ -273,5 +273,55 @@
       "status": "inconsistent",
       "possible": []
     }
+  },
+  {
+    "name": "выражение известно, отдельный неизвестный нет",
+    "domain": "linear-exact",
+    "input": "{\"variables\":[\"a\",\"b\"],\"equations\":[{\"terms\":{\"a\":1,\"b\":1},\"equals\":\"7/2\"}],\"goals\":[{\"a\":1},{\"a\":1,\"b\":1}]}",
+    "expect": {
+      "status": "complete",
+      "verified": true,
+      "answers": [
+        {
+          "status": "underdetermined"
+        },
+        {
+          "status": "exact",
+          "value": "7/2"
+        }
+      ]
+    }
+  },
+  {
+    "name": "противоречие независимо от цели",
+    "domain": "linear-exact",
+    "input": "{\"variables\":[\"a\",\"b\"],\"equations\":[{\"terms\":{\"a\":1},\"equals\":4},{\"terms\":{\"b\":1},\"equals\":7},{\"terms\":{\"b\":1},\"equals\":8}],\"goals\":[{\"a\":1}]}",
+    "expect": {
+      "status": "inconsistent",
+      "verified": true
+    }
+  },
+  {
+    "name": "точные ответы одной системы",
+    "domain": "linear-exact",
+    "input": "{\"variables\":[\"x\",\"y\"],\"equations\":[{\"terms\":{\"x\":1,\"y\":1},\"equals\":5},{\"terms\":{\"x\":1,\"y\":-1},\"equals\":1}],\"goals\":[{\"x\":1},{\"y\":1},{\"x\":1,\"y\":2}]}",
+    "expect": {
+      "status": "complete",
+      "verified": true,
+      "answers": [
+        {
+          "status": "exact",
+          "value": "3"
+        },
+        {
+          "status": "exact",
+          "value": "2"
+        },
+        {
+          "status": "exact",
+          "value": "7"
+        }
+      ]
+    }
   }
 ]

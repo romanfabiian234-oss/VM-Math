@@ -1,0 +1,444 @@
+{
+  "adjoint-batch": {
+    "panels": {
+      "sparse/10/1": {
+        "counts": {
+          "underdetermined": 4,
+          "proved": 13,
+          "inconsistent": 3
+        },
+        "seconds": {
+          "cold": 0.017618891997699393,
+          "warm": 0.01674463199560705,
+          "original-memo": 0.02312491299744579
+        }
+      },
+      "band/18/8": {
+        "counts": {
+          "underdetermined": 30,
+          "proved": 42,
+          "inconsistent": 8
+        },
+        "seconds": {
+          "cold": 0.16328179099764384,
+          "warm": 0.057164469002600526,
+          "original-memo": 0.04753582299781556
+        }
+      },
+      "dense/24/18": {
+        "counts": {
+          "underdetermined": 36,
+          "proved": 54,
+          "inconsistent": 18
+        },
+        "seconds": {
+          "cold": 0.651185300999714,
+          "warm": 0.17471762700188265,
+          "original-memo": 0.23764619999928982
+        }
+      },
+      "dense/46/24": {
+        "counts": {
+          "underdetermined": 48,
+          "proved": 48
+        },
+        "seconds": {
+          "cold": 2.0544836680001026,
+          "warm": 0.5347087960017234,
+          "original-memo": 0.9746445629989466
+        }
+      }
+    },
+    "peak_rss_kib": 11776
+  },
+  "linear-demo": {
+    "passed": 29,
+    "cases": [
+      {
+        "name": "точная дробь",
+        "domain": "arithmetic",
+        "checked": true,
+        "result": {
+          "domain": "arithmetic",
+          "status": "exact",
+          "value": "15/2"
+        }
+      },
+      {
+        "name": "диапазон почтовой цены",
+        "domain": "parcel-price",
+        "checked": true,
+        "result": {
+          "domain": "parcel-price",
+          "range_cents": [
+            874,
+            1096
+          ],
+          "status": "ambiguous"
+        }
+      },
+      {
+        "name": "связанные доставки",
+        "domain": "delivery-probability",
+        "checked": true,
+        "result": {
+          "domain": "delivery-probability",
+          "evidence": "1/4",
+          "probability": "1",
+          "status": "exact"
+        }
+      },
+      {
+        "name": "сканер с шумом",
+        "domain": "scanner-expectation",
+        "checked": true,
+        "result": {
+          "domain": "scanner-expectation",
+          "evidence": "1/2",
+          "expected_credits": "4",
+          "status": "exact",
+          "variance": "16"
+        }
+      },
+      {
+        "name": "баланс из неполных сведений",
+        "domain": "affine-balance",
+        "checked": true,
+        "result": {
+          "domain": "affine-balance",
+          "maximum": "7/2",
+          "minimum": "7/2",
+          "status": "proved",
+          "unit": "credits"
+        }
+      },
+      {
+        "name": "совместная перестановка",
+        "domain": "swap-origins",
+        "checked": true,
+        "result": {
+          "domain": "swap-origins",
+          "evidence": "1/3",
+          "outcomes": [
+            {
+              "origins": [
+                0,
+                1
+              ],
+              "probability": "1"
+            }
+          ],
+          "status": "exact"
+        }
+      },
+      {
+        "name": "отказ неизвестной грамматике",
+        "domain": "delivery-probability",
+        "checked": true,
+        "result": {
+          "domain": "delivery-probability",
+          "evidence": null,
+          "probability": null,
+          "status": "unsupported"
+        }
+      },
+      {
+        "name": "вывод от противного",
+        "domain": "logic-proof",
+        "checked": true,
+        "result": {
+          "domain": "logic-proof",
+          "proof_nodes": 6,
+          "reason": "negated conclusion impossible",
+          "status": "proved",
+          "verified": true
+        }
+      },
+      {
+        "name": "исходные факты конфликтуют",
+        "domain": "logic-proof",
+        "checked": true,
+        "result": {
+          "domain": "logic-proof",
+          "proof_nodes": 2,
+          "reason": "no model of the premises",
+          "status": "inconsistent",
+          "verified": true
+        }
+      },
+      {
+        "name": "нет сведений о предмете",
+        "domain": "logic-proof",
+        "checked": true,
+        "result": {
+          "domain": "logic-proof",
+          "proof_nodes": 9,
+          "reason": "both readings have models",
+          "status": "undetermined",
+          "verified": true
+        }
+      },
+      {
+        "name": "именованная связь в открытом мире",
+        "domain": "logic-owa",
+        "checked": true,
+        "result": {
+          "checked_proof": true,
+          "domain": "logic-owa",
+          "proof_lengths": [
+            1
+          ],
+          "semantics": "open-world forward rules",
+          "status": "proved"
+        }
+      },
+      {
+        "name": "нет вывода от противного в открытом мире",
+        "domain": "logic-owa",
+        "checked": true,
+        "result": {
+          "checked_proof": false,
+          "domain": "logic-owa",
+          "proof_lengths": [],
+          "semantics": "open-world forward rules",
+          "status": "unknown"
+        }
+      },
+      {
+        "name": "совместная калибровка",
+        "domain": "linear-observe",
+        "checked": true,
+        "result": {
+          "domain": "linear-observe",
+          "maximum": "15/2",
+          "minimum": "13/2",
+          "status": "range",
+          "unit": "g",
+          "verified": true
+        }
+      },
+      {
+        "name": "точное наблюдение",
+        "domain": "linear-observe",
+        "checked": true,
+        "result": {
+          "domain": "linear-observe",
+          "status": "exact",
+          "unit": "g",
+          "value": "7",
+          "verified": true
+        }
+      },
+      {
+        "name": "разные смещения не сокращаются",
+        "domain": "linear-observe",
+        "checked": true,
+        "result": {
+          "domain": "linear-observe",
+          "status": "unbounded",
+          "unit": "g",
+          "verified": true
+        }
+      },
+      {
+        "name": "конфликт вне искомой величины",
+        "domain": "linear-observe",
+        "checked": true,
+        "result": {
+          "domain": "linear-observe",
+          "status": "inconsistent",
+          "unit": "g",
+          "verified": true
+        }
+      },
+      {
+        "name": "отрицательная погрешность",
+        "domain": "linear-observe",
+        "checked": true,
+        "result": {
+          "domain": "linear-observe",
+          "reason": "input does not match the declared domain",
+          "status": "unsupported"
+        }
+      },
+      {
+        "name": "явно разрешённый выброс, два отдельных интервала",
+        "domain": "linear-observe",
+        "checked": true,
+        "result": {
+          "allowed_outliers": 1,
+          "domain": "linear-observe",
+          "ranges": [
+            [
+              "1",
+              "3"
+            ],
+            [
+              "7",
+              "9"
+            ]
+          ],
+          "status": "possibilities",
+          "unit": "g",
+          "verified": true
+        }
+      },
+      {
+        "name": "передача с проверкой остатков",
+        "domain": "ledger-events",
+        "checked": true,
+        "result": {
+          "domain": "ledger-events",
+          "proof_steps": 3,
+          "status": "proved",
+          "value": "11"
+        }
+      },
+      {
+        "name": "граница датированного действия",
+        "domain": "ledger-events",
+        "checked": true,
+        "result": {
+          "domain": "ledger-events",
+          "status": "proved",
+          "value": "8"
+        }
+      },
+      {
+        "name": "запись стала доступна позднее",
+        "domain": "ledger-events",
+        "checked": true,
+        "result": {
+          "domain": "ledger-events",
+          "status": "proved",
+          "value": "8"
+        }
+      },
+      {
+        "name": "не указан отправитель",
+        "domain": "ledger-events",
+        "checked": true,
+        "result": {
+          "clarification": {
+            "event_index": 2,
+            "who_gave": [
+              "mira",
+              "tova"
+            ],
+            "worst_remaining": 1
+          },
+          "domain": "ledger-events",
+          "possible": [
+            "5",
+            "11"
+          ],
+          "status": "ambiguous"
+        }
+      },
+      {
+        "name": "возможное событие не считается фактом",
+        "domain": "ledger-events",
+        "checked": true,
+        "result": {
+          "domain": "ledger-events",
+          "possible": [
+            "5",
+            "13/2",
+            "15/2",
+            "9"
+          ],
+          "status": "ambiguous"
+        }
+      },
+      {
+        "name": "явная сумма неподтверждённых передач",
+        "domain": "ledger-events",
+        "checked": true,
+        "result": {
+          "domain": "ledger-events",
+          "possible": [
+            "13/2"
+          ],
+          "status": "proved"
+        }
+      },
+      {
+        "name": "два отчёта с одним ключом",
+        "domain": "ledger-events",
+        "checked": true,
+        "result": {
+          "domain": "ledger-events",
+          "possible": [
+            "7"
+          ],
+          "repeated_reports": 1,
+          "status": "proved"
+        }
+      },
+      {
+        "name": "конфликт утверждения отчёта",
+        "domain": "ledger-events",
+        "checked": true,
+        "result": {
+          "domain": "ledger-events",
+          "possible": [],
+          "repeated_reports": 0,
+          "status": "inconsistent"
+        }
+      },
+      {
+        "name": "выражение известно, отдельный неизвестный нет",
+        "domain": "linear-exact",
+        "checked": true,
+        "result": {
+          "answers": [
+            {
+              "status": "underdetermined"
+            },
+            {
+              "status": "exact",
+              "value": "7/2"
+            }
+          ],
+          "domain": "linear-exact",
+          "status": "complete",
+          "verified": true
+        }
+      },
+      {
+        "name": "противоречие независимо от цели",
+        "domain": "linear-exact",
+        "checked": true,
+        "result": {
+          "domain": "linear-exact",
+          "status": "inconsistent",
+          "verified": true
+        }
+      },
+      {
+        "name": "точные ответы одной системы",
+        "domain": "linear-exact",
+        "checked": true,
+        "result": {
+          "answers": [
+            {
+              "status": "exact",
+              "value": "3"
+            },
+            {
+              "status": "exact",
+              "value": "2"
+            },
+            {
+              "status": "exact",
+              "value": "7"
+            }
+          ],
+          "domain": "linear-exact",
+          "status": "complete",
+          "verified": true
+        }
+      }
+    ]
+  }
+}

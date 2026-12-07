@@ -3,7 +3,8 @@ from collections import Counter
 from dataclasses import dataclass
 from fractions import Fraction as Q
 from math import lcm
-from linear_goal import Claim,dot,parse,update,verify
+from typing import Callable
+from linear_goal import Claim,dot,parse,update,verify,verify_batch
 from algebra_integer import combine
 
 
@@ -15,8 +16,34 @@ class Adjoint:
     peak_bits:int
 
 
-def adjoint(n,data,target):
-    ow,q=parse(n,data,target)
+@dataclass(frozen=True)
+class AdjointPlan:
+    n:int
+    equations:tuple
+    solve_once:Callable[[dict],Claim]
+    divs:int
+    saved_factors:int
+    peak_bits:int
+
+    def answer(self,goal):
+        claim=self.solve_once(goal)
+        if not verify(self.n,self.equations,goal,claim):
+            raise ArithmeticError("adjoint original-row witness failed")
+        return claim
+
+    def many(self,goals):
+        goals=tuple(goals)
+        if not 1<=len(goals)<=64:
+            raise ValueError("bounded batch")
+        claims=tuple(self.solve_once(q) for q in goals)
+        if not all(verify_batch(self.n,self.equations,tuple(zip(goals,claims)))):
+            raise ArithmeticError("adjoint batch witness failed")
+        return claims
+
+
+def prepare_adjoint(n,data):
+    data=tuple((dict(a),b) for a,b in data)
+    ow,_=parse(n,data,{})
     scales={}
     rows=[]
     for i,(a,b) in enumerate(ow):
@@ -40,15 +67,17 @@ def adjoint(n,data,target):
             if delta:
                 work[src]=work.get(src,Q(0))+delta
         return tuple((i,work[i]*scales[i]) for i in sorted(work) if work[i])
-    def final(verdict):
-        if not verify(n,data,target,verdict):
-            raise ArithmeticError("adjoint original-row witness failed")
-        return Adjoint(verdict,divs,sum(len(x[3]) for x in saved),width)
+    def sealed(fn):
+        return AdjointPlan(n,data,fn,divs,sum(len(x[3]) for x in saved),width)
     while rows:
         bad=next(((rid,b) for rid,a,b in rows if not a and b),None)
         if bad:
             rid,b=bad
-            return final(Claim("inconsistent",Q(b),recover({rid:Q(1)})))
+            contradiction=Claim("inconsistent",Q(b),recover({rid:Q(1)}))
+            def inconsistent(goal):
+                parse(n,(),goal)
+                return contradiction
+            return sealed(inconsistent)
         rows=[(rid,a,b) for rid,a,b in rows if a]
         if not rows:
             break
@@ -79,21 +108,34 @@ def adjoint(n,data,target):
             ops.append((r,k))
         saved.append((rid,p,prev,tuple(ops)))
         prev=p
-    left=dict(q)
-    value=Q(0)
-    cert={}
-    for rid,col,a,b in piv:
-        f=left.get(col,0)/Q(a[col])
-        if f:
-            update(left,a,-f)
-            value+=f*b
-            cert[rid]=f
-    free=min(left,default=None)
-    def sample(second):
-        v={} if free is None else {free:Q(int(second))}
-        for rid,col,a,b in reversed(piv):
-            v[col]=(b-dot(a,v))/a[col]
-        return tuple(v.get(k,Q(0)) for k in range(n))
-    if free is not None:
-        return final(Claim("underdetermined",samples=(sample(False),sample(True))))
-    return final(Claim("proved",value,recover(cert),(sample(False),)))
+    base=None
+    def answer(goal):
+        nonlocal base
+        _,q=parse(n,(),goal)
+        left=dict(q)
+        value=Q(0)
+        cert={}
+        for rid,col,a,b in piv:
+            f=left.get(col,0)/Q(a[col])
+            if f:
+                update(left,a,-f)
+                value+=f*b
+                cert[rid]=f
+        free=min(left,default=None)
+        def sample(other):
+            v={} if other is None else {other:Q(1)}
+            for rid,col,a,b in reversed(piv):
+                v[col]=(b-dot(a,v))/a[col]
+            return tuple(v.get(k,Q(0)) for k in range(n))
+        if base is None:
+            base=sample(None)
+        if free is not None:
+            return Claim("underdetermined",samples=(base,sample(free)))
+        return Claim("proved",value,recover(cert),(base,))
+    return sealed(answer)
+
+
+def adjoint(n,data,target):
+    plan=prepare_adjoint(n,data)
+    claim=plan.answer(target)
+    return Adjoint(claim,plan.divs,plan.saved_factors,plan.peak_bits)

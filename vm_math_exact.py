@@ -7,6 +7,7 @@ import re
 import sys
 
 from affine_text import solve as affine_solve
+from algebra_exact_interface import run as linear_run
 from linear_observe_interface import run as observe_run
 from narrative_interface import run as narrative_run
 from delivery_probability import solve as delivery_solve
@@ -22,7 +23,7 @@ from swap_probability import conditional,distribution
 
 
 DOMAINS=('arithmetic','parcel-price','delivery-probability','scanner-expectation',
-         'affine-balance','swap-origins','logic-proof','logic-owa','linear-observe','ledger-events')
+         'affine-balance','swap-origins','logic-proof','logic-owa','linear-observe','ledger-events','linear-exact')
 MAX_INPUT=24_000
 RATIONAL=re.compile(r'[+-]?[0-9]{1,25}(?:/[1-9][0-9]{0,24}|\.[0-9]{1,20})?')
 
@@ -78,6 +79,9 @@ def solve(domain,text):
         if domain=='ledger-events':
             x=obj(text,('mode','context','query'))
             return dict(domain=domain,**narrative_run(x))
+        if domain=='linear-exact':
+            x=obj(text,('variables','equations','goals'))
+            return dict(domain=domain,**linear_run(x,number))
         if domain=='linear-observe':
             x=obj(text,('variables','unit','observations','target'),('known','bad_observations'))
             return dict(domain=domain,**observe_run(x,number))
