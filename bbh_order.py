@@ -20,19 +20,19 @@ BACKWARD=("to the right of","right of","more expensive than","younger than","new
           "behind","after","below","ranked lower than")
 
 
-def normalize(name):
-    name=re.sub(r"^the ","",name.strip().lower())
+def normalize(name,enhanced=False):
+    name=re.sub(r"^(?:the|a|an) " if enhanced else r"^the ","",name.strip().lower())
     if not re.fullmatch(r"[a-z0-9]+(?:[ -][a-z0-9]+){0,8}",name):
         raise ValueError("object_name")
     return name
 
 
-def statement(t):
+def statement(t,enhanced=False):
     t=t.strip().rstrip(".")
-    m=VERB.fullmatch(t)
+    m=(re.fullmatch(r"^(.*?)\s+(?:is|are|was|were|finished|placed|ranked)\s+(.+)$",t) if enhanced else VERB.fullmatch(t))
     if not m:
         raise ValueError("predicate")
-    return normalize(m[1]),re.sub(r"^the ","",m[2].lower().strip())
+    return normalize(m[1],enhanced),re.sub(r"^the ","",m[2].lower().strip())
 
 
 def position(p,n):
@@ -55,7 +55,7 @@ def position(p,n):
     raise ValueError("unrecognized_position")
 
 
-def parse(text,n):
+def parse(text,n,enhanced=False):
     if len(text)>4500 or text.count("Options:")!=1:
         raise ValueError("envelope")
     stem,opts=text.split("Options:")
@@ -65,7 +65,7 @@ def parse(text,n):
     labels=[x[1] for x in m]
     if labels!=list("ABCDEFG"[:n]):
         raise ValueError("option_labels")
-    options=[(x[1],*statement(x[2])) for x in m]
+    options=[(x[1],*statement(x[2],enhanced)) for x in m]
     names=[name for _,name,_ in options]
     if len(set(names))!=n:
         raise ValueError("option_objects")
@@ -78,29 +78,33 @@ def parse(text,n):
         raise ValueError("stem_shape")
     # Treat only recognizable scaffolding and an exact entity list as an introduction.
     begin=0
+    verified_entities=False
     for i,s in enumerate(sentences):
         if re.fullmatch(r"The following paragraphs each describe a set of [a-z]+ objects arranged in a fixed order",s,re.I) or s=="The statements are logically consistent within each paragraph":
             begin=i+1
             continue
         if ":" in s and i<=2:
             prefix,suffix=s.split(":",1)
-            listed=[normalize(x) for x in re.split(r",\s*(?:and\s+)?|\s+and\s+",suffix.strip())]
+            listed=[normalize(x,enhanced) for x in re.split(r",\s*(?:and\s+)?|\s+and\s+",suffix.strip())]
             if len(listed)==n and set(listed)==set(names) and re.search(r"\b(?:are|were|objects|books|birds|fruit|fruits|vehicles|golfers)\b",prefix,re.I):
                 begin=i+1
+                verified_entities=True
                 break
         break
+    if enhanced and not verified_entities:
+        raise ValueError("entity_inventory_not_verified")
     if begin==0 or not 1<=len(sentences)-begin<=n+2:
         raise ValueError("intro_or_clue_count")
     before=[]
     fixed=[]
     for clue in sentences[begin:]:
-        a,predicate=statement(clue)
+        a,predicate=statement(clue,enhanced)
         if a not in ids:
             raise ValueError("unknown_object")
         for flipped,words in ((False,FORWARD),(True,BACKWARD)):
             for p in words:
                 if predicate.startswith(p+" "):
-                    b=normalize(predicate[len(p)+1:])
+                    b=normalize(predicate[len(p)+1:],enhanced)
                     if b not in ids:raise ValueError("unknown_object")
                     before.append((ids[b],ids[a]) if flipped else (ids[a],ids[b]))
                     break
@@ -112,8 +116,8 @@ def parse(text,n):
     return before,fixed,pos
 
 
-def predict(text,n):
-    before,at,options=parse(text,n)
+def predict(text,n,enhanced=False):
+    before,at,options=parse(text,n,enhanced)
     ways,ranks,_=order(n,before,at)
     okay=[label for label,entity,p in options if ranks[entity]=={p}]
     if ways==0:raise ValueError("contradictory_parse")
