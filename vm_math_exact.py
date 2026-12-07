@@ -7,6 +7,7 @@ import re
 import sys
 
 from affine_text import solve as affine_solve
+from linear_observe_interface import run as observe_run
 from delivery_probability import solve as delivery_solve
 from expression_eval import Unsupported,execute,parse
 from parcel_word import solve as parcel_solve
@@ -20,7 +21,7 @@ from swap_probability import conditional,distribution
 
 
 DOMAINS=('arithmetic','parcel-price','delivery-probability','scanner-expectation',
-         'affine-balance','swap-origins','logic-proof','logic-owa')
+         'affine-balance','swap-origins','logic-proof','logic-owa','linear-observe')
 MAX_INPUT=24_000
 RATIONAL=re.compile(r'[+-]?[0-9]{1,25}(?:/[1-9][0-9]{0,24}|\.[0-9]{1,20})?')
 
@@ -73,6 +74,9 @@ def solve(domain,text):
             a=scanner_solve(text)
             return dict(domain=domain,status=a.status,evidence=rational_text(a.evidence),
                         expected_credits=rational_text(a.mean),variance=rational_text(a.variance))
+        if domain=='linear-observe':
+            x=obj(text,('variables','unit','observations','target'),('known',))
+            return dict(domain=domain,**observe_run(x,number))
         if domain=='logic-owa':
             x=obj(text,('context','query'))
             facts,rules=open_theory(x['context'],wide=True)

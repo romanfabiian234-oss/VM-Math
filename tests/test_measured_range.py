@@ -33,3 +33,9 @@ class MeasuredRange(unittest.TestCase):
                          ("planned",3,(0,1),Q(1,2)))
         self.assertEqual(tolerance_plan(2,(),{0:1},a,Q(1,4))[:4],
                          ("planned",8,(2,),Q(1,10)))
+
+    def test_parallel_sensor_not_dominated_when_more_precise(self):
+        from measured_range import Sensor,sparse_tolerance_plan
+        a=[Sensor({0:5},2,1),Sensor({0:-2},Q(1,5),2),Sensor({0:1},Q(1,10),5)]
+        self.assertEqual(sparse_tolerance_plan(1,(),{0:1},a,Q(1,5))[:4],
+                         ("planned",2,(1,),Q(1,10)))

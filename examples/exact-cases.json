@@ -121,5 +121,52 @@
       "status": "unknown",
       "checked_proof": false
     }
+  },
+  {
+    "name": "совместная калибровка",
+    "domain": "linear-observe",
+    "input": "{\"variables\":[\"signal\",\"offset\",\"unused\"],\"unit\":\"g\",\"target\":{\"signal\":1},\"observations\":[{\"terms\":{\"signal\":1,\"offset\":1},\"reading\":10,\"radius\":\"1/4\"},{\"terms\":{\"offset\":1},\"reading\":3,\"radius\":\"1/4\"}]}",
+    "expect": {
+      "status": "range",
+      "minimum": "13/2",
+      "maximum": "15/2",
+      "verified": true
+    }
+  },
+  {
+    "name": "точное наблюдение",
+    "domain": "linear-observe",
+    "input": "{\"variables\":[\"signal\",\"offset\",\"unused\"],\"unit\":\"g\",\"target\":{\"signal\":1},\"observations\":[{\"terms\":{\"signal\":1,\"offset\":1},\"reading\":10,\"radius\":0},{\"terms\":{\"offset\":1},\"reading\":3,\"radius\":0}]}",
+    "expect": {
+      "status": "exact",
+      "value": "7",
+      "verified": true
+    }
+  },
+  {
+    "name": "разные смещения не сокращаются",
+    "domain": "linear-observe",
+    "input": "{\"variables\":[\"signal\",\"offset\",\"unused\"],\"unit\":\"g\",\"target\":{\"signal\":1},\"observations\":[{\"terms\":{\"signal\":1,\"offset\":1},\"reading\":10,\"radius\":\"1/4\"},{\"terms\":{\"unused\":1},\"reading\":3,\"radius\":\"1/4\"}]}",
+    "expect": {
+      "status": "unbounded",
+      "verified": true
+    }
+  },
+  {
+    "name": "конфликт вне искомой величины",
+    "domain": "linear-observe",
+    "input": "{\"variables\":[\"signal\",\"offset\",\"unused\"],\"unit\":\"g\",\"target\":{\"signal\":1},\"observations\":[{\"terms\":{\"signal\":1,\"offset\":1},\"reading\":10,\"radius\":\"1/4\"},{\"terms\":{\"offset\":1},\"reading\":3,\"radius\":\"1/4\"},{\"terms\":{\"unused\":1},\"reading\":8,\"radius\":1},{\"terms\":{\"unused\":1},\"reading\":14,\"radius\":1}]}",
+    "expect": {
+      "status": "inconsistent",
+      "verified": true
+    }
+  },
+  {
+    "name": "отрицательная погрешность",
+    "domain": "linear-observe",
+    "input": "{\"variables\":[\"signal\",\"offset\",\"unused\"],\"unit\":\"g\",\"target\":{\"signal\":1},\"observations\":[{\"terms\":{\"signal\":1,\"offset\":1},\"reading\":10,\"radius\":-1}]}",
+    "expect": {
+      "status": "unsupported"
+    }
   }
 ]

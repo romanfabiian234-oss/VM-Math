@@ -133,3 +133,61 @@ def tolerance_plan(n,known,target,sensors,tolerance,*,max_visits=20000):
         for i in range(indices[-1]+1 if indices else 0,len(sensors)):
             heappush(q,(fee+sensors[i].cost,(*indices,i)))
     return ("resource_bound" if q else "unattainable"),None,(),None,visits
+
+
+def sparse_tolerance_plan(n,known,target,sensors,tolerance,*,max_visits=20000):
+    """Search each independent representation once rather than each portfolio."""
+    from heapq import heappop,heappush
+    from linear_measure import problem, Measurement
+    tolerance=numeric(tolerance)
+    if tolerance<0 or len(sensors)>14 or not 1<=max_visits<=20000:
+        raise ValueError("planner bound")
+    rad=tuple(numeric(x.radius) for x in sensors)
+    if any(v<0 for v in rad):
+        raise ValueError("negative noise")
+    goal,data=problem(n,known,target,tuple(Measurement(s.row,s.cost) for s in sensors))
+    exact=tuple((r,0) for r in known)
+    if not goal:
+        return "planned",0,(),Q(0),0
+
+    fronts={}
+    for i,(r,cost) in enumerate(data):
+        if not r:
+            continue
+        scale=r[min(r)]
+        key=tuple((j,a/scale) for j,a in sorted(r.items()))
+        fronts.setdefault(key,[]).append((cost,rad[i]/abs(scale),i))
+    active=[]
+    for bank in fronts.values():
+        best=None
+        for _,err,i in sorted(bank):
+            if best is None or err<best:
+                active.append(i)
+                best=err
+    active.sort()
+    if residual(goal,span(data[i][0] for i in active)):
+        return "unattainable",None,(),None,0
+    queue=[(0,(),{})]
+    visits=0
+    while queue and visits<max_visits:
+        fee,ii,bas=heappop(queue)
+        visits+=1
+        if not residual(goal,bas):
+            obs=tuple((sensors[i].row,0) for i in ii)
+            row_set=exact+obs
+            p=solve(n,row_set,target)
+            if p.status!="proved" or not verify(n,row_set,target,p):
+                raise ArithmeticError("tolerance representation failed")
+            width=sum((abs(w)*rad[ii[j-len(exact)]] for j,w in p.weights if j>=len(exact)),Q(0))
+            if width<=tolerance:
+                return "planned",fee,ii,width,visits
+            # A superset could contain a better certificate, but the needed basis
+            # will be explored separately without these unnecessary rows.
+            continue
+        for i in active:
+            if ii and ii[-1]>=i:
+                continue
+            p=insert(bas,data[i][0])
+            if p is not bas:
+                heappush(queue,(fee+data[i][1],(*ii,i),p))
+    return ("resource_bound" if queue else "unattainable"),None,(),None,visits
