@@ -69,7 +69,7 @@ def make():
     return data
 
 
-def source(q,w=16):
+def source(q,w=16,*,fused=False):
     a,b,c,d,e,f=q
     products=((a*e,b*d),(c*e,b*f),(a*f,c*d))
     trace=[];minors=[]
@@ -77,7 +77,7 @@ def source(q,w=16):
     for j,v in enumerate(products):
         live=True
         for k,p in enumerate(v):
-            if not fits(p,w):xp.append((j,k));live=False;break
+            if not fused and not fits(p,w):xp.append((j,k));live=False;break
             trace.append((k,j,p))
         if live:
             z=v[0]-v[1]

@@ -30,13 +30,16 @@ def jvp(s,n,d,backend,ar,classify,pivot):
         a.dtype.kind not in "iu" or np.any((a<0)|(a>3+(a is pivot))) for a in (classify,pivot)):
         raise ValueError("invalid learned gates")
     t=backend[0];t.validate()
-    S=[0,1,3,4]
-    active=presence(n[S],t);right=presence(n[[2,5]],t)
     p=np.asarray(MINORS)
     ms,sc,failed,trace=do(s,n,d,np.concatenate((p,np.repeat([[[1,6,7]]],len(p),axis=0)),axis=1),backend,ar)
     result=dict(stage="minors",status="pending",trace=records(trace),minors=None,pivot=None,value=None)
     if not (sc==1).all():
         lane=int(np.flatnonzero(sc!=1)[0]);result.update(status=REASONS[int(sc[lane])],first_failure=[lane,int(failed[lane])]);return result
+    return finish_minors(s,n,d,backend,ar,classify,pivot,ms,result)
+
+def finish_minors(s,n,d,backend,ar,classify,pivot,ms,result):
+    t=backend[0]; S=[0,1,3,4]
+    active=presence(n[S],t);right=presence(n[[2,5]],t)
     result["minors"]=ms
     nz=presence(ms[1],t)
     branch=int(classify[nz[0],nz[1],nz[2],int(active.any()),int(right.any())])

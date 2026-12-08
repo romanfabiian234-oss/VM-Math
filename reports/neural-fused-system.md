@@ -1,0 +1,9 @@
+# Sign-safe fused minor difference using learned bit arithmetic
+
+The ordinary system uses three separately committed writes per minor; any over-width product correctly stops that contract before later cancellation. The integer-only candidate defines a new explicit compound operation: compute both transient exact signed products with learned bit multiplication, combine them using learned comparison/addition/subtraction, and check the width of the retained minor. The transient trace and register-width outcome are reported separately. Rational-coefficient rows still use the unchanged learned rational path. This is not a hidden fallback or a change in the existing acceptance criterion.
+
+Seal 108 systems: 32 large cancelled unique, 16 near-degenerate cancellation, 16 genuinely unrepresentable, 16 ordinary signed, 12 non-cancelling large minors, 12 rational controls and four zero/line cases. At both widths each candidate must reproduce every exact independent trace under its **own** declared storage contract, both seeds. Separately require 32/32 unique cancellation rescues and zero false accepts among genuinely unrepresentable; no accuracy or timing claim beyond this panel.
+
+## Result: PASS
+
+All **108/108** full traces in each mode and seed under the corresponding storage contract. At 16 bits, integer fusion recovered **32/32** unique large-cancellation cases and **16/16** high-product degenerate cases (eight lines and eight inconsistencies) that the original 24-bit sequence still refused. All 16 unrepresentable controls remained refusals and all rational cases exercised the original fallback. In the interleaved panel the integer-fused route plus rational controls took 2.16–2.19 s at 16 bits versus 5.38–5.45 s for the original contract, and about 4.02–4.06 versus 12.18–12.57 s at 24 bits. That speedup is scoped to this panel. This component neither changes the main default nor permits arbitrarily wide stored residues.

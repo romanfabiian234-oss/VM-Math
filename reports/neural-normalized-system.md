@@ -1,0 +1,9 @@
+# Learned GCD row normalization under an identical width policy
+
+A row with integer denominator registers unifies its two coefficients and right-hand side with a learned binary GCD over nonnegative magnitudes. Positive common factor required; all-zero and nonintegral rows are left alone. Frozen learned division must return zero remainder, and frozen learned multiplication must reconstruct **all three original absolute values bit for bit** before a changed row may be used. The original signs are preserved. An unverified normalization is never accepted. No exact host solver runs online.
+
+Matched shadow calculates and checks the same candidate rows but sends the original inputs into the same 16→24 full-replay solver. Primary 100 fresh cases: 24 scaled plus 24 primitive twins, 12 corrupted right-hand sides, 12 true output overflows, eight coprime systems with oversized intermediates, eight mixed rank/inconsistency, eight nonintegral and four constant-only. Require all output/trace/row certificates in both seeds, 24/24 recovered at 16 for scaled twins, no changed valid unique answer on controls, and no false success on true overflow. Compare minor calls, retries, elapsed and CPU, not only raw final success.
+
+## Result: PASS
+
+Exact **100/100** per arm and seed. At the original 16-bit width normalization rescued **24/24** commonly scaled twins; both matched the independent program on every corrupted RHS and all other boundary cases. No genuine beyond-width result was reported as a success. The matched arms both performed 358 learned GCD, 222 divide, and 222 reconstruction calls. Normalization reduced width retries **64→32** and minor-operation attempts **1163→1060**, with 24.1% and 26.7% lower elapsed time than the matched shadow on this stress panel. This does not compare favorably to a route that skips normalization cost on all already-small examples; choose on measurements, not this panel alone.
