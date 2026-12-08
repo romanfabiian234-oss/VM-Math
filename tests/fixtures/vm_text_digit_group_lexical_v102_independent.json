@@ -1,0 +1,536 @@
+{
+  "items": [
+    {
+      "id": "v102-01",
+      "pair_id": "v102-p01",
+      "prompt": "A dock authority calls its outdoor rack area North Quay and its separate emergency storage building North Store. The North Quay racks hold 8 running lamps and the North Store shelves hold 5. A toolbox has 9 cracked lens covers. Two other audited locations within those areas contain 7 North Quay lamps and 6 North Store lamps. What is the minimum of the two North Quay lamp counts?",
+      "values": [
+        8,
+        5,
+        9,
+        7,
+        6
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "short/light-store/exact"
+    },
+    {
+      "id": "v102-02",
+      "pair_id": "v102-p01",
+      "prompt": "A dock authority calls its outdoor rack area North Quay and its separate emergency storage building North Store. The North Quay racks hold 8 running lamps and the North Store shelves hold 5. A toolbox has 9 cracked lens covers. Two other audited locations within those areas contain 7 North Quay lamps and 6 North Store lamps. What is the minimum lamp count in the emergency storage building?",
+      "values": [
+        8,
+        5,
+        9,
+        7,
+        6
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 1,
+      "group": "short/light-store/alias"
+    },
+    {
+      "id": "v102-03",
+      "pair_id": "v102-p02",
+      "prompt": "The archive calls its adult audiobooks Oak Audio and its children's audiobooks Cedar Audio. Separate cartons hold 29 Cedar Audio recordings and 36 Oak Audio recordings. A wall chart has 45 shelf codes. Other cartons hold 41 Oak Audio recordings and 33 Cedar Audio recordings. Which listed carton has the highest count for Oak Audio?",
+      "values": [
+        29,
+        36,
+        45,
+        41,
+        33
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "short/library-media/exact"
+    },
+    {
+      "id": "v102-04",
+      "pair_id": "v102-p02",
+      "prompt": "The archive calls its adult audiobooks Oak Audio and its children's audiobooks Cedar Audio. Separate cartons hold 29 Cedar Audio recordings and 36 Oak Audio recordings. A wall chart has 45 shelf codes. Other cartons hold 41 Oak Audio recordings and 33 Cedar Audio recordings. What is the highest carton count for the children's listening books?",
+      "values": [
+        29,
+        36,
+        45,
+        41,
+        33
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "short/library-media/alias"
+    },
+    {
+      "id": "v102-05",
+      "pair_id": "v102-p03",
+      "prompt": "A studio calls its timepieces with hands Shelf Dial and its timepieces with digit displays Shelf Digital. One display holds 48 Shelf Dial clocks and another 52 Shelf Digital clocks. A third holds 43 Shelf Dial clocks. The office counts 19 spare batteries, and a final display holds 49 Shelf Digital clocks. What is the lowest count of Shelf Dial clocks in a display?",
+      "values": [
+        48,
+        52,
+        43,
+        19,
+        49
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "short/studio-clocks/exact"
+    },
+    {
+      "id": "v102-06",
+      "pair_id": "v102-p03",
+      "prompt": "A studio calls its timepieces with hands Shelf Dial and its timepieces with digit displays Shelf Digital. One display holds 48 Shelf Dial clocks and another 52 Shelf Digital clocks. A third holds 43 Shelf Dial clocks. The office counts 19 spare batteries, and a final display holds 49 Shelf Digital clocks. What is the lowest count for clocks that show time with digits?",
+      "values": [
+        48,
+        52,
+        43,
+        19,
+        49
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "short/studio-clocks/alias"
+    },
+    {
+      "id": "v102-07",
+      "pair_id": "v102-p04",
+      "prompt": "A route crew labels its open-air finish markers Ridge Finish and its covered checkpoint markers Ridge Shelter. It prepares 17 Ridge Shelter ribbons, 23 Ridge Finish ribbons and 19 Ridge Shelter ribbons in separate batches. There are 31 clipboards in storage. Another batch contains 27 Ridge Finish ribbons. What is the largest batch of Ridge Finish ribbons?",
+      "values": [
+        17,
+        23,
+        19,
+        31,
+        27
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "short/route-ribbons/exact"
+    },
+    {
+      "id": "v102-08",
+      "pair_id": "v102-p04",
+      "prompt": "A route crew labels its open-air finish markers Ridge Finish and its covered checkpoint markers Ridge Shelter. It prepares 17 Ridge Shelter ribbons, 23 Ridge Finish ribbons and 19 Ridge Shelter ribbons in separate batches. There are 31 clipboards in storage. Another batch contains 27 Ridge Finish ribbons. How many ribbons are in the largest batch for the covered checkpoint?",
+      "values": [
+        17,
+        23,
+        19,
+        31,
+        27
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "short/route-ribbons/alias"
+    },
+    {
+      "id": "v102-09",
+      "pair_id": "v102-p05",
+      "prompt": "A community garden calls seed trays started outdoors Plot Open and seed trays started under glass Plot Glass. It logs 162 Plot Open seedlings, 178 unused pots, 141 Plot Glass seedlings, 149 Plot Glass seedlings and 156 Plot Open seedlings in distinct entries. Which listed count is the smallest for Plot Open seedlings?",
+      "values": [
+        162,
+        178,
+        141,
+        149,
+        156
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "short/garden-actions/exact"
+    },
+    {
+      "id": "v102-10",
+      "pair_id": "v102-p05",
+      "prompt": "A community garden calls seed trays started outdoors Plot Open and seed trays started under glass Plot Glass. It logs 162 Plot Open seedlings, 178 unused pots, 141 Plot Glass seedlings, 149 Plot Glass seedlings and 156 Plot Open seedlings in distinct entries. Which count is the smallest for the seedlings started under glass?",
+      "values": [
+        162,
+        178,
+        141,
+        149,
+        156
+      ],
+      "eligible": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "short/garden-actions/alias"
+    },
+    {
+      "id": "v102-11",
+      "pair_id": "v102-p06",
+      "prompt": "Town shuttle operators call their wheelchair-accessible vehicles Town Lift and their luggage-only vehicles Town Cargo. The logs show 428 Town Lift trips, 481 boarding tickets, 446 Town Cargo trips, 453 Town Lift trips and 462 Town Cargo trips. What is the largest Town Lift trip count in the logs?",
+      "values": [
+        428,
+        481,
+        446,
+        453,
+        462
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "short/town-station/exact"
+    },
+    {
+      "id": "v102-12",
+      "pair_id": "v102-p06",
+      "prompt": "Town shuttle operators call their wheelchair-accessible vehicles Town Lift and their luggage-only vehicles Town Cargo. The logs show 428 Town Lift trips, 481 boarding tickets, 446 Town Cargo trips, 453 Town Lift trips and 462 Town Cargo trips. What is the highest trip count for the vehicles that carry luggage but not passengers?",
+      "values": [
+        428,
+        481,
+        446,
+        453,
+        462
+      ],
+      "eligible": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "short/town-station/alias"
+    },
+    {
+      "id": "v102-13",
+      "pair_id": "v102-p07",
+      "prompt": "A weaving mill calls its undyed long strands Mill Warp and its dyed crosswise strands Mill Weft. Different sheds report 8641 Mill Weft strands, 8517 Mill Warp strands, 8609 Mill Weft strands, 8578 Mill Warp strands and 8496 Mill Weft strands. What is the smallest Mill Warp strand tally?",
+      "values": [
+        8641,
+        8517,
+        8609,
+        8578,
+        8496
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 1,
+      "group": "long/weaving-inventory/exact"
+    },
+    {
+      "id": "v102-14",
+      "pair_id": "v102-p07",
+      "prompt": "A weaving mill calls its undyed long strands Mill Warp and its dyed crosswise strands Mill Weft. Different sheds report 8641 Mill Weft strands, 8517 Mill Warp strands, 8609 Mill Weft strands, 8578 Mill Warp strands and 8496 Mill Weft strands. What is the smallest tally for the dyed strands running across the cloth?",
+      "values": [
+        8641,
+        8517,
+        8609,
+        8578,
+        8496
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "long/weaving-inventory/alias"
+    },
+    {
+      "id": "v102-15",
+      "pair_id": "v102-p08",
+      "prompt": "The port tracks passenger queue checks under Dock People and freight load checks under Dock Goods. Its reports list 32617 Dock People checks, 32834 Dock Goods checks, 32689 Dock People checks and 32791 Dock Goods checks. A separate scanner total is 32903. Which listed count is greatest for Dock People checks?",
+      "values": [
+        32617,
+        32834,
+        32689,
+        32791,
+        32903
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "long/port-counters/exact"
+    },
+    {
+      "id": "v102-16",
+      "pair_id": "v102-p08",
+      "prompt": "The port tracks passenger queue checks under Dock People and freight load checks under Dock Goods. Its reports list 32617 Dock People checks, 32834 Dock Goods checks, 32689 Dock People checks and 32791 Dock Goods checks. A separate scanner total is 32903. What is the greatest count for checks on loads being shipped?",
+      "values": [
+        32617,
+        32834,
+        32689,
+        32791,
+        32903
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "group": "long/port-counters/alias"
+    },
+    {
+      "id": "v102-17",
+      "pair_id": "v102-p09",
+      "prompt": "A forest study calls soil from under fallen logs Forest Log and soil from exposed glades Forest Glade. It records 750412 Forest Log grams, 752880 Forest Glade grams, 752771 Forest Glade grams, 750939 Forest Log grams, 752814 Forest Glade grams and 750356 Forest Log grams on separate occasions. What was the minimum Forest Log mass in grams?",
+      "values": [
+        750412,
+        752880,
+        752771,
+        750939,
+        752814,
+        750356
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 5,
+      "group": "long/forest-soils/exact"
+    },
+    {
+      "id": "v102-18",
+      "pair_id": "v102-p09",
+      "prompt": "A forest study calls soil from under fallen logs Forest Log and soil from exposed glades Forest Glade. It records 750412 Forest Log grams, 752880 Forest Glade grams, 752771 Forest Glade grams, 750939 Forest Log grams, 752814 Forest Glade grams and 750356 Forest Log grams on separate occasions. What was the minimum mass of soil taken from the exposed clearings?",
+      "values": [
+        750412,
+        752880,
+        752771,
+        750939,
+        752814,
+        750356
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "long/forest-soils/alias"
+    },
+    {
+      "id": "v102-19",
+      "pair_id": "v102-p10",
+      "prompt": "A factory tracks new working drill bits as Tool New and rebuilt but working drill bits as Tool Return. Its batches list 4261508 Tool Return bits, 4264322 Tool New bits, 4262180 Tool Return bits, a separate total of 4265011 invoice pages, and 4263788 Tool New bits. What is the highest batch count for Tool New bits?",
+      "values": [
+        4261508,
+        4264322,
+        4262180,
+        4265011,
+        4263788
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "group": "long/tool-department/exact"
+    },
+    {
+      "id": "v102-20",
+      "pair_id": "v102-p10",
+      "prompt": "A factory tracks new working drill bits as Tool New and rebuilt but working drill bits as Tool Return. Its batches list 4261508 Tool Return bits, 4264322 Tool New bits, 4262180 Tool Return bits, a separate total of 4265011 invoice pages, and 4263788 Tool New bits. What is the highest batch count for drill bits put back into service after a rebuild?",
+      "values": [
+        4261508,
+        4264322,
+        4262180,
+        4265011,
+        4263788
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "long/tool-department/alias"
+    },
+    {
+      "id": "v102-21",
+      "pair_id": "v102-p11",
+      "prompt": "An observatory labels star images Night Sky and images of instrument calibration Night Lab. Its catalog notes 55110398 paper logs, 55097123 Night Lab images, 55100019 Night Sky images, 55098314 Night Lab images and 55099884 Night Sky images from separate listings. What is the smallest Night Sky image count?",
+      "values": [
+        55110398,
+        55097123,
+        55100019,
+        55098314,
+        55099884
+      ],
+      "eligible": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "long/observatory-transit/exact"
+    },
+    {
+      "id": "v102-22",
+      "pair_id": "v102-p11",
+      "prompt": "An observatory labels star images Night Sky and images of instrument calibration Night Lab. Its catalog notes 55110398 paper logs, 55097123 Night Lab images, 55100019 Night Sky images, 55098314 Night Lab images and 55099884 Night Sky images from separate listings. What is the smallest count of pictures taken to check the instruments?",
+      "values": [
+        55110398,
+        55097123,
+        55100019,
+        55098314,
+        55099884
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 1,
+      "group": "long/observatory-transit/alias"
+    },
+    {
+      "id": "v102-23",
+      "pair_id": "v102-p12",
+      "prompt": "A travel survey codes rail commuters as City Track and bus commuters as City Road. It records 24110781 City Track interviews, 24130903 City Road interviews, 24150091 unused paper forms, 24135336 City Road interviews and 24116117 City Track interviews, each from a different quarter. What is the greatest reported interview count for City Track?",
+      "values": [
+        24110781,
+        24130903,
+        24150091,
+        24135336,
+        24116117
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "long/travel-interviews/exact"
+    },
+    {
+      "id": "v102-24",
+      "pair_id": "v102-p12",
+      "prompt": "A travel survey codes rail commuters as City Track and bus commuters as City Road. It records 24110781 City Track interviews, 24130903 City Road interviews, 24150091 unused paper forms, 24135336 City Road interviews and 24116117 City Track interviews, each from a different quarter. What is the greatest count for interviews with people who ride buses to work?",
+      "values": [
+        24110781,
+        24130903,
+        24150091,
+        24135336,
+        24116117
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "long/travel-interviews/alias"
+    }
+  ]
+}

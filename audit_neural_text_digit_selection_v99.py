@@ -3,6 +3,7 @@ from argparse import ArgumentParser
 from collections import Counter,defaultdict
 from hashlib import sha256
 import json
+from math import isfinite
 from pathlib import Path
 from time import perf_counter,process_time
 
@@ -24,7 +25,7 @@ def check(row):
     return digits,selected
 
 
-def run(a, *, model_api=None, min_rows=30):
+def run(a, *, model_api=None, min_rows=30, preflight=None):
     import torch
     if model_api is None:
         from train_neural_text_digit_selection_v99 import load_model, score_row
@@ -41,9 +42,10 @@ def run(a, *, model_api=None, min_rows=30):
     if h!=a.fixture_sha:raise ValueError('unsealed held stories')
     rows=json.loads(fixture)['items']
     if len(rows)<min_rows or len({r['id'] for r in rows})!=len(rows):raise ValueError('duplicate or undersized held panels')
+    study=preflight(rows) if preflight else {}
     model,cfg=load_model(a.weights); comp,ccfg=load_comparator(a.comparator)
     if cfg['seed']!=a.seed or ccfg['seed']!=a.seed:raise ValueError('unexpected seed pairing')
-    timers=Counter();stats=defaultdict(Counter);pairs=defaultdict(list)
+    timers=Counter();stats=defaultdict(Counter);pairs=defaultdict(list);binding_pairs=defaultdict(list);pair_families=defaultdict(set);pair_depths=defaultdict(set)
     def apply(digits,eligible,intent):
         if not eligible:return None
         width=max(len(digits[i]) for i in eligible)
@@ -62,17 +64,37 @@ def run(a, *, model_api=None, min_rows=30):
             row=dict(rows=1,eligible_exact=int(e==g),goal_exact=int(intent==r['intent']),direct_correct=int(direct==gold),
                      masked_direct_correct=int(mask_direct==gold),composed_correct=int(composite==gold),known_binding_correct=int(oracle==gold),
                      refused=int(composite is None),eligible_contains_answer=int(gold in e))
-            for tag in ('all','long' if max(map(len,digits))>3 else 'short',str(r['group'])):stats[tag].update(row)
-            if r.get('pair_id') is not None:pairs[r['pair_id']].append(row)
+            tags=['all','long' if max(map(len,digits))>3 else 'short',str(r['group'])]
+            if r.get('bridge_depth') is not None:tags.append('bridge_depth:'+str(r['bridge_depth']))
+            for tag in tags:stats[tag].update(row)
+            if r.get('pair_id') is not None:
+                k=r['pair_id']; pairs[k].append(row);pair_families[k].add(r.get('pair_family'));pair_depths[k].add(r.get('bridge_depth'))
+                logits=o['eligible_logits']
+                if len(logits)!=len(digits) or not all(isfinite(x) for x in logits):
+                    raise ValueError('invalid physical eligibility logits')
+                binding_pairs[k].append((r['intent'],r['values'],r['eligible'],logits))
+
     for k,v in pairs.items():
         if len(v)!=2:raise ValueError('incomplete authored pair')
-        stats['paired'].update(dict(pairs=1,both_composed=int(all(i['composed_correct'] for i in v)),both_direct=int(all(i['direct_correct'] for i in v)),
+        if len(pair_families[k])!=1 or len(pair_depths[k])!=1:raise ValueError('pair stratum mismatch')
+        family=next(iter(pair_families[k]))
+        row=dict(pairs=1,both_composed=int(all(i['composed_correct'] for i in v)),both_direct=int(all(i['direct_correct'] for i in v)),
                                   both_masked_direct=int(all(i['masked_direct_correct'] for i in v)),
                                   both_bindings_exact=int(all(i['eligible_exact'] for i in v)),
-                                  both_goals_exact=int(all(i['goal_exact'] for i in v))))
+                                  both_goals_exact=int(all(i['goal_exact'] for i in v)))
+        stats['paired'].update(row)
+        if family is not None:stats['paired:'+str(family)].update(row)
+        depth=next(iter(pair_depths[k]))
+        if depth is not None:stats['paired:depth:'+str(depth)].update(row)
+    for (mode, nums, first, x), (other, rest, second, z) in binding_pairs.values():
+        if mode!=other or nums!=rest:continue
+        flips=[(1 if new else -1)*(b-c) for old,new,c,b in zip(first,second,x,z,strict=True) if new!=old]
+        if flips:
+            stats['paired_binding'].update(dict(pairs=1,flipped_slots=len(flips),correctly_ranked=sum(i>0 for i in flips),
+              all_slots_ranked=int(all(i>0 for i in flips)),absolute_margin_sum=sum(flips)))
     if a.out.exists():raise FileExistsError(a.out)
     a.out.parent.mkdir(parents=True,exist_ok=True)
-    atomic(a.out,dict(results=stats,timing=timers,weights_sha256=sha256(a.weights.read_bytes()).hexdigest(),
+    atomic(a.out,dict(results=stats,timing=timers,study=study,weights_sha256=sha256(a.weights.read_bytes()).hexdigest(),
       comparator_sha256=cd,fixture_sha256=h,seed=a.seed,cpu_seconds=process_time()-c,wall_seconds=perf_counter()-w,
       scope='Both arms share the same trained language predictor: direct, direct restricted to own predicted set, and frozen neural comparator over own predicted set and intent. Oracle binding diagnostic is separately labeled.'))
 if __name__=='__main__':

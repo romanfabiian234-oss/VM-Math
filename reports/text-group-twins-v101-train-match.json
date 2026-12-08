@@ -1,0 +1,151 @@
+{
+  "cross_seed_train_overlap": {
+    "digit_masked_body_templates": 0,
+    "domains": 8,
+    "exact_raw_bodies": 0,
+    "exact_raw_prompts": 0,
+    "intent_width_mask_geometry": 292
+  },
+  "seeds": [
+    {
+      "candidate_count": {
+        "4": 2374,
+        "5": 4900,
+        "6": 4754,
+        "7": 2372
+      },
+      "domains": {
+        "bed length": 1816,
+        "bottle volume": 1758,
+        "cable length": 1804,
+        "container mass": 1734,
+        "cord length": 1784,
+        "panel width": 1796,
+        "parcel mass": 1898,
+        "slab thickness": 1810
+      },
+      "draws": 14400,
+      "eligible_counts": {
+        "2": 6007,
+        "3": 6024,
+        "4": 2369
+      },
+      "family_proxies": {
+        "body_token_templates": 7200,
+        "distinct_ordered_intent_width_masks": 292,
+        "distinct_raw_bodies": 7200,
+        "largest_template": 1,
+        "repeated_template_pairs": 0
+      },
+      "intent": {
+        "0": 6974,
+        "1": 7426
+      },
+      "numeral_width": {
+        "1": 23306,
+        "2": 27770,
+        "3": 28048
+      },
+      "pairs": 7200,
+      "physical_count_pair_sizes": {
+        "2:2": 1187,
+        "2:3": 1194,
+        "2:4": 561,
+        "3:2": 1256,
+        "3:3": 1194,
+        "3:4": 591,
+        "4:2": 622,
+        "4:3": 595
+      },
+      "position_receipts": {
+        "first_physical_target_earlier": 3542,
+        "original_v99_query_first": 3615
+      },
+      "receipts": {
+        "earliest_eligible_is_correct": 6715,
+        "full_body_question_alias_complement": 7200,
+        "global_extreme_is_wrong": 7200,
+        "target_value_tied_within_group": 2652
+      },
+      "schedule_sha256": "6b731a10f14f732dbb6163d353245f28edecb4731b46e20bce0442d091ece3a9",
+      "scope": "600 x 24 exact V101 TRAIN data schedule dry run; V99-derived; no model or held corpus",
+      "seed": 37,
+      "shortcut": "Exact alias matching reproduces every mask without numeric or latent semantics. Same-body pairs refute a single query-blind mask or answer on both; project cannot infer unseen macrofamilies or contamination from normalized text uniqueness alone.",
+      "token_range": [
+        77,
+        139
+      ],
+      "unique_raw_prompts": 14400
+    },
+    {
+      "candidate_count": {
+        "4": 2374,
+        "5": 4864,
+        "6": 4780,
+        "7": 2382
+      },
+      "domains": {
+        "bed length": 1868,
+        "bottle volume": 1836,
+        "cable length": 1812,
+        "container mass": 1766,
+        "cord length": 1792,
+        "panel width": 1796,
+        "parcel mass": 1822,
+        "slab thickness": 1708
+      },
+      "draws": 14400,
+      "eligible_counts": {
+        "2": 5968,
+        "3": 6079,
+        "4": 2353
+      },
+      "family_proxies": {
+        "body_token_templates": 7200,
+        "distinct_ordered_intent_width_masks": 292,
+        "distinct_raw_bodies": 7200,
+        "largest_template": 1,
+        "repeated_template_pairs": 0
+      },
+      "intent": {
+        "0": 6978,
+        "1": 7422
+      },
+      "numeral_width": {
+        "1": 22822,
+        "2": 28390,
+        "3": 27958
+      },
+      "pairs": 7200,
+      "physical_count_pair_sizes": {
+        "2:2": 1187,
+        "2:3": 1189,
+        "2:4": 578,
+        "3:2": 1243,
+        "3:3": 1228,
+        "3:4": 590,
+        "4:2": 584,
+        "4:3": 601
+      },
+      "position_receipts": {
+        "first_physical_target_earlier": 3613,
+        "original_v99_query_first": 3632
+      },
+      "receipts": {
+        "earliest_eligible_is_correct": 6680,
+        "full_body_question_alias_complement": 7200,
+        "global_extreme_is_wrong": 7200,
+        "target_value_tied_within_group": 2584
+      },
+      "schedule_sha256": "0414969b8dc65f7211a8844306fdb31b3f115b30a226b3951f84d3d8dea8627b",
+      "scope": "600 x 24 exact V101 TRAIN data schedule dry run; V99-derived; no model or held corpus",
+      "seed": 83,
+      "shortcut": "Exact alias matching reproduces every mask without numeric or latent semantics. Same-body pairs refute a single query-blind mask or answer on both; project cannot infer unseen macrofamilies or contamination from normalized text uniqueness alone.",
+      "token_range": [
+        78,
+        140
+      ],
+      "unique_raw_prompts": 14400
+    }
+  ]
+}

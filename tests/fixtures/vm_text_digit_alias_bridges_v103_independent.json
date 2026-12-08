@@ -1,0 +1,560 @@
+{
+  "items": [
+    {
+      "id": "v103-01",
+      "pair_id": "v103-p01",
+      "prompt": "The tidal gate log shows 9 North Lock openings and 7 East Lock openings. The chart key calls North Lock Hush and East Lock Ripple. Another watch reports 4 North Lock openings, a boiler shows 6 checks, and the night watch reports 3 East Lock openings. What is the smallest recorded opening count for Hush?",
+      "values": [
+        9,
+        7,
+        4,
+        6,
+        3
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "short/river-locks",
+      "pair_family": "definition_swap"
+    },
+    {
+      "id": "v103-02",
+      "pair_id": "v103-p01",
+      "prompt": "The tidal gate log shows 9 North Lock openings and 7 East Lock openings. The chart key calls North Lock Ripple and East Lock Hush. Another watch reports 4 North Lock openings, a boiler shows 6 checks, and the night watch reports 3 East Lock openings. What is the smallest recorded opening count for Hush?",
+      "values": [
+        9,
+        7,
+        4,
+        6,
+        3
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "short/river-locks",
+      "pair_family": "definition_swap"
+    },
+    {
+      "id": "v103-03",
+      "pair_id": "v103-p02",
+      "prompt": "The shadow theater calls its Warm Beam sequence Prism and its Cool Beam sequence Slate. Demo records show 28 Cool Beam lamps, 37 Warm Beam lamps, 43 unrelated lens caps, 34 Warm Beam lamps and 41 Cool Beam lamps. What is the largest recorded lamp count for Prism?",
+      "values": [
+        28,
+        37,
+        43,
+        34,
+        41
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "group": "short/light-studio",
+      "pair_family": "definition_swap"
+    },
+    {
+      "id": "v103-04",
+      "pair_id": "v103-p02",
+      "prompt": "The shadow theater calls its Warm Beam sequence Slate and its Cool Beam sequence Prism. Demo records show 28 Cool Beam lamps, 37 Warm Beam lamps, 43 unrelated lens caps, 34 Warm Beam lamps and 41 Cool Beam lamps. What is the largest recorded lamp count for Prism?",
+      "values": [
+        28,
+        37,
+        43,
+        34,
+        41
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "short/light-studio",
+      "pair_family": "definition_swap"
+    },
+    {
+      "id": "v103-05",
+      "pair_id": "v103-p03",
+      "prompt": "Surveys record 63 East Canopy seedlings, 59 West Canopy seedlings and an unrelated 47 pottery shards. Later counts list 58 West Canopy seedlings and 61 East Canopy seedlings. On the survey map East Canopy is named Crest and West Canopy is named Hollow. What is the lowest seedling count for Crest?",
+      "values": [
+        63,
+        59,
+        47,
+        58,
+        61
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "short/plant-shelters",
+      "pair_family": "query_swap"
+    },
+    {
+      "id": "v103-06",
+      "pair_id": "v103-p03",
+      "prompt": "Surveys record 63 East Canopy seedlings, 59 West Canopy seedlings and an unrelated 47 pottery shards. Later counts list 58 West Canopy seedlings and 61 East Canopy seedlings. On the survey map East Canopy is named Crest and West Canopy is named Hollow. What is the lowest seedling count for Hollow?",
+      "values": [
+        63,
+        59,
+        47,
+        58,
+        61
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "short/plant-shelters",
+      "pair_family": "query_swap"
+    },
+    {
+      "id": "v103-07",
+      "pair_id": "v103-p04",
+      "prompt": "A sewing room stocks 16 Clamp Rack hooks, 21 Clip Rack hooks and another 20 Clip Rack hooks in separate sections. The racks go by Latch for Clamp Rack and Loop for Clip Rack. Auditors find 23 Clamp Rack hooks and 26 Clip Rack hooks in two further sections. What is the highest hook count in a section assigned to Loop?",
+      "values": [
+        16,
+        21,
+        20,
+        23,
+        26
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "short/fabrication-room",
+      "pair_family": "query_swap"
+    },
+    {
+      "id": "v103-08",
+      "pair_id": "v103-p04",
+      "prompt": "A sewing room stocks 16 Clamp Rack hooks, 21 Clip Rack hooks and another 20 Clip Rack hooks in separate sections. The racks go by Latch for Clamp Rack and Loop for Clip Rack. Auditors find 23 Clamp Rack hooks and 26 Clip Rack hooks in two further sections. What is the highest hook count in a section assigned to Latch?",
+      "values": [
+        16,
+        21,
+        20,
+        23,
+        26
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "short/fabrication-room",
+      "pair_family": "query_swap"
+    },
+    {
+      "id": "v103-09",
+      "pair_id": "v103-p05",
+      "prompt": "The conference sells badges for Garden Stage and Harbor Stage. Its key calls Harbor Stage Vessel and Garden Stage Arbor. Reports list 612 Harbor Stage badges, 593 unused bolts, 586 Garden Stage badges, 608 Harbor Stage badges and 594 Garden Stage badges, with one report per shift. What was the smallest shift count of badges for Arbor?",
+      "values": [
+        612,
+        593,
+        586,
+        608,
+        594
+      ],
+      "eligible": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "short/scenic-services",
+      "pair_family": "definition_swap"
+    },
+    {
+      "id": "v103-10",
+      "pair_id": "v103-p05",
+      "prompt": "The conference sells badges for Garden Stage and Harbor Stage. Its key calls Harbor Stage Arbor and Garden Stage Vessel. Reports list 612 Harbor Stage badges, 593 unused bolts, 586 Garden Stage badges, 608 Harbor Stage badges and 594 Garden Stage badges, with one report per shift. What was the smallest shift count of badges for Arbor?",
+      "values": [
+        612,
+        593,
+        586,
+        608,
+        594
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "short/scenic-services",
+      "pair_family": "definition_swap"
+    },
+    {
+      "id": "v103-11",
+      "pair_id": "v103-p06",
+      "prompt": "The sports store sends 216 Court Crew wristbands and 205 Track Crew wristbands in two consignments. On orders, Court Crew is called Bounce and Track Crew is called Stride. Subsequent tallies record another consignment of 221 Court Crew wristbands, 239 unrelated seat clips, and a consignment of 209 Track Crew wristbands. What is the largest wristband consignment count for Bounce?",
+      "values": [
+        216,
+        205,
+        221,
+        239,
+        209
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "short/club-donations",
+      "pair_family": "query_swap"
+    },
+    {
+      "id": "v103-12",
+      "pair_id": "v103-p06",
+      "prompt": "The sports store sends 216 Court Crew wristbands and 205 Track Crew wristbands in two consignments. On orders, Court Crew is called Bounce and Track Crew is called Stride. Subsequent tallies record another consignment of 221 Court Crew wristbands, 239 unrelated seat clips, and a consignment of 209 Track Crew wristbands. What is the largest wristband consignment count for Stride?",
+      "values": [
+        216,
+        205,
+        221,
+        239,
+        209
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "short/club-donations",
+      "pair_family": "query_swap"
+    },
+    {
+      "id": "v103-13",
+      "pair_id": "v103-p07",
+      "prompt": "An island park tracks 8621 Harbor Route warning posts, 8485 Quarry Route warning posts and 8614 unrelated paint tins. Another depot logs 8476 Quarry Route warning posts and 8599 Harbor Route warning posts. The park assigns the names Shale to Quarry Route and Shoal to Harbor Route. What is the lowest warning-post count for Shale?",
+      "values": [
+        8621,
+        8485,
+        8614,
+        8476,
+        8599
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "long/park-posts",
+      "pair_family": "definition_swap"
+    },
+    {
+      "id": "v103-14",
+      "pair_id": "v103-p07",
+      "prompt": "An island park tracks 8621 Harbor Route warning posts, 8485 Quarry Route warning posts and 8614 unrelated paint tins. Another depot logs 8476 Quarry Route warning posts and 8599 Harbor Route warning posts. The park assigns the names Shoal to Quarry Route and Shale to Harbor Route. What is the lowest warning-post count for Shale?",
+      "values": [
+        8621,
+        8485,
+        8614,
+        8476,
+        8599
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "long/park-posts",
+      "pair_family": "definition_swap"
+    },
+    {
+      "id": "v103-15",
+      "pair_id": "v103-p08",
+      "prompt": "The register uses Flare as the label for copper etchings and Clear for glass prints. Separate job reports record 23750 copper etchings, 23982 glass prints, 23917 copper etchings, 23965 glass prints and 23782 copper etchings. What is the greatest job count for Flare?",
+      "values": [
+        23750,
+        23982,
+        23917,
+        23965,
+        23782
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "long/printshops",
+      "pair_family": "query_swap"
+    },
+    {
+      "id": "v103-16",
+      "pair_id": "v103-p08",
+      "prompt": "The register uses Flare as the label for copper etchings and Clear for glass prints. Separate job reports record 23750 copper etchings, 23982 glass prints, 23917 copper etchings, 23965 glass prints and 23782 copper etchings. What is the greatest job count for Clear?",
+      "values": [
+        23750,
+        23982,
+        23917,
+        23965,
+        23782
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "group": "long/printshops",
+      "pair_family": "query_swap"
+    },
+    {
+      "id": "v103-17",
+      "pair_id": "v103-p09",
+      "prompt": "A distributor has logs of 198304 River Farm bundles and 198787 Hill Farm bundles. The distribution sheet calls River Farm Reed and Hill Farm Fennel. Later entries record 199001 invoice forms, 198333 River Farm bundles, and 198701 Hill Farm bundles. What is the smallest bundle count for Reed?",
+      "values": [
+        198304,
+        198787,
+        199001,
+        198333,
+        198701
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 0,
+      "group": "long/farm-ledger",
+      "pair_family": "query_swap"
+    },
+    {
+      "id": "v103-18",
+      "pair_id": "v103-p09",
+      "prompt": "A distributor has logs of 198304 River Farm bundles and 198787 Hill Farm bundles. The distribution sheet calls River Farm Reed and Hill Farm Fennel. Later entries record 199001 invoice forms, 198333 River Farm bundles, and 198701 Hill Farm bundles. What is the smallest bundle count for Fennel?",
+      "values": [
+        198304,
+        198787,
+        199001,
+        198333,
+        198701
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "long/farm-ledger",
+      "pair_family": "query_swap"
+    },
+    {
+      "id": "v103-19",
+      "pair_id": "v103-p10",
+      "prompt": "Two patrol districts are called Day Meter and Night Meter in the records. One sheet lists 5100595 Day Meter checks, 5101099 unused forms, 5099884 Night Meter checks, 5100801 Day Meter checks and 5100009 Night Meter checks. Staff call Day Meter Solar and Night Meter Lunar. What is the greatest recorded number of checks for Lunar?",
+      "values": [
+        5100595,
+        5101099,
+        5099884,
+        5100801,
+        5100009
+      ],
+      "eligible": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "long/light-district",
+      "pair_family": "definition_swap"
+    },
+    {
+      "id": "v103-20",
+      "pair_id": "v103-p10",
+      "prompt": "Two patrol districts are called Day Meter and Night Meter in the records. One sheet lists 5100595 Day Meter checks, 5101099 unused forms, 5099884 Night Meter checks, 5100801 Day Meter checks and 5100009 Night Meter checks. Staff call Day Meter Lunar and Night Meter Solar. What is the greatest recorded number of checks for Lunar?",
+      "values": [
+        5100595,
+        5101099,
+        5099884,
+        5100801,
+        5100009
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "long/light-district",
+      "pair_family": "definition_swap"
+    },
+    {
+      "id": "v103-21",
+      "pair_id": "v103-p11",
+      "prompt": "A city traffic bureau marks its old rail lane Tin and its upgraded rail lane Quartz. Some counts are 26491000 old rail lane crossings, 26504018 upgraded rail lane crossings, and 26493106 separately issued tickets. Other monthly totals list 26489224 old rail lane crossings, 26502901 upgraded rail lane crossings, and 26489446 old rail lane crossings. What is the smallest crossing count for Tin?",
+      "values": [
+        26491000,
+        26504018,
+        26493106,
+        26489224,
+        26502901,
+        26489446
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "long/transit-lanes",
+      "pair_family": "query_swap"
+    },
+    {
+      "id": "v103-22",
+      "pair_id": "v103-p11",
+      "prompt": "A city traffic bureau marks its old rail lane Tin and its upgraded rail lane Quartz. Some counts are 26491000 old rail lane crossings, 26504018 upgraded rail lane crossings, and 26493106 separately issued tickets. Other monthly totals list 26489224 old rail lane crossings, 26502901 upgraded rail lane crossings, and 26489446 old rail lane crossings. What is the smallest crossing count for Quartz?",
+      "values": [
+        26491000,
+        26504018,
+        26493106,
+        26489224,
+        26502901,
+        26489446
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "long/transit-lanes",
+      "pair_family": "query_swap"
+    },
+    {
+      "id": "v103-23",
+      "pair_id": "v103-p12",
+      "prompt": "A radio network reports 35417662 Evening Folk listeners and 35411050 Morning Folk listeners in different markets. Its code identifies Morning Folk as Amber and Evening Folk as Violet. The next report records 35488801 unrelated schedule records, 35422816 Evening Folk listeners and 35421963 Morning Folk listeners. What is the highest listed audience count for Amber?",
+      "values": [
+        35417662,
+        35411050,
+        35488801,
+        35422816,
+        35421963
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "long/listener-records",
+      "pair_family": "definition_swap"
+    },
+    {
+      "id": "v103-24",
+      "pair_id": "v103-p12",
+      "prompt": "A radio network reports 35417662 Evening Folk listeners and 35411050 Morning Folk listeners in different markets. Its code identifies Morning Folk as Violet and Evening Folk as Amber. The next report records 35488801 unrelated schedule records, 35422816 Evening Folk listeners and 35421963 Morning Folk listeners. What is the highest listed audience count for Amber?",
+      "values": [
+        35417662,
+        35411050,
+        35488801,
+        35422816,
+        35421963
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "long/listener-records",
+      "pair_family": "definition_swap"
+    }
+  ]
+}

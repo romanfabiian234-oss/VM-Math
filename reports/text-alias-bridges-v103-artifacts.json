@@ -1,0 +1,357 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--steps",
+        "600",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-fit-active-37"
+      ],
+      "command": "train_neural_text_alias_bridges_v103.py",
+      "cpu_s": 73.394711716,
+      "job": "text-alias-bridges-v103-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/text-alias-bridges-v103-fit-active-37-step600-optimizer.npz",
+        "sha256": "d1b85f954108a53ec3486e3a75cb77c3936c4a770f4038a071e82ae0911737f6",
+        "size": 187453
+      },
+      "queue_peak_rss_mib": 295,
+      "queue_wall_s": 75.21439907699823,
+      "receipt": "reports/text-alias-bridges-v103-fit-active-37.json.gz",
+      "receipt_sha256": "0b02fb4c85139d59a1397ae53ea80cd18f37da603c2bb6a3f7c6eaf656289d75",
+      "weights": {
+        "path": "checkpoints/text-alias-bridges-v103-fit-active-37-step600-weights.npz",
+        "sha256": "d6d61618b436e34a84f9c4864e9299aa106029d138c28635a77586bc7dfafdfb",
+        "size": 275601
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--arm",
+        "active",
+        "--weights",
+        "../vm-math-neural-state/text-alias-bridges-v103-fit-active-37/weights.npz",
+        "--comparator",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-37/weights.npz",
+        "--proof",
+        "../vm-math-neural-state/digit-relation-v97-held-active-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_text_digit_alias_bridges_v103_independent.json",
+        "--fixture-sha",
+        "c151b3fe1a60a9ccda8ed7cdcf723ccadafcfdd4e6022c3d0bd7916f2274bb38",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-fresh-v103-active-37/result.json"
+      ],
+      "command": "audit_neural_text_alias_bridges_v103.py",
+      "cpu_s": 0.12401427100000006,
+      "job": "text-alias-bridges-v103-fresh-v103-active-37",
+      "queue_peak_rss_mib": 211,
+      "queue_wall_s": 2.0255023459903896,
+      "receipt": "reports/text-alias-bridges-v103-fresh-v103-active-37.json.gz",
+      "receipt_sha256": "38c46357690b7ccb762b8705d0b6a82afddbf9ea4e6e0a841139e8dc87dc5a32"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--arm",
+        "active",
+        "--weights",
+        "../vm-math-neural-state/text-alias-bridges-v103-fit-active-37/weights.npz",
+        "--comparator",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-37/weights.npz",
+        "--proof",
+        "../vm-math-neural-state/digit-relation-v97-held-active-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_text_digit_group_lexical_v102_independent.json",
+        "--fixture-sha",
+        "5151cb7e209d1ec591f66d599516f37ed083aa87c97e7260c07ed4274e65dae8",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-prior-v103-active-37/result.json"
+      ],
+      "command": "audit_neural_text_alias_bridges_v103.py",
+      "cpu_s": 0.1242120550000001,
+      "job": "text-alias-bridges-v103-prior-v103-active-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.701975104995654,
+      "receipt": "reports/text-alias-bridges-v103-prior-v103-active-37.json.gz",
+      "receipt_sha256": "8c51e90985755351c0cd3a0b7ef591f4882510c06892a725bcf9b53c06d9bde2"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "37",
+        "--steps",
+        "600",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-fit-control-37"
+      ],
+      "command": "train_neural_text_alias_bridges_v103.py",
+      "cpu_s": 76.72654212900001,
+      "job": "text-alias-bridges-v103-fit-control-37",
+      "optimizer": {
+        "path": "checkpoints/text-alias-bridges-v103-fit-control-37-step600-optimizer.npz",
+        "sha256": "4f085896970905005e394776f6d08cabf8221ea3853f183359e09a517aa15cb7",
+        "size": 187889
+      },
+      "queue_peak_rss_mib": 295,
+      "queue_wall_s": 78.59633171498717,
+      "receipt": "reports/text-alias-bridges-v103-fit-control-37.json.gz",
+      "receipt_sha256": "b7a8dc33b4c2f0601bf1b5b4d0ad8676d3a1eee66abdef38c015dff1c8358619",
+      "weights": {
+        "path": "checkpoints/text-alias-bridges-v103-fit-control-37-step600-weights.npz",
+        "sha256": "8fd1ae8d4e11b025e878755eaaa1a706f9fc3afe8ef070e120d449c37b142b5c",
+        "size": 275628
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--arm",
+        "control",
+        "--weights",
+        "../vm-math-neural-state/text-alias-bridges-v103-fit-control-37/weights.npz",
+        "--comparator",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-37/weights.npz",
+        "--proof",
+        "../vm-math-neural-state/digit-relation-v97-held-active-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_text_digit_alias_bridges_v103_independent.json",
+        "--fixture-sha",
+        "c151b3fe1a60a9ccda8ed7cdcf723ccadafcfdd4e6022c3d0bd7916f2274bb38",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-fresh-v103-control-37/result.json"
+      ],
+      "command": "audit_neural_text_alias_bridges_v103.py",
+      "cpu_s": 0.10642281700000011,
+      "job": "text-alias-bridges-v103-fresh-v103-control-37",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.746865731998696,
+      "receipt": "reports/text-alias-bridges-v103-fresh-v103-control-37.json.gz",
+      "receipt_sha256": "715eab0f77cd993627760379012a0a5714afa09f9f5aaf325e643b70557c8580"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--arm",
+        "control",
+        "--weights",
+        "../vm-math-neural-state/text-alias-bridges-v103-fit-control-37/weights.npz",
+        "--comparator",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-37/weights.npz",
+        "--proof",
+        "../vm-math-neural-state/digit-relation-v97-held-active-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_text_digit_group_lexical_v102_independent.json",
+        "--fixture-sha",
+        "5151cb7e209d1ec591f66d599516f37ed083aa87c97e7260c07ed4274e65dae8",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-prior-v103-control-37/result.json"
+      ],
+      "command": "audit_neural_text_alias_bridges_v103.py",
+      "cpu_s": 0.094264342,
+      "job": "text-alias-bridges-v103-prior-v103-control-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.6449551740079187,
+      "receipt": "reports/text-alias-bridges-v103-prior-v103-control-37.json.gz",
+      "receipt_sha256": "84755546172b2a717590246f83b633c9ba463e92db752f175086829011886fef"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--steps",
+        "600",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-fit-active-83"
+      ],
+      "command": "train_neural_text_alias_bridges_v103.py",
+      "cpu_s": 74.341132101,
+      "job": "text-alias-bridges-v103-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/text-alias-bridges-v103-fit-active-83-step600-optimizer.npz",
+        "sha256": "df39b432a83b086d02c70def24a4bf776987f7b45d092dc239ac77ded2a97bc2",
+        "size": 187789
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 76.45152323300135,
+      "receipt": "reports/text-alias-bridges-v103-fit-active-83.json.gz",
+      "receipt_sha256": "a779280d6e1edb4889d6bd818c99f88c899e5040e9208e5c072097ff0e3ec89a",
+      "weights": {
+        "path": "checkpoints/text-alias-bridges-v103-fit-active-83-step600-weights.npz",
+        "sha256": "36af594e8eca772a791d11c2af28d5aecbbe2432c00c6c5d0a46c4396efe7251",
+        "size": 275541
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--arm",
+        "active",
+        "--weights",
+        "../vm-math-neural-state/text-alias-bridges-v103-fit-active-83/weights.npz",
+        "--comparator",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-83/weights.npz",
+        "--proof",
+        "../vm-math-neural-state/digit-relation-v97-held-active-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_text_digit_alias_bridges_v103_independent.json",
+        "--fixture-sha",
+        "c151b3fe1a60a9ccda8ed7cdcf723ccadafcfdd4e6022c3d0bd7916f2274bb38",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-fresh-v103-active-83/result.json"
+      ],
+      "command": "audit_neural_text_alias_bridges_v103.py",
+      "cpu_s": 0.11259949000000002,
+      "job": "text-alias-bridges-v103-fresh-v103-active-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.6505537180055398,
+      "receipt": "reports/text-alias-bridges-v103-fresh-v103-active-83.json.gz",
+      "receipt_sha256": "2360564de7bbfbed4bb1b775e849c0b76f82dc87711f1d4678cb7f4c750e0719"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--arm",
+        "active",
+        "--weights",
+        "../vm-math-neural-state/text-alias-bridges-v103-fit-active-83/weights.npz",
+        "--comparator",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-83/weights.npz",
+        "--proof",
+        "../vm-math-neural-state/digit-relation-v97-held-active-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_text_digit_group_lexical_v102_independent.json",
+        "--fixture-sha",
+        "5151cb7e209d1ec591f66d599516f37ed083aa87c97e7260c07ed4274e65dae8",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-prior-v103-active-83/result.json"
+      ],
+      "command": "audit_neural_text_alias_bridges_v103.py",
+      "cpu_s": 0.101858279,
+      "job": "text-alias-bridges-v103-prior-v103-active-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.7081914020091062,
+      "receipt": "reports/text-alias-bridges-v103-prior-v103-active-83.json.gz",
+      "receipt_sha256": "8aac6db29e7f5fea99ccc0b11267374fcd7e54db80d8201067bfd1add7b9ace3"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "83",
+        "--steps",
+        "600",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-fit-control-83"
+      ],
+      "command": "train_neural_text_alias_bridges_v103.py",
+      "cpu_s": 75.77584691499999,
+      "job": "text-alias-bridges-v103-fit-control-83",
+      "optimizer": {
+        "path": "checkpoints/text-alias-bridges-v103-fit-control-83-step600-optimizer.npz",
+        "sha256": "42d4ef1465ae9433b3fc2a47e64929e2a39b13b0f69f525a1b1777296045a339",
+        "size": 187948
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 77.77714685599494,
+      "receipt": "reports/text-alias-bridges-v103-fit-control-83.json.gz",
+      "receipt_sha256": "075533c3f298871251d9abb12ba231e14e761c51fb4765b88a7fbf39e6b1d3f7",
+      "weights": {
+        "path": "checkpoints/text-alias-bridges-v103-fit-control-83-step600-weights.npz",
+        "sha256": "a0e92d0043e12dcb1f013d5854520961151d2eca9db3e6a906b9901f7732544b",
+        "size": 275532
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--arm",
+        "control",
+        "--weights",
+        "../vm-math-neural-state/text-alias-bridges-v103-fit-control-83/weights.npz",
+        "--comparator",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-83/weights.npz",
+        "--proof",
+        "../vm-math-neural-state/digit-relation-v97-held-active-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_text_digit_alias_bridges_v103_independent.json",
+        "--fixture-sha",
+        "c151b3fe1a60a9ccda8ed7cdcf723ccadafcfdd4e6022c3d0bd7916f2274bb38",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-fresh-v103-control-83/result.json"
+      ],
+      "command": "audit_neural_text_alias_bridges_v103.py",
+      "cpu_s": 0.13461867800000005,
+      "job": "text-alias-bridges-v103-fresh-v103-control-83",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 2.0245510390086565,
+      "receipt": "reports/text-alias-bridges-v103-fresh-v103-control-83.json.gz",
+      "receipt_sha256": "839b6d3a2b4c77906778773b4ed7fde38d17f9c39f978e23210bef18830b2722"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--arm",
+        "control",
+        "--weights",
+        "../vm-math-neural-state/text-alias-bridges-v103-fit-control-83/weights.npz",
+        "--comparator",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-83/weights.npz",
+        "--proof",
+        "../vm-math-neural-state/digit-relation-v97-held-active-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_text_digit_group_lexical_v102_independent.json",
+        "--fixture-sha",
+        "5151cb7e209d1ec591f66d599516f37ed083aa87c97e7260c07ed4274e65dae8",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-prior-v103-control-83/result.json"
+      ],
+      "command": "audit_neural_text_alias_bridges_v103.py",
+      "cpu_s": 0.1198061720000001,
+      "job": "text-alias-bridges-v103-prior-v103-control-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.6199450370040722,
+      "receipt": "reports/text-alias-bridges-v103-prior-v103-control-83.json.gz",
+      "receipt_sha256": "b430f27ae7e4f6d82e48fe1999746ee45ba8dbb037960b42c76eb5fc04ed4e08"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "text-alias-bridges-v103",
+        "--arms",
+        "active",
+        "control",
+        "--out",
+        "../vm-math-neural-state/text-alias-bridges-v103-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.1903457529999999,
+      "job": "text-alias-bridges-v103-checkpoint-verify",
+      "queue_peak_rss_mib": 206,
+      "queue_wall_s": 2.0157508309930563,
+      "receipt": "reports/text-alias-bridges-v103-checkpoint-verify.json.gz",
+      "receipt_sha256": "ecb4e151b46513eda571c81ccceffc5e6493c1509ec0bc1d4cf8e4d81a136f53"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

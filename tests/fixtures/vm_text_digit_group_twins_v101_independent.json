@@ -1,0 +1,536 @@
+{
+  "items": [
+    {
+      "id": "v101-01",
+      "pair_id": "v101-p01",
+      "prompt": "The aviary records 4 eggs in the crane enclosure and 7 in the emu enclosure. Another crane enclosure has 3 eggs, and a second emu enclosure has 5. A card nearby lists 8 unused feeders. What was the smallest egg count for a crane enclosure?",
+      "values": [
+        4,
+        7,
+        3,
+        5,
+        8
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "short/aviary"
+    },
+    {
+      "id": "v101-02",
+      "pair_id": "v101-p01",
+      "prompt": "The aviary records 4 eggs in the crane enclosure and 7 in the emu enclosure. Another crane enclosure has 3 eggs, and a second emu enclosure has 5. A card nearby lists 8 unused feeders. What was the smallest egg count for an emu enclosure?",
+      "values": [
+        4,
+        7,
+        3,
+        5,
+        8
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "short/aviary"
+    },
+    {
+      "id": "v101-03",
+      "pair_id": "v101-p02",
+      "prompt": "A firehouse inventories 26 spare nozzles in a box and 39 spare hose couplings in a tray. Another box contains 31 nozzles. Two other trays contain 35 and 32 hose couplings respectively. What is the largest count in any tray of spare hose couplings?",
+      "values": [
+        26,
+        39,
+        31,
+        35,
+        32
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "group": "short/firehouse"
+    },
+    {
+      "id": "v101-04",
+      "pair_id": "v101-p02",
+      "prompt": "A firehouse inventories 26 spare nozzles in a box and 39 spare hose couplings in a tray. Another box contains 31 nozzles. Two other trays contain 35 and 32 hose couplings respectively. What is the largest count in any box of spare nozzles?",
+      "values": [
+        26,
+        39,
+        31,
+        35,
+        32
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "short/firehouse"
+    },
+    {
+      "id": "v101-05",
+      "pair_id": "v101-p03",
+      "prompt": "A science fair has a table for satellite models with 54 labels. A lunar landing table has 31 labels. An audio panel elsewhere has 42 wall screws. A second satellite table has 48 labels, and another lunar landing table has 37 labels. What was the smallest label count for a table about touching down on the moon?",
+      "values": [
+        54,
+        31,
+        42,
+        48,
+        37
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 1,
+      "group": "short/satellite-room"
+    },
+    {
+      "id": "v101-06",
+      "pair_id": "v101-p03",
+      "prompt": "A science fair has a table for satellite models with 54 labels. A lunar landing table has 31 labels. An audio panel elsewhere has 42 wall screws. A second satellite table has 48 labels, and another lunar landing table has 37 labels. What was the smallest label count for a table showing objects that orbit a planet?",
+      "values": [
+        54,
+        31,
+        42,
+        48,
+        37
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "short/satellite-room"
+    },
+    {
+      "id": "v101-07",
+      "pair_id": "v101-p04",
+      "prompt": "A grocery starts with 65 brown paper bags in a drawer and 83 white paper bags on a shelf. The back room has another bin with 72 white paper bags. A cabinet holds 58 brown paper bags, and a cart holds 67 brown paper bags. Which was the largest count for a batch of brown bags?",
+      "values": [
+        65,
+        83,
+        72,
+        58,
+        67
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "short/market-wrap"
+    },
+    {
+      "id": "v101-08",
+      "pair_id": "v101-p04",
+      "prompt": "A grocery starts with 65 brown paper bags in a drawer and 83 white paper bags on a shelf. The back room has another bin with 72 white paper bags. A cabinet holds 58 brown paper bags, and a cart holds 67 brown paper bags. Which was the largest count for a batch of white bags?",
+      "values": [
+        65,
+        83,
+        72,
+        58,
+        67
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "group": "short/market-wrap"
+    },
+    {
+      "id": "v101-09",
+      "pair_id": "v101-p05",
+      "prompt": "A school calls its scenery workshop Birch and its costume workshop Alder. At separate shows the sign-in sheets report 870 Birch visits, 921 Alder visits, 848 Alder visits and 896 Birch visits. An unrelated ticket tally is 810. What is the lowest recorded turnout for the workshop that builds the sets?",
+      "values": [
+        870,
+        921,
+        848,
+        896,
+        810
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 0,
+      "group": "short/theater-groups"
+    },
+    {
+      "id": "v101-10",
+      "pair_id": "v101-p05",
+      "prompt": "A school calls its scenery workshop Birch and its costume workshop Alder. At separate shows the sign-in sheets report 870 Birch visits, 921 Alder visits, 848 Alder visits and 896 Birch visits. An unrelated ticket tally is 810. What is the lowest recorded turnout for the workshop that makes the clothes worn onstage?",
+      "values": [
+        870,
+        921,
+        848,
+        896,
+        810
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "short/theater-groups"
+    },
+    {
+      "id": "v101-11",
+      "pair_id": "v101-p06",
+      "prompt": "A fisheries museum records 112 carp illustrations, 129 goldfish illustrations, and 143 loose page protectors in separate drawers. Two more drawers have 127 goldfish illustrations and 136 carp illustrations respectively. What's the highest count in a drawer of goldfish illustrations?",
+      "values": [
+        112,
+        129,
+        143,
+        127,
+        136
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "group": "short/pond-cabinet"
+    },
+    {
+      "id": "v101-12",
+      "pair_id": "v101-p06",
+      "prompt": "A fisheries museum records 112 carp illustrations, 129 goldfish illustrations, and 143 loose page protectors in separate drawers. Two more drawers have 127 goldfish illustrations and 136 carp illustrations respectively. What's the highest count in a drawer of carp illustrations?",
+      "values": [
+        112,
+        129,
+        143,
+        127,
+        136
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "short/pond-cabinet"
+    },
+    {
+      "id": "v101-13",
+      "pair_id": "v101-p07",
+      "prompt": "A city survey counts 7542 elm leaves on one sample plot and 7672 maple leaves on another. Later crews count 7483 elm leaves and 7595 maple leaves in separate plots. A tally of 7499 sample bags covers the expedition as a whole. Which elm-leaf count is smallest?",
+      "values": [
+        7542,
+        7672,
+        7483,
+        7595,
+        7499
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "long/municipal-forestry"
+    },
+    {
+      "id": "v101-14",
+      "pair_id": "v101-p07",
+      "prompt": "A city survey counts 7542 elm leaves on one sample plot and 7672 maple leaves on another. Later crews count 7483 elm leaves and 7595 maple leaves in separate plots. A tally of 7499 sample bags covers the expedition as a whole. Which maple-leaf count is smallest?",
+      "values": [
+        7542,
+        7672,
+        7483,
+        7595,
+        7499
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "long/municipal-forestry"
+    },
+    {
+      "id": "v101-15",
+      "pair_id": "v101-p08",
+      "prompt": "The mail office notes 28501 printer labels. District counts include 29680 outgoing postcards, 30106 outgoing envelopes, 29731 outgoing postcards and 30092 outgoing envelopes, each in a separate district report. What is the largest outgoing envelope count in a district report?",
+      "values": [
+        28501,
+        29680,
+        30106,
+        29731,
+        30092
+      ],
+      "eligible": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "long/postal-register"
+    },
+    {
+      "id": "v101-16",
+      "pair_id": "v101-p08",
+      "prompt": "The mail office notes 28501 printer labels. District counts include 29680 outgoing postcards, 30106 outgoing envelopes, 29731 outgoing postcards and 30092 outgoing envelopes, each in a separate district report. What is the largest outgoing postcard count in a district report?",
+      "values": [
+        28501,
+        29680,
+        30106,
+        29731,
+        30092
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "long/postal-register"
+    },
+    {
+      "id": "v101-17",
+      "pair_id": "v101-p09",
+      "prompt": "The river authority calls its passenger-carrying vessels Red Line and its freight vessels Blue Line. Its seasonal records show 230113 Red Line crossings, 229841 Blue Line crossings, and a separate tally of 231010 engine inspections. Two other records show 230036 Red Line crossings and 229909 Blue Line crossings. How many journeys were in the smallest crossing tally for the vessels carrying goods?",
+      "values": [
+        230113,
+        229841,
+        231010,
+        230036,
+        229909
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 1,
+      "group": "long/river-ferries"
+    },
+    {
+      "id": "v101-18",
+      "pair_id": "v101-p09",
+      "prompt": "The river authority calls its passenger-carrying vessels Red Line and its freight vessels Blue Line. Its seasonal records show 230113 Red Line crossings, 229841 Blue Line crossings, and a separate tally of 231010 engine inspections. Two other records show 230036 Red Line crossings and 229909 Blue Line crossings. How many journeys were in the smallest crossing tally for the vessels carrying people?",
+      "values": [
+        230113,
+        229841,
+        231010,
+        230036,
+        229909
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "long/river-ferries"
+    },
+    {
+      "id": "v101-19",
+      "pair_id": "v101-p10",
+      "prompt": "A warehouse reports 4052899 steel hinges and 4050910 brass pins in audited storerooms. Other rooms report 4049111 steel hinges, 4052701 brass pins, 4053086 brass pins and 4052210 steel hinges, with each count from its own storeroom. Which reported steel-hinge count was highest?",
+      "values": [
+        4052899,
+        4050910,
+        4049111,
+        4052701,
+        4053086,
+        4052210
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 0,
+      "group": "long/tool-catalogs"
+    },
+    {
+      "id": "v101-20",
+      "pair_id": "v101-p10",
+      "prompt": "A warehouse reports 4052899 steel hinges and 4050910 brass pins in audited storerooms. Other rooms report 4049111 steel hinges, 4052701 brass pins, 4053086 brass pins and 4052210 steel hinges, with each count from its own storeroom. Which reported brass-pin count was highest?",
+      "values": [
+        4052899,
+        4050910,
+        4049111,
+        4052701,
+        4053086,
+        4052210
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "long/tool-catalogs"
+    },
+    {
+      "id": "v101-21",
+      "pair_id": "v101-p11",
+      "prompt": "An archive uses the name Lantern for its holdings of sound recordings and Vista for its printed photographs. Independent catalogs report 27581144 Lantern items, 27611204 Vista items, 27600861 Vista items, 27570062 shipping slips, and 27574488 Lantern items. What is the smallest count reported for the still images on paper?",
+      "values": [
+        27581144,
+        27611204,
+        27600861,
+        27570062,
+        27574488
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "long/archival-media"
+    },
+    {
+      "id": "v101-22",
+      "pair_id": "v101-p11",
+      "prompt": "An archive uses the name Lantern for its holdings of sound recordings and Vista for its printed photographs. Independent catalogs report 27581144 Lantern items, 27611204 Vista items, 27600861 Vista items, 27570062 shipping slips, and 27574488 Lantern items. What is the smallest count reported for the stored audio?",
+      "values": [
+        27581144,
+        27611204,
+        27600861,
+        27570062,
+        27574488
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "long/archival-media"
+    },
+    {
+      "id": "v101-23",
+      "pair_id": "v101-p12",
+      "prompt": "A nationwide survey labels reports of weekly library visits as Ribbon and reports of weekly pool visits as Ripple. Its regional totals include 10887130 Ribbon responses, 10899920 unused survey cards, 10832201 Ripple responses, 10894211 Ribbon responses and 10840010 Ripple responses. What is the highest regional count for the habit of visiting a place where you can borrow books?",
+      "values": [
+        10887130,
+        10899920,
+        10832201,
+        10894211,
+        10840010
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "long/survey-answers"
+    },
+    {
+      "id": "v101-24",
+      "pair_id": "v101-p12",
+      "prompt": "A nationwide survey labels reports of weekly library visits as Ribbon and reports of weekly pool visits as Ripple. Its regional totals include 10887130 Ribbon responses, 10899920 unused survey cards, 10832201 Ripple responses, 10894211 Ribbon responses and 10840010 Ripple responses. What is the highest regional count for the habit of visiting a place where you can swim?",
+      "values": [
+        10887130,
+        10899920,
+        10832201,
+        10894211,
+        10840010
+      ],
+      "eligible": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "long/survey-answers"
+    }
+  ]
+}
