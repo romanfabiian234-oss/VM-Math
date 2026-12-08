@@ -1,0 +1,538 @@
+{
+  "neural-table-binding-37-supervised": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "supervised",
+      "steps": 950,
+      "params": 35065,
+      "init_sha256": "572597825a02872e9c27b64b27f37a37944d36e14d851b5db358d78bf5e64fe2"
+    },
+    "results": {
+      "same": {
+        "rows": 640,
+        "correct": 613,
+        "opposite_correct": 609,
+        "both": 582,
+        "unchanged_prediction": 58,
+        "roles": [
+          621,
+          638,
+          630
+        ],
+        "all_roles": 610,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "ae6071a82c5a0aae363f0650d17b0a605399798609050bdd5b364bdf2dc3b4f5"
+      },
+      "unseen_keys": {
+        "rows": 640,
+        "correct": 625,
+        "opposite_correct": 607,
+        "both": 592,
+        "unchanged_prediction": 48,
+        "roles": [
+          623,
+          633,
+          632
+        ],
+        "all_roles": 608,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "c218668ead90bb2fdc232409bf3e6f70a4663ae53c71bec6a6b185cc61dcd1b7"
+      },
+      "larger": {
+        "rows": 640,
+        "correct": 584,
+        "opposite_correct": 602,
+        "both": 546,
+        "unchanged_prediction": 94,
+        "roles": [
+          593,
+          635,
+          628
+        ],
+        "all_roles": 577,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "7bf8239389caaf15ddc669371f57a068fc93ddf4933ca68c0b5985bdacc47707"
+      },
+      "jointly_new": {
+        "rows": 640,
+        "correct": 518,
+        "opposite_correct": 482,
+        "both": 360,
+        "unchanged_prediction": 280,
+        "roles": [
+          528,
+          584,
+          459
+        ],
+        "all_roles": 352,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "2419f21ec024e01d63494d71f0d8d04bc8c37f0f7f802d4997c8a8f0160ec1dd"
+      }
+    },
+    "steps": 950,
+    "history": [
+      {
+        "step": 95,
+        "truth": 0.6868090629577637,
+        "roles": 0.6989275813102722
+      },
+      {
+        "step": 190,
+        "truth": 0.6917601823806763,
+        "roles": 0.279678612947464
+      },
+      {
+        "step": 285,
+        "truth": 0.6908181309700012,
+        "roles": 0.18342715501785278
+      },
+      {
+        "step": 380,
+        "truth": 0.683539628982544,
+        "roles": 0.14710062742233276
+      },
+      {
+        "step": 475,
+        "truth": 0.36637789011001587,
+        "roles": 0.1624530553817749
+      },
+      {
+        "step": 570,
+        "truth": 0.2935034930706024,
+        "roles": 0.14868266880512238
+      },
+      {
+        "step": 665,
+        "truth": 0.2705899178981781,
+        "roles": 0.10393054038286209
+      },
+      {
+        "step": 760,
+        "truth": 0.12510520219802856,
+        "roles": 0.078528493642807
+      },
+      {
+        "step": 855,
+        "truth": 0.14242663979530334,
+        "roles": 0.06092928722500801
+      },
+      {
+        "step": 950,
+        "truth": 0.13331542909145355,
+        "roles": 0.0634831041097641
+      }
+    ],
+    "weights_sha256": "5adbce095194d50611a372e50a0384778d27c165fa8186d34669381b24048f90",
+    "wall_seconds": 8.280054584996833,
+    "cpu_seconds": 15.669502522999998,
+    "checkpoint": {
+      "model": "neural-table-binding-37-supervised-step950.npz",
+      "optimizer": "neural-table-binding-37-supervised-step950.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "959eb13b34644936c679063b95673a3d202d4a9916581ab43ad627a59cbb6c78"
+    }
+  },
+  "neural-table-binding-37-truth": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "truth",
+      "steps": 950,
+      "params": 35065,
+      "init_sha256": "572597825a02872e9c27b64b27f37a37944d36e14d851b5db358d78bf5e64fe2"
+    },
+    "results": {
+      "same": {
+        "rows": 640,
+        "correct": 327,
+        "opposite_correct": 316,
+        "both": 3,
+        "unchanged_prediction": 637,
+        "roles": [
+          157,
+          163,
+          209
+        ],
+        "all_roles": 3,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "ae6071a82c5a0aae363f0650d17b0a605399798609050bdd5b364bdf2dc3b4f5"
+      },
+      "unseen_keys": {
+        "rows": 640,
+        "correct": 318,
+        "opposite_correct": 322,
+        "both": 5,
+        "unchanged_prediction": 630,
+        "roles": [
+          166,
+          155,
+          190
+        ],
+        "all_roles": 10,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "c218668ead90bb2fdc232409bf3e6f70a4663ae53c71bec6a6b185cc61dcd1b7"
+      },
+      "larger": {
+        "rows": 640,
+        "correct": 304,
+        "opposite_correct": 339,
+        "both": 3,
+        "unchanged_prediction": 637,
+        "roles": [
+          87,
+          79,
+          110
+        ],
+        "all_roles": 1,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "7bf8239389caaf15ddc669371f57a068fc93ddf4933ca68c0b5985bdacc47707"
+      },
+      "jointly_new": {
+        "rows": 640,
+        "correct": 329,
+        "opposite_correct": 310,
+        "both": 0,
+        "unchanged_prediction": 639,
+        "roles": [
+          85,
+          35,
+          125
+        ],
+        "all_roles": 1,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "2419f21ec024e01d63494d71f0d8d04bc8c37f0f7f802d4997c8a8f0160ec1dd"
+      }
+    },
+    "steps": 950,
+    "history": [
+      {
+        "step": 95,
+        "truth": 0.6921670436859131,
+        "roles": 1.3259048461914062
+      },
+      {
+        "step": 190,
+        "truth": 0.6873456835746765,
+        "roles": 1.3519330024719238
+      },
+      {
+        "step": 285,
+        "truth": 0.693382203578949,
+        "roles": 1.3816475868225098
+      },
+      {
+        "step": 380,
+        "truth": 0.6939343810081482,
+        "roles": 1.3960422277450562
+      },
+      {
+        "step": 475,
+        "truth": 0.6919110417366028,
+        "roles": 1.3485552072525024
+      },
+      {
+        "step": 570,
+        "truth": 0.6912954449653625,
+        "roles": 1.3465100526809692
+      },
+      {
+        "step": 665,
+        "truth": 0.6954696774482727,
+        "roles": 1.373437523841858
+      },
+      {
+        "step": 760,
+        "truth": 0.6914198398590088,
+        "roles": 1.3509927988052368
+      },
+      {
+        "step": 855,
+        "truth": 0.6927143931388855,
+        "roles": 1.3435465097427368
+      },
+      {
+        "step": 950,
+        "truth": 0.6923510432243347,
+        "roles": 1.4202865362167358
+      }
+    ],
+    "weights_sha256": "720299ba4ad6747643fec542a234f31b99110d69d3c08e9e2c6124e3b2ed140c",
+    "wall_seconds": 8.347807402999024,
+    "cpu_seconds": 15.833646758999999,
+    "checkpoint": {
+      "model": "neural-table-binding-37-truth-step950.npz",
+      "optimizer": "neural-table-binding-37-truth-step950.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "9567742aabbed6c7b61f3d2d0c74802eca95722516f42f16c5568d3c9c2ce7d9"
+    }
+  },
+  "neural-table-binding-83-supervised": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "supervised",
+      "steps": 950,
+      "params": 35065,
+      "init_sha256": "5fec8e639fa087b938510a5c3f8f874714fcd95e08c338fa8b305fa53f78c58d"
+    },
+    "results": {
+      "same": {
+        "rows": 640,
+        "correct": 607,
+        "opposite_correct": 599,
+        "both": 566,
+        "unchanged_prediction": 74,
+        "roles": [
+          619,
+          630,
+          628
+        ],
+        "all_roles": 597,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "ae6071a82c5a0aae363f0650d17b0a605399798609050bdd5b364bdf2dc3b4f5"
+      },
+      "unseen_keys": {
+        "rows": 640,
+        "correct": 604,
+        "opposite_correct": 597,
+        "both": 561,
+        "unchanged_prediction": 79,
+        "roles": [
+          615,
+          634,
+          620
+        ],
+        "all_roles": 591,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "c218668ead90bb2fdc232409bf3e6f70a4663ae53c71bec6a6b185cc61dcd1b7"
+      },
+      "larger": {
+        "rows": 640,
+        "correct": 575,
+        "opposite_correct": 594,
+        "both": 529,
+        "unchanged_prediction": 111,
+        "roles": [
+          598,
+          625,
+          624
+        ],
+        "all_roles": 570,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "7bf8239389caaf15ddc669371f57a068fc93ddf4933ca68c0b5985bdacc47707"
+      },
+      "jointly_new": {
+        "rows": 640,
+        "correct": 436,
+        "opposite_correct": 433,
+        "both": 229,
+        "unchanged_prediction": 411,
+        "roles": [
+          541,
+          480,
+          322
+        ],
+        "all_roles": 213,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "2419f21ec024e01d63494d71f0d8d04bc8c37f0f7f802d4997c8a8f0160ec1dd"
+      }
+    },
+    "steps": 950,
+    "history": [
+      {
+        "step": 95,
+        "truth": 0.7033131718635559,
+        "roles": 0.7422516345977783
+      },
+      {
+        "step": 190,
+        "truth": 0.6825371980667114,
+        "roles": 0.29098474979400635
+      },
+      {
+        "step": 285,
+        "truth": 0.6911848783493042,
+        "roles": 0.20799072086811066
+      },
+      {
+        "step": 380,
+        "truth": 0.6909174919128418,
+        "roles": 0.11326038092374802
+      },
+      {
+        "step": 475,
+        "truth": 0.42276713252067566,
+        "roles": 0.1520291417837143
+      },
+      {
+        "step": 570,
+        "truth": 0.24002064764499664,
+        "roles": 0.1704978346824646
+      },
+      {
+        "step": 665,
+        "truth": 0.127894788980484,
+        "roles": 0.10417863726615906
+      },
+      {
+        "step": 760,
+        "truth": 0.24753215909004211,
+        "roles": 0.08038758486509323
+      },
+      {
+        "step": 855,
+        "truth": 0.2146802395582199,
+        "roles": 0.07969193905591965
+      },
+      {
+        "step": 950,
+        "truth": 0.07892559468746185,
+        "roles": 0.0636947751045227
+      }
+    ],
+    "weights_sha256": "6e5808487ee044becb1d53c24003d5358dcc80c92301fcaa8b8f37b3c5f034f7",
+    "wall_seconds": 9.024093879001157,
+    "cpu_seconds": 17.282836227,
+    "checkpoint": {
+      "model": "neural-table-binding-83-supervised-step950.npz",
+      "optimizer": "neural-table-binding-83-supervised-step950.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "e5562237395741ae45da2d831ee6c12db1cb907d1e0feb9d180c0640457790ff"
+    }
+  },
+  "neural-table-binding-83-truth": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "truth",
+      "steps": 950,
+      "params": 35065,
+      "init_sha256": "5fec8e639fa087b938510a5c3f8f874714fcd95e08c338fa8b305fa53f78c58d"
+    },
+    "results": {
+      "same": {
+        "rows": 640,
+        "correct": 329,
+        "opposite_correct": 310,
+        "both": 1,
+        "unchanged_prediction": 637,
+        "roles": [
+          159,
+          152,
+          211
+        ],
+        "all_roles": 11,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "ae6071a82c5a0aae363f0650d17b0a605399798609050bdd5b364bdf2dc3b4f5"
+      },
+      "unseen_keys": {
+        "rows": 640,
+        "correct": 311,
+        "opposite_correct": 329,
+        "both": 2,
+        "unchanged_prediction": 636,
+        "roles": [
+          180,
+          135,
+          230
+        ],
+        "all_roles": 16,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "c218668ead90bb2fdc232409bf3e6f70a4663ae53c71bec6a6b185cc61dcd1b7"
+      },
+      "larger": {
+        "rows": 640,
+        "correct": 304,
+        "opposite_correct": 335,
+        "both": 0,
+        "unchanged_prediction": 639,
+        "roles": [
+          89,
+          55,
+          142
+        ],
+        "all_roles": 2,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "7bf8239389caaf15ddc669371f57a068fc93ddf4933ca68c0b5985bdacc47707"
+      },
+      "jointly_new": {
+        "rows": 640,
+        "correct": 333,
+        "opposite_correct": 307,
+        "both": 0,
+        "unchanged_prediction": 640,
+        "roles": [
+          77,
+          43,
+          131
+        ],
+        "all_roles": 1,
+        "single_allowed_pairs_are_balanced": true,
+        "panel_sha256": "2419f21ec024e01d63494d71f0d8d04bc8c37f0f7f802d4997c8a8f0160ec1dd"
+      }
+    },
+    "steps": 950,
+    "history": [
+      {
+        "step": 95,
+        "truth": 0.6954755783081055,
+        "roles": 1.2918505668640137
+      },
+      {
+        "step": 190,
+        "truth": 0.6886688470840454,
+        "roles": 1.3161696195602417
+      },
+      {
+        "step": 285,
+        "truth": 0.6949458718299866,
+        "roles": 1.308862566947937
+      },
+      {
+        "step": 380,
+        "truth": 0.6922106742858887,
+        "roles": 1.320111870765686
+      },
+      {
+        "step": 475,
+        "truth": 0.7018530368804932,
+        "roles": 1.323357105255127
+      },
+      {
+        "step": 570,
+        "truth": 0.6924223899841309,
+        "roles": 1.3244930505752563
+      },
+      {
+        "step": 665,
+        "truth": 0.696880578994751,
+        "roles": 1.3396226167678833
+      },
+      {
+        "step": 760,
+        "truth": 0.6929262280464172,
+        "roles": 1.333315372467041
+      },
+      {
+        "step": 855,
+        "truth": 0.6934990882873535,
+        "roles": 1.373841643333435
+      },
+      {
+        "step": 950,
+        "truth": 0.6921045780181885,
+        "roles": 1.368841528892517
+      }
+    ],
+    "weights_sha256": "2cb12145bd1168fdad1408d2ecca08f64b23c580bac9c5b4ddcc05509dba43bf",
+    "wall_seconds": 9.258894676000637,
+    "cpu_seconds": 17.665345301000002,
+    "checkpoint": {
+      "model": "neural-table-binding-83-truth-step950.npz",
+      "optimizer": "neural-table-binding-83-truth-step950.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "e27adc4c4bd84cc5b053f372a676daa9f0e3df25872d609d64986f983c65e242"
+    }
+  }
+}

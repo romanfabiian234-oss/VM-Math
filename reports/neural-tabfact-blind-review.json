@@ -1,0 +1,43 @@
+{
+  "manual_blind_reviewers": 2,
+  "packet_sha256": "62a5e5c1af8e25321a98ef63b7c9854e4f1aae610d9dde0987cae8642a276b22",
+  "sealed_key_sha256": "3c6a3c3a06f6651388f87bbd04a694591b5a0ae15be9364566fe7f5badff51a4",
+  "submitted_pairs": 18,
+  "strict_consensus_matches_release": 10,
+  "strict_eligible_ids": [
+    "t02",
+    "t04",
+    "t07",
+    "t08",
+    "t12",
+    "t13",
+    "t15",
+    "t17",
+    "t18",
+    "t19"
+  ],
+  "rejections_and_caveats": {
+    "t00": "which scoreboard quantity and team unspecified",
+    "t01": "table sample vs statewide claim",
+    "t06": "table sample vs all real polling entries",
+    "t09": "named song differs literally",
+    "t10": "no episode named",
+    "t11": "claim year not supported",
+    "t16": "modifier scope selects different set",
+    "t03": "clear numeric relation disagrees with expected pair orientation; not used"
+  },
+  "potential_surface_proxies": [
+    "t02",
+    "t12",
+    "t18"
+  ],
+  "decision": "Small held-only audit, not a sufficient training set or a proof of language generalization",
+  "strict_consensus_before_checking_release": 11,
+  "opposite_file_orientation": {
+    "t03": {
+      "expected_release_option": "A",
+      "source_table_numeric_relation": "20 < 48",
+      "independent_verified_option": "B"
+    }
+  }
+}
