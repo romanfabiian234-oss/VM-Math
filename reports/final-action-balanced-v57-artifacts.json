@@ -1,0 +1,321 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "uniform",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-uniform-37"
+      ],
+      "command": "train_neural_final_action_balanced_v57.py",
+      "cpu_s": 33.985940228000004,
+      "job": "final-action-balanced-v57-fit-uniform-37",
+      "optimizer": {
+        "path": "checkpoints/final-action-balanced-v57-fit-uniform-37-step650-optimizer.npz",
+        "sha256": "3cb1f766f174705c93a0c4652fc0f5b4eb5f4cc60dfce9fd39905c85c9a9de76",
+        "size": 506494
+      },
+      "queue_peak_rss_mib": 292,
+      "queue_wall_s": 36.03614250800456,
+      "receipt": "reports/final-action-balanced-v57-fit-uniform-37.json.gz",
+      "receipt_sha256": "44c7b655bcca4524143c8b155f038562fa3b529995ad3a54c562d457982b2ee6",
+      "weights": {
+        "path": "checkpoints/final-action-balanced-v57-fit-uniform-37-step650-weights.npz",
+        "sha256": "c6c4ae231c2b9b2437e1f19e403319b5d2966811a9412ce3b6e81f0619cc4fe1",
+        "size": 286017
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "balanced",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-balanced-37"
+      ],
+      "command": "train_neural_final_action_balanced_v57.py",
+      "cpu_s": 33.27051077,
+      "job": "final-action-balanced-v57-fit-balanced-37",
+      "optimizer": {
+        "path": "checkpoints/final-action-balanced-v57-fit-balanced-37-step650-optimizer.npz",
+        "sha256": "4c87f91a3666e9497b468027ec06c642bcde9f01ecd364ea515fd796fd8958b3",
+        "size": 496260
+      },
+      "queue_peak_rss_mib": 292,
+      "queue_wall_s": 35.74220382500789,
+      "receipt": "reports/final-action-balanced-v57-fit-balanced-37.json.gz",
+      "receipt_sha256": "0818e63eab4fda2f490fde417686e75a3ca7ff7db53dfe194f56bc824eb6ce78",
+      "weights": {
+        "path": "checkpoints/final-action-balanced-v57-fit-balanced-37-step650-weights.npz",
+        "sha256": "b2306915c79374ad6c32ded3cb9385f11cad0e64e7c548c0a6d59cefe3d24d26",
+        "size": 286046
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "uniform",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-uniform-83"
+      ],
+      "command": "train_neural_final_action_balanced_v57.py",
+      "cpu_s": 33.061959926,
+      "job": "final-action-balanced-v57-fit-uniform-83",
+      "optimizer": {
+        "path": "checkpoints/final-action-balanced-v57-fit-uniform-83-step650-optimizer.npz",
+        "sha256": "6c331fd4d33de61d729bd4d528a5d214871a74d2cf21147eda8d199a72d3fb73",
+        "size": 506155
+      },
+      "queue_peak_rss_mib": 291,
+      "queue_wall_s": 34.86658606599667,
+      "receipt": "reports/final-action-balanced-v57-fit-uniform-83.json.gz",
+      "receipt_sha256": "b878d1bc371c2deeefd099ea9f4f67e0389412f84ec5bbbdb118b8a6e687dacf",
+      "weights": {
+        "path": "checkpoints/final-action-balanced-v57-fit-uniform-83-step650-weights.npz",
+        "sha256": "e18d814dc08e7d63f9a3aa65d6eff9ff89239c7c8ee1634d7b9fedb994252d09",
+        "size": 286016
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "balanced",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-balanced-83"
+      ],
+      "command": "train_neural_final_action_balanced_v57.py",
+      "cpu_s": 33.280530381000005,
+      "job": "final-action-balanced-v57-fit-balanced-83",
+      "optimizer": {
+        "path": "checkpoints/final-action-balanced-v57-fit-balanced-83-step650-optimizer.npz",
+        "sha256": "d4b3a18a1410dd766fab0e3c8874a380e76dfcb08282ba15853da7f7c8900b62",
+        "size": 495617
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 35.74328116099059,
+      "receipt": "reports/final-action-balanced-v57-fit-balanced-83.json.gz",
+      "receipt_sha256": "9ab384dee5b98121eb51ff175461c4d6854282b4687a932392be344485e39bb6",
+      "weights": {
+        "path": "checkpoints/final-action-balanced-v57-fit-balanced-83-step650-weights.npz",
+        "sha256": "800422059f4248a98c1cb901c0f9724e56c78b87bf41a9142b7ba9b21997f35b",
+        "size": 286069
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "uniform",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-uniform-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-fresh-uniform-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_balanced_v57_independent.json",
+        "--fixture-sha",
+        "3077f640588a30670e2999ede8ff246c5031db239738e5b937110c3518e73b60"
+      ],
+      "command": "audit_final_action_balanced_v57.py",
+      "cpu_s": 0.14329842800000003,
+      "job": "final-action-balanced-v57-fresh-uniform-37",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.9092620390001684,
+      "receipt": "reports/final-action-balanced-v57-fresh-uniform-37.json.gz",
+      "receipt_sha256": "fe7f7711ed308d75533d93e73ad48a5b602622a6fb9f5730941994d5aefdebc0"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "uniform",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-uniform-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-external-uniform-37/result.json",
+        "--external"
+      ],
+      "command": "audit_final_action_balanced_v57.py",
+      "cpu_s": 0.37421831800000005,
+      "job": "final-action-balanced-v57-external-uniform-37",
+      "queue_peak_rss_mib": 215,
+      "queue_wall_s": 1.9054976030020043,
+      "receipt": "reports/final-action-balanced-v57-external-uniform-37.json.gz",
+      "receipt_sha256": "c8d2ea8ba705599757eceaafe40fb6b1819b4d3109341af07005f0151725d5d2"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "balanced",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-balanced-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-fresh-balanced-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_balanced_v57_independent.json",
+        "--fixture-sha",
+        "3077f640588a30670e2999ede8ff246c5031db239738e5b937110c3518e73b60"
+      ],
+      "command": "audit_final_action_balanced_v57.py",
+      "cpu_s": 0.14276824599999993,
+      "job": "final-action-balanced-v57-fresh-balanced-37",
+      "queue_peak_rss_mib": 208,
+      "queue_wall_s": 1.886795983009506,
+      "receipt": "reports/final-action-balanced-v57-fresh-balanced-37.json.gz",
+      "receipt_sha256": "941d6b6e490fbbad48b2c57a5389f36cee7ffb647492c06cd4606762897e90c4"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "balanced",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-balanced-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-external-balanced-37/result.json",
+        "--external"
+      ],
+      "command": "audit_final_action_balanced_v57.py",
+      "cpu_s": 0.442973533,
+      "job": "final-action-balanced-v57-external-balanced-37",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.231597463003709,
+      "receipt": "reports/final-action-balanced-v57-external-balanced-37.json.gz",
+      "receipt_sha256": "9449032e3cca7d853b87014444c7040ec75f93f2c459f46384f286213e201148"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "uniform",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-uniform-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-fresh-uniform-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_balanced_v57_independent.json",
+        "--fixture-sha",
+        "3077f640588a30670e2999ede8ff246c5031db239738e5b937110c3518e73b60"
+      ],
+      "command": "audit_final_action_balanced_v57.py",
+      "cpu_s": 0.1483692190000001,
+      "job": "final-action-balanced-v57-fresh-uniform-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.905837876998703,
+      "receipt": "reports/final-action-balanced-v57-fresh-uniform-83.json.gz",
+      "receipt_sha256": "5c0b3eacdfaff361f0d6914aa58f15617ab09eaec82aebbf89f5530ef421e870"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "uniform",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-uniform-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-external-uniform-83/result.json",
+        "--external"
+      ],
+      "command": "audit_final_action_balanced_v57.py",
+      "cpu_s": 0.435936957,
+      "job": "final-action-balanced-v57-external-uniform-83",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.230214596987935,
+      "receipt": "reports/final-action-balanced-v57-external-uniform-83.json.gz",
+      "receipt_sha256": "3b948d469572491dfd5c2221210aa24839c0e03ed17539f7a11ede0281c39f13"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "balanced",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-balanced-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-fresh-balanced-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_balanced_v57_independent.json",
+        "--fixture-sha",
+        "3077f640588a30670e2999ede8ff246c5031db239738e5b937110c3518e73b60"
+      ],
+      "command": "audit_final_action_balanced_v57.py",
+      "cpu_s": 0.12122697299999996,
+      "job": "final-action-balanced-v57-fresh-balanced-83",
+      "queue_peak_rss_mib": 208,
+      "queue_wall_s": 1.895675616004155,
+      "receipt": "reports/final-action-balanced-v57-fresh-balanced-83.json.gz",
+      "receipt_sha256": "3fe8435459bd2fe6a3827a316a3299630ea42a47b4087fc885fe757c6fb4311a"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "balanced",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-balanced-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-external-balanced-83/result.json",
+        "--external"
+      ],
+      "command": "audit_final_action_balanced_v57.py",
+      "cpu_s": 0.42270107999999995,
+      "job": "final-action-balanced-v57-external-balanced-83",
+      "queue_peak_rss_mib": 215,
+      "queue_wall_s": 1.958011277994956,
+      "receipt": "reports/final-action-balanced-v57-external-balanced-83.json.gz",
+      "receipt_sha256": "502c4a323ea78481e8a7d10db00d2ff93ab3544ed7beb972b33efcd63f0bdedd"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "final-action-balanced-v57",
+        "--out",
+        "../vm-math-neural-state/final-action-balanced-v57-checkpoint-verify/result.json",
+        "--arms",
+        "uniform",
+        "balanced"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.20447580600000004,
+      "job": "final-action-balanced-v57-checkpoint-verify",
+      "queue_peak_rss_mib": 205,
+      "queue_wall_s": 1.883539260001271,
+      "receipt": "reports/final-action-balanced-v57-checkpoint-verify.json.gz",
+      "receipt_sha256": "8588b1be0bdeadf232eceaf5a6a9301cebaa3170c4ccacbee71b4a82263e3155"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}
