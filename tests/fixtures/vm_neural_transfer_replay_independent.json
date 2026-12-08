@@ -1,0 +1,866 @@
+{
+  "rows": [
+    {
+      "id": "transfer-replay-held-01-a",
+      "parent": "transfer-replay-held-01",
+      "family": "indirect",
+      "text": "At the tent shop, Orin’s bag held 16 anchor stakes and Helma’s held 10. A runner collecting for Helma took 5 from Orin’s bag and put them in Helma’s. After repairs another runner collecting for Orin moved 2 from Helma’s bag into Orin’s. What was Orin’s ending count?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 13,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          5,
+          24,
+          38,
+          45
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              5,
+              24,
+              38,
+              45
+            ],
+            "target_tokens": [
+              12,
+              20,
+              30,
+              42
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              12,
+              20,
+              30,
+              42
+            ],
+            "target_tokens": [
+              5,
+              24,
+              38,
+              45
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-replay-held-01-b",
+      "parent": "transfer-replay-held-01",
+      "family": "indirect",
+      "text": "At the tent shop, Orin’s bag held 16 anchor stakes and Helma’s held 10. A runner collecting for Orin took 5 from Helma’s bag and put them in Orin’s. After repairs another runner collecting for Helma moved 2 from Orin’s bag into Helma’s. What was Orin’s ending count?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 19,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          5,
+          20,
+          30,
+          42
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              12,
+              24,
+              38,
+              45
+            ],
+            "target_tokens": [
+              5,
+              20,
+              30,
+              42
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              5,
+              20,
+              30,
+              42
+            ],
+            "target_tokens": [
+              12,
+              24,
+              38,
+              45
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-replay-held-02-a",
+      "parent": "transfer-replay-held-02",
+      "family": "indirect",
+      "text": "Meryl’s station had 18 index flags and Tovi’s had 13. Before orientation an aide acting for Meryl carried 6 flags from Tovi’s station into Meryl’s. A later courier carrying out Tovi’s request took 4 flags from Meryl’s station and delivered them to Tovi’s. How many flags remained with Tovi?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 11,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          7,
+          22,
+          32,
+          44
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              7,
+              22,
+              32,
+              44
+            ],
+            "target_tokens": [
+              0,
+              17,
+              25,
+              38
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              0,
+              17,
+              25,
+              38
+            ],
+            "target_tokens": [
+              7,
+              22,
+              32,
+              44
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-replay-held-02-b",
+      "parent": "transfer-replay-held-02",
+      "family": "indirect",
+      "text": "Meryl’s station had 18 index flags and Tovi’s had 13. Before orientation an aide acting for Tovi carried 6 flags from Meryl’s station into Tovi’s. A later courier carrying out Meryl’s request took 4 flags from Tovi’s station and delivered them to Meryl’s. How many flags remained with Tovi?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 15,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          7,
+          17,
+          25,
+          38
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              0,
+              22,
+              32,
+              44
+            ],
+            "target_tokens": [
+              7,
+              17,
+              25,
+              38
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              7,
+              17,
+              25,
+              38
+            ],
+            "target_tokens": [
+              0,
+              22,
+              32,
+              44
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-replay-held-03-a",
+      "parent": "transfer-replay-held-03",
+      "family": "indirect",
+      "text": "The picker’s bench had 11 twist caps and the sealer’s bench had 16. A porter dispatched by the sealer drew 4 caps from the picker and added them to the sealer’s supply. Later a porter dispatched by the picker added 7 caps to the picker’s supply, taken from the sealer. What was the picker’s final count?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 14,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          1,
+          25,
+          40,
+          46
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              1,
+              25,
+              40,
+              46
+            ],
+            "target_tokens": [
+              9,
+              19,
+              31,
+              52
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              9,
+              19,
+              31,
+              52
+            ],
+            "target_tokens": [
+              1,
+              25,
+              40,
+              46
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-replay-held-03-b",
+      "parent": "transfer-replay-held-03",
+      "family": "indirect",
+      "text": "The picker’s bench had 11 twist caps and the sealer’s bench had 16. A porter dispatched by the picker drew 4 caps from the sealer and added them to the picker’s supply. Later a porter dispatched by the sealer added 7 caps to the sealer’s supply, taken from the picker. What was the picker’s final count?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 8,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          1,
+          19,
+          31,
+          52
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              9,
+              25,
+              40,
+              46
+            ],
+            "target_tokens": [
+              1,
+              19,
+              31,
+              52
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              1,
+              19,
+              31,
+              52
+            ],
+            "target_tokens": [
+              9,
+              25,
+              40,
+              46
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-replay-held-04-a",
+      "parent": "transfer-replay-held-04",
+      "family": "indirect",
+      "text": "The inlet cabinet opened with 19 drip collars and the outlet cabinet with 14. An assistant helping the outlet installer brought the outlet cabinet 8 collars from the inlet cabinet. At the later pickup, an assistant working for the inlet installer collected 6 from the outlet cabinet and put them in the inlet cabinet. What was the outlet cabinet’s count after both trips?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 16,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          10,
+          23,
+          48
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              1,
+              29,
+              55
+            ],
+            "target_tokens": [
+              10,
+              23,
+              48
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              10,
+              23,
+              48
+            ],
+            "target_tokens": [
+              1,
+              29,
+              55
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-replay-held-04-b",
+      "parent": "transfer-replay-held-04",
+      "family": "indirect",
+      "text": "The inlet cabinet opened with 19 drip collars and the outlet cabinet with 14. An assistant helping the inlet installer brought the inlet cabinet 8 collars from the outlet cabinet. At the later pickup, an assistant working for the outlet installer collected 6 from the inlet cabinet and put them in the outlet cabinet. What was the outlet cabinet’s count after both trips?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 12,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          10,
+          29,
+          55
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              10,
+              29,
+              55
+            ],
+            "target_tokens": [
+              1,
+              23,
+              48
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              1,
+              23,
+              48
+            ],
+            "target_tokens": [
+              10,
+              29,
+              55
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-replay-held-05-a",
+      "parent": "transfer-replay-held-05",
+      "family": "passive",
+      "text": "The screenwright had 17 pins and the glasswright had 12. The glasswright was given 5 pins out of the screenwright’s stock at setup. At inspection 8 pins were sent to the screenwright by the glasswright. What did the screenwright finish with?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 20,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-05-b",
+      "parent": "transfer-replay-held-05",
+      "family": "passive",
+      "text": "The screenwright had 17 pins and the glasswright had 12. The screenwright was given 5 pins out of the glasswright’s stock at setup. At inspection 8 pins were sent to the glasswright by the screenwright. What did the screenwright finish with?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 14,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-06-a",
+      "parent": "transfer-replay-held-06",
+      "family": "passive",
+      "text": "The flint box contained 13 cutter sleeves; the quartz box contained 16. An early issue of 6 sleeves was taken from the flint box for the quartz box. A later issue of 4 sleeves was removed from quartz and added to flint. How many sleeves ended in the quartz box?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 18,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-06-b",
+      "parent": "transfer-replay-held-06",
+      "family": "passive",
+      "text": "The flint box contained 13 cutter sleeves; the quartz box contained 16. An early issue of 6 sleeves was taken from the quartz box for the flint box. A later issue of 4 sleeves was removed from flint and added to quartz. How many sleeves ended in the quartz box?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 14,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-07-a",
+      "parent": "transfer-replay-held-07",
+      "family": "passive",
+      "text": "The alpha tote had 15 frame squares and the silver tote had 18. The alpha tote was replenished with 7 drawn from the silver tote. Later 3 were removed from the alpha tote and put in the silver tote. How many frame squares ended in alpha?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 19,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-07-b",
+      "parent": "transfer-replay-held-07",
+      "family": "passive",
+      "text": "The alpha tote had 15 frame squares and the silver tote had 18. The silver tote was replenished with 7 drawn from the alpha tote. Later 3 were removed from the silver tote and put in the alpha tote. How many frame squares ended in alpha?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 11,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-08-a",
+      "parent": "transfer-replay-held-08",
+      "family": "passive",
+      "text": "Osha’s cart carried 20 packing clips and Emilie’s cart carried 11. Before labeling, 5 clips were borrowed by Osha from Emilie. After labeling, Emilie was given 7 clips from Osha’s cart. What was Emilie’s final clip inventory?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 13,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-08-b",
+      "parent": "transfer-replay-held-08",
+      "family": "passive",
+      "text": "Osha’s cart carried 20 packing clips and Emilie’s cart carried 11. Before labeling, 5 clips were borrowed by Emilie from Osha. After labeling, Osha was given 7 clips from Emilie’s cart. What was Emilie’s final clip inventory?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 9,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-09-a",
+      "parent": "transfer-replay-held-09",
+      "family": "embedded",
+      "text": "Hud, who checks the sanders, had 14 disks. Vita, who checks the drills, had 17. The person who checks the sanders gave the person who checks the drills 6 disks on arrival. The drill checker then gave 3 to Hud. How many disks stayed with Hud?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 11,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-09-b",
+      "parent": "transfer-replay-held-09",
+      "family": "embedded",
+      "text": "Hud, who checks the sanders, had 14 disks. Vita, who checks the drills, had 17. The person who checks the drills gave the person who checks the sanders 6 disks on arrival. The sander checker then gave 3 to Vita. How many disks stayed with Hud?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-10-a",
+      "parent": "transfer-replay-held-10",
+      "family": "embedded",
+      "text": "The cooler near the gate opened with 16 hooks and the cooler near the pool with 9. The volunteer whose post was the gate moved 4 hooks to the pool cooler from the gate cooler. The person staffing the pool later moved 7 hooks from the pool cooler to the gate cooler. How many hooks did the pool cooler finish with?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 6,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-10-b",
+      "parent": "transfer-replay-held-10",
+      "family": "embedded",
+      "text": "The cooler near the gate opened with 16 hooks and the cooler near the pool with 9. The volunteer whose post was the pool moved 4 hooks to the gate cooler from the pool cooler. The person staffing the gate later moved 7 hooks from the gate cooler to the pool cooler. How many hooks did the pool cooler finish with?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 12,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-11-a",
+      "parent": "transfer-replay-held-11",
+      "family": "embedded",
+      "text": "The cabinet used for fuses held 18 pads, and the cabinet used for timers held 13. The pads that the timer clerk collected at noon were 5 taken from the fuse cabinet. The pads that the fuse clerk collected later were 6 taken from the timer cabinet. How many pads remained in the cabinet used for fuses?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 19,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-11-b",
+      "parent": "transfer-replay-held-11",
+      "family": "embedded",
+      "text": "The cabinet used for fuses held 18 pads, and the cabinet used for timers held 13. The pads that the fuse clerk collected at noon were 5 taken from the timer cabinet. The pads that the timer clerk collected later were 6 taken from the fuse cabinet. How many pads remained in the cabinet used for fuses?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-12-a",
+      "parent": "transfer-replay-held-12",
+      "family": "embedded",
+      "text": "At opening the teal chest held 10 roller guards and the jade chest held 15. The chest that received 3 from teal during setup was jade. Jade then supplied teal with 5 at cleanup. How many guards did jade end with?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 13,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-12-b",
+      "parent": "transfer-replay-held-12",
+      "family": "embedded",
+      "text": "At opening the teal chest held 10 roller guards and the jade chest held 15. The chest that received 3 from jade during setup was teal. Teal then supplied jade with 5 at cleanup. How many guards did jade end with?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-13-a",
+      "parent": "transfer-replay-held-13",
+      "family": "fronting_chronology",
+      "text": "The deck rack started with 15 eye screws and the dock rack started with 19. To the deck rack came 5 screws from dock in the evening. Before that, 7 went to dock from deck in the morning. What stock did the deck rack have at the end?",
+      "plan": [
+        0,
+        -1,
+        3,
+        1,
+        2
+      ],
+      "answer": 13,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-13-b",
+      "parent": "transfer-replay-held-13",
+      "family": "fronting_chronology",
+      "text": "The deck rack started with 15 eye screws and the dock rack started with 19. To the dock rack came 5 screws from deck in the evening. Before that, 7 went to deck from dock in the morning. What stock did the deck rack have at the end?",
+      "plan": [
+        0,
+        1,
+        3,
+        -1,
+        2
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-14-a",
+      "parent": "transfer-replay-held-14",
+      "family": "fronting_chronology",
+      "text": "The narrow press opened with 12 handle clamps; the broad press opened with 17. For the narrow press the late run brought 4 clamps taken from broad. For the broad press the early run brought 6 taken from narrow. How many clamps did the broad press finish with?",
+      "plan": [
+        1,
+        1,
+        3,
+        -1,
+        2
+      ],
+      "answer": 19,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-14-b",
+      "parent": "transfer-replay-held-14",
+      "family": "fronting_chronology",
+      "text": "The narrow press opened with 12 handle clamps; the broad press opened with 17. For the broad press the late run brought 4 clamps taken from narrow. For the narrow press the early run brought 6 taken from broad. How many clamps did the broad press finish with?",
+      "plan": [
+        1,
+        -1,
+        3,
+        1,
+        2
+      ],
+      "answer": 15,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-15-a",
+      "parent": "transfer-replay-held-15",
+      "family": "fronting_chronology",
+      "text": "The apron basket opened with 18 cloth bands and the helmet basket with 15. Into the apron basket went 7 bands from the helmet basket before lunch. Into the helmet basket went 5 from the apron basket at closing. How many bands did the helmet basket have after closing?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 13,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-15-b",
+      "parent": "transfer-replay-held-15",
+      "family": "fronting_chronology",
+      "text": "The apron basket opened with 18 cloth bands and the helmet basket with 15. Into the helmet basket went 7 bands from the apron basket before lunch. Into the apron basket went 5 from the helmet basket at closing. How many bands did the helmet basket have after closing?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-16-a",
+      "parent": "transfer-replay-held-16",
+      "family": "fronting_chronology",
+      "text": "The starter shelf held 14 toggle clasps and the finish shelf held 16. To the starter shelf came 6 clasps from finish in the evening. Earlier, out of starter had gone 3 to finish. What did the starter shelf finish with?",
+      "plan": [
+        0,
+        -1,
+        3,
+        1,
+        2
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-16-b",
+      "parent": "transfer-replay-held-16",
+      "family": "fronting_chronology",
+      "text": "The starter shelf held 14 toggle clasps and the finish shelf held 16. To the finish shelf came 6 clasps from starter in the evening. Earlier, out of finish had gone 3 to starter. What did the starter shelf finish with?",
+      "plan": [
+        0,
+        1,
+        3,
+        -1,
+        2
+      ],
+      "answer": 11,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-replay-held-null-01-a",
+      "parent": "transfer-replay-held-null-01",
+      "family": "direction_missing",
+      "text": "The hose cupboard opened with 13 washers and the pump cupboard with 17. An early move of 4 washers between the two cupboards lacks a sender or recipient. A later delivery put 3 more in the hose cupboard. How many finished there?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-replay-held-null-02-a",
+      "parent": "transfer-replay-held-null-02",
+      "family": "direction_missing",
+      "text": "The limestone shelf started with 16 clips and the shale shelf with 12. The ledger shows 5 clips passed between the shelves but does not show the direction. Later the shale shelf got 6 from stores. How many clips stayed on shale?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-replay-held-null-03-a",
+      "parent": "transfer-replay-held-null-03",
+      "family": "direction_missing",
+      "text": "A bell desk opened with 20 key rings and a map desk with 13. The bell desk sent 6 to a visitor. After that 4 rings were carried between the bell and map desks, with neither endpoint marked as donor. What was the bell desk’s closing number?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-replay-held-null-04-a",
+      "parent": "transfer-replay-held-null-04",
+      "family": "direction_missing",
+      "text": "Jaya and Niall opened with 14 and 19 comb plates. Someone moved 6 plates between their bins but could not say which bin lost stock. Later Jaya was issued 4 plates from printing. How many finished with Jaya?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-replay-held-null-05-a",
+      "parent": "transfer-replay-held-null-05",
+      "family": "magnitude_conflict",
+      "text": "The cutting rack opened with 18 fuse lids and later received 5. For the same outgoing repair bundle, one ticket says 4 were removed and a duplicate says 7. The original ticket is lost. What was the rack’s last count?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-replay-held-null-06-a",
+      "parent": "transfer-replay-held-null-06",
+      "family": "magnitude_conflict",
+      "text": "The insulated tray held 13 punch cards and sent out 5. An intake clerk and a courier record the same replenishment as 6 and 9 respectively, with no one certain about which is right. How many cards finished in the tray?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-replay-held-null-07-a",
+      "parent": "transfer-replay-held-null-07",
+      "family": "magnitude_missing",
+      "text": "The service stage’s bin had 15 port covers. It later got a sealed package without its count written down, and then sent 4 to stores. Another bin received 7 in a separate shipment. How many port covers were left in the service stage’s bin?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-replay-held-null-08-a",
+      "parent": "transfer-replay-held-null-08",
+      "family": "magnitude_missing",
+      "text": "A clerk counted 17 ring spacers at the finisher’s table and brought 3 from stores. Later a worker took a bag of spacers from that table, but the bag was never counted. An unrelated runner took 6 spacers from storage. What was the finisher’s closing inventory?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    }
+  ]
+}

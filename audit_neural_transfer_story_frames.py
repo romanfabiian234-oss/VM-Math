@@ -82,7 +82,11 @@ def run(a):
     cfg=None
     if a.mode=="model":
         from neural_transfer_story_frames import choose,collate
-        if getattr(a,"router_version",6)==9:
+        if getattr(a,"router_version",6)==11:
+            from train_neural_transfer_frames_replay_v11 import load_model
+        elif getattr(a,"router_version",6)==10:
+            from train_neural_transfer_frames_renaming_v10 import load_model
+        elif getattr(a,"router_version",6)==9:
             from train_neural_transfer_frames_semantic_v9 import load_model
         elif getattr(a,"router_version",6)==7:
             from train_neural_transfer_frames_syntax_v7 import load_model
@@ -128,7 +132,7 @@ def run(a):
 if __name__=="__main__":
     p=ArgumentParser(description=__doc__)
     p.add_argument("--seed",type=int,required=True,choices=(37,83))
-    p.add_argument("--router-version",type=int,choices=(6,7,9),default=6)
+    p.add_argument("--router-version",type=int,choices=(6,7,9,10,11),default=6)
     p.add_argument("--weights",type=Path)
     p.add_argument("--executor",type=Path,required=True)
     p.add_argument("--fixture",type=Path)
