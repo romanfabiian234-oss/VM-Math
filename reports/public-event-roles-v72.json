@@ -1,0 +1,46 @@
+{
+  "UD_DEV": {
+    "columns": {
+      "10": 25148
+    },
+    "documents": 318,
+    "object_has_visible_0_127_decimal": 0,
+    "object_num_POS": 1,
+    "sentences": 2001,
+    "syntactic_transfer_candidates": 17,
+    "transfer_candidate_lemmas": 4,
+    "verb_lemmas": 604
+  },
+  "UD_DEV_SHA": "ebd876f58675824910a380e1c28145739856a0d595fc44851d577d0e7047f356",
+  "UD_TRAIN": {
+    "columns": {
+      "10": 204578
+    },
+    "documents": 540,
+    "object_has_visible_0_127_decimal": 4,
+    "object_num_POS": 10,
+    "sentences": 12544,
+    "syntactic_transfer_candidates": 156,
+    "transfer_candidate_lemmas": 14,
+    "verb_lemmas": 1829
+  },
+  "UD_TRAIN_SHA": "fa6b2c9fc048273ee52f9609bcdc5880df366b6b72847e01a353259ea78c2a37",
+  "blocker": "UP2 official targets omit English; English PropBank EWT standoff requires LDC source, while public UD release has syntax, not aligned predicate/argument gold, and its declared CC BY-SA covers annotations/database.",
+  "cpu_seconds": 0.654535341,
+  "declared_document_overlap": 0,
+  "dev_transfer_lemmas_unseen_in_train_candidate_set": 0,
+  "dev_verb_lemmas_unseen_in_train": 84,
+  "limitations": [
+    "Public UD TRAIN/DEV only. No official TEST or project held opened.",
+    "Document IDs from declared newdoc metadata only; lemma sets are not document split guarantees.",
+    "POS NUM and nummod do not establish semantic quantity role, actor or completed transfer."
+  ],
+  "primary_sources": {
+    "English_PropBank_standoff_LDC_boundary": "https://github.com/propbank/propbank-release#what-is-the-data",
+    "UD_pinned_readme": "https://github.com/UniversalDependencies/UD_English-EWT/blob/6b021622f3ab7902730f313fa5955a8b8cdd52b8/README.md",
+    "release_UP2": "https://universalpropositions.github.io/#languages"
+  },
+  "scope": "UD exact source metadata and dependency proxies only. No PropBank arguments manually inferred.",
+  "transfer_candidate_lemma_overlap": 4,
+  "verb_lemma_overlap": 520
+}
