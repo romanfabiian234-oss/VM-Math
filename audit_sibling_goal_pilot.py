@@ -20,8 +20,10 @@ def run(a):
     torch.set_num_threads(a.threads)
     raw=a.panel.read_bytes()
     x=json.loads(raw)
-    if not 5<=len(x)<=8 or len({r["source_id"] for r in x})!=len(x):
-        raise ValueError("not the initial sibling feasibility slice")
+    if len(x)!=a.expected_pairs or not 5<=len(x)<=24 or len({r["source_id"] for r in x})!=len(x):
+        raise ValueError("not the declared sibling feasibility slice")
+    if a.panel_sha256 and sha256(raw).hexdigest()!=a.panel_sha256:
+        raise ValueError("does not match the sealed panel")
     rr=[dict(question=f'{r["body"]} {q}',answer=f"#### {v}") for r in x
         for q,v in zip(r["queries"],r["answers"],strict=True)]
     core=arithmetic(a.arithmetic)
@@ -47,6 +49,8 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--panel",type=Path,required=True)
     p.add_argument("--threads",type=int,default=2)
+    p.add_argument("--expected-pairs",type=int,default=6)
+    p.add_argument("--panel-sha256")
     p.add_argument("--arithmetic",type=Path,default=Path("checkpoints/neural-digit37-pairs.npz"))
     p.add_argument("--division",type=Path,default=Path("checkpoints/neural-division-select37.npz"))
     p.add_argument("weights",type=Path,nargs=4)

@@ -1,0 +1,167 @@
+{
+  "extended": {
+    "cpu_seconds": 1.824064886,
+    "eligible": 19,
+    "exclusions": {
+      "ambiguous_or_out_of_scope_quantities": 36,
+      "eligible": 19,
+      "exact_trace_not_corroborated": 15,
+      "not_in_sentence_scope": 424,
+      "numeric_facts_not_isolated": 355,
+      "potential_dependency_or_non_numeric_fact": 470
+    },
+    "outcomes": {
+      "neural-paired-domain37-fixed-grad-step850.npz": {
+        "both": 0,
+        "counts": {
+          "correct": 2,
+          "finished": 28,
+          "invalid_or_unsupported": 10
+        },
+        "original_correct": 1,
+        "original_only": [
+          83
+        ],
+        "reordered_correct": 1,
+        "reordered_only": [
+          217
+        ]
+      },
+      "neural-paired-domain83-fixed-grad-step850.npz": {
+        "both": 0,
+        "counts": {
+          "correct": 2,
+          "finished": 30,
+          "invalid_or_unsupported": 8
+        },
+        "original_correct": 1,
+        "original_only": [
+          83
+        ],
+        "reordered_correct": 1,
+        "reordered_only": [
+          235
+        ]
+      },
+      "neural-triplet-reconciled37-step2400.npz": {
+        "both": 0,
+        "counts": {
+          "correct": 2,
+          "finished": 31,
+          "invalid_or_unsupported": 7
+        },
+        "original_correct": 0,
+        "original_only": [],
+        "reordered_correct": 2,
+        "reordered_only": [
+          217,
+          1008
+        ]
+      },
+      "neural-triplet-reconciled83-step2400.npz": {
+        "both": 0,
+        "counts": {
+          "correct": 2,
+          "finished": 30,
+          "invalid_or_unsupported": 8
+        },
+        "original_correct": 2,
+        "original_only": [
+          83,
+          217
+        ],
+        "reordered_correct": 0,
+        "reordered_only": []
+      }
+    },
+    "rows": 1319,
+    "scope": "literal swap and exact arithmetic reference verified; not full independent semantic equivalence",
+    "sha256": "06acbb4a102559eb82b701500948e25ed04fc4b9219e2307926da3cf3f3bab63",
+    "wall_seconds": 0.9805960889971175
+  },
+  "matched_actions": {
+    "interpretation": "invariance of predicted action, not agreement with the answer or semantic validation",
+    "panel_sha256": "06acbb4a102559eb82b701500948e25ed04fc4b9219e2307926da3cf3f3bab63",
+    "results": {
+      "neural-paired-domain37-fixed-grad-step850.npz": {
+        "counts": {
+          "same_aligned_first_action": 9,
+          "same_arithmetic_operator_wrong_pair_alignment": 4,
+          "same_first_operator": 13
+        },
+        "median_operator_JSD": 0.016054516658186913,
+        "weights_sha256": "a5a7b598948aa28e55319bdd4e5a8cce4946b01da026a820853b4f62e6fdb3bc"
+      },
+      "neural-paired-domain83-fixed-grad-step850.npz": {
+        "counts": {
+          "same_aligned_first_action": 5,
+          "same_arithmetic_operator_wrong_pair_alignment": 9,
+          "same_first_operator": 14
+        },
+        "median_operator_JSD": 0.014155533164739609,
+        "weights_sha256": "a2e1db8290d420d7596301d9e8419316eb7a483c13490c4b6ec8d76fd467b831"
+      },
+      "neural-triplet-reconciled37-step2400.npz": {
+        "counts": {
+          "same_aligned_first_action": 11,
+          "same_arithmetic_operator_wrong_pair_alignment": 5,
+          "same_first_operator": 16
+        },
+        "median_operator_JSD": 0.020731927827000618,
+        "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178"
+      },
+      "neural-triplet-reconciled83-step2400.npz": {
+        "counts": {
+          "same_aligned_first_action": 8,
+          "same_arithmetic_operator_wrong_pair_alignment": 9,
+          "same_first_operator": 17
+        },
+        "median_operator_JSD": 0.01625669188797474,
+        "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0"
+      }
+    },
+    "rows": 19
+  },
+  "strict": {
+    "eligible": 11,
+    "exclusions": {
+      "ambiguous_or_out_of_scope_quantities": 20,
+      "eligible": 11,
+      "exact_trace_not_corroborated": 6,
+      "not_two_fact_sentences": 843,
+      "numeric_facts_not_isolated": 70,
+      "potential_temporal_or_referential_dependency": 369
+    },
+    "outcomes": null,
+    "reason": "insufficient screened paired comparisons before inference",
+    "rows": 1319,
+    "sha256": "d54804ac7ca631e88e58b584b66c3ce6604fc93df679b1331bedaeb5ac557dbc"
+  },
+  "test_suite": {
+    "passed": true,
+    "seconds": 8.24,
+    "tests": 627
+  },
+  "train_scope": {
+    "filtered": 82,
+    "fit_rows": 4192,
+    "held_rows": 966,
+    "mechanical_floor_passed": false,
+    "operator_types": {
+      "0": 15,
+      "1": 7,
+      "2": 51,
+      "3": 9
+    },
+    "rejections": {
+      "ambiguous_or_out_of_scope_quantities": 108,
+      "exact_trace_not_corroborated": 48,
+      "not_in_sentence_scope": 1266,
+      "numeric_facts_not_isolated": 1132,
+      "one_sentence_not_used_in_grounded_trace": 4,
+      "potential_dependency_or_non_numeric_fact": 1552
+    },
+    "scope": "machine eligibility only; require independent equivalence review before fitting",
+    "train_manifest_sha256": "b02634259155124be21c23e54160ce43049d22673dd8c6132410f7170f725d2e"
+  }
+}
