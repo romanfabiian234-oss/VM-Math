@@ -12,8 +12,10 @@ from time import process_time
 from vm_math_result_cache import sync_directory
 
 PINNED={
- 'finqa':('FinQA-0f16e28-train.json','reports/neural-finqa-text-screen.json','source_hashes'),
- 'aqua':('AQuA-26b64ed-train.jsonl','reports/neural-aqua-closed-arithmetic.json','sources_sha256'),
+ 'finqa':('FinQA-0f16e28-train.json','reports/neural-finqa-text-screen.json','source_hashes','train'),
+ 'finqa-dev':('FinQA-0f16e28-dev.json','reports/neural-finqa-text-screen.json','source_hashes','dev'),
+ 'finqa-test':('FinQA-0f16e28-test.json','reports/neural-finqa-text-screen.json','source_hashes','test'),
+ 'aqua':('AQuA-26b64ed-train.jsonl','reports/neural-aqua-closed-arithmetic.json','sources_sha256','train'),
 }
 
 
@@ -38,7 +40,7 @@ def run(a):
             raise ValueError('an owned job is still active')
         before=shutil.disk_usage(root).free
         rows=[]
-        for name,receipt,key in candidates:
+        for name,receipt,key,split in candidates:
             if any(name in arg for j in active for arg in j['args']):
                 raise ValueError('unfinished job references this corpus')
             source=root/name; archive=root/(name+'.verified.gz')
@@ -48,7 +50,7 @@ def run(a):
                 raise ValueError('unexpected source topology')
             if original.stat().st_nlink!=1 or original.stat().st_size>100*2**20:
                 raise ValueError('outside bounded corpus storage')
-            expected=json.loads(Path(receipt).read_text())[key]['train']
+            expected=json.loads(Path(receipt).read_text())[key][split]
             if sha(original,a.restore)!=expected:
                 raise ValueError('public corpus byte identity does not match receipt')
             info=dict(name=name,source_sha256=expected,origin_bytes=original.stat().st_size)

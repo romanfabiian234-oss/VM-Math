@@ -1,0 +1,69 @@
+{
+  "candidates": {
+    "candidates": 1059,
+    "fallback_to_sentence": 0,
+    "multiple_digits_in_local_span": 301,
+    "no_lexical_tokens": 0,
+    "question": 208,
+    "same_bag_lexical_signature_other_candidate": 210,
+    "same_ordered_lexical_signature_other_candidate": 210,
+    "same_physical_span_other_candidate": 199,
+    "statement": 851,
+    "truncated_for_radius": 136
+  },
+  "clause_radius": 12,
+  "cpu_seconds": 0.564884949,
+  "current_model_local_window_diagnostic": {
+    "all_candidates": {
+      "candidates": 1059,
+      "no_alphabetic_tokens": 0,
+      "no_nonnumeric_tokens": 0,
+      "same_nonnumeric_token_bag_other_candidate": 8
+    },
+    "model_source_sha256": "823186a6d8ab367bdc7b65b0fdb062985d2019cde78ec5da93bd966d38c881b0",
+    "predicate": "same punctuation sentence, within radius, omit numeric tokens; includes punctuation",
+    "radius": 4,
+    "targets": {
+      "candidates": 429,
+      "no_alphabetic_tokens": 0,
+      "no_nonnumeric_tokens": 0,
+      "same_nonnumeric_token_bag_other_candidate": 0
+    }
+  },
+  "limits": [
+    "Question labels mean only the punctuation-delimited sentence ends in a question mark.",
+    "Semicolon/colon/comma slicing and bounded sentence fallback are not syntactic parses.",
+    "Lexical ambiguities are exact equality of nonnumeric local words (order or bag), not all semantic ambiguities.",
+    "Original final role labels remain the frozen structural annotations; no semantic labels inferred from clause segmentation.",
+    "No held, TEST, external publication, model, or training."
+  ],
+  "maximum_clause_tokens": 25,
+  "rows": 429,
+  "source_commit": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+  "span_coordinate_sha256": "1e63c604741b2a1073830bb73bbf13500866b2a4b570b2fc48cbc3ea9346a6df",
+  "split": "TRAIN only",
+  "target_candidates": {
+    "candidates": 429,
+    "fallback_to_sentence": 0,
+    "multiple_digits_in_local_span": 63,
+    "no_lexical_tokens": 0,
+    "question": 94,
+    "same_bag_lexical_signature_other_candidate": 37,
+    "same_ordered_lexical_signature_other_candidate": 37,
+    "same_physical_span_other_candidate": 35,
+    "statement": 335,
+    "truncated_for_radius": 51
+  },
+  "target_op_by_segment": {
+    "*:question": 24,
+    "*:statement": 61,
+    "+:question": 27,
+    "+:statement": 121,
+    "-:question": 43,
+    "-:statement": 153
+  },
+  "token_regex_sha256": "019b47982fa25858b01cbbf3d31d78b34019af8550d6b92914a098040cd5ed84",
+  "tokenizer_module_sha256": "c995a857a45eeafac84fa3e8d0392963d4ed7c681af37ec3d66370ba8b905393",
+  "unchanged_v55_target_sha256": "e5143e987ddf876242cdf517d0d657d39d8145ec8711706040781fa7b3fe5639"
+}

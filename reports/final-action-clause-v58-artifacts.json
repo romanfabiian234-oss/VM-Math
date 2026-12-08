@@ -1,0 +1,407 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "local",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-fit-local-37"
+      ],
+      "command": "train_neural_final_action_local_v58.py",
+      "cpu_s": 36.460195481,
+      "job": "final-action-clause-v58-fit-local-37",
+      "optimizer": {
+        "path": "checkpoints/final-action-clause-v58-fit-local-37-step650-optimizer.npz",
+        "sha256": "0e0fa260a17fbe9384ddae2a11de6e967c2e0ae9ec2b9c3950044bcd34a27bbc",
+        "size": 509759
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 38.78724807499384,
+      "receipt": "reports/final-action-clause-v58-fit-local-37.json.gz",
+      "receipt_sha256": "458bf05b10739242a222b0b3fe9c6ebbfa1450955c97825ba9c9cee88d66f2e1",
+      "weights": {
+        "path": "checkpoints/final-action-clause-v58-fit-local-37-step650-weights.npz",
+        "sha256": "2978a26ca688743834a26dd55d889fcce6d9f541ce69ac188eb17bf22a2b2191",
+        "size": 286857
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "local",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-local-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-fresh-local-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json",
+        "--fixture-sha",
+        "9424cd8fa9f9e76e6bebad90cf72b03b0eee313bd3e37549734b0d690967a9b6"
+      ],
+      "command": "audit_final_action_clause_v58.py",
+      "cpu_s": 0.12883138500000002,
+      "job": "final-action-clause-v58-fresh-local-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.890769100995385,
+      "receipt": "reports/final-action-clause-v58-fresh-local-37.json.gz",
+      "receipt_sha256": "a9014dac5bdefd483e397d8f97cb6c144d03de4f9789bbb0451acbd51b5cd7c3"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "local",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-local-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-external-local-37/result.json",
+        "--external"
+      ],
+      "command": "audit_final_action_clause_v58.py",
+      "cpu_s": 0.41068306499999996,
+      "job": "final-action-clause-v58-external-local-37",
+      "queue_peak_rss_mib": 217,
+      "queue_wall_s": 1.91194369099685,
+      "receipt": "reports/final-action-clause-v58-external-local-37.json.gz",
+      "receipt_sha256": "4ae0eadf666cceb27b91a913a287354db87931fd266cf49ab94a51354b798c58"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "global",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-fit-global-37"
+      ],
+      "command": "train_neural_final_action_local_v58.py",
+      "cpu_s": 37.042167689,
+      "job": "final-action-clause-v58-fit-global-37",
+      "optimizer": {
+        "path": "checkpoints/final-action-clause-v58-fit-global-37-step650-optimizer.npz",
+        "sha256": "03507bffe5ea87086ab035eb48d3fcd714125573cb0cfae09d190c626e0ee00d",
+        "size": 509525
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 39.55752341699554,
+      "receipt": "reports/final-action-clause-v58-fit-global-37.json.gz",
+      "receipt_sha256": "97463e55f56f567bc67ccc517ab376271feca43ba3f8929aecaee803f03eea5a",
+      "weights": {
+        "path": "checkpoints/final-action-clause-v58-fit-global-37-step650-weights.npz",
+        "sha256": "80b712ac5b5196903bffd13870f7630ed7460a98dac3c4cb5b2e78f09c231385",
+        "size": 286784
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "global",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-global-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-fresh-global-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json",
+        "--fixture-sha",
+        "9424cd8fa9f9e76e6bebad90cf72b03b0eee313bd3e37549734b0d690967a9b6"
+      ],
+      "command": "audit_final_action_clause_v58.py",
+      "cpu_s": 0.13135341,
+      "job": "final-action-clause-v58-fresh-global-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.8985010520118522,
+      "receipt": "reports/final-action-clause-v58-fresh-global-37.json.gz",
+      "receipt_sha256": "cfdca22dc9f3fba28fd5a8e7ccf15b2017bb31390754294dac15a27f3fa84cfd"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "global",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-global-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-external-global-37/result.json",
+        "--external"
+      ],
+      "command": "audit_final_action_clause_v58.py",
+      "cpu_s": 0.564015382,
+      "job": "final-action-clause-v58-external-global-37",
+      "queue_peak_rss_mib": 217,
+      "queue_wall_s": 2.323639150999952,
+      "receipt": "reports/final-action-clause-v58-external-global-37.json.gz",
+      "receipt_sha256": "fe64a63f2f03aa2eebde8a663d0eecc55656aef1aefe0345d81a8bf5fd2e3128"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "prior-uniform",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-uniform-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-fresh-prior-uniform-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json",
+        "--fixture-sha",
+        "9424cd8fa9f9e76e6bebad90cf72b03b0eee313bd3e37549734b0d690967a9b6"
+      ],
+      "command": "audit_final_action_clause_v58.py",
+      "cpu_s": 0.15885405900000005,
+      "job": "final-action-clause-v58-fresh-prior-uniform-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.9189209809992462,
+      "receipt": "reports/final-action-clause-v58-fresh-prior-uniform-37.json.gz",
+      "receipt_sha256": "7a3fee5996b9965a5e51ca7c20dac6f1d9afc0bc0d92cdc79407add470181345"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "prior-uniform",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-uniform-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-external-prior-uniform-37/result.json",
+        "--external"
+      ],
+      "command": "audit_final_action_clause_v58.py",
+      "cpu_s": 0.44427489899999983,
+      "job": "final-action-clause-v58-external-prior-uniform-37",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.236945070006186,
+      "receipt": "reports/final-action-clause-v58-external-prior-uniform-37.json.gz",
+      "receipt_sha256": "ccc6640a58394e3838b6b4535df79bdc9c3aa5135217594a4d9d636f60c3afad"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "local",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-fit-local-83"
+      ],
+      "command": "train_neural_final_action_local_v58.py",
+      "cpu_s": 36.76716589,
+      "job": "final-action-clause-v58-fit-local-83",
+      "optimizer": {
+        "path": "checkpoints/final-action-clause-v58-fit-local-83-step650-optimizer.npz",
+        "sha256": "172a6dd7d54c68a66251e411bdc681512c501fc2c90d661de9367ad3cdf438c7",
+        "size": 509252
+      },
+      "queue_peak_rss_mib": 292,
+      "queue_wall_s": 38.81566697600647,
+      "receipt": "reports/final-action-clause-v58-fit-local-83.json.gz",
+      "receipt_sha256": "bef11f7b13b38437aefafc9d73aca2ceca8b2c3c325c5bab7bc2e646940fc2b3",
+      "weights": {
+        "path": "checkpoints/final-action-clause-v58-fit-local-83-step650-weights.npz",
+        "sha256": "47bfec9b1ec8607fc8986820bbc2caa11dd262a50610a24b2c99f5bdba890d50",
+        "size": 286701
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "local",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-local-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-fresh-local-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json",
+        "--fixture-sha",
+        "9424cd8fa9f9e76e6bebad90cf72b03b0eee313bd3e37549734b0d690967a9b6"
+      ],
+      "command": "audit_final_action_clause_v58.py",
+      "cpu_s": 0.18251771900000002,
+      "job": "final-action-clause-v58-fresh-local-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.9272779309976613,
+      "receipt": "reports/final-action-clause-v58-fresh-local-83.json.gz",
+      "receipt_sha256": "9cb3afe4c7cc838c087dd58b41f1d1345153b991b52a99038e7017669ad7960a"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "local",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-local-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-external-local-83/result.json",
+        "--external"
+      ],
+      "command": "audit_final_action_clause_v58.py",
+      "cpu_s": 0.4363449960000001,
+      "job": "final-action-clause-v58-external-local-83",
+      "queue_peak_rss_mib": 217,
+      "queue_wall_s": 1.8919981329963775,
+      "receipt": "reports/final-action-clause-v58-external-local-83.json.gz",
+      "receipt_sha256": "a2baa9bc79383b62cda02b15df795f0565efe0bddc41c246afd3a85b84654fb7"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "global",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-fit-global-83"
+      ],
+      "command": "train_neural_final_action_local_v58.py",
+      "cpu_s": 38.049819381999995,
+      "job": "final-action-clause-v58-fit-global-83",
+      "optimizer": {
+        "path": "checkpoints/final-action-clause-v58-fit-global-83-step650-optimizer.npz",
+        "sha256": "df07e525c369c7d9d3f56115d323920d3b42297273e262ec07bc1b2aeeb353d9",
+        "size": 509199
+      },
+      "queue_peak_rss_mib": 292,
+      "queue_wall_s": 40.318111660002614,
+      "receipt": "reports/final-action-clause-v58-fit-global-83.json.gz",
+      "receipt_sha256": "fde0d94d55a3a683bff00eeff5175b10268a28a3a977048de89f1d3ee382b437",
+      "weights": {
+        "path": "checkpoints/final-action-clause-v58-fit-global-83-step650-weights.npz",
+        "sha256": "eae8ca3c55425b45e10aff5220b00bfb628545e6be81134a789a24dad03403db",
+        "size": 286831
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "global",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-global-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-fresh-global-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json",
+        "--fixture-sha",
+        "9424cd8fa9f9e76e6bebad90cf72b03b0eee313bd3e37549734b0d690967a9b6"
+      ],
+      "command": "audit_final_action_clause_v58.py",
+      "cpu_s": 0.154604438,
+      "job": "final-action-clause-v58-fresh-global-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.886980898998445,
+      "receipt": "reports/final-action-clause-v58-fresh-global-83.json.gz",
+      "receipt_sha256": "4ccb6fb9fd71ec831eee0631fab9062d55f45772da2bf7e77c1640835b22ac51"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "global",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-global-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-external-global-83/result.json",
+        "--external"
+      ],
+      "command": "audit_final_action_clause_v58.py",
+      "cpu_s": 0.403224837,
+      "job": "final-action-clause-v58-external-global-83",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 1.9233386819978477,
+      "receipt": "reports/final-action-clause-v58-external-global-83.json.gz",
+      "receipt_sha256": "a17b3b0fa7247fad7af10a4518b028b8c5461e47f7df08428f766ec430e2a06a"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "prior-uniform",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-uniform-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-fresh-prior-uniform-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json",
+        "--fixture-sha",
+        "9424cd8fa9f9e76e6bebad90cf72b03b0eee313bd3e37549734b0d690967a9b6"
+      ],
+      "command": "audit_final_action_clause_v58.py",
+      "cpu_s": 0.12053310000000006,
+      "job": "final-action-clause-v58-fresh-prior-uniform-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.8765936629934004,
+      "receipt": "reports/final-action-clause-v58-fresh-prior-uniform-83.json.gz",
+      "receipt_sha256": "c0bd6e5a513feb0ea9fd2ef087d5b3d27d2d069d8b5429512c68342b259b0848"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "prior-uniform",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/final-action-balanced-v57-fit-uniform-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-external-prior-uniform-83/result.json",
+        "--external"
+      ],
+      "command": "audit_final_action_clause_v58.py",
+      "cpu_s": 0.474918709,
+      "job": "final-action-clause-v58-external-prior-uniform-83",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.238802002000739,
+      "receipt": "reports/final-action-clause-v58-external-prior-uniform-83.json.gz",
+      "receipt_sha256": "5e0a00f74b0310b38a7f895fffab9adb021e257165bd18b9fc312537855fa1ec"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "final-action-clause-v58",
+        "--out",
+        "../vm-math-neural-state/final-action-clause-v58-checkpoint-verify/result.json",
+        "--arms",
+        "local",
+        "global"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.24128147200000005,
+      "job": "final-action-clause-v58-checkpoint-verify",
+      "queue_peak_rss_mib": 206,
+      "queue_wall_s": 1.9498851169919362,
+      "receipt": "reports/final-action-clause-v58-checkpoint-verify.json.gz",
+      "receipt_sha256": "3717d4848ad35c9616c4514885753dbe2893f7edd4b9edf85c18606d87b043e1"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

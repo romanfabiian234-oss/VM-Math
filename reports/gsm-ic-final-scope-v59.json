@@ -1,0 +1,62 @@
+{
+  "cpu_seconds": 1.312110029,
+  "distinct_verified_actual_fit_disjoint_parents_with_both_topics": 3,
+  "fit_inventory": 429,
+  "gate": false,
+  "minimum_parent_clusters": 20,
+  "notes": [
+    "GSM-IC authors' development source can overlap upstream GSM8K TRAIN.",
+    "Scope removes exact or digit-masked overlap against the actual fitted 429, not all possible semantic near-duplicates.",
+    "A large variant count is not a large independent family count. No source rows, prompts or fitted scores included."
+  ],
+  "origin_commit": "0c1da13552afcc5d995d6f1ad5288417cb110246",
+  "results": {
+    "multi": {
+      "actual_fit_digit_masked": 2,
+      "actual_fit_exact": 2,
+      "ineligible:ambiguous_raw_number_notation": 4,
+      "ineligible:last_marker_not_simple_unsigned_integer_plus_minus_times": 18,
+      "ineligible:no_unique_preceding_result_operand": 1,
+      "ineligible:not_two_or_more_well_formed_markers": 2,
+      "ineligible:other_operand_not_unique_literal_or_orientation": 2,
+      "ineligible:unverified_preceding_integer_calculation": 11,
+      "source_parents": 40,
+      "source_variants": 23832,
+      "upstream_gsm_test_exact": 0,
+      "upstream_gsm_train_exact": 40,
+      "verified_but_actual_fit_overlap": 2,
+      "verified_structural_parent": 2
+    },
+    "two": {
+      "actual_fit_digit_masked": 4,
+      "actual_fit_exact": 4,
+      "has_any_variant_parents": 3,
+      "has_both_topic_variant_parents": 3,
+      "ineligible:above_terminal_ceiling": 10,
+      "ineligible:ambiguous_raw_number_notation": 2,
+      "ineligible:last_marker_not_exact_final_gold": 1,
+      "ineligible:last_marker_not_simple_unsigned_integer_plus_minus_times": 16,
+      "ineligible:not_two_or_more_well_formed_markers": 5,
+      "ineligible:other_operand_not_unique_literal_or_orientation": 6,
+      "ineligible:raw_token_capture_outside_capacity": 1,
+      "ineligible:unverified_preceding_integer_calculation": 11,
+      "ineligible:visible_operand_also_matches_preceding_result": 1,
+      "inserted_value_ambiguous_or_equals_known_prefix": 151,
+      "not_exactly_one_new_unique_number": 240,
+      "retained_topic:in_topic": 697,
+      "retained_topic:out_topic": 760,
+      "retained_variants": 1457,
+      "source_parents": 60,
+      "source_variants": 34220,
+      "upstream_gsm_test_exact": 0,
+      "upstream_gsm_train_exact": 60,
+      "verified_actual_fit_disjoint_parent": 3,
+      "verified_but_actual_fit_overlap": 4,
+      "verified_structural_parent": 7
+    }
+  },
+  "sha256s": {
+    "multi": "152897a5df9ff1aa845a79c47086c88c96d21ff89c4a414f46a783b4a24ca0cf",
+    "two": "0a8c2ae7991feeefb4bc723a4dbd573f1096fcd71670652793bc3a1b3e13408c"
+  }
+}
