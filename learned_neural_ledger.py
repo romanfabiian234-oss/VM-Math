@@ -195,7 +195,11 @@ def run(a):
     torch.set_num_threads(a.threads)
     torch.set_num_interop_threads(1)
     torch.manual_seed(a.seed)
-    train=ledger_pairs(345182,4000,(3,4,5,6),diverse=a.lexical)
+    original_train=ledger_pairs(345182,4000,(3,4,5,6),diverse=a.lexical)
+    train=original_train
+    if a.paraphrase_study:
+        from ledger_paraphrase import paraphrase_training
+        train=paraphrase_training(original_train,a.paraphrase_study)
     test={"new_problems":ledger_pairs(92641,320,(3,4,5,6)),
           "both_lexical_shifts":ledger_pairs(92641,320,(3,4,5,6),names=True,phrases=True),
           "longer":ledger_pairs(92589,320,(9,10,11,12)),
@@ -214,7 +218,9 @@ def run(a):
     seen={p[0].body for p in train}
     if any(seen.intersection(p[0].body for p in q) for q in test.values()):
         raise ValueError("train/evaluation overlap")
-    voc=vocabulary(train,reserve_entities=a.lexical)
+    voc=vocabulary(original_train,reserve_entities=a.lexical)
+    if a.paraphrase_study and set(vocabulary(train,reserve_entities=a.lexical))-set(voc):
+        raise ValueError("paraphrase unexpectedly changed the vocabulary")
     if a.factor_study:
         from factored_neural_ledger import FactoredLedger
         net=FactoredLedger(voc,a.factor_study=="factor")
@@ -233,6 +239,8 @@ def run(a):
         cfg.update(role_study=a.role_study,aux_weight=.35 if a.role_study=="aux" else 0)
     if a.factor_study:
         cfg.update(factor_study=a.factor_study)
+    if a.paraphrase_study:
+        cfg.update(paraphrase_study=a.paraphrase_study)
     a.out.mkdir(parents=True,exist_ok=True)
     loc=a.out/"resume.pt"
     start_step=0
@@ -298,6 +306,7 @@ if __name__=="__main__":
     p.add_argument("--batch",type=int,default=24)
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--lexical",action="store_true")
+    p.add_argument("--paraphrase-study",choices=("question","both"))
     p.add_argument("--factor-study",choices=("shortcut","factor"))
     p.add_argument("--role-study",choices=("control","aux"))
     p.add_argument("--resume",action="store_true")
@@ -313,4 +322,6 @@ if __name__=="__main__":
         p.error("role study requires contextual canonical inputs")
     if a.factor_study and a.role_study!="aux":
         p.error("factored comparison requires role supervision for both arms")
+    if a.paraphrase_study and a.factor_study!="factor":
+        p.error("paraphrase comparison requires the explicit role route")
     run(a)
