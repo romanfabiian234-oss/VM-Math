@@ -38,7 +38,10 @@ def replay(plan,digits):
 def run(a):
     import torch
     from neural_three_step_story_recurrent import collate,choose
-    from train_neural_three_step_story_v26 import load_model
+    if a.version==27:
+        from train_neural_three_step_aux_v27 import load_model
+    else:
+        from train_neural_three_step_story_v26 import load_model
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
     c,w=process_time(),perf_counter()
     if a.fixture:
@@ -71,6 +74,7 @@ def run(a):
             if equivalent and not numeric:raise ValueError('canonicalization lost semantics')
             fields=dict(rows=1,exact_plan=pred==gold,equivalent_plan=equivalent,checked_answer=numeric,
                         answer_only=numeric and not equivalent,
+                        first_equivalent=bool(pred and canonical(pred[:3])==canonical(gold[:3])),
                         first_operator=bool(pred and pred[1]==gold[1]),
                         second_operator=bool(pred and pred[3]==gold[3]),
                         third_operator=bool(pred and pred[5]==gold[5]),
@@ -78,7 +82,10 @@ def run(a):
                         exact_operand_set=bool(pred and set(pred[::2])==set(gold[::2])),
                         plans_considered=output['combinations_considered'])
             fam=str(r.get('family','unspecified'))
-            for k in ('total','family:'+fam,'triple:'+''.join(gold[1::2])):totals[k].update(fields)
+            for k in ('total','family:'+fam,'triple:'+''.join(gold[1::2]),
+                      'contains_multiply' if '*' in gold[1::2] else 'no_multiply',
+                      'cue:'+str(r.get('cue_layout','not_labeled'))):
+                totals[k].update(fields)
             by_pair[r['parent']].append((equivalent,numeric))
             details.append(dict(id=r['id'],predicted=pred,equivalent=equivalent,offline_numeric=numeric))
     if len(by_pair)*2!=len(rows) or any(len(x)!=2 for x in by_pair.values()):
@@ -97,6 +104,7 @@ def run(a):
 if __name__=='__main__':
     p=ArgumentParser(description=__doc__)
     p.add_argument('--seed',type=int,choices=(37,83),required=True)
+    p.add_argument('--version',type=int,choices=(26,27),default=26)
     p.add_argument('--weights',type=Path,required=True)
     p.add_argument('--fixture',type=Path)
     p.add_argument('--fixture-sha')
