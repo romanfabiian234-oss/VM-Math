@@ -1,0 +1,520 @@
+[
+  {
+    "id": "CP01A",
+    "pair": "CP01",
+    "question": "The planetarium recorded 19 admissions for a school visit. A headset admission was 125 cents and a tactile admission was 190 cents. The school paid 3090 cents for those admissions. An unrelated astronomy club booking listed 19 admissions, with each headset admission priced at 125 cents and each tactile admission priced at 190 cents. The club paid 3090 cents. How many headset admissions and tactile admissions did the school party buy?",
+    "anchors": [
+      "headset admission",
+      "tactile admission"
+    ],
+    "source": {
+      "count": [
+        19,
+        "19 admissions for a school visit"
+      ],
+      "left_price": [
+        125,
+        "headset admission was 125 cents"
+      ],
+      "right_price": [
+        190,
+        "tactile admission was 190 cents"
+      ],
+      "receipt": [
+        3090,
+        "school paid 3090 cents"
+      ]
+    },
+    "expected": {
+      "status": "unique",
+      "counts": [
+        8,
+        11
+      ]
+    }
+  },
+  {
+    "id": "CP01B",
+    "pair": "CP01",
+    "question": "The planetarium recorded 19 admissions for a school visit. A headset admission was 125 cents and a tactile admission was 190 cents. The school paid 3090 cents for those admissions. An unrelated astronomy club booking listed 19 admissions, with each headset admission priced at 125 cents and each tactile admission priced at 190 cents. The club paid 3090 cents. How many headset admissions and tactile admissions did the astronomy club buy?",
+    "anchors": [
+      "headset admission",
+      "tactile admission"
+    ],
+    "source": {
+      "count": [
+        19,
+        "booking listed 19 admissions"
+      ],
+      "left_price": [
+        125,
+        "headset admission priced at 125 cents"
+      ],
+      "right_price": [
+        190,
+        "tactile admission priced at 190 cents"
+      ],
+      "receipt": [
+        3090,
+        "club paid 3090 cents"
+      ]
+    },
+    "expected": {
+      "status": "unique",
+      "counts": [
+        8,
+        11
+      ]
+    }
+  },
+  {
+    "id": "CP02A",
+    "pair": "CP02",
+    "question": "The orchard had scheduled 19 pressings in its draft. The draft used 210 cents for apple pressing and 335 cents for pear pressing, and projected 4615 cents. A verified log showed 19 pressings actually completed. It set actual apple pressing at 210 cents and actual pear pressing at 335 cents, and recorded 4615 cents collected. Both records cover only those types. How many apple pressings and pear pressings did the draft plan call for?",
+    "anchors": [
+      "apple pressing",
+      "pear pressing"
+    ],
+    "source": {
+      "count": [
+        19,
+        "scheduled 19 pressings"
+      ],
+      "left_price": [
+        210,
+        "210 cents for apple pressing"
+      ],
+      "right_price": [
+        335,
+        "335 cents for pear pressing"
+      ],
+      "receipt": [
+        4615,
+        "projected 4615 cents"
+      ]
+    },
+    "expected": {
+      "status": "unique",
+      "counts": [
+        14,
+        5
+      ]
+    }
+  },
+  {
+    "id": "CP02B",
+    "pair": "CP02",
+    "question": "The orchard had scheduled 19 pressings in its draft. The draft used 210 cents for apple pressing and 335 cents for pear pressing, and projected 4615 cents. A verified log showed 19 pressings actually completed. It set actual apple pressing at 210 cents and actual pear pressing at 335 cents, and recorded 4615 cents collected. Both records cover only those types. How many apple pressings and pear pressings did the orchard actually complete?",
+    "anchors": [
+      "apple pressing",
+      "pear pressing"
+    ],
+    "source": {
+      "count": [
+        19,
+        "showed 19 pressings actually"
+      ],
+      "left_price": [
+        210,
+        "actual apple pressing at 210 cents"
+      ],
+      "right_price": [
+        335,
+        "actual pear pressing at 335 cents"
+      ],
+      "receipt": [
+        4615,
+        "recorded 4615 cents"
+      ]
+    },
+    "expected": {
+      "status": "unique",
+      "counts": [
+        14,
+        5
+      ]
+    }
+  },
+  {
+    "id": "CP03A",
+    "pair": "CP03",
+    "question": "The guild sold 21 dye orders on the high street, charging 760 cents per indigo dye bath and 420 cents per ochre dye bath. Its counter tallied 10860 cents. The riverside booth fulfilled 21 dye orders. There an indigo dye bath was 760 cents and an ochre dye bath was 420 cents. Booth receipts were 10860 cents. Only those dyes appear in either tally. How many indigo dye baths and ochre dye baths were sold downtown on the high street?",
+    "anchors": [
+      "indigo dye bath",
+      "ochre dye bath"
+    ],
+    "source": {
+      "count": [
+        21,
+        "sold 21 dye orders"
+      ],
+      "left_price": [
+        760,
+        "760 cents per indigo dye bath"
+      ],
+      "right_price": [
+        420,
+        "420 cents per ochre dye bath"
+      ],
+      "receipt": [
+        10860,
+        "counter tallied 10860 cents"
+      ]
+    },
+    "expected": {
+      "status": "unique",
+      "counts": [
+        6,
+        15
+      ]
+    }
+  },
+  {
+    "id": "CP03B",
+    "pair": "CP03",
+    "question": "The guild sold 21 dye orders on the high street, charging 760 cents per indigo dye bath and 420 cents per ochre dye bath. Its counter tallied 10860 cents. The riverside booth fulfilled 21 dye orders. There an indigo dye bath was 760 cents and an ochre dye bath was 420 cents. Booth receipts were 10860 cents. Only those dyes appear in either tally. How many indigo dye baths and ochre dye baths were sold beside the river?",
+    "anchors": [
+      "indigo dye bath",
+      "ochre dye bath"
+    ],
+    "source": {
+      "count": [
+        21,
+        "fulfilled 21 dye orders"
+      ],
+      "left_price": [
+        760,
+        "indigo dye bath was 760 cents"
+      ],
+      "right_price": [
+        420,
+        "ochre dye bath was 420 cents"
+      ],
+      "receipt": [
+        10860,
+        "Booth receipts were 10860 cents"
+      ]
+    },
+    "expected": {
+      "status": "unique",
+      "counts": [
+        6,
+        15
+      ]
+    }
+  },
+  {
+    "id": "CP04A",
+    "pair": "CP04",
+    "question": "The Monday exhibit team paid 2750 cents for 26 fasteners. For that team an adhesive square cost 85 cents and a hook strip cost 145 cents. On Friday another team withdrew 26 fasteners and reported 2750 cents in expenditure. Their adhesive square price was 85 cents and their hook strip price was 145 cents. The cabinet sells only those two kinds. How many adhesive squares and hook strips did the team that opened the working week buy?",
+    "anchors": [
+      "adhesive square",
+      "hook strip"
+    ],
+    "source": {
+      "count": [
+        26,
+        "for 26 fasteners"
+      ],
+      "left_price": [
+        85,
+        "adhesive square cost 85 cents"
+      ],
+      "right_price": [
+        145,
+        "hook strip cost 145 cents"
+      ],
+      "receipt": [
+        2750,
+        "paid 2750 cents"
+      ]
+    },
+    "expected": {
+      "status": "unique",
+      "counts": [
+        17,
+        9
+      ]
+    }
+  },
+  {
+    "id": "CP04B",
+    "pair": "CP04",
+    "question": "The Monday exhibit team paid 2750 cents for 26 fasteners. For that team an adhesive square cost 85 cents and a hook strip cost 145 cents. On Friday another team withdrew 26 fasteners and reported 2750 cents in expenditure. Their adhesive square price was 85 cents and their hook strip price was 145 cents. The cabinet sells only those two kinds. How many adhesive squares and hook strips did the team at the end of the working week buy?",
+    "anchors": [
+      "adhesive square",
+      "hook strip"
+    ],
+    "source": {
+      "count": [
+        26,
+        "withdrew 26 fasteners"
+      ],
+      "left_price": [
+        85,
+        "adhesive square price was 85 cents"
+      ],
+      "right_price": [
+        145,
+        "hook strip price was 145 cents"
+      ],
+      "receipt": [
+        2750,
+        "reported 2750 cents"
+      ]
+    },
+    "expected": {
+      "status": "unique",
+      "counts": [
+        17,
+        9
+      ]
+    }
+  },
+  {
+    "id": "CP05A",
+    "pair": "CP05",
+    "question": "The games room listed 21 trays in an unsigned quote. It priced each card tray at 470 cents and each chip tray at 615 cents, for a quoted total of 11900 cents. The separate paid invoice covered 21 trays, all of those same kinds. It shows 470 cents per card tray and 615 cents per chip tray, with a paid subtotal of 11900 cents. How many card trays and chip trays did the unsigned offer include?",
+    "anchors": [
+      "card tray",
+      "chip tray"
+    ],
+    "source": {
+      "count": [
+        21,
+        "listed 21 trays"
+      ],
+      "left_price": [
+        470,
+        "card tray at 470 cents"
+      ],
+      "right_price": [
+        615,
+        "chip tray at 615 cents"
+      ],
+      "receipt": [
+        11900,
+        "quoted total of 11900 cents"
+      ]
+    },
+    "expected": {
+      "status": "unique",
+      "counts": [
+        7,
+        14
+      ]
+    }
+  },
+  {
+    "id": "CP05B",
+    "pair": "CP05",
+    "question": "The games room listed 21 trays in an unsigned quote. It priced each card tray at 470 cents and each chip tray at 615 cents, for a quoted total of 11900 cents. The separate paid invoice covered 21 trays, all of those same kinds. It shows 470 cents per card tray and 615 cents per chip tray, with a paid subtotal of 11900 cents. How many card trays and chip trays were actually bought?",
+    "anchors": [
+      "card tray",
+      "chip tray"
+    ],
+    "source": {
+      "count": [
+        21,
+        "invoice covered 21 trays"
+      ],
+      "left_price": [
+        470,
+        "470 cents per card tray"
+      ],
+      "right_price": [
+        615,
+        "615 cents per chip tray"
+      ],
+      "receipt": [
+        11900,
+        "paid subtotal of 11900 cents"
+      ]
+    },
+    "expected": {
+      "status": "unique",
+      "counts": [
+        7,
+        14
+      ]
+    }
+  },
+  {
+    "id": "CP06A",
+    "pair": "CP06",
+    "question": "The costume guild sold 24 clasps before the matinee, at 255 cents for a pewter clasp or 365 cents for a steel clasp, for receipts of 7000 cents. A separate evening counter reported 24 clasps sold. Its pewter clasp charge was 255 cents and its steel clasp charge was 365 cents. The evening cash total was 7000 cents. How many pewter clasps and steel clasps were purchased at the daylight counter?",
+    "anchors": [
+      "pewter clasp",
+      "steel clasp"
+    ],
+    "source": {
+      "count": [
+        24,
+        "sold 24 clasps before the matinee"
+      ],
+      "left_price": [
+        255,
+        "255 cents for a pewter clasp"
+      ],
+      "right_price": [
+        365,
+        "365 cents for a steel clasp"
+      ],
+      "receipt": [
+        7000,
+        "receipts of 7000 cents"
+      ]
+    },
+    "expected": {
+      "status": "unique",
+      "counts": [
+        16,
+        8
+      ]
+    }
+  },
+  {
+    "id": "CP06B",
+    "pair": "CP06",
+    "question": "The costume guild sold 24 clasps before the matinee, at 255 cents for a pewter clasp or 365 cents for a steel clasp, for receipts of 7000 cents. A separate evening counter reported 24 clasps sold. Its pewter clasp charge was 255 cents and its steel clasp charge was 365 cents. The evening cash total was 7000 cents. How many pewter clasps and steel clasps were purchased at the evening counter?",
+    "anchors": [
+      "pewter clasp",
+      "steel clasp"
+    ],
+    "source": {
+      "count": [
+        24,
+        "reported 24 clasps sold"
+      ],
+      "left_price": [
+        255,
+        "pewter clasp charge was 255 cents"
+      ],
+      "right_price": [
+        365,
+        "steel clasp charge was 365 cents"
+      ],
+      "receipt": [
+        7000,
+        "cash total was 7000 cents"
+      ]
+    },
+    "expected": {
+      "status": "unique",
+      "counts": [
+        16,
+        8
+      ]
+    }
+  },
+  {
+    "id": "CP07",
+    "pair": "CP07",
+    "question": "Last year's camp records show 16 tie-dye sessions, including swirl sessions at 450 cents each and stripe sessions at 600 cents each, for receipts of 8400 cents. This year's camp used the same room, but nobody recorded a count, prices, or receipts for this year's sessions. How many swirl sessions and stripe sessions took place in the newer camp?",
+    "anchors": [
+      "swirl session",
+      "stripe session"
+    ],
+    "source": {
+      "count": null,
+      "left_price": null,
+      "right_price": null,
+      "receipt": null
+    },
+    "expected": {
+      "status": "missing_context",
+      "counts": null
+    }
+  },
+  {
+    "id": "CP08",
+    "pair": "CP08",
+    "question": "The north rink recorded 17 skate sharpenings. Standard sharpening cost 250 cents and deep sharpening cost 450 cents, for a north total of 5650 cents. The south rink also completed 17 sharpenings. Its standard sharpening rate was 250 cents and its deep sharpening rate was 450 cents. The south rink's receipts are unavailable. How many standard sharpenings and deep sharpenings did the south rink sell?",
+    "anchors": [
+      "standard sharpening",
+      "deep sharpening"
+    ],
+    "source": {
+      "count": [
+        17,
+        "south rink also completed 17 sharpenings"
+      ],
+      "left_price": [
+        250,
+        "Its standard sharpening rate was 250 cents"
+      ],
+      "right_price": [
+        450,
+        "its deep sharpening rate was 450 cents"
+      ],
+      "receipt": null
+    },
+    "expected": {
+      "status": "missing_receipt",
+      "counts": null
+    }
+  },
+  {
+    "id": "CP09",
+    "pair": "CP09",
+    "question": "The library's practice ledger assumed 22 locker rentals at 100 cents per short rental and 250 cents per long rental, and projected 3700 cents. Its signed evening log covers 22 actual rentals. The short rental rate was 100 cents, and the long rental rate was 250 cents. One cashier reports 3700 cents for those same rentals; another reports 3850 cents. Neither report supersedes the other. How many short rentals and long rentals took place that evening?",
+    "anchors": [
+      "short rental",
+      "long rental"
+    ],
+    "source": {
+      "count": [
+        22,
+        "covers 22 actual rentals"
+      ],
+      "left_price": [
+        100,
+        "short rental rate was 100 cents"
+      ],
+      "right_price": [
+        250,
+        "long rental rate was 250 cents"
+      ],
+      "receipt": null,
+      "conflicting_receipts": [
+        [
+          3700,
+          "reports 3700 cents"
+        ],
+        [
+          3850,
+          "reports 3850 cents"
+        ]
+      ]
+    },
+    "expected": {
+      "status": "conflicting_receipts",
+      "counts": null
+    }
+  },
+  {
+    "id": "CP10",
+    "pair": "CP10",
+    "question": "The observatory offered short dome visits at 200 cents and extended dome visits at 350 cents. The youth group entered first, with 14 visits for 3850 cents. An adult group also made 14 visits and paid 3850 cents. Someone asked about a future booking, but nobody connected it to either group or provided any numbers for it. How many short dome visits and extended dome visits were in that future booking?",
+    "anchors": [
+      "short dome visit",
+      "extended dome visit"
+    ],
+    "source": {
+      "count": null,
+      "left_price": [
+        200,
+        "short dome visits at 200 cents"
+      ],
+      "right_price": [
+        350,
+        "extended dome visits at 350 cents"
+      ],
+      "receipt": null
+    },
+    "expected": {
+      "status": "missing_context",
+      "counts": null
+    }
+  }
+]

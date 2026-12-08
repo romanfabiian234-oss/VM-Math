@@ -1,0 +1,619 @@
+[
+  {
+    "id": "VM01",
+    "question": "How many ceramic knobs and glass knobs did the restorer take? The archived price for a glass knob was 120 cents. It was struck out after a replacement shipment arrived. The restorer then took 16 knobs of just those kinds. A ceramic knob was 120 cents and a glass knob was 185 cents; the till showed 2375 cents from the knobs.",
+    "anchors": [
+      "ceramic knob",
+      "glass knob"
+    ],
+    "source": {
+      "count": [
+        16,
+        "took 16 knobs"
+      ],
+      "left_price": [
+        120,
+        "ceramic knob was 120 cents"
+      ],
+      "right_price": [
+        185,
+        "glass knob was 185 cents"
+      ],
+      "receipt": [
+        2375,
+        "till showed 2375 cents"
+      ]
+    },
+    "distractors": [
+      [
+        120,
+        "archived price for a glass knob was 120 cents"
+      ]
+    ],
+    "expected": {
+      "status": "unique",
+      "counts": [
+        9,
+        7
+      ]
+    }
+  },
+  {
+    "id": "VM02",
+    "question": "The volunteer's sample invoice for a display called for 3355 cents, but nothing on it was sold. Once the doors opened, the clerk handed a grower 19 seedlings, all pepper or eggplant starters. The grower paid 220 cents per pepper starter and 145 cents per eggplant starter. The cash box gained 3355 cents for that purchase. How many pepper starters and eggplant starters did the grower take?",
+    "anchors": [
+      "pepper starter",
+      "eggplant starter"
+    ],
+    "source": {
+      "count": [
+        19,
+        "handed a grower 19 seedlings"
+      ],
+      "left_price": [
+        220,
+        "220 cents per pepper starter"
+      ],
+      "right_price": [
+        145,
+        "145 cents per eggplant starter"
+      ],
+      "receipt": [
+        3355,
+        "box gained 3355 cents"
+      ]
+    },
+    "distractors": [
+      [
+        3355,
+        "sample invoice for a display called for 3355 cents"
+      ]
+    ],
+    "expected": {
+      "status": "unique",
+      "counts": [
+        8,
+        11
+      ]
+    }
+  },
+  {
+    "id": "VM03",
+    "question": "How many linen patches and burlap patches went into the mender's order? The price sheet from last year listed linen patches at 180 cents apiece. After a new roll arrived the counter billed 95 cents per linen patch and 180 cents per burlap patch. The mender took 19 patches, all linen or burlap, and paid 2315 cents before tax.",
+    "anchors": [
+      "linen patch",
+      "burlap patch"
+    ],
+    "source": {
+      "count": [
+        19,
+        "took 19 patches"
+      ],
+      "left_price": [
+        95,
+        "95 cents per linen patch"
+      ],
+      "right_price": [
+        180,
+        "180 cents per burlap patch"
+      ],
+      "receipt": [
+        2315,
+        "paid 2315 cents"
+      ]
+    },
+    "distractors": [
+      [
+        180,
+        "last year listed linen patches at 180 cents"
+      ]
+    ],
+    "expected": {
+      "status": "unique",
+      "counts": [
+        13,
+        6
+      ]
+    }
+  },
+  {
+    "id": "VM04",
+    "question": "The sample pack comparison on the chalkboard used 325 cents for a mint bath bomb. That comparison was not a sale. After the market bell, the soap maker dispatched 15 bath bombs. Lemon bath bombs cost 325 cents each and mint bath bombs cost 460 cents each. The soap maker took 5415 cents from that dispatch alone. How many lemon bath bombs and mint bath bombs were in the dispatch?",
+    "anchors": [
+      "lemon bath bomb",
+      "mint bath bomb"
+    ],
+    "source": {
+      "count": [
+        15,
+        "dispatched 15 bath bombs"
+      ],
+      "left_price": [
+        325,
+        "Lemon bath bombs cost 325 cents"
+      ],
+      "right_price": [
+        460,
+        "mint bath bombs cost 460 cents"
+      ],
+      "receipt": [
+        5415,
+        "took 5415 cents"
+      ]
+    },
+    "distractors": [
+      [
+        325,
+        "comparison on the chalkboard used 325 cents"
+      ]
+    ],
+    "expected": {
+      "status": "unique",
+      "counts": [
+        11,
+        4
+      ]
+    }
+  },
+  {
+    "id": "VM05",
+    "question": "How many round lamp shades and square lamp shades did the hotel buy? A mock checkout for a staff lesson displayed 14175 cents and then was cleared. The foreman signed for 15 shades after seeing the two finishes. Round lamp shades sold at 825 cents and square lamp shades at 1050 cents. The receipt printed for the foreman showed 14175 cents, excluding fees.",
+    "anchors": [
+      "round lamp shade",
+      "square lamp shade"
+    ],
+    "source": {
+      "count": [
+        15,
+        "signed for 15 shades"
+      ],
+      "left_price": [
+        825,
+        "Round lamp shades sold at 825 cents"
+      ],
+      "right_price": [
+        1050,
+        "square lamp shades at 1050 cents"
+      ],
+      "receipt": [
+        14175,
+        "foreman showed 14175 cents"
+      ]
+    },
+    "distractors": [
+      [
+        14175,
+        "mock checkout for a staff lesson displayed 14175 cents"
+      ]
+    ],
+    "expected": {
+      "status": "unique",
+      "counts": [
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "id": "VM06",
+    "question": "The shipping office discarded an old packing estimate, which included a fiber washer at 60 cents. The assembler then selected 25 washers from the open bin for an order that contained only felt and fiber washers. The cashier billed 60 cents for a felt washer and 105 cents for a fiber washer; the paid line came to 1905 cents. How many felt washers and fiber washers did the assembler buy?",
+    "anchors": [
+      "felt washer",
+      "fiber washer"
+    ],
+    "source": {
+      "count": [
+        25,
+        "selected 25 washers"
+      ],
+      "left_price": [
+        60,
+        "60 cents for a felt washer"
+      ],
+      "right_price": [
+        105,
+        "105 cents for a fiber washer"
+      ],
+      "receipt": [
+        1905,
+        "paid line came to 1905 cents"
+      ]
+    },
+    "distractors": [
+      [
+        60,
+        "estimate, which included a fiber washer at 60 cents"
+      ]
+    ],
+    "expected": {
+      "status": "unique",
+      "counts": [
+        16,
+        9
+      ]
+    }
+  },
+  {
+    "id": "VM07",
+    "question": "How many waterproof patch cords and braided patch cords did the electrician buy? A budget worksheet for another job carries a charge of 3830 cents. After a cable failed, the electrician bought 13 patch cords of the two available types. A waterproof patch cord sold for 260 cents, a braided patch cord for 410 cents, and the till collected 3830 cents for the purchase.",
+    "anchors": [
+      "waterproof patch cord",
+      "braided patch cord"
+    ],
+    "source": {
+      "count": [
+        13,
+        "bought 13 patch cords"
+      ],
+      "left_price": [
+        260,
+        "patch cord sold for 260 cents"
+      ],
+      "right_price": [
+        410,
+        "braided patch cord for 410 cents"
+      ],
+      "receipt": [
+        3830,
+        "till collected 3830 cents"
+      ]
+    },
+    "distractors": [
+      [
+        3830,
+        "worksheet for another job carries a charge of 3830 cents"
+      ]
+    ],
+    "expected": {
+      "status": "unique",
+      "counts": [
+        10,
+        3
+      ]
+    }
+  },
+  {
+    "id": "VM08",
+    "question": "A discarded flyer priced spruce molding at 495 cents a strip. The joiner called after the updated sign went up and reserved 17 strips, all spruce or oak. The clerk billed spruce molding strips at 360 cents each and oak molding strips at 495 cents each. The joiner paid 7740 cents before delivery. How many spruce molding strips and oak molding strips were reserved?",
+    "anchors": [
+      "spruce molding strip",
+      "oak molding strip"
+    ],
+    "source": {
+      "count": [
+        17,
+        "reserved 17 strips"
+      ],
+      "left_price": [
+        360,
+        "spruce molding strips at 360 cents"
+      ],
+      "right_price": [
+        495,
+        "oak molding strips at 495 cents"
+      ],
+      "receipt": [
+        7740,
+        "joiner paid 7740 cents"
+      ]
+    },
+    "distractors": [
+      [
+        495,
+        "discarded flyer priced spruce molding at 495 cents"
+      ]
+    ],
+    "expected": {
+      "status": "unique",
+      "counts": [
+        5,
+        12
+      ]
+    }
+  },
+  {
+    "id": "VM09",
+    "question": "The shed owner needed new racks when an old shelf buckled. The first quote used 1250 cents for a low firewood rack but was voided. At pickup the clerk sold 14 racks. An upright firewood rack cost 1250 cents and a low firewood rack cost 1675 cents. The owner paid 19625 cents for the racks alone. How many upright firewood racks and low firewood racks were sold?",
+    "anchors": [
+      "upright firewood rack",
+      "low firewood rack"
+    ],
+    "source": {
+      "count": [
+        14,
+        "sold 14 racks"
+      ],
+      "left_price": [
+        1250,
+        "upright firewood rack cost 1250 cents"
+      ],
+      "right_price": [
+        1675,
+        "low firewood rack cost 1675 cents"
+      ],
+      "receipt": [
+        19625,
+        "paid 19625 cents"
+      ]
+    },
+    "distractors": [
+      [
+        1250,
+        "first quote used 1250 cents for a low firewood rack"
+      ]
+    ],
+    "expected": {
+      "status": "unique",
+      "counts": [
+        9,
+        5
+      ]
+    }
+  },
+  {
+    "id": "VM10",
+    "question": "How many peppermint tins and ginger tins did the host buy? The kitchen's annual inspection log lists cupboard 22. Before the party, the host picked up 22 tins, all peppermint at 235 cents each or ginger at 375 cents each. The register recorded 6290 cents from those tins.",
+    "anchors": [
+      "peppermint tin",
+      "ginger tin"
+    ],
+    "source": {
+      "count": [
+        22,
+        "picked up 22 tins"
+      ],
+      "left_price": [
+        235,
+        "peppermint at 235 cents"
+      ],
+      "right_price": [
+        375,
+        "ginger at 375 cents"
+      ],
+      "receipt": [
+        6290,
+        "register recorded 6290 cents"
+      ]
+    },
+    "distractors": [
+      [
+        22,
+        "cupboard 22"
+      ]
+    ],
+    "expected": {
+      "status": "unique",
+      "counts": [
+        14,
+        8
+      ]
+    }
+  },
+  {
+    "id": "VM11",
+    "question": "The cobbler's room number was 23. Before shutting the shop, the cobbler sold 23 pairs of laces, all waxed round or uncoated flat. Waxed round laces cost 70 cents a pair and uncoated flat laces cost 155 cents a pair. The laces brought in 2120 cents. How many pairs of waxed round laces and uncoated flat laces were sold?",
+    "anchors": [
+      "waxed round lace",
+      "uncoated flat lace"
+    ],
+    "source": {
+      "count": [
+        23,
+        "sold 23 pairs"
+      ],
+      "left_price": [
+        70,
+        "Waxed round laces cost 70 cents"
+      ],
+      "right_price": [
+        155,
+        "uncoated flat laces cost 155 cents"
+      ],
+      "receipt": [
+        2120,
+        "brought in 2120 cents"
+      ]
+    },
+    "distractors": [
+      [
+        23,
+        "room number was 23"
+      ]
+    ],
+    "expected": {
+      "status": "unique",
+      "counts": [
+        17,
+        6
+      ]
+    }
+  },
+  {
+    "id": "VM12",
+    "question": "The horticulture lab kept a manual marked edition 17. After the propagation bed failed, staff paid 10940 cents for 17 replacement mats and nothing else. A seed starting mat cost 525 cents and a root heating mat cost 680 cents. How many seed starting mats and root heating mats did the lab buy?",
+    "anchors": [
+      "seed starting mat",
+      "root heating mat"
+    ],
+    "source": {
+      "count": [
+        17,
+        "for 17 replacement mats"
+      ],
+      "left_price": [
+        525,
+        "seed starting mat cost 525 cents"
+      ],
+      "right_price": [
+        680,
+        "root heating mat cost 680 cents"
+      ],
+      "receipt": [
+        10940,
+        "staff paid 10940 cents"
+      ]
+    },
+    "distractors": [
+      [
+        17,
+        "edition 17"
+      ]
+    ],
+    "expected": {
+      "status": "unique",
+      "counts": [
+        4,
+        13
+      ]
+    }
+  },
+  {
+    "id": "VM13",
+    "question": "The practice checkout showed 9500 cents for a pretend transaction of handmade combs and metal combs. After the display was turned off, a customer took 18 combs. Handmade combs cost 400 cents apiece and metal combs cost 600 cents apiece. The actual till total was lost. How many handmade combs and metal combs did the customer buy?",
+    "anchors": [
+      "handmade combs",
+      "metal combs"
+    ],
+    "source": {
+      "count": [
+        18,
+        "took 18 combs"
+      ],
+      "left_price": [
+        400,
+        "Handmade combs cost 400 cents"
+      ],
+      "right_price": [
+        600,
+        "metal combs cost 600 cents"
+      ],
+      "receipt": null
+    },
+    "distractors": [
+      [
+        9500,
+        "practice checkout showed 9500 cents"
+      ]
+    ],
+    "expected": {
+      "status": "missing_receipt",
+      "counts": null
+    }
+  },
+  {
+    "id": "VM14",
+    "question": "On the showroom sign, folding screens once cost 1800 cents and fixed screens once cost 2200 cents. The cashier crossed out the fixed screen price for the sale without printing the replacement. One customer paid 22400 cents for 12 screens of those two kinds. Folding screens remained 1800 cents each. How many folding screens and fixed screens did the customer buy?",
+    "anchors": [
+      "folding screens",
+      "fixed screens"
+    ],
+    "source": {
+      "count": [
+        12,
+        "for 12 screens"
+      ],
+      "left_price": [
+        1800,
+        "Folding screens remained 1800 cents"
+      ],
+      "right_price": null,
+      "receipt": [
+        22400,
+        "paid 22400 cents"
+      ]
+    },
+    "distractors": [
+      [
+        1800,
+        "folding screens once cost 1800 cents"
+      ],
+      [
+        2200,
+        "fixed screens once cost 2200 cents"
+      ]
+    ],
+    "expected": {
+      "status": "missing_price",
+      "counts": null
+    }
+  },
+  {
+    "id": "VM15",
+    "question": "How many steel tent pegs and aluminum tent pegs did the ranger buy? A previous budget assumed 4600 cents but was not spent. The sealed purchase contains 18 tent pegs, all steel at 160 cents or aluminum at 240 cents. The only receipt for those pegs says 4600 cents with no fees.",
+    "anchors": [
+      "steel tent pegs",
+      "aluminum tent pegs"
+    ],
+    "source": {
+      "count": [
+        18,
+        "contains 18 tent pegs"
+      ],
+      "left_price": [
+        160,
+        "steel at 160 cents"
+      ],
+      "right_price": [
+        240,
+        "aluminum at 240 cents"
+      ],
+      "receipt": [
+        4600,
+        "says 4600 cents"
+      ]
+    },
+    "distractors": [
+      [
+        4600,
+        "previous budget assumed 4600 cents"
+      ]
+    ],
+    "expected": {
+      "status": "no_nonnegative_integer_solution",
+      "counts": null
+    }
+  },
+  {
+    "id": "VM16",
+    "question": "The kiosk trial ran orders at a pretend 7440 cents and cleared all test receipts. Later the kiosk sold 24 wall clips, all swivel clips at 210 cents or fixed clips at 330 cents. Two signed totals for the same actual clips, both excluding fees, say 7440 cents and 7320 cents. There is no correction. How many swivel clips and fixed clips were sold?",
+    "anchors": [
+      "swivel clips",
+      "fixed clips"
+    ],
+    "source": {
+      "count": [
+        24,
+        "sold 24 wall clips"
+      ],
+      "left_price": [
+        210,
+        "swivel clips at 210 cents"
+      ],
+      "right_price": [
+        330,
+        "fixed clips at 330 cents"
+      ],
+      "receipt": null,
+      "conflicting_receipts": [
+        [
+          7440,
+          "say 7440 cents"
+        ],
+        [
+          7320,
+          "and 7320 cents"
+        ]
+      ]
+    },
+    "distractors": [
+      [
+        7440,
+        "pretend 7440 cents"
+      ]
+    ],
+    "expected": {
+      "status": "conflicting_receipts",
+      "counts": null
+    }
+  }
+]
