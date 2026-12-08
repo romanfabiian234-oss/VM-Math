@@ -1,0 +1,2905 @@
+{
+  "schema": "vm_hidden_rule_program_independent/v1",
+  "rows": [
+    {
+      "id": "hidden-program-01-a",
+      "parent": "hidden-program-01",
+      "demos": [
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            -1,
+            1,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            -1,
+            -2
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        2,
+        -2,
+        2
+      ],
+      "answer": 4,
+      "status": "unique",
+      "consistent_behaviors": 5,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "zero",
+        "eq",
+        1,
+        5
+      ],
+      "audit_orbit_sha256": "e3a82601e638df830e1cdd26eb2fd618d55c0590ef3fe53059e3d93d6b9e4099",
+      "rule_id": "f628c65300d0ce41",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-01-b",
+      "parent": "hidden-program-01",
+      "demos": [
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            -1,
+            1,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            -1,
+            -2
+          ],
+          -3
+        ]
+      ],
+      "query": [
+        2,
+        -2,
+        2
+      ],
+      "answer": 0,
+      "status": "unique",
+      "consistent_behaviors": 5,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "lt",
+        5,
+        2
+      ],
+      "audit_orbit_sha256": "d3ee053e8d2997913049f6685921d004d9cbe166a9536e01843f97c5d7d3b19a",
+      "rule_id": "6f5fab0c771475fb",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-02-a",
+      "parent": "hidden-program-02",
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            -1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            -2,
+            -2
+          ],
+          -4
+        ]
+      ],
+      "query": [
+        -2,
+        2,
+        -2
+      ],
+      "answer": 4,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "zero",
+        "le",
+        4,
+        5
+      ],
+      "audit_orbit_sha256": "faea0d143c04ae50841b0bc4f109cb458238e8533133c5e50e143111b6e1ec66",
+      "rule_id": "35f831e452316e30",
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-program-02-b",
+      "parent": "hidden-program-02",
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            -1,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            -2,
+            -2
+          ],
+          -4
+        ]
+      ],
+      "query": [
+        -2,
+        2,
+        -2
+      ],
+      "answer": 0,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "other",
+        "eq",
+        5,
+        4
+      ],
+      "audit_orbit_sha256": "fdfe1ce9671d5fbbfe45f5fdb018ab7c6a74d7eaf443c9c147cd3f158e6d3882",
+      "rule_id": "4dd3b828c49ba0d5",
+      "audit_informative_branches": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-03-a",
+      "parent": "hidden-program-03",
+      "demos": [
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            2,
+            -2
+          ],
+          -4
+        ],
+        [
+          [
+            -2,
+            -2,
+            1
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            2,
+            -1
+          ],
+          3
+        ]
+      ],
+      "query": [
+        1,
+        1,
+        2
+      ],
+      "answer": 1,
+      "status": "unique",
+      "consistent_behaviors": 4,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "other",
+        "le",
+        3,
+        5
+      ],
+      "audit_orbit_sha256": "eb8d2a449a37939bc0c0007a7eac678200c73b224c1b596b470b99b87564dca9",
+      "rule_id": "55694b8413d0e001",
+      "audit_informative_branches": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "hidden-program-03-b",
+      "parent": "hidden-program-03",
+      "demos": [
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            2,
+            -2
+          ],
+          -4
+        ],
+        [
+          [
+            -2,
+            -2,
+            1
+          ],
+          -3
+        ],
+        [
+          [
+            1,
+            1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            2,
+            -1
+          ],
+          3
+        ]
+      ],
+      "query": [
+        1,
+        1,
+        2
+      ],
+      "answer": -1,
+      "status": "unique",
+      "consistent_behaviors": 5,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "zero",
+        "lt",
+        0,
+        1
+      ],
+      "audit_orbit_sha256": "d74866e13571cc26ad98f9fc25452823df74fc0a3ae53797ba14dd57c0d43969",
+      "rule_id": "6438adbfbd58d228",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-program-04-a",
+      "parent": "hidden-program-04",
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            -1,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            -2,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            -2,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          2
+        ]
+      ],
+      "query": [
+        -2,
+        2,
+        1
+      ],
+      "answer": 1,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "zero",
+        "le",
+        4,
+        7
+      ],
+      "audit_orbit_sha256": "e52319fb5e58570eb6c6eec8d4235b36393d1126cf5ca2a29b904da1a7917cd1",
+      "rule_id": "4786629f2c27d68d",
+      "audit_informative_branches": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "hidden-program-04-b",
+      "parent": "hidden-program-04",
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            -1,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            -2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            -2,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          2
+        ]
+      ],
+      "query": [
+        -2,
+        2,
+        1
+      ],
+      "answer": 3,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "other",
+        "eq",
+        0,
+        5
+      ],
+      "audit_orbit_sha256": "f0b2b743be190ea8fd39d65ca8170db78b4e2cb1c90d4db6652a8ea73440ccbd",
+      "rule_id": "0bfeb4e8fe9ad82e",
+      "audit_informative_branches": [
+        6,
+        1
+      ]
+    },
+    {
+      "id": "hidden-program-05-a",
+      "parent": "hidden-program-05",
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            0
+          ],
+          -3
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          0
+        ]
+      ],
+      "query": [
+        -2,
+        -1,
+        2
+      ],
+      "answer": -1,
+      "status": "unique",
+      "consistent_behaviors": 9,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "eq",
+        4,
+        3
+      ],
+      "audit_orbit_sha256": "ea3530f2f744e81dee22de49cce933b50c24d1a14fc6c9266aa55e9e23a902fe",
+      "rule_id": "58d794aa16009d14",
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-program-05-b",
+      "parent": "hidden-program-05",
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          0
+        ]
+      ],
+      "query": [
+        -2,
+        -1,
+        2
+      ],
+      "answer": 1,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "other",
+        "lt",
+        4,
+        7
+      ],
+      "audit_orbit_sha256": "ee9e0dbec38c102820b9b08727c328e8811f0b80cb1500b72110c4b4fd0cfcb6",
+      "rule_id": "ee9e0dbec38c1028",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-06-a",
+      "parent": "hidden-program-06",
+      "demos": [
+        [
+          [
+            -2,
+            -1,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            -1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "query": [
+        -2,
+        -2,
+        -1
+      ],
+      "answer": -1,
+      "status": "unique",
+      "consistent_behaviors": 5,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "zero",
+        "le",
+        3,
+        6
+      ],
+      "audit_orbit_sha256": "dbb0dbd408efee6fe2e46b9725c7a0862eff699927111953cfad4983d31ef244",
+      "rule_id": "dbb0dbd408efee6f",
+      "audit_informative_branches": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "hidden-program-06-b",
+      "parent": "hidden-program-06",
+      "demos": [
+        [
+          [
+            -2,
+            -1,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            -1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "query": [
+        -2,
+        -2,
+        -1
+      ],
+      "answer": 3,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "zero",
+        "eq",
+        5,
+        6
+      ],
+      "audit_orbit_sha256": "d23132cd18cb03b5dd6f58a31b4c69370d9551ecd6decda1f0ce840b0314ee68",
+      "rule_id": "4d628aa919e08253",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-07-a",
+      "parent": "hidden-program-07",
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            -1,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            0,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            -1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            -1,
+            1
+          ],
+          0
+        ]
+      ],
+      "query": [
+        2,
+        1,
+        -1
+      ],
+      "answer": 2,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        1,
+        0,
+        2,
+        "-",
+        "other",
+        "eq",
+        6,
+        4
+      ],
+      "audit_orbit_sha256": "d041d8686dd6a15e3c8c21435d3b83a6b273470f04858f6d98b2d53ddb07fcce",
+      "rule_id": "c13af525715c9043",
+      "audit_informative_branches": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-07-b",
+      "parent": "hidden-program-07",
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            -1,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            0,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            -1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            -1,
+            1
+          ],
+          0
+        ]
+      ],
+      "query": [
+        2,
+        1,
+        -1
+      ],
+      "answer": -3,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "le",
+        1,
+        4
+      ],
+      "audit_orbit_sha256": "e267da21519e519fd0d61f20cd3de39a2d821612f8653beb9436052e9c70c759",
+      "rule_id": "6dbd4356e11a3d94",
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-program-08-a",
+      "parent": "hidden-program-08",
+      "demos": [
+        [
+          [
+            2,
+            2,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            -2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            0,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            -1
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        1,
+        1,
+        -2
+      ],
+      "answer": -3,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "zero",
+        "eq",
+        6,
+        4
+      ],
+      "audit_orbit_sha256": "f4f0e394e21b040bc6af0fc633ef379a9008d2bd555509338f21d1159a7a9ec6",
+      "rule_id": "925eb1ecb94a8281",
+      "audit_informative_branches": [
+        5,
+        1
+      ]
+    },
+    {
+      "id": "hidden-program-08-b",
+      "parent": "hidden-program-08",
+      "demos": [
+        [
+          [
+            2,
+            2,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            -2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            0,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            -1
+          ],
+          1
+        ]
+      ],
+      "query": [
+        1,
+        1,
+        -2
+      ],
+      "answer": 0,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "lt",
+        6,
+        4
+      ],
+      "audit_orbit_sha256": "dc19b80abf2c7751743af47c854f27eb78eb954253a83a04ef61735203cf5361",
+      "rule_id": "dc19b80abf2c7751",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-program-09-a",
+      "parent": "hidden-program-09",
+      "demos": [
+        [
+          [
+            0,
+            -1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            -1,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -2,
+            0
+          ],
+          2
+        ]
+      ],
+      "query": [
+        -2,
+        -1,
+        -1
+      ],
+      "answer": -2,
+      "status": "unique",
+      "consistent_behaviors": 5,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "eq",
+        4,
+        7
+      ],
+      "audit_orbit_sha256": "ff0f36fff3f7f0af126e6cdfab46ed4e25b7b44359363a0b0604d7865ca7c0a4",
+      "rule_id": "ed87830eee0e9891",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-09-b",
+      "parent": "hidden-program-09",
+      "demos": [
+        [
+          [
+            0,
+            -1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            -1,
+            2
+          ],
+          -3
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -2,
+            0
+          ],
+          2
+        ]
+      ],
+      "query": [
+        -2,
+        -1,
+        -1
+      ],
+      "answer": 0,
+      "status": "unique",
+      "consistent_behaviors": 5,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "other",
+        "lt",
+        3,
+        1
+      ],
+      "audit_orbit_sha256": "daec0a94f96eb4c73fbc86476fbdc2fef7e077afd53c8afca3596c061acb2579",
+      "rule_id": "f0f7ef7db2a633dc",
+      "audit_informative_branches": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-10-a",
+      "parent": "hidden-program-10",
+      "demos": [
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            1,
+            -1
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        2,
+        -2,
+        -1
+      ],
+      "answer": 0,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "zero",
+        "eq",
+        7,
+        0
+      ],
+      "audit_orbit_sha256": "ee0d2c404ef73bf6084855769006222fbddeea74f595e979cdcfe63e0580f1ca",
+      "rule_id": "ee0d2c404ef73bf6",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-program-10-b",
+      "parent": "hidden-program-10",
+      "demos": [
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            1,
+            -1
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        2,
+        -2,
+        -1
+      ],
+      "answer": -3,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "other",
+        "lt",
+        7,
+        5
+      ],
+      "audit_orbit_sha256": "f50a7848aa115849b42792855e26214d2820f35844a1c9dac40c72c1fdabaa70",
+      "rule_id": "f50a7848aa115849",
+      "audit_informative_branches": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-11-a",
+      "parent": "hidden-program-11",
+      "demos": [
+        [
+          [
+            -1,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            -2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            -2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            -1,
+            1,
+            2
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          0
+        ]
+      ],
+      "query": [
+        1,
+        0,
+        0
+      ],
+      "answer": 1,
+      "status": "unique",
+      "consistent_behaviors": 9,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "other",
+        "lt",
+        7,
+        6
+      ],
+      "audit_orbit_sha256": "efa033a8dae836594b6ceec4e5dfe6fea30382c90eddf745d1da2ca4253241ae",
+      "rule_id": "fb11279ac981c1e7",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-program-11-b",
+      "parent": "hidden-program-11",
+      "demos": [
+        [
+          [
+            -1,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            -2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            -2,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            -1,
+            1,
+            2
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          0
+        ]
+      ],
+      "query": [
+        1,
+        0,
+        0
+      ],
+      "answer": -1,
+      "status": "unique",
+      "consistent_behaviors": 3,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "zero",
+        "eq",
+        7,
+        5
+      ],
+      "audit_orbit_sha256": "d26467387c3951bf095d13e8f13c2b6f8640c35cf781bc1b0082bd63e700b22b",
+      "rule_id": "e8c884f81d942ecf",
+      "audit_informative_branches": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-12-a",
+      "parent": "hidden-program-12",
+      "demos": [
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            -2,
+            0,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            -1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            2,
+            -2
+          ],
+          -4
+        ],
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          1
+        ]
+      ],
+      "query": [
+        -2,
+        1,
+        0
+      ],
+      "answer": -1,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "other",
+        "eq",
+        1,
+        4
+      ],
+      "audit_orbit_sha256": "e9aacd2c9d0b74a6f15f09046fd2ff21e6b3deb79549d7e4f83e18b4b7866ebc",
+      "rule_id": "04e0e82fcb91766c",
+      "audit_informative_branches": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "hidden-program-12-b",
+      "parent": "hidden-program-12",
+      "demos": [
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            -2,
+            0,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            -1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            2,
+            -2
+          ],
+          4
+        ],
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          1
+        ]
+      ],
+      "query": [
+        -2,
+        1,
+        0
+      ],
+      "answer": 3,
+      "status": "unique",
+      "consistent_behaviors": 6,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "other",
+        "le",
+        4,
+        2
+      ],
+      "audit_orbit_sha256": "f9ff4174ecb0f9fe4c90cab6505b48db476a43955f25adeeb954a9bcd3f22678",
+      "rule_id": "9eb40a97f62da607",
+      "audit_informative_branches": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "hidden-program-13-a",
+      "parent": "hidden-program-13",
+      "demos": [
+        [
+          [
+            1,
+            -1,
+            -2
+          ],
+          3
+        ],
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -2,
+            1
+          ],
+          0
+        ]
+      ],
+      "query": [
+        2,
+        0,
+        -2
+      ],
+      "answer": 4,
+      "status": "unique",
+      "consistent_behaviors": 6,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "eq",
+        6,
+        4
+      ],
+      "audit_orbit_sha256": "d041d8686dd6a15e3c8c21435d3b83a6b273470f04858f6d98b2d53ddb07fcce",
+      "rule_id": "d041d8686dd6a15e",
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-program-13-b",
+      "parent": "hidden-program-13",
+      "demos": [
+        [
+          [
+            1,
+            -1,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -2,
+            1
+          ],
+          0
+        ]
+      ],
+      "query": [
+        2,
+        0,
+        -2
+      ],
+      "answer": 2,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "other",
+        "lt",
+        4,
+        7
+      ],
+      "audit_orbit_sha256": "ee9e0dbec38c102820b9b08727c328e8811f0b80cb1500b72110c4b4fd0cfcb6",
+      "rule_id": "9af78d49f1522f3b",
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-program-14-a",
+      "parent": "hidden-program-14",
+      "demos": [
+        [
+          [
+            -1,
+            0,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            2,
+            -2
+          ],
+          4
+        ],
+        [
+          [
+            0,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            -1,
+            0
+          ],
+          0
+        ]
+      ],
+      "query": [
+        -1,
+        -2,
+        2
+      ],
+      "answer": -1,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "other",
+        "eq",
+        5,
+        4
+      ],
+      "audit_orbit_sha256": "fdfe1ce9671d5fbbfe45f5fdb018ab7c6a74d7eaf443c9c147cd3f158e6d3882",
+      "rule_id": "8f32237df3a698c2",
+      "audit_informative_branches": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-14-b",
+      "parent": "hidden-program-14",
+      "demos": [
+        [
+          [
+            -1,
+            0,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            2,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            0,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            -1,
+            0
+          ],
+          0
+        ]
+      ],
+      "query": [
+        -1,
+        -2,
+        2
+      ],
+      "answer": -2,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "other",
+        "lt",
+        7,
+        5
+      ],
+      "audit_orbit_sha256": "f50a7848aa115849b42792855e26214d2820f35844a1c9dac40c72c1fdabaa70",
+      "rule_id": "97ef73cecd1cabbc",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-program-15-a",
+      "parent": "hidden-program-15",
+      "demos": [
+        [
+          [
+            -2,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            2,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0,
+            0
+          ],
+          0
+        ]
+      ],
+      "query": [
+        -1,
+        2,
+        -2
+      ],
+      "answer": -1,
+      "status": "unique",
+      "consistent_behaviors": 6,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "other",
+        "lt",
+        5,
+        2
+      ],
+      "audit_orbit_sha256": "d3ee053e8d2997913049f6685921d004d9cbe166a9536e01843f97c5d7d3b19a",
+      "rule_id": "12a5291a9f7b4507",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-15-b",
+      "parent": "hidden-program-15",
+      "demos": [
+        [
+          [
+            -2,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            -1,
+            2,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0,
+            0
+          ],
+          0
+        ]
+      ],
+      "query": [
+        -1,
+        2,
+        -2
+      ],
+      "answer": 4,
+      "status": "unique",
+      "consistent_behaviors": 4,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "other",
+        "eq",
+        1,
+        4
+      ],
+      "audit_orbit_sha256": "e9aacd2c9d0b74a6f15f09046fd2ff21e6b3deb79549d7e4f83e18b4b7866ebc",
+      "rule_id": "e8b5bbf9573f1303",
+      "audit_informative_branches": [
+        5,
+        1
+      ]
+    },
+    {
+      "id": "hidden-program-16-a",
+      "parent": "hidden-program-16",
+      "demos": [
+        [
+          [
+            2,
+            -2,
+            -2
+          ],
+          -4
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            -2,
+            2
+          ],
+          -2
+        ],
+        [
+          [
+            -1,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            0,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            0,
+            1
+          ],
+          1
+        ]
+      ],
+      "query": [
+        1,
+        -2,
+        1
+      ],
+      "answer": -3,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "zero",
+        "le",
+        1,
+        4
+      ],
+      "audit_orbit_sha256": "e267da21519e519fd0d61f20cd3de39a2d821612f8653beb9436052e9c70c759",
+      "rule_id": "e06f68c2fef777be",
+      "audit_informative_branches": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hidden-program-16-b",
+      "parent": "hidden-program-16",
+      "demos": [
+        [
+          [
+            2,
+            -2,
+            -2
+          ],
+          -4
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            -2,
+            2
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            0,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            0,
+            1
+          ],
+          1
+        ]
+      ],
+      "query": [
+        1,
+        -2,
+        1
+      ],
+      "answer": -1,
+      "status": "unique",
+      "consistent_behaviors": 3,
+      "family": "cross_guard_evidence_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "other",
+        "eq",
+        3,
+        2
+      ],
+      "audit_orbit_sha256": "e2d22133dbd0f09b09811f98e969587746bf0ac39fa149e0e2a4f3628c6ec984",
+      "rule_id": "478c9b1697ee0d1e",
+      "audit_informative_branches": [
+        5,
+        2
+      ]
+    },
+    {
+      "id": "hidden-program-ambiguous-01",
+      "parent": "hidden-program-ambiguous-01",
+      "demos": [
+        [
+          [
+            2,
+            -2,
+            1
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            2,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            0,
+            -1
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        -1,
+        -1,
+        0
+      ],
+      "answer": null,
+      "status": "ambiguous",
+      "consistent_behaviors": 13,
+      "family": "ambiguous",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "other",
+        "lt",
+        7,
+        6
+      ],
+      "audit_orbit_sha256": "efa033a8dae836594b6ceec4e5dfe6fea30382c90eddf745d1da2ca4253241ae",
+      "rule_id": "1a3e33c5511f4368",
+      "audit_informative_branches": [
+        1,
+        1
+      ],
+      "audit_second_orbit_sha256": "f50a7848aa115849b42792855e26214d2820f35844a1c9dac40c72c1fdabaa70",
+      "audit_second_rule_id": "3f88fb2f63222f7b"
+    },
+    {
+      "id": "hidden-program-ambiguous-02",
+      "parent": "hidden-program-ambiguous-02",
+      "demos": [
+        [
+          [
+            -2,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            -2,
+            2
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            -2,
+            1
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            2,
+            -1
+          ],
+          1
+        ]
+      ],
+      "query": [
+        -1,
+        -1,
+        -2
+      ],
+      "answer": null,
+      "status": "ambiguous",
+      "consistent_behaviors": 10,
+      "family": "ambiguous",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "zero",
+        "le",
+        4,
+        7
+      ],
+      "audit_orbit_sha256": "e52319fb5e58570eb6c6eec8d4235b36393d1126cf5ca2a29b904da1a7917cd1",
+      "rule_id": "2e6cbdbf16351da0",
+      "audit_informative_branches": [
+        1,
+        4
+      ],
+      "audit_second_orbit_sha256": "faea0d143c04ae50841b0bc4f109cb458238e8533133c5e50e143111b6e1ec66",
+      "audit_second_rule_id": "bb1ba93461a6331c"
+    },
+    {
+      "id": "hidden-program-ambiguous-03",
+      "parent": "hidden-program-ambiguous-03",
+      "demos": [
+        [
+          [
+            2,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            0
+          ],
+          1
+        ]
+      ],
+      "query": [
+        -2,
+        1,
+        1
+      ],
+      "answer": null,
+      "status": "ambiguous",
+      "consistent_behaviors": 35,
+      "family": "ambiguous",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "zero",
+        "le",
+        4,
+        7
+      ],
+      "audit_orbit_sha256": "e52319fb5e58570eb6c6eec8d4235b36393d1126cf5ca2a29b904da1a7917cd1",
+      "rule_id": "88c1a97513829301",
+      "audit_informative_branches": [
+        5,
+        1
+      ],
+      "audit_second_orbit_sha256": "e68c365741a3ff7eb0bba43a7b80eab3fa8510f26811fb34fbe5a21b9bc4130d",
+      "audit_second_rule_id": "e68c365741a3ff7e"
+    },
+    {
+      "id": "hidden-program-ambiguous-04",
+      "parent": "hidden-program-ambiguous-04",
+      "demos": [
+        [
+          [
+            2,
+            -2,
+            2
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            -2,
+            2
+          ],
+          -4
+        ],
+        [
+          [
+            -2,
+            -2,
+            -1
+          ],
+          -4
+        ],
+        [
+          [
+            0,
+            -1,
+            2
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        1,
+        0,
+        1
+      ],
+      "answer": null,
+      "status": "ambiguous",
+      "consistent_behaviors": 9,
+      "family": "ambiguous",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "le",
+        4,
+        2
+      ],
+      "audit_orbit_sha256": "f9ff4174ecb0f9fe4c90cab6505b48db476a43955f25adeeb954a9bcd3f22678",
+      "rule_id": "f9ff4174ecb0f9fe",
+      "audit_informative_branches": [
+        3,
+        1
+      ],
+      "audit_second_orbit_sha256": "d3ee053e8d2997913049f6685921d004d9cbe166a9536e01843f97c5d7d3b19a",
+      "audit_second_rule_id": "d3ee053e8d299791"
+    },
+    {
+      "id": "hidden-program-contradictory-01",
+      "parent": "hidden-program-contradictory-01",
+      "demos": [
+        [
+          [
+            2,
+            0,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            0,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            -2,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          2
+        ]
+      ],
+      "query": [
+        2,
+        2,
+        0
+      ],
+      "answer": null,
+      "status": "contradictory",
+      "consistent_behaviors": 0,
+      "family": "contradictory",
+      "audit_locally_possible_corruption_position": 3
+    },
+    {
+      "id": "hidden-program-contradictory-02",
+      "parent": "hidden-program-contradictory-02",
+      "demos": [
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            -2,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            -2,
+            0,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            2,
+            -1
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        2,
+        -2,
+        0
+      ],
+      "answer": null,
+      "status": "contradictory",
+      "consistent_behaviors": 0,
+      "family": "contradictory",
+      "audit_locally_possible_corruption_position": 3
+    },
+    {
+      "id": "hidden-program-contradictory-03",
+      "parent": "hidden-program-contradictory-03",
+      "demos": [
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            -2,
+            -1
+          ],
+          -3
+        ],
+        [
+          [
+            -1,
+            -2,
+            -1
+          ],
+          0
+        ]
+      ],
+      "query": [
+        0,
+        2,
+        -2
+      ],
+      "answer": null,
+      "status": "contradictory",
+      "consistent_behaviors": 0,
+      "family": "contradictory",
+      "audit_locally_possible_corruption_position": 3
+    },
+    {
+      "id": "hidden-program-contradictory-04",
+      "parent": "hidden-program-contradictory-04",
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            2,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            0,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            2,
+            -1
+          ],
+          1
+        ]
+      ],
+      "query": [
+        -2,
+        0,
+        0
+      ],
+      "answer": null,
+      "status": "contradictory",
+      "consistent_behaviors": 0,
+      "family": "contradictory",
+      "audit_locally_possible_corruption_position": 3
+    }
+  ]
+}
