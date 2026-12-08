@@ -1,0 +1,354 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--steps",
+        "1800",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parent-dir",
+        "../vm-math-neural-state/joint-pointer-v90-fit-active-37",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-fit-active-37"
+      ],
+      "command": "train_neural_dag_budget_v94.py",
+      "cpu_s": 75.285145603,
+      "job": "budget-dag-v94-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/budget-dag-v94-fit-active-37-step1800-optimizer.npz",
+        "sha256": "4328a692cbe1a1be461323a28926c962195ad841544ffb1a8766ff9f04b6ee86",
+        "size": 581256
+      },
+      "queue_peak_rss_mib": 292,
+      "queue_wall_s": 77.8355444589979,
+      "receipt": "reports/budget-dag-v94-fit-active-37.json.gz",
+      "receipt_sha256": "1e96147a3278ccac3f612b89732c39b6d89c33e4f0728dd5d46ccf7d2b8cef9e",
+      "weights": {
+        "path": "checkpoints/budget-dag-v94-fit-active-37-step1800-weights.npz",
+        "sha256": "d1d2d4c5e728bcd9a1d43f294950d29a4d2f007689d7b9fedc2490638e26f48d",
+        "size": 325837
+      }
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v94",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/budget-dag-v94-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_budget_v94_independent.json",
+        "--fixture-sha",
+        "567afb9403b2dcf8c81bf8f40abb66ebb84d742e94d1a804ecee1687e012a6f3",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-fresh-v94-37/result.json"
+      ],
+      "command": "audit_dag_budget_v94.py",
+      "cpu_s": 0.20717862899999995,
+      "job": "budget-dag-v94-fresh-v94-37",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 1.9438785460079089,
+      "receipt": "reports/budget-dag-v94-fresh-v94-37.json.gz",
+      "receipt_sha256": "0d0174136b2b4d5a84e4083fd6336c558a3fa5733b8a802bf7eee7b76e223301"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v90",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/joint-pointer-v90-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_budget_v94_independent.json",
+        "--fixture-sha",
+        "567afb9403b2dcf8c81bf8f40abb66ebb84d742e94d1a804ecee1687e012a6f3",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-fresh-v90-37/result.json"
+      ],
+      "command": "audit_dag_budget_v94.py",
+      "cpu_s": 0.22451896100000002,
+      "job": "budget-dag-v94-fresh-v90-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.9293350709922379,
+      "receipt": "reports/budget-dag-v94-fresh-v90-37.json.gz",
+      "receipt_sha256": "8cc96bd7b8a238d805f7fea8a26c1612597e2d039545724772aa5dbe28ec78d2"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v94",
+        "--seed",
+        "37",
+        "--cohort",
+        "train",
+        "--weights",
+        "../vm-math-neural-state/budget-dag-v94-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-train-v94-37/result.json"
+      ],
+      "command": "audit_dag_budget_v94.py",
+      "cpu_s": 2.976549422,
+      "job": "budget-dag-v94-train-v94-37",
+      "queue_peak_rss_mib": 227,
+      "queue_wall_s": 4.838883593998617,
+      "receipt": "reports/budget-dag-v94-train-v94-37.json.gz",
+      "receipt_sha256": "be34f3bfc869ecb8b9d33ba6375b32617c3e4e597eabd8b0a2918b0857bee86b"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v90",
+        "--seed",
+        "37",
+        "--cohort",
+        "train",
+        "--weights",
+        "../vm-math-neural-state/joint-pointer-v90-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-train-v90-37/result.json"
+      ],
+      "command": "audit_dag_budget_v94.py",
+      "cpu_s": 3.4794040859999997,
+      "job": "budget-dag-v94-train-v90-37",
+      "queue_peak_rss_mib": 228,
+      "queue_wall_s": 5.169724595994921,
+      "receipt": "reports/budget-dag-v94-train-v90-37.json.gz",
+      "receipt_sha256": "d21de6252d97268a2416e305f28793c59087112236142e73e4319fab847eec9b"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v94",
+        "--seed",
+        "37",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/budget-dag-v94-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-official-v94-37/result.json"
+      ],
+      "command": "audit_dag_budget_v94.py",
+      "cpu_s": 0.8413816169999999,
+      "job": "budget-dag-v94-official-v94-37",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 2.6429367210075725,
+      "receipt": "reports/budget-dag-v94-official-v94-37.json.gz",
+      "receipt_sha256": "b81476ca9599972a3e09c49127d2d140be600088e1e61611839cdb2a0f6681dc"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v94",
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/budget-dag-v94-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-asdiv-v94-37/result.json"
+      ],
+      "command": "audit_asdiv_dag_transfer_v93.py",
+      "cpu_s": 2.1270722079999995,
+      "job": "budget-dag-v94-asdiv-v94-37",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 3.8976620650064433,
+      "receipt": "reports/budget-dag-v94-asdiv-v94-37.json.gz",
+      "receipt_sha256": "b06c4c7250155af2955feb7ca9eb3fdedeff058bebb0cc1494248fc726a575a3"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--steps",
+        "1800",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parent-dir",
+        "../vm-math-neural-state/joint-pointer-v90-fit-active-83",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-fit-active-83"
+      ],
+      "command": "train_neural_dag_budget_v94.py",
+      "cpu_s": 74.02230305900001,
+      "job": "budget-dag-v94-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/budget-dag-v94-fit-active-83-step1800-optimizer.npz",
+        "sha256": "092a27b54e83677fddac3c852260d06a26f294518eb39344e05a32e2280e4226",
+        "size": 580476
+      },
+      "queue_peak_rss_mib": 293,
+      "queue_wall_s": 76.21994284399261,
+      "receipt": "reports/budget-dag-v94-fit-active-83.json.gz",
+      "receipt_sha256": "98f82fb4b711c64e3a48106e11bc44e21efa4aee4c6cf0a5d96cee951aee5cb3",
+      "weights": {
+        "path": "checkpoints/budget-dag-v94-fit-active-83-step1800-weights.npz",
+        "sha256": "1b0ad4537c522df96f5da5b009c4224e553a61a3bd64194e17ca096e3d32902a",
+        "size": 325842
+      }
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v94",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/budget-dag-v94-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_budget_v94_independent.json",
+        "--fixture-sha",
+        "567afb9403b2dcf8c81bf8f40abb66ebb84d742e94d1a804ecee1687e012a6f3",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-fresh-v94-83/result.json"
+      ],
+      "command": "audit_dag_budget_v94.py",
+      "cpu_s": 0.20543909799999993,
+      "job": "budget-dag-v94-fresh-v94-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 1.9138356960029341,
+      "receipt": "reports/budget-dag-v94-fresh-v94-83.json.gz",
+      "receipt_sha256": "c4336c8d646dc71bee6b0191ebe39807caa2242b1b330a5a76624ee6c338984d"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v90",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/joint-pointer-v90-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_budget_v94_independent.json",
+        "--fixture-sha",
+        "567afb9403b2dcf8c81bf8f40abb66ebb84d742e94d1a804ecee1687e012a6f3",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-fresh-v90-83/result.json"
+      ],
+      "command": "audit_dag_budget_v94.py",
+      "cpu_s": 0.2946076230000001,
+      "job": "budget-dag-v94-fresh-v90-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.9514004530064994,
+      "receipt": "reports/budget-dag-v94-fresh-v90-83.json.gz",
+      "receipt_sha256": "acda4d479faaa66904e15ecda4f756396ca276f764383f5dd2ca1519a42b70d4"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v94",
+        "--seed",
+        "83",
+        "--cohort",
+        "train",
+        "--weights",
+        "../vm-math-neural-state/budget-dag-v94-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-train-v94-83/result.json"
+      ],
+      "command": "audit_dag_budget_v94.py",
+      "cpu_s": 3.1853838240000005,
+      "job": "budget-dag-v94-train-v94-83",
+      "queue_peak_rss_mib": 228,
+      "queue_wall_s": 4.849350634001894,
+      "receipt": "reports/budget-dag-v94-train-v94-83.json.gz",
+      "receipt_sha256": "8e16b86c3641804a012eb11b8d8efe09c44941e2b3a2edcf1e4ea01cf70a4551"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v90",
+        "--seed",
+        "83",
+        "--cohort",
+        "train",
+        "--weights",
+        "../vm-math-neural-state/joint-pointer-v90-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-train-v90-83/result.json"
+      ],
+      "command": "audit_dag_budget_v94.py",
+      "cpu_s": 3.611882389,
+      "job": "budget-dag-v94-train-v90-83",
+      "queue_peak_rss_mib": 227,
+      "queue_wall_s": 5.162627261001035,
+      "receipt": "reports/budget-dag-v94-train-v90-83.json.gz",
+      "receipt_sha256": "44aba1d0b6013146fe3d48d917b0b80a5b0284c72785bf358235d712bab90841"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v94",
+        "--seed",
+        "83",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/budget-dag-v94-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-official-v94-83/result.json"
+      ],
+      "command": "audit_dag_budget_v94.py",
+      "cpu_s": 0.898441585,
+      "job": "budget-dag-v94-official-v94-83",
+      "queue_peak_rss_mib": 223,
+      "queue_wall_s": 2.63100382599805,
+      "receipt": "reports/budget-dag-v94-official-v94-83.json.gz",
+      "receipt_sha256": "79a9d357d0fb9cd4f9f8554302a8455c085d383a23f223421f462beb45f9e518"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v94",
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/budget-dag-v94-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-asdiv-v94-83/result.json"
+      ],
+      "command": "audit_asdiv_dag_transfer_v93.py",
+      "cpu_s": 2.123490083,
+      "job": "budget-dag-v94-asdiv-v94-83",
+      "queue_peak_rss_mib": 223,
+      "queue_wall_s": 4.187363885997911,
+      "receipt": "reports/budget-dag-v94-asdiv-v94-83.json.gz",
+      "receipt_sha256": "413b1956b0db48ea906e7145d04bdbdc49e20ed83367577ddbadbb63bf161cda"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "budget-dag-v94",
+        "--arms",
+        "active",
+        "--out",
+        "../vm-math-neural-state/budget-dag-v94-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.290083836,
+      "job": "budget-dag-v94-checkpoint-verify",
+      "queue_peak_rss_mib": 205,
+      "queue_wall_s": 2.030579836005927,
+      "receipt": "reports/budget-dag-v94-checkpoint-verify.json.gz",
+      "receipt_sha256": "3fb0a5253a16ad40a109dbc9b3ae8a1350101182270f188c756568e8478e7af3"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

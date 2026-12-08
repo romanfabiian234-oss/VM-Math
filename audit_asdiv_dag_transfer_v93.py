@@ -13,7 +13,7 @@ from neural_transfer_story import tokenize
 from experiment_queue import atomic
 
 TRAINERS={'v79':'train_neural_grounded_dag_v79','v88':'train_neural_dag_lexicon_v88',
-          'v90':'train_neural_dag_joint_pointers_v90','v92':'train_neural_dag_commutative_v92'}
+          'v90':'train_neural_dag_joint_pointers_v90','v92':'train_neural_dag_commutative_v92','v94':'train_neural_dag_budget_v94'}
 
 
 def run(a, *, score_override=None, outcome_note=None):
