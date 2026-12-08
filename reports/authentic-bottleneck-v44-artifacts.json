@@ -1,0 +1,104 @@
+{
+  "evidence": [
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-rank-v43-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_pair_rank_v43_independent.json",
+        "--fixture-sha",
+        "556f070a90b58ac733159fd1a9c4c8befd5ef1234b1f7cff81b48681bb1645aa",
+        "--out",
+        "../vm-math-neural-state/authentic-bottleneck-v44-active-37/result.json"
+      ],
+      "command": "audit_authentic_pipeline_bottleneck_v44.py",
+      "cpu_s": 1.1778159269999997,
+      "job": "authentic-bottleneck-v44-active-37",
+      "peak_rss_mib": 213,
+      "receipt": "reports/authentic-bottleneck-v44-active-37.json.gz",
+      "receipt_sha256": "4a0249b9560bb2baa1d514aab6e3913e9b696feb94780f26161bafee2af8b967",
+      "wall_s": 3.2364885980059626
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-rank-v43-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_pair_rank_v43_independent.json",
+        "--fixture-sha",
+        "556f070a90b58ac733159fd1a9c4c8befd5ef1234b1f7cff81b48681bb1645aa",
+        "--out",
+        "../vm-math-neural-state/authentic-bottleneck-v44-active-83/result.json"
+      ],
+      "command": "audit_authentic_pipeline_bottleneck_v44.py",
+      "cpu_s": 0.9508713979999999,
+      "job": "authentic-bottleneck-v44-active-83",
+      "peak_rss_mib": 214,
+      "receipt": "reports/authentic-bottleneck-v44-active-83.json.gz",
+      "receipt_sha256": "18b217544eb74d94409c005f637145d8b9a43675cfbb28c88c25324ea89a3d2d",
+      "wall_s": 2.8775303090078523
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-rank-v43-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_pair_rank_v43_independent.json",
+        "--fixture-sha",
+        "556f070a90b58ac733159fd1a9c4c8befd5ef1234b1f7cff81b48681bb1645aa",
+        "--out",
+        "../vm-math-neural-state/authentic-bottleneck-v44-detached-37/result.json"
+      ],
+      "command": "audit_authentic_pipeline_bottleneck_v44.py",
+      "cpu_s": 0.8206759130000001,
+      "job": "authentic-bottleneck-v44-detached-37",
+      "peak_rss_mib": 214,
+      "receipt": "reports/authentic-bottleneck-v44-detached-37.json.gz",
+      "receipt_sha256": "bc9ab805e9d88b1c67746a3467fcd00470f94cee483395cdc7d35d4ccd90c136",
+      "wall_s": 2.8682484019955155
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-rank-v43-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_pair_rank_v43_independent.json",
+        "--fixture-sha",
+        "556f070a90b58ac733159fd1a9c4c8befd5ef1234b1f7cff81b48681bb1645aa",
+        "--out",
+        "../vm-math-neural-state/authentic-bottleneck-v44-detached-83/result.json"
+      ],
+      "command": "audit_authentic_pipeline_bottleneck_v44.py",
+      "cpu_s": 0.7412823450000001,
+      "job": "authentic-bottleneck-v44-detached-83",
+      "peak_rss_mib": 213,
+      "receipt": "reports/authentic-bottleneck-v44-detached-83.json.gz",
+      "receipt_sha256": "4f888e9134fc0a2ba8bf9b237b78bc129b711361e16bd397d3bf0704601d2c90",
+      "wall_s": 2.5116757710056845
+    }
+  ]
+}

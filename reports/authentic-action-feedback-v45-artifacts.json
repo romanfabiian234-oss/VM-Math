@@ -1,0 +1,381 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-fit-active-37"
+      ],
+      "command": "train_neural_authentic_action_feedback_v45.py",
+      "cpu_s": 61.019508116000004,
+      "intermediate_step300": {
+        "path": "checkpoints/authentic-action-feedback-v45-fit-active-37-step300-weights.npz",
+        "sha256": "577d4c37e3032d05da407886bdb866ca0aed22842424b382c32dbe4f3ef7f015",
+        "size": 314361
+      },
+      "job": "authentic-action-feedback-v45-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/authentic-action-feedback-v45-fit-active-37-step650-optimizer.npz",
+        "sha256": "851831edc09737cbf38d868f70bd452ce171c224f07c6f02347a8de70a82cd28",
+        "size": 595492
+      },
+      "queue_peak_rss_mib": 305,
+      "queue_wall_s": 63.36523461500474,
+      "receipt": "reports/authentic-action-feedback-v45-fit-active-37.json.gz",
+      "receipt_sha256": "c448276a310a911576fa11bb737b453372e703fc0f14cf05bb89573ef6f5ed9c",
+      "weights": {
+        "path": "checkpoints/authentic-action-feedback-v45-fit-active-37-step650-weights.npz",
+        "sha256": "90d6811440da62b26f3d4ae19b4b54255832aabb6b7a9eaec5649241c24f8294",
+        "size": 314387
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-action-feedback-v45-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_action_feedback_v45_independent.json",
+        "--fixture-sha",
+        "cf0338a3a1841f1cb1a30a42bda846cfc5692569b29a9de0510bbdd4fd031f0a",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-audit-blind-active-37/result.json",
+        "--matched"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.656713975,
+      "job": "authentic-action-feedback-v45-audit-blind-active-37",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.5658196510048583,
+      "receipt": "reports/authentic-action-feedback-v45-audit-blind-active-37.json.gz",
+      "receipt_sha256": "0fd1d9a909f844cfa291f76a9fb9e1c205891c0b57224d495c4acdd8c5b41f66"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-action-feedback-v45-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_pair_rank_v43_independent.json",
+        "--fixture-sha",
+        "556f070a90b58ac733159fd1a9c4c8befd5ef1234b1f7cff81b48681bb1645aa",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-audit-prior-active-37/result.json"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.6400614170000001,
+      "job": "authentic-action-feedback-v45-audit-prior-active-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.201060741004767,
+      "receipt": "reports/authentic-action-feedback-v45-audit-prior-active-37.json.gz",
+      "receipt_sha256": "9a45c6622f69969a8589321a8007052c3ca1cb780aba27bf02a65a67d275d6ca"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-fit-active-83"
+      ],
+      "command": "train_neural_authentic_action_feedback_v45.py",
+      "cpu_s": 60.108314844999995,
+      "intermediate_step300": {
+        "path": "checkpoints/authentic-action-feedback-v45-fit-active-83-step300-weights.npz",
+        "sha256": "6d4c3e9b113651652fdbd7f2690bc192deab64e15747f24c76289210a0e631f8",
+        "size": 314282
+      },
+      "job": "authentic-action-feedback-v45-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/authentic-action-feedback-v45-fit-active-83-step650-optimizer.npz",
+        "sha256": "16cdb3b6c1e9fe1edf2b6985b51d57701334c57460322e0416f2023ea50080c4",
+        "size": 595833
+      },
+      "queue_peak_rss_mib": 306,
+      "queue_wall_s": 62.21563185899868,
+      "receipt": "reports/authentic-action-feedback-v45-fit-active-83.json.gz",
+      "receipt_sha256": "e76785bb3dd666fd70c02bc41f1ccca256797245d4c7604e177b671f5c70071e",
+      "weights": {
+        "path": "checkpoints/authentic-action-feedback-v45-fit-active-83-step650-weights.npz",
+        "sha256": "447cb418a0128cb77da0ee0c21aa172bff754b2bbc803c495ce984470dc36d43",
+        "size": 314329
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-action-feedback-v45-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_action_feedback_v45_independent.json",
+        "--fixture-sha",
+        "cf0338a3a1841f1cb1a30a42bda846cfc5692569b29a9de0510bbdd4fd031f0a",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-audit-blind-active-83/result.json",
+        "--matched"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.758898034,
+      "job": "authentic-action-feedback-v45-audit-blind-active-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.567472536000423,
+      "receipt": "reports/authentic-action-feedback-v45-audit-blind-active-83.json.gz",
+      "receipt_sha256": "928a8d11ff3e6a0886886ace0ba7783f5f0bb837981b2a3f196b93760e44a059"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-action-feedback-v45-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_pair_rank_v43_independent.json",
+        "--fixture-sha",
+        "556f070a90b58ac733159fd1a9c4c8befd5ef1234b1f7cff81b48681bb1645aa",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-audit-prior-active-83/result.json"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.5509681720000001,
+      "job": "authentic-action-feedback-v45-audit-prior-active-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.572727777995169,
+      "receipt": "reports/authentic-action-feedback-v45-audit-prior-active-83.json.gz",
+      "receipt_sha256": "86e61252dcaa5936ae440d13005f19ef9eed4cd6c28344b54b2eb7fd2443620c"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-fit-detached-37"
+      ],
+      "command": "train_neural_authentic_action_feedback_v45.py",
+      "cpu_s": 65.275043867,
+      "intermediate_step300": {
+        "path": "checkpoints/authentic-action-feedback-v45-fit-detached-37-step300-weights.npz",
+        "sha256": "1c8f462ecadd951895c5801d810b8ec742b30a8bc659e53e91bf96847be97e58",
+        "size": 314379
+      },
+      "job": "authentic-action-feedback-v45-fit-detached-37",
+      "optimizer": {
+        "path": "checkpoints/authentic-action-feedback-v45-fit-detached-37-step650-optimizer.npz",
+        "sha256": "b4f62edf1daba8709772428dabca8a015c61e921208e597ca902316b002d2133",
+        "size": 595464
+      },
+      "queue_peak_rss_mib": 305,
+      "queue_wall_s": 67.36527906499396,
+      "receipt": "reports/authentic-action-feedback-v45-fit-detached-37.json.gz",
+      "receipt_sha256": "501c98d20b8e90de364956175866285ee800d43c1252fb5ee8a98a03e795878f",
+      "weights": {
+        "path": "checkpoints/authentic-action-feedback-v45-fit-detached-37-step650-weights.npz",
+        "sha256": "01423eeefc9b3e0aa966981b87408e457a9c3fcaf3966a2621306849d555e471",
+        "size": 314347
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-action-feedback-v45-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_action_feedback_v45_independent.json",
+        "--fixture-sha",
+        "cf0338a3a1841f1cb1a30a42bda846cfc5692569b29a9de0510bbdd4fd031f0a",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-audit-blind-detached-37/result.json",
+        "--matched"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.8022029669999999,
+      "job": "authentic-action-feedback-v45-audit-blind-detached-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.227561394989607,
+      "receipt": "reports/authentic-action-feedback-v45-audit-blind-detached-37.json.gz",
+      "receipt_sha256": "7a42967164d301fc4d025fea4a2d5ff77d2a7c7c4de2b30c48404787065f5f16"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-action-feedback-v45-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_pair_rank_v43_independent.json",
+        "--fixture-sha",
+        "556f070a90b58ac733159fd1a9c4c8befd5ef1234b1f7cff81b48681bb1645aa",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-audit-prior-detached-37/result.json"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.9332196149999998,
+      "job": "authentic-action-feedback-v45-audit-prior-detached-37",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.964658238008269,
+      "receipt": "reports/authentic-action-feedback-v45-audit-prior-detached-37.json.gz",
+      "receipt_sha256": "96e8cde98fd466eab160618c922617edee9392231c1a305215432a5838b7472a"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-fit-detached-83"
+      ],
+      "command": "train_neural_authentic_action_feedback_v45.py",
+      "cpu_s": 64.727266763,
+      "intermediate_step300": {
+        "path": "checkpoints/authentic-action-feedback-v45-fit-detached-83-step300-weights.npz",
+        "sha256": "060b70f06ad8adc2e138abde9856541930df8f2d56fe5637bf96c1714bd6601c",
+        "size": 314289
+      },
+      "job": "authentic-action-feedback-v45-fit-detached-83",
+      "optimizer": {
+        "path": "checkpoints/authentic-action-feedback-v45-fit-detached-83-step650-optimizer.npz",
+        "sha256": "f98ec9e42593e6106f179cebf62ce8f96816854259d00d01b4ccd9aae889b62c",
+        "size": 595436
+      },
+      "queue_peak_rss_mib": 305,
+      "queue_wall_s": 66.71746478699788,
+      "receipt": "reports/authentic-action-feedback-v45-fit-detached-83.json.gz",
+      "receipt_sha256": "5206b717367bdcb30ddcd277401bc6adb1a80a4bfa548e002eb6bc2299c4c341",
+      "weights": {
+        "path": "checkpoints/authentic-action-feedback-v45-fit-detached-83-step650-weights.npz",
+        "sha256": "d7edf6fe84956b1ed720f6ced3ab4e883575da89c1ba8669ebb58bb7d49558f5",
+        "size": 314318
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-action-feedback-v45-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_action_feedback_v45_independent.json",
+        "--fixture-sha",
+        "cf0338a3a1841f1cb1a30a42bda846cfc5692569b29a9de0510bbdd4fd031f0a",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-audit-blind-detached-83/result.json",
+        "--matched"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 1.1368759370000001,
+      "job": "authentic-action-feedback-v45-audit-blind-detached-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.961446008994244,
+      "receipt": "reports/authentic-action-feedback-v45-audit-blind-detached-83.json.gz",
+      "receipt_sha256": "42e7fbb0e83ed3df82505b99c76d36ab564780fd8fd12b06e8ca41f5db5140ba"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-action-feedback-v45-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_pair_rank_v43_independent.json",
+        "--fixture-sha",
+        "556f070a90b58ac733159fd1a9c4c8befd5ef1234b1f7cff81b48681bb1645aa",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-audit-prior-detached-83/result.json"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.6097991409999999,
+      "job": "authentic-action-feedback-v45-audit-prior-detached-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.5733728100021835,
+      "receipt": "reports/authentic-action-feedback-v45-audit-prior-detached-83.json.gz",
+      "receipt_sha256": "9c3de22fb34204e381da4e043cb702cf6ac87051ce15a8802e43fa0578c7bdd6"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "authentic-action-feedback-v45",
+        "--arms",
+        "active",
+        "detached",
+        "--out",
+        "../vm-math-neural-state/authentic-action-feedback-v45-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.36934359500000014,
+      "job": "authentic-action-feedback-v45-checkpoint-verify",
+      "queue_peak_rss_mib": 208,
+      "queue_wall_s": 2.2091010710137198,
+      "receipt": "reports/authentic-action-feedback-v45-checkpoint-verify.json.gz",
+      "receipt_sha256": "13baa5ef444146af71d110e9fdcba6f34c2a2a0aca7eac259ea25510a3a21827"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}
