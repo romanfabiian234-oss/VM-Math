@@ -23,6 +23,7 @@ class TestPortableCPUState(unittest.TestCase):
                 state=dict(step=1, model=model.state_dict(), optimizer=opt.state_dict(), contract=contract, history=[])
                 if seed is not None:
                     state["rng"]=torch.Generator().manual_seed(seed).get_state()
+                    state["warmup_metrics"]={"steps":1200,"cpu_seconds":1.5,"tensors":["word","char"]}
                 torch.save(state,p/"native.pt")
                 np.savez_compressed(p/"weights.npz",metadata=np.asarray(json.dumps(contract)),
                                      **{k:v.numpy() for k,v in model.state_dict().items()})

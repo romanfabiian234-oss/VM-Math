@@ -70,6 +70,11 @@ def dump(native,weights,destination):
               optimizer_groups=opt["param_groups"])
     if rng is not None:
         info["has_cpu_rng"]=True
+    if "warmup_metrics" in source:
+        metrics=source["warmup_metrics"]
+        if not isinstance(metrics,dict):
+            raise ValueError("warmup metrics must be a JSON object")
+        info["warmup_metrics"]=metrics
     tmp=destination.with_suffix(".tmp")
     with tmp.open("wb") as f:
         np.savez_compressed(f,**data,metadata=np.asarray(json.dumps(info,sort_keys=True,allow_nan=False)))
@@ -111,6 +116,10 @@ def restore(weights,portable,destination):
                  history=meta["history"],contract=contract)
         if has_rng:
             out["rng"]=torch.from_numpy(_checked_rng(z[RNG_KEY]).copy())
+        if "warmup_metrics" in meta:
+            if not isinstance(meta["warmup_metrics"],dict):
+                raise ValueError("invalid warmup metrics")
+            out["warmup_metrics"]=meta["warmup_metrics"]
     save(destination,out)
 
 

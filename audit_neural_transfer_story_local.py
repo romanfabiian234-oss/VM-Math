@@ -80,9 +80,12 @@ def run(a):
     version=getattr(a,"router_version",3)
     if a.mode=="model":
         from neural_transfer_story_local_roles import choose
-        if version==4:
+        if version in (4,5):
             from neural_transfer_story_subword import collate
-            from train_neural_transfer_story_subword_v4 import load_model
+            if version==5:
+                from train_neural_transfer_story_warmup_v5 import load_model
+            else:
+                from train_neural_transfer_story_subword_v4 import load_model
         else:
             from neural_transfer_story_local_roles import collate
             from train_neural_transfer_story_local_v3 import load_model
@@ -91,7 +94,7 @@ def run(a):
 
         def score(text,*,require_answerable):
             with torch.inference_mode():
-                tokens=collate([text],arm=cfg["arm"]) if version==4 else collate([text])
+                tokens=collate([text],arm=("shared" if version==5 else cfg["arm"])) if version in (4,5) else collate([text])
                 logits=net(**tokens)
                 return choose(logits,num_count=len(DECIMAL.findall(text)),
                               require_answerable=require_answerable)
@@ -121,7 +124,7 @@ if __name__=="__main__":
     p=ArgumentParser(description=__doc__)
     p.add_argument("--seed",type=int,required=True,choices=(37,83))
     p.add_argument("--weights",type=Path)
-    p.add_argument("--router-version",type=int,choices=(3,4),default=3)
+    p.add_argument("--router-version",type=int,choices=(3,4,5),default=3)
     p.add_argument("--executor",type=Path,required=True)
     p.add_argument("--fixture",type=Path)
     p.add_argument("--fixture-sha")
