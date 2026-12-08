@@ -58,7 +58,7 @@ if __name__=="__main__":
     p.add_argument("--root",required=True,type=Path)
     p.add_argument("--name",required=True)
     p.add_argument("--out",required=True,type=Path)
-    p.add_argument("--arms",nargs="+",choices=("linked","detached","aligned","permuted","full","swapped","permuted"),
+    p.add_argument("--arms",nargs="+",choices=("linked","detached","aligned","permuted","full","swapped","permuted","hard","easy","shuffled"),
                    default=("linked","detached"))
     p.add_argument("--fit-group",choices=("original","variation","mixture"))
     p.add_argument("--threads",type=int,choices=(1,),default=1)

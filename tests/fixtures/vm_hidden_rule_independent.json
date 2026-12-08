@@ -1,0 +1,2893 @@
+{
+  "schema": "vm_hidden_rule_independent/v1",
+  "rows": [
+    {
+      "id": "hidden-rule-01-a",
+      "parent": "hidden-rule-01",
+      "demos": [
+        [
+          [
+            -2,
+            -2,
+            -2
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          1
+        ]
+      ],
+      "query": [
+        -1,
+        -2,
+        -1
+      ],
+      "answer": -2,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 2,
+      "rule_id": "cb671230fc3075dd",
+      "audit_orbit_sha256": "ef016ed55a1ce57c518a698369ece9840e9803326c1028e8995bac7ee9ee2bb7",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "zero",
+        "le",
+        6,
+        7
+      ],
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-rule-01-b",
+      "parent": "hidden-rule-01",
+      "demos": [
+        [
+          [
+            -2,
+            -2,
+            -2
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          1
+        ]
+      ],
+      "query": [
+        -1,
+        -2,
+        -1
+      ],
+      "answer": 3,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 2,
+      "rule_id": "8e9eefa082753cd4",
+      "audit_orbit_sha256": "d2157b4664ccc499e6709bb17bc492f0ad272580ff279d1fcc911ff6071acdb6",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "le",
+        6,
+        3
+      ],
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-rule-02-a",
+      "parent": "hidden-rule-02",
+      "demos": [
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            -1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -2,
+            -1
+          ],
+          0
+        ]
+      ],
+      "query": [
+        1,
+        -1,
+        -2
+      ],
+      "answer": 0,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 4,
+      "rule_id": "15454e704fcb2c05",
+      "audit_orbit_sha256": "fc9a595f2c02219b84d71dfc40d5e0e5e6981ef8a6ad66d3bc5a5aa324853525",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "other",
+        "le",
+        3,
+        7
+      ],
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-rule-02-b",
+      "parent": "hidden-rule-02",
+      "demos": [
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -2,
+            -1
+          ],
+          0
+        ]
+      ],
+      "query": [
+        1,
+        -1,
+        -2
+      ],
+      "answer": -1,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 7,
+      "rule_id": "336dea6a5d9d387e",
+      "audit_orbit_sha256": "e93ba3ffedba13fa62a3b00eefd048241eadb486bd3176b4e3c9d279f5c6a643",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "other",
+        "eq",
+        2,
+        0
+      ],
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-rule-03-a",
+      "parent": "hidden-rule-03",
+      "demos": [
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            2,
+            2
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            1,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            -2,
+            -2,
+            0
+          ],
+          -2
+        ]
+      ],
+      "query": [
+        -2,
+        2,
+        -1
+      ],
+      "answer": -3,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 4,
+      "rule_id": "0cad859ab1f6c8fe",
+      "audit_orbit_sha256": "d5bb92ba31c763eb665ea37d63ef151bf0a5b92164d74a583571ea8000e8de84",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "other",
+        "eq",
+        1,
+        0
+      ],
+      "audit_informative_branches": [
+        5,
+        1
+      ]
+    },
+    {
+      "id": "hidden-rule-03-b",
+      "parent": "hidden-rule-03",
+      "demos": [
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            -1,
+            2,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            2,
+            2
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            1,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            -2,
+            -2,
+            0
+          ],
+          -2
+        ]
+      ],
+      "query": [
+        -2,
+        2,
+        -1
+      ],
+      "answer": -2,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 1,
+      "rule_id": "fdd58b94bf84aebc",
+      "audit_orbit_sha256": "f9dae90d4192fff0b16acfe6d95fb2dae2da9173ec4115f66f673adc541b2dd6",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "other",
+        "lt",
+        7,
+        4
+      ],
+      "audit_informative_branches": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "hidden-rule-04-a",
+      "parent": "hidden-rule-04",
+      "demos": [
+        [
+          [
+            -2,
+            2,
+            -1
+          ],
+          -3
+        ],
+        [
+          [
+            -1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            -2,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            2
+          ],
+          -3
+        ]
+      ],
+      "query": [
+        1,
+        0,
+        2
+      ],
+      "answer": -1,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 2,
+      "rule_id": "7cc3a572fa53e899",
+      "audit_orbit_sha256": "f8b2198210bcdf84dfb9d4841813a81c0db8d4247f905fdcaf99fdd23c144ff8",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "other",
+        "lt",
+        4,
+        0
+      ],
+      "audit_informative_branches": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "hidden-rule-04-b",
+      "parent": "hidden-rule-04",
+      "demos": [
+        [
+          [
+            -2,
+            2,
+            -1
+          ],
+          -3
+        ],
+        [
+          [
+            -1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            -2,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            2
+          ],
+          4
+        ]
+      ],
+      "query": [
+        1,
+        0,
+        2
+      ],
+      "answer": 3,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 4,
+      "rule_id": "1290b15f14bcd6b7",
+      "audit_orbit_sha256": "e8d161823cf67047667342c802e01c2e4fca716c4eac947f97570bd06f047c4b",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "zero",
+        "le",
+        3,
+        2
+      ],
+      "audit_informative_branches": [
+        5,
+        2
+      ]
+    },
+    {
+      "id": "hidden-rule-05-a",
+      "parent": "hidden-rule-05",
+      "demos": [
+        [
+          [
+            -1,
+            0,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            -2,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            1,
+            -1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          2
+        ]
+      ],
+      "query": [
+        1,
+        2,
+        -2
+      ],
+      "answer": 3,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 7,
+      "rule_id": "df198fd087333577",
+      "audit_orbit_sha256": "daf47811d1eecc02820d7d7070c62878340d83da0a69210c8f61ac359def5e6f",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "other",
+        "lt",
+        2,
+        0
+      ],
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-rule-05-b",
+      "parent": "hidden-rule-05",
+      "demos": [
+        [
+          [
+            -1,
+            0,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            -2,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            1,
+            -1,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          2
+        ]
+      ],
+      "query": [
+        1,
+        2,
+        -2
+      ],
+      "answer": -1,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 2,
+      "rule_id": "da1da5fac8371007",
+      "audit_orbit_sha256": "faf8e1600c30b3c007225060cea2bb4d33171b4ee49059165a80ca044aeb981d",
+      "audit_rule": [
+        1,
+        0,
+        2,
+        "-",
+        "zero",
+        "lt",
+        7,
+        5
+      ],
+      "audit_informative_branches": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "hidden-rule-06-a",
+      "parent": "hidden-rule-06",
+      "demos": [
+        [
+          [
+            -1,
+            -2,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            1,
+            -2
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            -1,
+            0
+          ],
+          0
+        ]
+      ],
+      "query": [
+        0,
+        1,
+        0
+      ],
+      "answer": 1,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 7,
+      "rule_id": "c9439c322d16990a",
+      "audit_orbit_sha256": "d8e1dbcb9d4def37ed2295d24bc08b3017f0a7ed3ff3630b99c2071f23ef8a1b",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "zero",
+        "le",
+        4,
+        0
+      ],
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-rule-06-b",
+      "parent": "hidden-rule-06",
+      "demos": [
+        [
+          [
+            -1,
+            -2,
+            1
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            1,
+            -2
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            -1,
+            0
+          ],
+          0
+        ]
+      ],
+      "query": [
+        0,
+        1,
+        0
+      ],
+      "answer": 0,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 1,
+      "rule_id": "616b6d95ff5b5d68",
+      "audit_orbit_sha256": "dd3084c23375f8ab603623495c2af7b1cb1f9aa028f88f9f0c9dfe364f09ce6c",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "zero",
+        "eq",
+        4,
+        0
+      ],
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-rule-07-a",
+      "parent": "hidden-rule-07",
+      "demos": [
+        [
+          [
+            2,
+            0,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            1,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            -1,
+            0,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            -1,
+            1
+          ],
+          3
+        ]
+      ],
+      "query": [
+        2,
+        -1,
+        -1
+      ],
+      "answer": 3,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 2,
+      "rule_id": "937ac4bd6f20503d",
+      "audit_orbit_sha256": "ed35670e3a89a1a40f533f40dbf7d483179982c8ff054e0b366479d704be15b5",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "other",
+        "le",
+        5,
+        1
+      ],
+      "audit_informative_branches": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "hidden-rule-07-b",
+      "parent": "hidden-rule-07",
+      "demos": [
+        [
+          [
+            2,
+            0,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            1,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            -1,
+            0,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            1
+          ],
+          3
+        ]
+      ],
+      "query": [
+        2,
+        -1,
+        -1
+      ],
+      "answer": 1,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 5,
+      "rule_id": "7d1abc14a70a4eec",
+      "audit_orbit_sha256": "fa16d87bda8bdf7f71b142ef7ec05220f98aa0c736bae0c7dbbfe64837286a03",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "zero",
+        "eq",
+        2,
+        0
+      ],
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-rule-08-a",
+      "parent": "hidden-rule-08",
+      "demos": [
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -2,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            -2,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            0,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            -1,
+            1,
+            -1
+          ],
+          2
+        ]
+      ],
+      "query": [
+        -1,
+        1,
+        1
+      ],
+      "answer": 2,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 2,
+      "rule_id": "ac99224629f83567",
+      "audit_orbit_sha256": "f55ca101c422d8128eb3e5f033173c108161cf75b68962da7841b61030a4ac93",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "other",
+        "eq",
+        6,
+        5
+      ],
+      "audit_informative_branches": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "hidden-rule-08-b",
+      "parent": "hidden-rule-08",
+      "demos": [
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -2,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            -2,
+            0
+          ],
+          -4
+        ],
+        [
+          [
+            1,
+            0,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            -1,
+            1,
+            -1
+          ],
+          2
+        ]
+      ],
+      "query": [
+        -1,
+        1,
+        1
+      ],
+      "answer": 0,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 3,
+      "rule_id": "31c1a579ad2db095",
+      "audit_orbit_sha256": "e85f5a5124434debf7e0decbb78fb1137aeaaf7e6aef57862b83d98751b91644",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "other",
+        "lt",
+        4,
+        2
+      ],
+      "audit_informative_branches": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "hidden-rule-09-a",
+      "parent": "hidden-rule-09",
+      "demos": [
+        [
+          [
+            2,
+            -2,
+            -2
+          ],
+          3
+        ],
+        [
+          [
+            -1,
+            -1,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          3
+        ]
+      ],
+      "query": [
+        -2,
+        -2,
+        0
+      ],
+      "answer": 3,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 3,
+      "rule_id": "8c1f137164a87253",
+      "audit_orbit_sha256": "ce9b8daa6c32112da0ff774710a0f897ac51283850d93f32d362ba6dc281bfe4",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "other",
+        "lt",
+        4,
+        6
+      ],
+      "audit_informative_branches": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "hidden-rule-09-b",
+      "parent": "hidden-rule-09",
+      "demos": [
+        [
+          [
+            2,
+            -2,
+            -2
+          ],
+          3
+        ],
+        [
+          [
+            -1,
+            -1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          3
+        ]
+      ],
+      "query": [
+        -2,
+        -2,
+        0
+      ],
+      "answer": -1,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 6,
+      "rule_id": "e5d9df9c9fd59a40",
+      "audit_orbit_sha256": "e5d9df9c9fd59a40bf6a07d7d7283c245e6d32d55d5d79df1b36f9dbf25662e5",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "other",
+        "le",
+        5,
+        6
+      ],
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-rule-10-a",
+      "parent": "hidden-rule-10",
+      "demos": [
+        [
+          [
+            -1,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            2,
+            2
+          ],
+          4
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            -1
+          ],
+          -3
+        ]
+      ],
+      "query": [
+        1,
+        -2,
+        -2
+      ],
+      "answer": -3,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 9,
+      "rule_id": "8e4762c4053c91c4",
+      "audit_orbit_sha256": "e05a74e06317a0c3e48804cbcabc3c1b29324b72fc8434cb3ffa39312fcf4356",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "other",
+        "lt",
+        0,
+        4
+      ],
+      "audit_informative_branches": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "hidden-rule-10-b",
+      "parent": "hidden-rule-10",
+      "demos": [
+        [
+          [
+            -1,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            2,
+            2
+          ],
+          4
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            -1
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        1,
+        -2,
+        -2
+      ],
+      "answer": 0,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 4,
+      "rule_id": "a839db83ecec6180",
+      "audit_orbit_sha256": "ff0b9e686087646c8096519cba2bd7395ea962838ae0e081d3d84041b42fed24",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "other",
+        "lt",
+        6,
+        2
+      ],
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-rule-11-a",
+      "parent": "hidden-rule-11",
+      "demos": [
+        [
+          [
+            -1,
+            -2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            1,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            0,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            -1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            -2
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        2,
+        0,
+        1
+      ],
+      "answer": 0,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 1,
+      "rule_id": "6444559df192c6b6",
+      "audit_orbit_sha256": "df744614277036fb0a4bb00be9a6cad62ab948b5552200aba06b5ceed0cc4a6a",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "zero",
+        "lt",
+        1,
+        7
+      ],
+      "audit_informative_branches": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "hidden-rule-11-b",
+      "parent": "hidden-rule-11",
+      "demos": [
+        [
+          [
+            -1,
+            -2,
+            2
+          ],
+          -3
+        ],
+        [
+          [
+            -2,
+            1,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            0,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            -1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            -2
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        2,
+        0,
+        1
+      ],
+      "answer": 2,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 5,
+      "rule_id": "53db94a62ebd4076",
+      "audit_orbit_sha256": "e9717ab8fe8cd0df4cf2ebbe59c23f00067abc221ec86b451cd773b16e4a001b",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "lt",
+        6,
+        0
+      ],
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-rule-12-a",
+      "parent": "hidden-rule-12",
+      "demos": [
+        [
+          [
+            -1,
+            2,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            0,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            -2,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            -1
+          ],
+          2
+        ]
+      ],
+      "query": [
+        2,
+        -2,
+        1
+      ],
+      "answer": 1,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 6,
+      "rule_id": "498bd52e99fc47c5",
+      "audit_orbit_sha256": "d4fc4140c979fefdb9327d8fe4a6e21ea515d944ededb86e4307eaa5f02b3412",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "zero",
+        "lt",
+        5,
+        1
+      ],
+      "audit_informative_branches": [
+        6,
+        1
+      ]
+    },
+    {
+      "id": "hidden-rule-12-b",
+      "parent": "hidden-rule-12",
+      "demos": [
+        [
+          [
+            -1,
+            2,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            0,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            -2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            -1
+          ],
+          2
+        ]
+      ],
+      "query": [
+        2,
+        -2,
+        1
+      ],
+      "answer": 4,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 3,
+      "rule_id": "d1cc578df44f17c8",
+      "audit_orbit_sha256": "d1cc578df44f17c89ebd5be3aacb47a3a5b511c2296b56f6cb3c8800c4c0c2a0",
+      "audit_rule": [
+        1,
+        0,
+        2,
+        "-",
+        "other",
+        "le",
+        4,
+        3
+      ],
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-rule-13-a",
+      "parent": "hidden-rule-13",
+      "demos": [
+        [
+          [
+            1,
+            1,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            -2,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -2,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            2,
+            1
+          ],
+          3
+        ]
+      ],
+      "query": [
+        0,
+        1,
+        2
+      ],
+      "answer": 1,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 5,
+      "rule_id": "13f946d2f5ec1484",
+      "audit_orbit_sha256": "f2da1830be1756c5ee0334591b5f17de337c15ad7ce2f41b9cc6526f41d672c8",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "other",
+        "eq",
+        3,
+        6
+      ],
+      "audit_informative_branches": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "hidden-rule-13-b",
+      "parent": "hidden-rule-13",
+      "demos": [
+        [
+          [
+            1,
+            1,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            -2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -2,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            2,
+            1
+          ],
+          3
+        ]
+      ],
+      "query": [
+        0,
+        1,
+        2
+      ],
+      "answer": -1,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 1,
+      "rule_id": "125e4eb8b3ca22e1",
+      "audit_orbit_sha256": "fd6d3ec5e74f77ea1175ae5a1a226772fb5e5894cfbf7c280fe6b7bf7e1b54c7",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "eq",
+        5,
+        1
+      ],
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-rule-14-a",
+      "parent": "hidden-rule-14",
+      "demos": [
+        [
+          [
+            -2,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            -2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            -1,
+            2
+          ],
+          -3
+        ],
+        [
+          [
+            -1,
+            1,
+            2
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          1
+        ]
+      ],
+      "query": [
+        2,
+        0,
+        2
+      ],
+      "answer": 1,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 1,
+      "rule_id": "bf1122f47a7d0ff2",
+      "audit_orbit_sha256": "db13b5212526ca9cc193dc0fa184f5cc7f32645f64eb68dee0df70ef5f1afe42",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "lt",
+        3,
+        7
+      ],
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-rule-14-b",
+      "parent": "hidden-rule-14",
+      "demos": [
+        [
+          [
+            -2,
+            -1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            -2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            -1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            1,
+            2
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            1,
+            2
+          ],
+          1
+        ]
+      ],
+      "query": [
+        2,
+        0,
+        2
+      ],
+      "answer": 2,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 4,
+      "rule_id": "d50462aea85059ca",
+      "audit_orbit_sha256": "d729c22b7551e674d1713d4e71f14a7d414aa7434019365cd34b907fa43beb4f",
+      "audit_rule": [
+        1,
+        0,
+        2,
+        "-",
+        "other",
+        "le",
+        4,
+        5
+      ],
+      "audit_informative_branches": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "hidden-rule-15-a",
+      "parent": "hidden-rule-15",
+      "demos": [
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            -2,
+            -2
+          ],
+          4
+        ],
+        [
+          [
+            -2,
+            2,
+            2
+          ],
+          -4
+        ],
+        [
+          [
+            -2,
+            -2,
+            0
+          ],
+          -3
+        ],
+        [
+          [
+            0,
+            -2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -2,
+            -2
+          ],
+          3
+        ]
+      ],
+      "query": [
+        -1,
+        0,
+        2
+      ],
+      "answer": -3,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 3,
+      "rule_id": "e9a3b7cb0050eca1",
+      "audit_orbit_sha256": "e9a3b7cb0050eca1a4f321df90cabf54a54074921866a3ed14867df620ade8f7",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "other",
+        "eq",
+        7,
+        1
+      ],
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-rule-15-b",
+      "parent": "hidden-rule-15",
+      "demos": [
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            -2,
+            -2
+          ],
+          4
+        ],
+        [
+          [
+            -2,
+            2,
+            2
+          ],
+          -4
+        ],
+        [
+          [
+            -2,
+            -2,
+            0
+          ],
+          -3
+        ],
+        [
+          [
+            0,
+            -2,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            -2,
+            -2
+          ],
+          3
+        ]
+      ],
+      "query": [
+        -1,
+        0,
+        2
+      ],
+      "answer": -1,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 4,
+      "rule_id": "950965792c9b95b8",
+      "audit_orbit_sha256": "fad11df1e3d0a7238b75dcdee4431895bc330ff35fbbd9df6705268b57fb41f1",
+      "audit_rule": [
+        1,
+        0,
+        2,
+        "-",
+        "other",
+        "eq",
+        7,
+        4
+      ],
+      "audit_informative_branches": [
+        5,
+        1
+      ]
+    },
+    {
+      "id": "hidden-rule-16-a",
+      "parent": "hidden-rule-16",
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1,
+            -2
+          ],
+          3
+        ]
+      ],
+      "query": [
+        -2,
+        1,
+        2
+      ],
+      "answer": -1,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 8,
+      "rule_id": "857de3b38e35f29f",
+      "audit_orbit_sha256": "df4988a3d7b3128500333d8a1546de726972dfbdb6af8f029263fc573ccbf416",
+      "audit_rule": [
+        1,
+        0,
+        2,
+        "-",
+        "other",
+        "lt",
+        0,
+        1
+      ],
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-rule-16-b",
+      "parent": "hidden-rule-16",
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1,
+            -2
+          ],
+          3
+        ]
+      ],
+      "query": [
+        -2,
+        1,
+        2
+      ],
+      "answer": 3,
+      "status": "unique",
+      "family": "single_output_intervention",
+      "consistent_behaviors": 2,
+      "rule_id": "fed405f0d9f05aac",
+      "audit_orbit_sha256": "fed405f0d9f05aacff19d1d15f7e2e68445ea909a454f213ea0ba601bd9dd0bd",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "other",
+        "lt",
+        2,
+        6
+      ],
+      "audit_informative_branches": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "hidden-rule-ambiguous-01",
+      "parent": "hidden-rule-ambiguous-01",
+      "demos": [
+        [
+          [
+            0,
+            1,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            0,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            -1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1,
+            1
+          ],
+          0
+        ]
+      ],
+      "query": [
+        2,
+        -1,
+        2
+      ],
+      "answer": null,
+      "status": "ambiguous",
+      "family": "ambiguous",
+      "consistent_behaviors": 18,
+      "rule_id": "8d9be99e0b3fdac7",
+      "audit_orbit_sha256": "dd43d1fc9b128f2de7d12f3ff810ff45db5e2fd25aece763918a80254fe647ec",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "zero",
+        "eq",
+        4,
+        6
+      ],
+      "audit_informative_branches": [
+        1,
+        1
+      ],
+      "audit_second_orbit_sha256": "e646d6c2fd3a4414bc05272380da2571488f93eff054ed91fdc2641fca874cb8"
+    },
+    {
+      "id": "hidden-rule-ambiguous-02",
+      "parent": "hidden-rule-ambiguous-02",
+      "demos": [
+        [
+          [
+            1,
+            0,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            -1,
+            2,
+            1
+          ],
+          3
+        ],
+        [
+          [
+            -1,
+            0,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            -2,
+            2
+          ],
+          1
+        ]
+      ],
+      "query": [
+        -1,
+        0,
+        -1
+      ],
+      "answer": null,
+      "status": "ambiguous",
+      "family": "ambiguous",
+      "consistent_behaviors": 3,
+      "rule_id": "33c3eb8821a03bbd",
+      "audit_orbit_sha256": "fe73790a573883827aa979a714dcf52ce6ba8278982f5a7e297402d0a4066f99",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "other",
+        "eq",
+        3,
+        7
+      ],
+      "audit_informative_branches": [
+        2,
+        1
+      ],
+      "audit_second_orbit_sha256": "dcdf4daec9c4c524c72529ab4373b8eb6da759b7070a0d003f6f94c074bf9ee2"
+    },
+    {
+      "id": "hidden-rule-ambiguous-03",
+      "parent": "hidden-rule-ambiguous-03",
+      "demos": [
+        [
+          [
+            -1,
+            2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            -1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            -2,
+            1
+          ],
+          3
+        ]
+      ],
+      "query": [
+        1,
+        1,
+        0
+      ],
+      "answer": null,
+      "status": "ambiguous",
+      "family": "ambiguous",
+      "consistent_behaviors": 30,
+      "rule_id": "08dba70ce7c0470c",
+      "audit_orbit_sha256": "d570c46c4a14f466b6bb60a9b9d8c6a659634fa0cba027f3cb673de2b44e90a9",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "other",
+        "lt",
+        6,
+        2
+      ],
+      "audit_informative_branches": [
+        1,
+        2
+      ],
+      "audit_second_orbit_sha256": "f61fa2adee505f4803b00392c39fecb1487ef7f899f60fbdad4b4eaca71bab83"
+    },
+    {
+      "id": "hidden-rule-ambiguous-04",
+      "parent": "hidden-rule-ambiguous-04",
+      "demos": [
+        [
+          [
+            2,
+            -2,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            -1,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            1,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            -2
+          ],
+          1
+        ]
+      ],
+      "query": [
+        0,
+        -2,
+        -1
+      ],
+      "answer": null,
+      "status": "ambiguous",
+      "family": "ambiguous",
+      "consistent_behaviors": 18,
+      "rule_id": "f1bd9d1fc5a92b89",
+      "audit_orbit_sha256": "f5fc8cb6829e9b903ce4b089faf075904fe25c858e80c8b1810e33b5baef5c6e",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "other",
+        "lt",
+        2,
+        1
+      ],
+      "audit_informative_branches": [
+        4,
+        1
+      ],
+      "audit_second_orbit_sha256": "d426272bb84a4c5f6d9376c24d787ba8e5a90520ffc664cbec1a393a1ee8b146"
+    },
+    {
+      "id": "hidden-rule-contradictory-01",
+      "parent": "hidden-rule-contradictory-01",
+      "demos": [
+        [
+          [
+            -1,
+            2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            -2,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            -1,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            -1,
+            1
+          ],
+          2
+        ]
+      ],
+      "query": [
+        -1,
+        -1,
+        1
+      ],
+      "answer": null,
+      "status": "contradictory",
+      "family": "contradictory",
+      "consistent_behaviors": 0,
+      "audit_locally_possible_corruption_position": 3
+    },
+    {
+      "id": "hidden-rule-contradictory-02",
+      "parent": "hidden-rule-contradictory-02",
+      "demos": [
+        [
+          [
+            -1,
+            -2,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            -1,
+            2,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -2,
+            1
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            0,
+            -2
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        2,
+        1,
+        -2
+      ],
+      "answer": null,
+      "status": "contradictory",
+      "family": "contradictory",
+      "consistent_behaviors": 0,
+      "audit_locally_possible_corruption_position": 0
+    },
+    {
+      "id": "hidden-rule-contradictory-03",
+      "parent": "hidden-rule-contradictory-03",
+      "demos": [
+        [
+          [
+            -1,
+            -1,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            2,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            -1,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            1,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            2,
+            -2
+          ],
+          0
+        ]
+      ],
+      "query": [
+        0,
+        1,
+        1
+      ],
+      "answer": null,
+      "status": "contradictory",
+      "family": "contradictory",
+      "consistent_behaviors": 0,
+      "audit_locally_possible_corruption_position": 4
+    },
+    {
+      "id": "hidden-rule-contradictory-04",
+      "parent": "hidden-rule-contradictory-04",
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            2
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            -1,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -1,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            -2,
+            2
+          ],
+          -4
+        ],
+        [
+          [
+            0,
+            -1,
+            -2
+          ],
+          1
+        ]
+      ],
+      "query": [
+        -2,
+        -2,
+        1
+      ],
+      "answer": null,
+      "status": "contradictory",
+      "family": "contradictory",
+      "consistent_behaviors": 0,
+      "audit_locally_possible_corruption_position": 0
+    }
+  ]
+}

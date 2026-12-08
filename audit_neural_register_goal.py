@@ -90,11 +90,15 @@ def run(a):
         v=dict(rows=1,positive=int(supported),exact_positive=int(exact),
                refused=int(not accepted),false_accept=int(not supported and accepted),
                expansions=z["expanded"],scores=z["scored"],wall_seconds=spent)
-        for flag in ("total",r["family"],f"goal_width_{len(g)}"):totals[flag].update(v)
+        groups=["total",r["family"],f"goal_width_{len(g)}"]
+        if r.get("stratum") is not None:
+            groups.append("detour_stratum:"+r["stratum"])
+        for flag in groups:totals[flag].update(v)
         if supported:parents[r["parent"]].append(exact)
         details.append(dict(id=r["id"],parent=r["parent"],family=r["family"],expected=supported,
            result=z["status"],reason=z["reason"],expanded=z["expanded"],scored=z["scored"],
-           actions=z["path"],final=z["final"],exact=bool(exact),witness_steps=len(r.get("witness") or ())))
+           actions=z["path"],final=z["final"],exact=bool(exact),witness_steps=len(r.get("witness") or ()),
+           stratum=r.get("stratum")))
     pair={k:dict(rows=len(v),complete=len(v)==2 and all(v)) for k,v in parents.items()}
     if a.smoke and not (totals["total"]["exact_positive"]==1 and totals["total"]["refused"]==1):
         raise ValueError("integration smoke did not verify full model-STOP certificate behavior")
