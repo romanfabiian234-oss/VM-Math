@@ -1,0 +1,1084 @@
+{
+  "items": [
+    {
+      "id": "v84-01",
+      "prompt": "A carpentry shed holds 138 hex nuts and separately stocks 19 round washers. A supplier brings 75 more hex nuts. A job takes 46 hex nuts from the combined stock. How many hex nuts stay in the shed?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        213,
+        167
+      ],
+      "answer": 167
+    },
+    {
+      "id": "v84-02",
+      "prompt": "A flower market puts 13 tags in each bundle. It keeps 71 string ties separately. A clerk prepares 16 complete tag bundles and adds 23 loose paper tags. How many paper tags does she provide?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        208,
+        231
+      ],
+      "answer": 231
+    },
+    {
+      "id": "v84-03",
+      "prompt": "A warehouse uses 89 glass spacers on an office build and 77 on a clinic build. All the spacers come from a batch of 240. How many are unused?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        166,
+        74
+      ],
+      "answer": 74
+    },
+    {
+      "id": "v84-04",
+      "prompt": "A neighborhood admission pass costs 109 dollars instead of the regular 151 dollars. A group buys 7 discounted passes. How many dollars do they save against the regular rate?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        42,
+        294
+      ],
+      "answer": 294
+    },
+    {
+      "id": "v84-05",
+      "prompt": "A training shop has a stock of 304 wooden wheels. A class takes 11 crates of 24 wheels apiece from that stock. How many wheels remain in the shop?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        264,
+        40
+      ],
+      "answer": 40
+    },
+    {
+      "id": "v84-06",
+      "prompt": "A hospital started with 260 reusable wraps. It loaned 179 to a clinic and got a delivery of 34 replacements. How many reusable wraps are there now?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        81,
+        115
+      ],
+      "answer": 115
+    },
+    {
+      "id": "v84-07",
+      "prompt": "A packet for an art course uses 11 charcoal sticks and 16 pastel sticks. A workshop orders 9 identical packets. How many sticks are in the order?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        27,
+        243
+      ],
+      "answer": 243
+    },
+    {
+      "id": "v84-08",
+      "prompt": "A board starts with 173 marker spaces, but a brace blocks 146. A company sets up 13 identical boards using the braces. How many marker spaces remain usable?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        27,
+        351
+      ],
+      "answer": 351
+    },
+    {
+      "id": "v84-09",
+      "prompt": "A bicycle guild gets 15 cases of 12 brass caps each and 13 cases of 8 steel caps each. How many caps are in all the cases?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        180,
+        104,
+        284
+      ],
+      "answer": 284
+    },
+    {
+      "id": "v84-10",
+      "prompt": "A district combines 146 new signs from a distributor and 92 from a grant. It installs 71 along an avenue and 103 beside walking paths. How many signs are uninstalled?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        238,
+        174,
+        64
+      ],
+      "answer": 64
+    },
+    {
+      "id": "v84-11",
+      "prompt": "A shop starts with 156 brushes and sends away 101. A wholesaler then brings in 48 and a trade guild brings 32 more. By how many does the total received exceed the stock left immediately before those deliveries?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        55,
+        80,
+        25
+      ],
+      "answer": 25
+    },
+    {
+      "id": "v84-12",
+      "prompt": "An instrument kit uses 21 bolt clips and 16 pin clips. A separate catalog panel shows 46 unrelated hardware cases. A club orders 13 kits then cancels 4. How many clips are in the remaining kits?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        37,
+        9,
+        333
+      ],
+      "answer": 333
+    },
+    {
+      "id": "v84-13",
+      "prompt": "A warehouse loads 14 crates with blanket rolls. A different room holds 66 sewing spools. Each loaded crate holds 17 blanket rolls. Two teams take 99 and 87 blanket rolls from those crates. How many rolls remain?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        238,
+        186,
+        52
+      ],
+      "answer": 52
+    },
+    {
+      "id": "v84-14",
+      "prompt": "A mechanic has 168 adapters and sends 128 away. A supplier delivers 11 cartons with 16 new adapters each. How many adapters does the mechanic have after delivery?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        40,
+        176,
+        216
+      ],
+      "answer": 216
+    },
+    {
+      "id": "v84-15",
+      "prompt": "A printer starts with 315 proof cards, then uses 104 for city maps and 93 for railway maps. A retired printer provides 21 more unused proof cards. How many proof cards are available?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        197,
+        118,
+        139
+      ],
+      "answer": 139
+    },
+    {
+      "id": "v84-16",
+      "prompt": "A planner installs 18 signal tiles on each of 12 panels. He had 387 matching signal tiles at the start. After fitting the panels, a spill spoils 59 other tiles. How many original tiles are neither fitted nor spoiled?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        216,
+        171,
+        112
+      ],
+      "answer": 112
+    },
+    {
+      "id": "v84-17",
+      "prompt": "A potter holds 91 unglazed tiles in one bin and 77 in another. A supplier opens 11 cartons of 13 matching tiles each, adding them to that stock. The potter takes 46 to a class. How many remain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        168,
+        143,
+        311,
+        265
+      ],
+      "answer": 265
+    },
+    {
+      "id": "v84-18",
+      "prompt": "A blanket guild delivers 14 cases of 16 thread cards apiece. The warehouse held 173 thread cards, but 126 were removed before delivery. Later a courier brings another 29. How many thread cards are on hand?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        224,
+        47,
+        271,
+        300
+      ],
+      "answer": 300
+    },
+    {
+      "id": "v84-19",
+      "prompt": "A crew has 70 black hinge pins and 53 silver hinge pins, all interchangeable. It needs 15 barn locks with 12 pins apiece. A vendor offers 64 compatible pins and the crew takes only enough to make up the shortage. How many of the offered pins are not taken?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        123,
+        180,
+        57,
+        7
+      ],
+      "answer": 7
+    },
+    {
+      "id": "v84-20",
+      "prompt": "A crew loads 15 full drum sets. The tool crib has 74 unrelated faceplates. Each drum set holds 18 clips apiece. A supervisor sends 79 clips to one team and 58 to another from the loaded stock. An electrician adds 19 more to what remains. How many clips are now available?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        }
+      ],
+      "trace": [
+        270,
+        137,
+        133,
+        152
+      ],
+      "answer": 152
+    },
+    {
+      "id": "v84-21",
+      "prompt": "A subscriber ticket costs 13 dollars instead of the regular 26. A club with 11 members and 9 guests can buy subscriber tickets for them all if the club pays a single enrollment fee of 37 dollars. How many dollars does the club save compared to regular tickets without enrollment?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        13,
+        20,
+        260,
+        223
+      ],
+      "answer": 223
+    },
+    {
+      "id": "v84-22",
+      "prompt": "A competition gives 12 envelopes of 9 star tokens to a small division. A large division gets 15 envelopes of 14 tokens each. An administrator retrieves 47 tokens from the large division only. How many more tokens does the large division keep than the small division?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        108,
+        210,
+        102,
+        55
+      ],
+      "answer": 55
+    },
+    {
+      "id": "v84-23",
+      "prompt": "A stadium rack has room for 27 helmets until a bar blocks space for 12. The league installs 8 racks of that modified design in one shed and 11 in another. It has 326 helmets and fills every usable space. How many helmets are left out of the racks?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        15,
+        19,
+        285,
+        41
+      ],
+      "answer": 41
+    },
+    {
+      "id": "v84-24",
+      "prompt": "A pair of supports uses 11 short clips and 14 long clips. A crew has 19 pairs, but rejects 7 before fitting any clips. The crew also gets 23 loose clips as spares. How many clips does it fit or keep as spares?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        25,
+        12,
+        300,
+        323
+      ],
+      "answer": 323
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "entries": [
+    {
+      "job": "dag-search-v85-synthetic-narrow-37",
+      "report": "reports/dag-search-v85-synthetic-narrow-37.json.gz",
+      "sha256": "199d88d0fc4e68f4f92dec38bf8a322ae40276740dbabb4f3eda4b2bba5667d7",
+      "cpu_s": 0.2190889869999999,
+      "queue_wall_s": 2.22820732499531,
+      "queue_peak_rss_mib": 210,
+      "args": [
+        "--cohort",
+        "synthetic",
+        "--arm",
+        "narrow",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/wider-dag-v84-fit-narrow-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-search-v85-synthetic-narrow-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_grounded_wide_v84_independent.json",
+        "--fixture-sha",
+        "78c3eafa72869871102f3db7817fb3da26a08159f23fd7c4f6558d59044b79c1"
+      ]
+    },
+    {
+      "job": "dag-search-v85-synthetic-narrow-83",
+      "report": "reports/dag-search-v85-synthetic-narrow-83.json.gz",
+      "sha256": "5368dbd0ad45ec353d839cac5bf4d22189cdd3f95cc7226fad1e7940289acea3",
+      "cpu_s": 0.3249535860000001,
+      "queue_wall_s": 2.211974473000737,
+      "queue_peak_rss_mib": 210,
+      "args": [
+        "--cohort",
+        "synthetic",
+        "--arm",
+        "narrow",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/wider-dag-v84-fit-narrow-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-search-v85-synthetic-narrow-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_grounded_wide_v84_independent.json",
+        "--fixture-sha",
+        "78c3eafa72869871102f3db7817fb3da26a08159f23fd7c4f6558d59044b79c1"
+      ]
+    },
+    {
+      "job": "dag-search-v85-synthetic-wide-37",
+      "report": "reports/dag-search-v85-synthetic-wide-37.json.gz",
+      "sha256": "77591bc44414c6c547e91c634f69a32b976d275d0f1bf71af549f6a383ce9917",
+      "cpu_s": 0.24593189399999993,
+      "queue_wall_s": 1.8426071340072667,
+      "queue_peak_rss_mib": 210,
+      "args": [
+        "--cohort",
+        "synthetic",
+        "--arm",
+        "wide",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/wider-dag-v84-fit-wide-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-search-v85-synthetic-wide-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_grounded_wide_v84_independent.json",
+        "--fixture-sha",
+        "78c3eafa72869871102f3db7817fb3da26a08159f23fd7c4f6558d59044b79c1"
+      ]
+    },
+    {
+      "job": "dag-search-v85-synthetic-wide-83",
+      "report": "reports/dag-search-v85-synthetic-wide-83.json.gz",
+      "sha256": "843137508a38292c757b436e59061598be1e3609bb637db04a0f3115e651989d",
+      "cpu_s": 0.19054886400000015,
+      "queue_wall_s": 1.8351407029986149,
+      "queue_peak_rss_mib": 210,
+      "args": [
+        "--cohort",
+        "synthetic",
+        "--arm",
+        "wide",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/wider-dag-v84-fit-wide-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-search-v85-synthetic-wide-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_grounded_wide_v84_independent.json",
+        "--fixture-sha",
+        "78c3eafa72869871102f3db7817fb3da26a08159f23fd7c4f6558d59044b79c1"
+      ]
+    },
+    {
+      "job": "dag-search-v85-wide-narrow-37",
+      "report": "reports/dag-search-v85-wide-narrow-37.json.gz",
+      "sha256": "b6e3f46018bb12d379882e1fba2ed8cbadca8c9fa6d0e3a840174f53f49c34eb",
+      "cpu_s": 0.362937112,
+      "queue_wall_s": 1.8170541060098913,
+      "queue_peak_rss_mib": 220,
+      "args": [
+        "--cohort",
+        "wide",
+        "--arm",
+        "narrow",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/wider-dag-v84-fit-narrow-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-search-v85-wide-narrow-37/result.json"
+      ]
+    },
+    {
+      "job": "dag-search-v85-wide-narrow-83",
+      "report": "reports/dag-search-v85-wide-narrow-83.json.gz",
+      "sha256": "f6b15592d82ca2214940de7e0d3b6dbc08e81e4915132ec0b9aec47d6cd1f5d2",
+      "cpu_s": 0.407876637,
+      "queue_wall_s": 1.8262713680014713,
+      "queue_peak_rss_mib": 220,
+      "args": [
+        "--cohort",
+        "wide",
+        "--arm",
+        "narrow",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/wider-dag-v84-fit-narrow-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-search-v85-wide-narrow-83/result.json"
+      ]
+    },
+    {
+      "job": "dag-search-v85-wide-wide-37",
+      "report": "reports/dag-search-v85-wide-wide-37.json.gz",
+      "sha256": "83e73eb9c13483cabdc3c411d03c9a3e2e4d586cedd698d87d3cec9bfb3edf98",
+      "cpu_s": 0.4279490290000001,
+      "queue_wall_s": 2.1639698520011734,
+      "queue_peak_rss_mib": 221,
+      "args": [
+        "--cohort",
+        "wide",
+        "--arm",
+        "wide",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/wider-dag-v84-fit-wide-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-search-v85-wide-wide-37/result.json"
+      ]
+    },
+    {
+      "job": "dag-search-v85-wide-wide-83",
+      "report": "reports/dag-search-v85-wide-wide-83.json.gz",
+      "sha256": "ce55bc02a10c9d66ad3edd8b29c7f726c6b6653322af4a9de23d706a184b1148",
+      "cpu_s": 0.421798009,
+      "queue_wall_s": 2.1681351639999775,
+      "queue_peak_rss_mib": 221,
+      "args": [
+        "--cohort",
+        "wide",
+        "--arm",
+        "wide",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/wider-dag-v84-fit-wide-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-search-v85-wide-wide-83/result.json"
+      ]
+    },
+    {
+      "job": "dag-search-v85-narrow-narrow-37",
+      "report": "reports/dag-search-v85-narrow-narrow-37.json.gz",
+      "sha256": "ad32fe999df6e3ae36d09730f6c0322def7bd9dd1fdc6db7ea3b898cae3f2d55",
+      "cpu_s": 0.69052106,
+      "queue_wall_s": 2.18335271399701,
+      "queue_peak_rss_mib": 220,
+      "args": [
+        "--cohort",
+        "narrow",
+        "--arm",
+        "narrow",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/wider-dag-v84-fit-narrow-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-search-v85-narrow-narrow-37/result.json"
+      ]
+    },
+    {
+      "job": "dag-search-v85-narrow-narrow-83",
+      "report": "reports/dag-search-v85-narrow-narrow-83.json.gz",
+      "sha256": "ca2442c69919da8f55169da7079220c48cb62d2a4d6e11d8e075b5e40f6271e4",
+      "cpu_s": 0.75963178,
+      "queue_wall_s": 2.175080330998753,
+      "queue_peak_rss_mib": 221,
+      "args": [
+        "--cohort",
+        "narrow",
+        "--arm",
+        "narrow",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/wider-dag-v84-fit-narrow-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-search-v85-narrow-narrow-83/result.json"
+      ]
+    },
+    {
+      "job": "dag-search-v85-narrow-wide-37",
+      "report": "reports/dag-search-v85-narrow-wide-37.json.gz",
+      "sha256": "571840553d8517fda9d2e7af6a9aca535c508aaac435ab08d5551adbd8e0bb6a",
+      "cpu_s": 0.681468601,
+      "queue_wall_s": 2.1857470760005526,
+      "queue_peak_rss_mib": 221,
+      "args": [
+        "--cohort",
+        "narrow",
+        "--arm",
+        "wide",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/wider-dag-v84-fit-wide-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-search-v85-narrow-wide-37/result.json"
+      ]
+    },
+    {
+      "job": "dag-search-v85-narrow-wide-83",
+      "report": "reports/dag-search-v85-narrow-wide-83.json.gz",
+      "sha256": "d48702842ee8909091e2182f33ead10b7cff83b27247c9cc6a9c5c8b863e1688",
+      "cpu_s": 0.7389285890000001,
+      "queue_wall_s": 2.176027449997491,
+      "queue_peak_rss_mib": 220,
+      "args": [
+        "--cohort",
+        "narrow",
+        "--arm",
+        "wide",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/wider-dag-v84-fit-wide-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-search-v85-narrow-wide-83/result.json"
+      ]
+    }
+  ]
+}

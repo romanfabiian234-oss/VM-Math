@@ -1,0 +1,30 @@
+{
+  "cpu_seconds": 0.1907508499999997,
+  "results": {
+    "by_depth": {
+      "2": 14,
+      "3": 14,
+      "4": 1
+    },
+    "rejected": {
+      "ambiguous_numeric_provenance": 62,
+      "annotation_final_integer_mismatch": 34,
+      "dead_or_disconnected_annotated_steps": 1,
+      "division_not_in_model": 13,
+      "inside_prior_range": 100,
+      "not_two_to_four_complete_annotations": 308,
+      "operand_not_visible_or_prior_result": 174,
+      "outside_max_bound": 33,
+      "unsupported_binary_annotation": 481,
+      "unsupported_raw_number_inventory": 60,
+      "unsupported_raw_numeric_notation": 24
+    },
+    "rows": 29
+  },
+  "scope": "Official TEST only: exact visible/causal annotations, no division, actual maximum 128..511. Exact/digit-masked source dedup only; no raw output.",
+  "source_commit": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "target_sha256": "a3265dd0397ff20fe9fc1c312e484895217702c32f8d009b5d131b29e25afbcb",
+  "test_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "text_sha256": "37b30989a38325794d6ff1176ad45aa3a0f13b941caa57547eebfb6f19aa1d0b",
+  "train_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+}
