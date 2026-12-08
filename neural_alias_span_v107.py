@@ -21,12 +21,18 @@ from vm_text_digit_alias_bridges_v103 import batch
 RADII = (2, 4, 8, 16, 32, math.inf)
 
 
-def feature_rows(text, local):
+FUNCTION_WORDS = frozenset("a an and are as at be been being but by did do does for from had has have in into is it its of on or that the their there they this those to under was were what when where which who will with would".split())
+
+
+def feature_rows(text, local, drop_function_words=False):
     tokens, nums, _, q0, _ = tokenize(text)
     clauses, where = _clauses(tokens[:q0])
     numbered = {where[p] for p in nums if p < q0}
     q = {w for w in tokens[q0:] if w.isalpha()}
     sets = [{w for w in c if w.isalpha()} for c in clauses]
+    if drop_function_words:
+        q -= FUNCTION_WORDS
+        sets = [words - FUNCTION_WORDS for words in sets]
     df = Counter(w for s in sets for w in s)
     positions = [defaultdict(list) for _ in clauses]
     for m, clause in zip(positions, clauses, strict=True):
@@ -54,18 +60,18 @@ def feature_rows(text, local):
     return out
 
 
-def corpus(rows, local):
+def corpus(rows, local, drop_function_words=False):
     return (
-        torch.tensor([v for r in rows for v in feature_rows(r['prompt'],local)],dtype=torch.float32),
+        torch.tensor([v for r in rows for v in feature_rows(r['prompt'],local,drop_function_words)],dtype=torch.float32),
         torch.tensor([v for r in rows for v in r['eligible']],dtype=torch.float32),
     )
 
 
-def evaluate(rows, head, local):
+def evaluate(rows, head, local, drop_function_words=False):
     stats = Counter()
     paired = defaultdict(list)
     for r in rows:
-        f = torch.tensor(feature_rows(r['prompt'],local))
+        f = torch.tensor(feature_rows(r['prompt'],local,drop_function_words))
         t = torch.tensor(r['eligible'],dtype=torch.bool)
         positives, negatives = t.nonzero().flatten(), (~t).nonzero().flatten()
         assert len(positives) and len(negatives) and len(f)==len(t)
@@ -96,6 +102,7 @@ def run(a):
     check=a.out/'resume.pt'
     digest=sha256(Path(__file__).read_bytes()).hexdigest()
     cfg=dict(arm=a.arm,seed=a.seed,steps=a.steps,code_sha256=digest,
+             drop_function_words=a.drop_function_words,
              generator_sha256=sha256(Path('vm_text_digit_alias_bridges_v103.py').read_bytes()).hexdigest())
     after=0
     if check.exists():
@@ -109,7 +116,7 @@ def run(a):
         optimizer.load_state_dict(ck['optimizer'])
     for step in range(after+1,a.steps+1):
         rows=batch(a.seed,step,24,'active')
-        x,y=corpus(rows,local)
+        x,y=corpus(rows,local,a.drop_function_words)
         loss=binary_cross_entropy_with_logits(model(x).flatten(),y)
         optimizer.zero_grad(set_to_none=True)
         loss.backward()
@@ -125,7 +132,7 @@ def run(a):
         raw=f.read_bytes()
         with torch.inference_mode():
             metrics[f.name]=dict(sha256=sha256(raw).hexdigest(),
-                                 **evaluate(json.loads(raw)['items'],model,local))
+                                 **evaluate(json.loads(raw)['items'],model,local,a.drop_function_words))
     result=dict(config=cfg,initial_step=after,parameters=sum(p.numel() for p in model.parameters()),
                 result=metrics,weights_sha256=sha256(w.read_bytes()).hexdigest(),
                 cpu_seconds=process_time()-cpu,wall_seconds=perf_counter()-start,
@@ -144,4 +151,5 @@ if __name__=='__main__':
     p.add_argument('--fixture',required=True,nargs='+',type=Path)
     p.add_argument('--out',required=True,type=Path)
     p.add_argument('--resume',action='store_true')
+    p.add_argument('--drop-function-words',action='store_true')
     run(p.parse_args())

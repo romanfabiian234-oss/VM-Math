@@ -28,6 +28,10 @@ class AliasSpan(unittest.TestCase):
         a, b = feature_rows(story().replace("under Finch?", "for Finch?"), True)
         self.assertEqual(a, b)  # Diagnostic limitation: “for” makes a spurious connection.
 
+    def test_filter_removes_spurious_preposition(self):
+        a, b = feature_rows(story().replace("under Finch?", "for Finch?"), True, True)
+        self.assertGreater(a[1], b[1])
+
     def test_missing_bridge_has_zero_features(self):
         self.assertEqual(feature_rows('One rail contains 55 nails. Question: How many nails?', True),
                          [[0.] * 6])
