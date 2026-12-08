@@ -1,0 +1,1108 @@
+{
+  "items": [
+    {
+      "id": "v92-01-a",
+      "pair_id": "v92-01",
+      "prompt": "A birder collected 21 blank sighting cards from a counter and 18 from a cupboard. She lent 7 of those cards to a guide. How many sighting cards from the collection are still with the birder?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        39,
+        32
+      ],
+      "answer": 32
+    },
+    {
+      "id": "v92-01-b",
+      "pair_id": "v92-01",
+      "prompt": "A birder collected 18 blank sighting cards from a cupboard and 21 from a counter. She lent 7 of those cards to a guide. How many sighting cards from the collection are still with the birder?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        39,
+        32
+      ],
+      "answer": 32
+    },
+    {
+      "id": "v92-02-a",
+      "pair_id": "v92-02",
+      "prompt": "A pub puts 8 spare coasters in each of 6 identical boxes. It places 11 loose spare coasters beside the boxes. How many spare coasters are stored?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        48,
+        59
+      ],
+      "answer": 59
+    },
+    {
+      "id": "v92-02-b",
+      "pair_id": "v92-02",
+      "prompt": "A pub fills 6 identical boxes, putting 8 spare coasters in each. It places 11 loose spare coasters beside the boxes. How many spare coasters are stored?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        48,
+        59
+      ],
+      "answer": 59
+    },
+    {
+      "id": "v92-03-a",
+      "pair_id": "v92-03",
+      "prompt": "A mechanic needs 17 belt clamps for the first machine. His starting supply has 52 clamps. It also has to cover 13 belt clamps for a different machine. How many clamps from the starting supply are unused after both machines are fitted?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        30,
+        22
+      ],
+      "answer": 22
+    },
+    {
+      "id": "v92-03-b",
+      "pair_id": "v92-03",
+      "prompt": "A mechanic needs 13 belt clamps for a different machine. His starting supply has 52 clamps. It also has to cover 17 belt clamps for the first machine. How many clamps from the starting supply are unused after both machines are fitted?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        30,
+        22
+      ],
+      "answer": 22
+    },
+    {
+      "id": "v92-04-a",
+      "pair_id": "v92-04",
+      "prompt": "A stage carpenter attaches 6 hinges to each decorated dummy door. The shop stocked 76 hinges for the job. There are 9 identical decorated dummy doors. How many stocked hinges are left after the doors are fitted?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        54,
+        22
+      ],
+      "answer": 22
+    },
+    {
+      "id": "v92-04-b",
+      "pair_id": "v92-04",
+      "prompt": "A stage carpenter prepares 9 identical decorated dummy doors. The shop stocked 76 hinges for the job. The carpenter attaches 6 hinges to every door. How many stocked hinges are left after the doors are fitted?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        54,
+        22
+      ],
+      "answer": 22
+    },
+    {
+      "id": "v92-05-a",
+      "pair_id": "v92-05",
+      "prompt": "A pizzeria sets out 7 boxes with 8 red napkins each. In the same stack it places 6 boxes with 9 white napkins each. How many napkins are set out?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        54,
+        110
+      ],
+      "answer": 110
+    },
+    {
+      "id": "v92-05-b",
+      "pair_id": "v92-05",
+      "prompt": "A pizzeria sets out 7 boxes with 8 red napkins each. It puts 9 white napkins into each of 6 boxes in the same stack. How many napkins are set out?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        54,
+        110
+      ],
+      "answer": 110
+    },
+    {
+      "id": "v92-06-a",
+      "pair_id": "v92-06",
+      "prompt": "A clerk combines 24 badge clips from a front shelf and 19 from a repair cupboard. She lends 6 to the seating staff and 8 to the stage crew. How many clips does the clerk still have?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        43,
+        14,
+        29
+      ],
+      "answer": 29
+    },
+    {
+      "id": "v92-06-b",
+      "pair_id": "v92-06",
+      "prompt": "A clerk combines 24 badge clips from a front shelf and 19 from a repair cupboard. She lends 8 to the stage crew and 6 to the seating staff. How many clips does the clerk still have?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        43,
+        14,
+        29
+      ],
+      "answer": 29
+    },
+    {
+      "id": "v92-07-a",
+      "pair_id": "v92-07",
+      "prompt": "A book display starts with 43 metal rests, then removes 19 with bent feet. Neighboring desks send batches of 17 and 14 matching rests. By how many does the number sent exceed the usable stock left just after the removals?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        24,
+        31,
+        7
+      ],
+      "answer": 7
+    },
+    {
+      "id": "v92-07-b",
+      "pair_id": "v92-07",
+      "prompt": "A book display starts with 43 metal rests, then removes 19 with bent feet. Neighboring desks send batches of 14 and 17 matching rests. By how many does the number sent exceed the usable stock left just after the removals?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        24,
+        31,
+        7
+      ],
+      "answer": 7
+    },
+    {
+      "id": "v92-08-a",
+      "pair_id": "v92-08",
+      "prompt": "A lantern sleeve needs 8 warm-white bulbs and 5 cool-white bulbs. A group requests 9 filled sleeves but cancels 4 before delivery. How many bulbs are in the delivered sleeves?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        13,
+        5,
+        65
+      ],
+      "answer": 65
+    },
+    {
+      "id": "v92-08-b",
+      "pair_id": "v92-08",
+      "prompt": "A lantern sleeve needs 5 cool-white bulbs and 8 warm-white bulbs. A group requests 9 filled sleeves but cancels 4 before delivery. How many bulbs are in the delivered sleeves?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        13,
+        5,
+        65
+      ],
+      "answer": 65
+    },
+    {
+      "id": "v92-09-a",
+      "pair_id": "v92-09",
+      "prompt": "A theater cabinet has 17 unused reels on one shelf and 12 on another. The theater adds 6 intact cartons of 8 reels each. A teacher takes 9 reels from the combined stock. How many reels remain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        29,
+        48,
+        77,
+        68
+      ],
+      "answer": 68
+    },
+    {
+      "id": "v92-09-b",
+      "pair_id": "v92-09",
+      "prompt": "A theater cabinet has 17 unused reels on one shelf and 12 on another. The theater adds cartons containing 8 reels apiece, with 6 intact cartons in the delivery. A teacher takes 9 reels from the combined stock. How many reels remain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        29,
+        48,
+        77,
+        68
+      ],
+      "answer": 68
+    },
+    {
+      "id": "v92-10-a",
+      "pair_id": "v92-10",
+      "prompt": "A first-aid room receives 7 full cartons of 9 rolls of gauze each. It had 41 rolls before lending 13 away. A sponsor later adds 8 loose rolls. How many rolls of gauze does the room have?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        63,
+        28,
+        91,
+        99
+      ],
+      "answer": 99
+    },
+    {
+      "id": "v92-10-b",
+      "pair_id": "v92-10",
+      "prompt": "A first-aid room receives cartons filled with 9 rolls of gauze each, and 7 cartons are delivered. It had 41 rolls before lending 13 away. A sponsor later adds 8 loose rolls. How many rolls of gauze does the room have?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        63,
+        28,
+        91,
+        99
+      ],
+      "answer": 99
+    },
+    {
+      "id": "v92-11-a",
+      "pair_id": "v92-11",
+      "prompt": "A preschool has 16 orange labels and 19 yellow labels, both acceptable for its inventory. It needs 7 label straps with 6 labels on each. Another class offers a batch of 18 matching labels. The preschool takes enough of those to cover the shortage. How many offered labels are left over?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        35,
+        42,
+        7,
+        11
+      ],
+      "answer": 11
+    },
+    {
+      "id": "v92-11-b",
+      "pair_id": "v92-11",
+      "prompt": "A preschool has 19 yellow labels and 16 orange labels, both acceptable for its inventory. It needs 7 label straps with 6 labels on each. Another class offers a batch of 18 matching labels. The preschool takes enough of those to cover the shortage. How many offered labels are left over?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        35,
+        42,
+        7,
+        11
+      ],
+      "answer": 11
+    },
+    {
+      "id": "v92-12-a",
+      "pair_id": "v92-12",
+      "prompt": "A cabinet had room for 19 handle hooks before each locking bar blocked 11 of its hook spaces. A program installs 6 of these locking cabinets for tennis bags and 7 for soccer bags. It also wants 9 loose handle hooks. How many hooks are needed, counting every usable space and the loose ones?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        8,
+        13,
+        104,
+        113
+      ],
+      "answer": 113
+    },
+    {
+      "id": "v92-12-b",
+      "pair_id": "v92-12",
+      "prompt": "A cabinet had room for 19 handle hooks before each locking bar blocked 11 of its hook spaces. A program installs 7 of these locking cabinets for soccer bags and 6 for tennis bags. It also wants 9 loose handle hooks. How many hooks are needed, counting every usable space and the loose ones?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        8,
+        13,
+        104,
+        113
+      ],
+      "answer": 113
+    }
+  ]
+}

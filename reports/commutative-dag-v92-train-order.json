@@ -1,0 +1,100 @@
+{
+  "authored_order_receipts": {
+    "*": {
+      "distinct_rows": 273,
+      "majority_tier0_total": 193,
+      "majority_tier1_total": 77,
+      "majority_tier2_total": 3,
+      "matched_majority_cv_correct": 192,
+      "mixed_raw_first": 21,
+      "mixed_total": 64,
+      "printed_or_older_first": 173,
+      "printed_or_older_last": 100
+    },
+    "+": {
+      "distinct_rows": 359,
+      "majority_tier0_total": 245,
+      "majority_tier1_total": 111,
+      "majority_tier2_total": 3,
+      "matched_majority_cv_correct": 287,
+      "mixed_raw_first": 52,
+      "mixed_total": 142,
+      "printed_or_older_first": 237,
+      "printed_or_older_last": 122
+    },
+    "-": {
+      "distinct_rows": 296,
+      "majority_tier0_total": 203,
+      "majority_tier1_total": 85,
+      "majority_tier2_total": 8,
+      "matched_majority_cv_correct": 187,
+      "mixed_raw_first": 90,
+      "mixed_total": 187,
+      "printed_or_older_first": 165,
+      "printed_or_older_last": 131
+    }
+  },
+  "by_op_and_type_pair": {
+    "*:raw:raw": 209,
+    "*:raw:step": 64,
+    "+:raw:raw": 157,
+    "+:raw:step": 142,
+    "+:step:step": 60,
+    "-:raw:raw": 78,
+    "-:raw:step": 187,
+    "-:step:step": 31
+  },
+  "by_op_type_pair_orientation": {
+    "*:raw:raw:false": 57,
+    "*:raw:raw:true": 152,
+    "*:raw:step:false": 43,
+    "*:raw:step:true": 21,
+    "+:raw:raw:false": 29,
+    "+:raw:raw:true": 128,
+    "+:raw:step:false": 90,
+    "+:raw:step:true": 52,
+    "+:step:step:false": 3,
+    "+:step:step:true": 57,
+    "-:raw:raw:false": 22,
+    "-:raw:raw:true": 56,
+    "-:raw:step:false": 97,
+    "-:raw:step:true": 90,
+    "-:step:step:false": 12,
+    "-:step:step:true": 19
+  },
+  "documents": 381,
+  "geometry_ambiguity_by_op": {
+    "*": {
+      "distinct_refs_in_mixed_signatures": 234,
+      "exact_signatures": 62,
+      "mixed_orientation_signatures": 30,
+      "perfect_in_sample_geometry_majority_hits": 212
+    },
+    "+": {
+      "distinct_refs_in_mixed_signatures": 270,
+      "exact_signatures": 83,
+      "mixed_orientation_signatures": 27,
+      "perfect_in_sample_geometry_majority_hits": 304
+    },
+    "-": {
+      "distinct_refs_in_mixed_signatures": 235,
+      "exact_signatures": 64,
+      "mixed_orientation_signatures": 22,
+      "perfect_in_sample_geometry_majority_hits": 225
+    }
+  },
+  "geometry_receipt_sha256": "81e279a1520a2ca5e6112f92ca56cb2a31a8d13041ab192a6fcb0e32280d7386",
+  "mixed_geometry_signatures": 79,
+  "notice": "Oracle unordered references and operation given to order probes. Six folds by entire digit-masked document. Geometry ambiguity measures variation in authored order, not language ambiguity. For +/* alone, swapping two distinct V79 already identified references is exact and safe; subtraction never swapped. No topology or goal changes.",
+  "numeric_ceiling": 127,
+  "operations": [
+    "+",
+    "-",
+    "*"
+  ],
+  "same_ref_by_operation": {
+    "*": 13,
+    "+": 9
+  },
+  "scope": "pinned_V79_TRAIN_only"
+}

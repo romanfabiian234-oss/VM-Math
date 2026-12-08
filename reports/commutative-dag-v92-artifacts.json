@@ -1,0 +1,240 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/commutative-dag-v92-fit-active-37"
+      ],
+      "command": "train_neural_dag_commutative_v92.py",
+      "cpu_s": 28.404310983000002,
+      "job": "commutative-dag-v92-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/commutative-dag-v92-fit-active-37-step450-optimizer.npz",
+        "sha256": "426bf7c0647cadae725c5efc205e0ad742dda0da420a074a0f62055513da9392",
+        "size": 579075
+      },
+      "queue_peak_rss_mib": 292,
+      "queue_wall_s": 30.901805516987224,
+      "receipt": "reports/commutative-dag-v92-fit-active-37.json.gz",
+      "receipt_sha256": "f23b067768f4482b2b79d81ce7ee16a446117a3525c13e7630d875ea75f67ecb",
+      "weights": {
+        "path": "checkpoints/commutative-dag-v92-fit-active-37-step450-weights.npz",
+        "sha256": "30af92de02d8377d11c30ae57c5837ad3ae4e634d0975b7363861b19ee4a3462",
+        "size": 325399
+      }
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v92",
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/commutative-dag-v92-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_commutative_v92_independent.json",
+        "--fixture-sha",
+        "07efcff274e9e0acd5bfb6271cc2e0431a7c2a3735802040ebe58cb1faf2feef",
+        "--out",
+        "../vm-math-neural-state/commutative-dag-v92-fresh-v92-37/result.json"
+      ],
+      "command": "audit_dag_commutative_v92.py",
+      "cpu_s": 0.31462420700000004,
+      "job": "commutative-dag-v92-fresh-v92-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.8907540109939873,
+      "receipt": "reports/commutative-dag-v92-fresh-v92-37.json.gz",
+      "receipt_sha256": "03796352c969fcb79266e00bc4782e8ddadb588169a48a94f7864831d8b892a7"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v90",
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/joint-pointer-v90-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_commutative_v92_independent.json",
+        "--fixture-sha",
+        "07efcff274e9e0acd5bfb6271cc2e0431a7c2a3735802040ebe58cb1faf2feef",
+        "--out",
+        "../vm-math-neural-state/commutative-dag-v92-fresh-v90-37/result.json"
+      ],
+      "command": "audit_dag_commutative_v92.py",
+      "cpu_s": 0.25650847099999985,
+      "job": "commutative-dag-v92-fresh-v90-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.9176062930055195,
+      "receipt": "reports/commutative-dag-v92-fresh-v90-37.json.gz",
+      "receipt_sha256": "64e0b39a0447f02456f268f154cceeeca3e9e91d61042b73c84eb0cbcc044c21"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v92",
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/commutative-dag-v92-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/commutative-dag-v92-official-v92-37/result.json"
+      ],
+      "command": "audit_dag_commutative_v92.py",
+      "cpu_s": 0.799088617,
+      "job": "commutative-dag-v92-official-v92-37",
+      "queue_peak_rss_mib": 223,
+      "queue_wall_s": 2.577705275005428,
+      "receipt": "reports/commutative-dag-v92-official-v92-37.json.gz",
+      "receipt_sha256": "83232fbea3a63f65e476d5833fd52530d252134719719d8a9f43b7a8794c0351"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/commutative-dag-v92-fit-active-83"
+      ],
+      "command": "train_neural_dag_commutative_v92.py",
+      "cpu_s": 27.222699972999997,
+      "job": "commutative-dag-v92-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/commutative-dag-v92-fit-active-83-step450-optimizer.npz",
+        "sha256": "c100064c47281e2ee7c9cb89cb7013ae7a9012dd92f890006e9fafa806bc89e3",
+        "size": 579091
+      },
+      "queue_peak_rss_mib": 293,
+      "queue_wall_s": 29.69024284699117,
+      "receipt": "reports/commutative-dag-v92-fit-active-83.json.gz",
+      "receipt_sha256": "311387502e47abafbe79f9c5d3634f91b6a6ecb9cb1279e7e05213324d7813a8",
+      "weights": {
+        "path": "checkpoints/commutative-dag-v92-fit-active-83-step450-weights.npz",
+        "sha256": "7096b45ea9360f372f5d3d5ac3cc1270179688d91360a8f9435dd68a2b7e636a",
+        "size": 325364
+      }
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v92",
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/commutative-dag-v92-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_commutative_v92_independent.json",
+        "--fixture-sha",
+        "07efcff274e9e0acd5bfb6271cc2e0431a7c2a3735802040ebe58cb1faf2feef",
+        "--out",
+        "../vm-math-neural-state/commutative-dag-v92-fresh-v92-83/result.json"
+      ],
+      "command": "audit_dag_commutative_v92.py",
+      "cpu_s": 0.24038598799999988,
+      "job": "commutative-dag-v92-fresh-v92-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.8737737729970831,
+      "receipt": "reports/commutative-dag-v92-fresh-v92-83.json.gz",
+      "receipt_sha256": "af5227acc2b295941ab30ece3cddd5204f025d48423ca4a762f001ebe60d8157"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v90",
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/joint-pointer-v90-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_commutative_v92_independent.json",
+        "--fixture-sha",
+        "07efcff274e9e0acd5bfb6271cc2e0431a7c2a3735802040ebe58cb1faf2feef",
+        "--out",
+        "../vm-math-neural-state/commutative-dag-v92-fresh-v90-83/result.json"
+      ],
+      "command": "audit_dag_commutative_v92.py",
+      "cpu_s": 0.23982870599999995,
+      "job": "commutative-dag-v92-fresh-v90-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.9031600559974322,
+      "receipt": "reports/commutative-dag-v92-fresh-v90-83.json.gz",
+      "receipt_sha256": "03fc7db9f9e1c9475b86afbc972dbf8d388fd2cae9d5045bce389723e84cb257"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v92",
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/commutative-dag-v92-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/commutative-dag-v92-official-v92-83/result.json"
+      ],
+      "command": "audit_dag_commutative_v92.py",
+      "cpu_s": 0.8151280220000001,
+      "job": "commutative-dag-v92-official-v92-83",
+      "queue_peak_rss_mib": 223,
+      "queue_wall_s": 2.544870710989926,
+      "receipt": "reports/commutative-dag-v92-official-v92-83.json.gz",
+      "receipt_sha256": "01609d28b43637318b5bcf15120f0b6e418512d245b873ea983d73436cb69373"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "commutative-dag-v92",
+        "--arms",
+        "active",
+        "--out",
+        "../vm-math-neural-state/commutative-dag-v92-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.1534055769999998,
+      "job": "commutative-dag-v92-checkpoint-verify",
+      "queue_peak_rss_mib": 206,
+      "queue_wall_s": 1.9106862999906298,
+      "receipt": "reports/commutative-dag-v92-checkpoint-verify.json.gz",
+      "receipt_sha256": "80e8fd243eb9f43fdfbc36daf23b33eec1ad90eb06b08445fed26ea1e458590b"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}
