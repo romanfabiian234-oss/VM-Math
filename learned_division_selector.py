@@ -53,7 +53,9 @@ def run_digits(ranker,core,nums,divs):
     nb=b*10
     idx=torch.arange(b)
     trial=torch.arange(10).expand(b,-1).reshape(nb)
-    literal=F.pad(divs.flip(-1),(0,1))
+    if divs.shape[-1] not in (2,3):
+        raise ValueError("use two or three divisor digits")
+    literal=F.pad(divs.flip(-1),(0,3-divs.shape[-1]))
     numerators=literal[:,None,:].expand(-1,10,-1).reshape(nb,3)
     factors=torch.zeros(nb,1,3,dtype=torch.long)
     factors[:,0,0]=trial

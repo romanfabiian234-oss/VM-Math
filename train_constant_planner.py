@@ -1,0 +1,210 @@
+"""Learn when to use a typed constant, with held program families and real controls."""
+import argparse
+from collections import Counter
+from fractions import Fraction
+from hashlib import sha256
+import json
+from pathlib import Path
+import resource
+import time
+
+import numpy as np
+import torch
+from torch import nn
+from torch.nn import functional as F
+
+from learned_arithmetic_chain import save
+from learned_gsm_baseline import Q,UNK,tokens,read,vocabulary
+from learned_trace_planner import MENTIONS,LIMIT,OPS,WORDS,choice,loss
+from neural_trace_corpus import annotation,Unresolved
+from audit_neural_constant_coverage import even,sample
+from train_factor_planner import Factor,encode_packed
+
+COUNT=12
+CORE=MENTIONS+COUNT
+
+
+def prepare(path):
+    raw=read(path,"train")
+    v,d=vocabulary(raw)
+    values=[Fraction(k) for k,n in sample([r for r in raw if even(r["question"])],True)["missing"] if n>=5][:COUNT]
+    if len(values)!=COUNT:
+        raise ValueError("expected twelve predeclared choices")
+    modes={k:{} for k in ("literal","enhanced","word")}
+    labels={k:{} for k in modes}
+    for k,r in enumerate(raw):
+        question=r["question"]
+        words=[Q,*[d.get(w,UNK) for w in tokens(question)]]
+        for mode in modes:
+            extra=mode=="enhanced"
+            implicit=values if extra else ()
+            try:
+                spans,trace=annotation(question,r["answer"],word_numbers=mode!="literal",constants=implicit)
+            except Unresolved:
+                continue
+            if len(trace)>=LIMIT or len(words)>WORDS:
+                continue
+            ii=[1+len(tokens(question[:x])) for x,_ in spans]
+            if not ii or max(ii)>=len(words):
+                continue
+            m=len(ii)
+            def lift(s):
+                if s<m:
+                    return s
+                if s<m+len(implicit):
+                    return MENTIONS+s-m
+                return CORE+s-m-len(implicit)
+            steps=[(OPS[x.op],tuple(lift(i) for i in x.left_slots),
+                    tuple(lift(i) for i in x.right_slots)) for x in trace]
+            structure="/".join(str(op)+str(int(any(s>=CORE for s in a)))+str(int(any(s>=CORE for s in b)))
+                               for op,a,b in steps)
+            group="held" if sha256(structure.encode()).digest()[0]%5==0 else "train"
+            modes[mode][k]=(words,ii,steps)
+            labels[mode][k]=group
+    # A question with a changed structural annotation is never allowed to
+    # migrate from the common held set into either fit arm.
+    held={i for name in ("literal","enhanced") for i,k in labels[name].items() if k=="held"}
+    output={}
+    for name,m in modes.items():
+        output[name]={"train":[row for i,row in m.items() if i not in held and labels[name][i]!="held"],
+                      "held":[row for i,row in m.items() if i in held]}
+    return v,values,output
+
+
+def batch(rows,ids):
+    cases=[rows[i] for i in ids]
+    m=max(len(z) for z,s,t in cases)
+    jmax=1+max(len(a) for _,_,a in cases)
+    tok=np.zeros((len(ids),m),np.int64)
+    idx=np.zeros((len(ids),MENTIONS),np.int64)
+    visible=np.zeros_like(idx,bool)
+    ops=np.full((len(ids),jmax),-100,np.int64)
+    l=np.zeros((len(ids),jmax,CORE+jmax),bool)
+    r=l.copy()
+    for i,(text,slots,steps) in enumerate(cases):
+        tok[i,:len(text)]=text
+        idx[i,:len(slots)]=slots
+        visible[i,:len(slots)]=1
+        for j,(o,a,b) in enumerate(steps):
+            ops[i,j]=o
+            l[i,j,list(a)]=1
+            r[i,j,list(b)]=1
+        ops[i,len(steps)]=4
+    return tuple(torch.from_numpy(x) for x in (tok,idx,visible,ops,l,r))
+
+
+class ConstantFactor(Factor):
+    def __init__(self,v,enabled,d=96):
+        super().__init__(v,d)
+        self.enabled=enabled
+        self.constants=nn.Embedding(COUNT,d)
+        nn.init.normal_(self.constants.weight,std=.04)
+
+    def forward(self,tok,positions,valid,steps):
+        b=torch.arange(len(tok))[:,None]
+        yes=b.expand_as(positions)[valid]
+        flags=torch.zeros_like(tok)
+        flags[yes,positions[valid]]=1
+        states,res=encode_packed(self.enc,self.emb(tok)+flags[:,:,None]*self.anchor,tok)
+        actual=states[b,positions]
+        bank=torch.cat((actual,self.constants.weight[None].expand(len(tok),-1,-1)),1)
+        valid=F.pad(valid,(0,COUNT),value=self.enabled)
+        h=self.initial(res)
+        outs=[]
+        for j in range(steps):
+            a=self.op(h)
+            o=choice(a)
+            hint=self.op_code(o)
+            k=self.key(self.before(bank))
+            q=(torch.einsum("bd,bkd->bk",self.left(torch.cat((h,hint),-1)),k)/9.8).masked_fill(~valid,-1e4)
+            lv=torch.einsum("bk,bkd->bd",choice(q),bank)
+            s=(torch.einsum("bd,bkd->bk",self.right(torch.cat((h,hint,lv),-1)),k)/9.8).masked_fill(~valid,-1e4)
+            rv=torch.einsum("bk,bkd->bd",choice(s),bank)
+            vec=self.mix(torch.cat((lv,rv,o),-1))
+            h=self.update(vec,h)
+            bank=torch.cat((bank,vec[:,None]),1)
+            valid=F.pad(valid,(0,1),value=True)
+            outs.append((a,F.pad(q,(0,steps-j),value=-1e4),F.pad(s,(0,steps-j),value=-1e4)))
+        return tuple(torch.stack(x,1) for x in zip(*outs))
+
+
+@torch.no_grad()
+def measure(net,rows):
+    c=Counter(tasks=len(rows))
+    net.eval()
+    for ids in np.array_split(np.arange(len(rows)),(len(rows)+63)//64):
+        x,p,mask,o,l,r=batch(rows,ids)
+        a,b,d=(z.argmax(-1) for z in net(x,p,mask,o.shape[1]))
+        x=(o>=0)&(o<4)
+        left=l.gather(-1,b[...,None]).squeeze(-1)
+        right=r.gather(-1,d[...,None]).squeeze(-1)
+        f=(a==o)&left&right
+        c.update(actions=int(x.sum()),correct_actions=int((x&f).sum()),first=int(f[:,0].sum()),
+                 exact=int(torch.where(x,f,(a==4)|(o==-100)).all(-1).sum()),
+                 chooses_constant=int((x&(((b>=MENTIONS)&(b<CORE))|((d>=MENTIONS)&(d<CORE)))).sum()))
+    return c
+
+
+def run(a):
+    torch.set_num_threads(a.threads)
+    torch.set_num_interop_threads(1)
+    torch.manual_seed(a.seed)
+    v,constants,panels=prepare(a.data)
+    net=ConstantFactor(len(v),a.arm=="enhanced")
+    opt=torch.optim.AdamW(net.parameters(),lr=.001)
+    fit=panels[a.arm]["train"]
+    root=a.out
+    root.mkdir(parents=True,exist_ok=True)
+    contract=dict(arm=a.arm,seed=a.seed,batch=a.batch,version=1,constants=[str(x) for x in constants])
+    step=0
+    log=[]
+    if a.resume:
+        b=torch.load(root/"resume.pt",weights_only=True,map_location="cpu")
+        if b["contract"]!=contract or b["step"]>=a.steps:
+            raise ValueError("incompatible previous checkpoint")
+        net.load_state_dict(b["model"])
+        opt.load_state_dict(b["optimizer"])
+        step,log=b["step"],b["history"]
+    elif (root/"resume.pt").exists():
+        raise FileExistsError(root)
+    wall,cpu=time.perf_counter(),time.process_time()
+    for j in range(step+1,a.steps+1):
+        g=np.random.default_rng(np.random.SeedSequence([82237,a.seed,j]))
+        tok,p,m,o,l,r=batch(fit,g.integers(0,len(fit),a.batch))
+        z=loss(*net(tok,p,m,o.shape[1]),o,l,r)
+        opt.zero_grad(set_to_none=True)
+        z.backward()
+        nn.utils.clip_grad_norm_(net.parameters(),1.)
+        opt.step()
+        if j%100==0 or j==a.steps:
+            log.append([j,float(z.detach())])
+            save(root/"resume.pt",dict(step=j,model=net.state_dict(),optimizer=opt.state_dict(),
+                                      history=log,contract=contract))
+            print(json.dumps(dict(arm=a.arm,step=j,loss=log[-1][1])),flush=True)
+    t,c=time.perf_counter()-wall,time.process_time()-cpu
+    results={f"{mode}_{part}":measure(net,rows if part=="held" else rows[:300])
+             for mode,data in panels.items() for part,rows in data.items()}
+    artifact=root/"weights.npz"
+    np.savez_compressed(artifact,**{k:x.detach().numpy() for k,x in net.state_dict().items()},
+                        metadata=np.asarray(json.dumps(contract,sort_keys=True)),vocab=np.asarray(v))
+    ret=dict(**contract,steps=a.steps,train_rows=len(fit),panels=results,parameters=sum(x.numel() for x in net.parameters()),
+             history=log,wall_seconds=t,cpu_seconds=c,peak_rss_mib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,
+             weights_sha256=sha256(artifact.read_bytes()).hexdigest())
+    (root/"result.json").write_text(json.dumps(ret,indent=2)+"\n")
+    return ret
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--arm",choices=("literal","enhanced","word"),required=True)
+    p.add_argument("--data",type=Path,required=True)
+    p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--step",dest="steps",type=int,default=3200)
+    p.add_argument("--batch",type=int,default=32)
+    p.add_argument("--seed",type=int,default=37)
+    p.add_argument("--threads",type=int,default=3)
+    p.add_argument("--resume",action="store_true")
+    a=p.parse_args()
+    if not 1<=a.steps<=16000 or not 8<=a.batch<=96 or not 1<=a.threads<=6:
+        p.error("invalid local budget")
+    print(json.dumps(run(a),indent=2))

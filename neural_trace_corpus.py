@@ -24,20 +24,38 @@ class Action:
 
 
 class Unresolved(ValueError):
-    pass
+    def __init__(self,reason,operand=None):
+        super().__init__(reason)
+        self.operand=operand
 
 
-def annotation(question,answer):
+WORD_VALUES={str(w):Q(i) for i,w in enumerate(
+    ("zero","one","two","three","four","five","six","seven","eight","nine","ten",
+     "eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen",
+     "eighteen","nineteen","twenty"))}
+WORD_VALUES.update({"half":Q(1,2),"quarter":Q(1,4),"dozen":Q(12)})
+WORD_RE=re.compile(r"\b(?:"+"|".join(WORD_VALUES)+r")\b",re.I)
+
+
+def mentions(question,words=False):
+    values=[(x.span(),Q(x.group().replace(",",""))) for x in LITERAL.finditer(question)]
+    if words:
+        values.extend((m.span(),WORD_VALUES[m.group().lower()]) for m in WORD_RE.finditer(question))
+    return sorted(values)
+
+
+def annotation(question,answer,*,word_numbers=False,constants=()):
     """Return a possible gold trace and mention intervals; never used at answer time."""
     work,final=separate(answer)
     if not NUMBER.fullmatch(final):
         raise Unresolved("gold_not_rational")
     target=Q(final)
-    refs=list(LITERAL.finditer(question))
+    refs=mentions(question,word_numbers)
     if not 2<=len(refs)<=18:
         raise Unresolved("question_operand_budget")
-    values=[Q(x.group().replace(",","")) for x in refs]
-    spans=tuple(x.span() for x in refs)
+    values=[v for s,v in refs]+list(constants)
+    spans=tuple(s for s,v in refs)
+    initial_count=len(values)
     trace=[]
     fragments=re.findall(r"<<([^<>]{1,140})>>",work)
     if not 1<=len(fragments)<=16:
@@ -54,7 +72,7 @@ def annotation(question,answer):
         def slots(v):
             out=tuple(i for i,n in enumerate(values) if v==n)
             if not out:
-                raise Unresolved("new_unexplained_operand")
+                raise Unresolved("new_unexplained_operand",v)
             return out
         def walk(node,depth=0):
             if depth>8 or len(trace)+len(staged)>=20:
@@ -90,7 +108,7 @@ def annotation(question,answer):
     dependencies={len(trace)-1}
     for j in range(len(trace)-1,-1,-1):
         if j in dependencies:
-            dependencies.update(i-len(refs) for i in (*trace[j].left_slots,*trace[j].right_slots) if i>=len(refs))
+            dependencies.update(i-initial_count for i in (*trace[j].left_slots,*trace[j].right_slots) if i>=initial_count)
     if len(dependencies)!=len(trace):
         raise Unresolved("unused_calculation")
     return spans,trace
