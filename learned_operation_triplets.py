@@ -9,8 +9,11 @@ from train_constant_planner import COUNT
 
 
 class OperationTriplets(JointFactor):
-    def __init__(self,v,enabled,fusion):
-        super().__init__(v,enabled)
+    def __init__(self,v,enabled,fusion,d=96):
+        if d not in (96,128):
+            raise ValueError("unregistered hidden width")
+        super().__init__(v,enabled,d=d)
+        self.dot_scale=9.8 if d==96 else d**.5
         self.fusion=fusion
         self.reconcile=nn.Parameter(torch.tensor(0.0))
         self.register_buffer("possible",torch.eye(5)[:4],persistent=False)
@@ -30,8 +33,8 @@ class OperationTriplets(JointFactor):
             combine=torch.cat((h[:,None,:].expand(-1,4,-1),op_context),-1)
             x=self.before(bank)
             k=self.key(x)
-            u=torch.einsum("bod,bkd->bok",self.left(combine),k)/9.8
-            v=torch.einsum("bod,bkd->bok",self.right(combine),k)/9.8
+            u=torch.einsum("bod,bkd->bok",self.left(combine),k)/self.dot_scale
+            v=torch.einsum("bod,bkd->bok",self.right(combine),k)/self.dot_scale
             left=self.left_link(x)[:,None]*self.pair_link(combine).tanh()[:,:,None]
             right=self.right_link(x)
             cross=torch.einsum("boid,bjd->boij",left,right)/32**.5

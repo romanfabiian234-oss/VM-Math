@@ -90,7 +90,8 @@ def load_checkpoint(params):
             net=AttentiveFactor(len(vocab),contract["arm"]=="enhanced",contract["attention_passes"])
         elif "triplets" in contract:
             from learned_operation_triplets import OperationTriplets
-            net=OperationTriplets(len(vocab),contract["arm"]=="enhanced",contract["triplets"]=="reconciled")
+            net=OperationTriplets(len(vocab),contract["arm"]=="enhanced",contract["triplets"]=="reconciled",
+                                  d=contract.get("triplet_width",96))
         elif "stop_hazard" in contract:
             from learned_stop_hazard import StopHazard
             net=StopHazard(len(vocab),contract["stop_hazard"]=="linked")

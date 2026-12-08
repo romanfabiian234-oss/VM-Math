@@ -179,7 +179,7 @@ def run(a):
         net=AttentiveFactor(len(v),a.arm=="enhanced",a.attention)
     elif a.triplets:
         from learned_operation_triplets import OperationTriplets,triplet_loss
-        net=OperationTriplets(len(v),a.arm=="enhanced",fusion=a.triplets=="reconciled")
+        net=OperationTriplets(len(v),a.arm=="enhanced",fusion=a.triplets=="reconciled",d=a.triplet_width)
     elif a.joint:
         from learned_joint_operands import JointFactor,joint_loss
         net=JointFactor(len(v),a.arm=="enhanced")
@@ -221,6 +221,8 @@ def run(a):
         contract["joint_operands"]=a.joint
     if a.triplets:
         contract.update(joint_operands="triplet",triplets=a.triplets)
+        if a.triplet_width!=96:
+            contract["triplet_width"]=a.triplet_width
     if input_sha:
         contract["encoder_sha256"]=input_sha
     if transfer_audit:
@@ -288,10 +290,13 @@ if __name__=="__main__":
     p.add_argument("--lexical",choices=("masked","spelled"))
     p.add_argument("--joint",choices=("strict","commute"))
     p.add_argument("--triplets",choices=("independent","reconciled"))
+    p.add_argument("--triplet-width",type=int,choices=(96,128),default=96)
     p.add_argument("--transfer-steps",type=int,default=1200)
     a=p.parse_args()
     if not 1<=a.steps<=16000 or not 8<=a.batch<=96 or not 1<=a.threads<=6 or (a.attention and a.encoder) or (a.lexical and (a.attention or a.encoder or a.mathqa)) or (a.joint and (a.attention or a.lexical)):
         p.error("invalid local budget or incompatible encoder/data combination")
     if a.triplets and (a.attention or a.lexical or a.joint or a.encoder or a.mathqa or a.arm!="enhanced"):
         p.error("operation triplets use the plain enhanced encoder and official GSM training")
+    if a.triplet_width!=96 and a.triplets!="reconciled":
+        p.error("width experiment is restricted to reconciled triplets")
     print(json.dumps(run(a),indent=2))
