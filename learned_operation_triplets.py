@@ -9,7 +9,7 @@ from train_constant_planner import COUNT
 
 
 class OperationTriplets(JointFactor):
-    def __init__(self,v,enabled,fusion,d=96,*,support=None,kind_mode=None,step_reading=None,quantity_head=False,rationale_head=False):
+    def __init__(self,v,enabled,fusion,d=96,*,support=None,kind_mode=None,step_reading=None,quantity_head=False,rationale_head=False,value_head=False):
         if d not in (96,128):
             raise ValueError("unregistered hidden width")
         super().__init__(v,enabled,d=d)
@@ -43,6 +43,9 @@ class OperationTriplets(JointFactor):
         if rationale_head:
             from learned_rationale_observer import RationaleObserver
             self.rationale_head=RationaleObserver(d)
+        if value_head:
+            from learned_latent_register_values import RegisterValueHead
+            self.value_head=RegisterValueHead(d)
         self.register_buffer("possible",torch.eye(5)[:4],persistent=False)
 
     def planner_context(self,tok,positions,valid):
@@ -66,7 +69,7 @@ class OperationTriplets(JointFactor):
         if with_action_states and (not hasattr(self,"rationale_head") or anchored is not None
                                    or resume is not None or first_action is not None or cached_first is not None):
             raise ValueError("rationale observer requires an unforced training rollout")
-        if with_unit_states and (not hasattr(self,"unit_head") or resume is not None or cached_first is not None):
+        if with_unit_states and (not (hasattr(self,"unit_head") or hasattr(self,"value_head")) or resume is not None or cached_first is not None):
             raise ValueError("unit features require the dedicated uncached observer")
         memory=None
         if self.step_reading:
