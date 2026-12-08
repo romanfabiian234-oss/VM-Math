@@ -24,23 +24,60 @@ class OperationTriplets(JointFactor):
             self.support_gain=nn.Parameter(torch.tensor(0.))
         self.register_buffer("possible",torch.eye(5)[:4],persistent=False)
 
-    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False,with_support=False,first_action=None):
-        if first_action is not None and (self.training or first_action.shape!=(len(tok),3)
-                                         or first_action.dtype!=torch.long):
-            raise ValueError("forced first action is an inference-only [op,left,right] tensor")
+    def planner_context(self,tok,positions,valid):
         _,pool,actual=self.encode(tok,positions,valid)
         support=None
         if self.support_route:
             support=self.support_head(torch.cat((actual,pool[:,None].expand_as(actual)),-1)).squeeze(-1)
-        bank=torch.cat((actual,self.constants.weight[None].expand(len(tok),-1,-1)),1)
+        return pool,actual,support
+
+    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False,with_support=False,first_action=None,anchored=None):
+        return self.rollout_context(self.planner_context(tok,positions,valid),valid,steps,
+                                    with_joint=with_joint,with_cube=with_cube,with_support=with_support,
+                                    first_action=first_action,anchored=anchored)
+
+    def rollout_context(self,context,valid,steps,*,with_joint=False,with_cube=False,with_support=False,
+                        first_action=None,cached_first=None,anchored=None,first_cube_only=False):
+        pool,actual,support=context
+        if first_action is not None and (self.training or first_action.shape!=(len(pool),3)
+                                         or first_action.dtype!=torch.long):
+            raise ValueError("forced first action is an inference-only [op,left,right] tensor")
+        if first_cube_only and (not with_cube or self.training):
+            raise ValueError("first-only score cache is an inference cube")
+        if anchored is not None and (not self.training or first_action is not None or cached_first is not None):
+            raise ValueError("checked prefixes may only be used in training")
+        if cached_first is not None and (first_action is None or with_joint or with_cube):
+            raise ValueError("cached first scores require a forced-only continuation")
+        bank=torch.cat((actual,self.constants.weight[None].expand(len(pool),-1,-1)),1)
         visible=F.pad(valid,(0,COUNT),value=self.enabled)
+        if cached_first is not None:
+            a,b,c=cached_first
+            if a.shape!=(len(pool),5) or b.shape!=(len(pool),bank.shape[1]+steps) or c.shape!=b.shape:
+                raise ValueError("cached first scores have the wrong bank shape")
         h=self.initial(pool)
-        op_context=self.op_code(self.possible)[None].expand(len(tok),-1,-1)
+        op_context=self.op_code(self.possible)[None].expand(len(pool),-1,-1)
         output=[]
         cases=[]
         cubes=[]
-        ids=torch.arange(len(tok),device=tok.device)
+        ids=torch.arange(len(pool),device=pool.device)
+        if first_action is not None:
+            forced_op,forced_l,forced_r=first_action.unbind(-1)
+            if bool(((forced_op<0)|(forced_op>3)|(forced_l<0)|(forced_l>=bank.shape[1])|
+                     (forced_r<0)|(forced_r>=bank.shape[1])).any()) or not bool(
+                (visible[ids,forced_l]&visible[ids,forced_r]).all()):
+                raise ValueError("forced action is outside the visible first-step bank")
+
+        def advance(h,bank,visible,lv,rv,action):
+            move=self.mix(torch.cat((lv,rv,action),-1))
+            return self.update(move,h),torch.cat((bank,move[:,None]),1),F.pad(visible,(0,1),value=True)
+
         for j in range(steps):
+            if j==0 and cached_first is not None:
+                op_0,left_0,right_0=cached_first
+                h,bank,visible=advance(h,bank,visible,bank[ids,forced_l],bank[ids,forced_r],
+                                       F.one_hot(forced_op,num_classes=5).to(dtype=h.dtype))
+                output.append((op_0,left_0,right_0))
+                continue
             op=self.op(h)
             combine=torch.cat((h[:,None,:].expand(-1,4,-1),op_context),-1)
             x=self.before(bank)
@@ -70,22 +107,29 @@ class OperationTriplets(JointFactor):
             rv=torch.einsum("bk,bkd->bd",choice(q),bank)
             action=choice(op)
             if first_action is not None and j==0:
-                force_op,force_l,force_r=first_action.unbind(-1)
-                if bool(((force_op<0)|(force_op>3)|(force_l<0)|(force_l>=bank.shape[1])|
-                         (force_r<0)|(force_r>=bank.shape[1])).any()) or not bool(
-                    (visible[ids,force_l]&visible[ids,force_r]).all()):
-                    raise ValueError("forced action is outside the visible first-step bank")
-                lv,rv=bank[ids,force_l],bank[ids,force_r]
-                action=F.one_hot(force_op,num_classes=5).to(dtype=h.dtype)
-            move=self.mix(torch.cat((lv,rv,action),-1))
-            h=self.update(move,h)
-            bank=torch.cat((bank,move[:,None]),1)
-            visible=F.pad(visible,(0,1),value=True)
+                lv,rv=bank[ids,forced_l],bank[ids,forced_r]
+                action=F.one_hot(forced_op,num_classes=5).to(dtype=h.dtype)
+            if anchored is not None:
+                reference,labeled_left,labeled_right,prefix_lengths=anchored
+                label=reference[:,j]
+                k=bank.shape[1]
+                # Gold pointers only constrain a training state transition;
+                # predictions and the loss above are still unconstrained.
+                eligible=(labeled_left[:,j,:k]&visible)[:,:,None]&(labeled_right[:,j,:k]&visible)[:,None,:]
+                anchor=(label>=0)&(label<4)&(prefix_lengths>j)&eligible.flatten(1).any(1)
+                ref_pair=score[ids,label.clamp(0,3)]
+                best=ref_pair.masked_fill(~eligible,-1e8).flatten(1).argmax(1)
+                l_gold,r_gold=best//k,best%k
+                lv=torch.where(anchor[:,None],bank[ids,l_gold],lv)
+                rv=torch.where(anchor[:,None],bank[ids,r_gold],rv)
+                one=F.one_hot(label.clamp(0,4),num_classes=5).to(dtype=h.dtype)
+                action=torch.where(anchor[:,None],one,action)
+            h,bank,visible=advance(h,bank,visible,lv,rv,action)
             pad=steps-j
             output.append((op,F.pad(p,(0,pad),value=-1e4),F.pad(q,(0,pad),value=-1e4)))
             if with_joint:
                 cases.append(F.pad(pair,(0,pad,0,pad),value=-1e4))
-            if with_cube:
+            if with_cube and (not first_cube_only or j==0):
                 cubes.append(F.pad(score,(0,pad,0,pad),value=-1e4))
         result=tuple(torch.stack(x,1) for x in zip(*output,strict=True))
         if with_joint:

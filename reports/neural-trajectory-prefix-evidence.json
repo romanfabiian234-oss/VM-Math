@@ -1,0 +1,1586 @@
+{
+  "training_runs": [
+    {
+      "config": {
+        "arm": "enhanced",
+        "batch": 32,
+        "constants": [
+          "2",
+          "100",
+          "3",
+          "60",
+          "1",
+          "4",
+          "7",
+          "12",
+          "5",
+          "6",
+          "10",
+          "30"
+        ],
+        "joint_operands": "triplet",
+        "seed": 37,
+        "triplets": "reconciled",
+        "version": 1,
+        "trajectory": "predicted",
+        "trajectory_lr": 0.00035,
+        "trajectory_total": 700,
+        "trajectory_base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178"
+      },
+      "training_rows": 4192,
+      "starting_step": 0,
+      "steps": 700,
+      "history": [
+        {
+          "step": 100,
+          "prefix_probability": 0.0,
+          "loss": 2.194169044494629,
+          "offered_rows": 0,
+          "offered_steps": 0
+        },
+        {
+          "step": 200,
+          "prefix_probability": 0.0,
+          "loss": 1.8980056047439575,
+          "offered_rows": 0,
+          "offered_steps": 0
+        },
+        {
+          "step": 300,
+          "prefix_probability": 0.0,
+          "loss": 1.9835079908370972,
+          "offered_rows": 0,
+          "offered_steps": 0
+        },
+        {
+          "step": 400,
+          "prefix_probability": 0.0,
+          "loss": 1.7645483016967773,
+          "offered_rows": 0,
+          "offered_steps": 0
+        },
+        {
+          "step": 500,
+          "prefix_probability": 0.0,
+          "loss": 1.6815983057022095,
+          "offered_rows": 0,
+          "offered_steps": 0
+        },
+        {
+          "step": 600,
+          "prefix_probability": 0.0,
+          "loss": 1.8635616302490234,
+          "offered_rows": 0,
+          "offered_steps": 0
+        },
+        {
+          "step": 700,
+          "prefix_probability": 0.0,
+          "loss": 1.7331206798553467,
+          "offered_rows": 0,
+          "offered_steps": 0
+        }
+      ],
+      "wall_seconds": 120.63803327500136,
+      "cpu_seconds": 232.930939073,
+      "peak_rss_mib": 407.1875,
+      "weights_sha256": "2a596c827108a9c0adf9c0d36d1d69890afd586d3501963e9f253579e12d3849",
+      "optimizer_sha256": "148f1178d523a949e63d1a8625a4ae7a4ae50448e2a7c6e65e6e061b978f8dcd"
+    },
+    {
+      "config": {
+        "arm": "enhanced",
+        "batch": 32,
+        "constants": [
+          "2",
+          "100",
+          "3",
+          "60",
+          "1",
+          "4",
+          "7",
+          "12",
+          "5",
+          "6",
+          "10",
+          "30"
+        ],
+        "joint_operands": "triplet",
+        "seed": 37,
+        "triplets": "reconciled",
+        "version": 1,
+        "trajectory": "prefix",
+        "trajectory_lr": 0.00035,
+        "trajectory_total": 700,
+        "trajectory_base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178"
+      },
+      "training_rows": 4192,
+      "starting_step": 0,
+      "steps": 700,
+      "history": [
+        {
+          "step": 100,
+          "prefix_probability": 0.5173469387755102,
+          "loss": 2.21468448638916,
+          "offered_rows": 1830,
+          "offered_steps": 3498
+        },
+        {
+          "step": 200,
+          "prefix_probability": 0.3846938775510204,
+          "loss": 1.9306318759918213,
+          "offered_rows": 3258,
+          "offered_steps": 6256
+        },
+        {
+          "step": 300,
+          "prefix_probability": 0.2520408163265305,
+          "loss": 1.8964059352874756,
+          "offered_rows": 4284,
+          "offered_steps": 8198
+        },
+        {
+          "step": 400,
+          "prefix_probability": 0.11938775510204074,
+          "loss": 1.818460464477539,
+          "offered_rows": 4823,
+          "offered_steps": 9235
+        },
+        {
+          "step": 500,
+          "prefix_probability": 0.0,
+          "loss": 1.7238988876342773,
+          "offered_rows": 4970,
+          "offered_steps": 9526
+        },
+        {
+          "step": 600,
+          "prefix_probability": 0.0,
+          "loss": 1.9684720039367676,
+          "offered_rows": 4970,
+          "offered_steps": 9526
+        },
+        {
+          "step": 700,
+          "prefix_probability": 0.0,
+          "loss": 1.7505111694335938,
+          "offered_rows": 4970,
+          "offered_steps": 9526
+        }
+      ],
+      "wall_seconds": 122.63809440300247,
+      "cpu_seconds": 237.320032151,
+      "peak_rss_mib": 402.77734375,
+      "weights_sha256": "0d25cc8b60fd934bacb23afdda6af5572cba161f3e594dd602d47aba3541d8d8",
+      "optimizer_sha256": "e6a2c78dfb2f559e773f299909941c7de5fb102ae187275997578dcc2286d1ac"
+    },
+    {
+      "config": {
+        "arm": "enhanced",
+        "batch": 32,
+        "constants": [
+          "2",
+          "100",
+          "3",
+          "60",
+          "1",
+          "4",
+          "7",
+          "12",
+          "5",
+          "6",
+          "10",
+          "30"
+        ],
+        "joint_operands": "triplet",
+        "seed": 83,
+        "triplets": "reconciled",
+        "version": 1,
+        "trajectory": "predicted",
+        "trajectory_lr": 0.00035,
+        "trajectory_total": 700,
+        "trajectory_base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0"
+      },
+      "training_rows": 4192,
+      "starting_step": 0,
+      "steps": 700,
+      "history": [
+        {
+          "step": 100,
+          "prefix_probability": 0.0,
+          "loss": 2.091099262237549,
+          "offered_rows": 0,
+          "offered_steps": 0
+        },
+        {
+          "step": 200,
+          "prefix_probability": 0.0,
+          "loss": 2.41696834564209,
+          "offered_rows": 0,
+          "offered_steps": 0
+        },
+        {
+          "step": 300,
+          "prefix_probability": 0.0,
+          "loss": 2.0085511207580566,
+          "offered_rows": 0,
+          "offered_steps": 0
+        },
+        {
+          "step": 400,
+          "prefix_probability": 0.0,
+          "loss": 2.1199331283569336,
+          "offered_rows": 0,
+          "offered_steps": 0
+        },
+        {
+          "step": 500,
+          "prefix_probability": 0.0,
+          "loss": 1.833573341369629,
+          "offered_rows": 0,
+          "offered_steps": 0
+        },
+        {
+          "step": 600,
+          "prefix_probability": 0.0,
+          "loss": 1.7139315605163574,
+          "offered_rows": 0,
+          "offered_steps": 0
+        },
+        {
+          "step": 700,
+          "prefix_probability": 0.0,
+          "loss": 1.981088399887085,
+          "offered_rows": 0,
+          "offered_steps": 0
+        }
+      ],
+      "wall_seconds": 120.10514239900294,
+      "cpu_seconds": 231.840564704,
+      "peak_rss_mib": 401.79296875,
+      "weights_sha256": "af789f12f4bdbd51d6e32957145aff53937cc0d87d913dd1cdc3df95d389bdaa",
+      "optimizer_sha256": "3ddb5de29642e3a29c96315283e62a0eb3ffa6bbd037d83ddf6b41ff29bef8ad"
+    },
+    {
+      "config": {
+        "arm": "enhanced",
+        "batch": 32,
+        "constants": [
+          "2",
+          "100",
+          "3",
+          "60",
+          "1",
+          "4",
+          "7",
+          "12",
+          "5",
+          "6",
+          "10",
+          "30"
+        ],
+        "joint_operands": "triplet",
+        "seed": 83,
+        "triplets": "reconciled",
+        "version": 1,
+        "trajectory": "prefix",
+        "trajectory_lr": 0.00035,
+        "trajectory_total": 700,
+        "trajectory_base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0"
+      },
+      "training_rows": 4192,
+      "starting_step": 0,
+      "steps": 700,
+      "history": [
+        {
+          "step": 100,
+          "prefix_probability": 0.5173469387755102,
+          "loss": 2.148277521133423,
+          "offered_rows": 1818,
+          "offered_steps": 3427
+        },
+        {
+          "step": 200,
+          "prefix_probability": 0.3846938775510204,
+          "loss": 2.4906210899353027,
+          "offered_rows": 3245,
+          "offered_steps": 6086
+        },
+        {
+          "step": 300,
+          "prefix_probability": 0.2520408163265305,
+          "loss": 1.9344089031219482,
+          "offered_rows": 4222,
+          "offered_steps": 7941
+        },
+        {
+          "step": 400,
+          "prefix_probability": 0.11938775510204074,
+          "loss": 2.1484169960021973,
+          "offered_rows": 4815,
+          "offered_steps": 9045
+        },
+        {
+          "step": 500,
+          "prefix_probability": 0.0,
+          "loss": 1.8062174320220947,
+          "offered_rows": 4974,
+          "offered_steps": 9357
+        },
+        {
+          "step": 600,
+          "prefix_probability": 0.0,
+          "loss": 1.7634460926055908,
+          "offered_rows": 4974,
+          "offered_steps": 9357
+        },
+        {
+          "step": 700,
+          "prefix_probability": 0.0,
+          "loss": 1.918483018875122,
+          "offered_rows": 4974,
+          "offered_steps": 9357
+        }
+      ],
+      "wall_seconds": 124.21572623500106,
+      "cpu_seconds": 240.39532994500001,
+      "peak_rss_mib": 402.19140625,
+      "weights_sha256": "0c84cc3df1288fa51864c52eb9c14141c468079fbbbd9e1dffaba9c9a1cb6207",
+      "optimizer_sha256": "6f9037477633616578a5dd3811a160f89483832cf975b75f54f80e37e89adb3f"
+    }
+  ],
+  "eval": {
+    "results": {
+      "37_base": {
+        "trace": {
+          "full_program": 25,
+          "first_action": 289,
+          "second_action": 183,
+          "op_first": 527,
+          "eligible_second": 966
+        },
+        "gsm": {
+          "questions": 1319,
+          "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+          "counters": {
+            "neural": {
+              "input_out_of_scope": 5,
+              "finished": 861,
+              "invalid_or_unsupported": 453,
+              "correct": 44
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "svamp": {
+          "questions": 1000,
+          "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+          "counters": {
+            "neural": {
+              "finished": 629,
+              "invalid_or_unsupported": 371,
+              "correct": 29
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "asdiv": {
+          "questions": 1128,
+          "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+          "counters": {
+            "neural": {
+              "invalid_or_unsupported": 298,
+              "finished": 830,
+              "correct": 77
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "goals": {
+          "questions": 384,
+          "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+          "counters": {
+            "neural": {
+              "finished": 317,
+              "invalid_or_unsupported": 67,
+              "both_in_pairs": 0
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "held": {
+          "questions": 966,
+          "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+          "counters": {
+            "neural": {
+              "finished": 646,
+              "invalid_or_unsupported": 320,
+              "correct": 36
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        }
+      },
+      "83_base": {
+        "trace": {
+          "full_program": 21,
+          "first_action": 294,
+          "second_action": 153,
+          "op_first": 524,
+          "eligible_second": 966
+        },
+        "gsm": {
+          "questions": 1319,
+          "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+          "counters": {
+            "neural": {
+              "input_out_of_scope": 5,
+              "finished": 883,
+              "invalid_or_unsupported": 431,
+              "correct": 44
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "svamp": {
+          "questions": 1000,
+          "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+          "counters": {
+            "neural": {
+              "finished": 681,
+              "invalid_or_unsupported": 319,
+              "correct": 39
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "asdiv": {
+          "questions": 1128,
+          "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+          "counters": {
+            "neural": {
+              "invalid_or_unsupported": 290,
+              "finished": 838,
+              "correct": 84
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "goals": {
+          "questions": 384,
+          "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+          "counters": {
+            "neural": {
+              "finished": 265,
+              "invalid_or_unsupported": 119,
+              "correct": 2,
+              "both_in_pairs": 0
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "held": {
+          "questions": 966,
+          "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+          "counters": {
+            "neural": {
+              "finished": 687,
+              "invalid_or_unsupported": 278,
+              "correct": 34,
+              "did_not_stop": 1
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        }
+      },
+      "37_predicted": {
+        "trace": {
+          "full_program": 21,
+          "first_action": 277,
+          "second_action": 166,
+          "op_first": 525,
+          "eligible_second": 966
+        },
+        "gsm": {
+          "questions": 1319,
+          "weights_sha256": "2a596c827108a9c0adf9c0d36d1d69890afd586d3501963e9f253579e12d3849",
+          "counters": {
+            "neural": {
+              "input_out_of_scope": 5,
+              "finished": 817,
+              "invalid_or_unsupported": 497,
+              "correct": 43
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "trajectory": "predicted",
+            "trajectory_base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "svamp": {
+          "questions": 1000,
+          "weights_sha256": "2a596c827108a9c0adf9c0d36d1d69890afd586d3501963e9f253579e12d3849",
+          "counters": {
+            "neural": {
+              "invalid_or_unsupported": 364,
+              "finished": 636,
+              "correct": 23
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "trajectory": "predicted",
+            "trajectory_base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "asdiv": {
+          "questions": 1128,
+          "weights_sha256": "2a596c827108a9c0adf9c0d36d1d69890afd586d3501963e9f253579e12d3849",
+          "counters": {
+            "neural": {
+              "finished": 814,
+              "invalid_or_unsupported": 314,
+              "correct": 60
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "trajectory": "predicted",
+            "trajectory_base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "goals": {
+          "questions": 384,
+          "weights_sha256": "2a596c827108a9c0adf9c0d36d1d69890afd586d3501963e9f253579e12d3849",
+          "counters": {
+            "neural": {
+              "finished": 313,
+              "invalid_or_unsupported": 71,
+              "correct": 2,
+              "both_in_pairs": 0
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "trajectory": "predicted",
+            "trajectory_base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "held": {
+          "questions": 966,
+          "weights_sha256": "2a596c827108a9c0adf9c0d36d1d69890afd586d3501963e9f253579e12d3849",
+          "counters": {
+            "neural": {
+              "finished": 658,
+              "invalid_or_unsupported": 308,
+              "correct": 36
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "trajectory": "predicted",
+            "trajectory_base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        }
+      },
+      "83_predicted": {
+        "trace": {
+          "full_program": 24,
+          "first_action": 283,
+          "second_action": 141,
+          "op_first": 521,
+          "eligible_second": 966
+        },
+        "gsm": {
+          "questions": 1319,
+          "weights_sha256": "af789f12f4bdbd51d6e32957145aff53937cc0d87d913dd1cdc3df95d389bdaa",
+          "counters": {
+            "neural": {
+              "input_out_of_scope": 5,
+              "finished": 860,
+              "invalid_or_unsupported": 454,
+              "correct": 48
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "trajectory": "predicted",
+            "trajectory_base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "svamp": {
+          "questions": 1000,
+          "weights_sha256": "af789f12f4bdbd51d6e32957145aff53937cc0d87d913dd1cdc3df95d389bdaa",
+          "counters": {
+            "neural": {
+              "finished": 690,
+              "invalid_or_unsupported": 310,
+              "correct": 41
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "trajectory": "predicted",
+            "trajectory_base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "asdiv": {
+          "questions": 1128,
+          "weights_sha256": "af789f12f4bdbd51d6e32957145aff53937cc0d87d913dd1cdc3df95d389bdaa",
+          "counters": {
+            "neural": {
+              "invalid_or_unsupported": 317,
+              "finished": 811,
+              "correct": 84
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "trajectory": "predicted",
+            "trajectory_base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "goals": {
+          "questions": 384,
+          "weights_sha256": "af789f12f4bdbd51d6e32957145aff53937cc0d87d913dd1cdc3df95d389bdaa",
+          "counters": {
+            "neural": {
+              "finished": 262,
+              "invalid_or_unsupported": 122,
+              "correct": 1,
+              "both_in_pairs": 0
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "trajectory": "predicted",
+            "trajectory_base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "held": {
+          "questions": 966,
+          "weights_sha256": "af789f12f4bdbd51d6e32957145aff53937cc0d87d913dd1cdc3df95d389bdaa",
+          "counters": {
+            "neural": {
+              "finished": 677,
+              "invalid_or_unsupported": 289,
+              "correct": 44
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "trajectory": "predicted",
+            "trajectory_base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        }
+      },
+      "37_prefix": {
+        "trace": {
+          "full_program": 26,
+          "first_action": 280,
+          "second_action": 172,
+          "op_first": 522,
+          "eligible_second": 966
+        },
+        "gsm": {
+          "questions": 1319,
+          "weights_sha256": "0d25cc8b60fd934bacb23afdda6af5572cba161f3e594dd602d47aba3541d8d8",
+          "counters": {
+            "neural": {
+              "input_out_of_scope": 5,
+              "finished": 828,
+              "invalid_or_unsupported": 486,
+              "correct": 44
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "trajectory": "prefix",
+            "trajectory_base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "svamp": {
+          "questions": 1000,
+          "weights_sha256": "0d25cc8b60fd934bacb23afdda6af5572cba161f3e594dd602d47aba3541d8d8",
+          "counters": {
+            "neural": {
+              "invalid_or_unsupported": 372,
+              "finished": 628,
+              "correct": 25
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "trajectory": "prefix",
+            "trajectory_base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "asdiv": {
+          "questions": 1128,
+          "weights_sha256": "0d25cc8b60fd934bacb23afdda6af5572cba161f3e594dd602d47aba3541d8d8",
+          "counters": {
+            "neural": {
+              "finished": 818,
+              "invalid_or_unsupported": 310,
+              "correct": 72
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "trajectory": "prefix",
+            "trajectory_base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "goals": {
+          "questions": 384,
+          "weights_sha256": "0d25cc8b60fd934bacb23afdda6af5572cba161f3e594dd602d47aba3541d8d8",
+          "counters": {
+            "neural": {
+              "finished": 305,
+              "invalid_or_unsupported": 79,
+              "both_in_pairs": 0
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "trajectory": "prefix",
+            "trajectory_base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "held": {
+          "questions": 966,
+          "weights_sha256": "0d25cc8b60fd934bacb23afdda6af5572cba161f3e594dd602d47aba3541d8d8",
+          "counters": {
+            "neural": {
+              "finished": 661,
+              "invalid_or_unsupported": 305,
+              "correct": 43
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 37,
+            "trajectory": "prefix",
+            "trajectory_base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        }
+      },
+      "83_prefix": {
+        "trace": {
+          "full_program": 23,
+          "first_action": 285,
+          "second_action": 146,
+          "op_first": 523,
+          "eligible_second": 966
+        },
+        "gsm": {
+          "questions": 1319,
+          "weights_sha256": "0c84cc3df1288fa51864c52eb9c14141c468079fbbbd9e1dffaba9c9a1cb6207",
+          "counters": {
+            "neural": {
+              "input_out_of_scope": 5,
+              "finished": 875,
+              "invalid_or_unsupported": 439,
+              "correct": 44
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "trajectory": "prefix",
+            "trajectory_base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "svamp": {
+          "questions": 1000,
+          "weights_sha256": "0c84cc3df1288fa51864c52eb9c14141c468079fbbbd9e1dffaba9c9a1cb6207",
+          "counters": {
+            "neural": {
+              "finished": 701,
+              "invalid_or_unsupported": 299,
+              "correct": 40
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "trajectory": "prefix",
+            "trajectory_base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "asdiv": {
+          "questions": 1128,
+          "weights_sha256": "0c84cc3df1288fa51864c52eb9c14141c468079fbbbd9e1dffaba9c9a1cb6207",
+          "counters": {
+            "neural": {
+              "invalid_or_unsupported": 304,
+              "finished": 824,
+              "correct": 81
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "trajectory": "prefix",
+            "trajectory_base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "goals": {
+          "questions": 384,
+          "weights_sha256": "0c84cc3df1288fa51864c52eb9c14141c468079fbbbd9e1dffaba9c9a1cb6207",
+          "counters": {
+            "neural": {
+              "finished": 261,
+              "invalid_or_unsupported": 123,
+              "correct": 1,
+              "both_in_pairs": 0
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "trajectory": "prefix",
+            "trajectory_base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        },
+        "held": {
+          "questions": 966,
+          "weights_sha256": "0c84cc3df1288fa51864c52eb9c14141c468079fbbbd9e1dffaba9c9a1cb6207",
+          "counters": {
+            "neural": {
+              "finished": 685,
+              "invalid_or_unsupported": 281,
+              "correct": 43
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "joint_operands": "triplet",
+            "seed": 83,
+            "trajectory": "prefix",
+            "trajectory_base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+            "trajectory_lr": 0.00035,
+            "trajectory_total": 700,
+            "triplets": "reconciled",
+            "version": 1
+          }
+        }
+      }
+    },
+    "changes": {
+      "gsm": {
+        "37": {
+          "both": 34,
+          "gained": 10,
+          "lost": 9,
+          "delta": 1,
+          "discordant": 19,
+          "p_exploratory": 1.0
+        },
+        "83": {
+          "both": 39,
+          "gained": 5,
+          "lost": 9,
+          "delta": -4,
+          "discordant": 14,
+          "p_exploratory": 0.4239501953125
+        }
+      },
+      "svamp": {
+        "37": {
+          "both": 19,
+          "gained": 6,
+          "lost": 4,
+          "delta": 2,
+          "discordant": 10,
+          "p_exploratory": 0.75390625
+        },
+        "83": {
+          "both": 35,
+          "gained": 5,
+          "lost": 6,
+          "delta": -1,
+          "discordant": 11,
+          "p_exploratory": 1.0
+        }
+      },
+      "asdiv": {
+        "37": {
+          "both": 57,
+          "gained": 15,
+          "lost": 3,
+          "delta": 12,
+          "discordant": 18,
+          "p_exploratory": 0.007537841796875
+        },
+        "83": {
+          "both": 70,
+          "gained": 11,
+          "lost": 14,
+          "delta": -3,
+          "discordant": 25,
+          "p_exploratory": 0.6900379657745361
+        }
+      },
+      "goals": {
+        "37": {
+          "both": 0,
+          "gained": 0,
+          "lost": 2,
+          "delta": -2,
+          "discordant": 2,
+          "p_exploratory": 0.5
+        },
+        "83": {
+          "both": 0,
+          "gained": 1,
+          "lost": 1,
+          "delta": 0,
+          "discordant": 2,
+          "p_exploratory": 1.0
+        }
+      },
+      "held": {
+        "37": {
+          "both": 31,
+          "gained": 12,
+          "lost": 5,
+          "delta": 7,
+          "discordant": 17,
+          "p_exploratory": 0.143463134765625
+        },
+        "83": {
+          "both": 34,
+          "gained": 9,
+          "lost": 10,
+          "delta": -1,
+          "discordant": 19,
+          "p_exploratory": 1.0
+        }
+      }
+    },
+    "held_ids_sha256": "c5de62bbfd6fab2cd1901b40c2004b5957fd8d3d4ebcbd362b29a5012ee0857f",
+    "wall_seconds": 72.88194252500034
+  },
+  "regression_tests": 541
+}

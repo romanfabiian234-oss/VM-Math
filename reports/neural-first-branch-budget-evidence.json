@@ -1,0 +1,696 @@
+{
+  "runs": [
+    {
+      "config": {
+        "base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+        "seed": 37,
+        "selector_sha256": "c62ded0addeb2299d4eea3717f53c8b4e26e5433f66feecab01b5e1297f5196b",
+        "train_ids_sha256": "e537494c9c77e8277be47d71a2e83bf732ab730a58d569decf6bd09e0fc14614",
+        "thresholds": {
+          "25": -0.7720691561698914,
+          "50": -1.2994521856307983
+        },
+        "train_branch_only": 72
+      },
+      "benchmark": {
+        "greedy": {
+          "ms_median": 1.2602531953120888,
+          "seconds_raw": [
+            0.22018341199873248,
+            0.15117437200024142,
+            0.16131240899994737,
+            0.2125707350023731,
+            0.15115908900042996
+          ],
+          "proposed": 0,
+          "examples": 128
+        },
+        "legacy": {
+          "ms_median": 3.0774336796923762,
+          "seconds_raw": [
+            0.44302983899979154,
+            0.39391151100062416,
+            0.462362659000064,
+            0.39367578999735997,
+            0.374539451997407
+          ],
+          "proposed": 128,
+          "examples": 128
+        },
+        "all": {
+          "ms_median": 2.976165992180313,
+          "seconds_raw": [
+            0.3819450709997909,
+            0.38094924699908006,
+            0.33819892300016363,
+            0.3974977420002688,
+            0.3735069840004144
+          ],
+          "proposed": 128,
+          "examples": 128
+        },
+        "25": {
+          "ms_median": 2.0668876562410787,
+          "seconds_raw": [
+            0.27347941099651507,
+            0.24644466999961878,
+            0.2547052369991434,
+            0.2645616199988581,
+            0.28872691099968506
+          ],
+          "proposed": 28,
+          "examples": 128
+        },
+        "50": {
+          "ms_median": 2.3754641484572403,
+          "seconds_raw": [
+            0.30098271899987594,
+            0.2787763750020531,
+            0.3650535900014802,
+            0.3345600339998782,
+            0.30405941100252676
+          ],
+          "proposed": 54,
+          "examples": 128
+        }
+      },
+      "panels": {
+        "gsm_test": {
+          "rows": 1319,
+          "modes": {
+            "greedy": {
+              "correct": 44,
+              "new": 0,
+              "lost": 0,
+              "proposals": 0,
+              "switches": 0,
+              "solved_pairs": null
+            },
+            "all": {
+              "correct": 49,
+              "new": 9,
+              "lost": 4,
+              "proposals": 1314,
+              "switches": 259,
+              "solved_pairs": null
+            },
+            "25": {
+              "correct": 47,
+              "new": 5,
+              "lost": 2,
+              "proposals": 323,
+              "switches": 80,
+              "solved_pairs": null
+            },
+            "50": {
+              "correct": 45,
+              "new": 5,
+              "lost": 4,
+              "proposals": 610,
+              "switches": 129,
+              "solved_pairs": null
+            }
+          }
+        },
+        "svamp": {
+          "rows": 1000,
+          "modes": {
+            "greedy": {
+              "correct": 29,
+              "new": 0,
+              "lost": 0,
+              "proposals": 0,
+              "switches": 0,
+              "solved_pairs": null
+            },
+            "all": {
+              "correct": 30,
+              "new": 3,
+              "lost": 2,
+              "proposals": 1000,
+              "switches": 120,
+              "solved_pairs": null
+            },
+            "25": {
+              "correct": 30,
+              "new": 3,
+              "lost": 2,
+              "proposals": 478,
+              "switches": 56,
+              "solved_pairs": null
+            },
+            "50": {
+              "correct": 30,
+              "new": 3,
+              "lost": 2,
+              "proposals": 767,
+              "switches": 95,
+              "solved_pairs": null
+            }
+          }
+        },
+        "asdiv": {
+          "rows": 1128,
+          "modes": {
+            "greedy": {
+              "correct": 77,
+              "new": 0,
+              "lost": 0,
+              "proposals": 0,
+              "switches": 0,
+              "solved_pairs": null
+            },
+            "all": {
+              "correct": 85,
+              "new": 11,
+              "lost": 3,
+              "proposals": 1128,
+              "switches": 119,
+              "solved_pairs": null
+            },
+            "25": {
+              "correct": 83,
+              "new": 8,
+              "lost": 2,
+              "proposals": 591,
+              "switches": 60,
+              "solved_pairs": null
+            },
+            "50": {
+              "correct": 82,
+              "new": 8,
+              "lost": 3,
+              "proposals": 924,
+              "switches": 96,
+              "solved_pairs": null
+            }
+          }
+        },
+        "goal_pairs": {
+          "rows": 384,
+          "modes": {
+            "greedy": {
+              "correct": 0,
+              "new": 0,
+              "lost": 0,
+              "proposals": 0,
+              "switches": 0,
+              "solved_pairs": 0
+            },
+            "all": {
+              "correct": 0,
+              "new": 0,
+              "lost": 0,
+              "proposals": 384,
+              "switches": 73,
+              "solved_pairs": 0
+            },
+            "25": {
+              "correct": 0,
+              "new": 0,
+              "lost": 0,
+              "proposals": 111,
+              "switches": 19,
+              "solved_pairs": 0
+            },
+            "50": {
+              "correct": 0,
+              "new": 0,
+              "lost": 0,
+              "proposals": 215,
+              "switches": 52,
+              "solved_pairs": 0
+            }
+          }
+        }
+      },
+      "training": {
+        "greedy": {
+          "correct": 340,
+          "new": 0,
+          "lost": 0,
+          "proposals": 0,
+          "switches": 0,
+          "solved_pairs": null
+        },
+        "all": {
+          "correct": 354,
+          "new": 18,
+          "lost": 4,
+          "proposals": 1800,
+          "switches": 238,
+          "solved_pairs": null
+        },
+        "25": {
+          "correct": 350,
+          "new": 12,
+          "lost": 2,
+          "proposals": 450,
+          "switches": 62,
+          "solved_pairs": null
+        },
+        "50": {
+          "correct": 349,
+          "new": 12,
+          "lost": 3,
+          "proposals": 900,
+          "switches": 109,
+          "solved_pairs": null
+        }
+      },
+      "weights_sha256": "e10e293e0e0b746317bebe2d18ae8e1e76c33c39d5b4ec077af0e1cd795494e5",
+      "elapsed_seconds": 58.42488645100093,
+      "reuse": {
+        "seed": 37,
+        "checks": {
+          "gsm": {
+            "rows": 256,
+            "all_changed": 0,
+            "gated_changed": 0,
+            "gated_proposals": 58,
+            "max_numeric_delta": 1.9073486328125e-06
+          },
+          "svamp": {
+            "rows": 256,
+            "all_changed": 0,
+            "gated_changed": 0,
+            "gated_proposals": 119,
+            "max_numeric_delta": 1.1324882507324219e-06
+          }
+        },
+        "timing": {
+          "greedy": {
+            "median_ms_per_case": 1.264758156253265,
+            "samples": [
+              1.56553662500869,
+              1.2077457890597998,
+              1.1553660781373765,
+              1.1241689140604194,
+              1.264758156253265,
+              2.016541179671094,
+              1.272004328143339
+            ]
+          },
+          "all_split": {
+            "median_ms_per_case": 2.5054101640478166,
+            "samples": [
+              3.47887581247619,
+              2.495074632804517,
+              2.4206642109447785,
+              3.130965664070118,
+              2.5054101640478166,
+              2.5438639140702435,
+              2.4657703593788938
+            ]
+          },
+          "all_shared": {
+            "median_ms_per_case": 2.2557422265663263,
+            "samples": [
+              2.4020986796813304,
+              2.1087556171721644,
+              2.2557422265663263,
+              2.1513140546858267,
+              2.5790887968923926,
+              2.17164495313682,
+              2.520676882824091
+            ]
+          },
+          "25_split": {
+            "median_ms_per_case": 1.7498451328208375,
+            "samples": [
+              1.7456084453328913,
+              1.716000062515377,
+              1.8128506093546548,
+              1.697286328123937,
+              1.7498451328208375,
+              1.8767065859321974,
+              2.0609075156414747
+            ]
+          },
+          "25_shared": {
+            "median_ms_per_case": 1.7363553593838787,
+            "samples": [
+              1.6011399531237203,
+              2.2513966952999453,
+              2.0159208828260944,
+              1.50253593750449,
+              1.7363553593838787,
+              1.5226483046717476,
+              1.8294733203276792
+            ]
+          }
+        },
+        "threads": 1
+      }
+    },
+    {
+      "config": {
+        "base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+        "seed": 83,
+        "selector_sha256": "737ca067d8f97a8ab613b2bcc0de54c7b6b0f7b708350f7a02d299ba188660f5",
+        "train_ids_sha256": "e537494c9c77e8277be47d71a2e83bf732ab730a58d569decf6bd09e0fc14614",
+        "thresholds": {
+          "25": -0.8074058890342712,
+          "50": -1.4626367092132568
+        },
+        "train_branch_only": 64
+      },
+      "benchmark": {
+        "greedy": {
+          "ms_median": 1.2544636406346399,
+          "seconds_raw": [
+            0.1605713460012339,
+            0.15470833500148728,
+            0.16483040900129708,
+            0.18938906200128258,
+            0.1480184929969255
+          ],
+          "proposed": 0,
+          "examples": 128
+        },
+        "legacy": {
+          "ms_median": 2.876254078131524,
+          "seconds_raw": [
+            0.36816052200083504,
+            0.3668168609983695,
+            0.3749569329993392,
+            0.4371491159981815,
+            0.3454826499983028
+          ],
+          "proposed": 128,
+          "examples": 128
+        },
+        "all": {
+          "ms_median": 2.642997492188215,
+          "seconds_raw": [
+            0.33388297599958605,
+            0.3383036790000915,
+            0.36973481200038805,
+            0.39612272399972426,
+            0.33130712500133086
+          ],
+          "proposed": 128,
+          "examples": 128
+        },
+        "25": {
+          "ms_median": 2.266298312491699,
+          "seconds_raw": [
+            0.2515725070006738,
+            0.2567296359993634,
+            0.3245808270003181,
+            0.34712895099801244,
+            0.2900861839989375
+          ],
+          "proposed": 37,
+          "examples": 128
+        },
+        "50": {
+          "ms_median": 2.188870648410557,
+          "seconds_raw": [
+            0.2801754429965513,
+            0.27207103399996413,
+            0.38407950900000287,
+            0.3533878519992868,
+            0.2783364330025506
+          ],
+          "proposed": 65,
+          "examples": 128
+        }
+      },
+      "panels": {
+        "gsm_test": {
+          "rows": 1319,
+          "modes": {
+            "greedy": {
+              "correct": 44,
+              "new": 0,
+              "lost": 0,
+              "proposals": 0,
+              "switches": 0,
+              "solved_pairs": null
+            },
+            "all": {
+              "correct": 48,
+              "new": 8,
+              "lost": 4,
+              "proposals": 1314,
+              "switches": 338,
+              "solved_pairs": null
+            },
+            "25": {
+              "correct": 47,
+              "new": 5,
+              "lost": 2,
+              "proposals": 340,
+              "switches": 88,
+              "solved_pairs": null
+            },
+            "50": {
+              "correct": 47,
+              "new": 7,
+              "lost": 4,
+              "proposals": 672,
+              "switches": 172,
+              "solved_pairs": null
+            }
+          }
+        },
+        "svamp": {
+          "rows": 1000,
+          "modes": {
+            "greedy": {
+              "correct": 39,
+              "new": 0,
+              "lost": 0,
+              "proposals": 0,
+              "switches": 0,
+              "solved_pairs": null
+            },
+            "all": {
+              "correct": 39,
+              "new": 6,
+              "lost": 6,
+              "proposals": 1000,
+              "switches": 184,
+              "solved_pairs": null
+            },
+            "25": {
+              "correct": 40,
+              "new": 4,
+              "lost": 3,
+              "proposals": 551,
+              "switches": 102,
+              "solved_pairs": null
+            },
+            "50": {
+              "correct": 40,
+              "new": 5,
+              "lost": 4,
+              "proposals": 856,
+              "switches": 163,
+              "solved_pairs": null
+            }
+          }
+        },
+        "asdiv": {
+          "rows": 1128,
+          "modes": {
+            "greedy": {
+              "correct": 84,
+              "new": 0,
+              "lost": 0,
+              "proposals": 0,
+              "switches": 0,
+              "solved_pairs": null
+            },
+            "all": {
+              "correct": 94,
+              "new": 16,
+              "lost": 6,
+              "proposals": 1128,
+              "switches": 203,
+              "solved_pairs": null
+            },
+            "25": {
+              "correct": 90,
+              "new": 10,
+              "lost": 4,
+              "proposals": 649,
+              "switches": 129,
+              "solved_pairs": null
+            },
+            "50": {
+              "correct": 93,
+              "new": 15,
+              "lost": 6,
+              "proposals": 953,
+              "switches": 184,
+              "solved_pairs": null
+            }
+          }
+        },
+        "goal_pairs": {
+          "rows": 384,
+          "modes": {
+            "greedy": {
+              "correct": 2,
+              "new": 0,
+              "lost": 0,
+              "proposals": 0,
+              "switches": 0,
+              "solved_pairs": 0
+            },
+            "all": {
+              "correct": 1,
+              "new": 0,
+              "lost": 1,
+              "proposals": 384,
+              "switches": 82,
+              "solved_pairs": 0
+            },
+            "25": {
+              "correct": 2,
+              "new": 0,
+              "lost": 0,
+              "proposals": 104,
+              "switches": 21,
+              "solved_pairs": 0
+            },
+            "50": {
+              "correct": 2,
+              "new": 0,
+              "lost": 0,
+              "proposals": 182,
+              "switches": 43,
+              "solved_pairs": 0
+            }
+          }
+        }
+      },
+      "training": {
+        "greedy": {
+          "correct": 320,
+          "new": 0,
+          "lost": 0,
+          "proposals": 0,
+          "switches": 0,
+          "solved_pairs": null
+        },
+        "all": {
+          "correct": 342,
+          "new": 24,
+          "lost": 2,
+          "proposals": 1800,
+          "switches": 308,
+          "solved_pairs": null
+        },
+        "25": {
+          "correct": 336,
+          "new": 17,
+          "lost": 1,
+          "proposals": 450,
+          "switches": 90,
+          "solved_pairs": null
+        },
+        "50": {
+          "correct": 337,
+          "new": 19,
+          "lost": 2,
+          "proposals": 900,
+          "switches": 166,
+          "solved_pairs": null
+        }
+      },
+      "weights_sha256": "f9eea2e25ac309fb9f1fc1dd367f1a40323a30eccd08e615fc4bb3e5b99cd346",
+      "elapsed_seconds": 58.862970259000576,
+      "reuse": {
+        "seed": 83,
+        "checks": {
+          "gsm": {
+            "rows": 256,
+            "all_changed": 0,
+            "gated_changed": 0,
+            "gated_proposals": 66,
+            "max_numeric_delta": 9.5367431640625e-07
+          },
+          "svamp": {
+            "rows": 256,
+            "all_changed": 0,
+            "gated_changed": 0,
+            "gated_proposals": 132,
+            "max_numeric_delta": 1.1920928955078125e-06
+          }
+        },
+        "timing": {
+          "greedy": {
+            "median_ms_per_case": 1.3292249453229488,
+            "samples": [
+              1.1855823984205927,
+              1.1906890546811155,
+              1.2243454374925022,
+              1.3292249453229488,
+              1.4655215625225537,
+              1.4079601484411342,
+              1.4818840546695355
+            ]
+          },
+          "all_split": {
+            "median_ms_per_case": 2.8569367968884762,
+            "samples": [
+              2.447257242181422,
+              2.534255851571743,
+              2.984997132813305,
+              2.7331118281495037,
+              2.9114327187471645,
+              3.4711213281468645,
+              2.8569367968884762
+            ]
+          },
+          "all_shared": {
+            "median_ms_per_case": 2.3660416875088686,
+            "samples": [
+              2.158406874997354,
+              2.3660416875088686,
+              2.1409445390645487,
+              3.3059819843686,
+              2.4029407265686586,
+              2.343488445319508,
+              2.603341679701998
+            ]
+          },
+          "25_split": {
+            "median_ms_per_case": 2.105746898422467,
+            "samples": [
+              2.105746898422467,
+              2.011952304684428,
+              2.1386899843776064,
+              2.23551993749993,
+              2.3291522968804657,
+              1.8108741015794294,
+              1.764299585943263
+            ]
+          },
+          "25_shared": {
+            "median_ms_per_case": 1.6368319687387611,
+            "samples": [
+              1.6665198828320626,
+              1.6219974921796165,
+              1.597824828110106,
+              1.7427223046979634,
+              2.273202882804526,
+              1.6252009765764797,
+              1.6368319687387611
+            ]
+          }
+        },
+        "threads": 1
+      }
+    }
+  ],
+  "regression_tests": 541,
+  "cli_smoke": {
+    "expected": 64,
+    "seed37": 116,
+    "seed83": 4
+  }
+}
