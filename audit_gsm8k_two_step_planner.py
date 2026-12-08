@@ -37,7 +37,9 @@ def replay(plan,nums):
 def run(a):
     import torch
     from neural_gsm8k_two_step_planner import collate,choose
-    if a.version==21:
+    if a.version==23:
+        from train_neural_gsm8k_balanced_v23 import load_model
+    elif a.version==21:
         from train_neural_gsm8k_operand_v21 import load_model
     elif a.version==20:
         from train_neural_gsm8k_equiv_v20 import load_model
@@ -48,7 +50,8 @@ def run(a):
     raw=a.fixture.read_bytes()
     if sha256(raw).hexdigest()!=a.fixture_sha:raise ValueError('unexpected fixture seal')
     d=json.loads(raw);rows=d['rows'] if isinstance(d,dict) else d
-    if len(rows)!=40 or len({x['id'] for x in rows})!=40 or len({x['text'] for x in rows})!=40:
+    if (len(rows)!=a.expected_rows or len({x['id'] for x in rows})!=a.expected_rows
+            or len({x['text'] for x in rows})!=a.expected_rows):
         raise ValueError('unexpected independent cohort')
     model,cfg=load_model(a.weights)
     if cfg['seed']!=a.seed:raise ValueError('wrong matched seed')
@@ -85,8 +88,8 @@ def run(a):
                 counts[k].update(f)
             parents[r['parent']].append((exact,correct,numeric,contract,op_match))
             details.append(dict(id=r['id'],predicted=p,exact_plan=exact,structure_equivalent=correct,contract_plan=contract,checked_answer=numeric))
-    if len(parents)!=20 or any(len(x)!=2 for x in parents.values()):
-        raise ValueError('expected 20 independent pairs')
+    if len(parents)!=a.expected_pairs or any(len(x)!=2 for x in parents.values()):
+        raise ValueError('unexpected independent pair count')
     for i,k in enumerate(('exact','structure','answer','contract','operators')):
         counts['total']['paired_'+k]=sum(all(row[i] for row in x) for x in parents.values())
     a.out.parent.mkdir(parents=True,exist_ok=True)
@@ -100,10 +103,12 @@ def run(a):
 if __name__=='__main__':
     p=ArgumentParser(description=__doc__)
     p.add_argument('--seed',type=int,choices=(37,83),required=True)
-    p.add_argument('--version',type=int,choices=(19,20,21),default=19)
+    p.add_argument('--version',type=int,choices=(19,20,21,23),default=19)
     p.add_argument('--weights',type=Path,required=True)
     p.add_argument('--fixture',type=Path,required=True)
     p.add_argument('--fixture-sha',required=True)
+    p.add_argument('--expected-rows',type=int,default=40)
+    p.add_argument('--expected-pairs',type=int,default=20)
     p.add_argument('--form',choices=('matched','opposite'),default='matched')
     p.add_argument('--out',type=Path,required=True)
     p.add_argument('--threads',type=int,choices=(1,),default=1)
