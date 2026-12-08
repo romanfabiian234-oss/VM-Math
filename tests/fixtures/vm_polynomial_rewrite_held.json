@@ -1,0 +1,376 @@
+{
+  "rows": [
+    {
+      "id": "poly-rewrite-held-01-a",
+      "pair": "poly-rewrite-held-01",
+      "family": "matching_additive_cubic",
+      "equation": "(x+1)*(x+2)*(x-3)+(x+4)*(x-2)=(x+1)*(x+2)*(x-3)+2*x+1",
+      "status": "two",
+      "answer": [
+        "-3",
+        "3"
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-01-b",
+      "pair": "poly-rewrite-held-01",
+      "family": "matching_additive_cubic",
+      "equation": "(x+4)*(x-2)=2*x+1",
+      "status": "two",
+      "answer": [
+        "-3",
+        "3"
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-02-a",
+      "pair": "poly-rewrite-held-02",
+      "family": "commuted_quartic_across_sides",
+      "equation": "((x-5)*(x+3))*((x+1)*(x-1))+3*x+4=((x+1)*(x-1))*((x-5)*(x+3))+x*x+2",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "3/2",
+          "-1/2",
+          17
+        ],
+        [
+          "3/2",
+          "1/2",
+          17
+        ]
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-02-b",
+      "pair": "poly-rewrite-held-02",
+      "family": "commuted_quartic_across_sides",
+      "equation": "3*x+4=x*x+2",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "3/2",
+          "-1/2",
+          17
+        ],
+        [
+          "3/2",
+          "1/2",
+          17
+        ]
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-03-a",
+      "pair": "poly-rewrite-held-03",
+      "family": "factor_left_cancellation",
+      "equation": "(x+2)*((x-4)*(x+3)+x-1)-(x+2)*((x-4)*(x+3))=2*x+3",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "1/2",
+          "-1/2",
+          21
+        ],
+        [
+          "1/2",
+          "1/2",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-03-b",
+      "pair": "poly-rewrite-held-03",
+      "family": "factor_left_cancellation",
+      "equation": "(x+2)*(x-1)=2*x+3",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "1/2",
+          "-1/2",
+          21
+        ],
+        [
+          "1/2",
+          "1/2",
+          21
+        ]
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-04-a",
+      "pair": "poly-rewrite-held-04",
+      "family": "factor_right_cancellation",
+      "equation": "(((x-2)*(x+5))+2*x+3)*(x-4)-((x-2)*(x+5))*(x-4)=4*x+7",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "9/4",
+          "-1/4",
+          233
+        ],
+        [
+          "9/4",
+          "1/4",
+          233
+        ]
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-04-b",
+      "pair": "poly-rewrite-held-04",
+      "family": "factor_right_cancellation",
+      "equation": "(2*x+3)*(x-4)=4*x+7",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "9/4",
+          "-1/4",
+          233
+        ],
+        [
+          "9/4",
+          "1/4",
+          233
+        ]
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-05-a",
+      "pair": "poly-rewrite-held-05",
+      "family": "quartic_assoc_repeat",
+      "equation": "(x+1)*((x-7)*(x+6))*(x-2)-((x-2)*(x+6))*((x-7)*(x+1))+(x+3)*(x+3)=8*x+8",
+      "status": "unique",
+      "answer": [
+        "1"
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-05-b",
+      "pair": "poly-rewrite-held-05",
+      "family": "quartic_assoc_repeat",
+      "equation": "(x+3)*(x+3)=8*x+8",
+      "status": "unique",
+      "answer": [
+        "1"
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-06-a",
+      "pair": "poly-rewrite-held-06",
+      "family": "align_factor_then_distribute",
+      "equation": "((x+2)*(x-3))*(x+4)-((x-3)*(x+2))*x=3*x+1",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "7/8",
+          "-1/8",
+          449
+        ],
+        [
+          "7/8",
+          "1/8",
+          449
+        ]
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-06-b",
+      "pair": "poly-rewrite-held-06",
+      "family": "align_factor_then_distribute",
+      "equation": "4*(x+2)*(x-3)=3*x+1",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "7/8",
+          "-1/8",
+          449
+        ],
+        [
+          "7/8",
+          "1/8",
+          449
+        ]
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-07-a",
+      "pair": "poly-rewrite-held-07",
+      "family": "across_sides_factor_and_swap",
+      "equation": "((x+6)*(x-1)+x)*(x-2)=((x-1)*(x+6))*(x-2)+x+4",
+      "status": "two",
+      "answer": [
+        "-1",
+        "4"
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-07-b",
+      "pair": "poly-rewrite-held-07",
+      "family": "across_sides_factor_and_swap",
+      "equation": "x*(x-2)=x+4",
+      "status": "two",
+      "answer": [
+        "-1",
+        "4"
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-08-a",
+      "pair": "poly-rewrite-held-08",
+      "family": "two_independent_additive_terms",
+      "equation": "(x+3)*(x-2)*(x+5)+((x-4)*(x+7)*(x-1)+x*x+7)=(x-4)*(x+7)*(x-1)+((x+3)*(x-2)*(x+5)+6*x)",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "3",
+          "-1",
+          2
+        ],
+        [
+          "3",
+          "1",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-08-b",
+      "pair": "poly-rewrite-held-08",
+      "family": "two_independent_additive_terms",
+      "equation": "x*x+7=6*x",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "3",
+          "-1",
+          2
+        ],
+        [
+          "3",
+          "1",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-09-a",
+      "pair": "poly-rewrite-held-09",
+      "family": "identity_after_cancel",
+      "equation": "(x-6)*(x+4)*(x+7)+(x+4)*(x-4)=(x-6)*(x+4)*(x+7)+x*x-16",
+      "status": "identity",
+      "answer": []
+    },
+    {
+      "id": "poly-rewrite-held-09-b",
+      "pair": "poly-rewrite-held-09",
+      "family": "identity_after_cancel",
+      "equation": "(x+4)*(x-4)=x*x-16",
+      "status": "identity",
+      "answer": []
+    },
+    {
+      "id": "poly-rewrite-held-10-a",
+      "pair": "poly-rewrite-held-10",
+      "family": "negative_discriminant_after_cancel",
+      "equation": "(x-5)*(x+3)*(x-2)+((x+3)*(x+3)+1)=(x-5)*(x+3)*(x-2)+6*x",
+      "status": "none",
+      "answer": []
+    },
+    {
+      "id": "poly-rewrite-held-10-b",
+      "pair": "poly-rewrite-held-10",
+      "family": "negative_discriminant_after_cancel",
+      "equation": "(x+3)*(x+3)+1=6*x",
+      "status": "none",
+      "answer": []
+    },
+    {
+      "id": "poly-rewrite-held-11-a",
+      "pair": "poly-rewrite-held-11",
+      "family": "difference_of_quadratics_factored",
+      "equation": "(x*x+3*x+1)*(x*x+2*x+4)-(x*x+3*x+5)*(x*x+2*x+4)=x+2",
+      "status": "none",
+      "answer": []
+    },
+    {
+      "id": "poly-rewrite-held-11-b",
+      "pair": "poly-rewrite-held-11",
+      "family": "difference_of_quadratics_factored",
+      "equation": "(0-4)*(x*x+2*x+4)=x+2",
+      "status": "none",
+      "answer": []
+    },
+    {
+      "id": "poly-rewrite-held-12-a",
+      "pair": "poly-rewrite-held-12",
+      "family": "shared_product_two_moves",
+      "equation": "((x+2)*(x+5))*(x+7)-((x+5)*(x+2))*(x+3)=(x+x)*2+(20+20)",
+      "status": "two",
+      "answer": [
+        "-6",
+        "0"
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-12-b",
+      "pair": "poly-rewrite-held-12",
+      "family": "shared_product_two_moves",
+      "equation": "4*(x+2)*(x+5)=(x+x)*2+(20+20)",
+      "status": "two",
+      "answer": [
+        "-6",
+        "0"
+      ]
+    },
+    {
+      "id": "poly-rewrite-held-refused-01",
+      "family": "degree_overflow",
+      "equation": "(x+1)*(x+2)*(x+3)=2*(x+1)*(x+2)*(x+3)",
+      "status": "refused",
+      "answer": [],
+      "reason": "degree_overflow"
+    },
+    {
+      "id": "poly-rewrite-held-refused-02",
+      "family": "degree_overflow",
+      "equation": "((x+1)*(x+2))*((x+3)*(x+4))=((x+1)*(x+2))*((x+3)*(x+5))",
+      "status": "refused",
+      "answer": [],
+      "reason": "degree_overflow"
+    },
+    {
+      "id": "poly-rewrite-held-refused-03",
+      "family": "degree_overflow",
+      "equation": "(x*x)*(x*x)=x*x+3",
+      "status": "refused",
+      "answer": [],
+      "reason": "degree_overflow"
+    },
+    {
+      "id": "poly-rewrite-held-refused-04",
+      "family": "degree_overflow",
+      "equation": "((x+3)*(x+5))*(3*x+8)=((x+3)*(x+5))*(2*x+8)",
+      "status": "refused",
+      "answer": [],
+      "reason": "degree_overflow"
+    },
+    {
+      "id": "poly-rewrite-held-refused-05",
+      "family": "variable_denominator",
+      "equation": "(x*x+x)/(x+1)=x",
+      "status": "refused",
+      "answer": [],
+      "reason": "variable_denominator"
+    },
+    {
+      "id": "poly-rewrite-held-refused-06",
+      "family": "division_by_zero",
+      "equation": "((x+6)*(x-8))/(8+7-15)=x*x",
+      "status": "refused",
+      "answer": [],
+      "reason": "division_by_zero"
+    }
+  ]
+}

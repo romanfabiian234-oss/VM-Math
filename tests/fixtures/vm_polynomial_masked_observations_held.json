@@ -1,0 +1,781 @@
+{
+  "rows": [
+    {
+      "id": "poly-masked-held-01",
+      "family": "branch_pair",
+      "skeleton": "((x @0 3) @1 (x @2 5))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "15"
+        },
+        {
+          "x": "0",
+          "y": "3"
+        },
+        {
+          "x": "2",
+          "y": "-5"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "+",
+          "-",
+          "*"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-02",
+      "family": "branch_pair",
+      "skeleton": "((x @0 6) @1 (4 @2 x))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-2",
+          "y": "-6"
+        },
+        {
+          "x": "0",
+          "y": "4"
+        },
+        {
+          "x": "3",
+          "y": "19"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "*",
+          "+",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-03",
+      "family": "branch_pair",
+      "skeleton": "((7 @0 x) @1 (x @2 2))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-4",
+          "y": "-22"
+        },
+        {
+          "x": "1",
+          "y": "18"
+        },
+        {
+          "x": "3",
+          "y": "20"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "-",
+          "*",
+          "+"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-04",
+      "family": "nested_left",
+      "skeleton": "(((x @0 2) @1 7) @2 x)",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "4"
+        },
+        {
+          "x": "0",
+          "y": "7"
+        },
+        {
+          "x": "4",
+          "y": "11"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "*",
+          "+",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-05",
+      "family": "nested_left",
+      "skeleton": "(((x @0 5) @1 x) @2 3)",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-2",
+          "y": "15"
+        },
+        {
+          "x": "1",
+          "y": "15"
+        },
+        {
+          "x": "4",
+          "y": "15"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "+",
+          "-",
+          "*"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-06",
+      "family": "nested_right",
+      "skeleton": "(8 @0 (x @1 (3 @2 x)))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "20"
+        },
+        {
+          "x": "0",
+          "y": "8"
+        },
+        {
+          "x": "4",
+          "y": "-8"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "-",
+          "+",
+          "*"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-07",
+      "family": "nested_right",
+      "skeleton": "(x @0 (5 @1 (x @2 4)))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-2",
+          "y": "-22"
+        },
+        {
+          "x": "0",
+          "y": "0"
+        },
+        {
+          "x": "3",
+          "y": "18"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "*",
+          "-",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-08",
+      "family": "masked_quadrant",
+      "skeleton": "(((x @0 4) @1 (x @2 7)) @3 2)",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "44"
+        },
+        {
+          "x": "0",
+          "y": "8"
+        },
+        {
+          "x": "2",
+          "y": "-16"
+        },
+        {
+          "x": "5",
+          "y": "-52"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "+",
+          "-",
+          "*",
+          "*"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-09",
+      "family": "masked_quadrant",
+      "skeleton": "((9 @0 (x @1 2)) @2 (x @3 6))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "-42"
+        },
+        {
+          "x": "0",
+          "y": "-12"
+        },
+        {
+          "x": "3",
+          "y": "18"
+        },
+        {
+          "x": "4",
+          "y": "28"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "*",
+          "-",
+          "+",
+          "+"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-10",
+      "family": "masked_quadrant",
+      "skeleton": "(((2 @0 x) @1 x) @2 (7 @3 x))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-4",
+          "y": "7"
+        },
+        {
+          "x": "0",
+          "y": "7"
+        },
+        {
+          "x": "2",
+          "y": "7"
+        },
+        {
+          "x": "5",
+          "y": "7"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "*",
+          "-",
+          "+",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-11",
+      "family": "ascending_two",
+      "skeleton": "((x @0 9) @1 x)",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-2",
+          "y": "22"
+        },
+        {
+          "x": "0",
+          "y": "0"
+        },
+        {
+          "x": "3",
+          "y": "-18"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "-",
+          "*"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-12",
+      "family": "ascending_two",
+      "skeleton": "(x @0 (7 @1 x))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "7"
+        },
+        {
+          "x": "1",
+          "y": "7"
+        },
+        {
+          "x": "4",
+          "y": "7"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "+",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-13",
+      "family": "fractional_inputs",
+      "skeleton": "((x @0 11) @1 (2 @2 x))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-7/3",
+          "y": "40/9"
+        },
+        {
+          "x": "1/2",
+          "y": "-105/4"
+        },
+        {
+          "x": "13/5",
+          "y": "-966/25"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "-",
+          "*",
+          "+"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-14",
+      "family": "fractional_inputs",
+      "skeleton": "((5 @0 (x @1 3)) @2 (8 @3 x))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3/2",
+          "y": "-17/2"
+        },
+        {
+          "x": "0",
+          "y": "2"
+        },
+        {
+          "x": "7/4",
+          "y": "57/4"
+        },
+        {
+          "x": "2",
+          "y": "16"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "-",
+          "+",
+          "+",
+          "*"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-15",
+      "family": "interleaved_anchor",
+      "skeleton": "((x @0 (6 @1 x)) @2 5)",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-4",
+          "y": "-33"
+        },
+        {
+          "x": "0",
+          "y": "-5"
+        },
+        {
+          "x": "2",
+          "y": "9"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "+",
+          "*",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-16",
+      "family": "interleaved_anchor",
+      "skeleton": "((4 @0 (x @1 8)) @2 x)",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "3"
+        },
+        {
+          "x": "0",
+          "y": "0"
+        },
+        {
+          "x": "4",
+          "y": "-32"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "-",
+          "+",
+          "*"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-17",
+      "family": "ambiguous_symmetry",
+      "skeleton": "((x @0 3) @1 (x @2 3))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "0"
+        },
+        {
+          "x": "2",
+          "y": "0"
+        },
+        {
+          "x": "5",
+          "y": "0"
+        }
+      ],
+      "status": "ambiguous",
+      "answers": [
+        [
+          "+",
+          "-",
+          "+"
+        ],
+        [
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "*",
+          "-",
+          "*"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-18",
+      "family": "ambiguous_neutral",
+      "skeleton": "((x @0 0) @1 x)",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-4",
+          "y": "-8"
+        },
+        {
+          "x": "1",
+          "y": "2"
+        },
+        {
+          "x": "3",
+          "y": "6"
+        }
+      ],
+      "status": "ambiguous",
+      "answers": [
+        [
+          "+",
+          "+"
+        ],
+        [
+          "-",
+          "+"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-19",
+      "family": "ambiguous_sparse",
+      "skeleton": "(((x @0 1) @1 x) @2 2)",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "0",
+          "y": "-2"
+        },
+        {
+          "x": "1",
+          "y": "0"
+        }
+      ],
+      "status": "ambiguous",
+      "answers": [
+        [
+          "+",
+          "*",
+          "-"
+        ],
+        [
+          "*",
+          "+",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-20",
+      "family": "ambiguous_symmetry",
+      "skeleton": "((2 @0 x) @1 (2 @2 x))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-2",
+          "y": "4"
+        },
+        {
+          "x": "0",
+          "y": "4"
+        },
+        {
+          "x": "3",
+          "y": "4"
+        }
+      ],
+      "status": "ambiguous",
+      "answers": [
+        [
+          "+",
+          "+",
+          "-"
+        ],
+        [
+          "-",
+          "+",
+          "+"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-held-21",
+      "family": "inconsistent_repeat",
+      "skeleton": "((x @0 5) @1 x)",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "2",
+          "y": "9"
+        },
+        {
+          "x": "2",
+          "y": "10"
+        }
+      ],
+      "status": "none",
+      "answers": []
+    },
+    {
+      "id": "poly-masked-held-22",
+      "family": "inconsistent_bounded",
+      "skeleton": "(x @0 (3 @1 (4 @2 x)))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "0",
+          "y": "2341"
+        },
+        {
+          "x": "1",
+          "y": "9"
+        },
+        {
+          "x": "2",
+          "y": "-17"
+        }
+      ],
+      "status": "none",
+      "answers": []
+    },
+    {
+      "id": "poly-masked-held-23",
+      "family": "inconsistent_almost",
+      "skeleton": "((x @0 3) @1 (x @2 4))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-2",
+          "y": "3"
+        },
+        {
+          "x": "0",
+          "y": "7"
+        },
+        {
+          "x": "3",
+          "y": "14"
+        }
+      ],
+      "status": "none",
+      "answers": []
+    },
+    {
+      "id": "poly-masked-held-24",
+      "family": "inconsistent_fraction",
+      "skeleton": "(((x @0 2) @1 (x @2 5)) @3 7)",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-1/3",
+          "y": "13"
+        },
+        {
+          "x": "0",
+          "y": "14"
+        },
+        {
+          "x": "1/3",
+          "y": "149/10"
+        }
+      ],
+      "status": "none",
+      "answers": []
+    }
+  ]
+}
