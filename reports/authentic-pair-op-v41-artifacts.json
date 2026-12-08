@@ -1,0 +1,381 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-active-37"
+      ],
+      "command": "train_neural_authentic_pair_op_v41.py",
+      "cpu_s": 61.585525138,
+      "intermediate_step300": {
+        "path": "checkpoints/authentic-pair-op-v41-fit-active-37-step300-weights.npz",
+        "sha256": "d52d20fd846f903684ccde49ee59ff8aeb8b01bef2437beffc7fd540b99a81a3",
+        "size": 308886
+      },
+      "job": "authentic-pair-op-v41-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/authentic-pair-op-v41-fit-active-37-step650-optimizer.npz",
+        "sha256": "d0263f422e828c8810346fd8a87ecb6721ce29388b154a9d4d475ae368bd5d78",
+        "size": 584604
+      },
+      "queue_peak_rss_mib": 302,
+      "queue_wall_s": 63.72736986099335,
+      "receipt": "reports/authentic-pair-op-v41-fit-active-37.json.gz",
+      "receipt_sha256": "cf77529970190b10f46824171fa9b6321ef74164de9cc2a513ffed20d2f0fb37",
+      "weights": {
+        "path": "checkpoints/authentic-pair-op-v41-fit-active-37-step650-weights.npz",
+        "sha256": "0c4758dde5f0a4e1074165a785691cd53b85ddd1347d4417a96f2348c00c501e",
+        "size": 308961
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_pair_op_v41_independent.json",
+        "--fixture-sha",
+        "021e87c1046e1d86dc4c78022678304b5f5c3ec4df582c50fab62859d7d16779",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-audit-blind-active-37/result.json"
+      ],
+      "command": "audit_authentic_pair_transfer_v41.py",
+      "cpu_s": 0.31004700499999993,
+      "job": "authentic-pair-op-v41-audit-blind-active-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.890972448993125,
+      "receipt": "reports/authentic-pair-op-v41-audit-blind-active-37.json.gz",
+      "receipt_sha256": "28cae642d47dfe6cbc9bd514396d59d5e5b7c48e16a5cbcf5b55f714f7c9b2fb"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_feasible_depth_v40_independent.json",
+        "--fixture-sha",
+        "ef1c77fcbbcc1871906e12a45feebfd340c1c831d048af7d5ba7dbac13d5a280",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-audit-prior-active-37/result.json",
+        "--prior"
+      ],
+      "command": "audit_authentic_pair_transfer_v41.py",
+      "cpu_s": 0.2409041820000002,
+      "job": "authentic-pair-op-v41-audit-prior-active-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.8890736260073027,
+      "receipt": "reports/authentic-pair-op-v41-audit-prior-active-37.json.gz",
+      "receipt_sha256": "82838ec5cbbc3e730191c09f69093b87e42d5f6cff10edf253f00db94449236d"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-active-83"
+      ],
+      "command": "train_neural_authentic_pair_op_v41.py",
+      "cpu_s": 61.542533283,
+      "intermediate_step300": {
+        "path": "checkpoints/authentic-pair-op-v41-fit-active-83-step300-weights.npz",
+        "sha256": "1717d8a919b856cdaac04764310e8bc12d040d066cf81ee0c0a1679403858926",
+        "size": 308891
+      },
+      "job": "authentic-pair-op-v41-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/authentic-pair-op-v41-fit-active-83-step650-optimizer.npz",
+        "sha256": "0f3740dea5196dfe037c730e0d88a7df034aaeea3dc664053e26cf56bae77605",
+        "size": 584653
+      },
+      "queue_peak_rss_mib": 302,
+      "queue_wall_s": 64.12463554200076,
+      "receipt": "reports/authentic-pair-op-v41-fit-active-83.json.gz",
+      "receipt_sha256": "6e2d8022aff7faeb9346dc8d39427c7b07a88e3685fadfa9c91d7dad1bd47a05",
+      "weights": {
+        "path": "checkpoints/authentic-pair-op-v41-fit-active-83-step650-weights.npz",
+        "sha256": "2b31817f692baf411b33191ae78eba7d5ee4caca48d83d2facece49de36a40db",
+        "size": 308924
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_pair_op_v41_independent.json",
+        "--fixture-sha",
+        "021e87c1046e1d86dc4c78022678304b5f5c3ec4df582c50fab62859d7d16779",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-audit-blind-active-83/result.json"
+      ],
+      "command": "audit_authentic_pair_transfer_v41.py",
+      "cpu_s": 0.29367096000000004,
+      "job": "authentic-pair-op-v41-audit-blind-active-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.9580129079986364,
+      "receipt": "reports/authentic-pair-op-v41-audit-blind-active-83.json.gz",
+      "receipt_sha256": "8b3a30d226f9a2dd8d34db2b020f4de223cb5d28ae5ed9a1eaaae67a9df11823"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_feasible_depth_v40_independent.json",
+        "--fixture-sha",
+        "ef1c77fcbbcc1871906e12a45feebfd340c1c831d048af7d5ba7dbac13d5a280",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-audit-prior-active-83/result.json",
+        "--prior"
+      ],
+      "command": "audit_authentic_pair_transfer_v41.py",
+      "cpu_s": 0.21138609799999997,
+      "job": "authentic-pair-op-v41-audit-prior-active-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.8827717230014969,
+      "receipt": "reports/authentic-pair-op-v41-audit-prior-active-83.json.gz",
+      "receipt_sha256": "c3880845cc472844ed89ddd0d94a60029cd57fb831a3f0fc0e0d901418caa788"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-detached-37"
+      ],
+      "command": "train_neural_authentic_pair_op_v41.py",
+      "cpu_s": 61.856284343,
+      "intermediate_step300": {
+        "path": "checkpoints/authentic-pair-op-v41-fit-detached-37-step300-weights.npz",
+        "sha256": "25b4946c54d155981a85ba3a59f7e7d1378efb86d1977432a5082511b1105857",
+        "size": 308960
+      },
+      "job": "authentic-pair-op-v41-fit-detached-37",
+      "optimizer": {
+        "path": "checkpoints/authentic-pair-op-v41-fit-detached-37-step650-optimizer.npz",
+        "sha256": "4f38801e21b776a9eef91ba9e548c905ab4e00750e0d06d4c3589b3873608875",
+        "size": 250798
+      },
+      "queue_peak_rss_mib": 303,
+      "queue_wall_s": 63.88032284400833,
+      "receipt": "reports/authentic-pair-op-v41-fit-detached-37.json.gz",
+      "receipt_sha256": "f47291a1ed68fa38575d0345b574393d293cc0fa771a1d92bed632406947048b",
+      "weights": {
+        "path": "checkpoints/authentic-pair-op-v41-fit-detached-37-step650-weights.npz",
+        "sha256": "5cfa90592043493c3624edcbb2101f22628edb6ad5b225d45fa67fc7cdcf6213",
+        "size": 309003
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_pair_op_v41_independent.json",
+        "--fixture-sha",
+        "021e87c1046e1d86dc4c78022678304b5f5c3ec4df582c50fab62859d7d16779",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-audit-blind-detached-37/result.json"
+      ],
+      "command": "audit_authentic_pair_transfer_v41.py",
+      "cpu_s": 0.41604706000000014,
+      "job": "authentic-pair-op-v41-audit-blind-detached-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.1750900089973584,
+      "receipt": "reports/authentic-pair-op-v41-audit-blind-detached-37.json.gz",
+      "receipt_sha256": "97eaeea2d544ad299ac086950117c2d5d9d110f7f3f804e2c2138f5c85cdb3d8"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_feasible_depth_v40_independent.json",
+        "--fixture-sha",
+        "ef1c77fcbbcc1871906e12a45feebfd340c1c831d048af7d5ba7dbac13d5a280",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-audit-prior-detached-37/result.json",
+        "--prior"
+      ],
+      "command": "audit_authentic_pair_transfer_v41.py",
+      "cpu_s": 0.27536470599999996,
+      "job": "authentic-pair-op-v41-audit-prior-detached-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.8045420730049955,
+      "receipt": "reports/authentic-pair-op-v41-audit-prior-detached-37.json.gz",
+      "receipt_sha256": "8fc37f69eb421e680850059e91610e8b2de1b78549e7442be7d8fd02c983fea6"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-detached-83"
+      ],
+      "command": "train_neural_authentic_pair_op_v41.py",
+      "cpu_s": 61.950765861,
+      "intermediate_step300": {
+        "path": "checkpoints/authentic-pair-op-v41-fit-detached-83-step300-weights.npz",
+        "sha256": "1bf4c7867d581d57d931dd3a7fb8ba40f5681380db88b6689ee7cebe037455a9",
+        "size": 308872
+      },
+      "job": "authentic-pair-op-v41-fit-detached-83",
+      "optimizer": {
+        "path": "checkpoints/authentic-pair-op-v41-fit-detached-83-step650-optimizer.npz",
+        "sha256": "eb0cef8cee22441650862397a190955335d93840cb7366441b0dea8d52cac614",
+        "size": 250658
+      },
+      "queue_peak_rss_mib": 302,
+      "queue_wall_s": 63.87052702700021,
+      "receipt": "reports/authentic-pair-op-v41-fit-detached-83.json.gz",
+      "receipt_sha256": "f6e27346f24f49c79dab6506538bc7bc2c076ec10c650f716d79b157521c9fa5",
+      "weights": {
+        "path": "checkpoints/authentic-pair-op-v41-fit-detached-83-step650-weights.npz",
+        "sha256": "22249196e25ae45ccea02927990e80eaa9fd7cd266ea87da90dcde590edb29a3",
+        "size": 308859
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_pair_op_v41_independent.json",
+        "--fixture-sha",
+        "021e87c1046e1d86dc4c78022678304b5f5c3ec4df582c50fab62859d7d16779",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-audit-blind-detached-83/result.json"
+      ],
+      "command": "audit_authentic_pair_transfer_v41.py",
+      "cpu_s": 0.30427058100000004,
+      "job": "authentic-pair-op-v41-audit-blind-detached-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.8583029129949864,
+      "receipt": "reports/authentic-pair-op-v41-audit-blind-detached-83.json.gz",
+      "receipt_sha256": "07bf7ccc185b2d41188dc7554306c7a5d4610d2679c08e840e1b5d2681f66603"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_feasible_depth_v40_independent.json",
+        "--fixture-sha",
+        "ef1c77fcbbcc1871906e12a45feebfd340c1c831d048af7d5ba7dbac13d5a280",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-audit-prior-detached-83/result.json",
+        "--prior"
+      ],
+      "command": "audit_authentic_pair_transfer_v41.py",
+      "cpu_s": 0.24401355999999996,
+      "job": "authentic-pair-op-v41-audit-prior-detached-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.8153655319911195,
+      "receipt": "reports/authentic-pair-op-v41-audit-prior-detached-83.json.gz",
+      "receipt_sha256": "55f8fe87b8d6b7e14b57aa241510081cef0e6cecd31740be2de7e15a9abe5f21"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "authentic-pair-op-v41",
+        "--arms",
+        "active",
+        "detached",
+        "--out",
+        "../vm-math-neural-state/authentic-pair-op-v41-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.3489975719999998,
+      "job": "authentic-pair-op-v41-checkpoint-verify",
+      "queue_peak_rss_mib": 207,
+      "queue_wall_s": 1.8721437049971428,
+      "receipt": "reports/authentic-pair-op-v41-checkpoint-verify.json.gz",
+      "receipt_sha256": "e482bc2a8436f73bfa0d5ec733b15f39dd1c63e534cfb05fd0175d925fd8951d"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

@@ -1,0 +1,104 @@
+{
+  "evidence": [
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_joint_decode_v42_independent.json",
+        "--fixture-sha",
+        "283c16e9549b11b86632c1c9cb63cf75368c116359a502dc3dfce816d43e6b72",
+        "--out",
+        "../vm-math-neural-state/authentic-joint-decode-v42-active-37/result.json"
+      ],
+      "command": "audit_authentic_joint_decode_v42.py",
+      "cpu_s": 0.28323605499999993,
+      "job": "authentic-joint-decode-v42-active-37",
+      "peak_rss_mib": 213,
+      "receipt": "reports/authentic-joint-decode-v42-active-37.json.gz",
+      "receipt_sha256": "436e4a53d664ab33af3f152c398bb3a8c0e5a451ca95623cefdc151a4320e5ca",
+      "wall_s": 1.8788462730008177
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_joint_decode_v42_independent.json",
+        "--fixture-sha",
+        "283c16e9549b11b86632c1c9cb63cf75368c116359a502dc3dfce816d43e6b72",
+        "--out",
+        "../vm-math-neural-state/authentic-joint-decode-v42-active-83/result.json"
+      ],
+      "command": "audit_authentic_joint_decode_v42.py",
+      "cpu_s": 0.5428481709999999,
+      "job": "authentic-joint-decode-v42-active-83",
+      "peak_rss_mib": 213,
+      "receipt": "reports/authentic-joint-decode-v42-active-83.json.gz",
+      "receipt_sha256": "c1b5934b5f272840d2ab5930dc73cf7cac6503249b4027f82e0157cc14c64b39",
+      "wall_s": 2.2431045549892588
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_joint_decode_v42_independent.json",
+        "--fixture-sha",
+        "283c16e9549b11b86632c1c9cb63cf75368c116359a502dc3dfce816d43e6b72",
+        "--out",
+        "../vm-math-neural-state/authentic-joint-decode-v42-detached-37/result.json"
+      ],
+      "command": "audit_authentic_joint_decode_v42.py",
+      "cpu_s": 0.3570116080000001,
+      "job": "authentic-joint-decode-v42-detached-37",
+      "peak_rss_mib": 213,
+      "receipt": "reports/authentic-joint-decode-v42-detached-37.json.gz",
+      "receipt_sha256": "c093fe73c023deaf390a83c6b5205a488f9d781aa90756dbcef15f12e6ff6be8",
+      "wall_s": 1.8589980380056659
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-pair-op-v41-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_joint_decode_v42_independent.json",
+        "--fixture-sha",
+        "283c16e9549b11b86632c1c9cb63cf75368c116359a502dc3dfce816d43e6b72",
+        "--out",
+        "../vm-math-neural-state/authentic-joint-decode-v42-detached-83/result.json"
+      ],
+      "command": "audit_authentic_joint_decode_v42.py",
+      "cpu_s": 0.579960131,
+      "job": "authentic-joint-decode-v42-detached-83",
+      "peak_rss_mib": 214,
+      "receipt": "reports/authentic-joint-decode-v42-detached-83.json.gz",
+      "receipt_sha256": "73f88616c8215f6a2c2046f1d4bc39c67630418ab6a872853d8b04baeeeda215",
+      "wall_s": 2.2295273179915966
+    }
+  ]
+}

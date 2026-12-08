@@ -21,10 +21,19 @@ def run(a):
     from vm_authentic_pair_op_data_v41 import first_plan_matches
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
     c,w=process_time(),perf_counter()
-    raw=a.fixture.read_bytes()
-    if sha256(raw).hexdigest()!=a.fixture_sha:raise ValueError('unsealed held panel')
-    rows=json.loads(raw)['rows']
-    if not 36<=len(rows)<=40 or len({r['id'] for r in rows})!=len(rows):raise ValueError('wrong held sample')
+    if a.official_train:
+        from audit_gsm8k_official_test_planners import cohort
+        rows,scope=cohort(a.official_train,a.official_test)
+        if len(rows)!=26:raise ValueError('wrong strict official cohort')
+        scope['kind']='pinned_strict_official_gsm8k_test_only'
+        fixture_sha=scope['fingerprint']
+    else:
+        raw=a.fixture.read_bytes()
+        if sha256(raw).hexdigest()!=a.fixture_sha:raise ValueError('unsealed held panel')
+        rows=json.loads(raw)['rows']
+        if not 36<=len(rows)<=40 or len({r['id'] for r in rows})!=len(rows):raise ValueError('wrong held sample')
+        scope={'kind':'prior_original_fixed_two_step' if a.prior else 'independent_original_cross_sentence_fixed_two_step'}
+        fixture_sha=a.fixture_sha
     if any(len(row['plan'])!=5 for row in rows):raise ValueError('expected two actual operations')
     model,cfg=load_model(a.weights)
     if a.seed!=cfg['seed']:raise ValueError('unexpected weights seed')
@@ -64,7 +73,7 @@ def run(a):
                 exact_depth=got['predicted_depth']==2,full_plan_equivalent=semantically_equal(plan,gold),
                 neural_correct=pred['status']=='ok' and pred['answer']==ans,
                 actual_steps=got['actual_steps'])
-            if a.prior:
+            if a.prior or a.official_train:
                 spans=[m.span() for m in re.finditer(r'[0-9]+',text)]
                 cross=physically_grouped(text,spans,i,j)['cross_or_question']
             else:
@@ -76,17 +85,23 @@ def run(a):
                 counts[k].update(payload)
     if a.out.exists():raise FileExistsError(a.out)
     a.out.parent.mkdir(parents=True,exist_ok=True)
-    atomic(a.out,dict(results=counts,scope='prior original fixed-two-step texts' if a.prior else 'independent original cross-sentence fixed-two-step texts',
-       weights_sha256=sha256(a.weights.read_bytes()).hexdigest(),fixture_sha256=a.fixture_sha,
+    atomic(a.out,dict(results=counts,scope=scope,
+       weights_sha256=sha256(a.weights.read_bytes()).hexdigest(),fixture_sha256=fixture_sha,
        raw_pipeline_elapsed_seconds=elapsed,cpu_seconds=process_time()-c,wall_seconds=perf_counter()-w,
        methodology='genuine raw neural answer before gold; known pair and equivalence only diagnostic; arithmetic uses frozen learned executor without exact fallback'))
 
 
 if __name__=='__main__':
     p=ArgumentParser(description=__doc__)
-    for k in ('weights','executor','fixture','out'):p.add_argument('--'+k,type=Path,required=True)
-    for k in ('executor-sha','fixture-sha'):p.add_argument('--'+k,required=True)
+    for k in ('weights','executor','out'):p.add_argument('--'+k,type=Path,required=True)
+    for k in ('fixture','official-train','official-test'):p.add_argument('--'+k,type=Path)
+    p.add_argument('--fixture-sha')
+    p.add_argument('--executor-sha',required=True)
     p.add_argument('--seed',type=int,choices=(37,83),required=True)
     p.add_argument('--prior',action='store_true')
     p.add_argument('--threads',type=int,choices=(1,),default=1)
-    run(p.parse_args())
+    a=p.parse_args()
+    if (bool(a.official_train)!=bool(a.official_test) or bool(a.fixture)!=bool(a.fixture_sha) or
+        bool(a.official_train)==bool(a.fixture) or (a.prior and not a.fixture)):
+        p.error('use a sealed original panel or the two pinned official splits')
+    run(a)
