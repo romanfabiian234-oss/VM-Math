@@ -1,0 +1,311 @@
+{
+  "architecture_source_sha256": "b9cf0c3b58be1fcba0bbd3ac1f680160e6abcc39e2df3085d6b1f2c6230c4121",
+  "cpu_seconds": 7.268492199,
+  "limits": [
+    "Word-only exact indistinguishability uses unordered word-ID pairs because the model head is symmetric.",
+    "Character feature signature models mean pooling by proportional hashed ngram counts, no weights. Removing exact signature collisions is not evidence learned features are actually distinct.",
+    "Original math names are only V61/V64 generated TRAIN referents and query aliases, never held fixtures.",
+    "Out of vocabulary means absent from sampled WordNet TRAIN words, not absence of a nonzero hash or concept.",
+    "Official dev is the local word-disjoint V68 source partition, not a claim about independent model performance."
+  ],
+  "results": {
+    "37": {
+      "dev": {
+        "OOV_words_hash_to_occupied_TRAIN_word_id_without_mask": 1290,
+        "all_word_ids_masked_to_zero_conflicts": {
+          "forced_errors_for_any_deterministic_classifier_on_this_sample": 500,
+          "input_signatures": 1,
+          "largest_mixed_bucket": 1000,
+          "mixed_label_signatures": 1,
+          "mixed_label_source_rows": 1000
+        },
+        "char_only_mean_signature_pair_conflicts": {
+          "forced_errors_for_any_deterministic_classifier_on_this_sample": 0,
+          "input_signatures": 1000,
+          "largest_mixed_bucket": 0,
+          "mixed_label_signatures": 0,
+          "mixed_label_source_rows": 0
+        },
+        "exact_TRAIN_OOV_words": 1309,
+        "official_dev_words": 1309,
+        "rows": 1000
+      },
+      "official_train_vocabulary_sha256": "f82cf32a820ac97699d4a98e140faa55c4ef62f735dde3dce18984859a925c9f",
+      "original_math_train_names": {
+        "V61": {
+          "body_referents": {
+            "OOV_unique_words": 16,
+            "OOV_unique_words_absent_from_eligible_wordnet_index": 5,
+            "OOV_unique_words_hash_to_occupied_TRAIN_word_id_without_mask": 16,
+            "OOV_unique_words_present_in_official_index": 11,
+            "all_tokens_known_phrase_rows": 72,
+            "known_sampled_TRAIN_unique_words": 6,
+            "known_token_occurrences": 288,
+            "no_tokens_known_phrase_rows": 288,
+            "phrase_rows": 432,
+            "token_occurrences": 1044,
+            "unique_phrases": 12,
+            "unique_words": 22
+          },
+          "question_referents": {
+            "OOV_unique_words": 19,
+            "OOV_unique_words_absent_from_eligible_wordnet_index": 7,
+            "OOV_unique_words_hash_to_occupied_TRAIN_word_id_without_mask": 19,
+            "OOV_unique_words_present_in_official_index": 12,
+            "all_tokens_known_phrase_rows": 36,
+            "known_sampled_TRAIN_unique_words": 4,
+            "known_token_occurrences": 216,
+            "no_tokens_known_phrase_rows": 252,
+            "phrase_rows": 432,
+            "token_occurrences": 1188,
+            "unique_phrases": 12,
+            "unique_words": 23
+          }
+        },
+        "V64": {
+          "body_referents": {
+            "OOV_unique_words": 17,
+            "OOV_unique_words_absent_from_eligible_wordnet_index": 0,
+            "OOV_unique_words_hash_to_occupied_TRAIN_word_id_without_mask": 16,
+            "OOV_unique_words_present_in_official_index": 17,
+            "all_tokens_known_phrase_rows": 19,
+            "known_sampled_TRAIN_unique_words": 12,
+            "known_token_occurrences": 383,
+            "no_tokens_known_phrase_rows": 143,
+            "phrase_rows": 432,
+            "token_occurrences": 1116,
+            "unique_phrases": 36,
+            "unique_words": 29
+          },
+          "question_referents": {
+            "OOV_unique_words": 11,
+            "OOV_unique_words_absent_from_eligible_wordnet_index": 0,
+            "OOV_unique_words_hash_to_occupied_TRAIN_word_id_without_mask": 10,
+            "OOV_unique_words_present_in_official_index": 11,
+            "all_tokens_known_phrase_rows": 72,
+            "known_sampled_TRAIN_unique_words": 7,
+            "known_token_occurrences": 324,
+            "no_tokens_known_phrase_rows": 180,
+            "phrase_rows": 432,
+            "token_occurrences": 864,
+            "unique_phrases": 12,
+            "unique_words": 18
+          }
+        }
+      },
+      "train_word_and_mean_char_pair_conflicts": {
+        "forced_errors_for_any_deterministic_classifier_on_this_sample": 0,
+        "input_signatures": 10000,
+        "largest_mixed_bucket": 0,
+        "mixed_label_signatures": 0,
+        "mixed_label_source_rows": 0
+      },
+      "train_word_buckets": {
+        "bucket_occupancy_histogram": {
+          "1": 71,
+          "2": 145,
+          "3": 256,
+          "4": 346,
+          "5": 359,
+          "6": 327,
+          "7": 227,
+          "8": 139,
+          "9": 86,
+          "10": 35,
+          "11": 23,
+          "12": 7,
+          "13": 3
+        },
+        "excess_words_beyond_one_per_occupied_id": 8447,
+        "max_words_in_one_id": 13,
+        "multiword_id_buckets": 1953,
+        "occupied_nonzero_ids": 2024,
+        "unfilled_nonzero_ids": 23,
+        "unique_lemmas": 10471,
+        "words_in_multiword_buckets": 10400
+      },
+      "train_word_only_pair_conflicts": {
+        "forced_errors_for_any_deterministic_classifier_on_this_sample": 16,
+        "input_signatures": 9950,
+        "largest_mixed_bucket": 3,
+        "mixed_label_signatures": 16,
+        "mixed_label_source_rows": 33
+      }
+    },
+    "83": {
+      "dev": {
+        "OOV_words_hash_to_occupied_TRAIN_word_id_without_mask": 1301,
+        "all_word_ids_masked_to_zero_conflicts": {
+          "forced_errors_for_any_deterministic_classifier_on_this_sample": 500,
+          "input_signatures": 1,
+          "largest_mixed_bucket": 1000,
+          "mixed_label_signatures": 1,
+          "mixed_label_source_rows": 1000
+        },
+        "char_only_mean_signature_pair_conflicts": {
+          "forced_errors_for_any_deterministic_classifier_on_this_sample": 0,
+          "input_signatures": 1000,
+          "largest_mixed_bucket": 0,
+          "mixed_label_signatures": 0,
+          "mixed_label_source_rows": 0
+        },
+        "exact_TRAIN_OOV_words": 1309,
+        "official_dev_words": 1309,
+        "rows": 1000
+      },
+      "official_train_vocabulary_sha256": "015988eb9818796e5df9b96df9d51ff586aef8cd15d16c2374b940917eaca22f",
+      "original_math_train_names": {
+        "V61": {
+          "body_referents": {
+            "OOV_unique_words": 17,
+            "OOV_unique_words_absent_from_eligible_wordnet_index": 5,
+            "OOV_unique_words_hash_to_occupied_TRAIN_word_id_without_mask": 17,
+            "OOV_unique_words_present_in_official_index": 12,
+            "all_tokens_known_phrase_rows": 0,
+            "known_sampled_TRAIN_unique_words": 5,
+            "known_token_occurrences": 180,
+            "no_tokens_known_phrase_rows": 252,
+            "phrase_rows": 432,
+            "token_occurrences": 1044,
+            "unique_phrases": 12,
+            "unique_words": 22
+          },
+          "question_referents": {
+            "OOV_unique_words": 17,
+            "OOV_unique_words_absent_from_eligible_wordnet_index": 7,
+            "OOV_unique_words_hash_to_occupied_TRAIN_word_id_without_mask": 17,
+            "OOV_unique_words_present_in_official_index": 10,
+            "all_tokens_known_phrase_rows": 36,
+            "known_sampled_TRAIN_unique_words": 6,
+            "known_token_occurrences": 360,
+            "no_tokens_known_phrase_rows": 180,
+            "phrase_rows": 432,
+            "token_occurrences": 1188,
+            "unique_phrases": 12,
+            "unique_words": 23
+          }
+        },
+        "V64": {
+          "body_referents": {
+            "OOV_unique_words": 17,
+            "OOV_unique_words_absent_from_eligible_wordnet_index": 0,
+            "OOV_unique_words_hash_to_occupied_TRAIN_word_id_without_mask": 17,
+            "OOV_unique_words_present_in_official_index": 17,
+            "all_tokens_known_phrase_rows": 54,
+            "known_sampled_TRAIN_unique_words": 12,
+            "known_token_occurrences": 451,
+            "no_tokens_known_phrase_rows": 144,
+            "phrase_rows": 432,
+            "token_occurrences": 1116,
+            "unique_phrases": 35,
+            "unique_words": 29
+          },
+          "question_referents": {
+            "OOV_unique_words": 8,
+            "OOV_unique_words_absent_from_eligible_wordnet_index": 0,
+            "OOV_unique_words_hash_to_occupied_TRAIN_word_id_without_mask": 8,
+            "OOV_unique_words_present_in_official_index": 8,
+            "all_tokens_known_phrase_rows": 144,
+            "known_sampled_TRAIN_unique_words": 10,
+            "known_token_occurrences": 468,
+            "no_tokens_known_phrase_rows": 108,
+            "phrase_rows": 432,
+            "token_occurrences": 864,
+            "unique_phrases": 12,
+            "unique_words": 18
+          }
+        }
+      },
+      "train_word_and_mean_char_pair_conflicts": {
+        "forced_errors_for_any_deterministic_classifier_on_this_sample": 0,
+        "input_signatures": 10000,
+        "largest_mixed_bucket": 0,
+        "mixed_label_signatures": 0,
+        "mixed_label_source_rows": 0
+      },
+      "train_word_buckets": {
+        "bucket_occupancy_histogram": {
+          "1": 54,
+          "2": 167,
+          "3": 256,
+          "4": 360,
+          "5": 373,
+          "6": 310,
+          "7": 245,
+          "8": 123,
+          "9": 69,
+          "10": 45,
+          "11": 23,
+          "12": 9,
+          "13": 2,
+          "14": 3
+        },
+        "excess_words_beyond_one_per_occupied_id": 8481,
+        "max_words_in_one_id": 14,
+        "multiword_id_buckets": 1985,
+        "occupied_nonzero_ids": 2039,
+        "unfilled_nonzero_ids": 8,
+        "unique_lemmas": 10520,
+        "words_in_multiword_buckets": 10466
+      },
+      "train_word_only_pair_conflicts": {
+        "forced_errors_for_any_deterministic_classifier_on_this_sample": 13,
+        "input_signatures": 9964,
+        "largest_mixed_bucket": 2,
+        "mixed_label_signatures": 13,
+        "mixed_label_source_rows": 26
+      }
+    }
+  },
+  "seeds": [
+    37,
+    83
+  ],
+  "source_sha256": "e1f633b0a93758cae34ea27c44c4dad310a8af2467b155f99dd6673af697e875",
+  "union_train": {
+    "unique_lexical_pairs": 18423,
+    "word_and_mean_char_pair_conflicts": {
+      "forced_errors_for_any_deterministic_classifier_on_this_sample": 0,
+      "input_signatures": 18423,
+      "largest_mixed_bucket": 0,
+      "mixed_label_signatures": 0,
+      "mixed_label_source_rows": 0
+    },
+    "word_buckets": {
+      "bucket_occupancy_histogram": {
+        "1": 6,
+        "2": 19,
+        "3": 55,
+        "4": 107,
+        "5": 171,
+        "6": 256,
+        "7": 296,
+        "8": 280,
+        "9": 267,
+        "10": 228,
+        "11": 148,
+        "12": 91,
+        "13": 60,
+        "14": 33,
+        "15": 13,
+        "16": 9,
+        "17": 5,
+        "18": 3
+      },
+      "excess_words_beyond_one_per_occupied_id": 14416,
+      "max_words_in_one_id": 18,
+      "multiword_id_buckets": 2041,
+      "occupied_nonzero_ids": 2047,
+      "unfilled_nonzero_ids": 0,
+      "unique_lemmas": 16463,
+      "words_in_multiword_buckets": 16457
+    },
+    "word_only_pair_conflicts": {
+      "forced_errors_for_any_deterministic_classifier_on_this_sample": 43,
+      "input_signatures": 18314,
+      "largest_mixed_bucket": 3,
+      "mixed_label_signatures": 43,
+      "mixed_label_source_rows": 87
+    }
+  }
+}

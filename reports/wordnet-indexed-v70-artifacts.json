@@ -1,0 +1,241 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "indexed",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-indexed-v70-fit-indexed-37",
+        "--steps",
+        "800"
+      ],
+      "command": "train_wordnet_indexed_v70.py",
+      "cpu_s": 12.042149299,
+      "job": "wordnet-indexed-v70-fit-indexed-37",
+      "optimizer": {
+        "path": "checkpoints/wordnet-indexed-v70-fit-indexed-37-step800-optimizer.npz",
+        "sha256": "bdf6e54493aa6a4cff65ffde02628c8fea59baafd9be83f96cec7d98b40213d5",
+        "size": 590113
+      },
+      "queue_peak_rss_mib": 423,
+      "queue_wall_s": 14.39172665499791,
+      "receipt": "reports/wordnet-indexed-v70-fit-indexed-37.json.gz",
+      "receipt_sha256": "4fa82dd9e5aef26faff4d1f962b02a1694c95e9290c6a3e39f10fa0925aba5c2",
+      "weights": {
+        "path": "checkpoints/wordnet-indexed-v70-fit-indexed-37-step800-weights.npz",
+        "sha256": "2f7bd2be31ad5c9a5b91a02eaaf7674a8531a76919dd610f39269f44e489d9f4",
+        "size": 318437
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "indexed",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-indexed-v70-transfer-indexed-37/result.json",
+        "--weights",
+        "../vm-math-neural-state/wordnet-indexed-v70-fit-indexed-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_word_relation_v68_independent.json"
+      ],
+      "command": "audit_wordnet_indexed_transfer_v70.py",
+      "cpu_s": 6.93803896,
+      "job": "wordnet-indexed-v70-transfer-indexed-37",
+      "queue_peak_rss_mib": 379,
+      "queue_wall_s": 9.051431211002637,
+      "receipt": "reports/wordnet-indexed-v70-transfer-indexed-37.json.gz",
+      "receipt_sha256": "3d9f52525052acaf2155f978090f29ec39d2d01807e3aa6087312efc45a5f701"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "hashed",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-indexed-v70-fit-hashed-37",
+        "--steps",
+        "800"
+      ],
+      "command": "train_wordnet_indexed_v70.py",
+      "cpu_s": 11.596557385999999,
+      "job": "wordnet-indexed-v70-fit-hashed-37",
+      "optimizer": {
+        "path": "checkpoints/wordnet-indexed-v70-fit-hashed-37-step800-optimizer.npz",
+        "sha256": "0a2833f40110066d5bd79a720ec1407247b63f72a488ae5638ce6c955dcc0c48",
+        "size": 344633
+      },
+      "queue_peak_rss_mib": 423,
+      "queue_wall_s": 14.372148411988746,
+      "receipt": "reports/wordnet-indexed-v70-fit-hashed-37.json.gz",
+      "receipt_sha256": "4327a9991574f00508ab7699432f705588db8eb40e1a6897e54e34f949cd6969",
+      "weights": {
+        "path": "checkpoints/wordnet-indexed-v70-fit-hashed-37-step800-weights.npz",
+        "sha256": "66773a58c8f66dd391e450c3b84d840cad0b25e1cb886eb25b42a44606a1e782",
+        "size": 318415
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "hashed",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-indexed-v70-transfer-hashed-37/result.json",
+        "--weights",
+        "../vm-math-neural-state/wordnet-indexed-v70-fit-hashed-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_word_relation_v68_independent.json"
+      ],
+      "command": "audit_wordnet_indexed_transfer_v70.py",
+      "cpu_s": 6.80944362,
+      "job": "wordnet-indexed-v70-transfer-hashed-37",
+      "queue_peak_rss_mib": 381,
+      "queue_wall_s": 9.07480967399897,
+      "receipt": "reports/wordnet-indexed-v70-transfer-hashed-37.json.gz",
+      "receipt_sha256": "3052aeabf83a32a63f0b11b070dc8a1e4fab4bbdd9d64fb90241063620c551c3"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "indexed",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-indexed-v70-fit-indexed-83",
+        "--steps",
+        "800"
+      ],
+      "command": "train_wordnet_indexed_v70.py",
+      "cpu_s": 11.802927209,
+      "job": "wordnet-indexed-v70-fit-indexed-83",
+      "optimizer": {
+        "path": "checkpoints/wordnet-indexed-v70-fit-indexed-83-step800-optimizer.npz",
+        "sha256": "db3b786db47ba557a3c6e2434a964c8b1f9944537a4be6efa1d4d7d606a70122",
+        "size": 591562
+      },
+      "queue_peak_rss_mib": 423,
+      "queue_wall_s": 14.389888582998537,
+      "receipt": "reports/wordnet-indexed-v70-fit-indexed-83.json.gz",
+      "receipt_sha256": "ae5411b363ed58fca484bcbb9a32d91831b912c7212a7660a1968d41eb198527",
+      "weights": {
+        "path": "checkpoints/wordnet-indexed-v70-fit-indexed-83-step800-weights.npz",
+        "sha256": "dead37c6805703815b98e66d229be5b2901edd26c085846df809d3dced2de930",
+        "size": 318461
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "indexed",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-indexed-v70-transfer-indexed-83/result.json",
+        "--weights",
+        "../vm-math-neural-state/wordnet-indexed-v70-fit-indexed-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_word_relation_v68_independent.json"
+      ],
+      "command": "audit_wordnet_indexed_transfer_v70.py",
+      "cpu_s": 6.775221233,
+      "job": "wordnet-indexed-v70-transfer-indexed-83",
+      "queue_peak_rss_mib": 379,
+      "queue_wall_s": 9.043887913998333,
+      "receipt": "reports/wordnet-indexed-v70-transfer-indexed-83.json.gz",
+      "receipt_sha256": "0d3139e3a09f945f10c150a65fc17c6f75c13c314ecbc2f28a2ee295196515d6"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "hashed",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-indexed-v70-fit-hashed-83",
+        "--steps",
+        "800"
+      ],
+      "command": "train_wordnet_indexed_v70.py",
+      "cpu_s": 11.456814968,
+      "job": "wordnet-indexed-v70-fit-hashed-83",
+      "optimizer": {
+        "path": "checkpoints/wordnet-indexed-v70-fit-hashed-83-step800-optimizer.npz",
+        "sha256": "651020a8711727aa193207ed82c7cd1bb27dcb5c6c42e4fecd6f84818997eee1",
+        "size": 345350
+      },
+      "queue_peak_rss_mib": 423,
+      "queue_wall_s": 14.3771444689919,
+      "receipt": "reports/wordnet-indexed-v70-fit-hashed-83.json.gz",
+      "receipt_sha256": "811d1bb4ba6a4e11c6a5258cb927a927909c7569dab58b2bf0e59f4962c6f257",
+      "weights": {
+        "path": "checkpoints/wordnet-indexed-v70-fit-hashed-83-step800-weights.npz",
+        "sha256": "e393ad2b13430e77bdc88e9cf76864eec8fd9962507a4325a5a5c0608f6ba8a3",
+        "size": 318463
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "hashed",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-indexed-v70-transfer-hashed-83/result.json",
+        "--weights",
+        "../vm-math-neural-state/wordnet-indexed-v70-fit-hashed-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_word_relation_v68_independent.json"
+      ],
+      "command": "audit_wordnet_indexed_transfer_v70.py",
+      "cpu_s": 6.38596334,
+      "job": "wordnet-indexed-v70-transfer-hashed-83",
+      "queue_peak_rss_mib": 381,
+      "queue_wall_s": 8.612270835001254,
+      "receipt": "reports/wordnet-indexed-v70-transfer-hashed-83.json.gz",
+      "receipt_sha256": "f782b4e1a9c0f949f06fca8012292e493f72f388bb67d74b4fc5c9471e21d761"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "wordnet-indexed-v70",
+        "--out",
+        "../vm-math-neural-state/wordnet-indexed-v70-checkpoint-verify/result.json",
+        "--arms",
+        "indexed",
+        "hashed"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.19635067100000003,
+      "job": "wordnet-indexed-v70-checkpoint-verify",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.8152357000071788,
+      "receipt": "reports/wordnet-indexed-v70-checkpoint-verify.json.gz",
+      "receipt_sha256": "a5283eec578177b4c8eab565f3439bc40db668afff0192241677216d8353dce5"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}
