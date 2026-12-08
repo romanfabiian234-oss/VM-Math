@@ -1,0 +1,739 @@
+{
+  "question_sha256": "f5caa591e58a94b410d2c83425d44fdf04daa7b7607618c8a7bf4a0cb090ee11",
+  "author_map_sha256": "e13d25847ed0c47afda82ffe7944569fc08738e1b90060d2adb417690fd91765",
+  "primary_case_count": 15,
+  "diagnostic_exclusion": {
+    "D15": "same numeric answer but different interpretation of the unit"
+  },
+  "outputs": {
+    "37": {
+      "joint": {
+        "n": 15,
+        "exact": 3,
+        "outcomes": [
+          {
+            "id": "D01",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D02",
+            "primary": true,
+            "operation": "ADD",
+            "target_operator": "SUB",
+            "status": "ok",
+            "role_match": false,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D03",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D04",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D05",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": false,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D06",
+            "primary": true,
+            "operation": "ADD",
+            "target_operator": "ADD",
+            "status": "ok",
+            "role_match": true,
+            "route_correct": true,
+            "exact": true
+          },
+          {
+            "id": "D07",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": false,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D08",
+            "primary": true,
+            "operation": "ADD",
+            "target_operator": "ADD",
+            "status": "ok",
+            "role_match": true,
+            "route_correct": true,
+            "exact": true
+          },
+          {
+            "id": "D09",
+            "primary": true,
+            "operation": "ADD",
+            "target_operator": "ADD",
+            "status": "ok",
+            "role_match": true,
+            "route_correct": true,
+            "exact": true
+          },
+          {
+            "id": "D10",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D11",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D12",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D13",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D14",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D15",
+            "primary": false,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D16",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          }
+        ],
+        "primary_by_operator": {
+          "ADD": {
+            "correct": 3,
+            "total": 7
+          },
+          "SUB": {
+            "correct": 0,
+            "total": 8
+          }
+        },
+        "conditional_arithmetic_errors": 0,
+        "forced_refusals": 11,
+        "cluster_complete_confirmed": 3,
+        "clusters": 14
+      },
+      "factor": {
+        "n": 15,
+        "exact": 4,
+        "outcomes": [
+          {
+            "id": "D01",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D02",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": false,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D03",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D04",
+            "primary": true,
+            "operation": "ADD",
+            "target_operator": "ADD",
+            "status": "ok",
+            "role_match": true,
+            "route_correct": true,
+            "exact": true
+          },
+          {
+            "id": "D05",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": false,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D06",
+            "primary": true,
+            "operation": "ADD",
+            "target_operator": "ADD",
+            "status": "ok",
+            "role_match": true,
+            "route_correct": true,
+            "exact": true
+          },
+          {
+            "id": "D07",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": false,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D08",
+            "primary": true,
+            "operation": "ADD",
+            "target_operator": "ADD",
+            "status": "ok",
+            "role_match": true,
+            "route_correct": true,
+            "exact": true
+          },
+          {
+            "id": "D09",
+            "primary": true,
+            "operation": "ADD",
+            "target_operator": "ADD",
+            "status": "ok",
+            "role_match": true,
+            "route_correct": true,
+            "exact": true
+          },
+          {
+            "id": "D10",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D11",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D12",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D13",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D14",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D15",
+            "primary": false,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D16",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          }
+        ],
+        "primary_by_operator": {
+          "ADD": {
+            "correct": 4,
+            "total": 7
+          },
+          "SUB": {
+            "correct": 0,
+            "total": 8
+          }
+        },
+        "conditional_arithmetic_errors": 0,
+        "forced_refusals": 11,
+        "cluster_complete_confirmed": 4,
+        "clusters": 14
+      },
+      "scope_predicted_valid": 11,
+      "uncased_oov": 153
+    },
+    "83": {
+      "joint": {
+        "n": 15,
+        "exact": 0,
+        "outcomes": [
+          {
+            "id": "D01",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D02",
+            "primary": true,
+            "operation": "ADD",
+            "target_operator": "SUB",
+            "status": "ok",
+            "role_match": false,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D03",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D04",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D05",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": false,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D06",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D07",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": false,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D08",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D09",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D10",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D11",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D12",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D13",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D14",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D15",
+            "primary": false,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D16",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          }
+        ],
+        "primary_by_operator": {
+          "ADD": {
+            "correct": 0,
+            "total": 7
+          },
+          "SUB": {
+            "correct": 0,
+            "total": 8
+          }
+        },
+        "conditional_arithmetic_errors": 0,
+        "forced_refusals": 14,
+        "cluster_complete_confirmed": 0,
+        "clusters": 14
+      },
+      "factor": {
+        "n": 15,
+        "exact": 0,
+        "outcomes": [
+          {
+            "id": "D01",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D02",
+            "primary": true,
+            "operation": "ADD",
+            "target_operator": "SUB",
+            "status": "ok",
+            "role_match": false,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D03",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D04",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D05",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": false,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D06",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D07",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": false,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D08",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D09",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D10",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D11",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D12",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D13",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D14",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D15",
+            "primary": false,
+            "operation": "REJECT",
+            "target_operator": "ADD",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          },
+          {
+            "id": "D16",
+            "primary": true,
+            "operation": "REJECT",
+            "target_operator": "SUB",
+            "status": "rejected",
+            "role_match": true,
+            "route_correct": false,
+            "exact": false
+          }
+        ],
+        "primary_by_operator": {
+          "ADD": {
+            "correct": 0,
+            "total": 7
+          },
+          "SUB": {
+            "correct": 0,
+            "total": 8
+          }
+        },
+        "conditional_arithmetic_errors": 0,
+        "forced_refusals": 14,
+        "cluster_complete_confirmed": 0,
+        "clusters": 14
+      },
+      "scope_predicted_valid": 2,
+      "uncased_oov": 153
+    }
+  },
+  "authors_used_for_fit": false
+}
