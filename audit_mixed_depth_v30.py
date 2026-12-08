@@ -26,7 +26,9 @@ def semantically_equal(p,q):
 def run(a):
     import torch
     from neural_mixed_depth_story_v30 import collate,choose_dynamic,choose_at_depth
-    if a.temporal_event_op:
+    if a.augmented_foil:
+        from train_neural_augmented_foil_plan_v48 import load_model
+    elif a.temporal_event_op:
         from train_neural_temporal_event_op_v37 import load_model
     elif a.temporal_equivariance:
         from train_neural_temporal_equivariance_v35 import load_model
@@ -44,7 +46,7 @@ def run(a):
     if len(rows)!=40 or len({r['text'] for r in rows})!=40:raise ValueError('unexpected independent inventory')
     net,cfg=load_model(a.weights)
     if cfg['seed']!=a.seed:raise ValueError('seed mismatch')
-    precedence_mode=a.temporal_precedence or a.temporal_equivariance or a.temporal_event_op
+    precedence_mode=a.temporal_precedence or a.temporal_equivariance or a.temporal_event_op or a.augmented_foil
     anchor_mode=a.temporal_anchor or precedence_mode
     permutation_panel=all('event_order' in r for r in rows)
     operation_panel=permutation_panel and all('event_operators' in r for r in rows)
@@ -74,7 +76,18 @@ def run(a):
                 if steps[True]!=d['actual_steps'] or steps[False]!=3:
                     raise ValueError('actual counted recurrent calls disagreed with receipt')
                 s=choose_at_depth(out[False],prediction,num_count=len(digits))
-                if s['plan']!=d['plan'] or any(not torch.equal(out[True][k],out[False][k])
+                def same_prefix(k,v):
+                    t=out[False][k]
+                    if k!='feedback_energy':
+                        return torch.equal(v,t)
+                    # The diagnostics retain one energy value per executed
+                    # transition, so compare only the actually executed prefix.
+                    n=steps[True]-1
+                    if (v.shape!=(1,n) or t.shape!=(1,steps[False]-1) or
+                        out[True].get('actual_feedback_calls')!=n):
+                        return False
+                    return torch.equal(v,t[:,:n])
+                if s['plan']!=d['plan'] or any(not same_prefix(k,v)
                     for k,v in out[True].items() if isinstance(v,torch.Tensor)):
                     raise ValueError('dynamic and static executed prefix differs')
                 gold=r['plan'];truth=(len(gold)-1)//2;traj=replay(gold,digits)
@@ -193,6 +206,7 @@ if __name__=='__main__':
     modes.add_argument('--temporal-precedence',action='store_true')
     modes.add_argument('--temporal-equivariance',action='store_true')
     modes.add_argument('--temporal-event-op',action='store_true')
+    modes.add_argument('--augmented-foil',action='store_true')
     p.add_argument('--aligned-js',action='store_true')
     p.add_argument('--threads',type=int,choices=(1,),default=1)
     run(p.parse_args())

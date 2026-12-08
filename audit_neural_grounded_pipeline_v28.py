@@ -35,8 +35,10 @@ def run(a):
     from neural_gsm8k_two_step_planner import collate,choose as choose_two
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
     c,w=process_time(),perf_counter()
-    if a.version in (30,33,34,35,37):
-        if a.version==37:
+    if a.version in (30,33,34,35,37,48):
+        if a.version==48:
+            from train_neural_augmented_foil_plan_v48 import load_model
+        elif a.version==37:
             from train_neural_temporal_event_op_v37 import load_model
         elif a.version==35:
             from train_neural_temporal_equivariance_v35 import load_model
@@ -76,7 +78,7 @@ def run(a):
             s=perf_counter()
             batch=collate([raw_text],arm=cfg.get('model_arm','ordered'))
             if int(batch['num_mask'].sum())!=len(digits):raise ValueError('raw physical inventory disagrees')
-            logits=planner(**batch,dynamic=True) if a.version in (30,33,34,35,37) else planner(**batch)
+            logits=planner(**batch,dynamic=True) if a.version in (30,33,34,35,37,48) else planner(**batch)
             out=pick(logits,num_count=len(digits))
             plan=out['plan'];plan_time.append(perf_counter()-s)
             s=perf_counter()
@@ -99,7 +101,7 @@ def run(a):
                known_plan_neural_answered=known['status']=='ok',
                known_plan_neural_correct=known['status']=='ok' and known_answer==r['answer'],
                known_plan_trace_exact=known['status']=='ok' and known['intermediates']==reference)
-            if a.version in (30,33,34,35,37):
+            if a.version in (30,33,34,35,37,48):
                 payload['depth_correct']=out['predicted_depth']==len(reference)
                 payload['recurrent_calls']=out['actual_steps']
                 payload['recurrent_calls_static']=3
@@ -122,7 +124,7 @@ def run(a):
 
 if __name__=='__main__':
     p=ArgumentParser(description=__doc__)
-    p.add_argument('--version',type=int,choices=(24,26,27,30,33,34,35,37),required=True)
+    p.add_argument('--version',type=int,choices=(24,26,27,30,33,34,35,37,48),required=True)
     p.add_argument('--seed',type=int,choices=(37,83),required=True)
     p.add_argument('--weights',type=Path,required=True)
     p.add_argument('--executor',type=Path,required=True)
