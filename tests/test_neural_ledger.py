@@ -38,3 +38,13 @@ class NeuralLedger(unittest.TestCase):
         r=[z for pair in pairs for z in pair]
         model=arithmetic(Path("checkpoints/neural-digit37-pairs.npz"))
         self.assertEqual(infer_amounts(model,None,r,[p.signs for p in r]),[p.answer for p in r])
+
+    def test_entity_placeholders_preserve_co_reference_after_renaming(self):
+        a=ledger_pairs(755,5,(3,4,5))
+        b=ledger_pairs(755,5,(3,4,5),names=True)
+        aa=[r for p in a for r in p]; bb=[r for p in b for r in p]
+        voc=vocabulary(a,reserve_entities=True)
+        self.assertEqual([r.answer for r in aa],[r.answer for r in bb])
+        self.assertFalse(torch.equal(batch(aa,voc)[0],batch(bb,voc)[0]))
+        for original,renamed in zip(batch(aa,voc,canonical_names=True),batch(bb,voc,canonical_names=True),strict=True):
+            self.assertTrue(torch.equal(original,renamed))

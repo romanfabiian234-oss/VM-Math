@@ -15,7 +15,7 @@ class LedgerQuestion:
     answer:int
 
 
-def ledger_pairs(seed,n,n_events,*,names=False,phrases=False):
+def ledger_pairs(seed,n,n_events,*,names=False,phrases=False,diverse=False):
     r=Random(seed)
     families=[]
     seen=set()
@@ -43,6 +43,15 @@ def ledger_pairs(seed,n,n_events,*,names=False,phrases=False):
                           f"From {u}, {v} collected {x} {thing}.")
                     if not phrases else (f"A shipment of {x} {thing} went from {u}'s stock to {v}.",
                                          f"Out of {u}'s stock, {x} {thing} were delivered to {v}."))
+            if diverse and not phrases:
+                extra=((f"{u} owned an opening supply of {x} {thing}.",
+                        f"{x} {thing} belonged to {u} at the start.")
+                        if v is None else
+                        (f"{v} took a shipment of {x} {thing} from {u}.",
+                         f"{u} delivered {x} {thing} to {v} from the stock.",
+                         f"{x} {thing} were taken out of {u}'s supply and delivered to {v}.",
+                         f"From the stock kept by {u}, {v} received {x} {thing}."))
+                options=(*options,*extra)
             text.append(r.choice(options))
         story=" ".join(text)
         if story in seen:
@@ -72,7 +81,13 @@ def ledger_pairs(seed,n,n_events,*,names=False,phrases=False):
                   (f"What is the resulting supply of {thing} for {person}?",
                    f"What is the quantity of {thing} that arrived at {person}?",
                    f"What is the sum of the {thing} sent out by {person}?"))
-            choices.append(LedgerQuestion(story,asks[mode],tuple(signs),value))
+            question=asks[mode]
+            if diverse and not phrases:
+                extra=(f"Work out the supply of {thing} remaining for {person}.",
+                       f"Count the total {thing} that arrived for {person}.",
+                       f"Add up the {thing} that {person} sent out.")
+                question=r.choice((question,extra[mode]))
+            choices.append(LedgerQuestion(story,question,tuple(signs),value))
         if choices[0].answer==choices[1].answer or any(x.answer<=0 for x in choices):
             continue
         if r.random()<.5:

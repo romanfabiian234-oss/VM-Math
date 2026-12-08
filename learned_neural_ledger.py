@@ -15,7 +15,7 @@ from torch.nn import functional as F
 
 from audit_neural_plan_execution import arithmetic
 from batched_neural_math import step_all
-from binding_panel import split_words
+from binding_panel import NAME_BANKS,split_words
 from learned_arithmetic_chain import save
 from learned_division_selector import Ranker
 from neural_ledger_panel import ledger_pairs,quantities,seal
@@ -25,12 +25,17 @@ BANK=18
 WIN=9
 
 
-def vocabulary(data):
+CATEGORIES=tuple(f"<entity{i}>" for i in range(4))
+FIXTURE_NAMES=set().union(*map(set,NAME_BANKS))
+
+
+def vocabulary(data,*,reserve_entities=False):
     words={w for pair in data for row in pair for w in split_words(row.body)+split_words(row.ask)}
-    return ["<pad>","<unk>",*sorted(w for w in words if not w.isdigit()),"<num>"]
+    wanted=["<pad>","<unk>",*sorted(w for w in words if not w.isdigit()),"<num>"]
+    return wanted+list(CATEGORIES) if reserve_entities else wanted
 
 
-def batch(rows,vocab):
+def batch(rows,vocab,*,canonical_names=False):
     index={w:i for i,w in enumerate(vocab)}
     text=[(split_words(r.body),split_words(r.ask)) for r in rows]
     n=max(1+len(a)+len(b) for a,b in text)
@@ -43,8 +48,14 @@ def batch(rows,vocab):
     for j,(a,b) in enumerate(text):
         words=[".",*a,*b]
         values={}
+        locals_={}
+        if canonical_names:
+            for word in a:
+                if word in FIXTURE_NAMES and word not in locals_:
+                    locals_[word]=CATEGORIES[len(locals_)]
         for k,w in enumerate(words):
-            tok[j,k]=index.get("<num>" if w.isdigit() else w,1)
+            value="<num>" if w.isdigit() else locals_.get(w,w)
+            tok[j,k]=index.get(value,1)
             ids[j,k]=0 if w.isdigit() else values.setdefault(w,1+len(values))
         ask[j,1+len(a):len(words)]=True
         numerals=[i+1 for i,w in enumerate(a) if w.isdigit()]
@@ -112,11 +123,11 @@ def infer_amounts(core,division,rows,signs):
 
 
 @torch.no_grad()
-def score(net,pairs,vocab,core,division):
+def score(net,pairs,vocab,core,division,*,canonical_names=False):
     total=Counter(pairs=len(pairs),rows=2*len(pairs))
     for k in range(0,len(pairs),24):
         rows=[r for pair in pairs[k:k+24] for r in pair]
-        x=batch(rows,vocab)
+        x=batch(rows,vocab,canonical_names=canonical_names)
         p=net(*x[:-1]).argmax(-1)
         valid=x[-2]
         aligned=(p==x[-1])|~valid
@@ -134,27 +145,41 @@ def run(a):
     torch.set_num_threads(a.threads)
     torch.set_num_interop_threads(1)
     torch.manual_seed(a.seed)
-    train=ledger_pairs(345182,4000,(3,4,5,6))
+    train=ledger_pairs(345182,4000,(3,4,5,6),diverse=a.lexical)
     test={"new_problems":ledger_pairs(92641,320,(3,4,5,6)),
           "both_lexical_shifts":ledger_pairs(92641,320,(3,4,5,6),names=True,phrases=True),
           "longer":ledger_pairs(92589,320,(9,10,11,12)),
           "longer_and_new_words":ledger_pairs(92589,320,(9,10,11,12),names=True,phrases=True)}
+    if a.lexical:
+        test.update(new_names=ledger_pairs(92641,320,(3,4,5,6),names=True),
+                    new_phrases=ledger_pairs(92641,320,(3,4,5,6),phrases=True))
     seen={p[0].body for p in train}
     if any(seen.intersection(p[0].body for p in q) for q in test.values()):
         raise ValueError("train/evaluation overlap")
-    voc=vocabulary(train)
+    voc=vocabulary(train,reserve_entities=a.lexical)
     net=SignLedger(len(voc),a.mode=="contextual")
     opt=torch.optim.AdamW(net.parameters(),lr=.001)
     cfg=dict(mode=a.mode,seed=a.seed,batch=a.batch,version=1,training_panel=seal(train))
+    if a.lexical:
+        cfg.update(lexical=True,canonical_names=a.canonical_names)
     a.out.mkdir(parents=True,exist_ok=True)
     loc=a.out/"resume.pt"
-    if loc.exists():
-        raise FileExistsError(loc)
+    start_step=0
     h=[]
+    if a.resume:
+        old=torch.load(loc,weights_only=True,map_location="cpu")
+        if old["contract"]!=cfg or not 0<old["step"]<=a.steps:
+            raise ValueError("incompatible ledger continuation")
+        net.load_state_dict(old["model"],strict=True)
+        opt.load_state_dict(old["optimizer"])
+        h=old["history"]
+        start_step=old["step"]
+    elif loc.exists():
+        raise FileExistsError(loc)
     start,cs=time.perf_counter(),time.process_time()
-    for j in range(1,a.steps+1):
+    for j in range(start_step+1,a.steps+1):
         rng=np.random.default_rng(np.random.SeedSequence([97581,a.seed,j]))
-        x=batch([row for ix in rng.integers(0,len(train),a.batch//2) for row in train[ix]],voc)
+        x=batch([row for ix in rng.integers(0,len(train),a.batch//2) for row in train[ix]],voc,canonical_names=a.canonical_names)
         raw=net(*x[:-1])
         loss=F.cross_entropy(raw.flatten(0,1),x[-1].flatten(),weight=raw.new_tensor([1.6,.55,1.35]))
         opt.zero_grad(set_to_none=True)
@@ -174,11 +199,11 @@ def run(a):
             raise ValueError("mismatched neural arithmetic")
         division.load_state_dict({"score.weight":torch.from_numpy(z["score.weight"].copy())})
     net.eval()
-    metrics={k:dict(panel_sha256=seal(v),**score(net,v,voc,core,division)) for k,v in test.items()}
+    metrics={k:dict(panel_sha256=seal(v),**score(net,v,voc,core,division,canonical_names=a.canonical_names)) for k,v in test.items()}
     w=a.out/"weights.npz"
     np.savez_compressed(w,metadata=np.asarray(json.dumps(cfg,sort_keys=True)),vocab=np.asarray(voc),
                        **{k:t.detach().numpy() for k,t in net.state_dict().items()})
-    final=dict(config=cfg,training_pairs=len(train),steps=a.steps,metrics=metrics,history=h,
+    final=dict(config=cfg,training_pairs=len(train),steps=a.steps,starting_step=start_step,metrics=metrics,history=h,
                parameters=sum(x.numel() for x in net.parameters()),wall_seconds=wall,cpu_seconds=cpu,
                peak_rss_mib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,
                weights_sha256=sha256(w.read_bytes()).hexdigest())
@@ -193,9 +218,14 @@ if __name__=="__main__":
     p.add_argument("--threads",type=int,default=3)
     p.add_argument("--batch",type=int,default=24)
     p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--lexical",action="store_true")
+    p.add_argument("--resume",action="store_true")
+    p.add_argument("--canonical-names",action="store_true")
     p.add_argument("--arithmetic",type=Path,default=Path("checkpoints/neural-digit37-pairs.npz"))
     p.add_argument("--division",type=Path,default=Path("checkpoints/neural-division-select37.npz"))
     a=p.parse_args()
     if not 1<=a.steps<=4500 or not 1<=a.threads<=4 or not 8<=a.batch<=48 or a.batch%2:
         p.error("local training budget")
+    if a.canonical_names and not a.lexical:
+        p.error("canonical names require the matched lexical study")
     run(a)
