@@ -1,0 +1,836 @@
+{
+  "rows": [
+    {
+      "id": "transfer-semantic-held-01-a",
+      "parent": "transfer-semantic-held-01",
+      "family": "voice",
+      "text": "Before production the pickling shelf had 18 jar gaskets and the bottling shelf had 11. The bottling crew took 6 gaskets from the pickling shelf. After inspection the bottling crew returned 4 to the pickling shelf. What was the final number at the pickling shelf?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-01-b",
+      "parent": "transfer-semantic-held-01",
+      "family": "voice",
+      "text": "The pickling shelf opened with 18 jar gaskets; the bottling shelf opened with 11. Before production 6 gaskets were taken from the pickling shelf by the bottling crew. After inspection 4 were returned there by the bottling crew. What was the final number at the pickling shelf?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-02-a",
+      "parent": "transfer-semantic-held-02",
+      "family": "voice",
+      "text": "A chalk bag at Pit Lane contained 15 pencils and a bag at Service Lane held 12. The Pit Lane bag sent Service Lane 4 pencils during check-in. Just before lunch Service Lane gave Pit Lane 7. What was the Service Lane count then?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 9,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-02-b",
+      "parent": "transfer-semantic-held-02",
+      "family": "voice",
+      "text": "A bag at Pit Lane began with 15 pencils, while a bag at Service Lane began with 12. During check-in Service Lane was supplied with 4 pencils from Pit Lane. Just before lunch 7 were given to Pit Lane by Service Lane. What was the Service Lane count then?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 9,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-03-a",
+      "parent": "transfer-semantic-held-03",
+      "family": "voice",
+      "text": "The field sampler’s tray had 13 hooks and the bench sampler’s tray had 17. The bench sampler loaned 5 of her hooks to the field sampler in the morning. After labeling the field sampler handed 7 of his hooks over to the bench sampler. How many ended on the bench sampler’s tray?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 19,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-03-b",
+      "parent": "transfer-semantic-held-03",
+      "family": "voice",
+      "text": "The field sampler’s tray began with 13 hooks and the bench sampler’s with 17. In the morning the field sampler was lent 5 hooks from the bench sampler’s tray. After labeling the bench sampler was handed 7 hooks from the field sampler’s tray. How many ended on the bench sampler’s tray?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 19,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-04-a",
+      "parent": "transfer-semantic-held-04",
+      "family": "voice",
+      "text": "The ridge flag cache held 19 fastening straps, the creek cache held 10, and a field kit held 5 straps throughout. The creek cache lent the ridge cache 5 straps in the early session. In the late session the ridge crew returned 7 to the creek cache. How many straps finished at the ridge cache?",
+      "plan": [
+        0,
+        1,
+        3,
+        -1,
+        4
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-04-b",
+      "parent": "transfer-semantic-held-04",
+      "family": "voice",
+      "text": "The ridge flag cache held 19 fastening straps, the creek cache held 10, and a field kit held 5 straps throughout. The ridge cache was supplied with 5 straps from the creek cache in the early session. During the late session the creek cache was given 7 by the ridge crew. How many straps finished at the ridge cache?",
+      "plan": [
+        0,
+        1,
+        3,
+        -1,
+        4
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-05-a",
+      "parent": "transfer-semantic-held-05",
+      "family": "direction",
+      "text": "The heater cart began with 16 clamp collars and the duct cart with 14. At intake the duct cart received 7 collars out of the heater cart. At handoff the duct cart gave 4 collars to the heater cart. What did the heater cart end with?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 13,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          1,
+          26,
+          39
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              1,
+              26,
+              39
+            ],
+            "target_tokens": [
+              10,
+              18,
+              32
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              10,
+              18,
+              32
+            ],
+            "target_tokens": [
+              1,
+              26,
+              39
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-semantic-held-05-b",
+      "parent": "transfer-semantic-held-05",
+      "family": "direction",
+      "text": "The heater cart began with 16 clamp collars and the duct cart with 14. At intake the heater cart received 7 collars out of the duct cart. At handoff the heater cart gave 4 collars to the duct cart. What did the heater cart end with?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 19,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          1,
+          18,
+          32
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              10,
+              26,
+              39
+            ],
+            "target_tokens": [
+              1,
+              18,
+              32
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              1,
+              18,
+              32
+            ],
+            "target_tokens": [
+              10,
+              26,
+              39
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-semantic-held-06-a",
+      "parent": "transfer-semantic-held-06",
+      "family": "direction",
+      "text": "The winding room opened with 18 plate holders and the punching room with 15. Before the break a marked parcel carried 5 plate holders from the winding room to the punching room. After the break another parcel carried 8 from the punching room to the winding room. How many holders did the punching room close with?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 12,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          10,
+          31,
+          43
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              1,
+              27,
+              47
+            ],
+            "target_tokens": [
+              10,
+              31,
+              43
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              10,
+              31,
+              43
+            ],
+            "target_tokens": [
+              1,
+              27,
+              47
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-semantic-held-06-b",
+      "parent": "transfer-semantic-held-06",
+      "family": "direction",
+      "text": "The winding room opened with 18 plate holders and the punching room with 15. Before the break a marked parcel carried 5 plate holders from the punching room to the winding room. After the break another parcel carried 8 from the winding room to the punching room. How many holders did the punching room close with?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 18,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          10,
+          27,
+          47
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              10,
+              27,
+              47
+            ],
+            "target_tokens": [
+              1,
+              31,
+              43
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              1,
+              31,
+              43
+            ],
+            "target_tokens": [
+              10,
+              27,
+              47
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-semantic-held-07-a",
+      "parent": "transfer-semantic-held-07",
+      "family": "direction",
+      "text": "The catalog bench had 12 plate rings and the wash bench had 16. The first trade supplied the catalog bench with 4 drawn from the wash bench. The later trade supplied the wash bench with 7 drawn from the catalog bench. What was the catalog bench total after both?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 9,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          1,
+          19,
+          41
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              9,
+              26,
+              34
+            ],
+            "target_tokens": [
+              1,
+              19,
+              41
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              1,
+              19,
+              41
+            ],
+            "target_tokens": [
+              9,
+              26,
+              34
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-semantic-held-07-b",
+      "parent": "transfer-semantic-held-07",
+      "family": "direction",
+      "text": "The catalog bench had 12 plate rings and the wash bench had 16. The first trade supplied the wash bench with 4 drawn from the catalog bench. The later trade supplied the catalog bench with 7 drawn from the wash bench. What was the catalog bench total after both?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 15,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          1,
+          26,
+          34
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              1,
+              26,
+              34
+            ],
+            "target_tokens": [
+              9,
+              19,
+              41
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              9,
+              19,
+              41
+            ],
+            "target_tokens": [
+              1,
+              26,
+              34
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-semantic-held-08-a",
+      "parent": "transfer-semantic-held-08",
+      "family": "direction",
+      "text": "The citrus drawer opened with 17 tote labels and the plum drawer opened with 14. The citrus clerk logged moving 6 labels out to the plum drawer before noon. The plum clerk documented moving 2 back to the citrus drawer later. What quantity stayed in the plum drawer?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 18,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          10,
+          26,
+          32
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              1,
+              17,
+              40
+            ],
+            "target_tokens": [
+              10,
+              26,
+              32
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              10,
+              26,
+              32
+            ],
+            "target_tokens": [
+              1,
+              17,
+              40
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-semantic-held-08-b",
+      "parent": "transfer-semantic-held-08",
+      "family": "direction",
+      "text": "The citrus drawer opened with 17 tote labels and the plum drawer opened with 14. The plum clerk logged moving 6 labels out to the citrus drawer before noon. The citrus clerk documented moving 2 back to the plum drawer later. What quantity stayed in the plum drawer?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 10,
+      "status": "unique",
+      "span_key": {
+        "query_tokens": [
+          10,
+          17,
+          40
+        ],
+        "frames": [
+          {
+            "physical_number": 2,
+            "source_tokens": [
+              10,
+              17,
+              40
+            ],
+            "target_tokens": [
+              1,
+              26,
+              32
+            ]
+          },
+          {
+            "physical_number": 3,
+            "source_tokens": [
+              1,
+              26,
+              32
+            ],
+            "target_tokens": [
+              10,
+              17,
+              40
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transfer-semantic-held-09-a",
+      "parent": "transfer-semantic-held-09",
+      "family": "indirect_recipients",
+      "text": "Kavi, who maintains the ice tools, opened with 15 auger covers; Beth, the ridge guide, opened with 12. An office runner collected 5 covers from Beth and deposited them in Kavi’s locker. At dusk another courier took 3 out of Kavi’s locker and delivered them to Beth. How many covers stayed with the ridge guide?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 10,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-09-b",
+      "parent": "transfer-semantic-held-09",
+      "family": "indirect_recipients",
+      "text": "Kavi, the ice-tool maintainer, had 15 auger covers, and the ridge guide Beth had 12. On Kavi’s behalf a runner obtained 5 covers from the ridge guide’s stock and put them into Kavi’s locker. A late courier returned 3 covers from the locker to the guide. How many covers stayed with the ice-tool maintainer?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-10-a",
+      "parent": "transfer-semantic-held-10",
+      "family": "indirect_recipients",
+      "text": "The braid maker Edda started with 13 packages and the cutter Saul with 17. An apprentice carried 6 packages from Saul’s shelf to Edda’s shelf rather than keeping them. At the second bell the apprentice moved 5 packages from Edda’s shelf to Saul’s shelf. How many packages were on the cutter’s shelf?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-10-b",
+      "parent": "transfer-semantic-held-10",
+      "family": "indirect_recipients",
+      "text": "Edda’s braid shelf had 13 packages, and Saul’s cutting shelf had 17. A helper acting as courier drew 6 out of the cutting shelf and stocked the braid shelf with them. Later that helper transferred back 5, taking them off the braid shelf for the cutting shelf. How many packages were on the braid maker’s shelf?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 14,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-11-a",
+      "parent": "transfer-semantic-held-11",
+      "family": "indirect_recipients",
+      "text": "The left punt started with 21 straps and the right punt with 11. The supervisor’s assistant carried 4 straps from the left punt over to the right punt before the race. Afterward a volunteer delivered 6 from the right punt into the left punt. How many straps stayed on the left punt?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 23,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-11-b",
+      "parent": "transfer-semantic-held-11",
+      "family": "indirect_recipients",
+      "text": "The left punt started with 21 straps and the right punt with 11. Before the race the assistant served as carrier for the right punt, stocking it with 4 from the left punt. After the race the left punt recovered 6 when a volunteer delivered straps from the right punt into it. How many straps stayed on the right punt?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 9,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-12-a",
+      "parent": "transfer-semantic-held-12",
+      "family": "indirect_recipients",
+      "text": "Locker Juniper opened with 14 memory cards and locker Alder with 16. A porter picked up 5 from Alder and checked them in at Juniper. A second porter checked 3 out of Juniper and handed them into Alder. How many cards remained in Juniper?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-12-b",
+      "parent": "transfer-semantic-held-12",
+      "family": "indirect_recipients",
+      "text": "Locker Juniper opened with 14 memory cards and locker Alder with 16. The first porter was collecting for Juniper, obtaining 5 cards from Alder and depositing them in Juniper. The second porter was collecting for Alder and brought over 3 cards taken from Juniper. How many cards remained in Alder?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 14,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-13-a",
+      "parent": "transfer-semantic-held-13",
+      "family": "chronology",
+      "text": "The switchboard basket held 15 spade connectors at opening. The late return brought 5 connectors into the basket, but only after the installer had taken 7 out. What ended up in the basket after both moves?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        1
+      ],
+      "answer": 13,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-13-b",
+      "parent": "transfer-semantic-held-13",
+      "family": "chronology",
+      "text": "The switchboard basket held 15 spade connectors at opening. The installer took 7 connectors out, but only after the earlier return had brought 5 connectors into the basket. What ended up in the basket after both moves?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        1
+      ],
+      "answer": 13,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-14-a",
+      "parent": "transfer-semantic-held-14",
+      "family": "chronology",
+      "text": "The sluice shelf had 19 fittings. The delivery of 4 fittings occurred later than the checkout of 6. A blank starting count for an unrelated tool shelf is immaterial. How many fittings stayed on the sluice shelf?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        1
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-14-b",
+      "parent": "transfer-semantic-held-14",
+      "family": "chronology",
+      "text": "The sluice shelf had 19 fittings. The delivery of 4 fittings occurred earlier than the checkout of 6. A blank starting count for an unrelated tool shelf is immaterial. How many fittings stayed on the sluice shelf?",
+      "plan": [
+        0,
+        1,
+        1,
+        -1,
+        2
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-15-a",
+      "parent": "transfer-semantic-held-15",
+      "family": "chronology",
+      "text": "The window cab began with 12 caster sleeves. Its stock was replenished by 7 only after sending 3 away. A rack across the office had 7 sleeves that stayed there. How many sleeves did the window cab finish with?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        1
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-15-b",
+      "parent": "transfer-semantic-held-15",
+      "family": "chronology",
+      "text": "The window cab began with 12 caster sleeves. Its stock was replenished by 7 just before sending 3 away. A rack across the office had 7 sleeves that stayed there. How many sleeves did the window cab finish with?",
+      "plan": [
+        0,
+        1,
+        1,
+        -1,
+        2
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-16-a",
+      "parent": "transfer-semantic-held-16",
+      "family": "chronology",
+      "text": "The forest toll crate opened with 20 trail tokens. The attendant withdrew 8 in the afternoon. The morning deposit added 4. What was the crate count at the end?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        1
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-16-b",
+      "parent": "transfer-semantic-held-16",
+      "family": "chronology",
+      "text": "The forest toll crate opened with 20 trail tokens. The attendant withdrew 8 in the morning. The afternoon deposit added 4. What was the crate count at the end?",
+      "plan": [
+        0,
+        -1,
+        1,
+        1,
+        2
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-semantic-held-null-01-a",
+      "parent": "transfer-semantic-held-null-01",
+      "family": "opening",
+      "text": "The bog survey vault was not counted when it opened. A technician moved 6 sleeves from it to a field cart; 4 came back later. A separate geology vault opened with 17. What was the bog survey vault’s closing inventory?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-semantic-held-null-02-a",
+      "parent": "transfer-semantic-held-null-02",
+      "family": "opening",
+      "text": "The wire cart’s opening tally is gone. The tool cage began with 18 guard clips. A mechanic used the cart to receive 5 from the cage and later gave 2 back from the cart. What was the cart’s final count?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-semantic-held-null-03-a",
+      "parent": "transfer-semantic-held-null-03",
+      "family": "amount",
+      "text": "A kiln shelf opened with 16 honey tiles. It received an uncounted box in the morning, then sent 7 to the glazer. The other shelf took a documented shipment of 5. What was the kiln shelf’s final tile stock?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-semantic-held-null-04-a",
+      "parent": "transfer-semantic-held-null-04",
+      "family": "amount",
+      "text": "The wind chime desk held 19 clappers and received 3 in the morning. Dispatch carried away a sealed packet from this desk with no count. A separately recorded dispatch of 6 was taken from a display tray. How many clappers stayed on the desk?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-semantic-held-null-05-a",
+      "parent": "transfer-semantic-held-null-05",
+      "family": "direction_missing",
+      "text": "The bridge club had 16 acrylic tokens at the check-in stand and 14 at a score stand. The first handoff of 5 tokens between those stands has no from-to record. The check-in stand gained 3 from a member afterward. What was the check-in stand’s count at the end?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-semantic-held-null-06-a",
+      "parent": "transfer-semantic-held-null-06",
+      "family": "direction_missing",
+      "text": "The steam cabinet opened with 14 brass labels and the bath cabinet with 13. The bath cabinet received 4 from the office, then 6 labels moved between cabinets with no indication of their destination. How many labels were in the bath cabinet afterward?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-semantic-held-null-07-a",
+      "parent": "transfer-semantic-held-null-07",
+      "family": "conflict",
+      "text": "At opening the counterweight desk contained 18 rack stops. It got 5 from stock. The same later outgoing pickup is listed as 3 on one receipt and 7 on another; both receipts stand. What was the final number on this desk?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-semantic-held-null-08-a",
+      "parent": "transfer-semantic-held-null-08",
+      "family": "unresolved_holder",
+      "text": "The east bench and west bench opened with 14 and 17 lamps respectively. A preparer removed 5 lamps from east and supplied 6 to west. The report asks about the bench loaned to a customer and does not identify which one that was. How many lamps were on the loaned bench afterward?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    }
+  ]
+}
