@@ -1,0 +1,1108 @@
+{
+  "items": [
+    {
+      "id": "v86-01-a",
+      "pair_id": "v86-01",
+      "prompt": "A cabinet holds 21 foam pads and 16 rubber pads. A supplier adds 13 foam pads. A fitter takes 8 foam pads from the cabinet. How many foam pads stay in the cabinet?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        34,
+        26
+      ],
+      "answer": 26
+    },
+    {
+      "id": "v86-01-b",
+      "pair_id": "v86-01",
+      "prompt": "A cabinet holds 21 rubber pads and 16 foam pads. A supplier adds 13 foam pads. A fitter takes 8 foam pads from the cabinet. How many foam pads stay in the cabinet?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        29,
+        21
+      ],
+      "answer": 21
+    },
+    {
+      "id": "v86-02-a",
+      "pair_id": "v86-02",
+      "prompt": "The west branch packs 7 sealed jars per crate. The east branch packs 9 per crate. The west branch fills 8 crates and adds 11 loose jars to its shipment. How many jars does the west branch send?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        67
+      ],
+      "answer": 67
+    },
+    {
+      "id": "v86-02-b",
+      "pair_id": "v86-02",
+      "prompt": "The east branch packs 7 sealed jars per crate. The west branch packs 9 per crate. The west branch fills 8 crates and adds 11 loose jars to its shipment. How many jars does the west branch send?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        72,
+        83
+      ],
+      "answer": 83
+    },
+    {
+      "id": "v86-03-a",
+      "pair_id": "v86-03",
+      "prompt": "The member admission is 9 dollars and the visitor admission is 16 dollars. A group buys 7 member tickets from a budget of 124 dollars. How many dollars remain in the budget?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        63,
+        61
+      ],
+      "answer": 61
+    },
+    {
+      "id": "v86-03-b",
+      "pair_id": "v86-03",
+      "prompt": "The visitor admission is 9 dollars and the member admission is 16 dollars. A group buys 7 member tickets from a budget of 124 dollars. How many dollars remain in the budget?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        112,
+        12
+      ],
+      "answer": 12
+    },
+    {
+      "id": "v86-04-a",
+      "pair_id": "v86-04",
+      "prompt": "The loft stockroom has 59 spare lamps and the shed stockroom has 48. A crew takes 12 lamps from the loft for the entrance and 9 from the loft for backstage. How many lamps remain in the loft?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        21,
+        38
+      ],
+      "answer": 38
+    },
+    {
+      "id": "v86-04-b",
+      "pair_id": "v86-04",
+      "prompt": "The shed stockroom has 59 spare lamps and the loft stockroom has 48. A crew takes 12 lamps from the loft for the entrance and 9 from the loft for backstage. How many lamps remain in the loft?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        21,
+        27
+      ],
+      "answer": 27
+    },
+    {
+      "id": "v86-05-a",
+      "pair_id": "v86-05",
+      "prompt": "A kiosk starts with 26 gray wristbands and 19 orange wristbands. The printer delivers 17 gray wristbands. The kiosk sends 8 gray wristbands to a teacher and 11 to a coach. How many gray wristbands remain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        43,
+        19,
+        24
+      ],
+      "answer": 24
+    },
+    {
+      "id": "v86-05-b",
+      "pair_id": "v86-05",
+      "prompt": "A kiosk starts with 26 orange wristbands and 19 gray wristbands. The printer delivers 17 gray wristbands. The kiosk sends 8 gray wristbands to a teacher and 11 to a coach. How many gray wristbands remain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        36,
+        19,
+        17
+      ],
+      "answer": 17
+    },
+    {
+      "id": "v86-06-a",
+      "pair_id": "v86-06",
+      "prompt": "The cardboard trays hold 8 empty paint pots each. The wooden trays each hold 9. A school fills 7 cardboard trays, then takes 12 pots from them for a class and 13 for a workshop. How many pots remain in the cardboard trays?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        25,
+        31
+      ],
+      "answer": 31
+    },
+    {
+      "id": "v86-06-b",
+      "pair_id": "v86-06",
+      "prompt": "The wooden trays hold 8 empty paint pots each. The cardboard trays each hold 9. A school fills 7 cardboard trays, then takes 12 pots from them for a class and 13 for a workshop. How many pots remain in the cardboard trays?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        63,
+        25,
+        38
+      ],
+      "answer": 38
+    },
+    {
+      "id": "v86-07-a",
+      "pair_id": "v86-07",
+      "prompt": "Balcony storage has 51 napkins and Courtyard storage has 44. A balcony steward lends 13 napkins to a cafe and 9 to a hostel from balcony storage. A supplier adds 8 matching napkins there. How many napkins does balcony storage now have?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        22,
+        29,
+        37
+      ],
+      "answer": 37
+    },
+    {
+      "id": "v86-07-b",
+      "pair_id": "v86-07",
+      "prompt": "Courtyard storage has 51 napkins and Balcony storage has 44. A balcony steward lends 13 napkins to a cafe and 9 to a hostel from balcony storage. A supplier adds 8 matching napkins there. How many napkins does balcony storage now have?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        22,
+        22,
+        30
+      ],
+      "answer": 30
+    },
+    {
+      "id": "v86-08-a",
+      "pair_id": "v86-08",
+      "prompt": "The lit cabinet design has room for 19 tubes and the covered design for 16. An insert blocks 8 spaces in every lit cabinet. A station installs 5 lit cabinets in one hall and 6 in another. How many usable spaces are in the installed cabinets?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        11,
+        11,
+        121
+      ],
+      "answer": 121
+    },
+    {
+      "id": "v86-08-b",
+      "pair_id": "v86-08",
+      "prompt": "The covered cabinet design has room for 19 tubes and the lit design for 16. An insert blocks 8 spaces in every lit cabinet. A station installs 5 lit cabinets in one hall and 6 in another. How many usable spaces are in the installed cabinets?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        8,
+        11,
+        88
+      ],
+      "answer": 88
+    },
+    {
+      "id": "v86-09-a",
+      "pair_id": "v86-09",
+      "prompt": "A small dispenser holds 8 clips when filled and a large dispenser holds 11. A librarian fills 7 small dispensers and sends 13 clips from them to a class. She adds batches of 9 and 16 loose clips to what remains in that supply. How many clips are now in the supply?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        43,
+        25,
+        68
+      ],
+      "answer": 68
+    },
+    {
+      "id": "v86-09-b",
+      "pair_id": "v86-09",
+      "prompt": "A large dispenser holds 8 clips when filled and a small dispenser holds 11. A librarian fills 7 small dispensers and sends 13 clips from them to a class. She adds batches of 9 and 16 loose clips to what remains in that supply. How many clips are now in the supply?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        77,
+        64,
+        25,
+        89
+      ],
+      "answer": 89
+    },
+    {
+      "id": "v86-10-a",
+      "pair_id": "v86-10",
+      "prompt": "The left cabinet starts with 24 label rolls and the right cabinet with 31. A supplier puts 17 more in the left cabinet. A worker sends out 13 rolls from that cabinet before a clerk adds 5 cartons of 6 rolls each to it. How many rolls are now in the left cabinet?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        41,
+        28,
+        30,
+        58
+      ],
+      "answer": 58
+    },
+    {
+      "id": "v86-10-b",
+      "pair_id": "v86-10",
+      "prompt": "The right cabinet starts with 24 label rolls and the left cabinet with 31. A supplier puts 17 more in the left cabinet. A worker sends out 13 rolls from that cabinet before a clerk adds 5 cartons of 6 rolls each to it. How many rolls are now in the left cabinet?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        48,
+        35,
+        30,
+        65
+      ],
+      "answer": 65
+    },
+    {
+      "id": "v86-11-a",
+      "pair_id": "v86-11",
+      "prompt": "A carton for metal collars holds 8 and a carton for plastic collars holds 11. A fitter opens 7 full cartons for metal collars, and adds a tray of 12 metal collars and a pouch of 9 metal collars. Another fitter takes 13 collars out of that combined stock. How many metal collars are left?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        21,
+        77,
+        64
+      ],
+      "answer": 64
+    },
+    {
+      "id": "v86-11-b",
+      "pair_id": "v86-11",
+      "prompt": "A carton for plastic collars holds 8 and a carton for metal collars holds 11. A fitter opens 7 full cartons for metal collars, and adds a tray of 12 metal collars and a pouch of 9 metal collars. Another fitter takes 13 collars out of that combined stock. How many metal collars are left?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        }
+      ],
+      "trace": [
+        77,
+        21,
+        98,
+        85
+      ],
+      "answer": 85
+    },
+    {
+      "id": "v86-12-a",
+      "pair_id": "v86-12",
+      "prompt": "A winter frame has space for 17 strips and a summer frame has space for 15. An insert blocks 8 spaces in each winter frame. The stage uses 4 winter frames in one show and 6 in another. It fills every usable space and takes 7 loose strips as spares. How many strips are prepared?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        10,
+        90,
+        97
+      ],
+      "answer": 97
+    },
+    {
+      "id": "v86-12-b",
+      "pair_id": "v86-12",
+      "prompt": "A summer frame has space for 17 strips and a winter frame has space for 15. An insert blocks 8 spaces in each winter frame. The stage uses 4 winter frames in one show and 6 in another. It fills every usable space and takes 7 loose strips as spares. How many strips are prepared?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        }
+      ],
+      "trace": [
+        7,
+        10,
+        70,
+        77
+      ],
+      "answer": 77
+    }
+  ]
+}

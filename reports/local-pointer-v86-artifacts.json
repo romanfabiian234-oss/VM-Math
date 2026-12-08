@@ -1,0 +1,333 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-fit-active-37"
+      ],
+      "command": "train_neural_dag_local_pointer_v86.py",
+      "cpu_s": 24.623443915,
+      "job": "local-pointer-v86-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/local-pointer-v86-fit-active-37-step450-optimizer.npz",
+        "sha256": "1ce7af5d16bec700540567025f42763ab524b62f85830d05af5e26b8c7eff391",
+        "size": 568776
+      },
+      "queue_peak_rss_mib": 293,
+      "queue_wall_s": 26.88736951300234,
+      "receipt": "reports/local-pointer-v86-fit-active-37.json.gz",
+      "receipt_sha256": "11d3bf3cf812bcc9aef60c3f45668bb9b80ee8c3023cb07c695f44188dbe70ab",
+      "weights": {
+        "path": "checkpoints/local-pointer-v86-fit-active-37-step450-weights.npz",
+        "sha256": "191f33769122d8b101f30150c91aa2378dc8da2efda1f5d50436337bae6575f3",
+        "size": 321400
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/local-pointer-v86-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_local_pointer_v86_independent.json",
+        "--fixture-sha",
+        "c12faff648dcaad0090304d5fe5bbf787c04372c70696d4b8e141b61b490801b",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-fresh-active-37/result.json"
+      ],
+      "command": "audit_dag_local_pointer_v86.py",
+      "cpu_s": 0.251120013,
+      "job": "local-pointer-v86-fresh-active-37",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.210616167008993,
+      "receipt": "reports/local-pointer-v86-fresh-active-37.json.gz",
+      "receipt_sha256": "2edcaf7f9daeeaeb8a7e700002581526305e143f53e3e567f8deb0935d27d3b2"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/local-pointer-v86-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-official-active-37/result.json"
+      ],
+      "command": "audit_dag_local_pointer_v86.py",
+      "cpu_s": 0.768189746,
+      "job": "local-pointer-v86-official-active-37",
+      "queue_peak_rss_mib": 223,
+      "queue_wall_s": 2.3197129070031224,
+      "receipt": "reports/local-pointer-v86-official-active-37.json.gz",
+      "receipt_sha256": "94f2448abb686671f8507a207defc952b06f9f1c49d7605b583624f8b78a2f54"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "37",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-fit-control-37"
+      ],
+      "command": "train_neural_dag_local_pointer_v86.py",
+      "cpu_s": 24.200183469000002,
+      "job": "local-pointer-v86-fit-control-37",
+      "optimizer": {
+        "path": "checkpoints/local-pointer-v86-fit-control-37-step450-optimizer.npz",
+        "sha256": "edbbe1f2c9fa09b3a15772d5da2220be35c3c2ac2487c0a826490b0c7783bc4a",
+        "size": 568884
+      },
+      "queue_peak_rss_mib": 292,
+      "queue_wall_s": 26.26433977499255,
+      "receipt": "reports/local-pointer-v86-fit-control-37.json.gz",
+      "receipt_sha256": "2f926d152713f3c1f1bec06072ed1f0db2a228f611d686bf552002d7f368ccf4",
+      "weights": {
+        "path": "checkpoints/local-pointer-v86-fit-control-37-step450-weights.npz",
+        "sha256": "886f74c9ad58c080df3d3146c2c14ff4acf45cafe92d1a2d5fed0914ed6cb3e8",
+        "size": 321432
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/local-pointer-v86-fit-control-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_local_pointer_v86_independent.json",
+        "--fixture-sha",
+        "c12faff648dcaad0090304d5fe5bbf787c04372c70696d4b8e141b61b490801b",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-fresh-control-37/result.json"
+      ],
+      "command": "audit_dag_local_pointer_v86.py",
+      "cpu_s": 0.21050414899999992,
+      "job": "local-pointer-v86-fresh-control-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.8141088010015665,
+      "receipt": "reports/local-pointer-v86-fresh-control-37.json.gz",
+      "receipt_sha256": "cc17d34ca05b59ce19847c413ba950b52b5a253356a89606f593610ef59df425"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "37",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/local-pointer-v86-fit-control-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-official-control-37/result.json"
+      ],
+      "command": "audit_dag_local_pointer_v86.py",
+      "cpu_s": 0.8074474139999999,
+      "job": "local-pointer-v86-official-control-37",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 2.1876992949983105,
+      "receipt": "reports/local-pointer-v86-official-control-37.json.gz",
+      "receipt_sha256": "0f04e5bfb43e09ac2b2539a609806df6e0190443d6d4468b04fefacf7a7e5859"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-fit-active-83"
+      ],
+      "command": "train_neural_dag_local_pointer_v86.py",
+      "cpu_s": 24.962446009,
+      "job": "local-pointer-v86-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/local-pointer-v86-fit-active-83-step450-optimizer.npz",
+        "sha256": "6d316499b6cfcda3bc469e9c909eff3e7505a0cb2e727c6c40e17b3f63c1a7d6",
+        "size": 568649
+      },
+      "queue_peak_rss_mib": 293,
+      "queue_wall_s": 27.30862017700565,
+      "receipt": "reports/local-pointer-v86-fit-active-83.json.gz",
+      "receipt_sha256": "19ec88dbf59e2e7244d8e10e422461e0123018e9fbfc98d1fb2fc93777a53569",
+      "weights": {
+        "path": "checkpoints/local-pointer-v86-fit-active-83-step450-weights.npz",
+        "sha256": "16d6b32504ba919d89713c2093d3fbbbba1fb8b80eacda992d49e3401f6b2078",
+        "size": 321459
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/local-pointer-v86-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_local_pointer_v86_independent.json",
+        "--fixture-sha",
+        "c12faff648dcaad0090304d5fe5bbf787c04372c70696d4b8e141b61b490801b",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-fresh-active-83/result.json"
+      ],
+      "command": "audit_dag_local_pointer_v86.py",
+      "cpu_s": 0.19545681299999984,
+      "job": "local-pointer-v86-fresh-active-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.9425171979964944,
+      "receipt": "reports/local-pointer-v86-fresh-active-83.json.gz",
+      "receipt_sha256": "7238606169c2756d89222097254027c4fe8e47a0414f54ac6f541d525a7045f9"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/local-pointer-v86-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-official-active-83/result.json"
+      ],
+      "command": "audit_dag_local_pointer_v86.py",
+      "cpu_s": 0.7852980279999999,
+      "job": "local-pointer-v86-official-active-83",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 2.6564463840040844,
+      "receipt": "reports/local-pointer-v86-official-active-83.json.gz",
+      "receipt_sha256": "75c687da495509ee57ad58156ec1627afff0715ec9b013f687eb40e3a0273bba"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "83",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-fit-control-83"
+      ],
+      "command": "train_neural_dag_local_pointer_v86.py",
+      "cpu_s": 23.789147488,
+      "job": "local-pointer-v86-fit-control-83",
+      "optimizer": {
+        "path": "checkpoints/local-pointer-v86-fit-control-83-step450-optimizer.npz",
+        "sha256": "41fd2651a77c6e5a7087d14c59a805153167343b68c40c316fdd5d4a1b066c01",
+        "size": 568588
+      },
+      "queue_peak_rss_mib": 293,
+      "queue_wall_s": 25.84820547500567,
+      "receipt": "reports/local-pointer-v86-fit-control-83.json.gz",
+      "receipt_sha256": "d1763fffed94f13f40296147e843eafbfdfb462e35b022ea540db089538045e0",
+      "weights": {
+        "path": "checkpoints/local-pointer-v86-fit-control-83-step450-weights.npz",
+        "sha256": "dc1f78fdb40f828aeb992164559fa58249a97bfa41b5ace9000c0d2d68d4fb1e",
+        "size": 321412
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/local-pointer-v86-fit-control-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_local_pointer_v86_independent.json",
+        "--fixture-sha",
+        "c12faff648dcaad0090304d5fe5bbf787c04372c70696d4b8e141b61b490801b",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-fresh-control-83/result.json"
+      ],
+      "command": "audit_dag_local_pointer_v86.py",
+      "cpu_s": 0.21874106100000001,
+      "job": "local-pointer-v86-fresh-control-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 1.9691923950013006,
+      "receipt": "reports/local-pointer-v86-fresh-control-83.json.gz",
+      "receipt_sha256": "a28b8c0764a0a19ce11a130fcda112180469e034b9d8f7ea2198a6afaf25b924"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "83",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/local-pointer-v86-fit-control-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-official-control-83/result.json"
+      ],
+      "command": "audit_dag_local_pointer_v86.py",
+      "cpu_s": 0.876185226,
+      "job": "local-pointer-v86-official-control-83",
+      "queue_peak_rss_mib": 223,
+      "queue_wall_s": 2.5237282119924203,
+      "receipt": "reports/local-pointer-v86-official-control-83.json.gz",
+      "receipt_sha256": "e32caf88f5897ab408ab580b910946f323d178b0ab508e4c11edc7b5f14379a0"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "local-pointer-v86",
+        "--arms",
+        "active",
+        "control",
+        "--out",
+        "../vm-math-neural-state/local-pointer-v86-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.348752097,
+      "job": "local-pointer-v86-checkpoint-verify",
+      "queue_peak_rss_mib": 207,
+      "queue_wall_s": 2.292502697004238,
+      "receipt": "reports/local-pointer-v86-checkpoint-verify.json.gz",
+      "receipt_sha256": "c77f2fa4588e201f42e30215cd99dba9b3f72cfaa6277b459d4acc33ee4e3a3c"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}
