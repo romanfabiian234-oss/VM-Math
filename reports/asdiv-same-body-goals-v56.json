@@ -1,0 +1,95 @@
+{
+  "ASDiv_commit": "55790e5270bb91ccfa5053194b25732534696b50",
+  "ASDiv_sha256": "ef8904068482919ac48c8eeaaf6df344b8a308ba66d048c2d4d87eab82dc4929",
+  "ASDiv_source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/55790e5270bb91ccfa5053194b25732534696b50/dataset/ASDiv.xml",
+  "GSM8K_dedup_split": "TRAIN only",
+  "GSM_TRAIN_overlap_exclusions": {
+    "gsm8k_train_digit_masked_overlap": 0,
+    "gsm8k_train_exact_normalized_overlap": 0
+  },
+  "GSM_TRAIN_question_count": 7473,
+  "GSM_TRAIN_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+  "all_source_body_availability": {
+    "exact_body": {
+      "body_groups": 2255,
+      "goal_pairs": {
+        "different_normalized_question": 49,
+        "different_scalar_author_answers": 37
+      },
+      "repeated_body_groups": 50,
+      "strict_endpoint_failure_among_different_author_answers": {
+        "formula_operands_not_distinct": 3,
+        "not_two_binary_operations": 5,
+        "unsupported_formula_notation": 66
+      },
+      "unsupported_formula_symbol_features_nonexclusive": {
+        "decimal_metadata": 0,
+        "division_symbol": 66,
+        "letters": 66
+      }
+    },
+    "normalized_body": {
+      "body_groups": 2255,
+      "goal_pairs": {
+        "different_normalized_question": 49,
+        "different_scalar_author_answers": 37
+      },
+      "repeated_body_groups": 50,
+      "strict_endpoint_failure_among_different_author_answers": {
+        "formula_operands_not_distinct": 3,
+        "not_two_binary_operations": 5,
+        "unsupported_formula_notation": 66
+      },
+      "unsupported_formula_symbol_features_nonexclusive": {
+        "decimal_metadata": 0,
+        "division_symbol": 66,
+        "letters": 66
+      }
+    }
+  },
+  "cpu_seconds": 0.269831756,
+  "license_scope": "CC BY-NC; offline non-commercial evaluation feasibility only, no fit or raw redistribution",
+  "scope": [
+    "Both author formula and separate answer structurally verified; requires first result on left for subtraction.",
+    "Every used literal must be a unique physical body number. A question may not add numeric inventory.",
+    "Author scalar differences in unfiltered repeated bodies are not verified two-step twins.",
+    "No semantic/general paraphrase certification; no model execution, TRAIN use of ASDiv, TEST or raw output."
+  ],
+  "secondary_allow_bounded_extra_digits_shared_body": {
+    "exact_body": {
+      "accepted_text_sha256": "c692a045987e8c2c6765c6ac81197088b1f6f2dfdc779cb5ef3680e41089396d",
+      "body_groups": 186,
+      "eligible_individual_rows": 186,
+      "matched_pairs_id_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "pair_counts": {},
+      "repeated_body_groups": 0
+    },
+    "normalized_body": {
+      "accepted_text_sha256": "c692a045987e8c2c6765c6ac81197088b1f6f2dfdc779cb5ef3680e41089396d",
+      "body_groups": 186,
+      "eligible_individual_rows": 186,
+      "matched_pairs_id_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "pair_counts": {},
+      "repeated_body_groups": 0
+    }
+  },
+  "source_rows": 2305,
+  "strict_three_digits_shared_body": {
+    "exact_body": {
+      "accepted_text_sha256": "995b5218d28999e54aac9847be3f99b4553abf2e6ae2613f0104173b08ddbf29",
+      "body_groups": 180,
+      "eligible_individual_rows": 180,
+      "matched_pairs_id_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "pair_counts": {},
+      "repeated_body_groups": 0
+    },
+    "normalized_body": {
+      "accepted_text_sha256": "995b5218d28999e54aac9847be3f99b4553abf2e6ae2613f0104173b08ddbf29",
+      "body_groups": 180,
+      "eligible_individual_rows": 180,
+      "matched_pairs_id_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "pair_counts": {},
+      "repeated_body_groups": 0
+    }
+  }
+}
