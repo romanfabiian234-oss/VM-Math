@@ -11,6 +11,7 @@ from expression_eval import Unsupported
 from learned_radical_field import RadicalField
 from learned_polynomial_pointer_trace import WidthArithmetic, replay_coefficients, select_trace
 from learned_quadratic_primitive import strip_integer_factor
+from learned_polynomial_monic import normalize_monic
 from learned_unsigned_root import isqrt_bits
 from portable_optimizer import public_model
 from train_polynomial_pointer_compiler import Arithmetic, Compiler, SCHEMA, WIDTH, graph, rollout
@@ -80,7 +81,7 @@ def _forward(nodes,actions,candidate,literal,apply):
 
 
 def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=None,address_seed=0,
-                   trace_only=False,primitive_cross=False):
+                   trace_only=False,primitive_cross=False,monic_cross=False):
     """Solve the bounded polynomial envelope; unsupported inputs refuse atomically.
 
     The existing pointer compiler stores 24-bit rational coefficients. This
@@ -91,7 +92,7 @@ def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=N
     requires a proven nonzero constant denominator. There is no host solver.
     """
     if (type(width) is not int or width not in (24,30) or type(address_seed) is not int
-            or type(trace_only) is not bool or type(primitive_cross) is not bool
+            or type(trace_only) is not bool or type(primitive_cross) is not bool or type(monic_cross) is not bool
             or width!=WIDTH and not trace_only):
         raise ValueError("expected bounded width, pointer mode and integer address seed")
     if root_choose is not None and not callable(root_choose):
@@ -159,11 +160,19 @@ def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=N
         if iszero(a):
             raw=(calc(3,calc(1,zero,c),b),)
         else:
+            normalized_integer=False
             if primitive_cross:
                 (a,b,c),receipt=strip_integer_factor((a,b,c),backend,lambda op,u,v,_:calc(op,u,v))
                 proof["primitive"]={k:receipt[k] for k in ("status","gcd_calls")}
+                normalized_integer=receipt["status"]=="scaled"
                 # The original, unscaled coefficients and expression remain
                 # available for independent root certification.
+            if monic_cross and not normalized_integer:
+                # A rejected normalization returns the exact original tape.
+                # Never accept a different coefficient unless the original
+                # was reconstructed exactly, including all signs/denominators.
+                (a,b,c),receipt=normalize_monic((a,b,c),backend,lambda op,u,v,_:calc(op,u,v))
+                proof["monic"]=receipt
             square=calc(2,b,b)
             four_ac=calc(2,arithmetic.literal(4),calc(2,a,c))
             disc=calc(1,square,four_ac)
