@@ -1,0 +1,68 @@
+{
+  "accepted_machine_only": 8,
+  "accepted_source_ids": [
+    9,
+    22,
+    37,
+    41,
+    70,
+    30031,
+    400050,
+    800078
+  ],
+  "config": "default",
+  "counts": {
+    "augmented_gsm8k": 56,
+    "augmented_math": 336,
+    "gsm8k": 4,
+    "input_scope": 10,
+    "insufficient_delimited_steps": 25,
+    "invalid_equation": 1,
+    "math": 4,
+    "new_unexplained_operand": 4,
+    "not_integer": 8
+  },
+  "license": "CC-BY-4.0",
+  "pages": [
+    {
+      "n": 100,
+      "offset": 0,
+      "sha256": "007ec9a7fa4732565f986bf0fa1db4ceaff65db0f6df59c9dcf9e6c9960aeb64"
+    },
+    {
+      "n": 100,
+      "offset": 30000,
+      "sha256": "16e61281c48ce2c1a13bce53cb952d625ad2ba714561e5515105e5e7cff53b93"
+    },
+    {
+      "n": 100,
+      "offset": 400000,
+      "sha256": "0889fa6d4b2c46dbd195204e1c891beb673b0d1b4ddee2605badb0b4c45101be"
+    },
+    {
+      "n": 100,
+      "offset": 800000,
+      "sha256": "ac297b90d4c209788b24fb1953a20e47fb370dc43e85e89cce1a8e1e3baa26e1"
+    }
+  ],
+  "prior_unique_keys": 13621,
+  "repository_revision": "469216e3f46f4dacf476b382e192485ea51a143e",
+  "review": {
+    "passed_source_ids": [
+      9,
+      37,
+      30031
+    ],
+    "policy": "separate reviewer saw problem only; no generated derivation or expected answer",
+    "rejected": {
+      "22": "eaten does not imply received",
+      "41": "missing cookies need not be eaten",
+      "70": "file migration population unclear",
+      "400050": "payer does not necessarily cover other tickets",
+      "800078": "bouquet subtotal and delivery billing ambiguous"
+    }
+  },
+  "scope": "machine-checked equations only: semantics require independent review; not approved for training",
+  "source": "nvidia/OpenMathInstruct-2",
+  "split": "train_1M"
+}
