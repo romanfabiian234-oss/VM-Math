@@ -1,0 +1,59 @@
+{
+  "coverage": {
+    "accepted": 59,
+    "authored": 79,
+    "family:cash": 11,
+    "family:geometry": 11,
+    "family:grouping": 11,
+    "family:inventory": 7,
+    "family:proportion": 9,
+    "family:time_rate": 10
+  },
+  "duplicate_jaccard": 0.8,
+  "excluded": {
+    "b-11": "independent_audit_exception",
+    "b-17": "independent_audit_exception",
+    "b-27": "independent_audit_exception",
+    "b-29": "independent_audit_exception",
+    "b-31": "independent_audit_exception",
+    "b-33": "expression literal absent from input",
+    "b-35": "expression literal absent from input",
+    "blind-a-01": "independent_audit_exception",
+    "blind-a-10": "expression literal absent from input",
+    "blind-a-13": "expression literal absent from input",
+    "blind-a-15": "independent_audit_exception",
+    "blind-a-16": "wrong answer or step count",
+    "blind-a-18": "expression literal absent from input",
+    "blind-a-20": "independent_audit_exception",
+    "blind-a-21": "unexpected question shape",
+    "blind-a-22": "wrong answer or step count",
+    "blind-a-23": "expression literal absent from input",
+    "blind-a-24": "expression literal absent from input",
+    "blind-a-31": "independent_audit_exception",
+    "blind-c-04": "independent_audit_exception"
+  },
+  "panel_sha256": "e524f9f5d13df4cff0189ade9e069e980ccee89b361f88fabf7733cf85a2ee98",
+  "previous_paired_file_sha256": [
+    "5ae4df0c8eba9eeaa27e0c0bc658d6802ecabf850b4580b4cb8f311a637cac69",
+    "493d7bf19b53bcab0c731ce7b9ba16bfb69becdc65c4971dc7491991ec1aad47",
+    "ca2a205162dcd7dc301bb0e6a8185f2a77c7dc34cc7720f64d5c314ef5b0561a"
+  ],
+  "review_exceptions": {
+    "b-11": "Parking may not have been paid out of the workshop cash.",
+    "b-17": "Length and width do not imply a rectangular park.",
+    "b-27": "Replacement batteries might imply removal from the original count.",
+    "b-29": "Issuance could precede the 72-clip count or come from another box.",
+    "b-31": "Starting usable stock and later removal of unusable stock are not distinguished.",
+    "blind-a-01": "Creek distance alternates between an actual trip and a usual pace.",
+    "blind-a-15": "Stated mixture weight can include the added water.",
+    "blind-a-20": "The 25 cups can be read as already allocated to dye instead of total available.",
+    "blind-a-31": "The two empty envelopes might already belong to the quoted total.",
+    "blind-c-04": "Target refers to nine of the seven weighed ropes rather than explicitly nine identical ones."
+  },
+  "shards": {
+    "individual_a.json": "5522d4bbb4d80e0b0abc6bdc02bea1b11dbecd1d50e72a214dc0b819796b3b45",
+    "individual_b.json": "7cf070ad487eb67041fcd0ea7054640d563105210f168d2201054e3525a859be",
+    "individual_c.json": "8e410d38126fac1e74df10c703b0cff4e745fb837d6110e25f740611abe97c67"
+  },
+  "wall_seconds": 1.7248263619985664
+}
