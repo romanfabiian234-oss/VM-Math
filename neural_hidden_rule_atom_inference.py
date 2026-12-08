@@ -28,14 +28,14 @@ def _bounded_int(a, lo, hi):
     return type(a) is int and lo <= a <= hi
 
 
-def _point(p):
+def _point(p, bound=2):
     if not isinstance(p, (list, tuple)) or len(p) != 3 or not all(
-            _bounded_int(v, -2, 2) for v in p):
-        raise ValueError("expected three integers in [-2,2]")
+            _bounded_int(v, -bound, bound) for v in p):
+        raise ValueError(f"expected three integers in [-{bound},{bound}]")
     return tuple(p)
 
 
-def _public_episode(row, permute):
+def _public_episode(row, permute, bound=2):
     demos = row["demos"]
     if not 4 <= len(demos) <= 7:
         raise ValueError("expected 4–7 demonstrations")
@@ -43,7 +43,7 @@ def _public_episode(row, permute):
     for x, y in demos:
         if not _bounded_int(y, -7, 7):
             raise ValueError("invalid observed class")
-        points.append(_point(x))
+        points.append(_point(x, bound))
         ys.append(y + VALUE_OFFSET)
     if permute:
         # Fixed one-position rotation, preserving the observed value multiset.
@@ -52,7 +52,7 @@ def _public_episode(row, permute):
         ys = moved
     else:
         changed = 0
-    return [*points, _point(row["query"])], ys, changed
+    return [*points, _point(row["query"], bound)], ys, changed
 
 
 def _rank(guard, vals_log, y, k):
