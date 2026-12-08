@@ -1,0 +1,678 @@
+{
+  "training": {
+    "masked": {
+      "arm": "enhanced",
+      "seed": 37,
+      "batch": 32,
+      "version": 1,
+      "constants": [
+        "2",
+        "100",
+        "3",
+        "60",
+        "1",
+        "4",
+        "7",
+        "12",
+        "5",
+        "6",
+        "10",
+        "30"
+      ],
+      "lexical_mode": "masked",
+      "steps": 1800,
+      "train_rows": 4189,
+      "panels": {
+        "literal_train": {
+          "tasks": 300,
+          "actions": 1055,
+          "correct_actions": 315,
+          "first": 120,
+          "exact": 28,
+          "chooses_constant": 12
+        },
+        "literal_held": {
+          "tasks": 438,
+          "actions": 1494,
+          "correct_actions": 152,
+          "first": 78,
+          "exact": 1,
+          "chooses_constant": 30
+        },
+        "enhanced_train": {
+          "tasks": 300,
+          "actions": 1173,
+          "correct_actions": 282,
+          "first": 112,
+          "exact": 18,
+          "chooses_constant": 86
+        },
+        "enhanced_held": {
+          "tasks": 967,
+          "actions": 3559,
+          "correct_actions": 321,
+          "first": 156,
+          "exact": 2,
+          "chooses_constant": 279
+        },
+        "word_train": {
+          "tasks": 300,
+          "actions": 1074,
+          "correct_actions": 310,
+          "first": 123,
+          "exact": 27,
+          "chooses_constant": 18
+        },
+        "word_held": {
+          "tasks": 613,
+          "actions": 2156,
+          "correct_actions": 205,
+          "first": 105,
+          "exact": 2,
+          "chooses_constant": 62
+        }
+      },
+      "parameters": 431093,
+      "history": [
+        [
+          100,
+          3.422940731048584
+        ],
+        [
+          200,
+          3.1493921279907227
+        ],
+        [
+          300,
+          3.1052193641662598
+        ],
+        [
+          400,
+          2.781813621520996
+        ],
+        [
+          500,
+          3.045111656188965
+        ],
+        [
+          600,
+          3.1990933418273926
+        ],
+        [
+          700,
+          3.1487607955932617
+        ],
+        [
+          800,
+          2.7428979873657227
+        ],
+        [
+          900,
+          2.7447900772094727
+        ],
+        [
+          1000,
+          2.4491066932678223
+        ],
+        [
+          1100,
+          2.8025875091552734
+        ],
+        [
+          1200,
+          2.5383553504943848
+        ],
+        [
+          1300,
+          2.6024186611175537
+        ],
+        [
+          1400,
+          2.8590586185455322
+        ],
+        [
+          1500,
+          2.5274648666381836
+        ],
+        [
+          1600,
+          2.6221771240234375
+        ],
+        [
+          1700,
+          2.3367130756378174
+        ],
+        [
+          1800,
+          2.4005448818206787
+        ]
+      ],
+      "transfer_audit": null,
+      "wall_seconds": 299.53909731800013,
+      "cpu_seconds": 299.022546735,
+      "peak_rss_mib": 371.91796875,
+      "weights_sha256": "05ab8a350a26c3470e85862f136bc68e41eee81ca4e6802558d7680ba4423ed3"
+    },
+    "spelled": {
+      "arm": "enhanced",
+      "seed": 37,
+      "batch": 32,
+      "version": 1,
+      "constants": [
+        "2",
+        "100",
+        "3",
+        "60",
+        "1",
+        "4",
+        "7",
+        "12",
+        "5",
+        "6",
+        "10",
+        "30"
+      ],
+      "lexical_mode": "spelled",
+      "steps": 1800,
+      "train_rows": 4189,
+      "panels": {
+        "literal_train": {
+          "tasks": 300,
+          "actions": 1055,
+          "correct_actions": 282,
+          "first": 111,
+          "exact": 18,
+          "chooses_constant": 19
+        },
+        "literal_held": {
+          "tasks": 438,
+          "actions": 1494,
+          "correct_actions": 161,
+          "first": 84,
+          "exact": 7,
+          "chooses_constant": 56
+        },
+        "enhanced_train": {
+          "tasks": 300,
+          "actions": 1173,
+          "correct_actions": 290,
+          "first": 107,
+          "exact": 17,
+          "chooses_constant": 97
+        },
+        "enhanced_held": {
+          "tasks": 967,
+          "actions": 3559,
+          "correct_actions": 324,
+          "first": 154,
+          "exact": 8,
+          "chooses_constant": 328
+        },
+        "word_train": {
+          "tasks": 300,
+          "actions": 1074,
+          "correct_actions": 289,
+          "first": 116,
+          "exact": 21,
+          "chooses_constant": 20
+        },
+        "word_held": {
+          "tasks": 613,
+          "actions": 2156,
+          "correct_actions": 211,
+          "first": 107,
+          "exact": 8,
+          "chooses_constant": 102
+        }
+      },
+      "parameters": 431093,
+      "history": [
+        [
+          100,
+          3.4207088947296143
+        ],
+        [
+          200,
+          3.1335110664367676
+        ],
+        [
+          300,
+          3.0608181953430176
+        ],
+        [
+          400,
+          2.7956509590148926
+        ],
+        [
+          500,
+          3.0236124992370605
+        ],
+        [
+          600,
+          3.2323122024536133
+        ],
+        [
+          700,
+          3.186572551727295
+        ],
+        [
+          800,
+          2.710442543029785
+        ],
+        [
+          900,
+          2.7682509422302246
+        ],
+        [
+          1000,
+          2.495131492614746
+        ],
+        [
+          1100,
+          2.9152727127075195
+        ],
+        [
+          1200,
+          2.4924864768981934
+        ],
+        [
+          1300,
+          2.618354320526123
+        ],
+        [
+          1400,
+          2.693295955657959
+        ],
+        [
+          1500,
+          2.4600021839141846
+        ],
+        [
+          1600,
+          2.577101230621338
+        ],
+        [
+          1700,
+          2.2593796253204346
+        ],
+        [
+          1800,
+          2.588550329208374
+        ]
+      ],
+      "transfer_audit": null,
+      "wall_seconds": 302.9345178519998,
+      "cpu_seconds": 302.725323387,
+      "peak_rss_mib": 372.296875,
+      "weights_sha256": "fec03dccf3c62a919471f1bfa50705f721326a2d7d424af24477a166a894d9df"
+    }
+  },
+  "external": {
+    "gsm": {
+      "evaluations": [
+        {
+          "questions": 1319,
+          "weights_sha256": "05ab8a350a26c3470e85862f136bc68e41eee81ca4e6802558d7680ba4423ed3",
+          "counters": {
+            "neural": {
+              "input_out_of_scope": 7,
+              "invalid_or_unsupported": 401,
+              "finished": 911,
+              "correct": 19
+            },
+            "offline_verify": {
+              "input_out_of_scope": 7,
+              "finished": 1308,
+              "correct": 27,
+              "invalid_or_unsupported": 3,
+              "did_not_stop": 1
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "lexical_mode": "masked",
+            "seed": 37,
+            "version": 1
+          },
+          "spelling_slices": {
+            "unknown_word": {
+              "rows": 1138,
+              "neural": 13,
+              "offline_verify": 19
+            },
+            "all_known": {
+              "rows": 181,
+              "neural": 6,
+              "offline_verify": 8
+            }
+          }
+        },
+        {
+          "questions": 1319,
+          "weights_sha256": "fec03dccf3c62a919471f1bfa50705f721326a2d7d424af24477a166a894d9df",
+          "counters": {
+            "neural": {
+              "input_out_of_scope": 7,
+              "finished": 941,
+              "invalid_or_unsupported": 371,
+              "correct": 14
+            },
+            "offline_verify": {
+              "input_out_of_scope": 7,
+              "finished": 1305,
+              "correct": 20,
+              "invalid_or_unsupported": 7
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "lexical_mode": "spelled",
+            "seed": 37,
+            "version": 1
+          },
+          "spelling_slices": {
+            "unknown_word": {
+              "rows": 1138,
+              "neural": 8,
+              "offline_verify": 12
+            },
+            "all_known": {
+              "rows": 181,
+              "neural": 6,
+              "offline_verify": 8
+            }
+          }
+        }
+      ],
+      "wall_seconds": 11.783255648000704
+    },
+    "svamp": {
+      "source_sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+      "full_rows": 1000,
+      "identical_body_contrast_groups": 0,
+      "models": [
+        {
+          "file": "weights.npz",
+          "full": {
+            "questions": 1000,
+            "weights_sha256": "05ab8a350a26c3470e85862f136bc68e41eee81ca4e6802558d7680ba4423ed3",
+            "counters": {
+              "neural": {
+                "finished": 753,
+                "invalid_or_unsupported": 247,
+                "correct": 19
+              },
+              "offline_verify": {
+                "finished": 1000,
+                "correct": 20
+              }
+            },
+            "config": {
+              "arm": "enhanced",
+              "batch": 32,
+              "constants": [
+                "2",
+                "100",
+                "3",
+                "60",
+                "1",
+                "4",
+                "7",
+                "12",
+                "5",
+                "6",
+                "10",
+                "30"
+              ],
+              "lexical_mode": "masked",
+              "seed": 37,
+              "version": 1
+            }
+          },
+          "no_question": {
+            "questions": 1000,
+            "weights_sha256": "05ab8a350a26c3470e85862f136bc68e41eee81ca4e6802558d7680ba4423ed3",
+            "counters": {
+              "neural": {
+                "finished": 813,
+                "invalid_or_unsupported": 187,
+                "correct": 19
+              },
+              "offline_verify": {
+                "finished": 999,
+                "correct": 19,
+                "invalid_or_unsupported": 1
+              }
+            },
+            "config": {
+              "arm": "enhanced",
+              "batch": 32,
+              "constants": [
+                "2",
+                "100",
+                "3",
+                "60",
+                "1",
+                "4",
+                "7",
+                "12",
+                "5",
+                "6",
+                "10",
+                "30"
+              ],
+              "lexical_mode": "masked",
+              "seed": 37,
+              "version": 1
+            }
+          },
+          "matched": {
+            "n": 959,
+            "full": 17,
+            "no_question": 19,
+            "gained_with_question": 9,
+            "lost_with_question": 11
+          },
+          "identical_body_all_correct": 0
+        },
+        {
+          "file": "weights.npz",
+          "full": {
+            "questions": 1000,
+            "weights_sha256": "fec03dccf3c62a919471f1bfa50705f721326a2d7d424af24477a166a894d9df",
+            "counters": {
+              "neural": {
+                "invalid_or_unsupported": 185,
+                "finished": 815,
+                "correct": 15
+              },
+              "offline_verify": {
+                "finished": 998,
+                "correct": 15,
+                "invalid_or_unsupported": 2
+              }
+            },
+            "config": {
+              "arm": "enhanced",
+              "batch": 32,
+              "constants": [
+                "2",
+                "100",
+                "3",
+                "60",
+                "1",
+                "4",
+                "7",
+                "12",
+                "5",
+                "6",
+                "10",
+                "30"
+              ],
+              "lexical_mode": "spelled",
+              "seed": 37,
+              "version": 1
+            }
+          },
+          "no_question": {
+            "questions": 1000,
+            "weights_sha256": "fec03dccf3c62a919471f1bfa50705f721326a2d7d424af24477a166a894d9df",
+            "counters": {
+              "neural": {
+                "invalid_or_unsupported": 153,
+                "finished": 847,
+                "correct": 17
+              },
+              "offline_verify": {
+                "finished": 997,
+                "correct": 17,
+                "invalid_or_unsupported": 3
+              }
+            },
+            "config": {
+              "arm": "enhanced",
+              "batch": 32,
+              "constants": [
+                "2",
+                "100",
+                "3",
+                "60",
+                "1",
+                "4",
+                "7",
+                "12",
+                "5",
+                "6",
+                "10",
+                "30"
+              ],
+              "lexical_mode": "spelled",
+              "seed": 37,
+              "version": 1
+            }
+          },
+          "matched": {
+            "n": 959,
+            "full": 15,
+            "no_question": 17,
+            "gained_with_question": 7,
+            "lost_with_question": 9
+          },
+          "identical_body_all_correct": 0
+        }
+      ],
+      "wall_seconds": 9.309375074000855
+    },
+    "pairs": {
+      "evaluations": [
+        {
+          "questions": 384,
+          "weights_sha256": "05ab8a350a26c3470e85862f136bc68e41eee81ca4e6802558d7680ba4423ed3",
+          "counters": {
+            "neural": {
+              "finished": 368,
+              "invalid_or_unsupported": 16,
+              "correct": 1,
+              "both_in_pairs": 0
+            },
+            "offline_verify": {
+              "finished": 384,
+              "correct": 1,
+              "both_in_pairs": 0
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "lexical_mode": "masked",
+            "seed": 37,
+            "version": 1
+          }
+        },
+        {
+          "questions": 384,
+          "weights_sha256": "fec03dccf3c62a919471f1bfa50705f721326a2d7d424af24477a166a894d9df",
+          "counters": {
+            "neural": {
+              "finished": 373,
+              "invalid_or_unsupported": 11,
+              "correct": 1,
+              "both_in_pairs": 0
+            },
+            "offline_verify": {
+              "finished": 384,
+              "correct": 1,
+              "both_in_pairs": 0
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "lexical_mode": "spelled",
+            "seed": 37,
+            "version": 1
+          }
+        }
+      ],
+      "wall_seconds": 1.729484138000771
+    }
+  }
+}

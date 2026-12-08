@@ -2595,5 +2595,501 @@
       }
     ],
     "wall_seconds": 10.107203138000841
+  },
+  "wording83_fresh": {
+    "evaluations": [
+      {
+        "questions": 960,
+        "weights_sha256": "7d53a30a1930b3de9d19929e2bc8d54ee5f5aa17d0c0cd3c60c51c441af0771f",
+        "counters": {
+          "neural": {
+            "invalid_or_unsupported": 493,
+            "finished": 467,
+            "correct": 3,
+            "both_in_pairs": 0
+          },
+          "offline_verify": {
+            "finished": 957,
+            "correct": 4,
+            "invalid_or_unsupported": 3,
+            "both_in_pairs": 0
+          }
+        },
+        "config": {
+          "arm": "enhanced",
+          "base_sha": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+          "batch": 32,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "goal_link": "question",
+          "held_pair_seed": 605733,
+          "pairing_ratio": "1/6 updates",
+          "seed": 83,
+          "study": "goal_swap",
+          "train_pair_seed": 4017,
+          "version": 1,
+          "weight": 0.75
+        },
+        "nonnegative_answer_pairs": {
+          "pairs": 241,
+          "neural": 0,
+          "offline_verify": 0
+        }
+      },
+      {
+        "questions": 960,
+        "weights_sha256": "49dc9781387fcf2368c6453dfc7397654a5c5988770d3ef333c70ce4eff28e24",
+        "counters": {
+          "neural": {
+            "finished": 523,
+            "invalid_or_unsupported": 437,
+            "correct": 8,
+            "both_in_pairs": 0
+          },
+          "offline_verify": {
+            "finished": 960,
+            "correct": 12,
+            "both_in_pairs": 0
+          }
+        },
+        "config": {
+          "arm": "enhanced",
+          "base_sha": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+          "batch": 32,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "goal_link": "question",
+          "held_pair_seed": 605733,
+          "pairing_ratio": "1/6 updates",
+          "seed": 83,
+          "study": "goal_swap",
+          "train_pair_seed": 4017,
+          "training_wording": "varied",
+          "version": 1,
+          "weight": 0.75
+        },
+        "nonnegative_answer_pairs": {
+          "pairs": 241,
+          "neural": 0,
+          "offline_verify": 0
+        }
+      }
+    ],
+    "wall_seconds": 5.235299777999899
+  },
+  "wording83_goal": {
+    "evaluations": [
+      {
+        "questions": 384,
+        "weights_sha256": "7d53a30a1930b3de9d19929e2bc8d54ee5f5aa17d0c0cd3c60c51c441af0771f",
+        "counters": {
+          "neural": {
+            "finished": 276,
+            "invalid_or_unsupported": 108,
+            "both_in_pairs": 0
+          },
+          "offline_verify": {
+            "finished": 384,
+            "both_in_pairs": 0
+          }
+        },
+        "config": {
+          "arm": "enhanced",
+          "base_sha": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+          "batch": 32,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "goal_link": "question",
+          "held_pair_seed": 605733,
+          "pairing_ratio": "1/6 updates",
+          "seed": 83,
+          "study": "goal_swap",
+          "train_pair_seed": 4017,
+          "version": 1,
+          "weight": 0.75
+        }
+      },
+      {
+        "questions": 384,
+        "weights_sha256": "49dc9781387fcf2368c6453dfc7397654a5c5988770d3ef333c70ce4eff28e24",
+        "counters": {
+          "neural": {
+            "finished": 316,
+            "invalid_or_unsupported": 68,
+            "both_in_pairs": 0
+          },
+          "offline_verify": {
+            "finished": 384,
+            "correct": 1,
+            "both_in_pairs": 0
+          }
+        },
+        "config": {
+          "arm": "enhanced",
+          "base_sha": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+          "batch": 32,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "goal_link": "question",
+          "held_pair_seed": 605733,
+          "pairing_ratio": "1/6 updates",
+          "seed": 83,
+          "study": "goal_swap",
+          "train_pair_seed": 4017,
+          "training_wording": "varied",
+          "version": 1,
+          "weight": 0.75
+        }
+      }
+    ],
+    "wall_seconds": 1.3898057870010234
+  },
+  "wording83_gsm": {
+    "evaluations": [
+      {
+        "questions": 1319,
+        "weights_sha256": "7d53a30a1930b3de9d19929e2bc8d54ee5f5aa17d0c0cd3c60c51c441af0771f",
+        "counters": {
+          "neural": {
+            "input_out_of_scope": 5,
+            "finished": 728,
+            "correct": 17,
+            "invalid_or_unsupported": 586
+          },
+          "offline_verify": {
+            "input_out_of_scope": 5,
+            "finished": 1306,
+            "correct": 24,
+            "invalid_or_unsupported": 8
+          }
+        },
+        "config": {
+          "arm": "enhanced",
+          "base_sha": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+          "batch": 32,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "goal_link": "question",
+          "held_pair_seed": 605733,
+          "pairing_ratio": "1/6 updates",
+          "seed": 83,
+          "study": "goal_swap",
+          "train_pair_seed": 4017,
+          "version": 1,
+          "weight": 0.75
+        }
+      },
+      {
+        "questions": 1319,
+        "weights_sha256": "49dc9781387fcf2368c6453dfc7397654a5c5988770d3ef333c70ce4eff28e24",
+        "counters": {
+          "neural": {
+            "input_out_of_scope": 5,
+            "finished": 751,
+            "correct": 20,
+            "invalid_or_unsupported": 563
+          },
+          "offline_verify": {
+            "input_out_of_scope": 5,
+            "finished": 1310,
+            "correct": 29,
+            "invalid_or_unsupported": 4
+          }
+        },
+        "config": {
+          "arm": "enhanced",
+          "base_sha": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+          "batch": 32,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "goal_link": "question",
+          "held_pair_seed": 605733,
+          "pairing_ratio": "1/6 updates",
+          "seed": 83,
+          "study": "goal_swap",
+          "train_pair_seed": 4017,
+          "training_wording": "varied",
+          "version": 1,
+          "weight": 0.75
+        }
+      }
+    ],
+    "wall_seconds": 11.670917372000986
+  },
+  "wording83_svamp": {
+    "source_sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+    "full_rows": 1000,
+    "identical_body_contrast_groups": 0,
+    "models": [
+      {
+        "file": "weights.npz",
+        "full": {
+          "questions": 1000,
+          "weights_sha256": "7d53a30a1930b3de9d19929e2bc8d54ee5f5aa17d0c0cd3c60c51c441af0771f",
+          "counters": {
+            "neural": {
+              "invalid_or_unsupported": 377,
+              "finished": 623,
+              "correct": 25
+            },
+            "offline_verify": {
+              "finished": 999,
+              "correct": 27,
+              "invalid_or_unsupported": 1
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "base_sha": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "goal_link": "question",
+            "held_pair_seed": 605733,
+            "pairing_ratio": "1/6 updates",
+            "seed": 83,
+            "study": "goal_swap",
+            "train_pair_seed": 4017,
+            "version": 1,
+            "weight": 0.75
+          }
+        },
+        "no_question": {
+          "questions": 1000,
+          "weights_sha256": "7d53a30a1930b3de9d19929e2bc8d54ee5f5aa17d0c0cd3c60c51c441af0771f",
+          "counters": {
+            "neural": {
+              "invalid_or_unsupported": 437,
+              "finished": 563,
+              "correct": 25
+            },
+            "offline_verify": {
+              "finished": 997,
+              "correct": 28,
+              "invalid_or_unsupported": 3
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "base_sha": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "goal_link": "question",
+            "held_pair_seed": 605733,
+            "pairing_ratio": "1/6 updates",
+            "seed": 83,
+            "study": "goal_swap",
+            "train_pair_seed": 4017,
+            "version": 1,
+            "weight": 0.75
+          }
+        },
+        "matched": {
+          "n": 959,
+          "full": 23,
+          "no_question": 25,
+          "gained_with_question": 16,
+          "lost_with_question": 18
+        },
+        "identical_body_all_correct": 0
+      },
+      {
+        "file": "weights.npz",
+        "full": {
+          "questions": 1000,
+          "weights_sha256": "49dc9781387fcf2368c6453dfc7397654a5c5988770d3ef333c70ce4eff28e24",
+          "counters": {
+            "neural": {
+              "invalid_or_unsupported": 345,
+              "finished": 655,
+              "correct": 39
+            },
+            "offline_verify": {
+              "finished": 998,
+              "correct": 40,
+              "invalid_or_unsupported": 2
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "base_sha": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "goal_link": "question",
+            "held_pair_seed": 605733,
+            "pairing_ratio": "1/6 updates",
+            "seed": 83,
+            "study": "goal_swap",
+            "train_pair_seed": 4017,
+            "training_wording": "varied",
+            "version": 1,
+            "weight": 0.75
+          }
+        },
+        "no_question": {
+          "questions": 1000,
+          "weights_sha256": "49dc9781387fcf2368c6453dfc7397654a5c5988770d3ef333c70ce4eff28e24",
+          "counters": {
+            "neural": {
+              "invalid_or_unsupported": 412,
+              "finished": 588,
+              "correct": 41
+            },
+            "offline_verify": {
+              "finished": 996,
+              "correct": 42,
+              "invalid_or_unsupported": 4
+            }
+          },
+          "config": {
+            "arm": "enhanced",
+            "base_sha": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+            "batch": 32,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "goal_link": "question",
+            "held_pair_seed": 605733,
+            "pairing_ratio": "1/6 updates",
+            "seed": 83,
+            "study": "goal_swap",
+            "train_pair_seed": 4017,
+            "training_wording": "varied",
+            "version": 1,
+            "weight": 0.75
+          }
+        },
+        "matched": {
+          "n": 959,
+          "full": 36,
+          "no_question": 40,
+          "gained_with_question": 24,
+          "lost_with_question": 28
+        },
+        "identical_body_all_correct": 0
+      }
+    ],
+    "wall_seconds": 10.518807641999956
   }
 }

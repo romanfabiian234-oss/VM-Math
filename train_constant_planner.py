@@ -175,6 +175,9 @@ def run(a):
     if a.attention:
         from learned_recurrent_attention import AttentiveFactor
         net=AttentiveFactor(len(v),a.arm=="enhanced",a.attention)
+    elif a.joint:
+        from learned_joint_operands import JointFactor,joint_loss
+        net=JointFactor(len(v),a.arm=="enhanced")
     else:
         net=ConstantFactor(len(v),a.arm=="enhanced")
     input_sha=None
@@ -209,6 +212,8 @@ def run(a):
         contract["attention_passes"]=a.attention
     if a.lexical:
         contract["lexical_mode"]=a.lexical
+    if a.joint:
+        contract["joint_operands"]=a.joint
     if input_sha:
         contract["encoder_sha256"]=input_sha
     if transfer_audit:
@@ -230,7 +235,11 @@ def run(a):
         g=np.random.default_rng(np.random.SeedSequence([82237,a.seed,j]))
         active=transfer if transfer and j<=a.transfer_steps else fit
         tok,p,m,o,l,r=batch(active,g.integers(0,len(active),a.batch))
-        z=loss(*net(tok,p,m,o.shape[1]),o,l,r)
+        if a.joint:
+            logits,_,_,pairs=net(tok,p,m,o.shape[1],with_joint=True)
+            z=joint_loss(logits,pairs,o,l,r,commutative=a.joint=="commute")
+        else:
+            z=loss(*net(tok,p,m,o.shape[1]),o,l,r)
         opt.zero_grad(set_to_none=True)
         z.backward()
         nn.utils.clip_grad_norm_(net.parameters(),1.)
@@ -267,8 +276,9 @@ if __name__=="__main__":
     p.add_argument("--encoder",type=Path)
     p.add_argument("--attention",type=int,choices=(1,3))
     p.add_argument("--lexical",choices=("masked","spelled"))
+    p.add_argument("--joint",choices=("strict","commute"))
     p.add_argument("--transfer-steps",type=int,default=1200)
     a=p.parse_args()
-    if not 1<=a.steps<=16000 or not 8<=a.batch<=96 or not 1<=a.threads<=6 or (a.attention and a.encoder) or (a.lexical and (a.attention or a.encoder or a.mathqa)):
+    if not 1<=a.steps<=16000 or not 8<=a.batch<=96 or not 1<=a.threads<=6 or (a.attention and a.encoder) or (a.lexical and (a.attention or a.encoder or a.mathqa)) or (a.joint and (a.attention or a.lexical)):
         p.error("invalid local budget or incompatible encoder/data combination")
     print(json.dumps(run(a),indent=2))

@@ -1633,5 +1633,350 @@
     "cpu_seconds": 602.524643532,
     "ram_peak_mib": 366.6328125,
     "weights_sha256": "bc8009e8462381a420638c3bb57625d9ef86f783d6a8d84c342348af908359c2"
+  },
+  "wording83_fixed": {
+    "arm": "enhanced",
+    "study": "goal_swap",
+    "weight": 0.75,
+    "seed": 83,
+    "batch": 32,
+    "version": 1,
+    "base_sha": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+    "constants": [
+      "2",
+      "100",
+      "3",
+      "60",
+      "1",
+      "4",
+      "7",
+      "12",
+      "5",
+      "6",
+      "10",
+      "30"
+    ],
+    "pairing_ratio": "1/6 updates",
+    "train_pair_seed": 4017,
+    "held_pair_seed": 605733,
+    "goal_link": "question",
+    "steps": 1800,
+    "starting_step": 0,
+    "parameters": 446838,
+    "train_pairs": {
+      "family_0": 699,
+      "distractor": 1415,
+      "family_1": 700,
+      "family_2": 701,
+      "family_3": 700
+    },
+    "held_pairs": {
+      "family_0": 119,
+      "distractor": 238,
+      "family_1": 120,
+      "family_2": 121,
+      "family_3": 120
+    },
+    "held_choice": {
+      "pairs": 480,
+      "ranked_rows": 464,
+      "ranked_both": 11,
+      "rows": 960
+    },
+    "held_structural": {
+      "tasks": 966,
+      "actions": 3552,
+      "correct_actions": 332,
+      "first": 167,
+      "exact": 6,
+      "chooses_constant": 446
+    },
+    "history": [
+      {
+        "step": 100,
+        "trace_loss": 1.267317771911621,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 200,
+        "trace_loss": 1.431534767150879,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 300,
+        "trace_loss": 0.8713160753250122,
+        "rank_loss": 1.3432220220565796,
+        "paired": true
+      },
+      {
+        "step": 400,
+        "trace_loss": 1.3653299808502197,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 500,
+        "trace_loss": 1.3427865505218506,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 600,
+        "trace_loss": 0.7268884778022766,
+        "rank_loss": 1.3785107135772705,
+        "paired": true
+      },
+      {
+        "step": 700,
+        "trace_loss": 1.2780420780181885,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 800,
+        "trace_loss": 1.3085752725601196,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 900,
+        "trace_loss": 0.5298303365707397,
+        "rank_loss": 0.8005059957504272,
+        "paired": true
+      },
+      {
+        "step": 1000,
+        "trace_loss": 1.554666519165039,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 1100,
+        "trace_loss": 1.0140329599380493,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 1200,
+        "trace_loss": 0.4504915177822113,
+        "rank_loss": 0.4339386522769928,
+        "paired": true
+      },
+      {
+        "step": 1300,
+        "trace_loss": 1.6650810241699219,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 1400,
+        "trace_loss": 1.3576445579528809,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 1500,
+        "trace_loss": 0.3495066165924072,
+        "rank_loss": 0.5752383470535278,
+        "paired": true
+      },
+      {
+        "step": 1600,
+        "trace_loss": 0.8975980281829834,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 1700,
+        "trace_loss": 1.2427455186843872,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 1800,
+        "trace_loss": 0.34593772888183594,
+        "rank_loss": 0.6606251001358032,
+        "paired": true
+      }
+    ],
+    "wall_seconds": 199.65034490200014,
+    "cpu_seconds": 397.98791416800003,
+    "ram_peak_mib": 364.3515625,
+    "weights_sha256": "7d53a30a1930b3de9d19929e2bc8d54ee5f5aa17d0c0cd3c60c51c441af0771f"
+  },
+  "wording83_varied": {
+    "arm": "enhanced",
+    "study": "goal_swap",
+    "weight": 0.75,
+    "seed": 83,
+    "batch": 32,
+    "version": 1,
+    "base_sha": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+    "constants": [
+      "2",
+      "100",
+      "3",
+      "60",
+      "1",
+      "4",
+      "7",
+      "12",
+      "5",
+      "6",
+      "10",
+      "30"
+    ],
+    "pairing_ratio": "1/6 updates",
+    "train_pair_seed": 4017,
+    "held_pair_seed": 605733,
+    "training_wording": "varied",
+    "goal_link": "question",
+    "steps": 1800,
+    "starting_step": 0,
+    "parameters": 446838,
+    "train_pairs": {
+      "family_0": 699,
+      "distractor": 1415,
+      "family_1": 700,
+      "family_2": 701,
+      "family_3": 700
+    },
+    "held_pairs": {
+      "family_0": 119,
+      "distractor": 238,
+      "family_1": 120,
+      "family_2": 121,
+      "family_3": 120
+    },
+    "held_choice": {
+      "pairs": 480,
+      "ranked_rows": 468,
+      "ranked_both": 16,
+      "rows": 960
+    },
+    "held_structural": {
+      "tasks": 966,
+      "actions": 3552,
+      "correct_actions": 331,
+      "first": 168,
+      "exact": 6,
+      "chooses_constant": 417
+    },
+    "history": [
+      {
+        "step": 100,
+        "trace_loss": 1.2682794332504272,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 200,
+        "trace_loss": 1.4986281394958496,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 300,
+        "trace_loss": 1.9831807613372803,
+        "rank_loss": 1.374058485031128,
+        "paired": true
+      },
+      {
+        "step": 400,
+        "trace_loss": 1.5252327919006348,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 500,
+        "trace_loss": 1.3483171463012695,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 600,
+        "trace_loss": 0.9924355745315552,
+        "rank_loss": 1.372971534729004,
+        "paired": true
+      },
+      {
+        "step": 700,
+        "trace_loss": 1.3636844158172607,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 800,
+        "trace_loss": 1.304290533065796,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 900,
+        "trace_loss": 0.9007700085639954,
+        "rank_loss": 1.347667932510376,
+        "paired": true
+      },
+      {
+        "step": 1000,
+        "trace_loss": 1.5034210681915283,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 1100,
+        "trace_loss": 0.9519965648651123,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 1200,
+        "trace_loss": 0.9115502834320068,
+        "rank_loss": 1.1965575218200684,
+        "paired": true
+      },
+      {
+        "step": 1300,
+        "trace_loss": 1.6618053913116455,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 1400,
+        "trace_loss": 1.2576682567596436,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 1500,
+        "trace_loss": 0.6886160373687744,
+        "rank_loss": 1.0573008060455322,
+        "paired": true
+      },
+      {
+        "step": 1600,
+        "trace_loss": 0.9809486865997314,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 1700,
+        "trace_loss": 1.3097612857818604,
+        "rank_loss": 0.0,
+        "paired": false
+      },
+      {
+        "step": 1800,
+        "trace_loss": 0.5821637511253357,
+        "rank_loss": 0.8876684904098511,
+        "paired": true
+      }
+    ],
+    "wall_seconds": 203.5612029719996,
+    "cpu_seconds": 405.960628164,
+    "ram_peak_mib": 368.05078125,
+    "weights_sha256": "49dc9781387fcf2368c6453dfc7397654a5c5988770d3ef333c70ce4eff28e24"
   }
 }
