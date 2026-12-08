@@ -17,7 +17,12 @@ def _work_row(sign, num, den, plan, backend, routes):
     return (s, n, d), statuses, stages, trace, calls
 
 
-def gauss(s, n, d, b, ar, select, *, promote_to=None):
+def _readonly_array(value):
+    # Use an immutable bytes owner, so callers cannot re-enable array writes.
+    return np.frombuffer(value.tobytes(), dtype=value.dtype).reshape(value.shape)
+
+
+def gauss(s, n, d, b, ar, select, *, promote_to=None, state_select=None, pivot_prefix=()):
     """Solve one typed N×N system (2 <= N <= 6) without a scalar oracle.
 
     The caller's select(eligible, unit) gets independent boolean vectors, with
@@ -26,6 +31,12 @@ def gauss(s, n, d, b, ar, select, *, promote_to=None):
     failure exposes partial pivot metadata, never a final rank or solution.
     Optional precision promotion retries only the overflowing operation;
     all earlier exact register states remain certified and unchanged.
+    Optional state_select(eligible, unit, col, s, n, d) replaces select at
+    non-replayed columns and receives immutable copies of the current registers
+    and masks, after any earlier promotions and before the pivot operation.
+    pivot_prefix is a contiguous sequence of row decisions starting at column
+    zero (including -1 for skipped columns). Decisions are replayed from the
+    original inputs through the same arithmetic and guards, without callbacks.
     """
     if (not all(isinstance(z, np.ndarray) for z in (s, n, d))
             or n.ndim != 3 or not 2 <= n.shape[0] <= 6
@@ -36,6 +47,11 @@ def gauss(s, n, d, b, ar, select, *, promote_to=None):
             or not callable(select)):
         raise ValueError("expected N×(N+1) signed bit registers and a pivot selector")
     size, cells, width = n.shape
+    if state_select is not None and not callable(state_select):
+        raise ValueError("invalid stateful pivot selector")
+    if not isinstance(pivot_prefix, (tuple, list)) or len(pivot_prefix) > size:
+        raise ValueError("invalid contiguous pivot prefix")
+    pivot_prefix = tuple(pivot_prefix)
     cap=width if promote_to is None else promote_to
     if type(cap) is not int or not width<=cap<=30:raise ValueError("invalid promotion width")
     t = b[0]
@@ -73,7 +89,13 @@ def gauss(s, n, d, b, ar, select, *, promote_to=None):
         nz = presence(n[:, col], t).astype(bool)
         mask = nz & (np.arange(size) >= rank)
         unit = mask & (compare_lanes(n[:, col], d[:, col], t) == 1)
-        row = select(mask.copy(), unit.copy())
+        if col < len(pivot_prefix):
+            row = pivot_prefix[col]
+        elif state_select is not None:
+            row = state_select(_readonly_array(mask), _readonly_array(unit), col,
+                               _readonly_array(s), _readonly_array(n), _readonly_array(d))
+        else:
+            row = select(mask.copy(), unit.copy())
         if isinstance(row, (bool, np.bool_)) or not isinstance(row, (int, np.integer)):
             return fail("invalid_pivot", col, "select", None)
         row = int(row)

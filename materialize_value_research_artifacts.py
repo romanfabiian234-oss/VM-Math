@@ -61,7 +61,7 @@ def execute(a):
             full.write_bytes(gzip.compress((st/"result.json").read_bytes(),mtime=0))
             model[name]=dict(steps=n,weights=str(weights.name),weights_sha256=digest(weights),optimizer=str(portable.name),
                 optimizer_sha256=digest(portable),fit_cpu_seconds=r.get("cpu_seconds"),bits_exact_resume=True,evidence=str(full.name),
-                evidence_sha256=digest(full),summary={k:v.get("counts",v) for k,v in r["results"].items()})
+                evidence_sha256=digest(full),summary={k:v.get("counts",v) if isinstance(v,dict) else v for k,v in r["results"].items()})
         for name in a.audits:
             raw=a.root/name/"result.json";r=json.loads(raw.read_text())
             full=a.reports_dir/f"{name}.json.gz"

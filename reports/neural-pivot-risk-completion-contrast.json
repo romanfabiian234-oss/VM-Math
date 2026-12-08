@@ -1,0 +1,544 @@
+[
+  {
+    "training_seed": 37,
+    "arithmetic_seed": 37,
+    "arm": "completion",
+    "n": 48,
+    "by_policy": {
+      "unit_first": {
+        "n": 48,
+        "complete": 20,
+        "verified": 48,
+        "uncertified_success": 0,
+        "unique": 13,
+        "total_calls": 6603,
+        "seconds": 54.08913076197496,
+        "joint_n": 19,
+        "joint_calls": 4010,
+        "joint_seconds": 33.13541557397548,
+        "overflow": 16,
+        "infinite": 4,
+        "none": 3,
+        "input_bound": 12
+      },
+      "height": {
+        "n": 48,
+        "complete": 27,
+        "verified": 48,
+        "uncertified_success": 0,
+        "unique": 17,
+        "total_calls": 8136,
+        "seconds": 64.42882495997765,
+        "joint_n": 19,
+        "joint_calls": 3968,
+        "joint_seconds": 32.061690444992564,
+        "overflow": 9,
+        "infinite": 6,
+        "none": 4,
+        "input_bound": 12
+      },
+      "learned": {
+        "n": 48,
+        "complete": 22,
+        "verified": 48,
+        "uncertified_success": 0,
+        "unique": 16,
+        "total_calls": 7227,
+        "seconds": 57.63322644302389,
+        "joint_n": 19,
+        "joint_calls": 3992,
+        "joint_seconds": 32.048989579008776,
+        "overflow": 14,
+        "infinite": 4,
+        "none": 2,
+        "input_bound": 12
+      }
+    },
+    "by_family": {
+      "signed_dense": {
+        "unit_first": {
+          "n": 6,
+          "complete": 5,
+          "unique": 5,
+          "uncertified_completed": 0,
+          "overflow": 1
+        },
+        "height": {
+          "n": 6,
+          "complete": 6,
+          "unique": 6,
+          "uncertified_completed": 0
+        },
+        "learned": {
+          "n": 6,
+          "complete": 6,
+          "unique": 6,
+          "uncertified_completed": 0
+        }
+      },
+      "scaled_rows": {
+        "unit_first": {
+          "n": 6,
+          "complete": 1,
+          "overflow": 5,
+          "uncertified_completed": 0,
+          "unique": 1
+        },
+        "height": {
+          "n": 6,
+          "complete": 1,
+          "overflow": 5,
+          "uncertified_completed": 0,
+          "unique": 1
+        },
+        "learned": {
+          "n": 6,
+          "complete": 2,
+          "overflow": 4,
+          "uncertified_completed": 0,
+          "unique": 2
+        }
+      },
+      "near_cancel": {
+        "unit_first": {
+          "n": 6,
+          "complete": 3,
+          "unique": 3,
+          "uncertified_completed": 0,
+          "overflow": 3
+        },
+        "height": {
+          "n": 6,
+          "complete": 4,
+          "unique": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        },
+        "learned": {
+          "n": 6,
+          "complete": 4,
+          "unique": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        }
+      },
+      "coprime_den": {
+        "unit_first": {
+          "n": 6,
+          "complete": 4,
+          "unique": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        },
+        "height": {
+          "n": 6,
+          "complete": 6,
+          "unique": 6,
+          "uncertified_completed": 0
+        },
+        "learned": {
+          "n": 6,
+          "complete": 4,
+          "unique": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        }
+      },
+      "dependent": {
+        "unit_first": {
+          "n": 6,
+          "complete": 4,
+          "infinite": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        },
+        "height": {
+          "n": 6,
+          "complete": 6,
+          "infinite": 6,
+          "uncertified_completed": 0
+        },
+        "learned": {
+          "n": 6,
+          "complete": 4,
+          "infinite": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        }
+      },
+      "inconsistent": {
+        "unit_first": {
+          "n": 6,
+          "complete": 3,
+          "none": 3,
+          "uncertified_completed": 0,
+          "overflow": 3
+        },
+        "height": {
+          "n": 6,
+          "complete": 4,
+          "none": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        },
+        "learned": {
+          "n": 6,
+          "complete": 2,
+          "none": 2,
+          "uncertified_completed": 0,
+          "overflow": 4
+        }
+      },
+      "oversized_num": {
+        "unit_first": {
+          "n": 6,
+          "complete": 0,
+          "input_bound": 6,
+          "uncertified_completed": 0
+        },
+        "height": {
+          "n": 6,
+          "complete": 0,
+          "input_bound": 6,
+          "uncertified_completed": 0
+        },
+        "learned": {
+          "n": 6,
+          "complete": 0,
+          "input_bound": 6,
+          "uncertified_completed": 0
+        }
+      },
+      "oversized_den": {
+        "unit_first": {
+          "n": 6,
+          "complete": 0,
+          "input_bound": 6,
+          "uncertified_completed": 0
+        },
+        "height": {
+          "n": 6,
+          "complete": 0,
+          "input_bound": 6,
+          "uncertified_completed": 0
+        },
+        "learned": {
+          "n": 6,
+          "complete": 0,
+          "input_bound": 6,
+          "uncertified_completed": 0
+        }
+      }
+    },
+    "parents_both": {
+      "unit_first": {
+        "2": 8,
+        "0": 12,
+        "1": 4
+      },
+      "height": {
+        "2": 13,
+        "0": 10,
+        "1": 1
+      },
+      "learned": {
+        "2": 11,
+        "0": 13
+      }
+    },
+    "gains_losses": {
+      "unit_first": {
+        "parent_pair_gains": 3,
+        "both_complete": 19,
+        "learned_joint_calls": 3992,
+        "control_joint_calls": 4010,
+        "verified_controls": 48,
+        "row_gains": 3,
+        "row_losses": 1
+      },
+      "height": {
+        "parent_pair_gains": 1,
+        "parent_pair_losses": 3,
+        "both_complete": 21,
+        "learned_joint_calls": 4724,
+        "control_joint_calls": 4700,
+        "verified_controls": 48,
+        "row_gains": 1,
+        "row_losses": 6
+      }
+    },
+    "seal": "f55e7ec4c21f38e9b4ee23a6e31dc46fb02163e67e606d3861c5891eab32c1e7",
+    "evidence_sha256": "1ee0a11af581f38c391f3f63673e34f656588eb7b3f5eb7c60fafb6bac57463c"
+  },
+  {
+    "training_seed": 83,
+    "arithmetic_seed": 83,
+    "arm": "completion",
+    "n": 48,
+    "by_policy": {
+      "unit_first": {
+        "n": 48,
+        "complete": 20,
+        "verified": 48,
+        "uncertified_success": 0,
+        "unique": 13,
+        "total_calls": 6603,
+        "seconds": 51.62029331202939,
+        "joint_n": 19,
+        "joint_calls": 4010,
+        "joint_seconds": 31.061550022008305,
+        "overflow": 16,
+        "infinite": 4,
+        "none": 3,
+        "input_bound": 12
+      },
+      "height": {
+        "n": 48,
+        "complete": 27,
+        "verified": 48,
+        "uncertified_success": 0,
+        "unique": 17,
+        "total_calls": 8136,
+        "seconds": 58.988270465000824,
+        "joint_n": 19,
+        "joint_calls": 3968,
+        "joint_seconds": 29.06543367199629,
+        "overflow": 9,
+        "infinite": 6,
+        "none": 4,
+        "input_bound": 12
+      },
+      "learned": {
+        "n": 48,
+        "complete": 22,
+        "verified": 48,
+        "uncertified_success": 0,
+        "unique": 16,
+        "total_calls": 7231,
+        "seconds": 53.806085414973495,
+        "joint_n": 19,
+        "joint_calls": 3968,
+        "joint_seconds": 30.95021868997719,
+        "overflow": 14,
+        "infinite": 4,
+        "none": 2,
+        "input_bound": 12
+      }
+    },
+    "by_family": {
+      "signed_dense": {
+        "unit_first": {
+          "n": 6,
+          "complete": 5,
+          "unique": 5,
+          "uncertified_completed": 0,
+          "overflow": 1
+        },
+        "height": {
+          "n": 6,
+          "complete": 6,
+          "unique": 6,
+          "uncertified_completed": 0
+        },
+        "learned": {
+          "n": 6,
+          "complete": 6,
+          "unique": 6,
+          "uncertified_completed": 0
+        }
+      },
+      "scaled_rows": {
+        "unit_first": {
+          "n": 6,
+          "complete": 1,
+          "overflow": 5,
+          "uncertified_completed": 0,
+          "unique": 1
+        },
+        "height": {
+          "n": 6,
+          "complete": 1,
+          "overflow": 5,
+          "uncertified_completed": 0,
+          "unique": 1
+        },
+        "learned": {
+          "n": 6,
+          "complete": 2,
+          "overflow": 4,
+          "uncertified_completed": 0,
+          "unique": 2
+        }
+      },
+      "near_cancel": {
+        "unit_first": {
+          "n": 6,
+          "complete": 3,
+          "unique": 3,
+          "uncertified_completed": 0,
+          "overflow": 3
+        },
+        "height": {
+          "n": 6,
+          "complete": 4,
+          "unique": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        },
+        "learned": {
+          "n": 6,
+          "complete": 4,
+          "unique": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        }
+      },
+      "coprime_den": {
+        "unit_first": {
+          "n": 6,
+          "complete": 4,
+          "unique": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        },
+        "height": {
+          "n": 6,
+          "complete": 6,
+          "unique": 6,
+          "uncertified_completed": 0
+        },
+        "learned": {
+          "n": 6,
+          "complete": 4,
+          "unique": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        }
+      },
+      "dependent": {
+        "unit_first": {
+          "n": 6,
+          "complete": 4,
+          "infinite": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        },
+        "height": {
+          "n": 6,
+          "complete": 6,
+          "infinite": 6,
+          "uncertified_completed": 0
+        },
+        "learned": {
+          "n": 6,
+          "complete": 4,
+          "infinite": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        }
+      },
+      "inconsistent": {
+        "unit_first": {
+          "n": 6,
+          "complete": 3,
+          "none": 3,
+          "uncertified_completed": 0,
+          "overflow": 3
+        },
+        "height": {
+          "n": 6,
+          "complete": 4,
+          "none": 4,
+          "uncertified_completed": 0,
+          "overflow": 2
+        },
+        "learned": {
+          "n": 6,
+          "complete": 2,
+          "none": 2,
+          "uncertified_completed": 0,
+          "overflow": 4
+        }
+      },
+      "oversized_num": {
+        "unit_first": {
+          "n": 6,
+          "complete": 0,
+          "input_bound": 6,
+          "uncertified_completed": 0
+        },
+        "height": {
+          "n": 6,
+          "complete": 0,
+          "input_bound": 6,
+          "uncertified_completed": 0
+        },
+        "learned": {
+          "n": 6,
+          "complete": 0,
+          "input_bound": 6,
+          "uncertified_completed": 0
+        }
+      },
+      "oversized_den": {
+        "unit_first": {
+          "n": 6,
+          "complete": 0,
+          "input_bound": 6,
+          "uncertified_completed": 0
+        },
+        "height": {
+          "n": 6,
+          "complete": 0,
+          "input_bound": 6,
+          "uncertified_completed": 0
+        },
+        "learned": {
+          "n": 6,
+          "complete": 0,
+          "input_bound": 6,
+          "uncertified_completed": 0
+        }
+      }
+    },
+    "parents_both": {
+      "unit_first": {
+        "2": 8,
+        "0": 12,
+        "1": 4
+      },
+      "height": {
+        "2": 13,
+        "0": 10,
+        "1": 1
+      },
+      "learned": {
+        "2": 11,
+        "0": 13
+      }
+    },
+    "gains_losses": {
+      "unit_first": {
+        "parent_pair_gains": 3,
+        "both_complete": 19,
+        "learned_joint_calls": 3968,
+        "control_joint_calls": 4010,
+        "verified_controls": 48,
+        "row_gains": 3,
+        "row_losses": 1
+      },
+      "height": {
+        "parent_pair_gains": 1,
+        "parent_pair_losses": 3,
+        "both_complete": 21,
+        "learned_joint_calls": 4700,
+        "control_joint_calls": 4700,
+        "verified_controls": 48,
+        "row_gains": 1,
+        "row_losses": 6
+      }
+    },
+    "seal": "f55e7ec4c21f38e9b4ee23a6e31dc46fb02163e67e606d3861c5891eab32c1e7",
+    "evidence_sha256": "48f5a9c911609373d450d3f6128f637f5fa0c859a4fac7996f03ef31c6d68d3c"
+  }
+]
