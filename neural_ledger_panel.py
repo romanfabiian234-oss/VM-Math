@@ -1,5 +1,5 @@
 """Multi-event question pairs: same text, different learned accounting rules."""
-from dataclasses import dataclass
+from dataclasses import dataclass,field
 from hashlib import sha256
 import json
 from random import Random
@@ -13,15 +13,21 @@ class LedgerQuestion:
     ask:str
     signs:tuple
     answer:int
+    roles:tuple=field(default=(),repr=False,compare=False)
+    intent:int=field(default=-100,repr=False,compare=False)
 
 
-def ledger_pairs(seed,n,n_events,*,names=False,phrases=False,diverse=False):
+def ledger_pairs(seed,n,n_events,*,names=False,phrases=False,diverse=False,structural=False,matched_atoms=False):
+    if structural and not phrases:
+        raise ValueError("structural panel requires held phrases")
+    if matched_atoms and not structural:
+        raise ValueError("known-atom panel requires held structure")
     r=Random(seed)
     families=[]
     seen=set()
     while len(families)<n:
         people=r.sample(NAME_BANKS[int(names)],4)
-        thing=r.choice(FRESH if phrases else THINGS)
+        thing=r.choice(FRESH if phrases and not matched_atoms else THINGS)
         initial=dict(zip(people,r.sample(range(80,181),4),strict=True))
         ledger=[(person,None,x) for person,x in initial.items()]
         r.shuffle(ledger)
@@ -43,6 +49,16 @@ def ledger_pairs(seed,n,n_events,*,names=False,phrases=False,diverse=False):
                           f"From {u}, {v} collected {x} {thing}.")
                     if not phrases else (f"A shipment of {x} {thing} went from {u}'s stock to {v}.",
                                          f"Out of {u}'s stock, {x} {thing} were delivered to {v}."))
+            if structural:
+                options=((f"{x} {thing} were in the stock that {u} held at first.",)
+                         if v is None else
+                         (f"It was {v} who received what {u} gave away: {x} {thing}.",
+                          f"{v} and {u} made a transfer: to the first went {x} {thing} from the second."))
+            if matched_atoms:
+                options=((f"In stock at first, {x} {thing} belonged to {u}.",)
+                         if v is None else
+                         (f"From {u}, {x} {thing} were delivered to {v}.",
+                          f"The {x} {thing} that {v} received were from {u}."))
             if diverse and not phrases:
                 extra=((f"{u} owned an opening supply of {x} {thing}.",
                         f"{x} {thing} belonged to {u} at the start.")
@@ -81,13 +97,22 @@ def ledger_pairs(seed,n,n_events,*,names=False,phrases=False,diverse=False):
                   (f"What is the resulting supply of {thing} for {person}?",
                    f"What is the quantity of {thing} that arrived at {person}?",
                    f"What is the sum of the {thing} sent out by {person}?"))
+            if structural:
+                asks=(f"After all of that, the stock {person} has comes to how many {thing}?",
+                      f"Of the {thing} that moved, how many came into the stock of {person}?",
+                      f"Of the {thing} that moved, how many came out of the stock of {person}?")
+            if matched_atoms:
+                asks=(f"For {person}, work out the total {thing} remaining in stock now?",
+                      f"For {person}, how many {thing} arrived?",
+                      f"For {person}, count how many {thing} were sent away?")
             question=asks[mode]
             if diverse and not phrases:
                 extra=(f"Work out the supply of {thing} remaining for {person}.",
                        f"Count the total {thing} that arrived for {person}.",
                        f"Add up the {thing} that {person} sent out.")
                 question=r.choice((question,extra[mode]))
-            choices.append(LedgerQuestion(story,question,tuple(signs),value))
+            choices.append(LedgerQuestion(story,question,tuple(signs),value,
+                                          tuple((u.lower(),v.lower() if v else None) for u,v,_ in ledger),mode))
         if choices[0].answer==choices[1].answer or any(x.answer<=0 for x in choices):
             continue
         if r.random()<.5:
@@ -98,7 +123,7 @@ def ledger_pairs(seed,n,n_events,*,names=False,phrases=False,diverse=False):
 
 
 def seal(rows):
-    p=[[r.__dict__ for r in pair] for pair in rows]
+    p=[[dict(body=r.body,ask=r.ask,signs=r.signs,answer=r.answer) for r in pair] for pair in rows]
     return sha256(json.dumps(p,sort_keys=True,separators=(",",":")).encode()).hexdigest()
 
 

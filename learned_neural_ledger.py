@@ -67,8 +67,32 @@ def batch(rows,vocab,*,canonical_names=False):
     return tuple(torch.from_numpy(z) for z in (tok,ids,ask,pos,valid,gold))
 
 
+def role_targets(rows,width):
+    """Supervision isolated from input packing and from inference."""
+    labels=torch.full((len(rows),width),-100,dtype=torch.long)
+    for i,row in enumerate(rows):
+        j=0
+        candidates=0
+        for offset,w in enumerate(split_words(row.body),1):
+            source,dest=row.roles[j]
+            if w==source:
+                labels[i,offset]=0
+                candidates+=1
+            elif w==dest:
+                labels[i,offset]=1
+                candidates+=1
+            if w==".":
+                if candidates!=(1 if dest is None else 2):
+                    raise ValueError("unmatched generated role mentions")
+                j+=1
+                candidates=0
+        if j!=len(row.roles):
+            raise ValueError("unmatched generated events")
+    return labels,torch.tensor([r.intent for r in rows],dtype=torch.long)
+
+
 class SignLedger(nn.Module):
-    def __init__(self,n,contextual,d=64):
+    def __init__(self,n,contextual,d=64,*,role_heads=False):
         super().__init__()
         self.contextual=contextual
         self.emb=nn.Embedding(n,d,padding_idx=0)
@@ -80,8 +104,11 @@ class SignLedger(nn.Module):
         self.context=nn.GRU(d,d//2,batch_first=True,bidirectional=True)
         self.event=nn.Sequential(nn.Linear(3*d,d),nn.GELU(),nn.Linear(d,d))
         self.head=nn.Linear(d,3)
+        if role_heads:
+            self.role_head=nn.Linear(d,2)
+            self.intent_head=nn.Linear(d,3)
 
-    def forward(self,tok,ids,ask,pos,visible):
+    def forward(self,tok,ids,ask,pos,visible,*,return_roles=False):
         n=tok.shape[1]
         state,_=encode_packed(self.encoder,self.emb(tok)+ask[:,:,None]*self.query_flag,tok)
         ids_b=torch.arange(len(tok))[:,None,None]
@@ -101,7 +128,11 @@ class SignLedger(nn.Module):
         if self.contextual:
             summary,_=encode_packed(self.context,events,visible)
             events=events+summary
-        return self.head(events)
+        signs=self.head(events)
+        if not return_roles:
+            return signs
+        question=(state*ask[:,:,None]).sum(1)/ask.sum(1,keepdim=True).clamp_min(1)
+        return signs,self.role_head(state),self.intent_head(question)
 
 
 @torch.no_grad()
@@ -123,17 +154,36 @@ def infer_amounts(core,division,rows,signs):
 
 
 @torch.no_grad()
-def score(net,pairs,vocab,core,division,*,canonical_names=False):
+def score(net,pairs,vocab,core,division,*,canonical_names=False,diagnose=False,pair_outcomes=None):
     total=Counter(pairs=len(pairs),rows=2*len(pairs))
     for k in range(0,len(pairs),24):
         rows=[r for pair in pairs[k:k+24] for r in pair]
         x=batch(rows,vocab,canonical_names=canonical_names)
-        p=net(*x[:-1]).argmax(-1)
+        if diagnose:
+            pred,mention,intent=net(*x[:-1],return_roles=True)
+            gm,gi=role_targets(rows,x[0].shape[1])
+            selected=gm.ne(-100)
+            for role in (0,1):
+                subset=gm.eq(role)
+                total.update({f"role_{role}_count":int(subset.sum()),
+                              f"role_{role}_correct":int(((mention.argmax(-1)==gm)&subset).sum())})
+            for mode in range(3):
+                subset=gi.eq(mode)
+                total.update({f"intent_{mode}_count":int(subset.sum()),
+                              f"intent_{mode}_correct":int(((intent.argmax(-1)==gi)&subset).sum())})
+            total.update(role_mentions=int(selected.sum()),
+                         role_correct=int(((mention.argmax(-1)==gm)&selected).sum()),
+                         intent_correct=int((intent.argmax(-1)==gi).sum()))
+        else:
+            pred=net(*x[:-1])
+        p=pred.argmax(-1)
         valid=x[-2]
         aligned=(p==x[-1])|~valid
         both=aligned.all(1)
         answers=infer_amounts(core,division,rows,(p-1).tolist())
         ok=[y==r.answer for r,y in zip(rows,answers,strict=True)]
+        if pair_outcomes is not None:
+            pair_outcomes.extend(a and b for a,b in zip(ok[::2],ok[1::2],strict=True))
         total.update(event_count=int(valid.sum()),event_sign=int((aligned&valid).sum()),
                      sign_plan=int(both.sum()),sign_pairs=int((both[::2]&both[1::2]).sum()),
                      answers=sum(ok),answer_pairs=sum(a and b for a,b in zip(ok[::2],ok[1::2],strict=True)),
@@ -153,15 +203,20 @@ def run(a):
     if a.lexical:
         test.update(new_names=ledger_pairs(92641,320,(3,4,5,6),names=True),
                     new_phrases=ledger_pairs(92641,320,(3,4,5,6),phrases=True))
+    if a.role_study:
+        test.update(structural=ledger_pairs(18267,320,(3,4,5,6),names=True,phrases=True,structural=True),
+                    long_structural=ledger_pairs(51298,320,(9,10,11,12),names=True,phrases=True,structural=True))
     seen={p[0].body for p in train}
     if any(seen.intersection(p[0].body for p in q) for q in test.values()):
         raise ValueError("train/evaluation overlap")
     voc=vocabulary(train,reserve_entities=a.lexical)
-    net=SignLedger(len(voc),a.mode=="contextual")
+    net=SignLedger(len(voc),a.mode=="contextual",role_heads=a.role_study)
     opt=torch.optim.AdamW(net.parameters(),lr=.001)
     cfg=dict(mode=a.mode,seed=a.seed,batch=a.batch,version=1,training_panel=seal(train))
     if a.lexical:
         cfg.update(lexical=True,canonical_names=a.canonical_names)
+    if a.role_study:
+        cfg.update(role_study=a.role_study,aux_weight=.35 if a.role_study=="aux" else 0)
     a.out.mkdir(parents=True,exist_ok=True)
     loc=a.out/"resume.pt"
     start_step=0
@@ -179,9 +234,17 @@ def run(a):
     start,cs=time.perf_counter(),time.process_time()
     for j in range(start_step+1,a.steps+1):
         rng=np.random.default_rng(np.random.SeedSequence([97581,a.seed,j]))
-        x=batch([row for ix in rng.integers(0,len(train),a.batch//2) for row in train[ix]],voc,canonical_names=a.canonical_names)
-        raw=net(*x[:-1])
+        rows=[row for ix in rng.integers(0,len(train),a.batch//2) for row in train[ix]]
+        x=batch(rows,voc,canonical_names=a.canonical_names)
+        if a.role_study=="aux":
+            raw,mentions,intents=net(*x[:-1],return_roles=True)
+            ml,il=role_targets(rows,x[0].shape[1])
+            aux_loss=F.cross_entropy(mentions.flatten(0,1),ml.flatten())+F.cross_entropy(intents,il)
+        else:
+            raw=net(*x[:-1])
         loss=F.cross_entropy(raw.flatten(0,1),x[-1].flatten(),weight=raw.new_tensor([1.6,.55,1.35]))
+        if a.role_study=="aux":
+            loss=loss+cfg["aux_weight"]*aux_loss
         opt.zero_grad(set_to_none=True)
         loss.backward()
         nn.utils.clip_grad_norm_(net.parameters(),1.0)
@@ -199,7 +262,7 @@ def run(a):
             raise ValueError("mismatched neural arithmetic")
         division.load_state_dict({"score.weight":torch.from_numpy(z["score.weight"].copy())})
     net.eval()
-    metrics={k:dict(panel_sha256=seal(v),**score(net,v,voc,core,division,canonical_names=a.canonical_names)) for k,v in test.items()}
+    metrics={k:dict(panel_sha256=seal(v),**score(net,v,voc,core,division,canonical_names=a.canonical_names,diagnose=a.role_study=="aux")) for k,v in test.items()}
     w=a.out/"weights.npz"
     np.savez_compressed(w,metadata=np.asarray(json.dumps(cfg,sort_keys=True)),vocab=np.asarray(voc),
                        **{k:t.detach().numpy() for k,t in net.state_dict().items()})
@@ -219,6 +282,7 @@ if __name__=="__main__":
     p.add_argument("--batch",type=int,default=24)
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--lexical",action="store_true")
+    p.add_argument("--role-study",choices=("control","aux"))
     p.add_argument("--resume",action="store_true")
     p.add_argument("--canonical-names",action="store_true")
     p.add_argument("--arithmetic",type=Path,default=Path("checkpoints/neural-digit37-pairs.npz"))
@@ -228,4 +292,6 @@ if __name__=="__main__":
         p.error("local training budget")
     if a.canonical_names and not a.lexical:
         p.error("canonical names require the matched lexical study")
+    if a.role_study and not (a.canonical_names and a.mode=="contextual"):
+        p.error("role study requires contextual canonical inputs")
     run(a)
