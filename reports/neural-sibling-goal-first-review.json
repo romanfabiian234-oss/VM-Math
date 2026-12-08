@@ -1,0 +1,79 @@
+{
+  "initial_block_goal": 40,
+  "initial_block_reviewed": 8,
+  "neural": {
+    "caveat": "derived from stories in original GSM8K TRAIN; no generalization claim, no fitting",
+    "pairs": 6,
+    "panel_sha256": "7adc54a3d0000fc5e4a2e9b7610ff66b53dae12a431cd61c869f85a7be307270",
+    "results": [
+      {
+        "correct_question_ids": [],
+        "counts": {
+          "finished": 12
+        },
+        "mode": "base",
+        "pairs": 0,
+        "seed": 37,
+        "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178"
+      },
+      {
+        "correct_question_ids": [],
+        "counts": {
+          "finished": 12
+        },
+        "mode": "fixed-grad",
+        "pairs": 0,
+        "seed": 37,
+        "weights_sha256": "a5a7b598948aa28e55319bdd4e5a8cce4946b01da026a820853b4f62e6fdb3bc"
+      },
+      {
+        "correct_question_ids": [],
+        "counts": {
+          "finished": 12
+        },
+        "mode": "base",
+        "pairs": 0,
+        "seed": 83,
+        "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0"
+      },
+      {
+        "correct_question_ids": [],
+        "counts": {
+          "finished": 12
+        },
+        "mode": "fixed-grad",
+        "pairs": 0,
+        "seed": 83,
+        "weights_sha256": "a2e1db8290d420d7596301d9e8419316eb7a483c13490c4b6ec8d76fd467b831"
+      }
+    ],
+    "rows": 12,
+    "source": "source-goal-derived-checks-only"
+  },
+  "review": {
+    "accepted": 6,
+    "counts": {
+      "accepted_development_only": 6,
+      "independent_scope_objection": 1,
+      "source_quantities_changed": 1
+    },
+    "draft_sha256": "b00e5665bd8392ea55d7294d9e8067534332b419349e849e3a995eeb291e36b5",
+    "outcomes": {
+      "1765": "accepted_development_only",
+      "311": "independent_scope_objection",
+      "3955": "accepted_development_only",
+      "4531": "accepted_development_only",
+      "5235": "accepted_development_only",
+      "5439": "accepted_development_only",
+      "6590": "source_quantities_changed",
+      "6676": "accepted_development_only"
+    },
+    "review_sha256": [
+      "478ab2db9063426da08450469a394a23e7f9b7494dd8712be4203ef7fc9db483",
+      "41753009b70a18ac3dddaae323857e55f66e237c693836fe33de8742d119a7d0"
+    ],
+    "reviewed": 8,
+    "scope": "small blind quality check of original GSM train derivative; do not infer generalization or train before pilot gate"
+  },
+  "training_allowed": false
+}
