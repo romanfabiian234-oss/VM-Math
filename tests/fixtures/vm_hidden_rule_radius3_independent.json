@@ -1,0 +1,2857 @@
+{
+  "schema": "vm_hidden_rule_radius3_independent/v1",
+  "rows": [
+    {
+      "id": "hidden-radius3-evidence-01-a",
+      "parent": "hidden-radius3-evidence-01",
+      "demos": [
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            3,
+            -2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            3,
+            -2
+          ],
+          -5
+        ],
+        [
+          [
+            -3,
+            -2,
+            3
+          ],
+          -5
+        ]
+      ],
+      "query": [
+        -1,
+        3,
+        -3
+      ],
+      "answer": -2,
+      "status": "unique",
+      "consistent_behaviors": 4,
+      "family": "evidence_switch",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "other",
+        "le",
+        4,
+        0
+      ],
+      "rule_id": "6a2f00b91234a1f4",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-01-b",
+      "parent": "hidden-radius3-evidence-01",
+      "demos": [
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            3,
+            -2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            3,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            -3,
+            -2,
+            3
+          ],
+          -5
+        ]
+      ],
+      "query": [
+        -1,
+        3,
+        -3
+      ],
+      "answer": -4,
+      "status": "unique",
+      "consistent_behaviors": 3,
+      "family": "evidence_switch",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "other",
+        "le",
+        0,
+        2
+      ],
+      "rule_id": "200abba95dd9c74e",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-02-a",
+      "parent": "hidden-radius3-evidence-02",
+      "demos": [
+        [
+          [
+            -2,
+            -3,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            0,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            -3,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            -1,
+            3,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            -2,
+            0
+          ],
+          1
+        ]
+      ],
+      "query": [
+        3,
+        2,
+        -1
+      ],
+      "answer": 0,
+      "status": "unique",
+      "consistent_behaviors": 8,
+      "family": "evidence_switch",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "other",
+        "lt",
+        2,
+        5
+      ],
+      "rule_id": "48dc070159f4905b",
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-02-b",
+      "parent": "hidden-radius3-evidence-02",
+      "demos": [
+        [
+          [
+            -2,
+            -3,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            0,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            -3,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            -1,
+            3,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            -2,
+            0
+          ],
+          -2
+        ]
+      ],
+      "query": [
+        3,
+        2,
+        -1
+      ],
+      "answer": 3,
+      "status": "unique",
+      "consistent_behaviors": 7,
+      "family": "evidence_switch",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "other",
+        "le",
+        1,
+        3
+      ],
+      "rule_id": "1a17e52da84149a1",
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-03-a",
+      "parent": "hidden-radius3-evidence-03",
+      "demos": [
+        [
+          [
+            -1,
+            -1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          5
+        ],
+        [
+          [
+            -2,
+            -3,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            3,
+            -1,
+            -3
+          ],
+          -4
+        ],
+        [
+          [
+            -2,
+            1,
+            3
+          ],
+          4
+        ]
+      ],
+      "query": [
+        3,
+        1,
+        -1
+      ],
+      "answer": -2,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "evidence_switch",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "zero",
+        "le",
+        2,
+        4
+      ],
+      "rule_id": "352f8bff9c93a078",
+      "audit_informative_branches": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-03-b",
+      "parent": "hidden-radius3-evidence-03",
+      "demos": [
+        [
+          [
+            -1,
+            -1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            0,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            2,
+            3
+          ],
+          5
+        ],
+        [
+          [
+            -2,
+            -3,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            3,
+            -1,
+            -3
+          ],
+          -4
+        ],
+        [
+          [
+            -2,
+            1,
+            3
+          ],
+          4
+        ]
+      ],
+      "query": [
+        3,
+        1,
+        -1
+      ],
+      "answer": 0,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "evidence_switch",
+      "audit_rule": [
+        1,
+        0,
+        2,
+        "-",
+        "other",
+        "le",
+        0,
+        5
+      ],
+      "rule_id": "3f7f150065bd5e6f",
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-04-a",
+      "parent": "hidden-radius3-evidence-04",
+      "demos": [
+        [
+          [
+            -3,
+            3,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            2,
+            -3
+          ],
+          4
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            -3,
+            2,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            1,
+            3
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1,
+            -1
+          ],
+          2
+        ]
+      ],
+      "query": [
+        -3,
+        2,
+        -2
+      ],
+      "answer": 3,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "evidence_switch",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "other",
+        "lt",
+        0,
+        6
+      ],
+      "rule_id": "b8198adbab495573",
+      "audit_informative_branches": [
+        5,
+        2
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-04-b",
+      "parent": "hidden-radius3-evidence-04",
+      "demos": [
+        [
+          [
+            -3,
+            3,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            2,
+            -3
+          ],
+          -3
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            -3,
+            2,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            1,
+            3
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1,
+            -1
+          ],
+          2
+        ]
+      ],
+      "query": [
+        -3,
+        2,
+        -2
+      ],
+      "answer": 1,
+      "status": "unique",
+      "consistent_behaviors": 3,
+      "family": "evidence_switch",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "le",
+        4,
+        5
+      ],
+      "rule_id": "a5f2c167d7afc861",
+      "audit_informative_branches": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-05-a",
+      "parent": "hidden-radius3-evidence-05",
+      "demos": [
+        [
+          [
+            -2,
+            0,
+            3
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            -2,
+            -3
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            2,
+            -3
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -2,
+            0
+          ],
+          1
+        ]
+      ],
+      "query": [
+        3,
+        -3,
+        1
+      ],
+      "answer": 4,
+      "status": "unique",
+      "consistent_behaviors": 3,
+      "family": "evidence_switch",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "other",
+        "le",
+        2,
+        0
+      ],
+      "rule_id": "717354ca58ba8731",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-05-b",
+      "parent": "hidden-radius3-evidence-05",
+      "demos": [
+        [
+          [
+            -2,
+            0,
+            3
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            -2,
+            -3
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            2,
+            -3
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -2,
+            0
+          ],
+          0
+        ]
+      ],
+      "query": [
+        3,
+        -3,
+        1
+      ],
+      "answer": -2,
+      "status": "unique",
+      "consistent_behaviors": 4,
+      "family": "evidence_switch",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "other",
+        "lt",
+        6,
+        5
+      ],
+      "rule_id": "95af963da8651be0",
+      "audit_informative_branches": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-06-a",
+      "parent": "hidden-radius3-evidence-06",
+      "demos": [
+        [
+          [
+            0,
+            3,
+            -3
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            -1,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            -3,
+            3,
+            -2
+          ],
+          -6
+        ],
+        [
+          [
+            3,
+            -1,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            -3,
+            1,
+            -2
+          ],
+          -2
+        ]
+      ],
+      "query": [
+        -1,
+        0,
+        -3
+      ],
+      "answer": -1,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "evidence_switch",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "eq",
+        2,
+        3
+      ],
+      "rule_id": "a695622b02749da0",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-06-b",
+      "parent": "hidden-radius3-evidence-06",
+      "demos": [
+        [
+          [
+            0,
+            3,
+            -3
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            -1,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            -3,
+            3,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            3,
+            -1,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            -3,
+            1,
+            -2
+          ],
+          -2
+        ]
+      ],
+      "query": [
+        -1,
+        0,
+        -3
+      ],
+      "answer": 0,
+      "status": "unique",
+      "consistent_behaviors": 4,
+      "family": "evidence_switch",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "other",
+        "eq",
+        2,
+        5
+      ],
+      "rule_id": "c025bef6087e8977",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-07-a",
+      "parent": "hidden-radius3-evidence-07",
+      "demos": [
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            -2,
+            -3
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -3,
+            3
+          ],
+          6
+        ],
+        [
+          [
+            -3,
+            -3,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            0,
+            -3
+          ],
+          -3
+        ],
+        [
+          [
+            0,
+            3,
+            0
+          ],
+          4
+        ]
+      ],
+      "query": [
+        1,
+        -3,
+        -3
+      ],
+      "answer": 0,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "evidence_switch",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "eq",
+        5,
+        3
+      ],
+      "rule_id": "4971575d9c0dbb0f",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-07-b",
+      "parent": "hidden-radius3-evidence-07",
+      "demos": [
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            -2,
+            -3
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -3,
+            3
+          ],
+          1
+        ],
+        [
+          [
+            -3,
+            -3,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            0,
+            -3
+          ],
+          -3
+        ],
+        [
+          [
+            0,
+            3,
+            0
+          ],
+          4
+        ]
+      ],
+      "query": [
+        1,
+        -3,
+        -3
+      ],
+      "answer": -4,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "evidence_switch",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "zero",
+        "eq",
+        5,
+        4
+      ],
+      "rule_id": "ff750fff24bbdbf3",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-08-a",
+      "parent": "hidden-radius3-evidence-08",
+      "demos": [
+        [
+          [
+            0,
+            1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -3,
+            -1,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            3,
+            0,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            -1,
+            3
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            0,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            -3,
+            -1,
+            3
+          ],
+          -2
+        ]
+      ],
+      "query": [
+        1,
+        3,
+        0
+      ],
+      "answer": 2,
+      "status": "unique",
+      "consistent_behaviors": 3,
+      "family": "evidence_switch",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "zero",
+        "eq",
+        4,
+        7
+      ],
+      "rule_id": "94c0aa5d0bc58701",
+      "audit_informative_branches": [
+        6,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-evidence-08-b",
+      "parent": "hidden-radius3-evidence-08",
+      "demos": [
+        [
+          [
+            0,
+            1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -3,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            3,
+            0,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            -1,
+            3
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            0,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            -3,
+            -1,
+            3
+          ],
+          -2
+        ]
+      ],
+      "query": [
+        1,
+        3,
+        0
+      ],
+      "answer": 1,
+      "status": "unique",
+      "consistent_behaviors": 5,
+      "family": "evidence_switch",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "other",
+        "le",
+        6,
+        5
+      ],
+      "rule_id": "e2e7c705caaea207",
+      "audit_informative_branches": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-01-a",
+      "parent": "hidden-radius3-query-01",
+      "demos": [
+        [
+          [
+            3,
+            3,
+            -1
+          ],
+          -4
+        ],
+        [
+          [
+            0,
+            0,
+            -3
+          ],
+          -3
+        ],
+        [
+          [
+            -1,
+            3,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            3,
+            -2,
+            3
+          ],
+          0
+        ]
+      ],
+      "query": [
+        -1,
+        0,
+        3
+      ],
+      "answer": 1,
+      "status": "unique",
+      "consistent_behaviors": 5,
+      "family": "query_switch",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "other",
+        "lt",
+        3,
+        1
+      ],
+      "rule_id": "4c3077922df0c476",
+      "audit_informative_branches": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-01-b",
+      "parent": "hidden-radius3-query-01",
+      "demos": [
+        [
+          [
+            3,
+            3,
+            -1
+          ],
+          -4
+        ],
+        [
+          [
+            0,
+            0,
+            -3
+          ],
+          -3
+        ],
+        [
+          [
+            -1,
+            3,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            3,
+            -2,
+            3
+          ],
+          0
+        ]
+      ],
+      "query": [
+        3,
+        0,
+        2
+      ],
+      "answer": -1,
+      "status": "unique",
+      "consistent_behaviors": 5,
+      "family": "query_switch",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "other",
+        "lt",
+        3,
+        1
+      ],
+      "rule_id": "4c3077922df0c476",
+      "audit_informative_branches": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-02-a",
+      "parent": "hidden-radius3-query-02",
+      "demos": [
+        [
+          [
+            3,
+            1,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            3,
+            3,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            0,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            3,
+            2,
+            3
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        -2,
+        1,
+        -3
+      ],
+      "answer": -5,
+      "status": "unique",
+      "consistent_behaviors": 3,
+      "family": "query_switch",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "zero",
+        "lt",
+        0,
+        4
+      ],
+      "rule_id": "0b60b67b56cd193b",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-02-b",
+      "parent": "hidden-radius3-query-02",
+      "demos": [
+        [
+          [
+            3,
+            1,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            3,
+            3,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            0,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            3,
+            2,
+            3
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        3,
+        -1,
+        2
+      ],
+      "answer": -4,
+      "status": "unique",
+      "consistent_behaviors": 3,
+      "family": "query_switch",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "zero",
+        "lt",
+        0,
+        4
+      ],
+      "rule_id": "0b60b67b56cd193b",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-03-a",
+      "parent": "hidden-radius3-query-03",
+      "demos": [
+        [
+          [
+            3,
+            -3,
+            -2
+          ],
+          -5
+        ],
+        [
+          [
+            3,
+            2,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            -2,
+            -3
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            -2,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            -1,
+            0,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            -3,
+            0,
+            1
+          ],
+          3
+        ]
+      ],
+      "query": [
+        -2,
+        2,
+        3
+      ],
+      "answer": 5,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "query_switch",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "zero",
+        "eq",
+        2,
+        4
+      ],
+      "rule_id": "5966d1fe87234443",
+      "audit_informative_branches": [
+        5,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-03-b",
+      "parent": "hidden-radius3-query-03",
+      "demos": [
+        [
+          [
+            3,
+            -3,
+            -2
+          ],
+          -5
+        ],
+        [
+          [
+            3,
+            2,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            -2,
+            -3
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            -2,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            -1,
+            0,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            -3,
+            0,
+            1
+          ],
+          3
+        ]
+      ],
+      "query": [
+        1,
+        1,
+        3
+      ],
+      "answer": 0,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "query_switch",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "zero",
+        "eq",
+        2,
+        4
+      ],
+      "rule_id": "5966d1fe87234443",
+      "audit_informative_branches": [
+        5,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-04-a",
+      "parent": "hidden-radius3-query-04",
+      "demos": [
+        [
+          [
+            -2,
+            3,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -2,
+            -3
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            3,
+            3
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            -3,
+            -3
+          ],
+          -4
+        ],
+        [
+          [
+            2,
+            2,
+            -1
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            3,
+            -1
+          ],
+          -4
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        -3,
+        -1,
+        -1
+      ],
+      "answer": -2,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "query_switch",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "zero",
+        "le",
+        7,
+        4
+      ],
+      "rule_id": "849994a22a129c69",
+      "audit_informative_branches": [
+        5,
+        2
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-04-b",
+      "parent": "hidden-radius3-query-04",
+      "demos": [
+        [
+          [
+            -2,
+            3,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -2,
+            -3
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            3,
+            3
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            -3,
+            -3
+          ],
+          -4
+        ],
+        [
+          [
+            2,
+            2,
+            -1
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            3,
+            -1
+          ],
+          -4
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        2,
+        3,
+        -2
+      ],
+      "answer": -5,
+      "status": "unique",
+      "consistent_behaviors": 2,
+      "family": "query_switch",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "zero",
+        "le",
+        7,
+        4
+      ],
+      "rule_id": "849994a22a129c69",
+      "audit_informative_branches": [
+        5,
+        2
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-05-a",
+      "parent": "hidden-radius3-query-05",
+      "demos": [
+        [
+          [
+            -2,
+            3,
+            1
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            3,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            3,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            -3,
+            -2,
+            -3
+          ],
+          -3
+        ]
+      ],
+      "query": [
+        -3,
+        -3,
+        -3
+      ],
+      "answer": -4,
+      "status": "unique",
+      "consistent_behaviors": 3,
+      "family": "query_switch",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "other",
+        "lt",
+        7,
+        3
+      ],
+      "rule_id": "d726c7c8665a0239",
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-05-b",
+      "parent": "hidden-radius3-query-05",
+      "demos": [
+        [
+          [
+            -2,
+            3,
+            1
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            3,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            3,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            -3,
+            -2,
+            -3
+          ],
+          -3
+        ]
+      ],
+      "query": [
+        -2,
+        -2,
+        3
+      ],
+      "answer": 5,
+      "status": "unique",
+      "consistent_behaviors": 3,
+      "family": "query_switch",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "other",
+        "lt",
+        7,
+        3
+      ],
+      "rule_id": "d726c7c8665a0239",
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-06-a",
+      "parent": "hidden-radius3-query-06",
+      "demos": [
+        [
+          [
+            2,
+            -3,
+            3
+          ],
+          2
+        ],
+        [
+          [
+            -3,
+            3,
+            3
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -2,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            2,
+            0
+          ],
+          2
+        ]
+      ],
+      "query": [
+        1,
+        -3,
+        2
+      ],
+      "answer": 1,
+      "status": "unique",
+      "consistent_behaviors": 3,
+      "family": "query_switch",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "other",
+        "le",
+        4,
+        7
+      ],
+      "rule_id": "c076b5be9fb65c4d",
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-06-b",
+      "parent": "hidden-radius3-query-06",
+      "demos": [
+        [
+          [
+            2,
+            -3,
+            3
+          ],
+          2
+        ],
+        [
+          [
+            -3,
+            3,
+            3
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -2,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            2,
+            0
+          ],
+          2
+        ]
+      ],
+      "query": [
+        3,
+        0,
+        0
+      ],
+      "answer": 0,
+      "status": "unique",
+      "consistent_behaviors": 3,
+      "family": "query_switch",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "other",
+        "le",
+        4,
+        7
+      ],
+      "rule_id": "c076b5be9fb65c4d",
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-07-a",
+      "parent": "hidden-radius3-query-07",
+      "demos": [
+        [
+          [
+            -2,
+            -3,
+            -1
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            -3,
+            -2
+          ],
+          4
+        ],
+        [
+          [
+            1,
+            -3,
+            -1
+          ],
+          4
+        ],
+        [
+          [
+            -1,
+            -3,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            3,
+            -1,
+            -3
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          0
+        ]
+      ],
+      "query": [
+        -2,
+        0,
+        3
+      ],
+      "answer": -2,
+      "status": "unique",
+      "consistent_behaviors": 6,
+      "family": "query_switch",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "other",
+        "lt",
+        0,
+        6
+      ],
+      "rule_id": "96cadab2e9f3ddb5",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-07-b",
+      "parent": "hidden-radius3-query-07",
+      "demos": [
+        [
+          [
+            -2,
+            -3,
+            -1
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            -3,
+            -2
+          ],
+          4
+        ],
+        [
+          [
+            1,
+            -3,
+            -1
+          ],
+          4
+        ],
+        [
+          [
+            -1,
+            -3,
+            0
+          ],
+          4
+        ],
+        [
+          [
+            3,
+            -1,
+            -3
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            0,
+            2
+          ],
+          0
+        ]
+      ],
+      "query": [
+        3,
+        -2,
+        -3
+      ],
+      "answer": 3,
+      "status": "unique",
+      "consistent_behaviors": 6,
+      "family": "query_switch",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "other",
+        "lt",
+        0,
+        6
+      ],
+      "rule_id": "96cadab2e9f3ddb5",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-08-a",
+      "parent": "hidden-radius3-query-08",
+      "demos": [
+        [
+          [
+            2,
+            1,
+            3
+          ],
+          3
+        ],
+        [
+          [
+            3,
+            0,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            -3,
+            1,
+            -3
+          ],
+          -4
+        ],
+        [
+          [
+            -3,
+            3,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            -2,
+            -2,
+            -3
+          ],
+          -4
+        ]
+      ],
+      "query": [
+        -3,
+        -3,
+        3
+      ],
+      "answer": -6,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "query_switch",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "lt",
+        3,
+        2
+      ],
+      "rule_id": "0bff00e99f6143e0",
+      "audit_informative_branches": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "hidden-radius3-query-08-b",
+      "parent": "hidden-radius3-query-08",
+      "demos": [
+        [
+          [
+            2,
+            1,
+            3
+          ],
+          3
+        ],
+        [
+          [
+            3,
+            0,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            -3,
+            1,
+            -3
+          ],
+          -4
+        ],
+        [
+          [
+            -3,
+            3,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            -2,
+            -2,
+            -3
+          ],
+          -4
+        ]
+      ],
+      "query": [
+        3,
+        2,
+        -3
+      ],
+      "answer": 1,
+      "status": "unique",
+      "consistent_behaviors": 1,
+      "family": "query_switch",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "lt",
+        3,
+        2
+      ],
+      "rule_id": "0bff00e99f6143e0",
+      "audit_informative_branches": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "hidden-radius3-ambiguous-01",
+      "parent": "hidden-radius3-ambiguous-01",
+      "demos": [
+        [
+          [
+            -3,
+            -1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            -1,
+            -3,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            3,
+            2
+          ],
+          -3
+        ],
+        [
+          [
+            1,
+            -3,
+            2
+          ],
+          4
+        ]
+      ],
+      "query": [
+        -3,
+        1,
+        -2
+      ],
+      "answer": null,
+      "status": "ambiguous",
+      "consistent_behaviors": 2,
+      "family": "ambiguous",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "lt",
+        6,
+        1
+      ],
+      "rule_id": "8a5c165a565b1e8e",
+      "audit_informative_branches": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "hidden-radius3-ambiguous-02",
+      "parent": "hidden-radius3-ambiguous-02",
+      "demos": [
+        [
+          [
+            0,
+            3,
+            -3
+          ],
+          4
+        ],
+        [
+          [
+            -1,
+            -3,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            -3,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            3,
+            -3,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            -2,
+            3,
+            -3
+          ],
+          4
+        ]
+      ],
+      "query": [
+        1,
+        0,
+        3
+      ],
+      "answer": null,
+      "status": "ambiguous",
+      "consistent_behaviors": 6,
+      "family": "ambiguous",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "lt",
+        5,
+        4
+      ],
+      "rule_id": "b5722b1d76351d01",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-radius3-ambiguous-03",
+      "parent": "hidden-radius3-ambiguous-03",
+      "demos": [
+        [
+          [
+            3,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            -3,
+            -3,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            -3,
+            -1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            -1,
+            3
+          ],
+          4
+        ],
+        [
+          [
+            3,
+            1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            -1,
+            -3,
+            -2
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        3,
+        3,
+        3
+      ],
+      "answer": null,
+      "status": "ambiguous",
+      "consistent_behaviors": 6,
+      "family": "ambiguous",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "other",
+        "lt",
+        5,
+        3
+      ],
+      "rule_id": "bbd1917eca122023",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-radius3-ambiguous-04",
+      "parent": "hidden-radius3-ambiguous-04",
+      "demos": [
+        [
+          [
+            -2,
+            3,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            -3,
+            1,
+            3
+          ],
+          0
+        ],
+        [
+          [
+            -3,
+            -1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            3,
+            1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            3,
+            -3,
+            -3
+          ],
+          -6
+        ],
+        [
+          [
+            2,
+            -3,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            -3,
+            3,
+            3
+          ],
+          -2
+        ]
+      ],
+      "query": [
+        -2,
+        0,
+        -3
+      ],
+      "answer": null,
+      "status": "ambiguous",
+      "consistent_behaviors": 5,
+      "family": "ambiguous",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "other",
+        "le",
+        6,
+        4
+      ],
+      "rule_id": "26fd62ed01eaaabf",
+      "audit_informative_branches": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hidden-radius3-contradictory-01",
+      "parent": "hidden-radius3-contradictory-01",
+      "demos": [
+        [
+          [
+            0,
+            -3,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            1,
+            -3,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            -3,
+            3,
+            -3
+          ],
+          -2
+        ],
+        [
+          [
+            -3,
+            -2,
+            0
+          ],
+          -1
+        ]
+      ],
+      "query": [
+        -2,
+        3,
+        -1
+      ],
+      "answer": null,
+      "status": "contradictory",
+      "consistent_behaviors": 0,
+      "family": "contradictory"
+    },
+    {
+      "id": "hidden-radius3-contradictory-02",
+      "parent": "hidden-radius3-contradictory-02",
+      "demos": [
+        [
+          [
+            3,
+            2,
+            -3
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            3,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            -2,
+            3,
+            0
+          ],
+          3
+        ],
+        [
+          [
+            -2,
+            -3,
+            -3
+          ],
+          3
+        ]
+      ],
+      "query": [
+        -2,
+        -1,
+        3
+      ],
+      "answer": null,
+      "status": "contradictory",
+      "consistent_behaviors": 0,
+      "family": "contradictory"
+    },
+    {
+      "id": "hidden-radius3-contradictory-03",
+      "parent": "hidden-radius3-contradictory-03",
+      "demos": [
+        [
+          [
+            2,
+            -3,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            1,
+            3
+          ],
+          4
+        ],
+        [
+          [
+            0,
+            -3,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            -3,
+            -1,
+            -1
+          ],
+          0
+        ]
+      ],
+      "query": [
+        -3,
+        3,
+        0
+      ],
+      "answer": null,
+      "status": "contradictory",
+      "consistent_behaviors": 0,
+      "family": "contradictory"
+    },
+    {
+      "id": "hidden-radius3-contradictory-04",
+      "parent": "hidden-radius3-contradictory-04",
+      "demos": [
+        [
+          [
+            2,
+            0,
+            3
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            2,
+            -3
+          ],
+          -3
+        ],
+        [
+          [
+            0,
+            3,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            -3,
+            -3,
+            -2
+          ],
+          -5
+        ]
+      ],
+      "query": [
+        0,
+        -1,
+        -3
+      ],
+      "answer": null,
+      "status": "contradictory",
+      "consistent_behaviors": 0,
+      "family": "contradictory"
+    }
+  ]
+}
