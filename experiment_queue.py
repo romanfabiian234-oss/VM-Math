@@ -12,6 +12,7 @@ import os
 from pathlib import Path
 import re
 import signal
+import shutil
 from statistics import median
 import subprocess
 import sys
@@ -183,7 +184,19 @@ def run(a):
         os.close(owner)
 
 
+def available_disk_mib(storage):
+    return min(shutil.disk_usage(p).free//2**20 for p in (storage, Path.cwd()))
+
+
 def run_locked(a,storage,global_dir):
+    disk_reserve=getattr(a,'disk_reserve_mib',192)
+    if disk_reserve<128:
+        raise ValueError('keep checkpoint disk headroom')
+    free=available_disk_mib(storage)
+    if free<disk_reserve:
+        print(json.dumps(dict(event='waiting_to_resume',reason='disk_reserve',
+                              free_mib=free,disk_reserve_mib=disk_reserve)),flush=True)
+        return
     jobs=clean_jobs(read(a.manifest))
     policy=deadline_policy(storage)
     current=storage/"queue.json"
@@ -224,7 +237,7 @@ def run_locked(a,storage,global_dir):
             emit("failed",job=key,exit=rc)
         atomic(current,data)
 
-    emit("policy",max_heavy=cap,logical_cpu_budget=cpu,reserve_mib=a.reserve_mib)
+    emit("policy",max_heavy=cap,logical_cpu_budget=cpu,reserve_mib=a.reserve_mib,disk_reserve_mib=disk_reserve)
     while True:
         latest=a.manifest.stat().st_mtime_ns
         if latest!=stamp:
@@ -272,6 +285,8 @@ def run_locked(a,storage,global_dir):
                 finish(key,True,rc=None)
 
         while time.monotonic()-begin<a.start_window_s:
+            if available_disk_mib(storage)<disk_reserve:
+                break
             ready=[]
             for k,j in jobs.items():
                 if (data[k]["status"]!="pending" or not all(data[q]["status"]=="complete" for q in j["needs"])
@@ -326,6 +341,10 @@ def run_locked(a,storage,global_dir):
         if not active:
             if not pending or time.monotonic()-begin>=a.start_window_s:
                 break
+            free=available_disk_mib(storage)
+            if free<disk_reserve:
+                emit('waiting_to_resume',pending=len(pending),reason='disk_reserve',free_mib=free,disk_reserve_mib=disk_reserve)
+                break
             dependencies_clear=[k for k in pending if all(data[x]["status"]=="complete" for x in jobs[k]["needs"])]
             ready=any(fits_deadline(jobs[k],policy,time.time()) for k in dependencies_clear)
             if dependencies_clear and not ready:
@@ -351,4 +370,5 @@ if __name__=="__main__":
     p.add_argument("--max-heavy",type=int,choices=(1,2),default=2)
     p.add_argument("--start-window-s",type=float,default=600.)
     p.add_argument("--reserve-mib",type=int,default=1536)
+    p.add_argument("--disk-reserve-mib",type=int,default=192)
     run(p.parse_args())

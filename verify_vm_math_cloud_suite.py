@@ -13,8 +13,7 @@ from time import perf_counter,process_time
 def run(a):
     start, wall=process_time(),perf_counter()
     r=subprocess.run([sys.executable,"-m","unittest","discover","-s","tests","-q"],capture_output=True,text=True,timeout=150)
-    summary=r.stdout+"
-"+r.stderr
+    summary=chr(10).join((r.stdout,r.stderr))
     match=re.search(r"Ran (\d+) tests in ([0-9.]+)s",summary)
     peak=resource.getrusage(resource.RUSAGE_CHILDREN)
     z=dict(results={"tests":int(match[1]) if match else None,"runner_wall_seconds":float(match[2]) if match else None,
