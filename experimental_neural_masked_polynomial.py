@@ -348,7 +348,7 @@ def solve_row(row,backend,routes,*,method="memo",width=24,packed_compare=False,m
                         merge_equal=merge_equal)
 
 
-def verify_masked_proposals(row,backend,routes,vectors,*,max_masks=5):
+def verify_masked_proposals(row,backend,routes,vectors,*,max_masks=5,merge_equal=False):
     """Check only a distinct legal subset, with no claim about the complement.
 
     One pass batches proposal × observation lanes at each expression node.
@@ -361,7 +361,7 @@ def verify_masked_proposals(row,backend,routes,vectors,*,max_masks=5):
                     proof=dict(assignment_count=0,assignments_checked=0,matched_assignments=0,
                                legal_assignment_count=0,dispatch_calls=0,alu_calls=0))
     return _solve_masked(row["skeleton"],row["choices"],row["observations"],backend,routes,
-                         method="memo",width=WIDTH,packed_compare=True,max_masks=max_masks,proposals=vectors)
+                         method="memo",width=WIDTH,packed_compare=True,max_masks=max_masks,proposals=vectors,merge_equal=merge_equal)
 
 
 solve_masked_polynomial=solve_masked
