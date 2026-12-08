@@ -24,7 +24,10 @@ class OperationTriplets(JointFactor):
             self.support_gain=nn.Parameter(torch.tensor(0.))
         self.register_buffer("possible",torch.eye(5)[:4],persistent=False)
 
-    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False,with_support=False):
+    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False,with_support=False,first_action=None):
+        if first_action is not None and (self.training or first_action.shape!=(len(tok),3)
+                                         or first_action.dtype!=torch.long):
+            raise ValueError("forced first action is an inference-only [op,left,right] tensor")
         _,pool,actual=self.encode(tok,positions,valid)
         support=None
         if self.support_route:
@@ -65,7 +68,16 @@ class OperationTriplets(JointFactor):
             q=pair[ids,p.argmax(-1)]
             lv=torch.einsum("bk,bkd->bd",choice(p),bank)
             rv=torch.einsum("bk,bkd->bd",choice(q),bank)
-            move=self.mix(torch.cat((lv,rv,choice(op)),-1))
+            action=choice(op)
+            if first_action is not None and j==0:
+                force_op,force_l,force_r=first_action.unbind(-1)
+                if bool(((force_op<0)|(force_op>3)|(force_l<0)|(force_l>=bank.shape[1])|
+                         (force_r<0)|(force_r>=bank.shape[1])).any()) or not bool(
+                    (visible[ids,force_l]&visible[ids,force_r]).all()):
+                    raise ValueError("forced action is outside the visible first-step bank")
+                lv,rv=bank[ids,force_l],bank[ids,force_r]
+                action=F.one_hot(force_op,num_classes=5).to(dtype=h.dtype)
+            move=self.mix(torch.cat((lv,rv,action),-1))
             h=self.update(move,h)
             bank=torch.cat((bank,move[:,None]),1)
             visible=F.pad(visible,(0,1),value=True)

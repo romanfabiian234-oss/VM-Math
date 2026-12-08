@@ -1,0 +1,81 @@
+{
+  "runs": [
+    {
+      "config": {
+        "seed": 37,
+        "base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+        "steps": 300,
+        "selected_train_ids_sha256": "aedd43a3c3880a841fe53e3937f2f7a828867e77b561612a7eb65ba1efaabaa2",
+        "held_ids_sha256": "c5de62bbfd6fab2cd1901b40c2004b5957fd8d3d4ebcbd362b29a5012ee0857f"
+      },
+      "training_loss": [
+        1.1837711334228516,
+        0.7580854296684265,
+        1.0573245286941528,
+        1.1419693231582642,
+        1.1711088418960571,
+        1.0073238611221313
+      ],
+      "train": {
+        "cases": 2500,
+        "greedy": 1703,
+        "calibrated": 1688,
+        "gained": 48,
+        "lost": 63
+      },
+      "held_first_action": {
+        "cases": 966,
+        "greedy": 289,
+        "calibrated": 287,
+        "gained": 13,
+        "lost": 15
+      },
+      "external": {
+        "stop": "held first action quality declined; skipped formal rollout"
+      },
+      "weight_sha256": "9e9b6bf57668bd96876e7cd28201569becb789d915a6cb1adf42756941707eda",
+      "elapsed_seconds": 10.676390993998211,
+      "cpu_seconds": 10.675771303000001,
+      "peak_rss_mib": 505.328125
+    },
+    {
+      "config": {
+        "seed": 83,
+        "base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+        "steps": 300,
+        "selected_train_ids_sha256": "aedd43a3c3880a841fe53e3937f2f7a828867e77b561612a7eb65ba1efaabaa2",
+        "held_ids_sha256": "c5de62bbfd6fab2cd1901b40c2004b5957fd8d3d4ebcbd362b29a5012ee0857f"
+      },
+      "training_loss": [
+        0.8735923171043396,
+        0.8084092736244202,
+        0.7399376034736633,
+        1.0958040952682495,
+        1.4989055395126343,
+        1.2574869394302368
+      ],
+      "train": {
+        "cases": 2500,
+        "greedy": 1662,
+        "calibrated": 1666,
+        "gained": 63,
+        "lost": 59
+      },
+      "held_first_action": {
+        "cases": 966,
+        "greedy": 294,
+        "calibrated": 293,
+        "gained": 11,
+        "lost": 12
+      },
+      "external": {
+        "stop": "held first action quality declined; skipped formal rollout"
+      },
+      "weight_sha256": "a7394fe1878a885be15a759285d76bb0866dfddd0c4d83cf09058ac1d0c2c87c",
+      "elapsed_seconds": 10.667073200998857,
+      "cpu_seconds": 10.648539485,
+      "peak_rss_mib": 497.94921875
+    }
+  ],
+  "regression_tests": 538
+}
