@@ -80,12 +80,19 @@ def audit(a):
     rows,seal,cap=load_panel(a.panel)
     if a.smoke:
         rows=smoke_rows()
+        if a.merge_study:
+            rows[0]["observations"].append(dict(rows[0]["observations"][0]))
     _,backend,routes,*_=load_stack(a.stack,a.seed)
     methods={
         "packed_reference":dict(method="exhaustive",packed_compare=True),
         "packed_memo":dict(method="memo",packed_compare=True),
     }
-    if a.smoke:
+    if a.merge_study:
+        methods={
+            "packed_memo":dict(method="memo",packed_compare=True),
+            "packed_equal_reuse":dict(method="memo",packed_compare=True,merge_equal=True),
+        }
+    elif a.smoke:
         methods["serial_memo"]=dict(method="memo",packed_compare=False)
     order=tuple(methods)
     totals={k:Counter() for k in order}
@@ -122,8 +129,11 @@ def audit(a):
     parity=all(all((r["modes"][k]["status"],r["modes"][k]["answers"])==
                        (r["modes"][order[0]]["status"],r["modes"][order[0]]["answers"]) for k in order) for r in records)
     gate=parity and all(v["exact"]==len(rows) and v["false_claim"]==0 for v in totals.values())
+    if a.merge_study:
+        gate=gate and totals["packed_equal_reuse"]["alu_lanes_reused"]>0
+        gate=gate and totals["packed_equal_reuse"]["alu_calls"]<totals["packed_memo"]["alu_calls"]
     atom(a.out,dict(seed=a.seed,panel=a.panel,fixture_sha256=seal,smoke=a.smoke,
-                    gate=gate,parity=parity,results=totals,details=records,cpu_seconds=process_time()-t))
+                    gate=gate,parity=parity,merge_study=a.merge_study,results=totals,details=records,cpu_seconds=process_time()-t))
     if a.smoke and not gate:
         raise ValueError("masked benchmark CLI smoke failed")
     print(json.dumps(dict(gate=gate,parity=parity,results=totals)))
@@ -137,4 +147,5 @@ if __name__=="__main__":
     p.add_argument("--stack",type=Path,default=Path("checkpoints"))
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--smoke",action="store_true")
+    p.add_argument("--merge-study",action="store_true")
     audit(p.parse_args())

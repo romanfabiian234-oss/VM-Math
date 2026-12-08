@@ -15,7 +15,7 @@ from train_polynomial_pointer_compiler import Arithmetic, WIDTH
 OPS={"+":0,"-":1,"*":2}
 _TOKEN=re.compile(r"@[0-9]+|[0-9]+|x|[()+*\-]")
 _CONST=re.compile(r"0|[1-9][0-9]?")
-_MASK=re.compile(r"@[0-4]")
+_MASK=re.compile(r"@[0-5]")
 MAX_NODES=63
 MAX_OBSERVATIONS=16
 MAX_LANES=4096
@@ -24,8 +24,8 @@ _ALL_ASSIGNMENTS=object()
 
 def parse_skeleton(text,*,max_masks=4):
     """Return checked tuple of postorder tape entries and contiguous mask count."""
-    if type(max_masks) is not int or max_masks not in (4,5):
-        raise ValueError("expected four or five mask slots")
+    if type(max_masks) is not int or max_masks not in (4,5,6):
+        raise ValueError("expected four, five or six mask slots")
     if not isinstance(text,str) or not text.isascii() or not 1<=len(text)<=660:
         raise Unsupported("masked_input_bound")
     tokens=_TOKEN.findall(text)
@@ -94,18 +94,41 @@ def _same(a,b):
     return a[0]==b[0] and all((x==y).all() for x,y in zip(a[1:],b[1:],strict=True))
 
 
+def _coalesce_operands(left,right):
+    """Merge only byte-identical ordered operands, keeping original fanout."""
+    def key(z):
+        return int(z[0]),z[1].tobytes(),z[2].tobytes()
+
+    seen={}
+    unique_left=[]
+    unique_right=[]
+    gather=[]
+    for a,b in zip(left,right,strict=True):
+        pair=(key(a),key(b))
+        i=seen.get(pair)
+        if i is None:
+            i=len(unique_left)
+            seen[pair]=i
+            unique_left.append(a)
+            unique_right.append(b)
+        gather.append(i)
+    return unique_left,unique_right,gather
+
+
 def solve_masked(skeleton,choices,observations,backend,routes,*,method="memo",width=24,
-                 packed_compare=False,max_masks=4):
+                 packed_compare=False,max_masks=4,merge_equal=False):
     """Return the complete sealed operator vectors or an atomic refusal.
 
     Each candidate is evaluated at every observation before being counted;
     no partial answer list survives overflow. Both methods enumerate the
     same candidate space. Memo caches a node's exact learned values keyed
     only by the operators inside its subtree; other assigned slots cannot
-    change that value. Numeric reasoning never decodes to host integers.
+    change that value. Optional lane merging calls the same frozen learned
+    operation once for byte-identical ordered operand registers and fans its
+    output back to all lanes. Numeric reasoning never decodes host integers.
     """
     return _solve_masked(skeleton,choices,observations,backend,routes,method=method,width=width,
-                         packed_compare=packed_compare,max_masks=max_masks)
+                         packed_compare=packed_compare,max_masks=max_masks,merge_equal=merge_equal)
 
 
 def _proposal_vectors(vectors,choices,count,legal_count):
@@ -127,12 +150,12 @@ def _proposal_vectors(vectors,choices,count,legal_count):
 
 
 def _solve_masked(skeleton,choices,observations,backend,routes,*,method,width,packed_compare,max_masks,
-                  proposals=_ALL_ASSIGNMENTS):
+                  proposals=_ALL_ASSIGNMENTS,merge_equal=False):
     subset=proposals is not _ALL_ASSIGNMENTS
     methods={"exhaustive":"exhaustive","reference":"exhaustive",
              "memo":"memo","memoized":"memo","certified":"memo"}
     if (method not in methods or type(width) is not int or width!=WIDTH or type(packed_compare) is not bool
-            or type(max_masks) is not int or max_masks not in (4,5)):
+            or type(merge_equal) is not bool or type(max_masks) is not int or max_masks not in (4,5,6)):
         raise ValueError("expected bounded comparison, mask and 24-bit options")
     method=methods[method]
     proof=dict(mask_slots=0,observations=0,assignment_count=0,assignments_checked=0,
@@ -142,6 +165,9 @@ def _solve_masked(skeleton,choices,observations,backend,routes,*,method,width,pa
                comparison_sign_checks=0)
     out=dict(status="refused",reason=None,answers=[],method=method,width=width,proof=proof,
              packed_compare=packed_compare,max_masks=max_masks)
+    if merge_equal:
+        out["merge_equal"]=True
+        proof.update(alu_lanes_tried=0,alu_lanes_reused=0,alu_lane_batches_with_merges=0)
     if subset:
         out.update(checked_count=0,matched_count=0)
         proof["legal_assignment_count"]=0
@@ -221,11 +247,22 @@ def _solve_masked(skeleton,choices,observations,backend,routes,*,method,width,pa
                 y=tuple(z for _,idx in jobs for z in get(r,idx))
                 if len(x)>MAX_LANES:
                     raise Unsupported("masked_lane_bound")
+                gather=None
+                if merge_equal:
+                    proof["alu_lanes_tried"]+=len(x)
+                    x,y,gather=_coalesce_operands(x,y)
+                    saved=len(gather)-len(x)
+                    proof["alu_lanes_reused"]+=saved
+                    proof["alu_lane_batches_with_merges"]+=int(saved>0)
                 proof["dispatch_calls"]+=1
                 try:
                     batch=arithmetic.dispatch(op,x,y)
                 finally:
                     proof["alu_calls"]=arithmetic.calls
+                if gather is not None:
+                    if len(batch)!=len(x):
+                        raise Unsupported("masked_invalid_alu_lane_count")
+                    batch=tuple(batch[j] for j in gather)
                 if len(batch)!=len(jobs)*width_obs:
                     raise Unsupported("masked_invalid_alu_lane_count")
                 for j,(identity,_) in enumerate(jobs):
@@ -304,10 +341,11 @@ def _solve_masked(skeleton,choices,observations,backend,routes,*,method,width,pa
     return out
 
 
-def solve_row(row,backend,routes,*,method="memo",width=24,packed_compare=False,max_masks=4):
+def solve_row(row,backend,routes,*,method="memo",width=24,packed_compare=False,max_masks=4,merge_equal=False):
     """Consume the published masked-observations row schema without labels."""
     return solve_masked(row["skeleton"],row["choices"],row["observations"],backend,routes,
-                        method=method,width=width,packed_compare=packed_compare,max_masks=max_masks)
+                        method=method,width=width,packed_compare=packed_compare,max_masks=max_masks,
+                        merge_equal=merge_equal)
 
 
 def verify_masked_proposals(row,backend,routes,vectors,*,max_masks=5):
