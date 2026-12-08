@@ -12,6 +12,7 @@ from learned_radical_field import RadicalField
 from learned_polynomial_pointer_trace import WidthArithmetic, replay_coefficients, select_trace
 from learned_quadratic_primitive import strip_integer_factor
 from learned_polynomial_monic import normalize_monic
+from learned_polynomial_constant_certificate import constant_receipts,forward_with_constants
 from learned_unsigned_root import isqrt_bits
 from portable_optimizer import public_model
 from train_polynomial_pointer_compiler import Arithmetic, Compiler, SCHEMA, WIDTH, graph, rollout
@@ -81,7 +82,7 @@ def _forward(nodes,actions,candidate,literal,apply):
 
 
 def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=None,address_seed=0,
-                   trace_only=False,primitive_cross=False,monic_cross=False):
+                   trace_only=False,primitive_cross=False,monic_cross=False,cache_constants=False):
     """Solve the bounded polynomial envelope; unsupported inputs refuse atomically.
 
     The existing pointer compiler stores 24-bit rational coefficients. This
@@ -93,6 +94,7 @@ def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=N
     """
     if (type(width) is not int or width not in (24,30) or type(address_seed) is not int
             or type(trace_only) is not bool or type(primitive_cross) is not bool or type(monic_cross) is not bool
+            or type(cache_constants) is not bool
             or width!=WIDTH and not trace_only):
         raise ValueError("expected bounded width, pointer mode and integer address seed")
     if root_choose is not None and not callable(root_choose):
@@ -104,6 +106,8 @@ def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=N
     mode="syntax"
     if trace_only:
         proof["selected_actions"]=0
+    if cache_constants:
+        proof.update(constant_receipts=0,cached_forward_nodes=0)
     try:
         if not isinstance(equation,str) or len(equation)>661 or not equation.isascii() or equation.count("=")!=1:
             raise Unsupported("equation_bound")
@@ -132,7 +136,10 @@ def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=N
             proof["compiler_alu"]+=z.get("alu_calls",0)
             actions,compiled=_validate(nodes,z,arithmetic,table,width)
             proof["pointer_actions"]+=len(actions)
-            candidates.append((actions,compiled))
+            cached=constant_receipts(nodes,actions,z["actions"],arithmetic) if cache_constants else None
+            if cache_constants:
+                proof["constant_receipts"]+=len(cached)
+            candidates.append((actions,compiled,cached))
 
         def iszero(z):
             return not bool(presence(z[1][None],table)[0])
@@ -229,9 +236,19 @@ def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=N
                 finally:
                     proof["forward_alu"]+=arithmetic.calls-old
 
+        def replay_side(i,x):
+            nodes=trees[i]
+            actions,_,receipts=candidates[i]
+            if receipts:
+                value,skipped=forward_with_constants(nodes,actions,x,enter,apply,receipts,
+                                                     field.embed if radicals else lambda k:k)
+                proof["cached_forward_nodes"]+=skipped
+                return value
+            return _forward(nodes,actions,x,enter,apply)
+
         for x in raw:
-            lhs=_forward(trees[0],candidates[0][0],x,enter,apply)
-            rhs=_forward(trees[1],candidates[1][0],x,enter,apply)
+            lhs=replay_side(0,x)
+            rhs=replay_side(1,x)
             proof["forward_checks"]+=1
             if not equal(lhs,rhs):
                 raise Unsupported("forward_mismatch")
