@@ -1,0 +1,1252 @@
+{
+  "items": [
+    {
+      "id": "v81-01-a",
+      "pair_id": "v81-01",
+      "prompt": "The oak rack has 7 trays holding 8 pine cones each. The elm rack has 6 trays holding 5 pine cones each. How many pine cones do the racks hold in all?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        30,
+        86
+      ],
+      "answer": 86
+    },
+    {
+      "id": "v81-01-b",
+      "pair_id": "v81-01",
+      "prompt": "The elm rack has 6 trays holding 5 pine cones each. The oak rack has 7 trays holding 8 pine cones each. How many pine cones do the racks hold in all?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        30,
+        86
+      ],
+      "answer": 86
+    },
+    {
+      "id": "v81-02-a",
+      "pair_id": "v81-02",
+      "prompt": "The walking club put 21 folded flags and 19 opened flags on its equipment table. The walking club sends 8 flags to the beach walk and 11 to the hall, taking both allocations from that table. How many flags remain on the equipment table?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        40,
+        19,
+        21
+      ],
+      "answer": 21
+    },
+    {
+      "id": "v81-02-b",
+      "pair_id": "v81-02",
+      "prompt": "The walking club sends 8 flags to the beach walk and 11 to the hall, taking both allocations from that table. The walking club put 21 folded flags and 19 opened flags on its equipment table. How many flags remain on the equipment table?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        40,
+        19,
+        21
+      ],
+      "answer": 21
+    },
+    {
+      "id": "v81-03-a",
+      "pair_id": "v81-03",
+      "prompt": "A cold cabinet begins with 53 sample vials and has 24 removed for a test. A warm cabinet begins with 46 sample vials and has 12 removed for another test. How many more sample vials remain in the warm cabinet than in the cold cabinet?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        29,
+        34,
+        5
+      ],
+      "answer": 5
+    },
+    {
+      "id": "v81-03-b",
+      "pair_id": "v81-03",
+      "prompt": "A warm cabinet begins with 46 sample vials and has 12 removed for another test. A cold cabinet begins with 53 sample vials and has 24 removed for a test. How many more sample vials remain in the warm cabinet than in the cold cabinet?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        29,
+        34,
+        5
+      ],
+      "answer": 5
+    },
+    {
+      "id": "v81-04-a",
+      "pair_id": "v81-04",
+      "prompt": "A rack has 17 leash storage hooks, but a spacer blocks 8 of those hooks from use. There are 5 spacer-equipped leash racks along the steep trail and 6 along the flat trail. How many usable leash hooks are there along the two trails together?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        11,
+        99
+      ],
+      "answer": 99
+    },
+    {
+      "id": "v81-04-b",
+      "pair_id": "v81-04",
+      "prompt": "There are 5 spacer-equipped leash racks along the steep trail and 6 along the flat trail. A rack has 17 leash storage hooks, but a spacer blocks 8 of those hooks from use. How many usable leash hooks are there along the two trails together?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        11,
+        99
+      ],
+      "answer": 99
+    },
+    {
+      "id": "v81-05-a",
+      "pair_id": "v81-05",
+      "prompt": "A festival fills 6 community-lunch crates with 9 drinking cups apiece. The reception hall requests 13 cups and the cafe requests 16, with both requests met from the filled crates. How many cups stay in the filled crates after both requests are met?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        54,
+        29,
+        25
+      ],
+      "answer": 25
+    },
+    {
+      "id": "v81-05-b",
+      "pair_id": "v81-05",
+      "prompt": "The reception hall requests 13 cups and the cafe requests 16, with both requests met from the filled crates. A festival fills 6 community-lunch crates with 9 drinking cups apiece. How many cups stay in the filled crates after both requests are met?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        54,
+        29,
+        25
+      ],
+      "answer": 25
+    },
+    {
+      "id": "v81-06-a",
+      "pair_id": "v81-06",
+      "prompt": "A school class returns 18 empty jars from its cabinet and 11 from its bench to the supply room. A stage crew returns 7 full trays of 5 empty jars each to that same room. How many empty jars are returned to the supply room?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        29,
+        35,
+        64
+      ],
+      "answer": 64
+    },
+    {
+      "id": "v81-06-b",
+      "pair_id": "v81-06",
+      "prompt": "A stage crew returns 7 full trays of 5 empty jars each to that same room. A school class returns 18 empty jars from its cabinet and 11 from its bench to the supply room. How many empty jars are returned to the supply room?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        29,
+        35,
+        64
+      ],
+      "answer": 64
+    },
+    {
+      "id": "v81-07-a",
+      "pair_id": "v81-07",
+      "prompt": "The animal clinic begins with 7 trays of 8 flea combs each, and sets aside 13 of the combs for repair. Another worker brings the clinic 16 spare flea combs from a cupboard and 11 from a lift cart. How many flea combs does the clinic have available, excluding those set aside for repair?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        43,
+        27,
+        70
+      ],
+      "answer": 70
+    },
+    {
+      "id": "v81-07-b",
+      "pair_id": "v81-07",
+      "prompt": "Another worker brings the clinic 16 spare flea combs from a cupboard and 11 from a lift cart. The animal clinic begins with 7 trays of 8 flea combs each, and sets aside 13 of the combs for repair. How many flea combs does the clinic have available, excluding those set aside for repair?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        43,
+        27,
+        70
+      ],
+      "answer": 70
+    },
+    {
+      "id": "v81-08-a",
+      "pair_id": "v81-08",
+      "prompt": "A repair crew combines 24 clean clips from a cabinet with 18 clean clips from a track bin, then discards 7 damaged clips it finds in this combined pile. The evening supply contains 6 cases with 9 usable clips each for the same crew. How many usable clips does the crew have in all?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        42,
+        35,
+        54,
+        89
+      ],
+      "answer": 89
+    },
+    {
+      "id": "v81-08-b",
+      "pair_id": "v81-08",
+      "prompt": "The evening supply contains 6 cases with 9 usable clips each for the same crew. A repair crew combines 24 clean clips from a cabinet with 18 clean clips from a track bin, then discards 7 damaged clips it finds in this combined pile. How many usable clips does the crew have in all?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        42,
+        35,
+        54,
+        89
+      ],
+      "answer": 89
+    },
+    {
+      "id": "v81-09-a",
+      "pair_id": "v81-09",
+      "prompt": "The pond market fills 9 trays with 8 apple baskets per tray, then sells 17 of those baskets before noon. The hill market prepares 48 apple baskets but discovers 13 are empty and sets those aside. How many more apple baskets does the pond market have left at noon than the hill market has ready to sell?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        72,
+        55,
+        35,
+        20
+      ],
+      "answer": 20
+    },
+    {
+      "id": "v81-09-b",
+      "pair_id": "v81-09",
+      "prompt": "The hill market prepares 48 apple baskets but discovers 13 are empty and sets those aside. The pond market fills 9 trays with 8 apple baskets per tray, then sells 17 of those baskets before noon. How many more apple baskets does the pond market have left at noon than the hill market has ready to sell?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        72,
+        55,
+        35,
+        20
+      ],
+      "answer": 20
+    },
+    {
+      "id": "v81-10-a",
+      "pair_id": "v81-10",
+      "prompt": "A library has 28 soft book supports in its workshop and 13 in storage. A tailor delivers 6 cartons that each hold 7 soft book supports. After those supplies are combined, a bookcase restorer takes 11 supports from them. How many supports remain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        41,
+        42,
+        83,
+        72
+      ],
+      "answer": 72
+    },
+    {
+      "id": "v81-10-b",
+      "pair_id": "v81-10",
+      "prompt": "A tailor delivers 6 cartons that each hold 7 soft book supports. A library has 28 soft book supports in its workshop and 13 in storage. After those supplies are combined, a bookcase restorer takes 11 supports from them. How many supports remain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        41,
+        42,
+        83,
+        72
+      ],
+      "answer": 72
+    },
+    {
+      "id": "v81-11-a",
+      "pair_id": "v81-11",
+      "prompt": "A stencil board has 18 nail holes, but a cover blocks 9 holes on each board of this design. A school carved 5 stencil boards and bought 7 more of the same design, with the cover installed on every board. A newly opened club fills all usable holes with one pin each and orders 8 spare pins as well. How many pins does it need?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        12,
+        108,
+        116
+      ],
+      "answer": 116
+    },
+    {
+      "id": "v81-11-b",
+      "pair_id": "v81-11",
+      "prompt": "A school carved 5 stencil boards and bought 7 more of the same design, with the cover installed on every board. A stencil board has 18 nail holes, but a cover blocks 9 holes on each board of this design. A newly opened club fills all usable holes with one pin each and orders 8 spare pins as well. How many pins does it need?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        12,
+        108,
+        116
+      ],
+      "answer": 116
+    },
+    {
+      "id": "v81-12-a",
+      "pair_id": "v81-12",
+      "prompt": "A repair desk needs 7 fastener rings on each of the 8 new signs it will install. An older stock of 29 rings contains 12 bent rings that cannot be used, so the desk will use all the remaining rings in that old stock before taking new ones. A newcomer delivers a box of 61 new rings. After the signs are installed, how many delivered rings are unused?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        17,
+        39,
+        22
+      ],
+      "answer": 22
+    },
+    {
+      "id": "v81-12-b",
+      "pair_id": "v81-12",
+      "prompt": "An older stock of 29 rings contains 12 bent rings that cannot be used, so the desk will use all the remaining rings in that old stock before taking new ones. A repair desk needs 7 fastener rings on each of the 8 new signs it will install. A newcomer delivers a box of 61 new rings. After the signs are installed, how many delivered rings are unused?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        17,
+        39,
+        22
+      ],
+      "answer": 22
+    }
+  ]
+}

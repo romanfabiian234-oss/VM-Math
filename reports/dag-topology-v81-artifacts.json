@@ -1,0 +1,491 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "450",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-fit-active-37"
+      ],
+      "command": "train_neural_topology_marginal_v81.py",
+      "cpu_s": 26.897807046,
+      "job": "dag-topology-v81-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/dag-topology-v81-fit-active-37-step450-optimizer.npz",
+        "sha256": "e3d20738a61f508c0281939aa48823e6f8cbe8694921583c2d03e08e9207d573",
+        "size": 565300
+      },
+      "queue_peak_rss_mib": 293,
+      "queue_wall_s": 29.19461746000161,
+      "receipt": "reports/dag-topology-v81-fit-active-37.json.gz",
+      "receipt_sha256": "01dd1eaa5d4878e42cde4dfd4890d10abcafad7b751db594eee754934925075f",
+      "weights": {
+        "path": "checkpoints/dag-topology-v81-fit-active-37-step450-weights.npz",
+        "sha256": "ce0eace0d9df47ef2279b8127351f45ad5285cfb6bf889cd8514242b5652bb5c",
+        "size": 319523
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "paired",
+        "--variant",
+        "v81",
+        "--weights",
+        "../vm-math-neural-state/dag-topology-v81-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-paired-active-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_dag_topology_v81_independent.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.3537142659999999,
+      "job": "dag-topology-v81-paired-active-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.266677081002854,
+      "receipt": "reports/dag-topology-v81-paired-active-37.json.gz",
+      "receipt_sha256": "fae86e3b6829cab8106cc51453b96333825ebb377fb89f9ecb31d495bdc51f79"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "prior",
+        "--variant",
+        "v81",
+        "--weights",
+        "../vm-math-neural-state/dag-topology-v81-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-prior-active-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_grounded_dag_v79_independent.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.27295268100000003,
+      "job": "dag-topology-v81-prior-active-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.9064942479890306,
+      "receipt": "reports/dag-topology-v81-prior-active-37.json.gz",
+      "receipt_sha256": "4347f8351687165eaacbcbbad0325728bb06660a55504356d9b6f86b54257fca"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "official",
+        "--variant",
+        "v81",
+        "--weights",
+        "../vm-math-neural-state/dag-topology-v81-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-official-active-37/result.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.804573837,
+      "job": "dag-topology-v81-official-active-37",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 2.319000674004201,
+      "receipt": "reports/dag-topology-v81-official-active-37.json.gz",
+      "receipt_sha256": "cb02dcaa87910d413d4dd0c0e968eb4b92472dc6b683accfdfa7b62999c48682"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "450",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-fit-detached-37"
+      ],
+      "command": "train_neural_topology_marginal_v81.py",
+      "cpu_s": 24.54494459,
+      "job": "dag-topology-v81-fit-detached-37",
+      "optimizer": {
+        "path": "checkpoints/dag-topology-v81-fit-detached-37-step450-optimizer.npz",
+        "sha256": "212b5115ec04723cabb4fbbe88d5ec04d8853845bb3fb538f634ca331d85f348",
+        "size": 565220
+      },
+      "queue_peak_rss_mib": 291,
+      "queue_wall_s": 26.719655622000573,
+      "receipt": "reports/dag-topology-v81-fit-detached-37.json.gz",
+      "receipt_sha256": "e0a5891cb3b2b7ea8903038d5e8bc49f63af63aefbebdd7931adcd423033412b",
+      "weights": {
+        "path": "checkpoints/dag-topology-v81-fit-detached-37-step450-weights.npz",
+        "sha256": "d909af2ce87a7292ea2e4f977f15223e8ed0880736082aa9cd28bd807cf9a9c7",
+        "size": 319546
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--cohort",
+        "paired",
+        "--variant",
+        "v81",
+        "--weights",
+        "../vm-math-neural-state/dag-topology-v81-fit-detached-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-paired-detached-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_dag_topology_v81_independent.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.28583949200000003,
+      "job": "dag-topology-v81-paired-detached-37",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.2734044110111427,
+      "receipt": "reports/dag-topology-v81-paired-detached-37.json.gz",
+      "receipt_sha256": "6488be7acf91a268e84c9da4e451cf1e31c656c35bf1d58da852f6bf2fdabdcb"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--cohort",
+        "prior",
+        "--variant",
+        "v81",
+        "--weights",
+        "../vm-math-neural-state/dag-topology-v81-fit-detached-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-prior-detached-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_grounded_dag_v79_independent.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.22277402899999998,
+      "job": "dag-topology-v81-prior-detached-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.8740720620116917,
+      "receipt": "reports/dag-topology-v81-prior-detached-37.json.gz",
+      "receipt_sha256": "61e292099d47736b7847dce13cb303abcfe97c4e291396706c61af2162328a92"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--cohort",
+        "official",
+        "--variant",
+        "v81",
+        "--weights",
+        "../vm-math-neural-state/dag-topology-v81-fit-detached-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-official-detached-37/result.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.9479853930000002,
+      "job": "dag-topology-v81-official-detached-37",
+      "queue_peak_rss_mib": 224,
+      "queue_wall_s": 2.6284477089939173,
+      "receipt": "reports/dag-topology-v81-official-detached-37.json.gz",
+      "receipt_sha256": "331a3dded176f313fee1688e0a732e84b7020320ed050d2e902a7c053d50d771"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "conditioned",
+        "--seed",
+        "37",
+        "--cohort",
+        "paired",
+        "--variant",
+        "v79",
+        "--weights",
+        "../vm-math-neural-state/grounded-dag-v79-fit-conditioned-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-paired-conditioned-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_dag_topology_v81_independent.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.34692975800000014,
+      "job": "dag-topology-v81-paired-conditioned-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 2.296904839997296,
+      "receipt": "reports/dag-topology-v81-paired-conditioned-37.json.gz",
+      "receipt_sha256": "91ad197719ccc20a165db4f606df4e5b24aa9ae6236e5a312c71ec516f89ca29"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "450",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-fit-active-83"
+      ],
+      "command": "train_neural_topology_marginal_v81.py",
+      "cpu_s": 26.412152046,
+      "job": "dag-topology-v81-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/dag-topology-v81-fit-active-83-step450-optimizer.npz",
+        "sha256": "6d819c6f530e41e94169c21f2981085cb52c7017b9eb2e827a7ac1a518f7ee08",
+        "size": 564637
+      },
+      "queue_peak_rss_mib": 292,
+      "queue_wall_s": 28.3620002589887,
+      "receipt": "reports/dag-topology-v81-fit-active-83.json.gz",
+      "receipt_sha256": "7837d086bc39333a0247ff31283edc617c365d2270a48316ef97f2baab4f97f1",
+      "weights": {
+        "path": "checkpoints/dag-topology-v81-fit-active-83-step450-weights.npz",
+        "sha256": "e42beffff9990500148ac026296b973b5e2f3dffef0d3ae65150176033e0becd",
+        "size": 319555
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "paired",
+        "--variant",
+        "v81",
+        "--weights",
+        "../vm-math-neural-state/dag-topology-v81-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-paired-active-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_dag_topology_v81_independent.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.28549444599999996,
+      "job": "dag-topology-v81-paired-active-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.2661755299923243,
+      "receipt": "reports/dag-topology-v81-paired-active-83.json.gz",
+      "receipt_sha256": "c494a1c9fbd3bb8df1c47ea4599e5eab999a42a9952392bd375429d337ce9b95"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "prior",
+        "--variant",
+        "v81",
+        "--weights",
+        "../vm-math-neural-state/dag-topology-v81-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-prior-active-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_grounded_dag_v79_independent.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.250318091,
+      "job": "dag-topology-v81-prior-active-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.8787477890000446,
+      "receipt": "reports/dag-topology-v81-prior-active-83.json.gz",
+      "receipt_sha256": "f9d6a6a1ffdb893d74c52488a221ae4d5a2c20632620e6fac7d5739b88269234"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "official",
+        "--variant",
+        "v81",
+        "--weights",
+        "../vm-math-neural-state/dag-topology-v81-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-official-active-83/result.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.9371280040000001,
+      "job": "dag-topology-v81-official-active-83",
+      "queue_peak_rss_mib": 224,
+      "queue_wall_s": 2.648144199993112,
+      "receipt": "reports/dag-topology-v81-official-active-83.json.gz",
+      "receipt_sha256": "d2abf100acea1224c0d93f6f9e11ca8770a867f1ccb286452a19889ca0efbf4d"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "450",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-fit-detached-83"
+      ],
+      "command": "train_neural_topology_marginal_v81.py",
+      "cpu_s": 24.667553016,
+      "job": "dag-topology-v81-fit-detached-83",
+      "optimizer": {
+        "path": "checkpoints/dag-topology-v81-fit-detached-83-step450-optimizer.npz",
+        "sha256": "20ad01dd85b56e7929b92d7668c1eaf00e0cf3feec005d8b63c6feac03c60a52",
+        "size": 564752
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 26.77580587400007,
+      "receipt": "reports/dag-topology-v81-fit-detached-83.json.gz",
+      "receipt_sha256": "48f79158578508597c8fc7c8801bace0b5fce33d4762b9219d355f57b22e4210",
+      "weights": {
+        "path": "checkpoints/dag-topology-v81-fit-detached-83-step450-weights.npz",
+        "sha256": "43d82a356e5b04db453913eedb56cbf9ec01747b01899c0970890433c901f56f",
+        "size": 319518
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--cohort",
+        "paired",
+        "--variant",
+        "v81",
+        "--weights",
+        "../vm-math-neural-state/dag-topology-v81-fit-detached-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-paired-detached-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_dag_topology_v81_independent.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.2536921459999999,
+      "job": "dag-topology-v81-paired-detached-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.2590248420019634,
+      "receipt": "reports/dag-topology-v81-paired-detached-83.json.gz",
+      "receipt_sha256": "350c993c353f83e0a5b97d97a64a3eee4c2c2d5a7c7b5fc785747910bf0df4fd"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--cohort",
+        "prior",
+        "--variant",
+        "v81",
+        "--weights",
+        "../vm-math-neural-state/dag-topology-v81-fit-detached-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-prior-detached-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_grounded_dag_v79_independent.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.279668397,
+      "job": "dag-topology-v81-prior-detached-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.864451576009742,
+      "receipt": "reports/dag-topology-v81-prior-detached-83.json.gz",
+      "receipt_sha256": "6f24c84c95300d9cadc7592988f077c82f21ff9427342fb1bd64241f97642fcd"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--cohort",
+        "official",
+        "--variant",
+        "v81",
+        "--weights",
+        "../vm-math-neural-state/dag-topology-v81-fit-detached-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-official-detached-83/result.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.840533387,
+      "job": "dag-topology-v81-official-detached-83",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 2.6153064149984857,
+      "receipt": "reports/dag-topology-v81-official-detached-83.json.gz",
+      "receipt_sha256": "78915316926e58f15686524d1f649b16d3082b322c2ec151cfdd4b572f8fb58f"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "conditioned",
+        "--seed",
+        "83",
+        "--cohort",
+        "paired",
+        "--variant",
+        "v79",
+        "--weights",
+        "../vm-math-neural-state/grounded-dag-v79-fit-conditioned-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-paired-conditioned-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_dag_topology_v81_independent.json"
+      ],
+      "command": "audit_dag_topology_transfer_v81.py",
+      "cpu_s": 0.278593326,
+      "job": "dag-topology-v81-paired-conditioned-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.3022097420034697,
+      "receipt": "reports/dag-topology-v81-paired-conditioned-83.json.gz",
+      "receipt_sha256": "d47fe2f83efc682632f3a921126841bdddfb09a7da2e97591a8f67f36c54dc23"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "dag-topology-v81",
+        "--out",
+        "../vm-math-neural-state/dag-topology-v81-checkpoint-verify/result.json",
+        "--arms",
+        "active",
+        "detached"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.27414800399999995,
+      "job": "dag-topology-v81-checkpoint-verify",
+      "queue_peak_rss_mib": 206,
+      "queue_wall_s": 2.184532997998758,
+      "receipt": "reports/dag-topology-v81-checkpoint-verify.json.gz",
+      "receipt_sha256": "0597f546e115dcdf96662d1245a8d17936bc2d4fbcf282cb0a88c16b4569c9fa"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

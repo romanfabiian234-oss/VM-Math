@@ -1,0 +1,1108 @@
+{
+  "items": [
+    {
+      "id": "v82-01-a",
+      "pair_id": "v82-01",
+      "prompt": "A clerk has already packed 18 wooden tags from a drawer and 25 from a delivery. The valley office offers 9 spare wooden tags. The hill office offers the contents of a desk tray holding 6 wooden tags and a cupboard holding 8 more. The clerk can accept supplies from only one office. How many wooden tags are packed if the clerk accepts everything the valley office offers?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        43,
+        52
+      ],
+      "answer": 52
+    },
+    {
+      "id": "v82-01-b",
+      "pair_id": "v82-01",
+      "prompt": "A clerk has already packed 18 wooden tags from a drawer and 25 from a delivery. The valley office offers 9 spare wooden tags. The hill office offers the contents of a desk tray holding 6 wooden tags and a cupboard holding 8 more. The clerk can accept supplies from only one office. How many are packed if the clerk accepts everything the hill office offers?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        43,
+        14,
+        57
+      ],
+      "answer": 57
+    },
+    {
+      "id": "v82-02-a",
+      "pair_id": "v82-02",
+      "prompt": "A bakery loads 7 trays with 8 oat cakes each. One order from a florist would take 13 oat cakes. As an alternative the theater wants 9 oat cakes for its lobby and 11 more for its green room. The bakery will fill only one buyer's total order from the trays. How many oat cakes would stay on the trays after filling the florist's order?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        43
+      ],
+      "answer": 43
+    },
+    {
+      "id": "v82-02-b",
+      "pair_id": "v82-02",
+      "prompt": "A bakery loads 7 trays with 8 oat cakes each. One order from a florist would take 13 oat cakes. As an alternative the theater wants 9 oat cakes for its lobby and 11 more for its green room. The bakery will fill only one buyer's total order from the trays. How many would stay on the trays after filling the theater's whole order instead?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        20,
+        36
+      ],
+      "answer": 36
+    },
+    {
+      "id": "v82-03-a",
+      "pair_id": "v82-03",
+      "prompt": "A maker needs 17 gray tiles for a counter. One vendor sells gray tiles only in matched cases of 8. Another 19 gray tiles are needed for a window ledge. The maker chooses between a loose batch of 52 gray tiles and an order of 7 full cases from the case vendor, buying only the named option and using it for both jobs. How many tiles would be unused if the maker bought the loose batch?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        36,
+        16
+      ],
+      "answer": 16
+    },
+    {
+      "id": "v82-03-b",
+      "pair_id": "v82-03",
+      "prompt": "A maker needs 17 gray tiles for a counter. One vendor sells gray tiles only in matched cases of 8. Another 19 gray tiles are needed for a window ledge. The maker chooses between a loose batch of 52 gray tiles and an order of 7 full cases from the case vendor, buying only the named option and using it for both jobs. How many would be unused if the maker bought the full cases instead?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        36,
+        56,
+        20
+      ],
+      "answer": 20
+    },
+    {
+      "id": "v82-04-a",
+      "pair_id": "v82-04",
+      "prompt": "A rack originally holds 19 drying hooks. A lock blocks 7 hooks on every rack. A small lab needs 6 such locked racks. A larger lab needs 4 locked racks in its main room and 5 more in an attached room, all identical. How many usable drying hooks does the small lab get?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        12,
+        72
+      ],
+      "answer": 72
+    },
+    {
+      "id": "v82-04-b",
+      "pair_id": "v82-04",
+      "prompt": "A rack originally holds 19 drying hooks. A lock blocks 7 hooks on every rack. A small lab needs 6 such locked racks. A larger lab needs 4 locked racks in its main room and 5 more in an attached room, all identical. How many usable drying hooks does the larger lab get in both rooms?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        12,
+        9,
+        108
+      ],
+      "answer": 108
+    },
+    {
+      "id": "v82-05-a",
+      "pair_id": "v82-05",
+      "prompt": "A stand holds 6 full boxes of chalk. A sponsor can offer 7 loose pieces of chalk. Each box already on the stand contains 8 pieces. Alternatively, an art shop can give the stand its batch of 24 chalk pieces minus the 11 it keeps for a class. The stand can take only one offer. How many chalk pieces will there be if the stand takes the sponsor's offer?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        48,
+        55
+      ],
+      "answer": 55
+    },
+    {
+      "id": "v82-05-b",
+      "pair_id": "v82-05",
+      "prompt": "A stand holds 6 full boxes of chalk. A sponsor can offer 7 loose pieces of chalk. Each box already on the stand contains 8 pieces. Alternatively, an art shop can give the stand its batch of 24 chalk pieces minus the 11 it keeps for a class. The stand can take only one offer. How many chalk pieces will there be if the stand takes the art shop's offer?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        48,
+        13,
+        61
+      ],
+      "answer": 61
+    },
+    {
+      "id": "v82-06-a",
+      "pair_id": "v82-06",
+      "prompt": "A repair counter starts with 43 clamps and sends 18 out on loan. A neighbor offers a spare batch of 9 clamps. A different donor can offer 7 cases with 6 clamps apiece instead; the counter is choosing just one offer to add to its available stock. How many clamps would the counter have after taking the neighbor's spare batch?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        25,
+        34
+      ],
+      "answer": 34
+    },
+    {
+      "id": "v82-06-b",
+      "pair_id": "v82-06",
+      "prompt": "A repair counter starts with 43 clamps and sends 18 out on loan. A neighbor offers a spare batch of 9 clamps. A different donor can offer 7 cases with 6 clamps apiece instead; the counter is choosing just one offer to add to its available stock. How many would it have after taking the donor's full cases instead?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        25,
+        42,
+        67
+      ],
+      "answer": 67
+    },
+    {
+      "id": "v82-07-a",
+      "pair_id": "v82-07",
+      "prompt": "A school collects 24 cloth napkins from its front shelf and 17 from its back shelf. A birthday host takes 9 cloth napkins out of the combined stock. A cafe can then send 11 more cloth napkins. Alternatively, a linen shop can send trays containing 6 and 8 cloth napkins respectively. The school will accept either offer, not both. How many cloth napkins will the school have if it takes the cafe's batch?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        41,
+        32,
+        43
+      ],
+      "answer": 43
+    },
+    {
+      "id": "v82-07-b",
+      "pair_id": "v82-07",
+      "prompt": "A school collects 24 cloth napkins from its front shelf and 17 from its back shelf. A birthday host takes 9 cloth napkins out of the combined stock. A cafe can then send 11 more cloth napkins. Alternatively, a linen shop can send trays containing 6 and 8 cloth napkins respectively. The school will accept either offer, not both. How many will it have if it takes both trays from the linen shop instead?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        41,
+        32,
+        14,
+        46
+      ],
+      "answer": 46
+    },
+    {
+      "id": "v82-08-a",
+      "pair_id": "v82-08",
+      "prompt": "A clubhouse stocks 7 cases of 9 craft aprons apiece. A teacher then removes 18 aprons for a class. If the reception picks the kitchen plan, it lends another 11 aprons from that stock. Under the workshop plan instead, it would lend 6 aprons to artists and 8 to carpenters from the same stock. No apron leaves twice. How many aprons remain under the kitchen plan?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        63,
+        45,
+        34
+      ],
+      "answer": 34
+    },
+    {
+      "id": "v82-08-b",
+      "pair_id": "v82-08",
+      "prompt": "A clubhouse stocks 7 cases of 9 craft aprons apiece. A teacher then removes 18 aprons for a class. If the reception picks the kitchen plan, it lends another 11 aprons from that stock. Under the workshop plan instead, it would lend 6 aprons to artists and 8 to carpenters from the same stock. No apron leaves twice. How many remain under the workshop plan?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        63,
+        45,
+        14,
+        31
+      ],
+      "answer": 31
+    },
+    {
+      "id": "v82-09-a",
+      "pair_id": "v82-09",
+      "prompt": "A cabinet has 18 possible shelf positions. A safety spacer blocks 9 positions, but an approved insert adds 6 new usable positions to every modified cabinet. The west clinic orders 5 modified cabinets. The east clinic orders the remainder of a lot of 10 identical modified cabinets after a customer claims 3. Which order a vendor fills does not affect the other option's size. How many positions are usable in the west clinic order?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        15,
+        75
+      ],
+      "answer": 75
+    },
+    {
+      "id": "v82-09-b",
+      "pair_id": "v82-09",
+      "prompt": "A cabinet has 18 possible shelf positions. A safety spacer blocks 9 positions, but an approved insert adds 6 new usable positions to every modified cabinet. The west clinic orders 5 modified cabinets. The east clinic orders the remainder of a lot of 10 identical modified cabinets after a customer claims 3. Which order a vendor fills does not affect the other option's size. How many positions are usable in the east clinic order?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        15,
+        7,
+        105
+      ],
+      "answer": 105
+    },
+    {
+      "id": "v82-10-a",
+      "pair_id": "v82-10",
+      "prompt": "A school installs 6 handles per case on 7 identical cases and needs another 9 handles for repairs. It can choose a stock box containing 67 handles, or instead take a warehouse package comprising a tray of 33 handles and a second tray of 38 handles. Either choice covers the same installation and repairs. How many handles from the stock box would be unused?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        42,
+        51,
+        16
+      ],
+      "answer": 16
+    },
+    {
+      "id": "v82-10-b",
+      "pair_id": "v82-10",
+      "prompt": "A school installs 6 handles per case on 7 identical cases and needs another 9 handles for repairs. It can choose a stock box containing 67 handles, or instead take a warehouse package comprising a tray of 33 handles and a second tray of 38 handles. Either choice covers the same installation and repairs. How many handles from the combined warehouse trays would be unused instead?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        42,
+        51,
+        71,
+        20
+      ],
+      "answer": 20
+    },
+    {
+      "id": "v82-11-a",
+      "pair_id": "v82-11",
+      "prompt": "An instrument kit starts with 6 rubber washers. A floor team can choose a borrowing plan that takes 11 washers from completed kits. Each kit also contains 5 steel washers. The shop assembles 8 kits. The alternative borrowing plan would take 7 washers from those kits for one site and 9 for another. Only the named plan takes any washers from the completed kits. How many washers stay in the kits under the plan making just one withdrawal?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        11,
+        88,
+        77
+      ],
+      "answer": 77
+    },
+    {
+      "id": "v82-11-b",
+      "pair_id": "v82-11",
+      "prompt": "An instrument kit starts with 6 rubber washers. A floor team can choose a borrowing plan that takes 11 washers from completed kits. Each kit also contains 5 steel washers. The shop assembles 8 kits. The alternative borrowing plan would take 7 washers from those kits for one site and 9 for another. Only the named plan takes any washers from the completed kits. How many washers stay in the kits under the plan covering the two sites?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        11,
+        88,
+        16,
+        72
+      ],
+      "answer": 72
+    },
+    {
+      "id": "v82-12-a",
+      "pair_id": "v82-12",
+      "prompt": "Each shelf kit comes with 14 supports, but 8 supports per kit are too short to use. A carpenter orders 9 such kits. A hardware store can add 11 good loose supports to that order. A different store can instead add 5 packets of 7 good supports apiece. The carpenter will take one add-on offer only. How many usable supports come with the shelf kits and the loose add-on?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        6,
+        54,
+        65
+      ],
+      "answer": 65
+    },
+    {
+      "id": "v82-12-b",
+      "pair_id": "v82-12",
+      "prompt": "Each shelf kit comes with 14 supports, but 8 supports per kit are too short to use. A carpenter orders 9 such kits. A hardware store can add 11 good loose supports to that order. A different store can instead add 5 packets of 7 good supports apiece. The carpenter will take one add-on offer only. How many come with the shelf kits and the packet add-on instead?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        6,
+        54,
+        35,
+        89
+      ],
+      "answer": 89
+    }
+  ]
+}
