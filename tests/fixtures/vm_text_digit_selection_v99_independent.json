@@ -1,0 +1,654 @@
+{
+  "items": [
+    {
+      "id": "v99-01",
+      "prompt": "The field notebook lists wind gusts of 14 knots at the inlet, a separate temperature of 27 degrees, and gusts of 19 knots at the bridge and 11 knots at the pier. What was the weakest recorded gust?",
+      "values": [
+        14,
+        27,
+        19,
+        11
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "pair_id": "v99-p01",
+      "group": "short/weather-log"
+    },
+    {
+      "id": "v99-02",
+      "prompt": "The field notebook lists wind gusts of 14 knots at the inlet, a separate temperature of 27 degrees, and gusts of 19 knots at the bridge and 11 knots at the pier. What was the strongest recorded gust?",
+      "values": [
+        14,
+        27,
+        19,
+        11
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "pair_id": "v99-p01",
+      "group": "short/weather-log"
+    },
+    {
+      "id": "v99-03",
+      "prompt": "A repair desk has 28 cotter pins. Its steel washers are grouped into bins of 34, 17 and 49, each bin counted separately. Which washer bin holds the fewest washers?",
+      "values": [
+        28,
+        34,
+        17,
+        49
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "pair_id": "v99-p02",
+      "group": "short/shop-materials"
+    },
+    {
+      "id": "v99-04",
+      "prompt": "A repair desk has 28 cotter pins. Its steel washers are grouped into bins of 34, 17 and 49, each bin counted separately. Which washer bin holds the most washers?",
+      "values": [
+        28,
+        34,
+        17,
+        49
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "pair_id": "v99-p02",
+      "group": "short/shop-materials"
+    },
+    {
+      "id": "v99-05",
+      "prompt": "A trolley tour covers 8 miles on the riverside route and 15 on the ridge route. Each tour may carry 19 passengers. The quay route covers 12 miles. What is the distance of the shortest trolley route?",
+      "values": [
+        8,
+        15,
+        19,
+        12
+      ],
+      "eligible": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 0,
+      "pair_id": "v99-p03",
+      "group": "short/travel-venues"
+    },
+    {
+      "id": "v99-06",
+      "prompt": "A trolley tour covers 8 miles on the riverside route and 15 on the ridge route. Each tour may carry 19 passengers. The quay route covers 12 miles. What is the distance of the longest trolley route?",
+      "values": [
+        8,
+        15,
+        19,
+        12
+      ],
+      "eligible": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "pair_id": "v99-p03",
+      "group": "short/travel-venues"
+    },
+    {
+      "id": "v99-07",
+      "prompt": "A printmaker records batches of 37 cobalt postcards, 23 unrelated cream envelopes, 44 cobalt postcards, 6 inky rollers and 16 cobalt postcards. How many postcards were in the smallest cobalt batch?",
+      "values": [
+        37,
+        23,
+        44,
+        6,
+        16
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "pair_id": "v99-p04",
+      "group": "short/art-records"
+    },
+    {
+      "id": "v99-08",
+      "prompt": "A printmaker records batches of 37 cobalt postcards, 23 unrelated cream envelopes, 44 cobalt postcards, 6 inky rollers and 16 cobalt postcards. How many were in the largest cobalt batch?",
+      "values": [
+        37,
+        23,
+        44,
+        6,
+        16
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "pair_id": "v99-p04",
+      "group": "short/art-records"
+    },
+    {
+      "id": "v99-09",
+      "prompt": "The kiln log reads: cooling 80 minutes, cooling 43 minutes, glazing 19 minutes, cooling 57 minutes, cooling 62 minutes. What duration marks the shortest cooling interval?",
+      "values": [
+        80,
+        43,
+        19,
+        57,
+        62
+      ],
+      "eligible": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 1,
+      "pair_id": "v99-p05",
+      "group": "short/work-queue"
+    },
+    {
+      "id": "v99-10",
+      "prompt": "The kiln log reads: cooling 80 minutes, cooling 43 minutes, glazing 19 minutes, cooling 57 minutes, cooling 62 minutes. What duration marks the longest cooling interval?",
+      "values": [
+        80,
+        43,
+        19,
+        57,
+        62
+      ],
+      "eligible": [
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 0,
+      "pair_id": "v99-p05",
+      "group": "short/work-queue"
+    },
+    {
+      "id": "v99-11",
+      "prompt": "A reserve recorded seasonal sea-lion sightings of 18376 at the north station, 21677 nesting birds across the preserve, and sea-lion counts of 15594 at the cove and 20882 on the ledge. Which count corresponds to the fewest sea lions at a station?",
+      "values": [
+        18376,
+        21677,
+        15594,
+        20882
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "pair_id": "v99-p06",
+      "group": "long/relay-patrol"
+    },
+    {
+      "id": "v99-12",
+      "prompt": "A reserve recorded seasonal sea-lion sightings of 18376 at the north station, 21677 nesting birds across the preserve, and sea-lion counts of 15594 at the cove and 20882 on the ledge. Which count corresponds to the most sea lions at a station?",
+      "values": [
+        18376,
+        21677,
+        15594,
+        20882
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "pair_id": "v99-p06",
+      "group": "long/relay-patrol"
+    },
+    {
+      "id": "v99-13",
+      "prompt": "A catalog notes 13602 printer labels. Its outgoing glass bead shipments weighed 91024 grams on Monday and 90572 grams on Tuesday. The monthly tally also lists 20671 canceled invoices. The Wednesday glass bead shipment weighed 98443 grams. What was the lightest outgoing glass bead shipment, in grams?",
+      "values": [
+        13602,
+        91024,
+        90572,
+        20671,
+        98443
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "pair_id": "v99-p07",
+      "group": "long/shipping-ledger"
+    },
+    {
+      "id": "v99-14",
+      "prompt": "A catalog notes 13602 printer labels. Its outgoing glass bead shipments weighed 91024 grams on Monday and 90572 grams on Tuesday. The monthly tally also lists 20671 canceled invoices. The Wednesday glass bead shipment weighed 98443 grams. What was the heaviest outgoing glass bead shipment, in grams?",
+      "values": [
+        13602,
+        91024,
+        90572,
+        20671,
+        98443
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "pair_id": "v99-p07",
+      "group": "long/shipping-ledger"
+    },
+    {
+      "id": "v99-15",
+      "prompt": "The radio archives list 6501713 audio clips in the first collection and 6507341 in the second. A label register with 6503009 entries refers to tape jackets rather than audio. The final collection holds 9482800 audio clips. What was the smallest archive count of audio clips?",
+      "values": [
+        6501713,
+        6507341,
+        6503009,
+        9482800
+      ],
+      "eligible": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 0,
+      "pair_id": "v99-p08",
+      "group": "long/radio-archive"
+    },
+    {
+      "id": "v99-16",
+      "prompt": "The radio archives list 6501713 audio clips in the first collection and 6507341 in the second. A label register with 6503009 entries refers to tape jackets rather than audio. The final collection holds 9482800 audio clips. What was the largest archive count of audio clips?",
+      "values": [
+        6501713,
+        6507341,
+        6503009,
+        9482800
+      ],
+      "eligible": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "pair_id": "v99-p08",
+      "group": "long/radio-archive"
+    },
+    {
+      "id": "v99-17",
+      "prompt": "One canal project requests 19340700 liters for a trial fill, and a separate paving tally records 16820400 tiles. Another canal project asks for 19347000 liters, a sidewalk plan lists 19500800 tiles, and a third canal trial needs 19298300 liters. What is the smallest of the requested trial fills, in liters?",
+      "values": [
+        19340700,
+        16820400,
+        19347000,
+        19500800,
+        19298300
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "pair_id": "v99-p09",
+      "group": "long/public-works"
+    },
+    {
+      "id": "v99-18",
+      "prompt": "One canal project requests 19340700 liters for a trial fill, and a separate paving tally records 16820400 tiles. Another canal project asks for 19347000 liters, a sidewalk plan lists 19500800 tiles, and a third canal trial needs 19298300 liters. What is the largest of the requested trial fills, in liters?",
+      "values": [
+        19340700,
+        16820400,
+        19347000,
+        19500800,
+        19298300
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "pair_id": "v99-p09",
+      "group": "long/public-works"
+    },
+    {
+      "id": "v99-19",
+      "prompt": "An amphitheater log includes 7730 minutes of recorded events. The park office tracks litter weights for four weekends: 8244, 8371, 8146 and 8591 grams. Which gram count was the smallest for weekend litter?",
+      "values": [
+        7730,
+        8244,
+        8371,
+        8146,
+        8591
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "pair_id": "v99-p10",
+      "group": "long/park-archive"
+    },
+    {
+      "id": "v99-20",
+      "prompt": "An amphitheater log includes 7730 minutes of recorded events. The park office tracks litter weights for four weekends: 8244, 8371, 8146 and 8591 grams. Which gram count was the largest for weekend litter?",
+      "values": [
+        7730,
+        8244,
+        8371,
+        8146,
+        8591
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "pair_id": "v99-p10",
+      "group": "long/park-archive"
+    },
+    {
+      "id": "v99-21",
+      "prompt": "The tack room has reins in holding boxes of 29 and 17. A shelf beyond them has 54 blankets. Which number gives the smaller reins count per holding box?",
+      "values": [
+        29,
+        17,
+        54
+      ],
+      "eligible": [
+        true,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 1,
+      "group": "short/stable-inventory"
+    },
+    {
+      "id": "v99-22",
+      "prompt": "A bakehouse stacks 23 jam cups near the door and keeps sugar packets in stacks of 20. Other stacks of jam cups contain 18 and 12. What size was the biggest jam-cup stack?",
+      "values": [
+        23,
+        20,
+        18,
+        12
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 0,
+      "group": "short/kitchen-portion"
+    },
+    {
+      "id": "v99-23",
+      "prompt": "A volunteer measures the stream at 39 centimeters deep by a bridge. Her tape is 30 centimeters from a marker post. She finds depths of 51 and 47 centimeters at a bend. What was the shallowest measured depth?",
+      "values": [
+        39,
+        30,
+        51,
+        47
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 0,
+      "group": "short/stream-survey"
+    },
+    {
+      "id": "v99-24",
+      "prompt": "Depot water canisters hold 48, 53 and 46 liters. The clerk notes 19 reserve labels and 62 unused sacks separately. Which number is the greatest water capacity?",
+      "values": [
+        48,
+        53,
+        46,
+        19,
+        62
+      ],
+      "eligible": [
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "group": "short/trail-depot"
+    },
+    {
+      "id": "v99-25",
+      "prompt": "A merchant offers carved frames at 46 dollars, a separate hanger at 13 dollars, and other carved frames at 51 and 38 dollars. How much is the least expensive carved frame?",
+      "values": [
+        46,
+        13,
+        51,
+        38
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "short/frame-shop"
+    },
+    {
+      "id": "v99-26",
+      "prompt": "A display shows residential levels of 36, 49 and 42 balconies, and a separate parking section contains 58 spaces. What is the largest balcony count shown for a residential level?",
+      "values": [
+        36,
+        49,
+        42,
+        58
+      ],
+      "eligible": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "group": "short/apartment-site"
+    },
+    {
+      "id": "v99-27",
+      "prompt": "The library had annual new borrower counts of 86231, followed by an inventory entry of 72017 bookends, and then annual new borrower counts of 85626 and 87022. What is the fewest new borrowers listed for a year?",
+      "values": [
+        86231,
+        72017,
+        85626,
+        87022
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "long/reading-records"
+    },
+    {
+      "id": "v99-28",
+      "prompt": "A permit office archived 327021 photographs. Its tree service counts for the city districts were 326708, 330016 and 329543. What is the greatest count attributed to tree service?",
+      "values": [
+        327021,
+        326708,
+        330016,
+        329543
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "long/city-service"
+    },
+    {
+      "id": "v99-29",
+      "prompt": "A commercial nursery delivered 206517 seedling trays to an orchard, issued 202201 unrelated mulch permits, delivered 201902 seedling trays to a park, entered 221005 mulch permits in a different log, and delivered 209605 seedling trays to a school. What was the smallest seedling-tray delivery?",
+      "values": [
+        206517,
+        202201,
+        201902,
+        221005,
+        209605
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "long/nursery-sales"
+    },
+    {
+      "id": "v99-30",
+      "prompt": "An observatory archives 3412503 images from a blue filter, 3372071 from a red filter and 3350227 from a green filter. There are 3560192 calibration checks in a separate log. What image count was greatest among the filters?",
+      "values": [
+        3412503,
+        3372071,
+        3350227,
+        3560192
+      ],
+      "eligible": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 0,
+      "group": "long/sky-survey"
+    },
+    {
+      "id": "v99-31",
+      "prompt": "The logistics office files 7811436 samples received. A lab scale reports separate water shipment masses of 8103456, 8103017 and 8103113 grams. Which gram reading was the lowest for a water shipment?",
+      "values": [
+        7811436,
+        8103456,
+        8103017,
+        8103113
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "long/lab-scale"
+    },
+    {
+      "id": "v99-32",
+      "prompt": "A coastal survey sampled beach widths of 23601 centimeters at the northern transect, noted 31518 vehicle passes in another record, and sampled widths of 25388 and 24903 centimeters at other transects. What is the widest sampled beach width in centimeters?",
+      "values": [
+        23601,
+        31518,
+        25388,
+        24903
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "long/dune-research"
+    }
+  ]
+}

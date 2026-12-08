@@ -1,0 +1,132 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--steps",
+        "600",
+        "--out",
+        "../vm-math-neural-state/text-digit-selection-v99-fit-active-37"
+      ],
+      "command": "train_neural_text_digit_selection_v99.py",
+      "cpu_s": 62.040739625,
+      "job": "text-digit-selection-v99-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/text-digit-selection-v99-fit-active-37-step600-optimizer.npz",
+        "sha256": "7e699823f1516e1344265dfcaa4d310b0fbbc06b59834ccb58f0c499c42cb608",
+        "size": 158847
+      },
+      "queue_peak_rss_mib": 291,
+      "queue_wall_s": 64.44225773500511,
+      "receipt": "reports/text-digit-selection-v99-fit-active-37.json.gz",
+      "receipt_sha256": "4e21ec45d7728bc74a6fa39207f1ba0d5641da1f2d528442c1c938f85acf7646",
+      "weights": {
+        "path": "checkpoints/text-digit-selection-v99-fit-active-37-step600-weights.npz",
+        "sha256": "e0f93d3e8ff4b58b8690f2db08c7631e80f40d25bff28a908bfb304bf39a1d94",
+        "size": 273701
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/text-digit-selection-v99-fit-active-37/weights.npz",
+        "--comparator",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-37/weights.npz",
+        "--proof",
+        "../vm-math-neural-state/digit-relation-v97-held-active-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_text_digit_selection_v99_independent.json",
+        "--fixture-sha",
+        "0738aa3672c2e4ab779209ca7fe51ca692e131ddfa18705a87bab31fe81ebba9",
+        "--out",
+        "../vm-math-neural-state/text-digit-selection-v99-held-37/result.json"
+      ],
+      "command": "audit_neural_text_digit_selection_v99.py",
+      "cpu_s": 0.12899883300000003,
+      "job": "text-digit-selection-v99-held-37",
+      "queue_peak_rss_mib": 208,
+      "queue_wall_s": 1.5271032110031229,
+      "receipt": "reports/text-digit-selection-v99-held-37.json.gz",
+      "receipt_sha256": "70819614d75e2c0f33da84fd7834b0defff0d5ea4624d15642dab2c8bcc24b69"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--steps",
+        "600",
+        "--out",
+        "../vm-math-neural-state/text-digit-selection-v99-fit-active-83"
+      ],
+      "command": "train_neural_text_digit_selection_v99.py",
+      "cpu_s": 62.550263025,
+      "job": "text-digit-selection-v99-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/text-digit-selection-v99-fit-active-83-step600-optimizer.npz",
+        "sha256": "e7d17ec583aadeb17177dcff5b4958c0fc89bfd0c2442cc858f7cd5f9dddb44d",
+        "size": 158739
+      },
+      "queue_peak_rss_mib": 291,
+      "queue_wall_s": 64.8214770929917,
+      "receipt": "reports/text-digit-selection-v99-fit-active-83.json.gz",
+      "receipt_sha256": "28d66e782946a02e33bdd3dd85dce8de34ef05576aab12f59c6f927f358ab104",
+      "weights": {
+        "path": "checkpoints/text-digit-selection-v99-fit-active-83-step600-weights.npz",
+        "sha256": "5e9791097cb5a0222bc4eed7f3bad26893ae100fd604d0db6867bf8a20e39609",
+        "size": 273618
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/text-digit-selection-v99-fit-active-83/weights.npz",
+        "--comparator",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-83/weights.npz",
+        "--proof",
+        "../vm-math-neural-state/digit-relation-v97-held-active-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_text_digit_selection_v99_independent.json",
+        "--fixture-sha",
+        "0738aa3672c2e4ab779209ca7fe51ca692e131ddfa18705a87bab31fe81ebba9",
+        "--out",
+        "../vm-math-neural-state/text-digit-selection-v99-held-83/result.json"
+      ],
+      "command": "audit_neural_text_digit_selection_v99.py",
+      "cpu_s": 0.1394786750000001,
+      "job": "text-digit-selection-v99-held-83",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.8930878279934404,
+      "receipt": "reports/text-digit-selection-v99-held-83.json.gz",
+      "receipt_sha256": "8c688452f3c4325e4190e60438e94765df460315a3c203ee92e6c34df9f4166b"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "text-digit-selection-v99",
+        "--arms",
+        "active",
+        "--out",
+        "../vm-math-neural-state/text-digit-selection-v99-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.08398983500000012,
+      "job": "text-digit-selection-v99-checkpoint-verify",
+      "queue_peak_rss_mib": 203,
+      "queue_wall_s": 1.8754062170046382,
+      "receipt": "reports/text-digit-selection-v99-checkpoint-verify.json.gz",
+      "receipt_sha256": "45d1ebc6e090350af33b6b9ab2d7726e3725d03c3f5723cf662985a61817be73"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}
