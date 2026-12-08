@@ -1,0 +1,546 @@
+{
+  "neural-table-comparison-v1-37-factor": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "factor",
+      "steps": 950,
+      "params": 19810,
+      "initial_tensor_sha256": "cbc27d3b35e1e48c317d866a1f43f27be720015a475831ec3edc23b493cd58ab"
+    },
+    "results": {
+      "familiar": {
+        "n": 512,
+        "base": 512,
+        "all_four": 512,
+        "op_flip_pair": 512,
+        "row_query_flip_pair": 512,
+        "values_flip_pair": 512,
+        "roles_four": 512,
+        "direction_four": 512,
+        "oracle_values_four": 512,
+        "hard_comparator_four": 512,
+        "all_true_anchor_labels": 226,
+        "all_four_right_given_roles": 512,
+        "op_flip_without_correctness": 512,
+        "wrong_strict_tied_guesses": null,
+        "seal": {
+          "inputs": "5488b3dac1f8ca0dc8b3b04cf279edc7696c765351fd30c43bb94b6baffc5083",
+          "labels": "e8bab41ce404b510ef6b6e93c9c310e5787d479e10ec48ce7ab409f9dcf64c67",
+          "n": 512
+        }
+      },
+      "held": {
+        "n": 512,
+        "base": 511,
+        "all_four": 506,
+        "op_flip_pair": 511,
+        "row_query_flip_pair": 508,
+        "values_flip_pair": 511,
+        "roles_four": 503,
+        "direction_four": 512,
+        "oracle_values_four": 512,
+        "hard_comparator_four": 507,
+        "all_true_anchor_labels": 260,
+        "all_four_right_given_roles": 503,
+        "op_flip_without_correctness": 511,
+        "wrong_strict_tied_guesses": null,
+        "seal": {
+          "inputs": "154cb88bca748d059a5c070ef87731ab821dc65ca333680ec76874ae31680337",
+          "labels": "4bbfdec8ed9415bbbbabffc7bc1f015512138ddd33d8e0fc87928f5002fddb68",
+          "n": 512
+        }
+      },
+      "held_ties": {
+        "n": 512,
+        "base": 409,
+        "all_four": 209,
+        "op_flip_pair": 322,
+        "row_query_flip_pair": 334,
+        "values_flip_pair": 409,
+        "roles_four": 502,
+        "direction_four": 512,
+        "oracle_values_four": 512,
+        "hard_comparator_four": 512,
+        "all_true_anchor_labels": 0,
+        "all_four_right_given_roles": 204,
+        "op_flip_without_correctness": 165,
+        "wrong_strict_tied_guesses": 424,
+        "seal": {
+          "inputs": "49e4bf3411cdaf84da08fd77570a9d94bae2fafe21b1e1dcc0686be3461e7035",
+          "labels": "8066f99dfdbf05569f9444455b9a2e13f78080d29b1c907ca56d749f39385ed4",
+          "n": 512
+        }
+      }
+    },
+    "history": [
+      {
+        "step": 95,
+        "loss": 0.12692604959011078,
+        "row_col_loss": 0.08218196779489517
+      },
+      {
+        "step": 190,
+        "loss": 0.04759025201201439,
+        "row_col_loss": 0.02143735997378826
+      },
+      {
+        "step": 285,
+        "loss": 0.0577244758605957,
+        "row_col_loss": 0.013254933059215546
+      },
+      {
+        "step": 380,
+        "loss": 0.019562384113669395,
+        "row_col_loss": 0.006015609949827194
+      },
+      {
+        "step": 475,
+        "loss": 0.009190995246171951,
+        "row_col_loss": 0.007764197885990143
+      },
+      {
+        "step": 570,
+        "loss": 0.030326712876558304,
+        "row_col_loss": 0.002200606046244502
+      },
+      {
+        "step": 665,
+        "loss": 0.004236983601003885,
+        "row_col_loss": 0.0024985279887914658
+      },
+      {
+        "step": 760,
+        "loss": 0.025409724563360214,
+        "row_col_loss": 0.0015269011491909623
+      },
+      {
+        "step": 855,
+        "loss": 0.005321131087839603,
+        "row_col_loss": 0.0013490836136043072
+      },
+      {
+        "step": 950,
+        "loss": 0.007047633640468121,
+        "row_col_loss": 0.0008470888715237379
+      }
+    ],
+    "weights_sha256": "c9dc40ed9a96119b28c4e021a8d1d29bd830144e50a36f3a24502146e73efd5e",
+    "wall_seconds": 11.031810942993616,
+    "cpu_seconds": 21.961500031,
+    "checkpoint": {
+      "model": "neural-table-comparison-v1-37-factor-step950.npz",
+      "optimizer": "neural-table-comparison-v1-37-factor-step950.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "b3745a627e2eb697fd2c499d922264208a59fc10f7790b59439c4170270bd7a7"
+    }
+  },
+  "neural-table-comparison-v1-37-free": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "free",
+      "steps": 950,
+      "params": 19810,
+      "initial_tensor_sha256": "cbc27d3b35e1e48c317d866a1f43f27be720015a475831ec3edc23b493cd58ab"
+    },
+    "results": {
+      "familiar": {
+        "n": 512,
+        "base": 509,
+        "all_four": 504,
+        "op_flip_pair": 507,
+        "row_query_flip_pair": 505,
+        "values_flip_pair": 505,
+        "roles_four": 512,
+        "direction_four": 512,
+        "oracle_values_four": 504,
+        "hard_comparator_four": 512,
+        "all_true_anchor_labels": 226,
+        "all_four_right_given_roles": 504,
+        "op_flip_without_correctness": 507,
+        "wrong_strict_tied_guesses": null,
+        "seal": {
+          "inputs": "5488b3dac1f8ca0dc8b3b04cf279edc7696c765351fd30c43bb94b6baffc5083",
+          "labels": "e8bab41ce404b510ef6b6e93c9c310e5787d479e10ec48ce7ab409f9dcf64c67",
+          "n": 512
+        }
+      },
+      "held": {
+        "n": 512,
+        "base": 509,
+        "all_four": 500,
+        "op_flip_pair": 505,
+        "row_query_flip_pair": 503,
+        "values_flip_pair": 507,
+        "roles_four": 504,
+        "direction_four": 512,
+        "oracle_values_four": 505,
+        "hard_comparator_four": 509,
+        "all_true_anchor_labels": 260,
+        "all_four_right_given_roles": 496,
+        "op_flip_without_correctness": 506,
+        "wrong_strict_tied_guesses": null,
+        "seal": {
+          "inputs": "154cb88bca748d059a5c070ef87731ab821dc65ca333680ec76874ae31680337",
+          "labels": "4bbfdec8ed9415bbbbabffc7bc1f015512138ddd33d8e0fc87928f5002fddb68",
+          "n": 512
+        }
+      },
+      "held_ties": {
+        "n": 512,
+        "base": 158,
+        "all_four": 15,
+        "op_flip_pair": 23,
+        "row_query_flip_pair": 149,
+        "values_flip_pair": 158,
+        "roles_four": 508,
+        "direction_four": 512,
+        "oracle_values_four": 15,
+        "hard_comparator_four": 512,
+        "all_true_anchor_labels": 0,
+        "all_four_right_given_roles": 15,
+        "op_flip_without_correctness": 258,
+        "wrong_strict_tied_guesses": 1430,
+        "seal": {
+          "inputs": "49e4bf3411cdaf84da08fd77570a9d94bae2fafe21b1e1dcc0686be3461e7035",
+          "labels": "8066f99dfdbf05569f9444455b9a2e13f78080d29b1c907ca56d749f39385ed4",
+          "n": 512
+        }
+      }
+    },
+    "history": [
+      {
+        "step": 95,
+        "loss": 0.5999550819396973,
+        "row_col_loss": 0.12141264230012894
+      },
+      {
+        "step": 190,
+        "loss": 0.20376616716384888,
+        "row_col_loss": 0.0069939070381224155
+      },
+      {
+        "step": 285,
+        "loss": 0.15661856532096863,
+        "row_col_loss": 0.0030591816175729036
+      },
+      {
+        "step": 380,
+        "loss": 0.0751401036977768,
+        "row_col_loss": 0.0012938108993694186
+      },
+      {
+        "step": 475,
+        "loss": 0.056992411613464355,
+        "row_col_loss": 0.0015453594969585538
+      },
+      {
+        "step": 570,
+        "loss": 0.07897871732711792,
+        "row_col_loss": 0.0004742933379020542
+      },
+      {
+        "step": 665,
+        "loss": 0.03915617987513542,
+        "row_col_loss": 0.000555381819140166
+      },
+      {
+        "step": 760,
+        "loss": 0.06632263213396072,
+        "row_col_loss": 0.0003271736204624176
+      },
+      {
+        "step": 855,
+        "loss": 0.040972042828798294,
+        "row_col_loss": 0.0003381831629667431
+      },
+      {
+        "step": 950,
+        "loss": 0.04591209068894386,
+        "row_col_loss": 0.00020084115385543555
+      }
+    ],
+    "weights_sha256": "e595326f2bc34d76b52a3db92d12026e65383ca988044d93192cc1fb7f222fb0",
+    "wall_seconds": 11.010715041004005,
+    "cpu_seconds": 21.957018719,
+    "checkpoint": {
+      "model": "neural-table-comparison-v1-37-free-step950.npz",
+      "optimizer": "neural-table-comparison-v1-37-free-step950.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "0e0e6bedf90815dc65ac28d51d3f67160ae7f4e54b1efd1097c1d2483508737a"
+    }
+  },
+  "neural-table-comparison-v1-83-factor": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "factor",
+      "steps": 950,
+      "params": 19810,
+      "initial_tensor_sha256": "fe8bd50ca52ae69ea86a7fae8a2019cd088ee1e2e22c6a4e34b217660c8a13bc"
+    },
+    "results": {
+      "familiar": {
+        "n": 512,
+        "base": 512,
+        "all_four": 512,
+        "op_flip_pair": 512,
+        "row_query_flip_pair": 512,
+        "values_flip_pair": 512,
+        "roles_four": 512,
+        "direction_four": 512,
+        "oracle_values_four": 512,
+        "hard_comparator_four": 512,
+        "all_true_anchor_labels": 226,
+        "all_four_right_given_roles": 512,
+        "op_flip_without_correctness": 512,
+        "wrong_strict_tied_guesses": null,
+        "seal": {
+          "inputs": "5488b3dac1f8ca0dc8b3b04cf279edc7696c765351fd30c43bb94b6baffc5083",
+          "labels": "e8bab41ce404b510ef6b6e93c9c310e5787d479e10ec48ce7ab409f9dcf64c67",
+          "n": 512
+        }
+      },
+      "held": {
+        "n": 512,
+        "base": 512,
+        "all_four": 512,
+        "op_flip_pair": 512,
+        "row_query_flip_pair": 512,
+        "values_flip_pair": 512,
+        "roles_four": 512,
+        "direction_four": 512,
+        "oracle_values_four": 512,
+        "hard_comparator_four": 512,
+        "all_true_anchor_labels": 260,
+        "all_four_right_given_roles": 512,
+        "op_flip_without_correctness": 512,
+        "wrong_strict_tied_guesses": null,
+        "seal": {
+          "inputs": "154cb88bca748d059a5c070ef87731ab821dc65ca333680ec76874ae31680337",
+          "labels": "4bbfdec8ed9415bbbbabffc7bc1f015512138ddd33d8e0fc87928f5002fddb68",
+          "n": 512
+        }
+      },
+      "held_ties": {
+        "n": 512,
+        "base": 377,
+        "all_four": 174,
+        "op_flip_pair": 295,
+        "row_query_flip_pair": 288,
+        "values_flip_pair": 377,
+        "roles_four": 512,
+        "direction_four": 512,
+        "oracle_values_four": 512,
+        "hard_comparator_four": 512,
+        "all_true_anchor_labels": 0,
+        "all_four_right_given_roles": 174,
+        "op_flip_without_correctness": 190,
+        "wrong_strict_tied_guesses": 500,
+        "seal": {
+          "inputs": "49e4bf3411cdaf84da08fd77570a9d94bae2fafe21b1e1dcc0686be3461e7035",
+          "labels": "8066f99dfdbf05569f9444455b9a2e13f78080d29b1c907ca56d749f39385ed4",
+          "n": 512
+        }
+      }
+    },
+    "history": [
+      {
+        "step": 95,
+        "loss": 0.14677922427654266,
+        "row_col_loss": 0.030887404456734657
+      },
+      {
+        "step": 190,
+        "loss": 0.0607893243432045,
+        "row_col_loss": 0.010847628116607666
+      },
+      {
+        "step": 285,
+        "loss": 0.021717503666877747,
+        "row_col_loss": 0.004072621464729309
+      },
+      {
+        "step": 380,
+        "loss": 0.030364172533154488,
+        "row_col_loss": 0.0030655802693217993
+      },
+      {
+        "step": 475,
+        "loss": 0.03263838216662407,
+        "row_col_loss": 0.0017067588632926345
+      },
+      {
+        "step": 570,
+        "loss": 0.02889467403292656,
+        "row_col_loss": 0.001137462561018765
+      },
+      {
+        "step": 665,
+        "loss": 0.017651978880167007,
+        "row_col_loss": 0.0012133545242249966
+      },
+      {
+        "step": 760,
+        "loss": 0.017916813492774963,
+        "row_col_loss": 0.00110576581209898
+      },
+      {
+        "step": 855,
+        "loss": 0.014724237844347954,
+        "row_col_loss": 0.0007244886946864426
+      },
+      {
+        "step": 950,
+        "loss": 0.006643430329859257,
+        "row_col_loss": 0.0007526265108026564
+      }
+    ],
+    "weights_sha256": "af4df293bcb151c1082d0b8a2b2d49e860a010a947324699facabd653a0e932a",
+    "wall_seconds": 11.267600057995878,
+    "cpu_seconds": 22.461142523,
+    "checkpoint": {
+      "model": "neural-table-comparison-v1-83-factor-step950.npz",
+      "optimizer": "neural-table-comparison-v1-83-factor-step950.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "9a9f457def797eda58d73614663f39ffa5cf2d80f5aa606696f1519ae50fcd4d"
+    }
+  },
+  "neural-table-comparison-v1-83-free": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "free",
+      "steps": 950,
+      "params": 19810,
+      "initial_tensor_sha256": "fe8bd50ca52ae69ea86a7fae8a2019cd088ee1e2e22c6a4e34b217660c8a13bc"
+    },
+    "results": {
+      "familiar": {
+        "n": 512,
+        "base": 507,
+        "all_four": 503,
+        "op_flip_pair": 506,
+        "row_query_flip_pair": 504,
+        "values_flip_pair": 504,
+        "roles_four": 512,
+        "direction_four": 512,
+        "oracle_values_four": 503,
+        "hard_comparator_four": 512,
+        "all_true_anchor_labels": 226,
+        "all_four_right_given_roles": 503,
+        "op_flip_without_correctness": 508,
+        "wrong_strict_tied_guesses": null,
+        "seal": {
+          "inputs": "5488b3dac1f8ca0dc8b3b04cf279edc7696c765351fd30c43bb94b6baffc5083",
+          "labels": "e8bab41ce404b510ef6b6e93c9c310e5787d479e10ec48ce7ab409f9dcf64c67",
+          "n": 512
+        }
+      },
+      "held": {
+        "n": 512,
+        "base": 507,
+        "all_four": 500,
+        "op_flip_pair": 504,
+        "row_query_flip_pair": 504,
+        "values_flip_pair": 504,
+        "roles_four": 512,
+        "direction_four": 512,
+        "oracle_values_four": 500,
+        "hard_comparator_four": 512,
+        "all_true_anchor_labels": 260,
+        "all_four_right_given_roles": 500,
+        "op_flip_without_correctness": 506,
+        "wrong_strict_tied_guesses": null,
+        "seal": {
+          "inputs": "154cb88bca748d059a5c070ef87731ab821dc65ca333680ec76874ae31680337",
+          "labels": "4bbfdec8ed9415bbbbabffc7bc1f015512138ddd33d8e0fc87928f5002fddb68",
+          "n": 512
+        }
+      },
+      "held_ties": {
+        "n": 512,
+        "base": 209,
+        "all_four": 14,
+        "op_flip_pair": 15,
+        "row_query_flip_pair": 204,
+        "values_flip_pair": 209,
+        "roles_four": 512,
+        "direction_four": 512,
+        "oracle_values_four": 14,
+        "hard_comparator_four": 512,
+        "all_true_anchor_labels": 0,
+        "all_four_right_given_roles": 14,
+        "op_flip_without_correctness": 386,
+        "wrong_strict_tied_guesses": 1206,
+        "seal": {
+          "inputs": "49e4bf3411cdaf84da08fd77570a9d94bae2fafe21b1e1dcc0686be3461e7035",
+          "labels": "8066f99dfdbf05569f9444455b9a2e13f78080d29b1c907ca56d749f39385ed4",
+          "n": 512
+        }
+      }
+    },
+    "history": [
+      {
+        "step": 95,
+        "loss": 0.5726699233055115,
+        "row_col_loss": 0.052107516676187515
+      },
+      {
+        "step": 190,
+        "loss": 0.1860228031873703,
+        "row_col_loss": 0.0037726250011473894
+      },
+      {
+        "step": 285,
+        "loss": 0.09676123410463333,
+        "row_col_loss": 0.0008808861603029072
+      },
+      {
+        "step": 380,
+        "loss": 0.08854985237121582,
+        "row_col_loss": 0.0008017842774279416
+      },
+      {
+        "step": 475,
+        "loss": 0.08970260620117188,
+        "row_col_loss": 0.0004622700216714293
+      },
+      {
+        "step": 570,
+        "loss": 0.08533143252134323,
+        "row_col_loss": 0.00028860699967481196
+      },
+      {
+        "step": 665,
+        "loss": 0.06832323223352432,
+        "row_col_loss": 0.0003310494648758322
+      },
+      {
+        "step": 760,
+        "loss": 0.06624400615692139,
+        "row_col_loss": 0.000288712908513844
+      },
+      {
+        "step": 855,
+        "loss": 0.05576818808913231,
+        "row_col_loss": 0.00019108141714241356
+      },
+      {
+        "step": 950,
+        "loss": 0.04499438777565956,
+        "row_col_loss": 0.00023886514827609062
+      }
+    ],
+    "weights_sha256": "246e5dd32a8b35b5c0cf6f8a21c3fe0deaf07df25ca4a00badc2be1f4eadc2e0",
+    "wall_seconds": 11.172301559003245,
+    "cpu_seconds": 22.239635594,
+    "checkpoint": {
+      "model": "neural-table-comparison-v1-83-free-step950.npz",
+      "optimizer": "neural-table-comparison-v1-83-free-step950.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "697ca8ee5c49f32e8aeb200b8b4ad93e93fa003b67fc730f0a1009feceebd645"
+    }
+  }
+}
