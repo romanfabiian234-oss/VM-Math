@@ -1,0 +1,3780 @@
+{
+  "rows": [
+    {
+      "id": "hidden-rule-chain-02-bounded-1",
+      "parent": "hidden-rule-chain-02-bounded-1",
+      "family": "sign_flip_without_escape",
+      "depth": 2,
+      "state_class": "bounded",
+      "initial": 2,
+      "steps": [
+        {
+          "guard": 48,
+          "true_arm": 0,
+          "false_arm": 3,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 3,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            -1,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 2,
+          "after": -2,
+          "branch": false
+        },
+        {
+          "before": -2,
+          "after": 1,
+          "branch": true
+        }
+      ],
+      "final": 1
+    },
+    {
+      "id": "hidden-rule-chain-02-bounded-2",
+      "parent": "hidden-rule-chain-02-bounded-2",
+      "family": "subtract_then_cancel",
+      "depth": 2,
+      "state_class": "bounded",
+      "initial": 5,
+      "steps": [
+        {
+          "guard": 31,
+          "true_arm": 0,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 20,
+          "true_arm": 7,
+          "false_arm": 1,
+          "operands": [
+            2,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 5,
+          "after": 3,
+          "branch": true
+        },
+        {
+          "before": 3,
+          "after": 1,
+          "branch": false
+        }
+      ],
+      "final": 1
+    },
+    {
+      "id": "hidden-rule-chain-02-bounded-3",
+      "parent": "hidden-rule-chain-02-bounded-3",
+      "family": "near_boundary_recurrence",
+      "depth": 2,
+      "state_class": "bounded",
+      "initial": 7,
+      "steps": [
+        {
+          "guard": 17,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            2,
+            -1
+          ]
+        },
+        {
+          "guard": 25,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            1
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 7,
+          "after": 5,
+          "branch": false
+        },
+        {
+          "before": 5,
+          "after": 7,
+          "branch": true
+        }
+      ],
+      "final": 7
+    },
+    {
+      "id": "hidden-rule-chain-02-bounded-4",
+      "parent": "hidden-rule-chain-02-bounded-4",
+      "family": "return_to_zero",
+      "depth": 2,
+      "state_class": "bounded",
+      "initial": 0,
+      "steps": [
+        {
+          "guard": 15,
+          "true_arm": 4,
+          "false_arm": 0,
+          "operands": [
+            0,
+            -2
+          ]
+        },
+        {
+          "guard": 39,
+          "true_arm": 3,
+          "false_arm": 0,
+          "operands": [
+            2,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 0,
+          "after": -2,
+          "branch": true
+        },
+        {
+          "before": -2,
+          "after": 0,
+          "branch": false
+        }
+      ],
+      "final": 0
+    },
+    {
+      "id": "hidden-rule-chain-02-wide-1",
+      "parent": "hidden-rule-chain-02-wide-1",
+      "family": "positive_escape",
+      "depth": 2,
+      "state_class": "wide",
+      "initial": 7,
+      "steps": [
+        {
+          "guard": 31,
+          "true_arm": 2,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 47,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            2,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 7,
+          "after": 9,
+          "branch": true
+        },
+        {
+          "before": 9,
+          "after": 11,
+          "branch": false
+        }
+      ],
+      "final": 11
+    },
+    {
+      "id": "hidden-rule-chain-02-wide-2",
+      "parent": "hidden-rule-chain-02-wide-2",
+      "family": "negative_escape",
+      "depth": 2,
+      "state_class": "wide",
+      "initial": -7,
+      "steps": [
+        {
+          "guard": 11,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 22,
+          "true_arm": 0,
+          "false_arm": 7,
+          "operands": [
+            -2,
+            -1
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": -7,
+          "after": -9,
+          "branch": false
+        },
+        {
+          "before": -9,
+          "after": -11,
+          "branch": true
+        }
+      ],
+      "final": -11
+    },
+    {
+      "id": "hidden-rule-chain-02-wide-3",
+      "parent": "hidden-rule-chain-02-wide-3",
+      "family": "escape_then_return",
+      "depth": 2,
+      "state_class": "wide",
+      "initial": 7,
+      "steps": [
+        {
+          "guard": 24,
+          "true_arm": 4,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            1
+          ]
+        },
+        {
+          "guard": 29,
+          "true_arm": 2,
+          "false_arm": 3,
+          "operands": [
+            -1,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 7,
+          "after": 9,
+          "branch": true
+        },
+        {
+          "before": 9,
+          "after": 7,
+          "branch": false
+        }
+      ],
+      "final": 7
+    },
+    {
+      "id": "hidden-rule-chain-02-wide-4",
+      "parent": "hidden-rule-chain-02-wide-4",
+      "family": "signed_escape_then_return",
+      "depth": 2,
+      "state_class": "wide",
+      "initial": -7,
+      "steps": [
+        {
+          "guard": 32,
+          "true_arm": 0,
+          "false_arm": 3,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 31,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": -7,
+          "after": 9,
+          "branch": false
+        },
+        {
+          "before": 9,
+          "after": -7,
+          "branch": true
+        }
+      ],
+      "final": -7
+    },
+    {
+      "id": "hidden-rule-chain-04-bounded-1",
+      "parent": "hidden-rule-chain-04-bounded-1",
+      "family": "sign_flip_without_escape",
+      "depth": 4,
+      "state_class": "bounded",
+      "initial": 2,
+      "steps": [
+        {
+          "guard": 5,
+          "true_arm": 7,
+          "false_arm": 4,
+          "operands": [
+            0,
+            -1
+          ]
+        },
+        {
+          "guard": 18,
+          "true_arm": 4,
+          "false_arm": 7,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 27,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            1,
+            -2
+          ]
+        },
+        {
+          "guard": 47,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            -1,
+            -2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 2,
+          "after": -2,
+          "branch": false
+        },
+        {
+          "before": -2,
+          "after": 1,
+          "branch": true
+        },
+        {
+          "before": 1,
+          "after": -1,
+          "branch": false
+        },
+        {
+          "before": -1,
+          "after": 0,
+          "branch": true
+        }
+      ],
+      "final": 0
+    },
+    {
+      "id": "hidden-rule-chain-04-bounded-2",
+      "parent": "hidden-rule-chain-04-bounded-2",
+      "family": "subtract_then_cancel",
+      "depth": 4,
+      "state_class": "bounded",
+      "initial": 5,
+      "steps": [
+        {
+          "guard": 31,
+          "true_arm": 2,
+          "false_arm": 3,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 0,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            1,
+            2
+          ]
+        },
+        {
+          "guard": 31,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 8,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            1,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 5,
+          "after": 3,
+          "branch": true
+        },
+        {
+          "before": 3,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": -3,
+          "branch": false
+        }
+      ],
+      "final": -3
+    },
+    {
+      "id": "hidden-rule-chain-04-bounded-3",
+      "parent": "hidden-rule-chain-04-bounded-3",
+      "family": "near_boundary_recurrence",
+      "depth": 4,
+      "state_class": "bounded",
+      "initial": 7,
+      "steps": [
+        {
+          "guard": 4,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 46,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            1
+          ]
+        },
+        {
+          "guard": 9,
+          "true_arm": 0,
+          "false_arm": 7,
+          "operands": [
+            0,
+            0
+          ]
+        },
+        {
+          "guard": 28,
+          "true_arm": 3,
+          "false_arm": 4,
+          "operands": [
+            -1,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 7,
+          "after": 5,
+          "branch": false
+        },
+        {
+          "before": 5,
+          "after": 7,
+          "branch": true
+        },
+        {
+          "before": 7,
+          "after": 6,
+          "branch": false
+        },
+        {
+          "before": 6,
+          "after": 4,
+          "branch": true
+        }
+      ],
+      "final": 4
+    },
+    {
+      "id": "hidden-rule-chain-04-bounded-4",
+      "parent": "hidden-rule-chain-04-bounded-4",
+      "family": "return_to_zero",
+      "depth": 4,
+      "state_class": "bounded",
+      "initial": 0,
+      "steps": [
+        {
+          "guard": 3,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            1,
+            2
+          ]
+        },
+        {
+          "guard": 32,
+          "true_arm": 6,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            1
+          ]
+        },
+        {
+          "guard": 10,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 38,
+          "true_arm": 6,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 0,
+          "after": -2,
+          "branch": true
+        },
+        {
+          "before": -2,
+          "after": 0,
+          "branch": false
+        },
+        {
+          "before": 0,
+          "after": 2,
+          "branch": true
+        },
+        {
+          "before": 2,
+          "after": 0,
+          "branch": false
+        }
+      ],
+      "final": 0
+    },
+    {
+      "id": "hidden-rule-chain-04-wide-1",
+      "parent": "hidden-rule-chain-04-wide-1",
+      "family": "positive_escape",
+      "depth": 4,
+      "state_class": "wide",
+      "initial": 7,
+      "steps": [
+        {
+          "guard": 42,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 6,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            1,
+            -2
+          ]
+        },
+        {
+          "guard": 45,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            1
+          ]
+        },
+        {
+          "guard": 44,
+          "true_arm": 4,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 7,
+          "after": 9,
+          "branch": true
+        },
+        {
+          "before": 9,
+          "after": 11,
+          "branch": false
+        },
+        {
+          "before": 11,
+          "after": 13,
+          "branch": true
+        },
+        {
+          "before": 13,
+          "after": 15,
+          "branch": false
+        }
+      ],
+      "final": 15
+    },
+    {
+      "id": "hidden-rule-chain-04-wide-2",
+      "parent": "hidden-rule-chain-04-wide-2",
+      "family": "negative_escape",
+      "depth": 4,
+      "state_class": "wide",
+      "initial": -7,
+      "steps": [
+        {
+          "guard": 46,
+          "true_arm": 2,
+          "false_arm": 3,
+          "operands": [
+            2,
+            2
+          ]
+        },
+        {
+          "guard": 6,
+          "true_arm": 0,
+          "false_arm": 7,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 39,
+          "true_arm": 1,
+          "false_arm": 2,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 19,
+          "true_arm": 0,
+          "false_arm": 7,
+          "operands": [
+            -2,
+            0
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": -7,
+          "after": -9,
+          "branch": false
+        },
+        {
+          "before": -9,
+          "after": -11,
+          "branch": true
+        },
+        {
+          "before": -11,
+          "after": -13,
+          "branch": false
+        },
+        {
+          "before": -13,
+          "after": -15,
+          "branch": true
+        }
+      ],
+      "final": -15
+    },
+    {
+      "id": "hidden-rule-chain-04-wide-3",
+      "parent": "hidden-rule-chain-04-wide-3",
+      "family": "escape_then_return",
+      "depth": 4,
+      "state_class": "wide",
+      "initial": 7,
+      "steps": [
+        {
+          "guard": 42,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 37,
+          "true_arm": 2,
+          "false_arm": 0,
+          "operands": [
+            2,
+            0
+          ]
+        },
+        {
+          "guard": 42,
+          "true_arm": 4,
+          "false_arm": 3,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 26,
+          "true_arm": 4,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 7,
+          "after": 9,
+          "branch": true
+        },
+        {
+          "before": 9,
+          "after": 11,
+          "branch": false
+        },
+        {
+          "before": 11,
+          "after": 9,
+          "branch": true
+        },
+        {
+          "before": 9,
+          "after": 7,
+          "branch": false
+        }
+      ],
+      "final": 7
+    },
+    {
+      "id": "hidden-rule-chain-04-wide-4",
+      "parent": "hidden-rule-chain-04-wide-4",
+      "family": "signed_escape_then_return",
+      "depth": 4,
+      "state_class": "wide",
+      "initial": -7,
+      "steps": [
+        {
+          "guard": 34,
+          "true_arm": 1,
+          "false_arm": 3,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 52,
+          "true_arm": 3,
+          "false_arm": 5,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 39,
+          "true_arm": 2,
+          "false_arm": 3,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 40,
+          "true_arm": 3,
+          "false_arm": 5,
+          "operands": [
+            -1,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": -7,
+          "after": 9,
+          "branch": false
+        },
+        {
+          "before": 9,
+          "after": -11,
+          "branch": true
+        },
+        {
+          "before": -11,
+          "after": 9,
+          "branch": false
+        },
+        {
+          "before": 9,
+          "after": -7,
+          "branch": true
+        }
+      ],
+      "final": -7
+    },
+    {
+      "id": "hidden-rule-chain-08-bounded-1",
+      "parent": "hidden-rule-chain-08-bounded-1",
+      "family": "sign_flip_without_escape",
+      "depth": 8,
+      "state_class": "bounded",
+      "initial": 2,
+      "steps": [
+        {
+          "guard": 30,
+          "true_arm": 2,
+          "false_arm": 1,
+          "operands": [
+            0,
+            0
+          ]
+        },
+        {
+          "guard": 1,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            -1,
+            2
+          ]
+        },
+        {
+          "guard": 0,
+          "true_arm": 7,
+          "false_arm": 1,
+          "operands": [
+            -1,
+            2
+          ]
+        },
+        {
+          "guard": 38,
+          "true_arm": 5,
+          "false_arm": 0,
+          "operands": [
+            2,
+            2
+          ]
+        },
+        {
+          "guard": 30,
+          "true_arm": 5,
+          "false_arm": 1,
+          "operands": [
+            2,
+            2
+          ]
+        },
+        {
+          "guard": 40,
+          "true_arm": 6,
+          "false_arm": 5,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 38,
+          "true_arm": 5,
+          "false_arm": 2,
+          "operands": [
+            -1,
+            2
+          ]
+        },
+        {
+          "guard": 16,
+          "true_arm": 7,
+          "false_arm": 4,
+          "operands": [
+            2,
+            -2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 2,
+          "after": -2,
+          "branch": false
+        },
+        {
+          "before": -2,
+          "after": 1,
+          "branch": true
+        },
+        {
+          "before": 1,
+          "after": -1,
+          "branch": false
+        },
+        {
+          "before": -1,
+          "after": 0,
+          "branch": true
+        },
+        {
+          "before": 0,
+          "after": 2,
+          "branch": false
+        },
+        {
+          "before": 2,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": 0,
+          "branch": true
+        }
+      ],
+      "final": 0
+    },
+    {
+      "id": "hidden-rule-chain-08-bounded-2",
+      "parent": "hidden-rule-chain-08-bounded-2",
+      "family": "subtract_then_cancel",
+      "depth": 8,
+      "state_class": "bounded",
+      "initial": 5,
+      "steps": [
+        {
+          "guard": 45,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            2,
+            1
+          ]
+        },
+        {
+          "guard": 17,
+          "true_arm": 4,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            1
+          ]
+        },
+        {
+          "guard": 49,
+          "true_arm": 1,
+          "false_arm": 5,
+          "operands": [
+            1,
+            0
+          ]
+        },
+        {
+          "guard": 0,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            1,
+            2
+          ]
+        },
+        {
+          "guard": 12,
+          "true_arm": 1,
+          "false_arm": 4,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 46,
+          "true_arm": 4,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 46,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 18,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -1
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 5,
+          "after": 3,
+          "branch": true
+        },
+        {
+          "before": 3,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": -3,
+          "branch": false
+        },
+        {
+          "before": -3,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": 3,
+          "branch": true
+        },
+        {
+          "before": 3,
+          "after": 5,
+          "branch": false
+        }
+      ],
+      "final": 5
+    },
+    {
+      "id": "hidden-rule-chain-08-bounded-3",
+      "parent": "hidden-rule-chain-08-bounded-3",
+      "family": "near_boundary_recurrence",
+      "depth": 8,
+      "state_class": "bounded",
+      "initial": 7,
+      "steps": [
+        {
+          "guard": 53,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            1,
+            -2
+          ]
+        },
+        {
+          "guard": 45,
+          "true_arm": 4,
+          "false_arm": 3,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 2,
+          "true_arm": 1,
+          "false_arm": 7,
+          "operands": [
+            1,
+            2
+          ]
+        },
+        {
+          "guard": 25,
+          "true_arm": 2,
+          "false_arm": 3,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 31,
+          "true_arm": 6,
+          "false_arm": 0,
+          "operands": [
+            2,
+            -1
+          ]
+        },
+        {
+          "guard": 30,
+          "true_arm": 5,
+          "false_arm": 3,
+          "operands": [
+            0,
+            -1
+          ]
+        },
+        {
+          "guard": 9,
+          "true_arm": 7,
+          "false_arm": 1,
+          "operands": [
+            -1,
+            2
+          ]
+        },
+        {
+          "guard": 24,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            0
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 7,
+          "after": 5,
+          "branch": false
+        },
+        {
+          "before": 5,
+          "after": 7,
+          "branch": true
+        },
+        {
+          "before": 7,
+          "after": 6,
+          "branch": false
+        },
+        {
+          "before": 6,
+          "after": 4,
+          "branch": true
+        },
+        {
+          "before": 4,
+          "after": 6,
+          "branch": false
+        },
+        {
+          "before": 6,
+          "after": 7,
+          "branch": true
+        },
+        {
+          "before": 7,
+          "after": 5,
+          "branch": false
+        },
+        {
+          "before": 5,
+          "after": 7,
+          "branch": true
+        }
+      ],
+      "final": 7
+    },
+    {
+      "id": "hidden-rule-chain-08-bounded-4",
+      "parent": "hidden-rule-chain-08-bounded-4",
+      "family": "return_to_zero",
+      "depth": 8,
+      "state_class": "bounded",
+      "initial": 0,
+      "steps": [
+        {
+          "guard": 22,
+          "true_arm": 1,
+          "false_arm": 4,
+          "operands": [
+            2,
+            -1
+          ]
+        },
+        {
+          "guard": 48,
+          "true_arm": 6,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 28,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            1
+          ]
+        },
+        {
+          "guard": 34,
+          "true_arm": 5,
+          "false_arm": 1,
+          "operands": [
+            2,
+            1
+          ]
+        },
+        {
+          "guard": 29,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            1,
+            1
+          ]
+        },
+        {
+          "guard": 40,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            0,
+            -1
+          ]
+        },
+        {
+          "guard": 28,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 36,
+          "true_arm": 3,
+          "false_arm": 5,
+          "operands": [
+            0,
+            -2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 0,
+          "after": -2,
+          "branch": true
+        },
+        {
+          "before": -2,
+          "after": 0,
+          "branch": false
+        },
+        {
+          "before": 0,
+          "after": 2,
+          "branch": true
+        },
+        {
+          "before": 2,
+          "after": 0,
+          "branch": false
+        },
+        {
+          "before": 0,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": 0,
+          "branch": false
+        }
+      ],
+      "final": 0
+    },
+    {
+      "id": "hidden-rule-chain-08-wide-1",
+      "parent": "hidden-rule-chain-08-wide-1",
+      "family": "positive_escape",
+      "depth": 8,
+      "state_class": "wide",
+      "initial": 7,
+      "steps": [
+        {
+          "guard": 42,
+          "true_arm": 2,
+          "false_arm": 3,
+          "operands": [
+            2,
+            -1
+          ]
+        },
+        {
+          "guard": 12,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 27,
+          "true_arm": 4,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 17,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 28,
+          "true_arm": 4,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 11,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            1,
+            2
+          ]
+        },
+        {
+          "guard": 27,
+          "true_arm": 3,
+          "false_arm": 4,
+          "operands": [
+            1,
+            -2
+          ]
+        },
+        {
+          "guard": 29,
+          "true_arm": 2,
+          "false_arm": 3,
+          "operands": [
+            -1,
+            -2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 7,
+          "after": 9,
+          "branch": true
+        },
+        {
+          "before": 9,
+          "after": 11,
+          "branch": false
+        },
+        {
+          "before": 11,
+          "after": 13,
+          "branch": true
+        },
+        {
+          "before": 13,
+          "after": 15,
+          "branch": false
+        },
+        {
+          "before": 15,
+          "after": 17,
+          "branch": true
+        },
+        {
+          "before": 17,
+          "after": 19,
+          "branch": false
+        },
+        {
+          "before": 19,
+          "after": 21,
+          "branch": true
+        },
+        {
+          "before": 21,
+          "after": 23,
+          "branch": false
+        }
+      ],
+      "final": 23
+    },
+    {
+      "id": "hidden-rule-chain-08-wide-2",
+      "parent": "hidden-rule-chain-08-wide-2",
+      "family": "negative_escape",
+      "depth": 8,
+      "state_class": "wide",
+      "initial": -7,
+      "steps": [
+        {
+          "guard": 42,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            1
+          ]
+        },
+        {
+          "guard": 31,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 5,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            2,
+            2
+          ]
+        },
+        {
+          "guard": 19,
+          "true_arm": 0,
+          "false_arm": 7,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 29,
+          "true_arm": 3,
+          "false_arm": 4,
+          "operands": [
+            2,
+            1
+          ]
+        },
+        {
+          "guard": 10,
+          "true_arm": 1,
+          "false_arm": 7,
+          "operands": [
+            -1,
+            2
+          ]
+        },
+        {
+          "guard": 38,
+          "true_arm": 6,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 13,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            2,
+            1
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": -7,
+          "after": -9,
+          "branch": false
+        },
+        {
+          "before": -9,
+          "after": -11,
+          "branch": true
+        },
+        {
+          "before": -11,
+          "after": -13,
+          "branch": false
+        },
+        {
+          "before": -13,
+          "after": -15,
+          "branch": true
+        },
+        {
+          "before": -15,
+          "after": -17,
+          "branch": false
+        },
+        {
+          "before": -17,
+          "after": -19,
+          "branch": true
+        },
+        {
+          "before": -19,
+          "after": -21,
+          "branch": false
+        },
+        {
+          "before": -21,
+          "after": -23,
+          "branch": true
+        }
+      ],
+      "final": -23
+    },
+    {
+      "id": "hidden-rule-chain-08-wide-3",
+      "parent": "hidden-rule-chain-08-wide-3",
+      "family": "escape_then_return",
+      "depth": 8,
+      "state_class": "wide",
+      "initial": 7,
+      "steps": [
+        {
+          "guard": 40,
+          "true_arm": 0,
+          "false_arm": 6,
+          "operands": [
+            2,
+            -2
+          ]
+        },
+        {
+          "guard": 30,
+          "true_arm": 3,
+          "false_arm": 0,
+          "operands": [
+            2,
+            0
+          ]
+        },
+        {
+          "guard": 40,
+          "true_arm": 2,
+          "false_arm": 6,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 4,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            0,
+            -2
+          ]
+        },
+        {
+          "guard": 43,
+          "true_arm": 2,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 9,
+          "true_arm": 4,
+          "false_arm": 0,
+          "operands": [
+            0,
+            -2
+          ]
+        },
+        {
+          "guard": 27,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            2,
+            0
+          ]
+        },
+        {
+          "guard": 12,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            2,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 7,
+          "after": 9,
+          "branch": true
+        },
+        {
+          "before": 9,
+          "after": 11,
+          "branch": false
+        },
+        {
+          "before": 11,
+          "after": 13,
+          "branch": true
+        },
+        {
+          "before": 13,
+          "after": 15,
+          "branch": false
+        },
+        {
+          "before": 15,
+          "after": 13,
+          "branch": true
+        },
+        {
+          "before": 13,
+          "after": 11,
+          "branch": false
+        },
+        {
+          "before": 11,
+          "after": 9,
+          "branch": true
+        },
+        {
+          "before": 9,
+          "after": 7,
+          "branch": false
+        }
+      ],
+      "final": 7
+    },
+    {
+      "id": "hidden-rule-chain-08-wide-4",
+      "parent": "hidden-rule-chain-08-wide-4",
+      "family": "signed_escape_then_return",
+      "depth": 8,
+      "state_class": "wide",
+      "initial": -7,
+      "steps": [
+        {
+          "guard": 39,
+          "true_arm": 5,
+          "false_arm": 3,
+          "operands": [
+            1,
+            2
+          ]
+        },
+        {
+          "guard": 52,
+          "true_arm": 3,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            1
+          ]
+        },
+        {
+          "guard": 30,
+          "true_arm": 5,
+          "false_arm": 1,
+          "operands": [
+            2,
+            -2
+          ]
+        },
+        {
+          "guard": 49,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            0,
+            -2
+          ]
+        },
+        {
+          "guard": 41,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 50,
+          "true_arm": 3,
+          "false_arm": 5,
+          "operands": [
+            2,
+            2
+          ]
+        },
+        {
+          "guard": 20,
+          "true_arm": 0,
+          "false_arm": 4,
+          "operands": [
+            0,
+            -2
+          ]
+        },
+        {
+          "guard": 37,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            2,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": -7,
+          "after": 9,
+          "branch": false
+        },
+        {
+          "before": 9,
+          "after": -11,
+          "branch": true
+        },
+        {
+          "before": -11,
+          "after": 13,
+          "branch": false
+        },
+        {
+          "before": 13,
+          "after": -15,
+          "branch": true
+        },
+        {
+          "before": -15,
+          "after": 13,
+          "branch": false
+        },
+        {
+          "before": 13,
+          "after": -11,
+          "branch": true
+        },
+        {
+          "before": -11,
+          "after": 9,
+          "branch": false
+        },
+        {
+          "before": 9,
+          "after": -7,
+          "branch": true
+        }
+      ],
+      "final": -7
+    },
+    {
+      "id": "hidden-rule-chain-16-bounded-1",
+      "parent": "hidden-rule-chain-16-bounded-1",
+      "family": "sign_flip_without_escape",
+      "depth": 16,
+      "state_class": "bounded",
+      "initial": 2,
+      "steps": [
+        {
+          "guard": 14,
+          "true_arm": 7,
+          "false_arm": 4,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 18,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            0,
+            -1
+          ]
+        },
+        {
+          "guard": 32,
+          "true_arm": 6,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 11,
+          "true_arm": 0,
+          "false_arm": 7,
+          "operands": [
+            -2,
+            1
+          ]
+        },
+        {
+          "guard": 29,
+          "true_arm": 3,
+          "false_arm": 4,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 33,
+          "true_arm": 6,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 44,
+          "true_arm": 4,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            1
+          ]
+        },
+        {
+          "guard": 15,
+          "true_arm": 7,
+          "false_arm": 4,
+          "operands": [
+            1,
+            -1
+          ]
+        },
+        {
+          "guard": 18,
+          "true_arm": 4,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 7,
+          "true_arm": 4,
+          "false_arm": 0,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 2,
+          "true_arm": 7,
+          "false_arm": 4,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 38,
+          "true_arm": 5,
+          "false_arm": 0,
+          "operands": [
+            2,
+            2
+          ]
+        },
+        {
+          "guard": 21,
+          "true_arm": 7,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 39,
+          "true_arm": 3,
+          "false_arm": 0,
+          "operands": [
+            0,
+            1
+          ]
+        },
+        {
+          "guard": 17,
+          "true_arm": 7,
+          "false_arm": 4,
+          "operands": [
+            0,
+            0
+          ]
+        },
+        {
+          "guard": 39,
+          "true_arm": 6,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            0
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 2,
+          "after": -2,
+          "branch": false
+        },
+        {
+          "before": -2,
+          "after": 1,
+          "branch": true
+        },
+        {
+          "before": 1,
+          "after": -1,
+          "branch": false
+        },
+        {
+          "before": -1,
+          "after": 0,
+          "branch": true
+        },
+        {
+          "before": 0,
+          "after": 2,
+          "branch": false
+        },
+        {
+          "before": 2,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": 0,
+          "branch": true
+        },
+        {
+          "before": 0,
+          "after": -2,
+          "branch": false
+        },
+        {
+          "before": -2,
+          "after": 1,
+          "branch": true
+        },
+        {
+          "before": 1,
+          "after": -1,
+          "branch": false
+        },
+        {
+          "before": -1,
+          "after": 0,
+          "branch": true
+        },
+        {
+          "before": 0,
+          "after": 2,
+          "branch": false
+        },
+        {
+          "before": 2,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": 0,
+          "branch": true
+        }
+      ],
+      "final": 0
+    },
+    {
+      "id": "hidden-rule-chain-16-bounded-2",
+      "parent": "hidden-rule-chain-16-bounded-2",
+      "family": "subtract_then_cancel",
+      "depth": 16,
+      "state_class": "bounded",
+      "initial": 5,
+      "steps": [
+        {
+          "guard": 52,
+          "true_arm": 2,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 4,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 7,
+          "true_arm": 1,
+          "false_arm": 4,
+          "operands": [
+            1,
+            2
+          ]
+        },
+        {
+          "guard": 15,
+          "true_arm": 4,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 18,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 3,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            1,
+            -2
+          ]
+        },
+        {
+          "guard": 15,
+          "true_arm": 0,
+          "false_arm": 4,
+          "operands": [
+            2,
+            0
+          ]
+        },
+        {
+          "guard": 4,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 50,
+          "true_arm": 0,
+          "false_arm": 6,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 36,
+          "true_arm": 5,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 25,
+          "true_arm": 2,
+          "false_arm": 4,
+          "operands": [
+            0,
+            -2
+          ]
+        },
+        {
+          "guard": 41,
+          "true_arm": 2,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            1
+          ]
+        },
+        {
+          "guard": 6,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            1,
+            2
+          ]
+        },
+        {
+          "guard": 32,
+          "true_arm": 6,
+          "false_arm": 3,
+          "operands": [
+            1,
+            0
+          ]
+        },
+        {
+          "guard": 28,
+          "true_arm": 2,
+          "false_arm": 3,
+          "operands": [
+            2,
+            2
+          ]
+        },
+        {
+          "guard": 53,
+          "true_arm": 5,
+          "false_arm": 2,
+          "operands": [
+            2,
+            -2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 5,
+          "after": 3,
+          "branch": true
+        },
+        {
+          "before": 3,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": -3,
+          "branch": false
+        },
+        {
+          "before": -3,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": 3,
+          "branch": true
+        },
+        {
+          "before": 3,
+          "after": 5,
+          "branch": false
+        },
+        {
+          "before": 5,
+          "after": 3,
+          "branch": true
+        },
+        {
+          "before": 3,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": -3,
+          "branch": false
+        },
+        {
+          "before": -3,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": 3,
+          "branch": true
+        },
+        {
+          "before": 3,
+          "after": 5,
+          "branch": false
+        }
+      ],
+      "final": 5
+    },
+    {
+      "id": "hidden-rule-chain-16-bounded-3",
+      "parent": "hidden-rule-chain-16-bounded-3",
+      "family": "near_boundary_recurrence",
+      "depth": 16,
+      "state_class": "bounded",
+      "initial": 7,
+      "steps": [
+        {
+          "guard": 11,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 43,
+          "true_arm": 2,
+          "false_arm": 3,
+          "operands": [
+            2,
+            1
+          ]
+        },
+        {
+          "guard": 4,
+          "true_arm": 1,
+          "false_arm": 7,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 39,
+          "true_arm": 0,
+          "false_arm": 5,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 44,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            2,
+            1
+          ]
+        },
+        {
+          "guard": 39,
+          "true_arm": 5,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 26,
+          "true_arm": 2,
+          "false_arm": 4,
+          "operands": [
+            2,
+            1
+          ]
+        },
+        {
+          "guard": 42,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 6,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            -1,
+            2
+          ]
+        },
+        {
+          "guard": 34,
+          "true_arm": 0,
+          "false_arm": 3,
+          "operands": [
+            2,
+            1
+          ]
+        },
+        {
+          "guard": 10,
+          "true_arm": 0,
+          "false_arm": 7,
+          "operands": [
+            -1,
+            1
+          ]
+        },
+        {
+          "guard": 45,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 17,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 27,
+          "true_arm": 3,
+          "false_arm": 4,
+          "operands": [
+            2,
+            -1
+          ]
+        },
+        {
+          "guard": 8,
+          "true_arm": 7,
+          "false_arm": 0,
+          "operands": [
+            0,
+            -2
+          ]
+        },
+        {
+          "guard": 43,
+          "true_arm": 2,
+          "false_arm": 4,
+          "operands": [
+            2,
+            1
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 7,
+          "after": 5,
+          "branch": false
+        },
+        {
+          "before": 5,
+          "after": 7,
+          "branch": true
+        },
+        {
+          "before": 7,
+          "after": 6,
+          "branch": false
+        },
+        {
+          "before": 6,
+          "after": 4,
+          "branch": true
+        },
+        {
+          "before": 4,
+          "after": 6,
+          "branch": false
+        },
+        {
+          "before": 6,
+          "after": 7,
+          "branch": true
+        },
+        {
+          "before": 7,
+          "after": 5,
+          "branch": false
+        },
+        {
+          "before": 5,
+          "after": 7,
+          "branch": true
+        },
+        {
+          "before": 7,
+          "after": 5,
+          "branch": false
+        },
+        {
+          "before": 5,
+          "after": 7,
+          "branch": true
+        },
+        {
+          "before": 7,
+          "after": 6,
+          "branch": false
+        },
+        {
+          "before": 6,
+          "after": 4,
+          "branch": true
+        },
+        {
+          "before": 4,
+          "after": 6,
+          "branch": false
+        },
+        {
+          "before": 6,
+          "after": 7,
+          "branch": true
+        },
+        {
+          "before": 7,
+          "after": 5,
+          "branch": false
+        },
+        {
+          "before": 5,
+          "after": 7,
+          "branch": true
+        }
+      ],
+      "final": 7
+    },
+    {
+      "id": "hidden-rule-chain-16-bounded-4",
+      "parent": "hidden-rule-chain-16-bounded-4",
+      "family": "return_to_zero",
+      "depth": 16,
+      "state_class": "bounded",
+      "initial": 0,
+      "steps": [
+        {
+          "guard": 1,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 42,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            2,
+            -2
+          ]
+        },
+        {
+          "guard": 4,
+          "true_arm": 0,
+          "false_arm": 4,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 2,
+          "true_arm": 7,
+          "false_arm": 0,
+          "operands": [
+            0,
+            -2
+          ]
+        },
+        {
+          "guard": 51,
+          "true_arm": 0,
+          "false_arm": 5,
+          "operands": [
+            2,
+            -1
+          ]
+        },
+        {
+          "guard": 32,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            0,
+            -1
+          ]
+        },
+        {
+          "guard": 34,
+          "true_arm": 1,
+          "false_arm": 3,
+          "operands": [
+            0,
+            1
+          ]
+        },
+        {
+          "guard": 51,
+          "true_arm": 3,
+          "false_arm": 5,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 30,
+          "true_arm": 2,
+          "false_arm": 6,
+          "operands": [
+            0,
+            -2
+          ]
+        },
+        {
+          "guard": 39,
+          "true_arm": 3,
+          "false_arm": 0,
+          "operands": [
+            2,
+            -1
+          ]
+        },
+        {
+          "guard": 26,
+          "true_arm": 2,
+          "false_arm": 3,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 38,
+          "true_arm": 6,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 1,
+          "true_arm": 0,
+          "false_arm": 4,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 5,
+          "true_arm": 0,
+          "false_arm": 4,
+          "operands": [
+            0,
+            0
+          ]
+        },
+        {
+          "guard": 7,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            1,
+            2
+          ]
+        },
+        {
+          "guard": 11,
+          "true_arm": 7,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -1
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 0,
+          "after": -2,
+          "branch": true
+        },
+        {
+          "before": -2,
+          "after": 0,
+          "branch": false
+        },
+        {
+          "before": 0,
+          "after": 2,
+          "branch": true
+        },
+        {
+          "before": 2,
+          "after": 0,
+          "branch": false
+        },
+        {
+          "before": 0,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": 0,
+          "branch": false
+        },
+        {
+          "before": 0,
+          "after": -2,
+          "branch": true
+        },
+        {
+          "before": -2,
+          "after": 0,
+          "branch": false
+        },
+        {
+          "before": 0,
+          "after": 2,
+          "branch": true
+        },
+        {
+          "before": 2,
+          "after": 0,
+          "branch": false
+        },
+        {
+          "before": 0,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": 1,
+          "branch": false
+        },
+        {
+          "before": 1,
+          "after": -1,
+          "branch": true
+        },
+        {
+          "before": -1,
+          "after": 0,
+          "branch": false
+        }
+      ],
+      "final": 0
+    },
+    {
+      "id": "hidden-rule-chain-16-wide-1",
+      "parent": "hidden-rule-chain-16-wide-1",
+      "family": "positive_escape",
+      "depth": 16,
+      "state_class": "wide",
+      "initial": 7,
+      "steps": [
+        {
+          "guard": 42,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 7,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            2,
+            -2
+          ]
+        },
+        {
+          "guard": 45,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 49,
+          "true_arm": 6,
+          "false_arm": 0,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 33,
+          "true_arm": 0,
+          "false_arm": 3,
+          "operands": [
+            2,
+            -1
+          ]
+        },
+        {
+          "guard": 9,
+          "true_arm": 7,
+          "false_arm": 1,
+          "operands": [
+            1,
+            -2
+          ]
+        },
+        {
+          "guard": 51,
+          "true_arm": 2,
+          "false_arm": 1,
+          "operands": [
+            2,
+            -1
+          ]
+        },
+        {
+          "guard": 17,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 46,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 31,
+          "true_arm": 6,
+          "false_arm": 2,
+          "operands": [
+            1,
+            2
+          ]
+        },
+        {
+          "guard": 42,
+          "true_arm": 4,
+          "false_arm": 3,
+          "operands": [
+            2,
+            -2
+          ]
+        },
+        {
+          "guard": 10,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            1,
+            -2
+          ]
+        },
+        {
+          "guard": 36,
+          "true_arm": 0,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 44,
+          "true_arm": 3,
+          "false_arm": 4,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 42,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            2,
+            2
+          ]
+        },
+        {
+          "guard": 2,
+          "true_arm": 7,
+          "false_arm": 1,
+          "operands": [
+            1,
+            -2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 7,
+          "after": 9,
+          "branch": true
+        },
+        {
+          "before": 9,
+          "after": 11,
+          "branch": false
+        },
+        {
+          "before": 11,
+          "after": 13,
+          "branch": true
+        },
+        {
+          "before": 13,
+          "after": 15,
+          "branch": false
+        },
+        {
+          "before": 15,
+          "after": 17,
+          "branch": true
+        },
+        {
+          "before": 17,
+          "after": 19,
+          "branch": false
+        },
+        {
+          "before": 19,
+          "after": 21,
+          "branch": true
+        },
+        {
+          "before": 21,
+          "after": 23,
+          "branch": false
+        },
+        {
+          "before": 23,
+          "after": 25,
+          "branch": true
+        },
+        {
+          "before": 25,
+          "after": 27,
+          "branch": false
+        },
+        {
+          "before": 27,
+          "after": 29,
+          "branch": true
+        },
+        {
+          "before": 29,
+          "after": 31,
+          "branch": false
+        },
+        {
+          "before": 31,
+          "after": 29,
+          "branch": true
+        },
+        {
+          "before": 29,
+          "after": 31,
+          "branch": false
+        },
+        {
+          "before": 31,
+          "after": 29,
+          "branch": true
+        },
+        {
+          "before": 29,
+          "after": 31,
+          "branch": false
+        }
+      ],
+      "final": 31
+    },
+    {
+      "id": "hidden-rule-chain-16-wide-2",
+      "parent": "hidden-rule-chain-16-wide-2",
+      "family": "negative_escape",
+      "depth": 16,
+      "state_class": "wide",
+      "initial": -7,
+      "steps": [
+        {
+          "guard": 38,
+          "true_arm": 5,
+          "false_arm": 2,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 15,
+          "true_arm": 1,
+          "false_arm": 7,
+          "operands": [
+            2,
+            0
+          ]
+        },
+        {
+          "guard": 39,
+          "true_arm": 3,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 9,
+          "true_arm": 0,
+          "false_arm": 7,
+          "operands": [
+            1,
+            -2
+          ]
+        },
+        {
+          "guard": 11,
+          "true_arm": 7,
+          "false_arm": 1,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 3,
+          "true_arm": 1,
+          "false_arm": 7,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 27,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            1,
+            -2
+          ]
+        },
+        {
+          "guard": 0,
+          "true_arm": 0,
+          "false_arm": 7,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 28,
+          "true_arm": 3,
+          "false_arm": 4,
+          "operands": [
+            2,
+            -2
+          ]
+        },
+        {
+          "guard": 0,
+          "true_arm": 0,
+          "false_arm": 4,
+          "operands": [
+            2,
+            -2
+          ]
+        },
+        {
+          "guard": 24,
+          "true_arm": 4,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 4,
+          "true_arm": 1,
+          "false_arm": 4,
+          "operands": [
+            -1,
+            2
+          ]
+        },
+        {
+          "guard": 45,
+          "true_arm": 4,
+          "false_arm": 2,
+          "operands": [
+            2,
+            1
+          ]
+        },
+        {
+          "guard": 22,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            2,
+            -1
+          ]
+        },
+        {
+          "guard": 42,
+          "true_arm": 3,
+          "false_arm": 4,
+          "operands": [
+            1,
+            -2
+          ]
+        },
+        {
+          "guard": 7,
+          "true_arm": 0,
+          "false_arm": 7,
+          "operands": [
+            -1,
+            -2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": -7,
+          "after": -9,
+          "branch": false
+        },
+        {
+          "before": -9,
+          "after": -11,
+          "branch": true
+        },
+        {
+          "before": -11,
+          "after": -13,
+          "branch": false
+        },
+        {
+          "before": -13,
+          "after": -15,
+          "branch": true
+        },
+        {
+          "before": -15,
+          "after": -17,
+          "branch": false
+        },
+        {
+          "before": -17,
+          "after": -19,
+          "branch": true
+        },
+        {
+          "before": -19,
+          "after": -21,
+          "branch": false
+        },
+        {
+          "before": -21,
+          "after": -23,
+          "branch": true
+        },
+        {
+          "before": -23,
+          "after": -25,
+          "branch": false
+        },
+        {
+          "before": -25,
+          "after": -27,
+          "branch": true
+        },
+        {
+          "before": -27,
+          "after": -29,
+          "branch": false
+        },
+        {
+          "before": -29,
+          "after": -31,
+          "branch": true
+        },
+        {
+          "before": -31,
+          "after": -29,
+          "branch": false
+        },
+        {
+          "before": -29,
+          "after": -31,
+          "branch": true
+        },
+        {
+          "before": -31,
+          "after": -29,
+          "branch": false
+        },
+        {
+          "before": -29,
+          "after": -31,
+          "branch": true
+        }
+      ],
+      "final": -31
+    },
+    {
+      "id": "hidden-rule-chain-16-wide-3",
+      "parent": "hidden-rule-chain-16-wide-3",
+      "family": "escape_then_return",
+      "depth": 16,
+      "state_class": "wide",
+      "initial": 7,
+      "steps": [
+        {
+          "guard": 45,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 35,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            2,
+            2
+          ]
+        },
+        {
+          "guard": 34,
+          "true_arm": 2,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 32,
+          "true_arm": 0,
+          "false_arm": 2,
+          "operands": [
+            1,
+            2
+          ]
+        },
+        {
+          "guard": 34,
+          "true_arm": 0,
+          "false_arm": 3,
+          "operands": [
+            2,
+            -1
+          ]
+        },
+        {
+          "guard": 15,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            2,
+            -2
+          ]
+        },
+        {
+          "guard": 39,
+          "true_arm": 2,
+          "false_arm": 6,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 12,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 49,
+          "true_arm": 0,
+          "false_arm": 2,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 37,
+          "true_arm": 6,
+          "false_arm": 2,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 52,
+          "true_arm": 0,
+          "false_arm": 6,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 5,
+          "true_arm": 7,
+          "false_arm": 1,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 25,
+          "true_arm": 4,
+          "false_arm": 3,
+          "operands": [
+            2,
+            -2
+          ]
+        },
+        {
+          "guard": 30,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            2,
+            -2
+          ]
+        },
+        {
+          "guard": 24,
+          "true_arm": 2,
+          "false_arm": 4,
+          "operands": [
+            1,
+            -2
+          ]
+        },
+        {
+          "guard": 5,
+          "true_arm": 4,
+          "false_arm": 1,
+          "operands": [
+            -1,
+            2
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": 7,
+          "after": 9,
+          "branch": true
+        },
+        {
+          "before": 9,
+          "after": 11,
+          "branch": false
+        },
+        {
+          "before": 11,
+          "after": 13,
+          "branch": true
+        },
+        {
+          "before": 13,
+          "after": 15,
+          "branch": false
+        },
+        {
+          "before": 15,
+          "after": 17,
+          "branch": true
+        },
+        {
+          "before": 17,
+          "after": 19,
+          "branch": false
+        },
+        {
+          "before": 19,
+          "after": 21,
+          "branch": true
+        },
+        {
+          "before": 21,
+          "after": 23,
+          "branch": false
+        },
+        {
+          "before": 23,
+          "after": 21,
+          "branch": true
+        },
+        {
+          "before": 21,
+          "after": 19,
+          "branch": false
+        },
+        {
+          "before": 19,
+          "after": 17,
+          "branch": true
+        },
+        {
+          "before": 17,
+          "after": 15,
+          "branch": false
+        },
+        {
+          "before": 15,
+          "after": 13,
+          "branch": true
+        },
+        {
+          "before": 13,
+          "after": 11,
+          "branch": false
+        },
+        {
+          "before": 11,
+          "after": 9,
+          "branch": true
+        },
+        {
+          "before": 9,
+          "after": 7,
+          "branch": false
+        }
+      ],
+      "final": 7
+    },
+    {
+      "id": "hidden-rule-chain-16-wide-4",
+      "parent": "hidden-rule-chain-16-wide-4",
+      "family": "signed_escape_then_return",
+      "depth": 16,
+      "state_class": "wide",
+      "initial": -7,
+      "steps": [
+        {
+          "guard": 11,
+          "true_arm": 0,
+          "false_arm": 4,
+          "operands": [
+            2,
+            2
+          ]
+        },
+        {
+          "guard": 34,
+          "true_arm": 3,
+          "false_arm": 1,
+          "operands": [
+            2,
+            -2
+          ]
+        },
+        {
+          "guard": 30,
+          "true_arm": 5,
+          "false_arm": 1,
+          "operands": [
+            2,
+            0
+          ]
+        },
+        {
+          "guard": 31,
+          "true_arm": 1,
+          "false_arm": 0,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 20,
+          "true_arm": 7,
+          "false_arm": 4,
+          "operands": [
+            0,
+            2
+          ]
+        },
+        {
+          "guard": 52,
+          "true_arm": 3,
+          "false_arm": 5,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 33,
+          "true_arm": 5,
+          "false_arm": 3,
+          "operands": [
+            2,
+            2
+          ]
+        },
+        {
+          "guard": 36,
+          "true_arm": 1,
+          "false_arm": 5,
+          "operands": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "guard": 14,
+          "true_arm": 1,
+          "false_arm": 4,
+          "operands": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "guard": 33,
+          "true_arm": 1,
+          "false_arm": 6,
+          "operands": [
+            2,
+            0
+          ]
+        },
+        {
+          "guard": 40,
+          "true_arm": 5,
+          "false_arm": 1,
+          "operands": [
+            -2,
+            2
+          ]
+        },
+        {
+          "guard": 52,
+          "true_arm": 1,
+          "false_arm": 3,
+          "operands": [
+            -1,
+            2
+          ]
+        },
+        {
+          "guard": 40,
+          "true_arm": 5,
+          "false_arm": 3,
+          "operands": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "guard": 52,
+          "true_arm": 3,
+          "false_arm": 2,
+          "operands": [
+            2,
+            0
+          ]
+        },
+        {
+          "guard": 11,
+          "true_arm": 0,
+          "false_arm": 4,
+          "operands": [
+            -2,
+            0
+          ]
+        },
+        {
+          "guard": 33,
+          "true_arm": 1,
+          "false_arm": 3,
+          "operands": [
+            2,
+            0
+          ]
+        }
+      ],
+      "trace": [
+        {
+          "before": -7,
+          "after": 9,
+          "branch": false
+        },
+        {
+          "before": 9,
+          "after": -11,
+          "branch": true
+        },
+        {
+          "before": -11,
+          "after": 13,
+          "branch": false
+        },
+        {
+          "before": 13,
+          "after": -15,
+          "branch": true
+        },
+        {
+          "before": -15,
+          "after": 17,
+          "branch": false
+        },
+        {
+          "before": 17,
+          "after": -19,
+          "branch": true
+        },
+        {
+          "before": -19,
+          "after": 21,
+          "branch": false
+        },
+        {
+          "before": 21,
+          "after": -23,
+          "branch": true
+        },
+        {
+          "before": -23,
+          "after": 21,
+          "branch": false
+        },
+        {
+          "before": 21,
+          "after": -19,
+          "branch": true
+        },
+        {
+          "before": -19,
+          "after": 17,
+          "branch": false
+        },
+        {
+          "before": 17,
+          "after": -15,
+          "branch": true
+        },
+        {
+          "before": -15,
+          "after": 13,
+          "branch": false
+        },
+        {
+          "before": 13,
+          "after": -11,
+          "branch": true
+        },
+        {
+          "before": -11,
+          "after": 9,
+          "branch": false
+        },
+        {
+          "before": 9,
+          "after": -7,
+          "branch": true
+        }
+      ],
+      "final": -7
+    }
+  ]
+}
