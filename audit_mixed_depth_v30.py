@@ -26,7 +26,12 @@ def semantically_equal(p,q):
 def run(a):
     import torch
     from neural_mixed_depth_story_v30 import collate,choose_dynamic,choose_at_depth
-    from train_neural_mixed_depth_v30 import load_model
+    if a.temporal_precedence:
+        from train_neural_temporal_precedence_v34 import load_model
+    elif a.temporal_anchor:
+        from train_neural_temporal_anchor_v33 import load_model
+    else:
+        from train_neural_mixed_depth_v30 import load_model
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
     c,w=process_time(),perf_counter()
     data=a.fixture.read_bytes()
@@ -35,6 +40,8 @@ def run(a):
     if len(rows)!=40 or len({r['text'] for r in rows})!=40:raise ValueError('unexpected independent inventory')
     net,cfg=load_model(a.weights)
     if cfg['seed']!=a.seed:raise ValueError('seed mismatch')
+    anchor_mode=a.temporal_anchor or a.temporal_precedence
+    permutation_panel=all('event_order' in r for r in rows)
     cnt=[0];dynamic_ms=[];static_ms=[]
     def hook(*_):
         cnt[0]+=1
@@ -71,16 +78,52 @@ def run(a):
                         planned=p is not None,exact_plan=p==gold,equivalent_plan=good,answer_offline=numeric,
                         known_depth_equivalent=semantically_equal(known,gold),
                         known_depth_answer_offline=bool(known and replay(known,digits)[-1]==r['answer']))
-                for key in ('total',f'depth{truth}'):
+                anchor_ok=None
+                if anchor_mode:
+                    # Read labels only after both forwards and the committed plan.
+                    label=r.get('anchor_index',gold[-1])
+                    if type(label) is not int or label!=gold[-1] or not 0<=label<len(digits):
+                        raise ValueError('anchor is not the last included physical operand')
+                    anchor=int(out[True]['anchor_logits'][0].argmax())
+                    anchor_ok=anchor==label
+                    c1['anchor_correct']=anchor_ok
+                    c1['depth_and_anchor_correct']=anchor_ok and prediction==truth
+                rank_ok=None
+                ordered_values=None
+                if permutation_panel:
+                    order=r['event_order']
+                    if (len(order)!=4 or len(set(order))!=4 or any(type(i) is not int or not 0<=i<len(digits) for i in order)
+                        or list(gold[::2])!=order[:truth+1]):
+                        raise ValueError('chronological annotation differs')
+                    ordered_values=[digits[i] for i in order]
+                    if a.temporal_precedence:
+                        scores=out[True]['precedence_logits'][0]
+                        sides=[float(scores[i,j])>0 for k,i in enumerate(order) for j in order[k+1:]]
+                        rank_ok=all(sides)
+                        c1.update(precedence_edges=6,precedence_correct=sum(sides),precedence_all=rank_ok)
+                keys=['total',f'depth{truth}']
+                if anchor_mode and 'family' in r:
+                    keys.append('family:'+r['family'])
+                for key in keys:
                     counts[key].update(c1)
-                groups[r['parent']].append((truth,prediction==truth,good,digits))
+                groups[r['parent']].append((truth,prediction==truth,good,digits,anchor_ok,rank_ok,ordered_values,r['answer'],gold[1::2]))
                 details.append(dict(id=r['id'],predicted_depth=prediction,actual_steps=steps[True],
                                     predicted_plan=p,correct_depth=prediction==truth,**c1))
     finally:handle.remove()
-    if len(groups)!=20 or any(len(v)!=2 or {r[0] for r in v}!={2,3} or v[0][3]!=v[1][3] for v in groups.values()):
+    if len(groups)!=20 or any(len(v)!=2 for v in groups.values()):
         raise ValueError('unexpected paired scope')
+    if permutation_panel:
+        if any(v[0][0]!=v[1][0] or v[0][6:]!=v[1][6:] for v in groups.values()):
+            raise ValueError('permuting a story changed its chronology or task')
+        if a.temporal_precedence:
+            counts['total']['pairs_both_precedence']=sum(all(r[5] for r in v) for v in groups.values())
+    elif any({r[0] for r in v}!={2,3} or v[0][3]!=v[1][3] for v in groups.values()):
+        raise ValueError('unexpected temporal-cutoff scope')
     counts['total']['pairs_both_depths']=sum(all(r[1] for r in v) for v in groups.values())
     counts['total']['pairs_both_plans']=sum(all(r[2] for r in v) for v in groups.values())
+    if anchor_mode:
+        counts['total']['pairs_both_anchors']=sum(all(r[4] for r in v) for v in groups.values())
+        counts['total']['pairs_depths_and_anchors']=sum(all(r[1] and r[4] for r in v) for v in groups.values())
     actual=dict(dynamic_median_ms=median(dynamic_ms),static_median_ms=median(static_ms),
                 dynamic_total_forward_ms=sum(dynamic_ms),static_total_forward_ms=sum(static_ms))
     if a.out.exists():raise FileExistsError(a.out)
@@ -98,5 +141,8 @@ if __name__=='__main__':
     p.add_argument('--fixture',type=Path,required=True)
     p.add_argument('--fixture-sha',required=True)
     p.add_argument('--out',type=Path,required=True)
+    modes=p.add_mutually_exclusive_group()
+    modes.add_argument('--temporal-anchor',action='store_true')
+    modes.add_argument('--temporal-precedence',action='store_true')
     p.add_argument('--threads',type=int,choices=(1,),default=1)
     run(p.parse_args())

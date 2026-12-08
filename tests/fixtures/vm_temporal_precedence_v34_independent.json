@@ -1,0 +1,924 @@
+{
+  "rows": [
+    {
+      "id": "temporal-precedence-v34-held-01-a",
+      "parent": "temporal-precedence-v34-held-01",
+      "family": "dated_checkpoints",
+      "text": "When the station opened, the cabinet held 16 valve collars. Before breakfast, a supply cart delivered 7 collars to the cabinet. At the lunch check a mechanic took 5 from the cabinet. Late in the afternoon, a runner put 4 new collars in the cabinet. How many collars were in the cabinet immediately after the lunch withdrawal?",
+      "event_order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "depth": 2,
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        2
+      ],
+      "answer": 18
+    },
+    {
+      "id": "temporal-precedence-v34-held-01-b",
+      "parent": "temporal-precedence-v34-held-01",
+      "family": "dated_checkpoints",
+      "text": "Late in the afternoon, a runner put 4 new collars in the cabinet. When the station opened, the cabinet held 16 valve collars. At the lunch check a mechanic took 5 from the cabinet. Before breakfast, a supply cart delivered 7 collars to the cabinet. How many collars were in the cabinet immediately after the lunch withdrawal?",
+      "event_order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "depth": 2,
+      "anchor_index": 2,
+      "plan": [
+        1,
+        "+",
+        3,
+        "-",
+        2
+      ],
+      "answer": 18
+    },
+    {
+      "id": "temporal-precedence-v34-held-02-a",
+      "parent": "temporal-precedence-v34-held-02",
+      "family": "dated_checkpoints",
+      "text": "In the morning a crew took 8 bands out of the trolley. At opening the ribbon trolley had 20 label bands. In the evening an organizer took 3 bands from the trolley. At lunch another crew brought 6 bands to the trolley. How many bands remained after the organizer’s evening visit?",
+      "event_order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "depth": 3,
+      "anchor_index": 2,
+      "plan": [
+        1,
+        "-",
+        0,
+        "+",
+        3,
+        "-",
+        2
+      ],
+      "answer": 15
+    },
+    {
+      "id": "temporal-precedence-v34-held-02-b",
+      "parent": "temporal-precedence-v34-held-02",
+      "family": "dated_checkpoints",
+      "text": "At lunch another crew brought 6 bands to the trolley. In the evening an organizer took 3 bands from the trolley. In the morning a crew took 8 bands out of the trolley. At opening the ribbon trolley had 20 label bands. How many bands remained after the organizer’s evening visit?",
+      "event_order": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "depth": 3,
+      "anchor_index": 1,
+      "plan": [
+        3,
+        "-",
+        2,
+        "+",
+        0,
+        "-",
+        1
+      ],
+      "answer": 15
+    },
+    {
+      "id": "temporal-precedence-v34-held-03-a",
+      "parent": "temporal-precedence-v34-held-03",
+      "family": "dated_checkpoints",
+      "text": "At dawn there were 5 trays ready to carry bobbins. During loading, each tray received 6 bobbins. Right after loading the manager set 4 loose bobbins beside the trays for the truck. Once the truck stopped at the rehearsal hall, the instructor took 7 bobbins from its supply. An unrelated practice basket of 9 markers remained at the hall. How many bobbins were available once the loose ones had been set out, before the truck made its stop?",
+      "event_order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "depth": 2,
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "*",
+        1,
+        "+",
+        2
+      ],
+      "answer": 34
+    },
+    {
+      "id": "temporal-precedence-v34-held-03-b",
+      "parent": "temporal-precedence-v34-held-03",
+      "family": "dated_checkpoints",
+      "text": "Right after loading the manager set 4 loose bobbins beside the trays for the truck. At dawn there were 5 trays ready to carry bobbins. Once the truck stopped at the rehearsal hall, the instructor took 7 bobbins from its supply. During loading, each tray received 6 bobbins. An unrelated practice basket of 9 markers remained at the hall. How many bobbins were available once the loose ones had been set out, before the truck made its stop?",
+      "event_order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "depth": 2,
+      "anchor_index": 0,
+      "plan": [
+        1,
+        "*",
+        3,
+        "+",
+        0
+      ],
+      "answer": 34
+    },
+    {
+      "id": "temporal-precedence-v34-held-04-a",
+      "parent": "temporal-precedence-v34-held-04",
+      "family": "dated_checkpoints",
+      "text": "At the beginning of assembly, one model packet contains 8 yellow clips. At the later quality check, the inspector removes 7 clips from the packed stock in all. In the preparation step each model packet also gets 5 red clips. At packing, the operator prepares 4 identical complete packets of that mix. How many clips are left in the packed stock after the quality check?",
+      "event_order": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "depth": 3,
+      "anchor_index": 1,
+      "plan": [
+        0,
+        "+",
+        2,
+        "*",
+        3,
+        "-",
+        1
+      ],
+      "answer": 45
+    },
+    {
+      "id": "temporal-precedence-v34-held-04-b",
+      "parent": "temporal-precedence-v34-held-04",
+      "family": "dated_checkpoints",
+      "text": "At the later quality check, the inspector removes 7 clips from the packed stock in all. At packing, the operator prepares 4 identical complete packets of that mix. At the beginning of assembly, one model packet contains 8 yellow clips. In the preparation step each model packet also gets 5 red clips. How many clips are left in the packed stock after the quality check?",
+      "event_order": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "depth": 3,
+      "anchor_index": 0,
+      "plan": [
+        2,
+        "+",
+        3,
+        "*",
+        1,
+        "-",
+        0
+      ],
+      "answer": 45
+    },
+    {
+      "id": "temporal-precedence-v34-held-05-a",
+      "parent": "temporal-precedence-v34-held-05",
+      "family": "dated_checkpoints",
+      "text": "At the bay, the first loading task places 5 shelves on every cart. Just after loading, a runner adds 4 loose hose caps to the cart supply. Before loading, a cart crew readies 3 empty platform carts. The next loading task puts 6 hose caps on every counted shelf. What is the total hose-cap count when loading ends, before the runner’s addition?",
+      "event_order": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "depth": 2,
+      "anchor_index": 3,
+      "plan": [
+        2,
+        "*",
+        0,
+        "*",
+        3
+      ],
+      "answer": 90
+    },
+    {
+      "id": "temporal-precedence-v34-held-05-b",
+      "parent": "temporal-precedence-v34-held-05",
+      "family": "dated_checkpoints",
+      "text": "Just after loading, a runner adds 4 loose hose caps to the cart supply. Before loading, a cart crew readies 3 empty platform carts. The next loading task puts 6 hose caps on every counted shelf. At the bay, the first loading task places 5 shelves on every cart. What is the total hose-cap count when loading ends, before the runner’s addition?",
+      "event_order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "depth": 2,
+      "anchor_index": 2,
+      "plan": [
+        1,
+        "*",
+        3,
+        "*",
+        2
+      ],
+      "answer": 90
+    },
+    {
+      "id": "temporal-precedence-v34-held-06-a",
+      "parent": "temporal-precedence-v34-held-06",
+      "family": "relative_event_cues",
+      "text": "Before anyone touched the batch, the sample rack held 18 glass rings. At sealing, which came before dispatch, stores brought 5 new rings to the rack. At the microscope check, which came before sealing, the inspector removed 6 rings from the rack. At dispatch, the clerk took 4 rings from the rack. How many glass rings were on the rack after dispatch?",
+      "event_order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "depth": 3,
+      "anchor_index": 3,
+      "plan": [
+        0,
+        "-",
+        2,
+        "+",
+        1,
+        "-",
+        3
+      ],
+      "answer": 13
+    },
+    {
+      "id": "temporal-precedence-v34-held-06-b",
+      "parent": "temporal-precedence-v34-held-06",
+      "family": "relative_event_cues",
+      "text": "At dispatch, the clerk took 4 rings from the rack. At the microscope check, which came before sealing, the inspector removed 6 rings from the rack. At sealing, which came before dispatch, stores brought 5 new rings to the rack. Before anyone touched the batch, the sample rack held 18 glass rings. How many glass rings were on the rack after dispatch?",
+      "event_order": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "depth": 3,
+      "anchor_index": 0,
+      "plan": [
+        3,
+        "-",
+        1,
+        "+",
+        2,
+        "-",
+        0
+      ],
+      "answer": 13
+    },
+    {
+      "id": "temporal-precedence-v34-held-07-a",
+      "parent": "temporal-precedence-v34-held-07",
+      "family": "relative_event_cues",
+      "text": "The packing recess started out with 14 spool keys. A courier put 7 spool keys into the recess just before the loom check. At the loom check, a fitter put 5 more spool keys into the recess. After the loom check, a worker took 3 spool keys from the recess. The other recess contained 9 old keys that were never used. How many spool keys were there immediately after the fitter replenished the recess?",
+      "event_order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "depth": 2,
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "+",
+        1,
+        "+",
+        2
+      ],
+      "answer": 26
+    },
+    {
+      "id": "temporal-precedence-v34-held-07-b",
+      "parent": "temporal-precedence-v34-held-07",
+      "family": "relative_event_cues",
+      "text": "At the loom check, a fitter put 5 more spool keys into the recess. After the loom check, a worker took 3 spool keys from the recess. A courier put 7 spool keys into the recess just before the loom check. The packing recess started out with 14 spool keys. The other recess contained 9 old keys that were never used. How many spool keys were there immediately after the fitter replenished the recess?",
+      "event_order": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "depth": 2,
+      "anchor_index": 0,
+      "plan": [
+        3,
+        "+",
+        2,
+        "+",
+        0
+      ],
+      "answer": 26
+    },
+    {
+      "id": "temporal-precedence-v34-held-08-a",
+      "parent": "temporal-precedence-v34-held-08",
+      "family": "relative_event_cues",
+      "text": "During registration, before the return clerk arrived, a sampler took 4 more from the cart. During the plate-change, which preceded registration, the printer took 8 squares off the cart. The return clerk put 6 squares on the cart at the final stop. The print cart began with 23 steel squares. How many steel squares were on the print cart after the final stop?",
+      "event_order": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "depth": 3,
+      "anchor_index": 2,
+      "plan": [
+        3,
+        "-",
+        1,
+        "-",
+        0,
+        "+",
+        2
+      ],
+      "answer": 17
+    },
+    {
+      "id": "temporal-precedence-v34-held-08-b",
+      "parent": "temporal-precedence-v34-held-08",
+      "family": "relative_event_cues",
+      "text": "During the plate-change, which preceded registration, the printer took 8 squares off the cart. The print cart began with 23 steel squares. The return clerk put 6 squares on the cart at the final stop. During registration, before the return clerk arrived, a sampler took 4 more from the cart. How many steel squares were on the print cart after the final stop?",
+      "event_order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "depth": 3,
+      "anchor_index": 2,
+      "plan": [
+        1,
+        "-",
+        0,
+        "-",
+        3,
+        "+",
+        2
+      ],
+      "answer": 17
+    },
+    {
+      "id": "temporal-precedence-v34-held-09-a",
+      "parent": "temporal-precedence-v34-held-09",
+      "family": "relative_event_cues",
+      "text": "Before editing, the stencil set used 12 cutouts. At approval, the editor put 4 new cutouts into the set. The correction that preceded approval removed 5 cutouts from the set. After approval, the shop prepared 3 full copies of the approved set in total. How many cutouts were in the set at approval, before copying?",
+      "event_order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "depth": 2,
+      "anchor_index": 1,
+      "plan": [
+        0,
+        "-",
+        2,
+        "+",
+        1
+      ],
+      "answer": 11
+    },
+    {
+      "id": "temporal-precedence-v34-held-09-b",
+      "parent": "temporal-precedence-v34-held-09",
+      "family": "relative_event_cues",
+      "text": "After approval, the shop prepared 3 full copies of the approved set in total. Before editing, the stencil set used 12 cutouts. The correction that preceded approval removed 5 cutouts from the set. At approval, the editor put 4 new cutouts into the set. How many cutouts were in the set at approval, before copying?",
+      "event_order": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "depth": 2,
+      "anchor_index": 3,
+      "plan": [
+        1,
+        "-",
+        2,
+        "+",
+        3
+      ],
+      "answer": 11
+    },
+    {
+      "id": "temporal-precedence-v34-held-10-a",
+      "parent": "temporal-precedence-v34-held-10",
+      "family": "relative_event_cues",
+      "text": "During review, before duplication, the maker took 4 leaves out. The mounting frame started with 16 spacer leaves. After review, the maker prepared 5 identical frames at the reviewed count. A delivery before review added 3 leaves to the mounting frame. How many leaves were used in the identical frames altogether?",
+      "event_order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "depth": 3,
+      "anchor_index": 2,
+      "plan": [
+        1,
+        "+",
+        3,
+        "-",
+        0,
+        "*",
+        2
+      ],
+      "answer": 75
+    },
+    {
+      "id": "temporal-precedence-v34-held-10-b",
+      "parent": "temporal-precedence-v34-held-10",
+      "family": "relative_event_cues",
+      "text": "The mounting frame started with 16 spacer leaves. A delivery before review added 3 leaves to the mounting frame. During review, before duplication, the maker took 4 leaves out. After review, the maker prepared 5 identical frames at the reviewed count. How many leaves were used in the identical frames altogether?",
+      "event_order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "depth": 3,
+      "anchor_index": 3,
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        2,
+        "*",
+        3
+      ],
+      "answer": 75
+    },
+    {
+      "id": "temporal-precedence-v34-held-11-a",
+      "parent": "temporal-precedence-v34-held-11",
+      "family": "checkpoint_alias",
+      "text": "The tie box held 15 cable trims at opening. At inspection the keeper withdrew 6 trims from the tie box. A worker transferred 8 trims into the tie box before inspection. A runner’s later return put 4 new trims into the tie box. The white slip count means the balance immediately after inspection and before the runner returned. How many trims were in the box at the white slip count?",
+      "event_order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "depth": 2,
+      "anchor_index": 1,
+      "plan": [
+        0,
+        "+",
+        2,
+        "-",
+        1
+      ],
+      "answer": 17
+    },
+    {
+      "id": "temporal-precedence-v34-held-11-b",
+      "parent": "temporal-precedence-v34-held-11",
+      "family": "checkpoint_alias",
+      "text": "A runner’s later return put 4 new trims into the tie box. A worker transferred 8 trims into the tie box before inspection. The tie box held 15 cable trims at opening. At inspection the keeper withdrew 6 trims from the tie box. The white slip count means the balance immediately after inspection and before the runner returned. How many trims were in the box at the white slip count?",
+      "event_order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "depth": 2,
+      "anchor_index": 3,
+      "plan": [
+        2,
+        "+",
+        1,
+        "-",
+        3
+      ],
+      "answer": 17
+    },
+    {
+      "id": "temporal-precedence-v34-held-12-a",
+      "parent": "temporal-precedence-v34-held-12",
+      "family": "checkpoint_alias",
+      "text": "An early customer bought 9 plug seals from the varnish desk. At the restock, the clerk placed 7 new plug seals on the varnish desk. A later customer took 5 plug seals from that desk. The varnish desk held 24 plug seals at opening. The dusk stamp records the balance after the later customer. How many plug seals were on the desk at the dusk stamp?",
+      "event_order": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "depth": 3,
+      "anchor_index": 2,
+      "plan": [
+        3,
+        "-",
+        0,
+        "+",
+        1,
+        "-",
+        2
+      ],
+      "answer": 17
+    },
+    {
+      "id": "temporal-precedence-v34-held-12-b",
+      "parent": "temporal-precedence-v34-held-12",
+      "family": "checkpoint_alias",
+      "text": "A later customer took 5 plug seals from that desk. An early customer bought 9 plug seals from the varnish desk. The varnish desk held 24 plug seals at opening. At the restock, the clerk placed 7 new plug seals on the varnish desk. The dusk stamp records the balance after the later customer. How many plug seals were on the desk at the dusk stamp?",
+      "event_order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "depth": 3,
+      "anchor_index": 0,
+      "plan": [
+        2,
+        "-",
+        1,
+        "+",
+        3,
+        "-",
+        0
+      ],
+      "answer": 17
+    },
+    {
+      "id": "temporal-precedence-v34-held-13-a",
+      "parent": "temporal-precedence-v34-held-13",
+      "family": "checkpoint_alias",
+      "text": "During departure, the porter added 3 loose flag clips to the crew supply. At filling, every box got 8 flag clips. The hiking crew prepared 4 empty supply boxes. At the pretrip inspection, a checker took 7 clips altogether across the boxes. The gate slip is the crew count when pretrip inspection is done, before departure. What was the clip count at the gate slip?",
+      "event_order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "depth": 2,
+      "anchor_index": 3,
+      "plan": [
+        2,
+        "*",
+        1,
+        "-",
+        3
+      ],
+      "answer": 25
+    },
+    {
+      "id": "temporal-precedence-v34-held-13-b",
+      "parent": "temporal-precedence-v34-held-13",
+      "family": "checkpoint_alias",
+      "text": "At the pretrip inspection, a checker took 7 clips altogether across the boxes. The hiking crew prepared 4 empty supply boxes. During departure, the porter added 3 loose flag clips to the crew supply. At filling, every box got 8 flag clips. The gate slip is the crew count when pretrip inspection is done, before departure. What was the clip count at the gate slip?",
+      "event_order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "depth": 2,
+      "anchor_index": 0,
+      "plan": [
+        1,
+        "*",
+        3,
+        "-",
+        0
+      ],
+      "answer": 25
+    },
+    {
+      "id": "temporal-precedence-v34-held-14-a",
+      "parent": "temporal-precedence-v34-held-14",
+      "family": "checkpoint_alias",
+      "text": "A display packet contains 10 wooden clips at the start of design. Before design approval the maker adds 4 brass clips to the design packet. At production the maker fills 6 matching packets using the approved mix. The auditor later takes 5 clips in all out of the produced packets. The blue seal is applied after the auditor’s draw, not during design approval. How many clips are covered by the blue seal?",
+      "event_order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "depth": 3,
+      "anchor_index": 3,
+      "plan": [
+        0,
+        "+",
+        1,
+        "*",
+        2,
+        "-",
+        3
+      ],
+      "answer": 79
+    },
+    {
+      "id": "temporal-precedence-v34-held-14-b",
+      "parent": "temporal-precedence-v34-held-14",
+      "family": "checkpoint_alias",
+      "text": "At production the maker fills 6 matching packets using the approved mix. The auditor later takes 5 clips in all out of the produced packets. Before design approval the maker adds 4 brass clips to the design packet. A display packet contains 10 wooden clips at the start of design. The blue seal is applied after the auditor’s draw, not during design approval. How many clips are covered by the blue seal?",
+      "event_order": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "depth": 3,
+      "anchor_index": 1,
+      "plan": [
+        3,
+        "+",
+        2,
+        "*",
+        0,
+        "-",
+        1
+      ],
+      "answer": 79
+    },
+    {
+      "id": "temporal-precedence-v34-held-15-a",
+      "parent": "temporal-precedence-v34-held-15",
+      "family": "checkpoint_alias",
+      "text": "Before treating the trays, the operator removes 4 pins from each tray. At later sampling a tester removes 6 pins from the treated trays altogether. During treatment the operator prepares 5 identical trays this way. A drying tray starts out with 13 winding pins. The ready card records all treated trays before the tester samples them. How many winding pins go on the ready card?",
+      "event_order": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "depth": 2,
+      "anchor_index": 2,
+      "plan": [
+        3,
+        "-",
+        0,
+        "*",
+        2
+      ],
+      "answer": 45
+    },
+    {
+      "id": "temporal-precedence-v34-held-15-b",
+      "parent": "temporal-precedence-v34-held-15",
+      "family": "checkpoint_alias",
+      "text": "A drying tray starts out with 13 winding pins. During treatment the operator prepares 5 identical trays this way. Before treating the trays, the operator removes 4 pins from each tray. At later sampling a tester removes 6 pins from the treated trays altogether. The ready card records all treated trays before the tester samples them. How many winding pins go on the ready card?",
+      "event_order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "depth": 2,
+      "anchor_index": 1,
+      "plan": [
+        0,
+        "-",
+        2,
+        "*",
+        1
+      ],
+      "answer": 45
+    },
+    {
+      "id": "temporal-precedence-v34-held-16-a",
+      "parent": "temporal-precedence-v34-held-16",
+      "family": "retrospective_reporting",
+      "text": "A clerk’s current closeout entry records that 5 discs were taken at the final check. The first entry in the old stock ledger says the figure box opened with 17 collar discs. The later delivery entry says 6 discs were put in the box. The entry for the first customer says that 8 discs were taken from the box. How many collar discs were in the box after the final check?",
+      "event_order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "depth": 3,
+      "anchor_index": 0,
+      "plan": [
+        1,
+        "-",
+        3,
+        "+",
+        2,
+        "-",
+        0
+      ],
+      "answer": 10
+    },
+    {
+      "id": "temporal-precedence-v34-held-16-b",
+      "parent": "temporal-precedence-v34-held-16",
+      "family": "retrospective_reporting",
+      "text": "The entry for the first customer says that 8 discs were taken from the box. The later delivery entry says 6 discs were put in the box. The first entry in the old stock ledger says the figure box opened with 17 collar discs. A clerk’s current closeout entry records that 5 discs were taken at the final check. How many collar discs were in the box after the final check?",
+      "event_order": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "depth": 3,
+      "anchor_index": 3,
+      "plan": [
+        2,
+        "-",
+        0,
+        "+",
+        1,
+        "-",
+        3
+      ],
+      "answer": 10
+    },
+    {
+      "id": "temporal-precedence-v34-held-17-a",
+      "parent": "temporal-precedence-v34-held-17",
+      "family": "retrospective_reporting",
+      "text": "Today the closer reports the evening return of 3 buckle loops to that rack. The next receipt records 7 loops leaving that rack for an order. In the original inventory the store rack held 16 buckle loops. A recovered receipt puts the first delivery at 5 loops into that rack. How many buckle loops were on the rack immediately after the order, not counting the evening return?",
+      "event_order": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "depth": 2,
+      "anchor_index": 1,
+      "plan": [
+        2,
+        "+",
+        3,
+        "-",
+        1
+      ],
+      "answer": 14
+    },
+    {
+      "id": "temporal-precedence-v34-held-17-b",
+      "parent": "temporal-precedence-v34-held-17",
+      "family": "retrospective_reporting",
+      "text": "A recovered receipt puts the first delivery at 5 loops into that rack. In the original inventory the store rack held 16 buckle loops. Today the closer reports the evening return of 3 buckle loops to that rack. The next receipt records 7 loops leaving that rack for an order. How many buckle loops were on the rack immediately after the order, not counting the evening return?",
+      "event_order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "depth": 2,
+      "anchor_index": 3,
+      "plan": [
+        1,
+        "+",
+        0,
+        "-",
+        3
+      ],
+      "answer": 14
+    },
+    {
+      "id": "temporal-precedence-v34-held-18-a",
+      "parent": "temporal-precedence-v34-held-18",
+      "family": "retrospective_reporting",
+      "text": "The production page says that, once the revision was settled, the shop packed 3 identical kits. The oldest version of the template kit contains 7 paper clips. An earlier revision added 6 clips to that original template. The last message reports a withdrawal of 5 clips altogether from those packed kits. How many paper clips were left in the packed kits after the withdrawal?",
+      "event_order": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "depth": 3,
+      "anchor_index": 3,
+      "plan": [
+        1,
+        "+",
+        2,
+        "*",
+        0,
+        "-",
+        3
+      ],
+      "answer": 34
+    },
+    {
+      "id": "temporal-precedence-v34-held-18-b",
+      "parent": "temporal-precedence-v34-held-18",
+      "family": "retrospective_reporting",
+      "text": "The last message reports a withdrawal of 5 clips altogether from those packed kits. An earlier revision added 6 clips to that original template. The production page says that, once the revision was settled, the shop packed 3 identical kits. The oldest version of the template kit contains 7 paper clips. How many paper clips were left in the packed kits after the withdrawal?",
+      "event_order": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "depth": 3,
+      "anchor_index": 0,
+      "plan": [
+        3,
+        "+",
+        1,
+        "*",
+        2,
+        "-",
+        0
+      ],
+      "answer": 34
+    },
+    {
+      "id": "temporal-precedence-v34-held-19-a",
+      "parent": "temporal-precedence-v34-held-19",
+      "family": "retrospective_reporting",
+      "text": "The driver now reports giving 3 of the combined fruit picks to another crew, after dispatch. The assembly sheet says every full sleeve contains 4 fruit picks. The picnic box inventory at opening lists 6 full sleeves of fruit picks. A correction from before dispatch adds 5 loose fruit picks alongside the sleeves. A box of 9 sample spoons was photographed but did not move. How many fruit picks were available immediately before dispatch?",
+      "event_order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "depth": 2,
+      "anchor_index": 3,
+      "plan": [
+        2,
+        "*",
+        1,
+        "+",
+        3
+      ],
+      "answer": 29
+    },
+    {
+      "id": "temporal-precedence-v34-held-19-b",
+      "parent": "temporal-precedence-v34-held-19",
+      "family": "retrospective_reporting",
+      "text": "A correction from before dispatch adds 5 loose fruit picks alongside the sleeves. The picnic box inventory at opening lists 6 full sleeves of fruit picks. The driver now reports giving 3 of the combined fruit picks to another crew, after dispatch. The assembly sheet says every full sleeve contains 4 fruit picks. A box of 9 sample spoons was photographed but did not move. How many fruit picks were available immediately before dispatch?",
+      "event_order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "depth": 2,
+      "anchor_index": 0,
+      "plan": [
+        1,
+        "*",
+        3,
+        "+",
+        0
+      ],
+      "answer": 29
+    },
+    {
+      "id": "temporal-precedence-v34-held-20-a",
+      "parent": "temporal-precedence-v34-held-20",
+      "family": "retrospective_reporting",
+      "text": "An early sales report says a customer bought 7 from the ledge. Before the afternoon orders, the ledge held 22 snap fasteners. The most recent note says a supplier brought 4 new fasteners after both sales. A later sales report says another customer bought 3 from the ledge. How many snap fasteners were on the ledge after the supplier’s delivery?",
+      "event_order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "depth": 3,
+      "anchor_index": 2,
+      "plan": [
+        1,
+        "-",
+        0,
+        "-",
+        3,
+        "+",
+        2
+      ],
+      "answer": 16
+    },
+    {
+      "id": "temporal-precedence-v34-held-20-b",
+      "parent": "temporal-precedence-v34-held-20",
+      "family": "retrospective_reporting",
+      "text": "The most recent note says a supplier brought 4 new fasteners after both sales. A later sales report says another customer bought 3 from the ledge. An early sales report says a customer bought 7 from the ledge. Before the afternoon orders, the ledge held 22 snap fasteners. How many snap fasteners were on the ledge after the supplier’s delivery?",
+      "event_order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "depth": 3,
+      "anchor_index": 0,
+      "plan": [
+        3,
+        "-",
+        2,
+        "-",
+        1,
+        "+",
+        0
+      ],
+      "answer": 16
+    }
+  ]
+}

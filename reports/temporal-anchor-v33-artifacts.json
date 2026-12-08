@@ -1,0 +1,433 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "37",
+        "--arm",
+        "active",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-active-37"
+      ],
+      "command": "train_neural_temporal_anchor_v33.py",
+      "cpu_s": 50.017884065,
+      "job": "temporal-anchor-v33-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/temporal-anchor-v33-fit-active-37-step650-optimizer.npz",
+        "sha256": "7060ad990d66bb607872f8ee8d23757c30c21314997ed5730daf2a57d4420146",
+        "size": 205970
+      },
+      "queue_peak_rss_mib": 289,
+      "queue_wall_s": 52.224656227001105,
+      "receipt": "reports/temporal-anchor-v33-fit-active-37.json.gz",
+      "receipt_sha256": "2d2bd980340a79db2d0cf9ca6ca0b974c8b16eb1f35a113a935721995c8ff936",
+      "weights": {
+        "path": "checkpoints/temporal-anchor-v33-fit-active-37-step650-weights.npz",
+        "sha256": "b8f6aa2fc807c297e978c0a5f11a9039c7762cea2880507b32fda6ecc9d9c809",
+        "size": 291029
+      }
+    },
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "83",
+        "--arm",
+        "active",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-active-83"
+      ],
+      "command": "train_neural_temporal_anchor_v33.py",
+      "cpu_s": 49.264486307,
+      "job": "temporal-anchor-v33-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/temporal-anchor-v33-fit-active-83-step650-optimizer.npz",
+        "sha256": "98a3d8d25d389d2b646745cf4939cacf0fe54c424481956e8388990afef5ef93",
+        "size": 205870
+      },
+      "queue_peak_rss_mib": 289,
+      "queue_wall_s": 51.43531115500082,
+      "receipt": "reports/temporal-anchor-v33-fit-active-83.json.gz",
+      "receipt_sha256": "bd1672029330ea0a18a8671d75d3e30f7d259e8f7ff40d3642953d6d60128df4",
+      "weights": {
+        "path": "checkpoints/temporal-anchor-v33-fit-active-83-step650-weights.npz",
+        "sha256": "5861d7b1af301878e53f1f50ada47c630ca0b1ccf143065f597fe700bae02c04",
+        "size": 290993
+      }
+    },
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "37",
+        "--arm",
+        "detached",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-detached-37"
+      ],
+      "command": "train_neural_temporal_anchor_v33.py",
+      "cpu_s": 48.006242208,
+      "job": "temporal-anchor-v33-fit-detached-37",
+      "optimizer": {
+        "path": "checkpoints/temporal-anchor-v33-fit-detached-37-step650-optimizer.npz",
+        "sha256": "ed6983ffd522b3d55f977998023bf7fef7e54a87ee1673778436ef0bb69f900e",
+        "size": 205962
+      },
+      "queue_peak_rss_mib": 290,
+      "queue_wall_s": 49.88425579700561,
+      "receipt": "reports/temporal-anchor-v33-fit-detached-37.json.gz",
+      "receipt_sha256": "5fad943de256e804d006913dcb652b1d929ae10d288839a731e948fb669933ce",
+      "weights": {
+        "path": "checkpoints/temporal-anchor-v33-fit-detached-37-step650-weights.npz",
+        "sha256": "5479f3c5cffed94e816028177d5bf74e14aac61ea09c3593c28ca8799f16f13e",
+        "size": 291017
+      }
+    },
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "83",
+        "--arm",
+        "detached",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-detached-83"
+      ],
+      "command": "train_neural_temporal_anchor_v33.py",
+      "cpu_s": 49.16483472,
+      "job": "temporal-anchor-v33-fit-detached-83",
+      "optimizer": {
+        "path": "checkpoints/temporal-anchor-v33-fit-detached-83-step650-optimizer.npz",
+        "sha256": "c826660a4f755474fa88cfc1984be693065d1feffc5a8f8144e5ab9765f6b80c",
+        "size": 206054
+      },
+      "queue_peak_rss_mib": 289,
+      "queue_wall_s": 51.25574546899588,
+      "receipt": "reports/temporal-anchor-v33-fit-detached-83.json.gz",
+      "receipt_sha256": "4b5fae7729ecf8a229e54f34afd89e3d279e306a1a62eb9e6d8b6392868b3cf1",
+      "weights": {
+        "path": "checkpoints/temporal-anchor-v33-fit-detached-83-step650-weights.npz",
+        "sha256": "ea3ef72400fb80d54f2d13c04199dda85e8b8b0ac8972591dcb133665ee813f6",
+        "size": 290993
+      }
+    },
+    {
+      "arguments": [
+        "--temporal-anchor",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_anchor_v33_independent.json",
+        "--fixture-sha",
+        "f22ec2e4995a1b038be8fca2dc18d8234ccf6adef8558198b2fb2bc2d29de9f5",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-audit-blind-active-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.23938540799999997,
+      "job": "temporal-anchor-v33-audit-blind-active-37",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.8624650959973224,
+      "receipt": "reports/temporal-anchor-v33-audit-blind-active-37.json.gz",
+      "receipt_sha256": "9dfac655a2bca94f2e3aba0da28b5a0f97d445c4016888191564aa5c8e0050e9"
+    },
+    {
+      "arguments": [
+        "--temporal-anchor",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_mixed_depth_v30_independent.json",
+        "--fixture-sha",
+        "141f9cfd43768717700a99e08ceea2d3850470f3822c7016e9f0d95ed8da95c1",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-audit-prior-active-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.2484620660000001,
+      "job": "temporal-anchor-v33-audit-prior-active-37",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.8531921180110658,
+      "receipt": "reports/temporal-anchor-v33-audit-prior-active-37.json.gz",
+      "receipt_sha256": "5a978a83b14b0aec8eadb8a7114b67c853e29c8fa10aecabc7627e943dc5fd9a"
+    },
+    {
+      "arguments": [
+        "--version",
+        "33",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_temporal_anchor_v33_independent.json",
+        "--fixture-sha",
+        "f22ec2e4995a1b038be8fca2dc18d8234ccf6adef8558198b2fb2bc2d29de9f5",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-pipeline-active-37/result.json"
+      ],
+      "command": "audit_neural_grounded_pipeline_v28.py",
+      "cpu_s": 0.4336965290000001,
+      "job": "temporal-anchor-v33-pipeline-active-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 2.2410467809968395,
+      "receipt": "reports/temporal-anchor-v33-pipeline-active-37.json.gz",
+      "receipt_sha256": "acc356fba1b731b2b05bb6d272eec3f0220731423b6ddaeb634e6f1076c39939"
+    },
+    {
+      "arguments": [
+        "--temporal-anchor",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_anchor_v33_independent.json",
+        "--fixture-sha",
+        "f22ec2e4995a1b038be8fca2dc18d8234ccf6adef8558198b2fb2bc2d29de9f5",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-audit-blind-active-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.22520772300000003,
+      "job": "temporal-anchor-v33-audit-blind-active-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.8605835139896953,
+      "receipt": "reports/temporal-anchor-v33-audit-blind-active-83.json.gz",
+      "receipt_sha256": "48669a85ebaf66a67467d8cc25b597f290a8dbc4a776abc2577e8a2e5fa527f1"
+    },
+    {
+      "arguments": [
+        "--temporal-anchor",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_mixed_depth_v30_independent.json",
+        "--fixture-sha",
+        "141f9cfd43768717700a99e08ceea2d3850470f3822c7016e9f0d95ed8da95c1",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-audit-prior-active-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.20241476599999997,
+      "job": "temporal-anchor-v33-audit-prior-active-83",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.8582847919897176,
+      "receipt": "reports/temporal-anchor-v33-audit-prior-active-83.json.gz",
+      "receipt_sha256": "a53318466d6ff6c122518ea17db939b03e48149af38675109427987c09f5654d"
+    },
+    {
+      "arguments": [
+        "--version",
+        "33",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_temporal_anchor_v33_independent.json",
+        "--fixture-sha",
+        "f22ec2e4995a1b038be8fca2dc18d8234ccf6adef8558198b2fb2bc2d29de9f5",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-pipeline-active-83/result.json"
+      ],
+      "command": "audit_neural_grounded_pipeline_v28.py",
+      "cpu_s": 0.37141752000000006,
+      "job": "temporal-anchor-v33-pipeline-active-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 2.2379708850057796,
+      "receipt": "reports/temporal-anchor-v33-pipeline-active-83.json.gz",
+      "receipt_sha256": "6bc3db65852c1b36793d246d93d6fc6b49f1e9b2c763f18bf8054cd1f93329f1"
+    },
+    {
+      "arguments": [
+        "--temporal-anchor",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-detached-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_anchor_v33_independent.json",
+        "--fixture-sha",
+        "f22ec2e4995a1b038be8fca2dc18d8234ccf6adef8558198b2fb2bc2d29de9f5",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-audit-blind-detached-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.24223445900000007,
+      "job": "temporal-anchor-v33-audit-blind-detached-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.8072658470046008,
+      "receipt": "reports/temporal-anchor-v33-audit-blind-detached-37.json.gz",
+      "receipt_sha256": "c05c7035a86e49bc0768fb7d0152db502e792256f4513574ba2a763891fe28d7"
+    },
+    {
+      "arguments": [
+        "--temporal-anchor",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-detached-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_mixed_depth_v30_independent.json",
+        "--fixture-sha",
+        "141f9cfd43768717700a99e08ceea2d3850470f3822c7016e9f0d95ed8da95c1",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-audit-prior-detached-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.213200528,
+      "job": "temporal-anchor-v33-audit-prior-detached-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.845409027999267,
+      "receipt": "reports/temporal-anchor-v33-audit-prior-detached-37.json.gz",
+      "receipt_sha256": "ff5963551ce894254e4cceab49595bc0382247313585b4ce394c3c3f74c19c28"
+    },
+    {
+      "arguments": [
+        "--version",
+        "33",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_temporal_anchor_v33_independent.json",
+        "--fixture-sha",
+        "f22ec2e4995a1b038be8fca2dc18d8234ccf6adef8558198b2fb2bc2d29de9f5",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-pipeline-detached-37/result.json"
+      ],
+      "command": "audit_neural_grounded_pipeline_v28.py",
+      "cpu_s": 0.4292182029999998,
+      "job": "temporal-anchor-v33-pipeline-detached-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 2.5208597729942994,
+      "receipt": "reports/temporal-anchor-v33-pipeline-detached-37.json.gz",
+      "receipt_sha256": "2edb8393084506fe35d7381d99e3c67e9b35e5fed1485cd9e7b7d26dafd1ca49"
+    },
+    {
+      "arguments": [
+        "--temporal-anchor",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-detached-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_anchor_v33_independent.json",
+        "--fixture-sha",
+        "f22ec2e4995a1b038be8fca2dc18d8234ccf6adef8558198b2fb2bc2d29de9f5",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-audit-blind-detached-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.2291030070000002,
+      "job": "temporal-anchor-v33-audit-blind-detached-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.8524915049929405,
+      "receipt": "reports/temporal-anchor-v33-audit-blind-detached-83.json.gz",
+      "receipt_sha256": "1d095892ef23ca31c1575001837da9e176a2300906eb78517104b43b198d3868"
+    },
+    {
+      "arguments": [
+        "--temporal-anchor",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-detached-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_mixed_depth_v30_independent.json",
+        "--fixture-sha",
+        "141f9cfd43768717700a99e08ceea2d3850470f3822c7016e9f0d95ed8da95c1",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-audit-prior-detached-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.2131389509999999,
+      "job": "temporal-anchor-v33-audit-prior-detached-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.8181425249931635,
+      "receipt": "reports/temporal-anchor-v33-audit-prior-detached-83.json.gz",
+      "receipt_sha256": "01ab56526ca2e508c3822a45e1c4fd90f1ccc2b05c8dd2e9f0639fbdf338a61a"
+    },
+    {
+      "arguments": [
+        "--version",
+        "33",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_temporal_anchor_v33_independent.json",
+        "--fixture-sha",
+        "f22ec2e4995a1b038be8fca2dc18d8234ccf6adef8558198b2fb2bc2d29de9f5",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-pipeline-detached-83/result.json"
+      ],
+      "command": "audit_neural_grounded_pipeline_v28.py",
+      "cpu_s": 0.45749379899999987,
+      "job": "temporal-anchor-v33-pipeline-detached-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 2.245984067005338,
+      "receipt": "reports/temporal-anchor-v33-pipeline-detached-83.json.gz",
+      "receipt_sha256": "82c76daeafe291114f40a9f6a89f5ce85366a0485e5cb8b8a65b1362b76141d7"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "temporal-anchor-v33",
+        "--arms",
+        "active",
+        "detached",
+        "--out",
+        "../vm-math-neural-state/temporal-anchor-v33-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.24706421,
+      "job": "temporal-anchor-v33-checkpoint-verify",
+      "queue_peak_rss_mib": 206,
+      "queue_wall_s": 2.5775084079941735,
+      "receipt": "reports/temporal-anchor-v33-checkpoint-verify.json.gz",
+      "receipt_sha256": "9f39d02e64ec4638c2108624a78428399a622cf19a4606485c7b522c0f0d82ad"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

@@ -1,0 +1,230 @@
+"""Matched supervision of temporal precedence between narrated physical events."""
+
+import argparse
+from collections import Counter
+from hashlib import sha256
+import json
+from pathlib import Path
+import resource
+from time import perf_counter, process_time
+
+import numpy as np
+import torch
+from torch import nn
+from torch.nn import functional as F
+
+from learned_arithmetic_chain import save
+from portable_optimizer import public_model
+from train_neural_transfer_story import _json, _sha
+
+from train_neural_mixed_depth_v30 import DEPTH_WEIGHT, _loss
+
+SCHEMA = "vm-neural-temporal-precedence-v34"
+ARMS = ("active", "detached")
+ANCHOR_WEIGHT = .35
+PRECEDENCE_WEIGHT = .35
+POINTERS = ("initial", "operand1", "operand2", "operand3")
+OPS = ("op1", "op2", "op3")
+BATCH = 24
+
+
+def _precedence(output, num_mask, orders, receipt_rows):
+    """Exactly one comparison per unordered pair of listed physical events."""
+    n, width = num_mask.shape
+    if output.shape != (n, width, width):
+        raise ValueError("expected precedence logits [B,N,N]")
+    flat_i, flat_j, flat_rows, outcomes = [], [], [], []
+    for row, (order, receipts) in enumerate(zip(orders, receipt_rows, strict=True)):
+        if (len(order) != 4 or len(set(order)) != 4
+                or any(type(k) is not int or not 0 <= k < width or not bool(num_mask[row,k])
+                       for k in order)):
+            raise ValueError("chronology does not identify four visible physical events")
+        ranks = {key: k for k,key in enumerate(order)}
+        physical = sorted(ranks)
+        check = []
+        for k, i in enumerate(physical):
+            for j in physical[k+1:]:
+                before = int(ranks[i] < ranks[j])
+                check.append((i, j, before))
+                flat_i.append(i)
+                flat_j.append(j)
+                flat_rows.append(row)
+                outcomes.append(before)
+        if sorted(map(tuple, receipts)) != check:
+            raise ValueError("incorrect recorded chronological pair receipt")
+    logits = output[flat_rows, flat_i, flat_j]
+    if len(logits) != 6*n or not torch.isfinite(logits).all():
+        raise ValueError("bad pair inventory or non-finite active scores")
+    label = logits.new_tensor(outcomes)
+    return (F.binary_cross_entropy_with_logits(logits, label),
+            int(((logits >= 0) == label.bool()).sum()), len(logits), int(label.sum()))
+
+
+def load_model(path):
+    from neural_temporal_precedence_v34 import Model
+
+    weights, cfg = public_model(Path(path))
+    if cfg.get("schema") != SCHEMA or cfg.get("arm") not in ARMS:
+        raise ValueError("invalid GSM8K two-step topology checkpoint")
+    model = Model(cfg["arm"])
+    model.load_state_dict(weights, strict=True)
+    return model.eval(), cfg
+
+
+def fit(a):
+    from neural_temporal_precedence_v34 import Model, collate, targets, anchor_targets
+    import vm_temporal_precedence_data_v34 as corpus
+
+    torch.set_num_threads(a.threads)
+    torch.set_num_interop_threads(1)
+    cpu0, wall0 = process_time(), perf_counter()
+    raw = list(corpus.training_rows(a.seed, parents=a.parents))
+    if (len(raw) != 2*a.parents or len({r["id"] for r in raw}) != len(raw)
+            or len({r["parent"] for r in raw}) != a.parents
+            or any(r["status"] != "unique" or r["depth"] not in (2,3)
+                   or len(r["plan"]) != 1+2*r["depth"] for r in raw)):
+        raise ValueError("unexpected original three-step TRAIN inventory")
+    texts = [r["text"] for r in raw]
+    plans = [r["plan"] for r in raw]
+    orders = [r["event_order"] for r in raw]
+    receipts = [r["precedence_pairs"] for r in raw]
+    if any(list(order[:len(plan[::2])]) != list(plan[::2])
+           for order,plan in zip(orders,plans,strict=True)):
+        raise ValueError("required plan is not the verified temporal prefix")
+    truth = targets(plans)
+    canonical_anchor = anchor_targets(plans)
+    anchor = torch.tensor([r["anchor_index"] for r in raw], dtype=torch.long)
+    if canonical_anchor.shape != anchor.shape or not torch.equal(canonical_anchor, anchor):
+        raise ValueError("supplied cutoff anchor is not the final required physical operand")
+    if any(truth[k].shape != (len(raw),) for k in (*POINTERS, *OPS)):
+        raise ValueError("unexpected strict target count")
+
+    groups = {}
+    for i, row in enumerate(raw):
+        groups.setdefault(row["parent"], []).append(i)
+    if any(len(pair) != 2 or sorted(raw[j]["depth"] for j in pair) != [2,3]
+           or tuple(orders[pair[0]]) != tuple(orders[pair[1]]) for pair in groups.values()):
+        raise ValueError("expected complete depth-contrast sibling pairs")
+    pairs = np.asarray(list(groups.values()), dtype=np.int64)
+
+    def draw(step):
+        rng = np.random.default_rng(np.random.SeedSequence([710612, a.seed, step]))
+        chosen = rng.choice(len(pairs), size=BATCH//2, replace=False)
+        return rng.permutation(pairs[chosen].flatten())
+
+    order = sha256()
+    for j in range(1, a.steps+1):
+        order.update(draw(j).astype("<i8", copy=False).tobytes())
+    torch.manual_seed(a.seed)
+    model = Model(a.arm)
+    op_counts = Counter(op for p in plans for op in p[1::2])
+    coverage = dict(rows=len(raw), parents=a.parents,
+                    chronology_layout_counts={",".join(map(str,k)):v for k,v in
+                                              sorted(Counter(map(tuple,orders)).items())},
+                    precedence_labels={str(k):v for k,v in
+                                       sorted(Counter(int(p[2]) for row in receipts for p in row).items())},
+                    depth_counts={str(k):v for k,v in sorted(Counter(r["depth"] for r in raw).items())},
+                    op_counts=dict(sorted(op_counts.items())),
+                    op_sequences=dict(sorted(Counter(",".join(p[1::2]) for p in plans).items())))
+    cfg = dict(schema=SCHEMA, arm=a.arm, model_arm="ordered", seed=a.seed, steps=a.steps,
+               threads=a.threads, batch_size=BATCH, depth_weight=DEPTH_WEIGHT,
+               recipe="12 balanced complete pairs; plan+depth+anchor both arms, precedence BCE ablated",
+               precedence_weight=PRECEDENCE_WEIGHT, chronology_targets_sha256=_sha(_json(orders)),
+               pair_targets_sha256=_sha(_json(receipts)),
+               anchor_weight=ANCHOR_WEIGHT, anchor_targets_sha256=_sha(anchor.numpy().astype("<i8").tobytes()), lr=.003, weight_decay=.01, coverage=coverage,
+               data_sha256=_sha(_json(raw)),
+               input_sha256=_sha(_json(texts)), targets_sha256=_sha(_json(plans)),
+               order_sha256=order.hexdigest(), code_sha256=_sha(Path(__file__).read_bytes()),
+               architecture_sha256=_sha(Path(__file__).with_name("neural_temporal_precedence_v34.py").read_bytes()),
+               generator_sha256=_sha(Path(corpus.__file__).read_bytes()),
+               plan_loss_sha256=_sha(Path(__file__).with_name("train_neural_mixed_depth_v30.py").read_bytes()),
+               initial_sha256=_sha(b"".join(x.detach().numpy().tobytes() for x in model.state_dict().values())),
+               parameters=sum(p.numel() for p in model.parameters()))
+    opt = torch.optim.AdamW(model.parameters(), lr=cfg["lr"], weight_decay=cfg["weight_decay"])
+    a.out.mkdir(parents=True, exist_ok=True)
+    checkpoint = a.out/"resume.pt"
+    if a.resume:
+        prior = torch.load(checkpoint, map_location="cpu", weights_only=True)
+        if prior["contract"] != cfg or not 0 < prior["step"] <= a.steps:
+            raise ValueError("changed GSM8K fit contract")
+        model.load_state_dict(prior["model"])
+        opt.load_state_dict(prior["optimizer"])
+        torch.set_rng_state(prior["rng"])
+        start, history = prior["step"], prior["history"]
+    else:
+        if checkpoint.exists():
+            raise FileExistsError(checkpoint)
+        start, history = 0, []
+    prior_cpu, prior_wall = (sum(h[k] for h in history) for k in ("segment_cpu", "segment_wall"))
+    c, w, segment_start = cpu0, wall0, start
+    for j in range(start+1, a.steps+1):
+        idx = draw(j)
+        inputs = collate([texts[i] for i in idx], arm="ordered")
+        gold = {k: truth[k][idx] for k in (*POINTERS, *OPS, "depth")}
+        outputs = model(**inputs)
+        plan, depth, pointer, op, hit, depth_hit, joint_hit, exact = _loss(outputs, gold, inputs["num_mask"])
+        signal = outputs["anchor_logits"]
+        owned_num = inputs["num_mask"]
+        label = anchor[idx]
+        if (signal.shape != owned_num.shape or bool((label < 0).any())
+                or bool((label >= owned_num.shape[-1]).any())
+                or not bool(owned_num[torch.arange(len(idx)), label].all())):
+            raise ValueError("cutoff anchor outside physical observed numeric positions")
+        anchor_loss = F.cross_entropy(signal, label)
+        pair, pair_hit, pair_n, pair_before = _precedence(outputs["precedence_logits"], owned_num,
+                                                           [orders[i] for i in idx], [receipts[i] for i in idx])
+        loss = plan + DEPTH_WEIGHT*depth + ANCHOR_WEIGHT*anchor_loss + (
+            PRECEDENCE_WEIGHT*pair if a.arm == "active" else 0*pair.detach()
+        )
+        if not torch.isfinite(loss):
+            raise ValueError("nonfinite strict plan training loss")
+        opt.zero_grad(set_to_none=True)
+        loss.backward()
+        nn.utils.clip_grad_norm_(model.parameters(), 1.)
+        opt.step()
+        if j%100 == 0 or j == a.steps:
+            ct,cw=process_time(),perf_counter()
+            history.append(dict(step=j, loss=float(loss.detach()), plan_loss=float(plan.detach()),
+                                depth_loss=float(depth.detach()), predicted_depth_exact=depth_hit,
+                                anchor_loss=float(anchor_loss.detach()), precedence_loss=float(pair.detach()),
+                                precedence_exact=pair_hit, precedence_total=pair_n,
+                                precedence_before_targets=pair_before,
+                                anchor_exact=int((signal.argmax(-1)==label).sum()),
+                                depth_and_plan_exact=joint_hit, pointer_ce=float(pointer.detach()),
+                                operator_ce=float(op.detach()), exact_plan=hit, total=len(idx),
+                                exact_fields=exact, segment_cpu=ct-c, segment_wall=cw-w,
+                                samples=(j-segment_start)*BATCH,
+                                samples_per_wall_second=(j-segment_start)*BATCH/max(cw-w,1e-9)))
+            save(checkpoint, dict(step=j, model=model.state_dict(), optimizer=opt.state_dict(),
+                                  rng=torch.get_rng_state(), history=history, contract=cfg))
+            print(json.dumps(history[-1], allow_nan=False), flush=True)
+            c,w,segment_start=ct,cw,j
+    weight = a.out/"weights.npz"
+    tmp = weight.with_suffix(".tmp")
+    with tmp.open("wb") as f:
+        np.savez_compressed(f, metadata=np.asarray(json.dumps(cfg,sort_keys=True)),
+                            **{k:v.detach().numpy() for k,v in model.state_dict().items()})
+    tmp.replace(weight)
+    result = dict(config=cfg, results=coverage, steps=a.steps, starting_step=start, history=history,
+                  weights_sha256=_sha(weight.read_bytes()), cpu_seconds=prior_cpu+process_time()-cpu0,
+                  wall_seconds=prior_wall+perf_counter()-wall0,
+                  peak_rss_mib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)
+    tmp = a.out/"result.tmp"
+    tmp.write_text(json.dumps(result,sort_keys=True,indent=2,allow_nan=False)+"\n")
+    tmp.replace(a.out/"result.json")
+    return result
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--arm", choices=ARMS, required=True)
+    p.add_argument("--seed", type=int, choices=(37,83), required=True)
+    p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--parents", type=int, default=216)
+    p.add_argument("--steps", type=int, default=650)
+    p.add_argument("--threads", type=int, choices=(1,2), default=1)
+    p.add_argument("--resume", action="store_true")
+    a = p.parse_args()
+    if not 1 <= a.steps <= 650 or not 24 <= a.parents <= 648 or a.parents % 24:
+        p.error("bounded original three-step TRAIN fit")
+    print(json.dumps(fit(a),indent=2,allow_nan=False))
