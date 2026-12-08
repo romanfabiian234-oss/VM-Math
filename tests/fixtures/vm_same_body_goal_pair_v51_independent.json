@@ -1,0 +1,604 @@
+{
+  "rows": [
+    {
+      "id": "v51-01-a",
+      "parent": "v51-01",
+      "family": "alternate_adjustment",
+      "text": "A festival tent starts with 23 folding stools and receives 14 more before opening. For the event, organizers are comparing two alternative plans: let a vendor remove 9 stools, or reject that request and accept 6 more stools from a nearby church. How many stools would be in the tent after the removal if the church did not supply any?",
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        2
+      ],
+      "answer": 28,
+      "body_sha256": "d4512102735f5324e7b6e6bac18f6521f51fa3d1fa6b167c53e0a3b2a7230f05"
+    },
+    {
+      "id": "v51-01-b",
+      "parent": "v51-01",
+      "family": "alternate_adjustment",
+      "text": "A festival tent starts with 23 folding stools and receives 14 more before opening. For the event, organizers are comparing two alternative plans: let a vendor remove 9 stools, or reject that request and accept 6 more stools from a nearby church. How many stools would be in the tent if the removal did not happen and the church's offer were accepted?",
+      "plan": [
+        0,
+        "+",
+        1,
+        "+",
+        3
+      ],
+      "answer": 43,
+      "body_sha256": "d4512102735f5324e7b6e6bac18f6521f51fa3d1fa6b167c53e0a3b2a7230f05"
+    },
+    {
+      "id": "v51-02-a",
+      "parent": "v51-02",
+      "family": "alternate_adjustment",
+      "text": "A bakery makes 52 poppy rolls and sets 17 aside for a paid order. It can either add 9 more rolls from a spare oven to the counter pile, or send 7 rolls from that pile to a lunchroom. The alternatives are exclusive. How many poppy rolls go on the counter if the spare-oven batch is added?",
+      "plan": [
+        0,
+        "-",
+        1,
+        "+",
+        2
+      ],
+      "answer": 44,
+      "body_sha256": "5c0d598cfe0eb5884884705aff7d5d86a5034a6fee4684ec5a54934c0e9549b8"
+    },
+    {
+      "id": "v51-02-b",
+      "parent": "v51-02",
+      "family": "alternate_adjustment",
+      "text": "A bakery makes 52 poppy rolls and sets 17 aside for a paid order. It can either add 9 more rolls from a spare oven to the counter pile, or send 7 rolls from that pile to a lunchroom. The alternatives are exclusive. How many poppy rolls go on the counter if the lunchroom gets its batch instead?",
+      "plan": [
+        0,
+        "-",
+        1,
+        "-",
+        3
+      ],
+      "answer": 28,
+      "body_sha256": "5c0d598cfe0eb5884884705aff7d5d86a5034a6fee4684ec5a54934c0e9549b8"
+    },
+    {
+      "id": "v51-03-a",
+      "parent": "v51-03",
+      "family": "alternate_purchase",
+      "text": "A food bank fills 8 cartons with 9 tins in each. Its supervisor is comparing two alternative preparations: remove 13 tins for a late pickup, or leave the filled cartons intact and bring 7 loose tins into this shipment. How many tins go in the shipment if the late pickup is supplied from the cartons?",
+      "plan": [
+        0,
+        "*",
+        1,
+        "-",
+        2
+      ],
+      "answer": 59,
+      "body_sha256": "f4b3705397162afba0ed8981948091685c852f8ed17df08cfee3b7a1afa4b3ab"
+    },
+    {
+      "id": "v51-03-b",
+      "parent": "v51-03",
+      "family": "alternate_purchase",
+      "text": "A food bank fills 8 cartons with 9 tins in each. Its supervisor is comparing two alternative preparations: remove 13 tins for a late pickup, or leave the filled cartons intact and bring 7 loose tins into this shipment. How many tins go in the shipment if the loose tins are included and there is no late pickup?",
+      "plan": [
+        0,
+        "*",
+        1,
+        "+",
+        3
+      ],
+      "answer": 79,
+      "body_sha256": "f4b3705397162afba0ed8981948091685c852f8ed17df08cfee3b7a1afa4b3ab"
+    },
+    {
+      "id": "v51-04-a",
+      "parent": "v51-04",
+      "family": "alternate_purchase",
+      "text": "Each color kit contains 7 blue tiles and 9 white tiles. A buyer is choosing between 5 complete kits, or a single complete kit with 12 additional loose tiles. How many tiles would come in the multiple-kit purchase?",
+      "plan": [
+        0,
+        "+",
+        1,
+        "*",
+        2
+      ],
+      "answer": 80,
+      "body_sha256": "81829ae5386f1cdf091a0f6341865344ca42ba85460a1f4771592f73f48abc34"
+    },
+    {
+      "id": "v51-04-b",
+      "parent": "v51-04",
+      "family": "alternate_adjustment",
+      "text": "Each color kit contains 7 blue tiles and 9 white tiles. A buyer is choosing between 5 complete kits, or a single complete kit with 12 additional loose tiles. How many tiles would come in the purchase that includes loose tiles?",
+      "plan": [
+        0,
+        "+",
+        1,
+        "+",
+        3
+      ],
+      "answer": 28,
+      "body_sha256": "81829ae5386f1cdf091a0f6341865344ca42ba85460a1f4771592f73f48abc34"
+    },
+    {
+      "id": "v51-05-a",
+      "parent": "v51-05",
+      "family": "alternate_purchase",
+      "text": "A group pass costs 8 dollars at the neighborhood rate and 15 dollars at the full rate. A riding group needs 6 passes; a walking club needs 11. The groups will not share their orders. How much would the riding group save by paying the neighborhood rate instead of the full rate?",
+      "plan": [
+        1,
+        "-",
+        0,
+        "*",
+        2
+      ],
+      "answer": 42,
+      "body_sha256": "34d167a0a426afd3e7fef047dcf46f347d07d4807433b18306dd6fcb478668d8"
+    },
+    {
+      "id": "v51-05-b",
+      "parent": "v51-05",
+      "family": "alternate_purchase",
+      "text": "A group pass costs 8 dollars at the neighborhood rate and 15 dollars at the full rate. A riding group needs 6 passes; a walking club needs 11. The groups will not share their orders. How much would the walking club save by paying the neighborhood rate instead of the full rate?",
+      "plan": [
+        1,
+        "-",
+        0,
+        "*",
+        3
+      ],
+      "answer": 77,
+      "body_sha256": "34d167a0a426afd3e7fef047dcf46f347d07d4807433b18306dd6fcb478668d8"
+    },
+    {
+      "id": "v51-06-a",
+      "parent": "v51-06",
+      "family": "alternate_purchase",
+      "text": "The warehouse adds 7 loose scanner trays to either of its shipment plans. A carton contains 5 matching trays. The small customer's plan calls for 12 full cartons, while the other plan calls for 16. How many trays would the small customer get including the loose ones?",
+      "plan": [
+        1,
+        "*",
+        2,
+        "+",
+        0
+      ],
+      "answer": 67,
+      "body_sha256": "99a2d6df58ba0d52a70acb28adb15e01ec311b57a3fcb4e4c253980103f21b22"
+    },
+    {
+      "id": "v51-06-b",
+      "parent": "v51-06",
+      "family": "alternate_purchase",
+      "text": "The warehouse adds 7 loose scanner trays to either of its shipment plans. A carton contains 5 matching trays. The small customer's plan calls for 12 full cartons, while the other plan calls for 16. How many trays would the other customer get including the loose ones?",
+      "plan": [
+        1,
+        "*",
+        3,
+        "+",
+        0
+      ],
+      "answer": 87,
+      "body_sha256": "99a2d6df58ba0d52a70acb28adb15e01ec311b57a3fcb4e4c253980103f21b22"
+    },
+    {
+      "id": "v51-07-a",
+      "parent": "v51-07",
+      "family": "alternate_adjustment",
+      "text": "A public workshop had 48 glue brushes, of which 13 broke overnight. A staff member has proposed either lending 9 of the remaining brushes away or adding 6 serviceable brushes that another shop offered. How many usable brushes would the workshop have if it only made the loan?",
+      "plan": [
+        0,
+        "-",
+        1,
+        "-",
+        2
+      ],
+      "answer": 26,
+      "body_sha256": "02e3b1073b29dde6a7080e66dc258739a8dbc8558c026e70bb8ea2fe3cbe8dd5"
+    },
+    {
+      "id": "v51-07-b",
+      "parent": "v51-07",
+      "family": "alternate_adjustment",
+      "text": "A public workshop had 48 glue brushes, of which 13 broke overnight. A staff member has proposed either lending 9 of the remaining brushes away or adding 6 serviceable brushes that another shop offered. How many usable brushes would it have if it only took the offered brushes?",
+      "plan": [
+        0,
+        "-",
+        1,
+        "+",
+        3
+      ],
+      "answer": 41,
+      "body_sha256": "02e3b1073b29dde6a7080e66dc258739a8dbc8558c026e70bb8ea2fe3cbe8dd5"
+    },
+    {
+      "id": "v51-08-a",
+      "parent": "v51-08",
+      "family": "alternate_adjustment",
+      "text": "A puppet stage puts out 18 small lights from its cupboard and 14 from a side room. It will borrow a package of 7 extra lights for its rehearsal setup or 9 for its separate gala setup. Both plans otherwise start from the same placed lights. How many lights would be set out for the rehearsal?",
+      "plan": [
+        0,
+        "+",
+        1,
+        "+",
+        2
+      ],
+      "answer": 39,
+      "body_sha256": "a5f28f63d84fe888a323c91a357be90a98c26946398d5125c782f28846702ed8"
+    },
+    {
+      "id": "v51-08-b",
+      "parent": "v51-08",
+      "family": "alternate_adjustment",
+      "text": "A puppet stage puts out 18 small lights from its cupboard and 14 from a side room. It will borrow a package of 7 extra lights for its rehearsal setup or 9 for its separate gala setup. Both plans otherwise start from the same placed lights. How many lights would be set out for the gala?",
+      "plan": [
+        0,
+        "+",
+        1,
+        "+",
+        3
+      ],
+      "answer": 41,
+      "body_sha256": "a5f28f63d84fe888a323c91a357be90a98c26946398d5125c782f28846702ed8"
+    },
+    {
+      "id": "v51-09-a",
+      "parent": "v51-09",
+      "family": "alternate_purchase",
+      "text": "A dipping tray has 3 ice jars on it. Each tall rack holds 5 of these filled trays. A small show is planning to request 4 racks and a large show is planning to request 8 racks. How many ice jars would the small show get in its racks?",
+      "plan": [
+        0,
+        "*",
+        1,
+        "*",
+        2
+      ],
+      "answer": 60,
+      "body_sha256": "a5c57fd79a91d7607ff3fc421292392873eaa312197de597bb4675d3c16befec"
+    },
+    {
+      "id": "v51-09-b",
+      "parent": "v51-09",
+      "family": "alternate_purchase",
+      "text": "A dipping tray has 3 ice jars on it. Each tall rack holds 5 of these filled trays. A small show is planning to request 4 racks and a large show is planning to request 8 racks. How many ice jars would the large show get in its racks?",
+      "plan": [
+        0,
+        "*",
+        1,
+        "*",
+        3
+      ],
+      "answer": 120,
+      "body_sha256": "a5c57fd79a91d7607ff3fc421292392873eaa312197de597bb4675d3c16befec"
+    },
+    {
+      "id": "v51-10-a",
+      "parent": "v51-10",
+      "family": "alternate_purchase",
+      "text": "A display can hold 21 photographs on the factory model. A lock can take away 8 photograph spaces on each display. An archive needs 6 locked displays and a public gallery needs 9 locked displays. How many photograph spaces would the archive have?",
+      "plan": [
+        0,
+        "-",
+        1,
+        "*",
+        2
+      ],
+      "answer": 78,
+      "body_sha256": "80be6f8b5b55a5459cb182402d722ac42a6c8c8800e36971f8d18225bbe9bdf7"
+    },
+    {
+      "id": "v51-10-b",
+      "parent": "v51-10",
+      "family": "alternate_purchase",
+      "text": "A display can hold 21 photographs on the factory model. A lock can take away 8 photograph spaces on each display. An archive needs 6 locked displays and a public gallery needs 9 locked displays. How many photograph spaces would the public gallery have?",
+      "plan": [
+        0,
+        "-",
+        1,
+        "*",
+        3
+      ],
+      "answer": 117,
+      "body_sha256": "80be6f8b5b55a5459cb182402d722ac42a6c8c8800e36971f8d18225bbe9bdf7"
+    },
+    {
+      "id": "v51-11-a",
+      "parent": "v51-11",
+      "family": "alternate_adjustment",
+      "text": "A dye shop has 26 sample cards for a blue pigment and 15 separate parchment labels. Its printer delivers 19 more cards for the blue pigment. The shop can post 8 blue sample cards to a customer or alternatively add 6 blue sample cards from an employee who keeps a personal stock. How many blue sample cards would stay at the shop if it only posted the cards?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "-",
+        3
+      ],
+      "answer": 37,
+      "body_sha256": "7a6adc72f727f0e689e3a122d5d6c12a52c3ca982b555340ec455dab75b123db"
+    },
+    {
+      "id": "v51-11-b",
+      "parent": "v51-11",
+      "family": "alternate_adjustment",
+      "text": "A dye shop has 26 sample cards for a blue pigment and 15 separate parchment labels. Its printer delivers 19 more cards for the blue pigment. The shop can post 8 blue sample cards to a customer or alternatively add 6 blue sample cards from an employee who keeps a personal stock. How many blue sample cards would the shop hold if it only accepted the employee's cards?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "+",
+        4
+      ],
+      "answer": 51,
+      "body_sha256": "7a6adc72f727f0e689e3a122d5d6c12a52c3ca982b555340ec455dab75b123db"
+    },
+    {
+      "id": "v51-12-a",
+      "parent": "v51-12",
+      "family": "alternate_adjustment",
+      "text": "A publisher withdraws 14 proofs from the active stock for printing defects. A desk also holds 8 shipping tags. Before the withdrawal the active stock had 46 proofs. Tomorrow the publisher can ask for a replacement batch of 11 proofs or reduce the active proofs by another 7 for recycling, but not do both. How many proofs would be active if the publisher received the replacements?",
+      "plan": [
+        2,
+        "-",
+        0,
+        "+",
+        3
+      ],
+      "answer": 43,
+      "body_sha256": "d994e2658911feef79660b61288ad4c1cd83b8f484572b970b830f304305b32b"
+    },
+    {
+      "id": "v51-12-b",
+      "parent": "v51-12",
+      "family": "alternate_adjustment",
+      "text": "A publisher withdraws 14 proofs from the active stock for printing defects. A desk also holds 8 shipping tags. Before the withdrawal the active stock had 46 proofs. Tomorrow the publisher can ask for a replacement batch of 11 proofs or reduce the active proofs by another 7 for recycling, but not do both. How many proofs would be active if the publisher recycled more instead?",
+      "plan": [
+        2,
+        "-",
+        0,
+        "-",
+        4
+      ],
+      "answer": 25,
+      "body_sha256": "d994e2658911feef79660b61288ad4c1cd83b8f484572b970b830f304305b32b"
+    },
+    {
+      "id": "v51-13-a",
+      "parent": "v51-13",
+      "family": "alternate_purchase",
+      "text": "Each night tray holds 6 lantern shades. A shelf nearby holds 13 map boards. A crew fills 9 night trays and must choose between lending out 17 of their lantern shades or receiving 8 matching shades from a cleared storeroom. How many lantern shades would stay with the crew if it made the loan and received none?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "-",
+        3
+      ],
+      "answer": 37,
+      "body_sha256": "7e0ddaf70799853485aaa828ede058d67630e8a4f629530ccf36c5cb73175e0f"
+    },
+    {
+      "id": "v51-13-b",
+      "parent": "v51-13",
+      "family": "alternate_purchase",
+      "text": "Each night tray holds 6 lantern shades. A shelf nearby holds 13 map boards. A crew fills 9 night trays and must choose between lending out 17 of their lantern shades or receiving 8 matching shades from a cleared storeroom. How many lantern shades would the crew have if it received the shades and did not make the loan?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "+",
+        4
+      ],
+      "answer": 62,
+      "body_sha256": "7e0ddaf70799853485aaa828ede058d67630e8a4f629530ccf36c5cb73175e0f"
+    },
+    {
+      "id": "v51-14-a",
+      "parent": "v51-14",
+      "family": "alternate_purchase",
+      "text": "Each picnic basket receives 7 steel forks and a booklet showing 15 picnic places. Each basket also receives 6 steel spoons. A host would prepare 4 identical baskets for an afternoon option or 9 identical baskets for an evening option. How many utensils are needed for the afternoon option?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "*",
+        3
+      ],
+      "answer": 52,
+      "body_sha256": "649d4c5a617f4a25e51bfae56e7556f53ad05633389bc801da5e98a4a08d5839"
+    },
+    {
+      "id": "v51-14-b",
+      "parent": "v51-14",
+      "family": "alternate_purchase",
+      "text": "Each picnic basket receives 7 steel forks and a booklet showing 15 picnic places. Each basket also receives 6 steel spoons. A host would prepare 4 identical baskets for an afternoon option or 9 identical baskets for an evening option. How many utensils are needed for the evening option?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "*",
+        4
+      ],
+      "answer": 117,
+      "body_sha256": "649d4c5a617f4a25e51bfae56e7556f53ad05633389bc801da5e98a4a08d5839"
+    },
+    {
+      "id": "v51-15-a",
+      "parent": "v51-15",
+      "family": "alternate_purchase",
+      "text": "A member print order costs 9 dollars per small photograph. The frame catalog lists an unrelated 14-dollar frame. Small photographs cost 16 dollars apiece without a membership. A portrait club orders 5 and a nature club orders 8. How much does membership save on the portrait club's print order?",
+      "plan": [
+        2,
+        "-",
+        0,
+        "*",
+        3
+      ],
+      "answer": 35,
+      "body_sha256": "b7d70f167dd3bef3a3fe25853edf031faae7e2e63aed548ae13df8f9bc128462"
+    },
+    {
+      "id": "v51-15-b",
+      "parent": "v51-15",
+      "family": "alternate_purchase",
+      "text": "A member print order costs 9 dollars per small photograph. The frame catalog lists an unrelated 14-dollar frame. Small photographs cost 16 dollars apiece without a membership. A portrait club orders 5 and a nature club orders 8. How much does membership save on the nature club's print order?",
+      "plan": [
+        2,
+        "-",
+        0,
+        "*",
+        4
+      ],
+      "answer": 56,
+      "body_sha256": "b7d70f167dd3bef3a3fe25853edf031faae7e2e63aed548ae13df8f9bc128462"
+    },
+    {
+      "id": "v51-16-a",
+      "parent": "v51-16",
+      "family": "alternate_purchase",
+      "text": "An acrobat team uses 4 safety clips per marked station. Its room has 13 display panels that require no clips. One proposed layout has 7 stations and leaves space at the door for 6 loose spare clips; the other ground layout has 11 stations and keeps the same spares. How many clips are needed for the smaller layout including spares?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "+",
+        3
+      ],
+      "answer": 34,
+      "body_sha256": "29537ea1c0c49a12a0b471362c6b74cfbc2ce280d49e373cb8685ef0a3dfb6ed"
+    },
+    {
+      "id": "v51-16-b",
+      "parent": "v51-16",
+      "family": "alternate_purchase",
+      "text": "An acrobat team uses 4 safety clips per marked station. Its room has 13 display panels that require no clips. One proposed layout has 7 stations and leaves space at the door for 6 loose spare clips; the other ground layout has 11 stations and keeps the same spares. How many clips are needed for the larger layout including spares?",
+      "plan": [
+        0,
+        "*",
+        4,
+        "+",
+        3
+      ],
+      "answer": 50,
+      "body_sha256": "29537ea1c0c49a12a0b471362c6b74cfbc2ce280d49e373cb8685ef0a3dfb6ed"
+    },
+    {
+      "id": "v51-17-a",
+      "parent": "v51-17",
+      "family": "alternate_adjustment",
+      "text": "The photographer has 58 framed prints and 17 blank postcards. She loans 21 prints to a library. Her next decision is whether to donate another 9 framed prints or receive 11 matching framed prints from a friend. How many framed prints would she have if she made the donation and received none?",
+      "plan": [
+        0,
+        "-",
+        2,
+        "-",
+        3
+      ],
+      "answer": 28,
+      "body_sha256": "7ea8e7abc88c3fe3f616df79a19bf19c9835a93960d3edb82ddfadcefb8f3acd"
+    },
+    {
+      "id": "v51-17-b",
+      "parent": "v51-17",
+      "family": "alternate_adjustment",
+      "text": "The photographer has 58 framed prints and 17 blank postcards. She loans 21 prints to a library. Her next decision is whether to donate another 9 framed prints or receive 11 matching framed prints from a friend. How many framed prints would she have if she received the friend's prints without donating?",
+      "plan": [
+        0,
+        "-",
+        2,
+        "+",
+        4
+      ],
+      "answer": 48,
+      "body_sha256": "7ea8e7abc88c3fe3f616df79a19bf19c9835a93960d3edb82ddfadcefb8f3acd"
+    },
+    {
+      "id": "v51-18-a",
+      "parent": "v51-18",
+      "family": "alternate_adjustment",
+      "text": "The sign crew installs 23 reflective arrows from a truck and also brings 9 unrelated posts. A volunteer installs 14 arrows on the other side of the same walkway. The crew will add 6 more arrows for a trial layout or 12 more for the extended layout. How many arrows would the trial layout have installed?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "+",
+        3
+      ],
+      "answer": 43,
+      "body_sha256": "a934a9836b8ccf352c6cc8a467e548805e80b53d223c5973ddda5af2d7c2a013"
+    },
+    {
+      "id": "v51-18-b",
+      "parent": "v51-18",
+      "family": "alternate_adjustment",
+      "text": "The sign crew installs 23 reflective arrows from a truck and also brings 9 unrelated posts. A volunteer installs 14 arrows on the other side of the same walkway. The crew will add 6 more arrows for a trial layout or 12 more for the extended layout. How many arrows would the extended layout have installed?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "+",
+        4
+      ],
+      "answer": 49,
+      "body_sha256": "a934a9836b8ccf352c6cc8a467e548805e80b53d223c5973ddda5af2d7c2a013"
+    },
+    {
+      "id": "v51-19-a",
+      "parent": "v51-19",
+      "family": "alternate_purchase",
+      "text": "Each linen packet contains 2 pressed cloths. An inventory label also lists 15 display pens stocked separately. Each crate is filled with 5 linen packets. The community kitchen wants 7 crates, while the regional caterer wants 11. How many pressed cloths arrive in the community kitchen's order?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "*",
+        3
+      ],
+      "answer": 70,
+      "body_sha256": "4a37e9c966cbb8a4f5730bfa789666a2adabbf6b2c3842fe85e3ce1e4d3167e3"
+    },
+    {
+      "id": "v51-19-b",
+      "parent": "v51-19",
+      "family": "alternate_purchase",
+      "text": "Each linen packet contains 2 pressed cloths. An inventory label also lists 15 display pens stocked separately. Each crate is filled with 5 linen packets. The community kitchen wants 7 crates, while the regional caterer wants 11. How many pressed cloths arrive in the regional caterer's order?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "*",
+        4
+      ],
+      "answer": 110,
+      "body_sha256": "4a37e9c966cbb8a4f5730bfa789666a2adabbf6b2c3842fe85e3ce1e4d3167e3"
+    },
+    {
+      "id": "v51-20-a",
+      "parent": "v51-20",
+      "family": "alternate_purchase",
+      "text": "A regular storage bay holds 24 cartons. Nearby wall racks hold 19 trays and are unaffected. Renovation permanently blocks 13 carton spaces in every storage bay. A branch has 8 renovated bays, while the main depot has 9. How many usable carton spaces are in the branch's renovated bays?",
+      "plan": [
+        0,
+        "-",
+        2,
+        "*",
+        3
+      ],
+      "answer": 88,
+      "body_sha256": "75793399899cd34d47a3bec02d86a8080c1c3ecbb567d4c42bdf0d97ca6dfb21"
+    },
+    {
+      "id": "v51-20-b",
+      "parent": "v51-20",
+      "family": "alternate_purchase",
+      "text": "A regular storage bay holds 24 cartons. Nearby wall racks hold 19 trays and are unaffected. Renovation permanently blocks 13 carton spaces in every storage bay. A branch has 8 renovated bays, while the main depot has 9. How many usable carton spaces are in the main depot's renovated bays?",
+      "plan": [
+        0,
+        "-",
+        2,
+        "*",
+        4
+      ],
+      "answer": 99,
+      "body_sha256": "75793399899cd34d47a3bec02d86a8080c1c3ecbb567d4c42bdf0d97ca6dfb21"
+    }
+  ]
+}
