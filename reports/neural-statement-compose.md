@@ -1,0 +1,9 @@
+# Teach two-entity grounding with reordered constituent clauses
+
+The earlier ordered models solved familiar templates but failed new layout. This matched intervention alters only the order in which the same bound atom clauses are presented in each training example. The atom spellings, entity/numeric arguments, slot labels, common initialization/relative embedding, budget and vocabulary are matched. A separate item seed ensures shuffling cannot affect later training examples. The caller supplies two entity anchor names; true answer neither prompted nor fed to the numeric backend. Word problems are synthetic and controlled.
+
+Freeze 256 fresh systems: 64 familiar fixed-order controls, 64 composition pairs whose combinations of clause variants are held out, 64 with extra front/tail material, 64 unfamiliar words. Compare both seeds and count false accepts separately. Require ≥85% exact where familiar and on fresh compositions, ≥10-point new-composition gain over fixed in each seed, and at most two held familiar losses to establish a supported compositional training gain. Do not extrapolate to unfamiliar vocabulary or author problems; no default changes.
+
+## Result: structural gain, no new-word gain
+
+Each seed scored **64/64** on familiar fixed order with the old or shuffled curriculum. On the new held clause compositions, shuffling improved **31→64** and **35→64** out of 64, passing the paired primary gate. With front/tail distractors it improved **22→54** and **30→56** out of 64. With unfamiliar vocabulary it remained poor: fixed scored **0/7**, shuffled **0/0** out of 64 in the two seeds (pairs are counts, not ratios). No false accepts in the four panels with these held examples. The intervention helps known-language composition under provided entity anchors; it does not solve the lexical bottleneck or broad natural-language word problems.

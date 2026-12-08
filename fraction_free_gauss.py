@@ -47,12 +47,13 @@ def cross_row(s,n,target,pivot,column,b,primitive):
                 return None,"division_error",None,receipt
             merged=pad(q,receipt["wide"].shape[-1])
             receipt["factor"]=pad(f,receipt["wide"].shape[-1])
+    receipt["candidate"]=merged.copy()
     exceeded=presence(merged[:,:-w],t)
     if exceeded.any():return None,"overflow",int(np.flatnonzero(exceeded)[0]),receipt
     return (sg,merged[:,-w:]),"ok",None,receipt
 
 
-def fraction_free(s,n,d,b,ar,select,decide,*,primitive=True):
+def fraction_free(s,n,d,b,ar,select,decide,*,primitive=True,promote_to=None):
     if (n.ndim!=3 or n.shape[:2]!=(3,4) or n.shape!=d.shape or s.shape!=(3,4) or not 1<=n.shape[-1]<=30
             or any(x.dtype.kind not in "biu" or np.any((x!=0)&(x!=1)) for x in (s,n,d))):
         raise ValueError("expected bounded 3x4 registers")
@@ -60,11 +61,13 @@ def fraction_free(s,n,d,b,ar,select,decide,*,primitive=True):
             (select<0)|(select>3)) or np.any((decide<0)|(decide>4)):
         raise ValueError("invalid learned decision tables")
     t=b[0];t.validate();w=n.shape[-1]
+    cap=w if promote_to is None else promote_to
+    if type(cap) is not int or not w<=cap<=30:raise ValueError("invalid promotion bound")
     one=np.zeros(w,dtype=np.uint8);one[-1]=1
     if not (d==one).all():
         return dict(branch="fractional",trace=gauss(s,n,d,b,ar,select,decide))
     s,n,d=certify(s,n,d)
-    r=dict(status="pending",pivots=[],records=[],receipts=[],failure=None,calls=0,final=None,witness=None)
+    r=dict(status="pending",pivots=[],records=[],receipts=[],failure=None,calls=0,final=None,witness=None,promotions=[])
     ret=lambda:dict(branch="cross",trace=r)
     keep=[]
     for col in range(3):
@@ -85,16 +88,32 @@ def fraction_free(s,n,d,b,ar,select,decide,*,primitive=True):
             v,reason,at,proof=cross_row(s,n,k,rank,col,b,primitive)
             r["receipts"].append((col,k,proof))
             r["calls"]+=proof["product_passes"]+proof["divisions"]+proof["gcds"]
+            if reason=="overflow" and w<cap:
+                r["promotions"].append(("cross",col,k,w,cap))
+                n,d=pad(n,cap),pad(d,cap);w=cap
+                candidate=proof["candidate"]
+                if candidate.shape[-1]<w:candidate=pad(candidate,w)
+                over=presence(candidate[:,:-w],t)
+                if over.any():
+                    r.update(status="overflow",failure=(col,"cross",k,int(np.flatnonzero(over)[0])))
+                    return ret()
+                v=(proof["wide_sign"],candidate[:,-w:]);reason="ok"
             if reason!="ok":r.update(status=reason,failure=(col,"cross",k,at));return ret()
             s[k],n[k]=v
             r["records"].append((col,"cross",k,certify(s,n,d)))
         keep.append(col)
     for k,col in enumerate(keep):
         if s[k,col]==0 and compare_lanes(n[k:k+1,col],d[k:k+1,col],t)[0]==1:continue
-        sig=np.stack((s[k],np.repeat(s[k,col],4)),axis=1)
-        num=np.stack((n[k],np.repeat(n[k,col:col+1],4,axis=0)),axis=1)
-        den=np.stack((d[k],np.repeat(d[k,col:col+1],4,axis=0)),axis=1)
-        v,st,f,calls=work_row(sig,num,den,((3,0,1),),b,ar);r["calls"]+=calls
+        def divide_row():
+            sig=np.stack((s[k],np.repeat(s[k,col],4)),axis=1)
+            num=np.stack((n[k],np.repeat(n[k,col:col+1],4,axis=0)),axis=1)
+            den=np.stack((d[k],np.repeat(d[k,col:col+1],4,axis=0)),axis=1)
+            return work_row(sig,num,den,((3,0,1),),b,ar)
+        v,st,f,calls=divide_row();r["calls"]+=calls
+        if w<cap and (st==-3).any() and ((st==1)|(st==-3)).all():
+            r["promotions"].append(("normalize",col,k,w,cap))
+            n,d=pad(n,cap),pad(d,cap);w=cap
+            v,st,f,calls=divide_row();r["calls"]+=calls
         if not(st==1).all():
             q=int(np.flatnonzero(st!=1)[0]);r.update(status=ERR[int(st[q])],failure=(col,"normalize",k,q,int(f[q])));return ret()
         s[k],n[k],d[k]=v
