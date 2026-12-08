@@ -9,17 +9,26 @@ from train_constant_planner import COUNT
 
 
 class OperationTriplets(JointFactor):
-    def __init__(self,v,enabled,fusion,d=96):
+    def __init__(self,v,enabled,fusion,d=96,*,support=None):
         if d not in (96,128):
             raise ValueError("unregistered hidden width")
         super().__init__(v,enabled,d=d)
         self.dot_scale=9.8 if d==96 else d**.5
         self.fusion=fusion
         self.reconcile=nn.Parameter(torch.tensor(0.0))
+        if support not in (None,"detached","linked"):
+            raise ValueError("unregistered support route")
+        self.support_route=support
+        if support:
+            self.support_head=nn.Sequential(nn.Linear(2*d,48),nn.GELU(),nn.Linear(48,1))
+            self.support_gain=nn.Parameter(torch.tensor(0.))
         self.register_buffer("possible",torch.eye(5)[:4],persistent=False)
 
-    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False):
+    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False,with_support=False):
         _,pool,actual=self.encode(tok,positions,valid)
+        support=None
+        if self.support_route:
+            support=self.support_head(torch.cat((actual,pool[:,None].expand_as(actual)),-1)).squeeze(-1)
         bank=torch.cat((actual,self.constants.weight[None].expand(len(tok),-1,-1)),1)
         visible=F.pad(valid,(0,COUNT),value=self.enabled)
         h=self.initial(pool)
@@ -40,6 +49,10 @@ class OperationTriplets(JointFactor):
             cross=torch.einsum("boid,bjd->boij",left,right)/32**.5
             available=visible[:,None,:,None]&visible[:,None,None,:]
             score=(u[:,:,:,None]+v[:,:,None,:]+cross).masked_fill(~available,-1e4)
+            if self.support_route=="linked":
+                evidence=2*self.support_gain.tanh().clamp_min(0)*F.logsigmoid(support).clamp_min(-6.)
+                evidence=F.pad(evidence,(0,COUNT+j))
+                score=(score+evidence[:,None,:,None]+evidence[:,None,None,:]).masked_fill(~available,-1e4)
             if self.fusion:
                 log_average=score.flatten(2).logsumexp(-1)-2*visible.sum(-1,keepdim=True).clamp_min(1).log()
                 # Center across actions; evidence cannot globally suppress STOP
@@ -67,6 +80,10 @@ class OperationTriplets(JointFactor):
             result=(*result,torch.stack(cases,1))
         if with_cube:
             result=(*result,torch.stack(cubes,1))
+        if with_support:
+            if support is None:
+                raise ValueError("no support head")
+            result=(*result,support)
         return result
 
 

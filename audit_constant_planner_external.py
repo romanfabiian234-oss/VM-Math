@@ -91,7 +91,7 @@ def load_checkpoint(params):
         elif "triplets" in contract:
             from learned_operation_triplets import OperationTriplets
             net=OperationTriplets(len(vocab),contract["arm"]=="enhanced",contract["triplets"]=="reconciled",
-                                  d=contract.get("triplet_width",96))
+                                  d=contract.get("triplet_width",96),support=contract.get("support_route"))
         elif "stop_hazard" in contract:
             from learned_stop_hazard import StopHazard
             net=StopHazard(len(vocab),contract["stop_hazard"]=="linked")

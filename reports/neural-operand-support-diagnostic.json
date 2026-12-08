@@ -1,0 +1,87 @@
+{
+  "test_questions": 1319,
+  "test_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "diagnostic": "one checked reference, not proof that other valid solutions cannot use a quantity",
+  "results": [
+    {
+      "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+      "groups": {
+        "all_mentions_reference_compatible": {
+          "questions": 615,
+          "mentions": 2320,
+          "reference_compatible": 2320,
+          "reference_ambiguous": 1517,
+          "chosen_distinct": 1704,
+          "chosen_matching": 1704,
+          "chose_outside_reference": 0,
+          "exact_support": 207,
+          "covers_all": 207,
+          "has_ref_intersection": 615
+        },
+        "has_nonreference_mentions": {
+          "questions": 302,
+          "mentions": 1416,
+          "reference_compatible": 979,
+          "reference_ambiguous": 637,
+          "chosen_distinct": 792,
+          "chosen_matching": 694,
+          "chose_outside_reference": 80,
+          "exact_support": 91,
+          "covers_all": 117,
+          "has_ref_intersection": 298
+        }
+      },
+      "excluded": {
+        "new_unexplained_operand": 158,
+        "unexpected_numeric_form": 92,
+        "last_result_differs": 68,
+        "reference_mismatch": 27,
+        "annotation_budget": 18,
+        "question_operand_budget": 10,
+        "exceeds_checkpoint_scope": 8,
+        "unused_calculation": 14,
+        "non_arithmetic_annotation": 7
+      }
+    },
+    {
+      "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+      "groups": {
+        "all_mentions_reference_compatible": {
+          "questions": 615,
+          "mentions": 2320,
+          "reference_compatible": 2320,
+          "reference_ambiguous": 1517,
+          "chosen_distinct": 1708,
+          "chosen_matching": 1708,
+          "chose_outside_reference": 0,
+          "exact_support": 208,
+          "covers_all": 208,
+          "has_ref_intersection": 615
+        },
+        "has_nonreference_mentions": {
+          "questions": 302,
+          "mentions": 1416,
+          "reference_compatible": 979,
+          "reference_ambiguous": 637,
+          "chosen_distinct": 803,
+          "chosen_matching": 687,
+          "chose_outside_reference": 97,
+          "exact_support": 75,
+          "covers_all": 105,
+          "has_ref_intersection": 297
+        }
+      },
+      "excluded": {
+        "new_unexplained_operand": 158,
+        "unexpected_numeric_form": 92,
+        "last_result_differs": 68,
+        "reference_mismatch": 27,
+        "annotation_budget": 18,
+        "question_operand_budget": 10,
+        "exceeds_checkpoint_scope": 8,
+        "unused_calculation": 14,
+        "non_arithmetic_annotation": 7
+      }
+    }
+  ]
+}
