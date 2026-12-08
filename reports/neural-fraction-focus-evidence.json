@@ -1,0 +1,610 @@
+{
+  "neural-fraction-focus-v1-37-final": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "final",
+      "steps": 920,
+      "params": 20598,
+      "vocab_sha256": "ca21efd90abbff9cb168acf417c5fea2c16d6ada625144ce205468acdc022d0e",
+      "init_sha256": "34a6c20e7b69b5f1a0b9545e7bd8e2dda99576348114bf43be0021ca72f87f67"
+    },
+    "results": {
+      "novel_instances:bare": {
+        "n": 768,
+        "full": 768,
+        "proper_kind": 768,
+        "focus": 768,
+        "reject": 256,
+        "op_distribution": [
+          256,
+          256,
+          256
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "42ca87fa3c5c96e2a4ef861e243afb2b3fcd388eb217ab13b3fcaf5a31a5d8a8",
+          "labels": "5c0381313350a559267f47e0c7b7fc2b1ff34b2511e276b57b41d9a1e4efd223"
+        }
+      },
+      "novel_instances:suffix": {
+        "n": 768,
+        "full": 640,
+        "proper_kind": 640,
+        "focus": 638,
+        "reject": 192,
+        "op_distribution": [
+          192,
+          320,
+          256
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "b2631a80f5ceb885e076e669ad1e48b9f07118119c9f936e15549fbad242c340",
+          "labels": "5c0381313350a559267f47e0c7b7fc2b1ff34b2511e276b57b41d9a1e4efd223"
+        }
+      },
+      "novel_structure:bare": {
+        "n": 768,
+        "full": 239,
+        "proper_kind": 325,
+        "focus": 564,
+        "reject": 152,
+        "op_distribution": [
+          0,
+          392,
+          376
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "cdfdbff1ef032d78c6f85fce8b3547d58149a5bcddfb6ade32ba24dfa26b9073",
+          "labels": "d6bc904e34e24330bc9e675fe4ef4d657a1654074471f224c27dbc9157dfea3e"
+        }
+      },
+      "novel_structure:suffix": {
+        "n": 768,
+        "full": 179,
+        "proper_kind": 319,
+        "focus": 453,
+        "reject": 110,
+        "op_distribution": [
+          0,
+          423,
+          345
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "ef4322395f4d4ac5aa048e6882805378e961442ef915ab1306abcf3b5d8b6034",
+          "labels": "d6bc904e34e24330bc9e675fe4ef4d657a1654074471f224c27dbc9157dfea3e"
+        }
+      }
+    },
+    "weights_sha256": "a5ada1571fefdb4c65d3acd8043953b23471a18773d363bd780437c3c6a704bc",
+    "history": [
+      {
+        "step": 92,
+        "kind": 0.4623301029205322,
+        "roles": 0.29695019125938416,
+        "focus": 0.025749364867806435
+      },
+      {
+        "step": 184,
+        "kind": 0.014191756956279278,
+        "roles": 0.2710634768009186,
+        "focus": 0.019793588668107986
+      },
+      {
+        "step": 276,
+        "kind": 0.004570913966745138,
+        "roles": 0.32918262481689453,
+        "focus": 0.007342745084315538
+      },
+      {
+        "step": 368,
+        "kind": 0.0027754015754908323,
+        "roles": 0.2992286682128906,
+        "focus": 0.004212296102195978
+      },
+      {
+        "step": 460,
+        "kind": 0.0016615212662145495,
+        "roles": 0.28234872221946716,
+        "focus": 0.0030720646027475595
+      },
+      {
+        "step": 552,
+        "kind": 0.0011838773498311639,
+        "roles": 0.2952077388763428,
+        "focus": 0.002106059342622757
+      },
+      {
+        "step": 644,
+        "kind": 0.0009964156197384,
+        "roles": 0.27869537472724915,
+        "focus": 0.0015880706487223506
+      },
+      {
+        "step": 736,
+        "kind": 0.0010642004199326038,
+        "roles": 0.3350154757499695,
+        "focus": 0.0018985565984621644
+      },
+      {
+        "step": 828,
+        "kind": 0.0016662591369822621,
+        "roles": 0.16672256588935852,
+        "focus": 0.001678595319390297
+      },
+      {
+        "step": 920,
+        "kind": 0.0010728504275903106,
+        "roles": 0.11286652088165283,
+        "focus": 0.001767820562236011
+      }
+    ],
+    "wall_seconds": 20.930212147999555,
+    "cpu_seconds": 41.646267985,
+    "checkpoint": {
+      "model": "neural-fraction-focus-v1-37-final-step920.npz",
+      "optimizer": "neural-fraction-focus-v1-37-final-step920.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "7df509aee9e8d17da4588f875e8e52f7192ab42f7717ff52d6d1d466332055c9"
+    }
+  },
+  "neural-fraction-focus-v1-37-focus": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "focus",
+      "steps": 920,
+      "params": 20598,
+      "vocab_sha256": "ca21efd90abbff9cb168acf417c5fea2c16d6ada625144ce205468acdc022d0e",
+      "init_sha256": "34a6c20e7b69b5f1a0b9545e7bd8e2dda99576348114bf43be0021ca72f87f67"
+    },
+    "results": {
+      "novel_instances:bare": {
+        "n": 768,
+        "full": 768,
+        "proper_kind": 768,
+        "focus": 768,
+        "reject": 256,
+        "op_distribution": [
+          256,
+          256,
+          256
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "42ca87fa3c5c96e2a4ef861e243afb2b3fcd388eb217ab13b3fcaf5a31a5d8a8",
+          "labels": "5c0381313350a559267f47e0c7b7fc2b1ff34b2511e276b57b41d9a1e4efd223"
+        }
+      },
+      "novel_instances:suffix": {
+        "n": 768,
+        "full": 768,
+        "proper_kind": 768,
+        "focus": 768,
+        "reject": 256,
+        "op_distribution": [
+          256,
+          256,
+          256
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "b2631a80f5ceb885e076e669ad1e48b9f07118119c9f936e15549fbad242c340",
+          "labels": "5c0381313350a559267f47e0c7b7fc2b1ff34b2511e276b57b41d9a1e4efd223"
+        }
+      },
+      "novel_structure:bare": {
+        "n": 768,
+        "full": 280,
+        "proper_kind": 361,
+        "focus": 564,
+        "reject": 256,
+        "op_distribution": [
+          0,
+          105,
+          663
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "cdfdbff1ef032d78c6f85fce8b3547d58149a5bcddfb6ade32ba24dfa26b9073",
+          "labels": "d6bc904e34e24330bc9e675fe4ef4d657a1654074471f224c27dbc9157dfea3e"
+        }
+      },
+      "novel_structure:suffix": {
+        "n": 768,
+        "full": 280,
+        "proper_kind": 344,
+        "focus": 518,
+        "reject": 256,
+        "op_distribution": [
+          0,
+          88,
+          680
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "ef4322395f4d4ac5aa048e6882805378e961442ef915ab1306abcf3b5d8b6034",
+          "labels": "d6bc904e34e24330bc9e675fe4ef4d657a1654074471f224c27dbc9157dfea3e"
+        }
+      }
+    },
+    "weights_sha256": "6db3eb654113042c56340ae8b8ed3c75bed0030fd433aef53b5f08561097889b",
+    "history": [
+      {
+        "step": 92,
+        "kind": 0.3792077302932739,
+        "roles": 0.28731197118759155,
+        "focus": 0.02169138938188553
+      },
+      {
+        "step": 184,
+        "kind": 0.005115981679409742,
+        "roles": 0.2752203643321991,
+        "focus": 0.01106857880949974
+      },
+      {
+        "step": 276,
+        "kind": 0.002220602473244071,
+        "roles": 0.31454724073410034,
+        "focus": 0.006227005273103714
+      },
+      {
+        "step": 368,
+        "kind": 0.0012387082679197192,
+        "roles": 0.30547240376472473,
+        "focus": 0.003561676712706685
+      },
+      {
+        "step": 460,
+        "kind": 0.001202504034154117,
+        "roles": 0.11096658557653427,
+        "focus": 0.0036223374772816896
+      },
+      {
+        "step": 552,
+        "kind": 0.0008277560118585825,
+        "roles": 0.014294537715613842,
+        "focus": 0.003289579413831234
+      },
+      {
+        "step": 644,
+        "kind": 0.0006397483521141112,
+        "roles": 0.0035346229560673237,
+        "focus": 0.00211270060390234
+      },
+      {
+        "step": 736,
+        "kind": 0.00046653920435346663,
+        "roles": 0.002271098317578435,
+        "focus": 0.0015769504243507981
+      },
+      {
+        "step": 828,
+        "kind": 0.00043410039506852627,
+        "roles": 0.0008612032397650182,
+        "focus": 0.0010033496655523777
+      },
+      {
+        "step": 920,
+        "kind": 0.00034078035969287157,
+        "roles": 0.0007252076175063848,
+        "focus": 0.0008370643481612206
+      }
+    ],
+    "wall_seconds": 20.218979288998526,
+    "cpu_seconds": 40.335450983,
+    "checkpoint": {
+      "model": "neural-fraction-focus-v1-37-focus-step920.npz",
+      "optimizer": "neural-fraction-focus-v1-37-focus-step920.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "b40a54bfb1d4e0781a0e2068c9a4dc2574f1ae9ea60f0cb5f32a39e3eb2c38ed"
+    }
+  },
+  "neural-fraction-focus-v1-83-final": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "final",
+      "steps": 920,
+      "params": 20598,
+      "vocab_sha256": "ca21efd90abbff9cb168acf417c5fea2c16d6ada625144ce205468acdc022d0e",
+      "init_sha256": "216bd3bc89e4f9f59029efc3ba2619c4917b7a06ad1f447031f7fce96b9fef37"
+    },
+    "results": {
+      "novel_instances:bare": {
+        "n": 768,
+        "full": 768,
+        "proper_kind": 768,
+        "focus": 768,
+        "reject": 256,
+        "op_distribution": [
+          256,
+          256,
+          256
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "42ca87fa3c5c96e2a4ef861e243afb2b3fcd388eb217ab13b3fcaf5a31a5d8a8",
+          "labels": "5c0381313350a559267f47e0c7b7fc2b1ff34b2511e276b57b41d9a1e4efd223"
+        }
+      },
+      "novel_instances:suffix": {
+        "n": 768,
+        "full": 704,
+        "proper_kind": 704,
+        "focus": 764,
+        "reject": 256,
+        "op_distribution": [
+          192,
+          256,
+          320
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "b2631a80f5ceb885e076e669ad1e48b9f07118119c9f936e15549fbad242c340",
+          "labels": "5c0381313350a559267f47e0c7b7fc2b1ff34b2511e276b57b41d9a1e4efd223"
+        }
+      },
+      "novel_structure:bare": {
+        "n": 768,
+        "full": 123,
+        "proper_kind": 251,
+        "focus": 564,
+        "reject": 38,
+        "op_distribution": [
+          0,
+          605,
+          163
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "cdfdbff1ef032d78c6f85fce8b3547d58149a5bcddfb6ade32ba24dfa26b9073",
+          "labels": "d6bc904e34e24330bc9e675fe4ef4d657a1654074471f224c27dbc9157dfea3e"
+        }
+      },
+      "novel_structure:suffix": {
+        "n": 768,
+        "full": 109,
+        "proper_kind": 251,
+        "focus": 372,
+        "reject": 14,
+        "op_distribution": [
+          0,
+          651,
+          117
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "ef4322395f4d4ac5aa048e6882805378e961442ef915ab1306abcf3b5d8b6034",
+          "labels": "d6bc904e34e24330bc9e675fe4ef4d657a1654074471f224c27dbc9157dfea3e"
+        }
+      }
+    },
+    "weights_sha256": "3b4415cf2dcdd75d0cfc11755551acdc1b242fe6ff702cfc96b9e68d3de6df88",
+    "history": [
+      {
+        "step": 92,
+        "kind": 0.4236423075199127,
+        "roles": 0.3132564425468445,
+        "focus": 0.02777004800736904
+      },
+      {
+        "step": 184,
+        "kind": 0.01539503876119852,
+        "roles": 0.31788721680641174,
+        "focus": 0.018490353599190712
+      },
+      {
+        "step": 276,
+        "kind": 0.005634579341858625,
+        "roles": 0.35233592987060547,
+        "focus": 0.007572986651211977
+      },
+      {
+        "step": 368,
+        "kind": 0.003761368803679943,
+        "roles": 0.1916280835866928,
+        "focus": 0.005726718809455633
+      },
+      {
+        "step": 460,
+        "kind": 0.002175363013520837,
+        "roles": 0.0292744729667902,
+        "focus": 0.0037530232220888138
+      },
+      {
+        "step": 552,
+        "kind": 0.0015921266749501228,
+        "roles": 0.028990503400564194,
+        "focus": 0.0025562027003616095
+      },
+      {
+        "step": 644,
+        "kind": 0.0009666713303886354,
+        "roles": 0.018464524298906326,
+        "focus": 0.0018205487867817283
+      },
+      {
+        "step": 736,
+        "kind": 0.0007106945849955082,
+        "roles": 0.012216625735163689,
+        "focus": 0.0015027779154479504
+      },
+      {
+        "step": 828,
+        "kind": 0.0007026011007837951,
+        "roles": 0.013609727844595909,
+        "focus": 0.0011873370967805386
+      },
+      {
+        "step": 920,
+        "kind": 0.000572946562897414,
+        "roles": 0.011250345967710018,
+        "focus": 0.0009126549703069031
+      }
+    ],
+    "wall_seconds": 19.7462482520059,
+    "cpu_seconds": 39.309505267,
+    "checkpoint": {
+      "model": "neural-fraction-focus-v1-83-final-step920.npz",
+      "optimizer": "neural-fraction-focus-v1-83-final-step920.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "b3df5d9a5cdf0dc7362b301222326594d5174623eda3e0965e359f12b06bb3de"
+    }
+  },
+  "neural-fraction-focus-v1-83-focus": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "focus",
+      "steps": 920,
+      "params": 20598,
+      "vocab_sha256": "ca21efd90abbff9cb168acf417c5fea2c16d6ada625144ce205468acdc022d0e",
+      "init_sha256": "216bd3bc89e4f9f59029efc3ba2619c4917b7a06ad1f447031f7fce96b9fef37"
+    },
+    "results": {
+      "novel_instances:bare": {
+        "n": 768,
+        "full": 768,
+        "proper_kind": 768,
+        "focus": 768,
+        "reject": 256,
+        "op_distribution": [
+          256,
+          256,
+          256
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "42ca87fa3c5c96e2a4ef861e243afb2b3fcd388eb217ab13b3fcaf5a31a5d8a8",
+          "labels": "5c0381313350a559267f47e0c7b7fc2b1ff34b2511e276b57b41d9a1e4efd223"
+        }
+      },
+      "novel_instances:suffix": {
+        "n": 768,
+        "full": 768,
+        "proper_kind": 768,
+        "focus": 768,
+        "reject": 256,
+        "op_distribution": [
+          256,
+          256,
+          256
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "b2631a80f5ceb885e076e669ad1e48b9f07118119c9f936e15549fbad242c340",
+          "labels": "5c0381313350a559267f47e0c7b7fc2b1ff34b2511e276b57b41d9a1e4efd223"
+        }
+      },
+      "novel_structure:bare": {
+        "n": 768,
+        "full": 256,
+        "proper_kind": 256,
+        "focus": 564,
+        "reject": 256,
+        "op_distribution": [
+          0,
+          0,
+          768
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "cdfdbff1ef032d78c6f85fce8b3547d58149a5bcddfb6ade32ba24dfa26b9073",
+          "labels": "d6bc904e34e24330bc9e675fe4ef4d657a1654074471f224c27dbc9157dfea3e"
+        }
+      },
+      "novel_structure:suffix": {
+        "n": 768,
+        "full": 256,
+        "proper_kind": 256,
+        "focus": 405,
+        "reject": 256,
+        "op_distribution": [
+          0,
+          0,
+          768
+        ],
+        "seal": {
+          "n": 768,
+          "inputs": "ef4322395f4d4ac5aa048e6882805378e961442ef915ab1306abcf3b5d8b6034",
+          "labels": "d6bc904e34e24330bc9e675fe4ef4d657a1654074471f224c27dbc9157dfea3e"
+        }
+      }
+    },
+    "weights_sha256": "e7be8e2923eeb5c07016cd49aee43ca55efa7c22ddf1c6f91c3a80f13062a2c5",
+    "history": [
+      {
+        "step": 92,
+        "kind": 0.39143428206443787,
+        "roles": 0.318712443113327,
+        "focus": 0.025424664840102196
+      },
+      {
+        "step": 184,
+        "kind": 0.010602838359773159,
+        "roles": 0.24133162200450897,
+        "focus": 0.021668298169970512
+      },
+      {
+        "step": 276,
+        "kind": 0.0033984205219894648,
+        "roles": 0.1386881321668625,
+        "focus": 0.0063233026303350925
+      },
+      {
+        "step": 368,
+        "kind": 0.0020471683237701654,
+        "roles": 0.07471451908349991,
+        "focus": 0.0037891145329922438
+      },
+      {
+        "step": 460,
+        "kind": 0.0012102120090276003,
+        "roles": 0.04504068195819855,
+        "focus": 0.002635353012010455
+      },
+      {
+        "step": 552,
+        "kind": 0.0008521166746504605,
+        "roles": 0.04905477911233902,
+        "focus": 0.00171223608776927
+      },
+      {
+        "step": 644,
+        "kind": 0.0005730765988118947,
+        "roles": 0.03187162056565285,
+        "focus": 0.0014136506943032146
+      },
+      {
+        "step": 736,
+        "kind": 0.0004546810232568532,
+        "roles": 0.04114702343940735,
+        "focus": 0.0011023582192137837
+      },
+      {
+        "step": 828,
+        "kind": 0.000385190243832767,
+        "roles": 0.0242385882884264,
+        "focus": 0.0008390148286707699
+      },
+      {
+        "step": 920,
+        "kind": 0.0002715686277952045,
+        "roles": 0.023381654173135757,
+        "focus": 0.0008063170243985951
+      }
+    ],
+    "wall_seconds": 20.991830602004484,
+    "cpu_seconds": 41.831179049,
+    "checkpoint": {
+      "model": "neural-fraction-focus-v1-83-focus-step920.npz",
+      "optimizer": "neural-fraction-focus-v1-83-focus-step920.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "e08fbb82b3f3cab9f3082c4aab1a1a44375399c65f0452a9835cdd4d23b2e3df"
+    }
+  }
+}
