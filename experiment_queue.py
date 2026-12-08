@@ -188,6 +188,11 @@ def available_disk_mib(storage):
     return min(shutil.disk_usage(p).free//2**20 for p in (storage, Path.cwd()))
 
 
+def manifest_signature(path):
+    stat=path.stat()
+    return (stat.st_ino,stat.st_mtime_ns,stat.st_size)
+
+
 def run_locked(a,storage,global_dir):
     disk_reserve=getattr(a,'disk_reserve_mib',192)
     if disk_reserve<128:
@@ -197,6 +202,7 @@ def run_locked(a,storage,global_dir):
         print(json.dumps(dict(event='waiting_to_resume',reason='disk_reserve',
                               free_mib=free,disk_reserve_mib=disk_reserve)),flush=True)
         return
+    stamp=manifest_signature(a.manifest)
     jobs=clean_jobs(read(a.manifest))
     policy=deadline_policy(storage)
     current=storage/"queue.json"
@@ -213,7 +219,6 @@ def run_locked(a,storage,global_dir):
     cpu=max(1,len(os.sched_getaffinity(0))-1)
     runners={}
     blocked_since=None
-    stamp=a.manifest.stat().st_mtime_ns
 
     def emit(event,**fields):
         print(json.dumps(dict(event=event,time_unix=time.time(),**fields)),flush=True)
@@ -239,17 +244,28 @@ def run_locked(a,storage,global_dir):
 
     emit("policy",max_heavy=cap,logical_cpu_budget=cpu,reserve_mib=a.reserve_mib,disk_reserve_mib=disk_reserve)
     while True:
-        latest=a.manifest.stat().st_mtime_ns
+        try:
+            latest=manifest_signature(a.manifest)
+        except OSError:
+            latest=None
         if latest!=stamp:
-            amended=clean_jobs(read(a.manifest))
-            if not set(jobs)<=set(amended) or any(checksum(amended[k])!=x["spec"] for k,x in data.items()):
-                raise ValueError("queue already running; only append work with new IDs")
-            for key,j in amended.items():
-                data.setdefault(key,dict(spec=checksum(j),status="pending",attempts=0))
-            jobs=amended
             stamp=latest
-            atomic(current,data)
-            emit("queue_appended",jobs=len(jobs))
+            try:
+                if latest is None:
+                    raise ValueError("manifest is unavailable")
+                amended=clean_jobs(read(a.manifest))
+                if not set(jobs)<=set(amended) or any(checksum(amended[k])!=x["spec"] for k,x in data.items()):
+                    raise ValueError("queue already running; only append work with new IDs")
+            except (OSError, ValueError, KeyError, TypeError) as exc:
+                # Preserve active wrappers and the last valid schedule. A new
+                # manifest generation can recover without interrupting either.
+                emit("queue_reload_rejected",error_type=type(exc).__name__,jobs=len(jobs))
+            else:
+                for key,j in amended.items():
+                    data.setdefault(key,dict(spec=checksum(j),status="pending",attempts=0))
+                jobs=amended
+                atomic(current,data)
+                emit("queue_appended",jobs=len(jobs))
         active=[]
         for key,j in jobs.items():
             state=data[key]
