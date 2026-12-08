@@ -1,0 +1,80 @@
+{
+  "both_seeds_pass": false,
+  "cpu_seconds": 6.981934854999999,
+  "held_manifest_sha256": "db80993cd97b6ce5111f4ce317265930a833032117d49ea9329b1c275938f3c4",
+  "held_pairs": 64,
+  "input_families_disjoint": true,
+  "results": {
+    "37": {
+      "counts": {
+        "both_answer_correct": 5,
+        "both_first_correct": 26,
+        "different_first_both_wrong": 9,
+        "first_actions_disagree": 11,
+        "first_operations_disagree": 7,
+        "one_correct_first_despite_disagreement": 2,
+        "original_answer_correct": 7,
+        "original_first_correct": 27,
+        "original_reference_exact": 7,
+        "same_first_both_wrong": 27,
+        "trace_disagrees": 26,
+        "variant_answer_correct": 6,
+        "variant_first_correct": 27,
+        "variant_reference_exact": 6
+      },
+      "pass_seed_gate": false,
+      "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178"
+    },
+    "83": {
+      "counts": {
+        "both_answer_correct": 4,
+        "both_first_correct": 27,
+        "different_first_both_wrong": 7,
+        "first_actions_disagree": 13,
+        "first_operations_disagree": 9,
+        "one_correct_first_despite_disagreement": 6,
+        "original_answer_correct": 5,
+        "original_first_correct": 30,
+        "original_reference_exact": 5,
+        "same_first_both_wrong": 24,
+        "trace_disagrees": 35,
+        "variant_answer_correct": 5,
+        "variant_first_correct": 30,
+        "variant_reference_exact": 4
+      },
+      "pass_seed_gate": false,
+      "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0"
+    }
+  },
+  "split_scope": {
+    "declined": {
+      "ambiguous provenance": 22,
+      "annotation_budget": 16,
+      "equal source quantities": 189,
+      "fixed-context risk": 4829,
+      "implicit or unsupported number inventory": 1063,
+      "input length": 3,
+      "last_result_differs": 21,
+      "new_unexplained_operand": 257,
+      "no matched perturbation found": 24,
+      "nonintegral or out-of-range variant": 7,
+      "not a mutable plain count": 547,
+      "reference_mismatch": 11,
+      "trace length": 108,
+      "unexpected_numeric_form": 7,
+      "unused_calculation": 4
+    },
+    "fit_pairs": 301,
+    "groups": {
+      "structure_2_actions": 48,
+      "structure_3_actions": 16,
+      "train_2_actions": 181,
+      "train_3_actions": 120
+    },
+    "held_pairs": 64,
+    "seed": 54813,
+    "source_rows": 7473,
+    "transformation": "one used literal \u00b11 to 3; invariant digit width, ordering, valid integer provenance"
+  },
+  "wall_seconds": 5.862431203000597
+}
