@@ -1,7 +1,7 @@
 {
   "counts": {
     "dev": {
-      "candidate_reports": 0,
+      "candidate_issuer_year_groups": 0,
       "counts": {
         "different_units": 3,
         "not_one_common_axis": 1,
@@ -14,7 +14,7 @@
       "total": 883
     },
     "test": {
-      "candidate_reports": 2,
+      "candidate_issuer_year_groups": 2,
       "counts": {
         "different_units": 2,
         "machine_candidate": 3,
@@ -32,7 +32,7 @@
       "total": 1147
     },
     "train": {
-      "candidate_reports": 1,
+      "candidate_issuer_year_groups": 1,
       "counts": {
         "different_units": 19,
         "invalid_literal_or_yes_no": 2,
@@ -51,16 +51,21 @@
       "total": 6251
     }
   },
+  "exact_source_page_key_overlap_between_splits": {
+    "dev:test": 0,
+    "train:dev": 0,
+    "train:test": 0
+  },
   "fit_performed": false,
+  "issuer_year_proxy_overlap_between_splits": {
+    "dev:test": 93,
+    "train:dev": 197,
+    "train:test": 243
+  },
   "revision": "0f16e2867befa6840783e58be38c9efb9229d742",
   "source_hashes": {
     "dev": "a847fb7e0d61a3125a1e2909852df6b89f1ee64d2c5ff1bf689e332214deee51",
     "test": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
     "train": "49f237eb9779b569473b26b08048867d04635a7cc39ad6a7a5664c55bb428db6"
-  },
-  "source_report_overlap_between_splits": {
-    "dev:test": 93,
-    "train:dev": 197,
-    "train:test": 243
   }
 }

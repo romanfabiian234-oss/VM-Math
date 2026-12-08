@@ -79,6 +79,7 @@ def candidate(row):
 
 def run(root):
     data={k:rows(root,k) for k in N}; doc={k:{source(x) for x in v}-{None} for k,v in data.items()}
+    pages={k:{x["id"].rsplit("-",1)[0] for x in v if source(x)} for k,v in data.items()}
     summary={}
     for name, examples in data.items():
         counts=Counter();groups=Counter();eligible=set()
@@ -89,9 +90,11 @@ def run(root):
                 groups[":".join(label)]+=1
                 eligible.add(source(ex))
         summary[name]=dict(total=len(examples),counts=counts,machine_candidate_groups=groups,
-                           candidate_reports=len(eligible-{None}))
+                           candidate_issuer_year_groups=len(eligible-{None}))
     return dict(revision=REV,source_hashes=HASH,counts=summary,fit_performed=False,
-                source_report_overlap_between_splits={f"{a}:{b}":len(doc[a]&doc[b])
+                issuer_year_proxy_overlap_between_splits={f"{a}:{b}":len(doc[a]&doc[b])
+                for a,b in (("train","dev"),("train","test"),("dev","test"))},
+                exact_source_page_key_overlap_between_splits={f"{a}:{b}":len(pages[a]&pages[b])
                 for a,b in (("train","dev"),("train","test"),("dev","test"))})
 
 
