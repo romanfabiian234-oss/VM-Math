@@ -52,6 +52,7 @@ def run(a):
     if a.final_version=="58": from train_neural_final_action_local_v58 import load_model,score_row
     elif a.final_version=="61": from train_neural_paired_final_goal_v61 import load_model,score_row
     elif a.final_version=="62": from train_neural_lexical_calibrated_goal_v62 import load_model,score_row
+    elif a.final_version=="73": from train_neural_event_decision_roles_v73 import load_model,score_row
     else: raise ValueError("unknown final-action source")
     p,p0=load_first(a.planner); m,m0=load_model(a.final)
     if p0['seed']!=a.seed or m0['seed']!=a.seed or m0['arm']!=a.arm:
@@ -105,7 +106,7 @@ def run(a):
 if __name__=="__main__":
     p=ArgumentParser(description=__doc__)
     for k in ('planner','final','out'):p.add_argument('--'+k,type=Path,required=True)
-    p.add_argument('--final-version',choices=('58','61','62'),required=True)
+    p.add_argument('--final-version',choices=('58','61','62','73'),required=True)
     p.add_argument('--arm',choices=('local','active','detached'),required=True)
     p.add_argument('--seed',type=int,choices=(37,83),required=True);p.add_argument('--threads',type=int,choices=(1,),default=1)
     run(p.parse_args())
