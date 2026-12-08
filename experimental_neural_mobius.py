@@ -24,7 +24,7 @@ SOURCE = (((1, 0),), ((0, 0), (0, 1)), ((1, 1),),
 
 
 def solve(equation, syntax, model, backend, routes, *, width=24, identity_fast=False,
-          quadratic=False, root_choose=None, radical=False, radical_fast=False, primitive_cross=False, radical_conjugate=False):
+          quadratic=False, root_choose=None, radical=False, radical_fast=False, primitive_cross=False, radical_conjugate=False, sign_chart=False):
     """Solve bounded linear, or opt-in rational quadratic, cross-elimination.
 
     Projective representations can lose nested domain restrictions; verified
@@ -32,6 +32,9 @@ def solve(equation, syntax, model, backend, routes, *, width=24, identity_fast=F
     """
     if type(width) is not int or width not in (24, 30) or type(identity_fast) is not bool:
         raise ValueError("expected width 24 or 30 and boolean identity mode")
+    if type(sign_chart) is not bool:
+        raise ValueError("expected boolean chart mode")
+    if sign_chart:radical=True
     if type(radical_conjugate) is not bool or (radical_conjugate and not radical):
         raise ValueError("conjugate proof requires the opt-in radical path")
     if type(primitive_cross) is not bool or (primitive_cross and not (quadratic or radical or root_choose is not None)):
@@ -46,6 +49,7 @@ def solve(equation, syntax, model, backend, routes, *, width=24, identity_fast=F
     if quadratic:
         out.update(solutions=[], discriminant=None, excluded_domains=0)
     if radical:out.update(radical_solutions=[],radical_arithmetic_calls=0)
+    if sign_chart:out["chart"]=dict(original_poles=[],formal_roots=[],radical=False,double=False,complete=False)
     answer_trace_start=None
     tables = backend[0]
     tables.validate()
@@ -149,6 +153,9 @@ def solve(equation, syntax, model, backend, routes, *, width=24, identity_fast=F
             elif r == 4:
                 a,b = mul(a,k),mul(b,k)
             elif r == 5:
+                if sign_chart and not is_zero(a):
+                    pole=alu(3,alu(1,zero,b,("source_pole",side_index,j)),a,("source_pole",side_index,j))
+                    out["chart"]["original_poles"].append(pole)
                 a,b,c,d = mul(k,c),mul(k,d),a,b
             if is_zero(c) and is_zero(d):
                 raise Unsupported("identically_zero_denominator")
@@ -178,6 +185,7 @@ def solve(equation, syntax, model, backend, routes, *, width=24, identity_fast=F
         out["cross"]=(q2,q1,q0)
         if quadratic:
             if is_zero(q2) and is_zero(q1):
+                if sign_chart:out["chart"]["complete"]=True
                 if is_zero(q0):
                     raise Unsupported("indeterminate_identity")
                 out.update(status="none",reason="inconsistent_cross_elimination")
@@ -195,6 +203,7 @@ def solve(equation, syntax, model, backend, routes, *, width=24, identity_fast=F
                 disc=alu(1,alu(2,q1,q1,stage),alu(2,literal("4"),ac,stage),stage)
                 out["discriminant"]=disc
                 if disc[0]:
+                    if sign_chart:out["chart"]["complete"]=True
                     out.update(status="none",reason="negative_discriminant")
                     return out
                 from learned_unsigned_root import isqrt_bits
@@ -259,6 +268,7 @@ def solve(equation, syntax, model, backend, routes, *, width=24, identity_fast=F
                         # non-identically-zero denominator has only rational
                         # zeros, so exclusion would violate this certificate.
                         raise Unsupported("unexpected_radical_domain_exclusion")
+                    if sign_chart:out["chart"].update(complete=True,radical=True,formal_roots=list(verified))
                     out.update(status="two_irrational",radical_solutions=verified,forward_verified=True)
                     return out
                 roots=np.pad(sqrt["root"],((0,0),(width-sqrt["root"].shape[1],0)))
@@ -289,6 +299,9 @@ def solve(equation, syntax, model, backend, routes, *, width=24, identity_fast=F
                     raise Unsupported("forward_mismatch")
                 verified.append(x)
                 forward.append((lhs,rhs))
+            if sign_chart:
+                out["chart"].update(complete=True,formal_roots=list(raw),
+                                    double=not is_zero(q2) and len(raw)==1)
             count=len(verified)
             out.update(status=("none","unique","two")[count],solutions=verified,
                        value=verified[0] if count==1 else None,forward=forward,
