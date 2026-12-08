@@ -89,3 +89,171 @@ def compare_crossfields(left, field_d, right, field_e):
         return out(delta if sign_a>0 else -delta)
     except Unsupported as exc:
         return out(reason=str(exc))
+
+
+def compare_crossfields_wide(left, field_d, right, field_e):
+    """Compare two learned quadratic-field values using bounded integer scratch.
+
+    Let d=dn/dd, e=en/ed and let T be the positive product of the four
+    scalar denominators and dd,ed. The signed comparison is equivalent to
+    P + Q*sqrt(D) + R*sqrt(E), where D=dn*dd and E=en*ed. Coefficients
+    P=T*(p-r), Q=T*q/dd, R=-T*s/ed are constructed by omitting known
+    denominator factors, not by division. The field registers remain unmodified.
+
+    For w-bit input registers: P <= 6w+1 bits, Q,R <= 5w, D,E <= 2w.
+    For opposing A=P+Q*sqrt(D), B=R*sqrt(E), A²-B² is
+    C+H*sqrt(D), where C=P²+Q²D-R²E needs <=12w+3 bits and H=2PQ
+    needs <=11w+2. Testing C² against H²D needs at most 24w+6 bits.
+    Every wide allocation is checked against that bound before execution.
+    """
+    from discrete_fraction_runtime import compare_lanes
+    from discrete_gcd_runtime import subtract_lanes
+    from discrete_rational_runtime import add_bits
+    from fused_row_scratch import _wide_product
+
+    if not isinstance(field_d, RadicalField) or not isinstance(field_e, RadicalField):
+        raise ValueError("expected two learned radical fields")
+    cap = 24*field_d.width+6
+    peak, products, adds, subtracts, comparisons = 0, 0, 0, 0, 0
+    method = "input"
+    zero = np.zeros((1,1), dtype=np.uint8)
+    one = np.ones((1,1), dtype=np.uint8)
+
+    def out(z=None, reason=None):
+        return dict(status="ok" if reason is None else "refused", sign=z, reason=reason,
+                    calls=0, comparison_products=products, method=method,
+                    scratch_max_bits=peak, scratch_cap_bits=cap,
+                    scratch_additions=adds, scratch_subtractions=subtracts,
+                    scratch_comparisons=comparisons)
+
+    def enforce(width):
+        nonlocal peak
+        if not 1 <= width <= cap:
+            raise Unsupported("radical_crossfield_scratch_overflow")
+        peak = max(peak,width)
+
+    def trim(x):
+        nz = np.flatnonzero(x[0])
+        return x[:,nz[0]:] if nz.size else zero
+
+    def use(bits):
+        x = trim(bits[None].astype(np.uint8, copy=False))
+        enforce(x.shape[1])
+        return x
+
+    def unsigned_sign(m):
+        return int(m.shape[1] != 1 or bool(m[0,0]))
+
+    def signed(negative,m):
+        return bool(negative) if unsigned_sign(m) else False,m
+
+    def scalar_sign(x):
+        return (-1 if x[0] else 1) if unsigned_sign(x[1]) else 0
+
+    def negate(x):
+        return signed(not x[0],x[1])
+
+    def product(*items):
+        nonlocal products
+        if any(not unsigned_sign(m) for m in items):
+            return zero
+        acc = one
+        for m in items:
+            if m.shape[1] == 1:  # nonzero one is the only remaining 1-bit integer
+                continue
+            if acc.shape[1] == 1:
+                enforce(m.shape[1])
+                acc = m
+                continue
+            enforce(acc.shape[1]+m.shape[1])
+            z,carry = _wide_product(acc,m,adder,enable)
+            products += 1
+            if carry.any():
+                raise Unsupported("radical_crossfield_product_error")
+            acc = trim(z)
+        return acc
+
+    def padded(m,width):
+        return m if m.shape[1] == width else np.pad(m,((0,0),(width-m.shape[1],0)))
+
+    def compare_mag(a,b):
+        nonlocal comparisons
+        width = max(a.shape[1],b.shape[1])
+        enforce(width)
+        comparisons += 1
+        rel = int(compare_lanes(padded(a,width),padded(b,width),tables)[0])
+        if rel not in (0,1,2):
+            raise Unsupported("radical_crossfield_compare_error")
+        return rel-1
+
+    def signed_add(x,y):
+        nonlocal adds,subtracts
+        if not scalar_sign(x):
+            return y
+        if not scalar_sign(y):
+            return x
+        a,b = x[1],y[1]
+        width = max(a.shape[1],b.shape[1])
+        if x[0] == y[0]:
+            enforce(width+1)
+            z,carry = add_bits(padded(a,width+1),padded(b,width+1),adder)
+            adds += 1
+        else:
+            cmp = compare_mag(a,b)
+            if not cmp:
+                return False,zero
+            if cmp < 0:
+                a,b = b,a
+                x = y
+            enforce(width)
+            z,carry = subtract_lanes(padded(a,width),padded(b,width),tables.sub)
+            subtracts += 1
+        if carry.any():
+            raise Unsupported("radical_crossfield_add_sub_error")
+        return signed(x[0],trim(z))
+
+    def radical_sign(a,b,rad):
+        sign_x,sign_y = scalar_sign(a),scalar_sign(b)
+        if not sign_x or not sign_y or sign_x == sign_y:
+            return sign_x or sign_y
+        cmp = compare_mag(product(a[1],a[1]),product(b[1],b[1],rad))
+        return sign_x if cmp>0 else sign_y if cmp<0 else 0
+
+    try:
+        if not _compatible(field_d,field_e):
+            raise Unsupported("incompatible_radical_fields")
+        if any(not isinstance(x,(tuple,list)) or len(x)!=2 for x in (left,right)):
+            raise ValueError("expected pairs of rational field registers")
+        p,q = left
+        r,s = right
+        for f,pair in ((field_d,left),(field_e,right)):
+            for reg in pair:
+                f._valid_scalar(reg)
+        tables,_,adder,enable = field_d.backend
+        d,e = field_d.D,field_e.D
+        pd,qd,rd,sd,dd,ed = (use(z[2]) for z in (p,q,r,s,d,e))
+
+        method = "wide_integerized"
+        pp = signed(p[0],product(use(p[1]),qd,rd,sd,dd,ed))
+        rr = signed(not r[0],product(use(r[1]),pd,qd,sd,dd,ed))
+        P = signed_add(pp,rr)
+        Q = signed(q[0],product(use(q[1]),pd,rd,sd,ed))
+        R = signed(not s[0],product(use(s[1]),pd,qd,rd,dd))
+
+        # D and E are unused on some sign shortcuts; skip unrelated scratch.
+        D = product(use(d[1]),dd) if scalar_sign(Q) else one
+        a,b = radical_sign(P,Q,D),scalar_sign(R)
+        if not a or not b or a == b:
+            return out(a or b)
+
+        method = "wide_integerized_opposing_squares"
+        E = product(use(e[1]),ed)
+        p2 = product(P[1],P[1])
+        q2d = product(Q[1],Q[1],D)
+        r2e = product(R[1],R[1],E)
+        C = signed_add(signed_add((False,p2),(False,q2d)),signed(True,r2e))
+        pq = product(P[1],Q[1])
+        H = signed(P[0] != Q[0],signed_add((False,pq),(False,pq))[1])
+        return out(a*radical_sign(C,H,D))
+    except Unsupported as exc:
+        return out(reason=str(exc))
