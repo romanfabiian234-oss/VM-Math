@@ -91,7 +91,7 @@ def compare_crossfields(left, field_d, right, field_e):
         return out(reason=str(exc))
 
 
-def compare_crossfields_wide(left, field_d, right, field_e):
+def compare_crossfields_wide(left, field_d, right, field_e, *, engine="schoolbook"):
     """Compare two learned quadratic-field values using bounded integer scratch.
 
     Let d=dn/dd, e=en/ed and let T be the positive product of the four
@@ -105,6 +105,8 @@ def compare_crossfields_wide(left, field_d, right, field_e):
     C+H*sqrt(D), where C=P²+Q²D-R²E needs <=12w+3 bits and H=2PQ
     needs <=11w+2. Testing C² against H²D needs at most 24w+6 bits.
     Every wide allocation is checked against that bound before execution.
+    The optional sparse engine uses the same learned enable/adder tables;
+    it omits disabled multiplier columns after verifying their zero output.
     """
     from discrete_fraction_runtime import compare_lanes
     from discrete_gcd_runtime import subtract_lanes
@@ -113,8 +115,11 @@ def compare_crossfields_wide(left, field_d, right, field_e):
 
     if not isinstance(field_d, RadicalField) or not isinstance(field_e, RadicalField):
         raise ValueError("expected two learned radical fields")
+    if engine not in ("schoolbook","sparse"):
+        raise ValueError("unknown crossfield product engine")
     cap = 24*field_d.width+6
     peak, products, adds, subtracts, comparisons = 0, 0, 0, 0, 0
+    iterations, zero_skips, baseline_iterations = 0, 0, 0
     method = "input"
     zero = np.zeros((1,1), dtype=np.uint8)
     one = np.ones((1,1), dtype=np.uint8)
@@ -124,7 +129,9 @@ def compare_crossfields_wide(left, field_d, right, field_e):
                     calls=0, comparison_products=products, method=method,
                     scratch_max_bits=peak, scratch_cap_bits=cap,
                     scratch_additions=adds, scratch_subtractions=subtracts,
-                    scratch_comparisons=comparisons)
+                    scratch_comparisons=comparisons, engine=engine,
+                    product_iterations=iterations, zero_multiplier_columns_skipped=zero_skips,
+                    schoolbook_iterations_estimate=baseline_iterations)
 
     def enforce(width):
         nonlocal peak
@@ -153,8 +160,29 @@ def compare_crossfields_wide(left, field_d, right, field_e):
     def negate(x):
         return signed(not x[0],x[1])
 
+    def sparse_product(a,b):
+        nonlocal iterations,zero_skips
+        # Use the operand with fewer active bits as multiplier. Width is
+        # only a tie-break; output placement is still full MSB-first.
+        if (np.count_nonzero(a),a.shape[1]) < (np.count_nonzero(b),b.shape[1]):
+            a,b = b,a
+        wa,wb = a.shape[1],b.shape[1]
+        out = np.zeros((1,wa+wb),dtype=np.uint8)
+        carry = np.zeros(1,dtype=np.uint8)
+        active = np.flatnonzero(b[0])
+        zero_skips += wb-len(active)
+        for pos in active[::-1]:
+            start = pos+1   # wb - shift, where shift = wb - 1 - pos.
+            digit = enable[a,b[:,pos,None]]
+            shifted = np.zeros_like(out)
+            shifted[:,start:start+wa] = digit
+            out,c = add_bits(out,shifted,adder)
+            carry |= c
+            iterations += 1
+        return out,carry
+
     def product(*items):
-        nonlocal products
+        nonlocal products,iterations,baseline_iterations
         if any(not unsigned_sign(m) for m in items):
             return zero
         acc = one
@@ -166,7 +194,13 @@ def compare_crossfields_wide(left, field_d, right, field_e):
                 acc = m
                 continue
             enforce(acc.shape[1]+m.shape[1])
-            z,carry = _wide_product(acc,m,adder,enable)
+            regular = min(acc.shape[1],m.shape[1])
+            baseline_iterations += regular
+            if engine == "sparse":
+                z,carry = sparse_product(acc,m)
+            else:
+                z,carry = _wide_product(acc,m,adder,enable)
+                iterations += regular
             products += 1
             if carry.any():
                 raise Unsupported("radical_crossfield_product_error")
@@ -230,6 +264,8 @@ def compare_crossfields_wide(left, field_d, right, field_e):
             for reg in pair:
                 f._valid_scalar(reg)
         tables,_,adder,enable = field_d.backend
+        if engine == "sparse" and (enable.shape != (2,2) or np.any(enable[:,0] != 0)):
+            raise Unsupported("radical_crossfield_sparse_zero_gate_error")
         d,e = field_d.D,field_e.D
         pd,qd,rd,sd,dd,ed = (use(z[2]) for z in (p,q,r,s,d,e))
 
