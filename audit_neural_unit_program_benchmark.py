@@ -61,7 +61,7 @@ def frozen_inventory(row):
     return {identity(p) for p in candidate_programs(row,dimension_scoped_targets(row,quantities))}
 
 
-def evaluate_panel(rows,gold,scorer):
+def evaluate_panel(rows,gold,scorer,*,inventory_fn=frozen_inventory):
     """Scorer receives only the same frozen public schema for every policy."""
     if len(rows)!=len(gold) or not 1<=len(rows)<=512:
         raise ValueError("separate public and key inventories differ")
@@ -77,7 +77,7 @@ def evaluate_panel(rows,gold,scorer):
         case=seal_row(public)
         family=ref["family"]
         want=identity(ref["program"])
-        available=frozen_inventory(case)
+        available=inventory_fn(case)
         res=scorer(case) if scorer is not None else {"prediction":None}
         if not isinstance(res,dict) or "prediction" not in res:
             raise ValueError("no bounded plan from scorer")

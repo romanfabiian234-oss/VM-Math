@@ -25,7 +25,7 @@ def same(a,b):
     return a==b
 
 
-def run(root,name,out,threads,arms=("linked","detached")):
+def run(root,name,out,threads,arms=("linked","detached"),fit_group=None):
     torch.set_num_threads(threads)
     torch.set_num_interop_threads(1)
     c=process_time()
@@ -33,7 +33,7 @@ def run(root,name,out,threads,arms=("linked","detached")):
     result={}
     for seed in (37,83):
         for arm in arms:
-            key=f"{name}-fit-{arm}-{seed}"
+            key=f"{name}-fit-{fit_group+'-' if fit_group else ''}{arm}-{seed}"
             p=root/key
             result0=json.loads((p/"result.json").read_text())
             weights=p/"weights.npz"
@@ -60,6 +60,7 @@ if __name__=="__main__":
     p.add_argument("--out",required=True,type=Path)
     p.add_argument("--arms",nargs=2,choices=("linked","detached","aligned","permuted"),
                    default=("linked","detached"))
+    p.add_argument("--fit-group",choices=("original","variation","mixture"))
     p.add_argument("--threads",type=int,choices=(1,),default=1)
     a=p.parse_args()
-    run(a.root,a.name,a.out,a.threads,a.arms)
+    run(a.root,a.name,a.out,a.threads,a.arms,a.fit_group)
