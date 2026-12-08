@@ -128,7 +128,7 @@ def audit(tables,width):
     refs=[gcd(a,b) for a,b in pairs]
     t=perf_counter(); ans,state,trace=execute(left,right,tables,trace=True);elapsed=perf_counter()-t
     value=decode(ans)
-    good=[k==1 and x==y for k,x,y in zip(state,value,refs)]
+    good=[int(k)==1 and x==y for k,x,y in zip(state,value,refs)]
     expect=[(a,b,0) for a,b in pairs]; exact=[True]*len(pairs)
     counts={k:0 for k in ("states","wrong_operands","wrong_actions","false_stops","invariant_errors","non_descents")}
     for ids,u,v,sh,acts in trace:

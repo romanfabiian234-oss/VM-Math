@@ -39,3 +39,13 @@ class DiscreteGcdTest(unittest.TestCase):
         for v in a.values():
             self.assertEqual(sum(x["correct"] for x in v["local"]),72)
             self.assertEqual({k:{key:r[key] for key in b[k]} for k,r in v["results"].items()},b)
+
+    def test_packed_int4_matches_all_frozen_fp32_decisions(self):
+        from audit_gcd_compact import load
+        m=Cells().eval();m.load_state_dict(public_model(W)[0])
+        f=m.compiled()
+        q,info=load(ROOT/"checkpoints"/"neural-gcd-discrete-v1-37-int4.npz")
+        self.assertEqual(info["bits"],4)
+        t=q.compiled()
+        for key in ("cmp","seen","sub","dispatch"):
+            self.assertTrue((getattr(f,key)==getattr(t,key)).all())
