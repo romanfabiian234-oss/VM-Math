@@ -1,0 +1,9 @@
+# Learned unary/binary sign roles
+
+The small neural role/state classifier is trained only on the fourteen local combinations of previous operand expectation and token category. It predicts both an action and the next state. A fixed stack supplies scope storage and wraps a sign around its operand without evaluating numbers. The prior learned parser selects splits and the prior learned arithmetic solves both sides. No predictions from the independent Python AST and exact rational oracle are consumed at runtime.
+
+Two seeds. Pass requires 14/14 local decisions in singleton and batch mode, all 92 frozen full equation traces or exact exclusion reasons in each run, and changed lexical behavior when the learned state is flipped. Held cases include repeated signs, negative divisors, signs before parenthesized groups, ambiguous-looking lexical sequences, nonlinear/domain refusals, overflow, and old exclusions. The oracle compares both programs and node/residual certificates. Compare prior no-unary route on the same applicable cases; this is a bounded grammar gain, not natural-language math.
+
+## Result: PASS
+
+Each 496-parameter checkpoint scored 14/14 in singleton and batch mode after 400 updates. Both matched all **92/92** cases: 64 new signed topologies, eight previously excluded signed inputs, eight mathematical refusal/overflow cases, and 12 malformed inputs. They matched all **160/160** compared side programs, and reversing the expected-operand state affected **8/8** intervention sequences. The old route solved none of the 72 applicable signed cases. These were original synthetic equations; unary scope support does not imply free-text understanding. Both portable weights and AdamW states restored exactly. Queue sample: 272 MiB peak RSS per process, both completed after about 11.6 seconds.

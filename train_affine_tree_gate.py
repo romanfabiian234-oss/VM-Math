@@ -76,7 +76,7 @@ def data():
     return dict(crafted=special,structured_nested=normal,mixed= mixed)
 
 
-def reference(item):
+def reference(item, width=WIDTH):
     init,nodes=item
     stack=[(Fraction(1),Fraction(0)) if z is None else (Fraction(0),z) for z in init]
     steps=[]
@@ -92,7 +92,7 @@ def reference(item):
         elif op==1:x,y=a-c,b-d
         elif op==2:x,y=(a*d if a else b*c),b*d
         else:x,y=a/d,b/d
-        if max(abs(x.numerator).bit_length(),x.denominator.bit_length(),abs(y.numerator).bit_length(),y.denominator.bit_length())>WIDTH:
+        if max(abs(x.numerator).bit_length(),x.denominator.bit_length(),abs(y.numerator).bit_length(),y.denominator.bit_length())>width:
             return "overflow",i,steps,None
         stack.append((x,y));steps.append((ans,(x,y)))
     return "ok",None,steps,stack[-1]
