@@ -43,7 +43,10 @@ def main(a):
     from neural_transfer_story_frames import collate,choose
     from neural_transfer_story import execute_plan
     from neural_transfer_story_local_roles import PER_HEAD_LIMIT
-    from train_neural_transfer_frames_replay_v11 import load_model
+    if a.version==14:
+        from train_neural_transfer_story_factorized_v14 import load_model
+    else:
+        from train_neural_transfer_frames_replay_v11 import load_model
     from train_neural_hidden_rule_ordinal_atoms import load_model as load_exec
     from audit_neural_transfer_story import physical
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
@@ -91,6 +94,7 @@ def main(a):
 if __name__=='__main__':
     p=ArgumentParser(description=__doc__)
     p.add_argument('--seed',type=int,choices=(37,83),required=True)
+    p.add_argument('--version',type=int,choices=(11,14),default=11)
     p.add_argument('--weights',type=Path,required=True)
     p.add_argument('--executor',type=Path,required=True)
     p.add_argument('--fixture',type=Path,required=True)

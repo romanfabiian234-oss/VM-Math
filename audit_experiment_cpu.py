@@ -8,9 +8,7 @@ import math
 from pathlib import Path
 
 from audit_experiment_ledger import summary
-
-
-LIMIT=2_000_000
+from vm_math_result_cache import RESULT_LIMIT as LIMIT, read_result_bytes, result_source
 
 
 def valid_number(v):
@@ -21,18 +19,19 @@ def extract(result,root,state):
     p=result.resolve()
     if not p.is_relative_to(root) or p.suffix!=".json":
         return None,"out_of_result_scope"
-    if not p.is_file():
+    source=result_source(p)
+    if source is None:
         return None,"missing_result_file"
-    st=p.stat()
+    st=source.stat()
     if st.st_size<2 or st.st_size>LIMIT:
         return None,"out_of_size_scope"
     # Reject stale result from earlier attempt or later recomputation.
     if not state["started_unix"]-2 <= st.st_mtime <= state["finished_unix"]+2:
         return None,"result_time_mismatch"
-    raw=p.read_bytes()
     try:
+        raw=read_result_bytes(source,LIMIT)
         d=json.loads(raw)
-    except (UnicodeDecodeError,ValueError):
+    except (OSError,EOFError,UnicodeDecodeError,ValueError):
         return None,"unreadable_result"
     if not isinstance(d,dict) or not valid_number(d.get("cpu_seconds")):
         return None,"no_explicit_cpu_seconds"
@@ -41,7 +40,8 @@ def extract(result,root,state):
     threads=state.get("threads")
     if type(threads) is not int or not 1<=threads<=256 or cpu>(leased+2)*threads*1.10:
         return None,"cpu_exceeds_attribution_bound"
-    if st.st_mtime!=p.stat().st_mtime or st.st_size!=p.stat().st_size:
+    after=source.stat()
+    if (st.st_mtime_ns,st.st_size,st.st_ino)!=(after.st_mtime_ns,after.st_size,after.st_ino):
         return None,"result_changed_during_read"
     return dict(cpu_seconds=round(cpu,3),result_sha256=sha256(raw).hexdigest()),None
 
