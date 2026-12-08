@@ -1,0 +1,588 @@
+{
+  "items": [
+    {
+      "id": "v104-01",
+      "pair_id": "v104-p01",
+      "pair_family": "definition_swap",
+      "prompt": "The index calls Rail North Cloud and Rail South Wave. Damaged rail labels go into a separate tray for repair. An inspector counted 8 Rail North signs and 6 Rail South signs. A later report lists 9 spare labels, 4 Rail North signs and 7 Rail South signs. What is the smallest recorded count for Cloud?",
+      "values": [
+        8,
+        6,
+        9,
+        4,
+        7
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "short/metro-signs",
+      "bridge_depth": 2
+    },
+    {
+      "id": "v104-02",
+      "pair_id": "v104-p01",
+      "pair_family": "definition_swap",
+      "prompt": "The index calls Rail North Wave and Rail South Cloud. Damaged rail labels go into a separate tray for repair. An inspector counted 8 Rail North signs and 6 Rail South signs. A later report lists 9 spare labels, 4 Rail North signs and 7 Rail South signs. What is the smallest recorded count for Cloud?",
+      "values": [
+        8,
+        6,
+        9,
+        4,
+        7
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 1,
+      "group": "short/metro-signs",
+      "bridge_depth": 2
+    },
+    {
+      "id": "v104-03",
+      "pair_id": "v104-p02",
+      "pair_family": "definition_swap",
+      "prompt": "Staff record 34 crocus bulbs in Crocus Flat, 27 tulip bulbs in Tulip Flat, and 49 stray pots. Later reports show 38 bulbs in Tulip Flat and 32 bulbs in Crocus Flat. Some flat trays have handwritten stickers that do not define a category. The index calls Tulip Flat Silk and Crocus Flat Lace. What is the largest recorded count for Silk?",
+      "values": [
+        34,
+        27,
+        49,
+        38,
+        32
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "short/flower-flats",
+      "bridge_depth": 2
+    },
+    {
+      "id": "v104-04",
+      "pair_id": "v104-p02",
+      "pair_family": "definition_swap",
+      "prompt": "Staff record 34 crocus bulbs in Crocus Flat, 27 tulip bulbs in Tulip Flat, and 49 stray pots. Later reports show 38 bulbs in Tulip Flat and 32 bulbs in Crocus Flat. Some flat trays have handwritten stickers that do not define a category. The index calls Tulip Flat Lace and Crocus Flat Silk. What is the largest recorded count for Silk?",
+      "values": [
+        34,
+        27,
+        49,
+        38,
+        32
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 0,
+      "group": "short/flower-flats",
+      "bridge_depth": 2
+    },
+    {
+      "id": "v104-05",
+      "pair_id": "v104-p03",
+      "pair_family": "query_swap",
+      "prompt": "Ware Round contributes 56 molds and Ware Square contributes 68. Another note records 61 Ware Square molds and 49 Ware Round molds. The casting room uses Bend for Ware Round and Corner for Ware Square. Sometimes broken ware molds are saved for display; those displays are unrelated to the tallies. A later note adds counts of 63 Ware Square molds and 52 Ware Round molds. The index uses Beam for Bend and Flint for Corner. What is the smallest recorded count for Beam?",
+      "values": [
+        56,
+        68,
+        61,
+        49,
+        63,
+        52
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "short/clay-molds",
+      "bridge_depth": 3
+    },
+    {
+      "id": "v104-06",
+      "pair_id": "v104-p03",
+      "pair_family": "query_swap",
+      "prompt": "Ware Round contributes 56 molds and Ware Square contributes 68. Another note records 61 Ware Square molds and 49 Ware Round molds. The casting room uses Bend for Ware Round and Corner for Ware Square. Sometimes broken ware molds are saved for display; those displays are unrelated to the tallies. A later note adds counts of 63 Ware Square molds and 52 Ware Round molds. The index uses Beam for Bend and Flint for Corner. What is the smallest recorded count for Flint?",
+      "values": [
+        56,
+        68,
+        61,
+        49,
+        63,
+        52
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "short/clay-molds",
+      "bridge_depth": 3
+    },
+    {
+      "id": "v104-07",
+      "pair_id": "v104-p04",
+      "pair_family": "query_swap",
+      "prompt": "The index calls Dock Rail Alloy and Dock Chain Steel. A common dock sign announces repairs for the following week without naming a subgroup. A coastal crew reports 18 Dock Chain repairs and separately counts 31 inactive signals. Another crew reports 22 Dock Rail repairs. Further reports show 25 Dock Chain repairs and 28 Dock Rail repairs. What is the largest recorded count for Alloy?",
+      "values": [
+        18,
+        31,
+        22,
+        25,
+        28
+      ],
+      "eligible": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "short/harbor-repairs",
+      "bridge_depth": 2
+    },
+    {
+      "id": "v104-08",
+      "pair_id": "v104-p04",
+      "pair_family": "query_swap",
+      "prompt": "The index calls Dock Rail Alloy and Dock Chain Steel. A common dock sign announces repairs for the following week without naming a subgroup. A coastal crew reports 18 Dock Chain repairs and separately counts 31 inactive signals. Another crew reports 22 Dock Rail repairs. Further reports show 25 Dock Chain repairs and 28 Dock Rail repairs. What is the largest recorded count for Steel?",
+      "values": [
+        18,
+        31,
+        22,
+        25,
+        28
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "short/harbor-repairs",
+      "bridge_depth": 2
+    },
+    {
+      "id": "v104-09",
+      "pair_id": "v104-p05",
+      "pair_family": "definition_swap",
+      "prompt": "The 522 Choir Junior pass count was filed alongside 517 Choir Senior passes. The organizers' private sheet calls the Choir Junior program Robin and the Choir Senior program Heron. The choir keeps a separate folder of spare paper passes that is not a program count. Other tally sheets show 546 guest stamps, 509 Choir Senior passes and 524 Choir Junior passes. The public dashboard code maps Robin to Amber and Heron to Indigo. What is the smallest recorded count for Indigo?",
+      "values": [
+        522,
+        517,
+        546,
+        509,
+        524
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "short/concert-courses",
+      "bridge_depth": 3
+    },
+    {
+      "id": "v104-10",
+      "pair_id": "v104-p05",
+      "pair_family": "definition_swap",
+      "prompt": "The 522 Choir Junior pass count was filed alongside 517 Choir Senior passes. The organizers' private sheet calls the Choir Junior program Robin and the Choir Senior program Heron. The choir keeps a separate folder of spare paper passes that is not a program count. Other tally sheets show 546 guest stamps, 509 Choir Senior passes and 524 Choir Junior passes. The public dashboard code maps Robin to Indigo and Heron to Amber. What is the smallest recorded count for Indigo?",
+      "values": [
+        522,
+        517,
+        546,
+        509,
+        524
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 0,
+      "group": "short/concert-courses",
+      "bridge_depth": 3
+    },
+    {
+      "id": "v104-11",
+      "pair_id": "v104-p06",
+      "pair_family": "query_swap",
+      "prompt": "The clockshop lists 738 Dial Brass frames and 749 Dial Steel frames in separate orders. Staff refer to Dial Brass as Honey and Dial Steel as Arrow. Dial display stands are on a different ledger from frames. Further orders list 755 Dial Brass frames, 741 Dial Steel frames, and an unrelated 761 display stands. The customer list calls Honey Lark and Arrow Swift. What is the largest recorded count for Lark?",
+      "values": [
+        738,
+        749,
+        755,
+        741,
+        761
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "short/clock-components",
+      "bridge_depth": 3
+    },
+    {
+      "id": "v104-12",
+      "pair_id": "v104-p06",
+      "pair_family": "query_swap",
+      "prompt": "The clockshop lists 738 Dial Brass frames and 749 Dial Steel frames in separate orders. Staff refer to Dial Brass as Honey and Dial Steel as Arrow. Dial display stands are on a different ledger from frames. Further orders list 755 Dial Brass frames, 741 Dial Steel frames, and an unrelated 761 display stands. The customer list calls Honey Lark and Arrow Swift. What is the largest recorded count for Swift?",
+      "values": [
+        738,
+        749,
+        755,
+        741,
+        761
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "group": "short/clock-components",
+      "bridge_depth": 3
+    },
+    {
+      "id": "v104-13",
+      "pair_id": "v104-p07",
+      "pair_family": "definition_swap",
+      "prompt": "An orchard's daily logs report 8543 Drip East liters and 8760 Drip West liters. More daily logs show 8835 spare fittings, 8716 Drip West liters and 8598 Drip East liters. The unused irrigation reel was listed as an equipment item rather than a volume. The index calls Drip West Fern and Drip East Alder. What is the smallest recorded count for Fern?",
+      "values": [
+        8543,
+        8760,
+        8835,
+        8716,
+        8598
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "long/orchard-irrigation",
+      "bridge_depth": 2
+    },
+    {
+      "id": "v104-14",
+      "pair_id": "v104-p07",
+      "pair_family": "definition_swap",
+      "prompt": "An orchard's daily logs report 8543 Drip East liters and 8760 Drip West liters. More daily logs show 8835 spare fittings, 8716 Drip West liters and 8598 Drip East liters. The unused irrigation reel was listed as an equipment item rather than a volume. The index calls Drip West Alder and Drip East Fern. What is the smallest recorded count for Fern?",
+      "values": [
+        8543,
+        8760,
+        8835,
+        8716,
+        8598
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 0,
+      "group": "long/orchard-irrigation",
+      "bridge_depth": 2
+    },
+    {
+      "id": "v104-15",
+      "pair_id": "v104-p08",
+      "pair_family": "definition_swap",
+      "prompt": "A municipal bulletin names Shuttle Hillside as Perch and Shuttle Riverside as Bank. Counts include 19433 Shuttle Hillside rides, 19276 Shuttle Riverside rides and 19619 nonrider feedback slips. A shuttle brochure for different lines is filed with the same bulletin but not in either tally. Two later reports count 19534 Shuttle Hillside rides and 19410 Shuttle Riverside rides. The public index replaces Perch with Pebble and Bank with Silt. What is the largest recorded count for Pebble?",
+      "values": [
+        19433,
+        19276,
+        19619,
+        19534,
+        19410
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "long/bus-outreach",
+      "bridge_depth": 3
+    },
+    {
+      "id": "v104-16",
+      "pair_id": "v104-p08",
+      "pair_family": "definition_swap",
+      "prompt": "A municipal bulletin names Shuttle Hillside as Perch and Shuttle Riverside as Bank. Counts include 19433 Shuttle Hillside rides, 19276 Shuttle Riverside rides and 19619 nonrider feedback slips. A shuttle brochure for different lines is filed with the same bulletin but not in either tally. Two later reports count 19534 Shuttle Hillside rides and 19410 Shuttle Riverside rides. The public index replaces Perch with Silt and Bank with Pebble. What is the largest recorded count for Pebble?",
+      "values": [
+        19433,
+        19276,
+        19619,
+        19534,
+        19410
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "long/bus-outreach",
+      "bridge_depth": 3
+    },
+    {
+      "id": "v104-17",
+      "pair_id": "v104-p09",
+      "pair_family": "query_swap",
+      "prompt": "The index calls Roll Red Vale and Roll Blue Bluff. A stock chart mentions spun thread abandoned in transit; it is not part of either lot. A clothing wholesaler lists 371699 Roll Red meters and 371903 Roll Blue meters in separate lots. It lists another 371440 Roll Red meters. Another shelf holds 371018 empty spindles, while one other lot has 371889 Roll Blue meters. What is the smallest recorded count for Vale?",
+      "values": [
+        371699,
+        371903,
+        371440,
+        371018,
+        371889
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "long/thread-suppliers",
+      "bridge_depth": 2
+    },
+    {
+      "id": "v104-18",
+      "pair_id": "v104-p09",
+      "pair_family": "query_swap",
+      "prompt": "The index calls Roll Red Vale and Roll Blue Bluff. A stock chart mentions spun thread abandoned in transit; it is not part of either lot. A clothing wholesaler lists 371699 Roll Red meters and 371903 Roll Blue meters in separate lots. It lists another 371440 Roll Red meters. Another shelf holds 371018 empty spindles, while one other lot has 371889 Roll Blue meters. What is the smallest recorded count for Bluff?",
+      "values": [
+        371699,
+        371903,
+        371440,
+        371018,
+        371889
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "long/thread-suppliers",
+      "bridge_depth": 2
+    },
+    {
+      "id": "v104-19",
+      "pair_id": "v104-p10",
+      "pair_family": "query_swap",
+      "prompt": "Reports count 7897611 Mail Airmail pieces and 7896402 Mail Ground pieces from separate dispatch stations. The remaining reports count 7897795 Mail Airmail pieces, 7897981 Mail Ground pieces, 7898100 Mail Airmail pieces and 7896708 Mail Ground pieces. Mail bottle labels do not belong in the dispatch reports. The index calls Mail Ground Stone and Mail Airmail Steam. What is the largest recorded count for Stone?",
+      "values": [
+        7897611,
+        7896402,
+        7897795,
+        7897981,
+        7898100,
+        7896708
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "long/mail-trays",
+      "bridge_depth": 2
+    },
+    {
+      "id": "v104-20",
+      "pair_id": "v104-p10",
+      "pair_family": "query_swap",
+      "prompt": "Reports count 7897611 Mail Airmail pieces and 7896402 Mail Ground pieces from separate dispatch stations. The remaining reports count 7897795 Mail Airmail pieces, 7897981 Mail Ground pieces, 7898100 Mail Airmail pieces and 7896708 Mail Ground pieces. Mail bottle labels do not belong in the dispatch reports. The index calls Mail Ground Stone and Mail Airmail Steam. What is the largest recorded count for Steam?",
+      "values": [
+        7897611,
+        7896402,
+        7897795,
+        7897981,
+        7898100,
+        7896708
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "long/mail-trays",
+      "bridge_depth": 2
+    },
+    {
+      "id": "v104-21",
+      "pair_id": "v104-p11",
+      "pair_family": "query_swap",
+      "prompt": "A distribution warehouse calls Frame Small registers Pico and Frame Large registers Macro. One audit lists 31775800 Frame Large clamps, 31774038 Frame Small clamps and 31767430 misplaced bungee ties. The clamp inspection reminder concerns cracked pieces as a maintenance category rather than a frame class. Two other audits give 31772040 Frame Large clamps and 31773966 Frame Small clamps. A dashboard displays Pico as Flake and Macro as Chunk. What is the smallest recorded count for Flake?",
+      "values": [
+        31775800,
+        31774038,
+        31767430,
+        31772040,
+        31773966
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "long/equipment-audit",
+      "bridge_depth": 3
+    },
+    {
+      "id": "v104-22",
+      "pair_id": "v104-p11",
+      "pair_family": "query_swap",
+      "prompt": "A distribution warehouse calls Frame Small registers Pico and Frame Large registers Macro. One audit lists 31775800 Frame Large clamps, 31774038 Frame Small clamps and 31767430 misplaced bungee ties. The clamp inspection reminder concerns cracked pieces as a maintenance category rather than a frame class. Two other audits give 31772040 Frame Large clamps and 31773966 Frame Small clamps. A dashboard displays Pico as Flake and Macro as Chunk. What is the smallest recorded count for Chunk?",
+      "values": [
+        31775800,
+        31774038,
+        31767430,
+        31772040,
+        31773966
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "long/equipment-audit",
+      "bridge_depth": 3
+    },
+    {
+      "id": "v104-23",
+      "pair_id": "v104-p12",
+      "pair_family": "definition_swap",
+      "prompt": "A chart office records 21388099 Chart Depth samples, 21384343 Chart Current samples and 21391458 printer copies. Its internal notes call Chart Depth Sounding and Chart Current Drift. The chart display in the lobby shows decorative sailing routes not used for the sample counts. Other records list 21393220 Chart Depth samples and 21388672 Chart Current samples. The public question index calls Sounding Fathom and Drift Wake. What is the largest recorded count for Fathom?",
+      "values": [
+        21388099,
+        21384343,
+        21391458,
+        21393220,
+        21388672
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "long/ocean-charts",
+      "bridge_depth": 3
+    },
+    {
+      "id": "v104-24",
+      "pair_id": "v104-p12",
+      "pair_family": "definition_swap",
+      "prompt": "A chart office records 21388099 Chart Depth samples, 21384343 Chart Current samples and 21391458 printer copies. Its internal notes call Chart Depth Sounding and Chart Current Drift. The chart display in the lobby shows decorative sailing routes not used for the sample counts. Other records list 21393220 Chart Depth samples and 21388672 Chart Current samples. The public question index calls Sounding Wake and Drift Fathom. What is the largest recorded count for Fathom?",
+      "values": [
+        21388099,
+        21384343,
+        21391458,
+        21393220,
+        21388672
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "group": "long/ocean-charts",
+      "bridge_depth": 3
+    }
+  ]
+}

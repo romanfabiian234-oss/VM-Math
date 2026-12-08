@@ -1,0 +1,572 @@
+{
+  "items": [
+    {
+      "id": "v104-s01",
+      "pair_id": "v104-support-p01",
+      "pair_family": "definition_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 8 items for Entry North. Groove names the Entry South collection. The ticket office printed a new label sheet but kept the entrance categories unchanged. Pebble names the Entry North collection. A report records 6 items for Entry South. A report records 4 items for Entry North. A report records 3 items for Entry South. What is the smallest recorded count for Pebble?",
+      "values": [
+        8,
+        6,
+        4,
+        3
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "short/ticket-office"
+    },
+    {
+      "id": "v104-s02",
+      "pair_id": "v104-support-p01",
+      "pair_family": "definition_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 8 items for Entry North. Pebble names the Entry South collection. The ticket office printed a new label sheet but kept the entrance categories unchanged. Groove names the Entry North collection. A report records 6 items for Entry South. A report records 4 items for Entry North. A report records 3 items for Entry South. What is the smallest recorded count for Pebble?",
+      "values": [
+        8,
+        6,
+        4,
+        3
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "short/ticket-office"
+    },
+    {
+      "id": "v104-s03",
+      "pair_id": "v104-support-p02",
+      "pair_family": "definition_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 38 items for Bench Cedar. A report records 41 items for Bench Maple. Span names the Bench Maple collection. The equipment desk stores unrelated tags on a separate rack. Beam names the Bench Cedar collection. A report records 29 items for Bench Cedar. A report records 46 items for Bench Maple. A separate inventory lists 52 spare labels. What is the greatest recorded count for Span?",
+      "values": [
+        38,
+        41,
+        29,
+        46,
+        52
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "short/tool-rental"
+    },
+    {
+      "id": "v104-s04",
+      "pair_id": "v104-support-p02",
+      "pair_family": "definition_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 38 items for Bench Cedar. A report records 41 items for Bench Maple. Beam names the Bench Maple collection. The equipment desk stores unrelated tags on a separate rack. Span names the Bench Cedar collection. A report records 29 items for Bench Cedar. A report records 46 items for Bench Maple. A separate inventory lists 52 spare labels. What is the greatest recorded count for Span?",
+      "values": [
+        38,
+        41,
+        29,
+        46,
+        52
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 0,
+      "group": "short/tool-rental"
+    },
+    {
+      "id": "v104-s05",
+      "pair_id": "v104-support-p03",
+      "pair_family": "query_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 53 items for Hall Runner. A report records 61 items for Hall Usher. A separate inventory lists 42 spare labels. Flare names the Hall Runner collection. The event staff file private notes independently of the attendance log. Silt names the Hall Usher collection. A report records 47 items for Hall Runner. A report records 58 items for Hall Usher. What is the smallest recorded count for Flare?",
+      "values": [
+        53,
+        61,
+        42,
+        47,
+        58
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "short/floor-staff"
+    },
+    {
+      "id": "v104-s06",
+      "pair_id": "v104-support-p03",
+      "pair_family": "query_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 53 items for Hall Runner. A report records 61 items for Hall Usher. A separate inventory lists 42 spare labels. Flare names the Hall Runner collection. The event staff file private notes independently of the attendance log. Silt names the Hall Usher collection. A report records 47 items for Hall Runner. A report records 58 items for Hall Usher. What is the smallest recorded count for Silt?",
+      "values": [
+        53,
+        61,
+        42,
+        47,
+        58
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "group": "short/floor-staff"
+    },
+    {
+      "id": "v104-s07",
+      "pair_id": "v104-support-p04",
+      "pair_family": "query_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 28 items for Seed Autumn. A report records 15 items for Seed Spring. A report records 18 items for Seed Spring. A report records 24 items for Seed Autumn. Dale names the Seed Autumn collection. The seed library records its donated packets in a distinct ledger. Nook names the Seed Spring collection. A separate inventory lists 35 spare labels. What is the greatest recorded count for Nook?",
+      "values": [
+        28,
+        15,
+        18,
+        24,
+        35
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "short/seed-rosters"
+    },
+    {
+      "id": "v104-s08",
+      "pair_id": "v104-support-p04",
+      "pair_family": "query_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 28 items for Seed Autumn. A report records 15 items for Seed Spring. A report records 18 items for Seed Spring. A report records 24 items for Seed Autumn. Dale names the Seed Autumn collection. The seed library records its donated packets in a distinct ledger. Nook names the Seed Spring collection. A separate inventory lists 35 spare labels. What is the greatest recorded count for Dale?",
+      "values": [
+        28,
+        15,
+        18,
+        24,
+        35
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 0,
+      "group": "short/seed-rosters"
+    },
+    {
+      "id": "v104-s09",
+      "pair_id": "v104-support-p05",
+      "pair_family": "definition_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 142 items for Clock Brass. Aster names the Clock Brass collection. The clockwork bench keeps broken parts off the tracking sheets. Mist names the Clock Steel collection. A report records 139 items for Clock Steel. A separate inventory lists 158 spare labels. A report records 134 items for Clock Brass. A report records 145 items for Clock Steel. What is the smallest recorded count for Aster?",
+      "values": [
+        142,
+        139,
+        158,
+        134,
+        145
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "short/clockwork"
+    },
+    {
+      "id": "v104-s10",
+      "pair_id": "v104-support-p05",
+      "pair_family": "definition_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 142 items for Clock Brass. Mist names the Clock Brass collection. The clockwork bench keeps broken parts off the tracking sheets. Aster names the Clock Steel collection. A report records 139 items for Clock Steel. A separate inventory lists 158 spare labels. A report records 134 items for Clock Brass. A report records 145 items for Clock Steel. What is the smallest recorded count for Aster?",
+      "values": [
+        142,
+        139,
+        158,
+        134,
+        145
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 1,
+      "group": "short/clockwork"
+    },
+    {
+      "id": "v104-s11",
+      "pair_id": "v104-support-p06",
+      "pair_family": "query_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 233 items for Cart East. A report records 216 items for Cart West. A report records 240 items for Cart East. Ripple names the Cart East collection. The attendant printed new stickers before the records were compiled. Spark names the Cart West collection. A report records 219 items for Cart West. What is the greatest recorded count for Ripple?",
+      "values": [
+        233,
+        216,
+        240,
+        219
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "short/wagon-survey"
+    },
+    {
+      "id": "v104-s12",
+      "pair_id": "v104-support-p06",
+      "pair_family": "query_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 233 items for Cart East. A report records 216 items for Cart West. A report records 240 items for Cart East. Ripple names the Cart East collection. The attendant printed new stickers before the records were compiled. Spark names the Cart West collection. A report records 219 items for Cart West. What is the greatest recorded count for Spark?",
+      "values": [
+        233,
+        216,
+        240,
+        219
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "short/wagon-survey"
+    },
+    {
+      "id": "v104-s13",
+      "pair_id": "v104-support-p07",
+      "pair_family": "definition_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 8429 items for Harbor South. A report records 8360 items for Harbor North. A report records 8321 items for Harbor North. Cairn names the Harbor South collection. The harbor office tracks equipment repairs in a separate report. Hinge names the Harbor North collection. A separate inventory lists 8393 spare labels. A report records 8436 items for Harbor South. What is the smallest recorded count for Hinge?",
+      "values": [
+        8429,
+        8360,
+        8321,
+        8393,
+        8436
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "long/marina-traffic"
+    },
+    {
+      "id": "v104-s14",
+      "pair_id": "v104-support-p07",
+      "pair_family": "definition_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 8429 items for Harbor South. A report records 8360 items for Harbor North. A report records 8321 items for Harbor North. Hinge names the Harbor South collection. The harbor office tracks equipment repairs in a separate report. Cairn names the Harbor North collection. A separate inventory lists 8393 spare labels. A report records 8436 items for Harbor South. What is the smallest recorded count for Hinge?",
+      "values": [
+        8429,
+        8360,
+        8321,
+        8393,
+        8436
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 0,
+      "group": "long/marina-traffic"
+    },
+    {
+      "id": "v104-s15",
+      "pair_id": "v104-support-p08",
+      "pair_family": "definition_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 24981 items for Shelf Maple. A report records 25130 items for Shelf Oak. A report records 24893 items for Shelf Maple. A report records 25040 items for Shelf Oak. Trellis names the Shelf Maple collection. The binder moved a sample box without changing the labeled storage groups. Dune names the Shelf Oak collection. A separate inventory lists 25207 spare labels. What is the greatest recorded count for Trellis?",
+      "values": [
+        24981,
+        25130,
+        24893,
+        25040,
+        25207
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 0,
+      "group": "long/binder-rooms"
+    },
+    {
+      "id": "v104-s16",
+      "pair_id": "v104-support-p08",
+      "pair_family": "definition_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 24981 items for Shelf Maple. A report records 25130 items for Shelf Oak. A report records 24893 items for Shelf Maple. A report records 25040 items for Shelf Oak. Dune names the Shelf Maple collection. The binder moved a sample box without changing the labeled storage groups. Trellis names the Shelf Oak collection. A separate inventory lists 25207 spare labels. What is the greatest recorded count for Trellis?",
+      "values": [
+        24981,
+        25130,
+        24893,
+        25040,
+        25207
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "group": "long/binder-rooms"
+    },
+    {
+      "id": "v104-s17",
+      "pair_id": "v104-support-p09",
+      "pair_family": "query_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 902831 items for Gallery Lower. Wren names the Gallery Upper collection. The clerk sets rejected forms aside instead of counting them in the reports. Hearth names the Gallery Lower collection. A report records 902407 items for Gallery Upper. A report records 902360 items for Gallery Upper. A report records 902625 items for Gallery Lower. A separate inventory lists 902580 spare labels. What is the smallest recorded count for Wren?",
+      "values": [
+        902831,
+        902407,
+        902360,
+        902625,
+        902580
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "group": "long/arts-fund"
+    },
+    {
+      "id": "v104-s18",
+      "pair_id": "v104-support-p09",
+      "pair_family": "query_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 902831 items for Gallery Lower. Wren names the Gallery Upper collection. The clerk sets rejected forms aside instead of counting them in the reports. Hearth names the Gallery Lower collection. A report records 902407 items for Gallery Upper. A report records 902360 items for Gallery Upper. A report records 902625 items for Gallery Lower. A separate inventory lists 902580 spare labels. What is the smallest recorded count for Hearth?",
+      "values": [
+        902831,
+        902407,
+        902360,
+        902625,
+        902580
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "long/arts-fund"
+    },
+    {
+      "id": "v104-s19",
+      "pair_id": "v104-support-p10",
+      "pair_family": "query_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 5610284 items for Archive Birch. A report records 5611831 items for Archive Aspen. Rivet names the Archive Aspen collection. The archivists keep a note of unscanned papers separately. Quill names the Archive Birch collection. A report records 5610977 items for Archive Birch. A report records 5612605 items for Archive Aspen. A separate inventory lists 5612995 spare labels. What is the greatest recorded count for Quill?",
+      "values": [
+        5610284,
+        5611831,
+        5610977,
+        5612605,
+        5612995
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "long/green-archive"
+    },
+    {
+      "id": "v104-s20",
+      "pair_id": "v104-support-p10",
+      "pair_family": "query_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 5610284 items for Archive Birch. A report records 5611831 items for Archive Aspen. Rivet names the Archive Aspen collection. The archivists keep a note of unscanned papers separately. Quill names the Archive Birch collection. A report records 5610977 items for Archive Birch. A report records 5612605 items for Archive Aspen. A separate inventory lists 5612995 spare labels. What is the greatest recorded count for Rivet?",
+      "values": [
+        5610284,
+        5611831,
+        5610977,
+        5612605,
+        5612995
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "group": "long/green-archive"
+    },
+    {
+      "id": "v104-s21",
+      "pair_id": "v104-support-p11",
+      "pair_family": "query_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 44350671 items for Batch Summer. A report records 44340138 items for Batch Spring. A report records 44358731 items for Batch Summer. Fern names the Batch Spring collection. The shipping supervisor stores barcodes that are not included in the batch count. Coral names the Batch Summer collection. A report records 44337052 items for Batch Spring. A separate inventory lists 44338229 spare labels. What is the smallest recorded count for Fern?",
+      "values": [
+        44350671,
+        44340138,
+        44358731,
+        44337052,
+        44338229
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "group": "long/factory-bin"
+    },
+    {
+      "id": "v104-s22",
+      "pair_id": "v104-support-p11",
+      "pair_family": "query_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 44350671 items for Batch Summer. A report records 44340138 items for Batch Spring. A report records 44358731 items for Batch Summer. Fern names the Batch Spring collection. The shipping supervisor stores barcodes that are not included in the batch count. Coral names the Batch Summer collection. A report records 44337052 items for Batch Spring. A separate inventory lists 44338229 spare labels. What is the smallest recorded count for Coral?",
+      "values": [
+        44350671,
+        44340138,
+        44358731,
+        44337052,
+        44338229
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 0,
+      "group": "long/factory-bin"
+    },
+    {
+      "id": "v104-s23",
+      "pair_id": "v104-support-p12",
+      "pair_family": "definition_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 10512366 items for Route South. A report records 10542019 items for Route Shore. A report records 10522259 items for Route South. A report records 10540107 items for Route Shore. Glow names the Route South collection. A new map is on display but is not part of the route totals. Clasp names the Route Shore collection. A separate inventory lists 10551123 spare labels. What is the greatest recorded count for Glow?",
+      "values": [
+        10512366,
+        10542019,
+        10522259,
+        10540107,
+        10551123
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "group": "long/timetable"
+    },
+    {
+      "id": "v104-s24",
+      "pair_id": "v104-support-p12",
+      "pair_family": "definition_swap",
+      "bridge_depth": 2,
+      "prompt": "A report records 10512366 items for Route South. A report records 10542019 items for Route Shore. A report records 10522259 items for Route South. A report records 10540107 items for Route Shore. Clasp names the Route South collection. A new map is on display but is not part of the route totals. Glow names the Route Shore collection. A separate inventory lists 10551123 spare labels. What is the greatest recorded count for Glow?",
+      "values": [
+        10512366,
+        10542019,
+        10522259,
+        10540107,
+        10551123
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "group": "long/timetable"
+    }
+  ]
+}
