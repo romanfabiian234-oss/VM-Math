@@ -19,6 +19,7 @@ _MASK=re.compile(r"@[0-4]")
 MAX_NODES=63
 MAX_OBSERVATIONS=16
 MAX_LANES=4096
+_ALL_ASSIGNMENTS=object()
 
 
 def parse_skeleton(text,*,max_masks=4):
@@ -103,6 +104,31 @@ def solve_masked(skeleton,choices,observations,backend,routes,*,method="memo",wi
     only by the operators inside its subtree; other assigned slots cannot
     change that value. Numeric reasoning never decodes to host integers.
     """
+    return _solve_masked(skeleton,choices,observations,backend,routes,method=method,width=width,
+                         packed_compare=packed_compare,max_masks=max_masks)
+
+
+def _proposal_vectors(vectors,choices,count,legal_count):
+    if not isinstance(vectors,(tuple,list)) or len(vectors)>legal_count:
+        raise Unsupported("masked_invalid_proposals")
+    allowed=set(choices)
+    out=[]
+    seen=set()
+    for vec in vectors:
+        if (not isinstance(vec,(tuple,list)) or len(vec)!=count
+                or any(type(x) is not str or x not in allowed for x in vec)):
+            raise Unsupported("masked_illegal_proposal")
+        key=tuple(vec)
+        if key in seen:
+            raise Unsupported("masked_duplicate_proposal")
+        seen.add(key)
+        out.append(key)
+    return out
+
+
+def _solve_masked(skeleton,choices,observations,backend,routes,*,method,width,packed_compare,max_masks,
+                  proposals=_ALL_ASSIGNMENTS):
+    subset=proposals is not _ALL_ASSIGNMENTS
     methods={"exhaustive":"exhaustive","reference":"exhaustive",
              "memo":"memo","memoized":"memo","certified":"memo"}
     if (method not in methods or type(width) is not int or width!=WIDTH or type(packed_compare) is not bool
@@ -116,6 +142,9 @@ def solve_masked(skeleton,choices,observations,backend,routes,*,method="memo",wi
                comparison_sign_checks=0)
     out=dict(status="refused",reason=None,answers=[],method=method,width=width,proof=proof,
              packed_compare=packed_compare,max_masks=max_masks)
+    if subset:
+        out.update(checked_count=0,matched_count=0)
+        proof["legal_assignment_count"]=0
     mode="syntax"
     try:
         nodes,count=parse_skeleton(skeleton,max_masks=max_masks)
@@ -136,11 +165,19 @@ def solve_masked(skeleton,choices,observations,backend,routes,*,method="memo",wi
             inputs.append(pack_bound(r["x"],width))
             targets.append(pack_bound(r["y"],width))
         proof["observations"]=len(inputs)
-        proof["assignment_count"]=len(choices)**count
+        legal_count=len(choices)**count
+        if subset:
+            mode="proposals"
+            proof["legal_assignment_count"]=legal_count
+            chosen=_proposal_vectors(proposals,choices,count,legal_count)
+            proof["assignment_count"]=len(chosen)
+        else:
+            chosen=product(choices,repeat=count)
+            proof["assignment_count"]=legal_count
         if proof["assignment_count"]*len(inputs)>MAX_LANES:
             raise Unsupported("masked_lane_bound")
         arithmetic=Arithmetic(backend,routes)
-        vectors=[(list(choice),tuple(OPS[x] for x in choice)) for choice in product(choices,repeat=count)]
+        vectors=[(list(choice),tuple(OPS[x] for x in choice)) for choice in chosen]
         width_obs=len(inputs)
         values={}
         memo=method=="memo"
@@ -256,8 +293,11 @@ def solve_masked(skeleton,choices,observations,backend,routes,*,method="memo",wi
                     matched.append(choice)
         if proof["assignments_checked"]!=proof["assignment_count"]:
             raise Unsupported("masked_incomplete_assignment_coverage")
-        out.update(status="none" if not matched else "unique" if len(matched)==1 else "ambiguous",
-                   answers=matched)
+        if subset:
+            out.update(status="checked",answers=matched,checked_count=len(vectors),matched_count=len(matched))
+        else:
+            out.update(status="none" if not matched else "unique" if len(matched)==1 else "ambiguous",
+                       answers=matched)
         proof["matched_assignments"]=len(matched)
     except (Unsupported,ValueError) as err:
         out.update(reason=str(err),failure_stage=mode)
@@ -268,6 +308,22 @@ def solve_row(row,backend,routes,*,method="memo",width=24,packed_compare=False,m
     """Consume the published masked-observations row schema without labels."""
     return solve_masked(row["skeleton"],row["choices"],row["observations"],backend,routes,
                         method=method,width=width,packed_compare=packed_compare,max_masks=max_masks)
+
+
+def verify_masked_proposals(row,backend,routes,vectors,*,max_masks=5):
+    """Check only a distinct legal subset, with no claim about the complement.
+
+    One pass batches proposal × observation lanes at each expression node.
+    Returns checked on exact completion, even with zero tested or matching
+    vectors; any reached overflow refuses without reporting partial matches.
+    """
+    if not isinstance(row,dict) or not {"skeleton","choices","observations"}<=row.keys():
+        return dict(status="refused",reason="masked_invalid_row",answers=[],checked_count=0,matched_count=0,
+                    failure_stage="syntax",method="memo",width=24,packed_compare=True,max_masks=max_masks,
+                    proof=dict(assignment_count=0,assignments_checked=0,matched_assignments=0,
+                               legal_assignment_count=0,dispatch_calls=0,alu_calls=0))
+    return _solve_masked(row["skeleton"],row["choices"],row["observations"],backend,routes,
+                         method="memo",width=WIDTH,packed_compare=True,max_masks=max_masks,proposals=vectors)
 
 
 solve_masked_polynomial=solve_masked

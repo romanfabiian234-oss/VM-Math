@@ -1,0 +1,39 @@
+{
+  "issue": "per-pass receipt was adding invariant legal assignment cardinality when the same choices were used for two observations",
+  "initial_disposition": "mathematical outcomes intact; incorrect original reported scope count; not used as accepted evidence",
+  "fix": "aggregate actual work only, assert vocabulary size per observed subset and publish full legal scope once",
+  "replicates": [
+    {
+      "original": "neural-masked-two-pass-v1-held-37",
+      "corrected": "neural-masked-two-pass-v2-held-37",
+      "rows": 24,
+      "same_result": true,
+      "original_cpu_seconds": 18.590198145,
+      "corrected_cpu_seconds": 17.694967924
+    },
+    {
+      "original": "neural-masked-two-pass-v1-held-83",
+      "corrected": "neural-masked-two-pass-v2-held-83",
+      "rows": 24,
+      "same_result": true,
+      "original_cpu_seconds": 18.667561018,
+      "corrected_cpu_seconds": 17.956472947
+    },
+    {
+      "original": "neural-masked-two-pass-v1-sparse5-37",
+      "corrected": "neural-masked-two-pass-v2-sparse5-37",
+      "rows": 16,
+      "same_result": true,
+      "original_cpu_seconds": 23.858232084,
+      "corrected_cpu_seconds": 24.785386809000002
+    },
+    {
+      "original": "neural-masked-two-pass-v1-sparse5-83",
+      "corrected": "neural-masked-two-pass-v2-sparse5-83",
+      "rows": 16,
+      "same_result": true,
+      "original_cpu_seconds": 23.964601235,
+      "corrected_cpu_seconds": 24.041557757
+    }
+  ]
+}
