@@ -155,7 +155,11 @@ def run(a):
     import torch
     from neural_transfer_story import collate,execute_plan
     from train_neural_hidden_rule_ordinal_atoms import load_model as load_executor
-    from train_neural_transfer_story import load_model
+    router_version=getattr(a,"router_version",1)
+    if router_version==2:
+        from train_neural_transfer_story_relational_v2 import load_model
+    else:
+        from train_neural_transfer_story import load_model
 
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
     arithmetic,executor_cfg=load_executor(a.executor)
@@ -175,7 +179,7 @@ def run(a):
         cfg=None
         scorer=weak_heuristic if a.mode=="heuristic" else None
     z=assess_stories(rows,scorer,lambda text,plan:execute_plan(arithmetic,text,plan),mode=a.mode)
-    z.update(seed=a.seed,mode=a.mode,config=cfg,fixture_sha256=a.fixture_sha,
+    z.update(seed=a.seed,mode=a.mode,router_version=router_version,config=cfg,fixture_sha256=a.fixture_sha,
              weights_sha256=sha256(a.weights.read_bytes()).hexdigest() if a.weights else None,
              executor_sha256=sha256(a.executor.read_bytes()).hexdigest(),executor_config=executor_cfg,
              wall_seconds=perf_counter()-w,cpu_seconds=process_time()-c,
@@ -196,6 +200,7 @@ if __name__=="__main__":
     p=ArgumentParser(description=__doc__)
     p.add_argument("--seed",type=int,required=True,choices=(37,83))
     p.add_argument("--weights",type=Path)
+    p.add_argument("--router-version",type=int,choices=(1,2),default=1)
     p.add_argument("--executor",type=Path,required=True)
     p.add_argument("--fixture",type=Path,required=True)
     p.add_argument("--fixture-sha",required=True)

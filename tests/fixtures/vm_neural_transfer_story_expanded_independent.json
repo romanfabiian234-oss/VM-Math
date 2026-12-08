@@ -1,0 +1,496 @@
+{
+  "rows": [
+    {
+      "id": "transfer-expanded-held-01-a",
+      "parent": "transfer-expanded-held-01",
+      "family": "direction_swap",
+      "text": "The orange locker began the shift with 13 bolts; the striped locker began with 10. At the bell, 5 bolts were taken out of orange and put into striped. Toward dusk, orange gained 2 bolts from striped. What was the orange locker’s closing stock of bolts?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 10,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-01-b",
+      "parent": "transfer-expanded-held-01",
+      "family": "direction_swap",
+      "text": "The orange locker began the shift with 13 bolts; the striped locker began with 10. At the bell, 5 bolts were taken out of striped and put into orange. Toward dusk, striped gained 2 bolts from orange. What was the orange locker’s closing stock of bolts?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-02-a",
+      "parent": "transfer-expanded-held-02",
+      "family": "direction_swap",
+      "text": "The observatory began with 17 sky charts at its west desk and 9 at the east desk. The east desk accepted 4 charts from west during setup. At cleanup it sent 6 charts to west. How many charts were at the west desk after cleanup?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 19,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-02-b",
+      "parent": "transfer-expanded-held-02",
+      "family": "direction_swap",
+      "text": "The observatory began with 17 sky charts at its west desk and 9 at the east desk. The west desk accepted 4 charts from east during setup. At cleanup it sent 6 charts to east. How many charts were at the west desk after cleanup?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 15,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-03-a",
+      "parent": "transfer-expanded-held-03",
+      "family": "direction_swap",
+      "text": "Inez set out 11 spindles and Omar set out 15. During the first weaving round, Omar was lent 3 of Inez’s spindles. In the second round Inez received 7 of Omar’s spindles. What spindle count did Inez finish with?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 15,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-03-b",
+      "parent": "transfer-expanded-held-03",
+      "family": "direction_swap",
+      "text": "Inez set out 11 spindles and Omar set out 15. During the first weaving round, Inez was lent 3 of Omar’s spindles. In the second round Omar received 7 of Inez’s spindles. What spindle count did Inez finish with?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 7,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-04-a",
+      "parent": "transfer-expanded-held-04",
+      "family": "direction_swap",
+      "text": "The oyster stand had 18 tongs and its partner had 11. Payment for a repair was 4 tongs, paid by the partner to the oyster stand. Later the stand sent 6 tongs to its partner as a loan. How many tongs were at the oyster stand after the loan?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-04-b",
+      "parent": "transfer-expanded-held-04",
+      "family": "direction_swap",
+      "text": "The oyster stand had 18 tongs and its partner had 11. Payment for a repair was 4 tongs, paid by the oyster stand to the partner. Later the partner sent 6 tongs to the stand as a loan. How many tongs were at the oyster stand after the loan?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 20,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-05-a",
+      "parent": "transfer-expanded-held-05",
+      "family": "competing_lanes",
+      "text": "The wet bench opened with 12 vials and the dry bench with 15. At the first bell the stockroom delivered 3 vials to wet and took 6 from dry. At the second bell wet sent 4 of its vials to the stockroom, which handed dry 5 different vials. How many vials were at the wet bench afterward?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        4
+      ],
+      "answer": 11,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-05-b",
+      "parent": "transfer-expanded-held-05",
+      "family": "competing_lanes",
+      "text": "The wet bench opened with 12 vials and the dry bench with 15. At the first bell the stockroom delivered 3 vials to wet and took 6 from dry. At the second bell wet sent 4 of its vials to the stockroom, which handed dry 5 different vials. How many vials were at the dry bench afterward?",
+      "plan": [
+        1,
+        -1,
+        3,
+        1,
+        5
+      ],
+      "answer": 14,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-06-a",
+      "parent": "transfer-expanded-held-06",
+      "family": "competing_lanes",
+      "text": "The drama cart had 8 costumes before rehearsals and the dance cart had 11. At the start of rehearsal a fitter brought 5 costumes from storage to dance and 4 from cleaning to drama. At dismissal the same fitter took 3 costumes from drama and 7 from dance for mending. How many costumes stayed on the drama cart?",
+      "plan": [
+        0,
+        1,
+        3,
+        -1,
+        4
+      ],
+      "answer": 9,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-06-b",
+      "parent": "transfer-expanded-held-06",
+      "family": "competing_lanes",
+      "text": "The drama cart had 8 costumes before rehearsals and the dance cart had 11. At the start of rehearsal a fitter brought 5 costumes from storage to dance and 4 from cleaning to drama. At dismissal the same fitter took 3 costumes from drama and 7 from dance for mending. How many costumes stayed on the dance cart?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        5
+      ],
+      "answer": 9,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-07-a",
+      "parent": "transfer-expanded-held-07",
+      "family": "competing_lanes",
+      "text": "The cliff kiosk opened with 14 paper maps; the marsh kiosk opened with 17. In the morning the ranger dropped 5 return maps at the marsh kiosk and took 6 maps from the cliff kiosk to file. That afternoon the ranger collected 4 maps from the marsh kiosk and brought 2 newly printed maps to the cliff kiosk. How many maps did the cliff kiosk close with?",
+      "plan": [
+        0,
+        -1,
+        3,
+        1,
+        5
+      ],
+      "answer": 10,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-07-b",
+      "parent": "transfer-expanded-held-07",
+      "family": "competing_lanes",
+      "text": "The cliff kiosk opened with 14 paper maps; the marsh kiosk opened with 17. In the morning the ranger dropped 5 return maps at the marsh kiosk and took 6 maps from the cliff kiosk to file. That afternoon the ranger collected 4 maps from the marsh kiosk and brought 2 newly printed maps to the cliff kiosk. How many maps did the marsh kiosk close with?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        4
+      ],
+      "answer": 18,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-08-a",
+      "parent": "transfer-expanded-held-08",
+      "family": "competing_lanes",
+      "text": "Tariq began with 16 puzzle tiles and Elin with 10. In the early session the referee took 3 tiles from Tariq and dealt 5 to Elin. In the late session the referee dealt 2 to Tariq at the same time as she took 4 from Elin. What was Tariq’s closing tile count?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        4
+      ],
+      "answer": 15,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-08-b",
+      "parent": "transfer-expanded-held-08",
+      "family": "competing_lanes",
+      "text": "Tariq began with 16 puzzle tiles and Elin with 10. In the early session the referee took 3 tiles from Tariq and dealt 5 to Elin. In the late session the referee dealt 2 to Tariq at the same time as she took 4 from Elin. What was Elin’s closing tile count?",
+      "plan": [
+        1,
+        1,
+        3,
+        -1,
+        5
+      ],
+      "answer": 11,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-09-a",
+      "parent": "transfer-expanded-held-09",
+      "family": "chronology",
+      "text": "The horticulture counter began with 19 marker stakes. The labeled packet records bringing 6 stakes in from the yard right after the inspection crew took 4 out. How many stakes were at the counter after both actions?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        1
+      ],
+      "answer": 21,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-09-b",
+      "parent": "transfer-expanded-held-09",
+      "family": "chronology",
+      "text": "The horticulture counter began with 19 marker stakes. The labeled packet records bringing 6 stakes in from the yard right before the inspection crew took 4 out. How many stakes were at the counter after both actions?",
+      "plan": [
+        0,
+        1,
+        1,
+        -1,
+        2
+      ],
+      "answer": 21,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-10-a",
+      "parent": "transfer-expanded-held-10",
+      "family": "chronology",
+      "text": "At opening the sound cart held 13 cables. The courier pickup of 5 cables took place after the late return of 3 cables to the cart. How many cables remained on the cart after both transfers?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        1
+      ],
+      "answer": 11,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-10-b",
+      "parent": "transfer-expanded-held-10",
+      "family": "chronology",
+      "text": "At opening the sound cart held 13 cables. The courier pickup of 5 cables took place before the late return of 3 cables to the cart. How many cables remained on the cart after both transfers?",
+      "plan": [
+        0,
+        -1,
+        1,
+        1,
+        2
+      ],
+      "answer": 11,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-11-a",
+      "parent": "transfer-expanded-held-11",
+      "family": "chronology",
+      "text": "The first-aid drawer had 15 rolls at the opening check. The closing inventory lists a return of 4 rolls, after a volunteer collected 6 rolls from the drawer. How many rolls were in the drawer after these two transactions?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        1
+      ],
+      "answer": 13,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-11-b",
+      "parent": "transfer-expanded-held-11",
+      "family": "chronology",
+      "text": "The first-aid drawer had 15 rolls at the opening check. In the inventory notes a return of 4 rolls to the drawer took place before a volunteer collected 6 rolls. How many rolls were in the drawer after these two transactions?",
+      "plan": [
+        0,
+        1,
+        1,
+        -1,
+        2
+      ],
+      "answer": 13,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-12-a",
+      "parent": "transfer-expanded-held-12",
+      "family": "aliases_coreference",
+      "text": "Mavis, the boatkeeper, counted 17 name plates at her station. Reza, the radio operator, counted 12 at his. Before launch she handed him 4 of her name plates. At docking he handed her 6. How many plates did the radio operator end up with?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 10,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-12-b",
+      "parent": "transfer-expanded-held-12",
+      "family": "aliases_coreference",
+      "text": "Mavis, the boatkeeper, counted 17 name plates at her station. Reza, the radio operator, counted 12 at his. Before launch she handed him 4 of her name plates. At docking he handed her 6. How many plates did the boatkeeper end up with?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 19,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-13-a",
+      "parent": "transfer-expanded-held-13",
+      "family": "aliases_coreference",
+      "text": "The red shed, also called the drying room, held 14 reeds at the start. The gray shed, also called the sorting room, held 9. The opening shift moved 5 reeds out of the sorting room and into the red shed. Before locks went on, 3 went from the drying room to the gray shed. How many reeds were left in the sorting room?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 7,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-13-b",
+      "parent": "transfer-expanded-held-13",
+      "family": "aliases_coreference",
+      "text": "The red shed, also called the drying room, held 14 reeds at the start. The gray shed, also called the sorting room, held 9. The opening shift moved 5 reeds out of the sorting room and into the red shed. Before locks went on, 3 went from the drying room to the gray shed. How many reeds were left in the drying room?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-14-a",
+      "parent": "transfer-expanded-held-14",
+      "family": "aliases_coreference",
+      "text": "Pavel, the kiln attendant, put 13 test disks on his shelf. Nita, the mold maker, put 8 on hers. In the first exchange he lent her 6 disks to check. At closing she handed him 4 disks back. A spare crate held 11 disks throughout. How many disks finished on the mold maker’s shelf?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 10,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-14-b",
+      "parent": "transfer-expanded-held-14",
+      "family": "aliases_coreference",
+      "text": "Pavel, the kiln attendant, put 13 test disks on his shelf. Nita, the mold maker, put 8 on hers. In the first exchange he lent her 6 disks to check. At closing she handed him 4 disks back. A spare crate held 11 disks throughout. How many disks finished on the kiln attendant’s shelf?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 11,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-expanded-held-null-01-a",
+      "parent": "transfer-expanded-held-null-01",
+      "family": "missing_opening",
+      "text": "The key cabinet has no initial entry. A technician shelved 4 key blanks in it and later removed 3. The unlabeled cupboard down the hall started with 12 blanks. How many blanks were in the key cabinet after both visits?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-expanded-held-null-02-a",
+      "parent": "transfer-expanded-held-null-02",
+      "family": "missing_opening",
+      "text": "A payment is recorded as 6 chips into the surveyor’s pouch, followed by a loan of 2 chips out. The clerk’s pouch opened at 11 chips, but the surveyor’s opening entry is unreadable. What was the surveyor’s ending count?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-expanded-held-null-03-a",
+      "parent": "transfer-expanded-held-null-03",
+      "family": "unrecorded_change",
+      "text": "The signboard tray opened with 20 magnets. A bucket with an unstated number of magnets was emptied into the tray. Cleanup then removed 5 magnets. A separate workshop ordered 6 magnets. How many magnets were in the tray after cleanup?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-expanded-held-null-04-a",
+      "parent": "transfer-expanded-held-null-04",
+      "family": "unrecorded_change",
+      "text": "An intaglio shelf held 13 copper plates. The fitter returned 5 plates to it, then borrowed an unspecified bundle. The bundle was not the separate 7-plate order delivered to shipping. How many plates stayed on the shelf?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-expanded-held-null-05-a",
+      "parent": "transfer-expanded-held-null-05",
+      "family": "unknown_direction",
+      "text": "A zipper bag held 12 rings at dawn and its partner held 15. The first record says 4 rings moved between them but gives no direction. An afternoon return added 3 rings to the bag that began with 12. How many rings did that bag finish with?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-expanded-held-null-06-a",
+      "parent": "transfer-expanded-held-null-06",
+      "family": "unknown_direction",
+      "text": "The stone jar opened with 17 seals and the clay jar with 18. The helper added 2 seals from storage to the stone jar. Later 3 seals were transferred between the jars with no source recorded. How many seals did the stone jar end with?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-expanded-held-null-07-a",
+      "parent": "transfer-expanded-held-null-07",
+      "family": "conflicting_change",
+      "text": "The gaff rack began with 18 hooks. A sawyer removed 3. Separate clerks described the same later replacement as adding 4 and adding 6 respectively; neither record is more reliable. How many hooks were on the gaff rack after replacement?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-expanded-held-null-08-a",
+      "parent": "transfer-expanded-held-null-08",
+      "family": "conflicting_change",
+      "text": "The chalk cupboard opened with 14 wedges. A visitor added 3. For the only later subtraction, a paper voucher lists 5 taken out and a terminal lists 7 taken out. There is no other evidence. What was the final count in the chalk cupboard?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    }
+  ]
+}

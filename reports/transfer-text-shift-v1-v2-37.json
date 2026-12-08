@@ -1,0 +1,599 @@
+{
+  "cpu_seconds": 0.513859587,
+  "dev_seed": 937,
+  "limitations": [
+    "Raw-text covariate/scope diagnosis only; no model output, inference or error attribution.",
+    "ASCII English lexical tokens with apostrophe normalization; trigrams remove digit tokens and ignore punctuation.",
+    "Masked duplicates replace each digit token by # and fold punctuation/case; not paraphrase equivalence.",
+    "Negation and alias counts reflect only explicit word markers, not coverage of logical negation or actor aliasing.",
+    "Plan index 0-based over digit tokens; plan metrics limited to answerable rows."
+  ],
+  "results": {
+    "comparisons": {
+      "v1_train:v1_dev": {
+        "digit_masked_match_rows": 0,
+        "exact_match_rows": 0,
+        "lexical_token_occurrences": 3136,
+        "oov_token_occurrences": 1453,
+        "oov_token_rate_micro": 0.4633290816326531,
+        "oov_token_rate_per_row": {
+          "max": 0.6410256410256411,
+          "mean": 0.4708835649346095,
+          "median": 0.4716981132075472,
+          "min": 0.3448275862068966
+        },
+        "oov_word_types": 74,
+        "target_lexical_trigram_types": 874,
+        "target_rows": 64,
+        "target_word_types": 133,
+        "unseen_lexical_trigram_types": 831
+      },
+      "v1_train:v1_held": {
+        "digit_masked_match_rows": 0,
+        "exact_match_rows": 0,
+        "lexical_token_occurrences": 1611,
+        "oov_token_occurrences": 778,
+        "oov_token_rate_micro": 0.4829298572315332,
+        "oov_token_rate_per_row": {
+          "max": 0.6046511627906976,
+          "mean": 0.48384393474177445,
+          "median": 0.4868329868329868,
+          "min": 0.3157894736842105
+        },
+        "oov_word_types": 246,
+        "target_lexical_trigram_types": 971,
+        "target_rows": 40,
+        "target_word_types": 310,
+        "unseen_lexical_trigram_types": 963
+      },
+      "v1_train:v2_dev": {
+        "digit_masked_match_rows": 0,
+        "exact_match_rows": 0,
+        "lexical_token_occurrences": 4280,
+        "oov_token_occurrences": 2549,
+        "oov_token_rate_micro": 0.5955607476635514,
+        "oov_token_rate_per_row": {
+          "max": 0.6909090909090909,
+          "mean": 0.5973288738104278,
+          "median": 0.589975093399751,
+          "min": 0.5454545454545454
+        },
+        "oov_word_types": 122,
+        "target_lexical_trigram_types": 911,
+        "target_rows": 64,
+        "target_word_types": 156,
+        "unseen_lexical_trigram_types": 909
+      },
+      "v1_train:v2_held": {
+        "digit_masked_match_rows": 0,
+        "exact_match_rows": 0,
+        "lexical_token_occurrences": 1555,
+        "oov_token_occurrences": 814,
+        "oov_token_rate_micro": 0.5234726688102894,
+        "oov_token_rate_per_row": {
+          "max": 0.673469387755102,
+          "mean": 0.5233250403583058,
+          "median": 0.5192307692307693,
+          "min": 0.40540540540540543
+        },
+        "oov_word_types": 240,
+        "target_lexical_trigram_types": 920,
+        "target_rows": 36,
+        "target_word_types": 305,
+        "unseen_lexical_trigram_types": 906
+      },
+      "v2_train:v1_dev": {
+        "digit_masked_match_rows": 0,
+        "exact_match_rows": 0,
+        "lexical_token_occurrences": 3136,
+        "oov_token_occurrences": 1306,
+        "oov_token_rate_micro": 0.4164540816326531,
+        "oov_token_rate_per_row": {
+          "max": 0.5384615384615384,
+          "mean": 0.4217997719829022,
+          "median": 0.4174242424242424,
+          "min": 0.32142857142857145
+        },
+        "oov_word_types": 67,
+        "target_lexical_trigram_types": 874,
+        "target_rows": 64,
+        "target_word_types": 133,
+        "unseen_lexical_trigram_types": 831
+      },
+      "v2_train:v1_held": {
+        "digit_masked_match_rows": 0,
+        "exact_match_rows": 0,
+        "lexical_token_occurrences": 1611,
+        "oov_token_occurrences": 590,
+        "oov_token_rate_micro": 0.36623215394165115,
+        "oov_token_rate_per_row": {
+          "max": 0.5581395348837209,
+          "mean": 0.36789175971711663,
+          "median": 0.3693181818181818,
+          "min": 0.22448979591836735
+        },
+        "oov_word_types": 198,
+        "target_lexical_trigram_types": 971,
+        "target_rows": 40,
+        "target_word_types": 310,
+        "unseen_lexical_trigram_types": 953
+      },
+      "v2_train:v2_dev": {
+        "digit_masked_match_rows": 0,
+        "exact_match_rows": 0,
+        "lexical_token_occurrences": 4280,
+        "oov_token_occurrences": 2133,
+        "oov_token_rate_micro": 0.4983644859813084,
+        "oov_token_rate_per_row": {
+          "max": 0.5964912280701754,
+          "mean": 0.5007574636620113,
+          "median": 0.5069325735992403,
+          "min": 0.35714285714285715
+        },
+        "oov_word_types": 96,
+        "target_lexical_trigram_types": 911,
+        "target_rows": 64,
+        "target_word_types": 156,
+        "unseen_lexical_trigram_types": 894
+      },
+      "v2_train:v2_held": {
+        "digit_masked_match_rows": 0,
+        "exact_match_rows": 0,
+        "lexical_token_occurrences": 1555,
+        "oov_token_occurrences": 706,
+        "oov_token_rate_micro": 0.45401929260450163,
+        "oov_token_rate_per_row": {
+          "max": 0.5510204081632653,
+          "mean": 0.4501294044954521,
+          "median": 0.4523809523809524,
+          "min": 0.35294117647058826
+        },
+        "oov_word_types": 208,
+        "target_lexical_trigram_types": 920,
+        "target_rows": 36,
+        "target_word_types": 305,
+        "unseen_lexical_trigram_types": 900
+      }
+    },
+    "datasets": {
+      "v1_dev": {
+        "digit_count": {
+          "max": 5,
+          "mean": 4.53125,
+          "median": 5.0,
+          "min": 4
+        },
+        "digit_masked_duplicate_rows": 0,
+        "digit_masked_trigram_types": 871,
+        "digit_token_positions_first": {
+          "max": 6,
+          "mean": 4.40625,
+          "median": 4.0,
+          "min": 4
+        },
+        "digit_token_positions_last": {
+          "max": 49,
+          "mean": 36.828125,
+          "median": 39.0,
+          "min": 28
+        },
+        "exact_duplicate_rows": 0,
+        "explicit_alias_marker_rows": 0,
+        "families": {
+          "direction_counterfactual": 8,
+          "equal_opening_distractor": 8,
+          "factual_neutral": 8,
+          "identity_or_direction_unknown": 8,
+          "narrative_reorder": 8,
+          "opposite_transfers": 8,
+          "recipient_surface": 8,
+          "same_sender": 8
+        },
+        "lexical_trigram_types": 874,
+        "literal_negation_rows": 38,
+        "parents": 32,
+        "plan_event1_digit_index": {
+          "2": 24,
+          "3": 34,
+          "4": 2
+        },
+        "plan_event2_digit_index": {
+          "0": 8,
+          "3": 22,
+          "4": 30
+        },
+        "plan_initial_digit_index": {
+          "0": 26,
+          "1": 30,
+          "2": 4
+        },
+        "plan_neutral_event": 8,
+        "plan_reverse_printed_events": 8,
+        "row_field_sets": [
+          "answer,family,id,parent,plan,status,text"
+        ],
+        "rows": 64,
+        "same_lexical_bag_two_sibling_parents": 4,
+        "statuses": {
+          "unique": 60,
+          "unknown": 4
+        },
+        "token_count": {
+          "max": 69,
+          "mean": 53.53125,
+          "median": 54.0,
+          "min": 41
+        },
+        "word_types": 133
+      },
+      "v1_held": {
+        "digit_count": {
+          "max": 6,
+          "mean": 4.15,
+          "median": 4.0,
+          "min": 2
+        },
+        "digit_masked_duplicate_rows": 0,
+        "digit_masked_trigram_types": 1039,
+        "digit_token_positions_first": {
+          "max": 10,
+          "mean": 4.75,
+          "median": 4.5,
+          "min": 2
+        },
+        "digit_token_positions_last": {
+          "max": 41,
+          "mean": 29.8,
+          "median": 29.0,
+          "min": 17
+        },
+        "exact_duplicate_rows": 0,
+        "explicit_alias_marker_rows": 0,
+        "families": {
+          "conflicting_count": 2,
+          "focus_switch": 8,
+          "from_to_switch": 8,
+          "independent_lanes": 8,
+          "order_switch": 8,
+          "unknown_direction": 2,
+          "unknown_opening": 2,
+          "unknown_quantity": 2
+        },
+        "lexical_trigram_types": 971,
+        "literal_negation_rows": 9,
+        "parents": 24,
+        "plan_event1_digit_index": {
+          "1": 4,
+          "2": 24,
+          "3": 4
+        },
+        "plan_event2_digit_index": {
+          "1": 4,
+          "2": 4,
+          "3": 16,
+          "4": 4,
+          "5": 4
+        },
+        "plan_initial_digit_index": {
+          "0": 24,
+          "1": 8
+        },
+        "plan_neutral_event": 0,
+        "plan_reverse_printed_events": 4,
+        "row_field_sets": [
+          "answer,family,id,parent,plan,status,text"
+        ],
+        "rows": 40,
+        "same_lexical_bag_two_sibling_parents": 2,
+        "statuses": {
+          "unique": 32,
+          "unknown": 8
+        },
+        "token_count": {
+          "max": 54,
+          "mean": 44.425,
+          "median": 43.0,
+          "min": 36
+        },
+        "word_types": 310
+      },
+      "v1_train": {
+        "digit_count": {
+          "max": 5,
+          "mean": 4.43359375,
+          "median": 4.0,
+          "min": 4
+        },
+        "digit_masked_duplicate_rows": 0,
+        "digit_masked_trigram_types": 3761,
+        "digit_token_positions_first": {
+          "max": 7,
+          "mean": 3.87890625,
+          "median": 4.0,
+          "min": 2
+        },
+        "digit_token_positions_last": {
+          "max": 54,
+          "mean": 32.1015625,
+          "median": 30.0,
+          "min": 22
+        },
+        "exact_duplicate_rows": 0,
+        "explicit_alias_marker_rows": 0,
+        "families": {
+          "direction_counterfactual": 64,
+          "equal_opening_distractor": 64,
+          "factual_neutral": 64,
+          "identity_or_direction_unknown": 64,
+          "narrative_reorder": 64,
+          "opposite_transfers": 64,
+          "recipient_surface": 64,
+          "same_sender": 64
+        },
+        "lexical_trigram_types": 4091,
+        "literal_negation_rows": 243,
+        "parents": 256,
+        "plan_event1_digit_index": {
+          "2": 273,
+          "3": 187,
+          "4": 20
+        },
+        "plan_event2_digit_index": {
+          "0": 64,
+          "3": 249,
+          "4": 167
+        },
+        "plan_initial_digit_index": {
+          "0": 208,
+          "1": 240,
+          "2": 32
+        },
+        "plan_neutral_event": 64,
+        "plan_reverse_printed_events": 64,
+        "row_field_sets": [
+          "answer,family,id,parent,plan,status,text"
+        ],
+        "rows": 512,
+        "same_lexical_bag_two_sibling_parents": 32,
+        "statuses": {
+          "unique": 480,
+          "unknown": 32
+        },
+        "token_count": {
+          "max": 68,
+          "mean": 46.326171875,
+          "median": 46.5,
+          "min": 35
+        },
+        "word_types": 154
+      },
+      "v2_dev": {
+        "digit_count": {
+          "max": 5,
+          "mean": 4.3125,
+          "median": 4.0,
+          "min": 4
+        },
+        "digit_masked_duplicate_rows": 0,
+        "digit_masked_trigram_types": 916,
+        "digit_token_positions_first": {
+          "max": 10,
+          "mean": 6.1875,
+          "median": 4.0,
+          "min": 4
+        },
+        "digit_token_positions_last": {
+          "max": 64,
+          "mean": 48.625,
+          "median": 44.0,
+          "min": 38
+        },
+        "exact_duplicate_rows": 0,
+        "explicit_alias_marker_rows": 30,
+        "families": {
+          "alias_crossing": 8,
+          "backdated_prose": 8,
+          "location_reciprocal": 8,
+          "neutral_location_event": 8,
+          "same_bag_no_copy": 8,
+          "same_sentence_other_track": 8,
+          "storage_return": 8,
+          "uncertain_location": 8
+        },
+        "lexical_trigram_types": 911,
+        "literal_negation_rows": 11,
+        "parents": 32,
+        "plan_event1_digit_index": {
+          "2": 41,
+          "3": 19
+        },
+        "plan_event2_digit_index": {
+          "0": 10,
+          "3": 35,
+          "4": 15
+        },
+        "plan_initial_digit_index": {
+          "0": 19,
+          "1": 31,
+          "2": 8,
+          "3": 1,
+          "4": 1
+        },
+        "plan_neutral_event": 8,
+        "plan_reverse_printed_events": 10,
+        "row_field_sets": [
+          "answer,family,id,mention_roles,parent,plan,status,text"
+        ],
+        "rows": 64,
+        "same_lexical_bag_two_sibling_parents": 4,
+        "statuses": {
+          "unique": 60,
+          "unknown": 4
+        },
+        "token_count": {
+          "max": 89,
+          "mean": 71.1875,
+          "median": 68.0,
+          "min": 59
+        },
+        "word_types": 156
+      },
+      "v2_held": {
+        "digit_count": {
+          "max": 6,
+          "mean": 4.25,
+          "median": 4.0,
+          "min": 3
+        },
+        "digit_masked_duplicate_rows": 0,
+        "digit_masked_trigram_types": 979,
+        "digit_token_positions_first": {
+          "max": 10,
+          "mean": 5.027777777777778,
+          "median": 5.0,
+          "min": 3
+        },
+        "digit_token_positions_last": {
+          "max": 50,
+          "mean": 33.638888888888886,
+          "median": 31.0,
+          "min": 21
+        },
+        "exact_duplicate_rows": 0,
+        "explicit_alias_marker_rows": 4,
+        "families": {
+          "aliases_coreference": 6,
+          "chronology": 6,
+          "competing_lanes": 8,
+          "conflicting_change": 2,
+          "direction_swap": 8,
+          "missing_opening": 2,
+          "unknown_direction": 2,
+          "unrecorded_change": 2
+        },
+        "lexical_trigram_types": 920,
+        "literal_negation_rows": 6,
+        "parents": 22,
+        "plan_event1_digit_index": {
+          "1": 3,
+          "2": 21,
+          "3": 4
+        },
+        "plan_event2_digit_index": {
+          "1": 3,
+          "2": 3,
+          "3": 14,
+          "4": 4,
+          "5": 4
+        },
+        "plan_initial_digit_index": {
+          "0": 21,
+          "1": 7
+        },
+        "plan_neutral_event": 0,
+        "plan_reverse_printed_events": 3,
+        "row_field_sets": [
+          "answer,family,id,parent,plan,status,text"
+        ],
+        "rows": 36,
+        "same_lexical_bag_two_sibling_parents": 2,
+        "statuses": {
+          "unique": 28,
+          "unknown": 8
+        },
+        "token_count": {
+          "max": 67,
+          "mean": 47.44444444444444,
+          "median": 45.0,
+          "min": 36
+        },
+        "word_types": 305
+      },
+      "v2_train": {
+        "digit_count": {
+          "max": 5,
+          "mean": 4.41796875,
+          "median": 4.0,
+          "min": 4
+        },
+        "digit_masked_duplicate_rows": 0,
+        "digit_masked_trigram_types": 5064,
+        "digit_token_positions_first": {
+          "max": 10,
+          "mean": 5.66796875,
+          "median": 5.5,
+          "min": 2
+        },
+        "digit_token_positions_last": {
+          "max": 68,
+          "mean": 39.58984375,
+          "median": 39.0,
+          "min": 22
+        },
+        "exact_duplicate_rows": 0,
+        "explicit_alias_marker_rows": 0,
+        "families": {
+          "alias_crossing": 32,
+          "backdated_prose": 32,
+          "direction_counterfactual": 32,
+          "equal_opening_distractor": 32,
+          "factual_neutral": 32,
+          "identity_or_direction_unknown": 32,
+          "location_reciprocal": 32,
+          "narrative_reorder": 32,
+          "neutral_location_event": 32,
+          "opposite_transfers": 32,
+          "recipient_surface": 32,
+          "same_bag_no_copy": 32,
+          "same_sender": 32,
+          "same_sentence_other_track": 32,
+          "storage_return": 32,
+          "uncertain_location": 32
+        },
+        "lexical_trigram_types": 5206,
+        "literal_negation_rows": 179,
+        "parents": 256,
+        "plan_event1_digit_index": {
+          "1": 16,
+          "2": 270,
+          "3": 172,
+          "4": 22
+        },
+        "plan_event2_digit_index": {
+          "0": 80,
+          "1": 4,
+          "3": 244,
+          "4": 152
+        },
+        "plan_initial_digit_index": {
+          "0": 183,
+          "1": 221,
+          "2": 58,
+          "3": 16,
+          "4": 2
+        },
+        "plan_neutral_event": 64,
+        "plan_reverse_printed_events": 84,
+        "row_field_sets": [
+          "answer,family,id,mention_roles,parent,plan,status,text",
+          "answer,family,id,parent,plan,status,text"
+        ],
+        "rows": 512,
+        "same_lexical_bag_two_sibling_parents": 32,
+        "statuses": {
+          "unique": 480,
+          "unknown": 32
+        },
+        "token_count": {
+          "max": 91,
+          "mean": 56.8359375,
+          "median": 56.0,
+          "min": 35
+        },
+        "word_types": 307
+      }
+    }
+  },
+  "seed": 37,
+  "threads": 1
+}
