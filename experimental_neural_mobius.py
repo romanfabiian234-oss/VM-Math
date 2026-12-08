@@ -24,7 +24,7 @@ SOURCE = (((1, 0),), ((0, 0), (0, 1)), ((1, 1),),
 
 
 def solve(equation, syntax, model, backend, routes, *, width=24, identity_fast=False,
-          quadratic=False, root_choose=None):
+          quadratic=False, root_choose=None, radical=False, radical_fast=False, primitive_cross=False, radical_conjugate=False):
     """Solve bounded linear, or opt-in rational quadratic, cross-elimination.
 
     Projective representations can lose nested domain restrictions; verified
@@ -32,15 +32,20 @@ def solve(equation, syntax, model, backend, routes, *, width=24, identity_fast=F
     """
     if type(width) is not int or width not in (24, 30) or type(identity_fast) is not bool:
         raise ValueError("expected width 24 or 30 and boolean identity mode")
-    if type(quadratic) is not bool or (root_choose is not None and not callable(root_choose)):
+    if type(radical_conjugate) is not bool or (radical_conjugate and not radical):
+        raise ValueError("conjugate proof requires the opt-in radical path")
+    if type(primitive_cross) is not bool or (primitive_cross and not (quadratic or radical or root_choose is not None)):
+        raise ValueError("primitive cross requires the opt-in quadratic path")
+    if (radical_fast and not radical) or type(radical_fast) is not bool or type(quadratic) is not bool or type(radical) is not bool or (root_choose is not None and not callable(root_choose)):
         raise ValueError("invalid quadratic or root policy options")
-    quadratic = quadratic or root_choose is not None
+    quadratic = quadratic or root_choose is not None or radical
     out = dict(status="refused", reason=None, value=None, paths=[], predicted_routes=[],
                projective=[], cross=None, forward=None, forward_verified=False,
                arithmetic_calls=0, trace=[])
     if identity_fast:out["identity_skips"]=0
     if quadratic:
         out.update(solutions=[], discriminant=None, excluded_domains=0)
+    if radical:out.update(radical_solutions=[],radical_arithmetic_calls=0)
     answer_trace_start=None
     tables = backend[0]
     tables.validate()
@@ -181,6 +186,10 @@ def solve(equation, syntax, model, backend, routes, *, width=24, identity_fast=F
             if is_zero(q2):
                 raw=(alu(3,alu(1,zero,q0,("root",)),q1,("root",)),)
             else:
+                if primitive_cross:
+                    from learned_quadratic_primitive import strip_integer_factor
+                    (q2,q1,q0),note=strip_integer_factor((q2,q1,q0),backend,alu)
+                    out["primitive_cross"]=note
                 stage=("discriminant",)
                 ac=alu(2,q2,q0,stage)
                 disc=alu(1,alu(2,q1,q1,stage),alu(2,literal("4"),ac,stage),stage)
@@ -193,7 +202,65 @@ def solve(equation, syntax, model, backend, routes, *, width=24, identity_fast=F
                 if not (sqrt["status"]==1).all():
                     raise Unsupported("square_root_refusal")
                 if not sqrt["perfect"].all():
-                    raise Unsupported("nonrational_discriminant")
+                    if not radical:
+                        raise Unsupported("nonrational_discriminant")
+                    from learned_radical_field import RadicalField
+                    field=RadicalField(disc,backend,routes,fast=radical_fast)
+                    stage=("radical_coefficients",)
+                    den=alu(2,literal("2"),q2,stage)
+                    p=alu(3,alu(1,zero,q1,stage),den,stage)
+                    q=alu(3,one,den,stage)
+                    nq=alu(1,zero,q,stage)
+
+                    replay_divisions=0
+
+                    def replay_field(tree,x):
+                        nonlocal replay_divisions
+                        _,token,left,right=tree
+                        if left is None:
+                            return x if token=="31" else field.embed(literal(token))
+                        y=field.apply(token,replay_field(left,x),replay_field(right,x))
+                        replay_divisions+=int(token==3)
+                        return y
+
+                    verified=[]; excluded=0
+                    if radical_conjugate and (
+                        is_zero(q) or q[0]==nq[0] or
+                        not all(np.array_equal(a,b) for a,b in zip(q[1:],nq[1:],strict=True))
+                    ):
+                        raise Unsupported("radical_conjugate_certificate")
+                    try:
+                        for x in (((p,q),) if radical_conjugate else ((p,q),(p,nq))):
+                            try:
+                                lhs,rhs=(replay_field(t,x) for t in trees)
+                            except Unsupported as exc:
+                                if str(exc)!="division_by_zero":
+                                    raise
+                                excluded+=1
+                                continue
+                            if not field.equal(lhs,rhs):
+                                raise Unsupported("radical_forward_mismatch")
+                            verified.append(x)
+                    finally:
+                        out["radical_arithmetic_calls"]=field.calls
+                        if radical_fast:out["radical_identity_skips"]=field.skips
+                        out["arithmetic_calls"]+=field.calls
+                    if radical_conjugate and not excluded and len(verified)==1:
+                        # Q(sqrt(D)) conjugation fixes every rational literal
+                        # and commutes with every operation, including division
+                        # by a nonzero value. All original divisions were
+                        # checked in the first replay; a nonzero denominator
+                        # cannot have zero conjugate.
+                        verified.append((p,nq))
+                        out["radical_proof"]=dict(kind="exact_conjugation",explicit_roots=1,
+                                                   implied_roots=1,checked_divisions=replay_divisions)
+                    if excluded or len(verified)!=2:
+                        # For the single-occurrence rational envelope each
+                        # non-identically-zero denominator has only rational
+                        # zeros, so exclusion would violate this certificate.
+                        raise Unsupported("unexpected_radical_domain_exclusion")
+                    out.update(status="two_irrational",radical_solutions=verified,forward_verified=True)
+                    return out
                 roots=np.pad(sqrt["root"],((0,0),(width-sqrt["root"].shape[1],0)))
                 if not presence(roots[1:2],tables)[0]:
                     raise Unsupported("square_root_zero_denominator")
@@ -265,6 +332,10 @@ def main():
     p.add_argument("--identity-fast",action="store_true")
     p.add_argument("--quadratic",action="store_true",
                    help="enable exact rational quadratic roots using the comparator control")
+    p.add_argument("--radical-conjugate",action="store_true",help="prove the second root by exact conjugation with --radical")
+    p.add_argument("--primitive-cross",action="store_true",help="remove exact integer common factor before the quadratic discriminant")
+    p.add_argument("--radical-fast",action="store_true",help="sparse field arithmetic with --radical")
+    p.add_argument("--radical",action="store_true",help="enable exact nonrational real radical roots")
     p.add_argument("--root-policy",type=Path,
                    help="enable quadratic roots using explicit learned digit-policy weights")
     a=p.parse_args()
@@ -285,13 +356,16 @@ def main():
         table=compile_policy(root_model)
         root_choose=lambda relation:table[relation]
     result=solve(a.equation,parser_for(a.parser_seed),model,backend,ar.compiled(),width=a.width,
-                 identity_fast=a.identity_fast,quadratic=a.quadratic,root_choose=root_choose)
+                 identity_fast=a.identity_fast,quadratic=a.quadratic,root_choose=root_choose,radical=a.radical,radical_fast=a.radical_fast,primitive_cross=a.primitive_cross,radical_conjugate=a.radical_conjugate)
     result.update(answer=_readable(result["value"]),width=a.width,
                   policy_sha256=sha256(a.policy.read_bytes()).hexdigest(),
                   arithmetic_seed=a.seed,parser_seed=a.parser_seed)
     if "solutions" in result:
         result.update(answers=[_readable(x) for x in result["solutions"]],
                       root_policy_sha256=sha256(a.root_policy.read_bytes()).hexdigest() if a.root_policy else None)
+    if result.get("radical_solutions"):
+        result["answers"]=[dict(p=_readable(p),q=_readable(q),d=_readable(result["discriminant"]))
+                           for p,q in result["radical_solutions"]]
     print(json.dumps(result,default=_json_default,allow_nan=False))
 
 
