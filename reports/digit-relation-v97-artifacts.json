@@ -1,0 +1,217 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--steps",
+        "600",
+        "--out",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-37"
+      ],
+      "command": "train_neural_digit_relation_v97.py",
+      "cpu_s": 1.6900438340000001,
+      "job": "digit-relation-v97-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/digit-relation-v97-fit-active-37-step600-optimizer.npz",
+        "sha256": "e260eb3855dd6999906933a30e98078d51259c833c2331d0b7b4bf9535ea07b0",
+        "size": 25929
+      },
+      "queue_peak_rss_mib": 270,
+      "queue_wall_s": 3.6904436700133374,
+      "receipt": "reports/digit-relation-v97-fit-active-37.json.gz",
+      "receipt_sha256": "2307df8a050d4aee8ba96054a3818b87b015db05d008ecf77e81cb65e4085173",
+      "weights": {
+        "path": "checkpoints/digit-relation-v97-fit-active-37-step600-weights.npz",
+        "sha256": "3336b1998f7c6c834d0808327f0c482ac7bd46c4006301171f229874bbeb501a",
+        "size": 10700
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/digit-relation-v97-held-active-37/result.json"
+      ],
+      "command": "audit_neural_digit_relation_v97.py",
+      "cpu_s": 0.08819029199999995,
+      "job": "digit-relation-v97-held-active-37",
+      "queue_peak_rss_mib": 208,
+      "queue_wall_s": 2.191256391000934,
+      "receipt": "reports/digit-relation-v97-held-active-37.json.gz",
+      "receipt_sha256": "1198fa86852f202b35db22e7a981b9f625ae83ee697f3b878690966f61dcc40c"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "37",
+        "--steps",
+        "600",
+        "--out",
+        "../vm-math-neural-state/digit-relation-v97-fit-control-37"
+      ],
+      "command": "train_neural_digit_relation_v97.py",
+      "cpu_s": 1.7703084119999999,
+      "job": "digit-relation-v97-fit-control-37",
+      "optimizer": {
+        "path": "checkpoints/digit-relation-v97-fit-control-37-step600-optimizer.npz",
+        "sha256": "f09583ec6f249eed2f18cf085fd6d61fea40111d01d43d825bd01db4514757e8",
+        "size": 25915
+      },
+      "queue_peak_rss_mib": 269,
+      "queue_wall_s": 3.7255627539998386,
+      "receipt": "reports/digit-relation-v97-fit-control-37.json.gz",
+      "receipt_sha256": "63358a043b7ec4c7be98fad5a941fdd0fec549e71783364f8fdc1a99a795b905",
+      "weights": {
+        "path": "checkpoints/digit-relation-v97-fit-control-37-step600-weights.npz",
+        "sha256": "1739ecc8d3d9170aaeec264ba43fe83adc5bc25c6d39feeef7b1203615eb706a",
+        "size": 10686
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/digit-relation-v97-fit-control-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/digit-relation-v97-held-control-37/result.json"
+      ],
+      "command": "audit_neural_digit_relation_v97.py",
+      "cpu_s": 0.07449276199999999,
+      "job": "digit-relation-v97-held-control-37",
+      "queue_peak_rss_mib": 208,
+      "queue_wall_s": 1.8359459019993665,
+      "receipt": "reports/digit-relation-v97-held-control-37.json.gz",
+      "receipt_sha256": "18fbee36dbff053d123a0a8b0703affcfdcaa24b8e5d47331bdd92790627d2eb"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--steps",
+        "600",
+        "--out",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-83"
+      ],
+      "command": "train_neural_digit_relation_v97.py",
+      "cpu_s": 1.7255071370000001,
+      "job": "digit-relation-v97-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/digit-relation-v97-fit-active-83-step600-optimizer.npz",
+        "sha256": "f29fa59965d2f0fef7bc78022c0355b8178f820f37f28257c9aa724599d5e179",
+        "size": 25948
+      },
+      "queue_peak_rss_mib": 270,
+      "queue_wall_s": 3.6859464769950137,
+      "receipt": "reports/digit-relation-v97-fit-active-83.json.gz",
+      "receipt_sha256": "f1f7a272318269d46592afac0282e01c7ff652e01f87de6b05c4c19be6227c96",
+      "weights": {
+        "path": "checkpoints/digit-relation-v97-fit-active-83-step600-weights.npz",
+        "sha256": "bb20f956903b213200b3736d497246e9f09017ee52c0f7c49365353abbce2862",
+        "size": 10731
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/digit-relation-v97-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/digit-relation-v97-held-active-83/result.json"
+      ],
+      "command": "audit_neural_digit_relation_v97.py",
+      "cpu_s": 0.08537602300000002,
+      "job": "digit-relation-v97-held-active-83",
+      "queue_peak_rss_mib": 207,
+      "queue_wall_s": 1.8191321209887974,
+      "receipt": "reports/digit-relation-v97-held-active-83.json.gz",
+      "receipt_sha256": "aa534c1644e0e696bcf13a09734e5bff3d2591a48ac40b4d7fba931092c12a0d"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "83",
+        "--steps",
+        "600",
+        "--out",
+        "../vm-math-neural-state/digit-relation-v97-fit-control-83"
+      ],
+      "command": "train_neural_digit_relation_v97.py",
+      "cpu_s": 1.722673912,
+      "job": "digit-relation-v97-fit-control-83",
+      "optimizer": {
+        "path": "checkpoints/digit-relation-v97-fit-control-83-step600-optimizer.npz",
+        "sha256": "3cca9ec1b31c7d52dcfd89354be20d22845509ad9d7edee53c26f9325c96e8c2",
+        "size": 25899
+      },
+      "queue_peak_rss_mib": 270,
+      "queue_wall_s": 3.375811429010355,
+      "receipt": "reports/digit-relation-v97-fit-control-83.json.gz",
+      "receipt_sha256": "93d341b9172340ad61557e798bb20b51a6a8a722623deb3a562ebd90399c8656",
+      "weights": {
+        "path": "checkpoints/digit-relation-v97-fit-control-83-step600-weights.npz",
+        "sha256": "ba1e0ffb6af9cf9e6780588e99b95e2497db8b454ba95849166c4d98e5e71b50",
+        "size": 10722
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/digit-relation-v97-fit-control-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/digit-relation-v97-held-control-83/result.json"
+      ],
+      "command": "audit_neural_digit_relation_v97.py",
+      "cpu_s": 0.0746992580000001,
+      "job": "digit-relation-v97-held-control-83",
+      "queue_peak_rss_mib": 207,
+      "queue_wall_s": 1.8126014529989334,
+      "receipt": "reports/digit-relation-v97-held-control-83.json.gz",
+      "receipt_sha256": "1de1007b629c0cebc152b58abf258feeab60cea278459af8cebcb82144f09d81"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "digit-relation-v97",
+        "--arms",
+        "active",
+        "control",
+        "--out",
+        "../vm-math-neural-state/digit-relation-v97-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.06813256099999987,
+      "job": "digit-relation-v97-checkpoint-verify",
+      "queue_peak_rss_mib": 202,
+      "queue_wall_s": 1.8246158800029662,
+      "receipt": "reports/digit-relation-v97-checkpoint-verify.json.gz",
+      "receipt_sha256": "8b7d39682da4075068c8e8b90289d38ea78792b696e266e2c870226b6e0c2d9f"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

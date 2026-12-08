@@ -33,9 +33,12 @@ def compare(p,g):
     return c
 
 
-def run(a):
+def run(a, *, model_api=None, shared_numeral_multiset=False):
     import torch
-    from train_neural_dag_joint_pointers_v90 import load_model,score_row
+    if model_api is None:
+        from train_neural_dag_joint_pointers_v90 import load_model, score_row
+    else:
+        load_model, score_row = model_api
     from vm_math_neural_demo import DIGIT,DIGIT_SHA
     from vm_neural_grounded_pipeline import load_executor
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
@@ -73,7 +76,8 @@ def run(a):
     if pairs:
         if len(pairs)!=12 or any(len(v)!=2 for v in pairs.values()):raise ValueError('unmatched pair count')
         for u,v in pairs.values():
-            if u[0]!=v[0] or u[4]==v[4]:raise ValueError('pair contrast unchanged or numeral mismatch')
+            match=sorted(u[0])==sorted(v[0]) and u[0]!=v[0] if shared_numeral_multiset else u[0]==v[0]
+            if not match or u[4]==v[4]:raise ValueError('pair contrast unchanged or numeral mismatch')
             affected=[i for i,(x,y) in enumerate(zip(u[1],v[1],strict=True)) if x[0]!=y[0] or ports(*x)!=ports(*y)]
             if not affected:raise ValueError('pair does not change intended plan')
             usable=all(x[2] is not None and len(x[2])>max(affected) for x in (u,v))

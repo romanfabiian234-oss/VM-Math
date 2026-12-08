@@ -13,7 +13,7 @@ from stow_exact_restoration_copies import create,unpack
 from vm_math_result_cache import exclusive_bytes,sync_directory
 
 LIMIT=8*2**20
-ALLOWED=re.compile(r'(?:(?:language-(?:no-warmup|warmup)|authentic-rationale|cross-op-contrast|goal-tree|latent-value|proof-schedule|step-memory|reachable-pointer|sibling-goal-fit)-[a-z0-9-]+)\Z')
+ALLOWED=re.compile(r'(?:(?:language-(?:no-warmup|warmup)|authentic-rationale|cross-op-contrast|goal-tree|latent-value|proof-schedule|quantity-context|step-memory|reachable-pointer|sibling-goal-fit)-[a-z0-9-]+)\Z')
 
 
 def sha(x):

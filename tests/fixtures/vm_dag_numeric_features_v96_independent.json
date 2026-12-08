@@ -1,0 +1,1108 @@
+{
+  "items": [
+    {
+      "id": "v96-01-a",
+      "pair_id": "v96-01",
+      "prompt": "The north club has 21 entries and would send 6 crates of 8 balls each. The south club has 14 entries and would send 7 crates of 9 balls each. Only the club with more entries is chosen. The host adds 11 loose balls to that shipment. How many balls are available?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        }
+      ],
+      "trace": [
+        48,
+        59
+      ],
+      "answer": 59
+    },
+    {
+      "id": "v96-01-b",
+      "pair_id": "v96-01",
+      "prompt": "The north club has 14 entries and would send 6 crates of 8 balls each. The south club has 21 entries and would send 7 crates of 9 balls each. Only the club with more entries is chosen. The host adds 11 loose balls to that shipment. How many balls are available?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        }
+      ],
+      "trace": [
+        63,
+        74
+      ],
+      "answer": 74
+    },
+    {
+      "id": "v96-02-a",
+      "pair_id": "v96-02",
+      "prompt": "The oak stall has 16 orders and 37 unused bags before reserving 12. The stone stall has 24 orders and 48 unused bags before reserving 15. A courier adds 8 bags to the stall with fewer orders. How many unused bags can that stall hand out?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        }
+      ],
+      "trace": [
+        25,
+        33
+      ],
+      "answer": 33
+    },
+    {
+      "id": "v96-02-b",
+      "pair_id": "v96-02",
+      "prompt": "The oak stall has 24 orders and 37 unused bags before reserving 12. The stone stall has 16 orders and 48 unused bags before reserving 15. A courier adds 8 bags to the stall with fewer orders. How many unused bags can that stall hand out?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        }
+      ],
+      "trace": [
+        33,
+        41
+      ],
+      "answer": 41
+    },
+    {
+      "id": "v96-03-a",
+      "pair_id": "v96-03",
+      "prompt": "West received 31 job requests. Its job needs 18 short bands and 13 long bands. East received 12 job requests; its job needs 22 short bands and 17 long bands. Only the job with more requests is done from a stock of 65 bands. How many bands remain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            6
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        31,
+        34
+      ],
+      "answer": 34
+    },
+    {
+      "id": "v96-03-b",
+      "pair_id": "v96-03",
+      "prompt": "West received 12 job requests. Its job needs 18 short bands and 13 long bands. East received 31 job requests; its job needs 22 short bands and 17 long bands. Only the job with more requests is done from a stock of 65 bands. How many bands remain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            6
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        39,
+        26
+      ],
+      "answer": 26
+    },
+    {
+      "id": "v96-04-a",
+      "pair_id": "v96-04",
+      "prompt": "A quarry picks the crew whose route is closest to 20 miles. Ada's route is 18 miles and her load is 6 cases of 8 cones apiece. Ben's route is 27 miles and his load is 7 cases of 9 cones apiece. The chosen crew leaves 11 cones from its load at the depot. How many cones does it take?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            7
+          ]
+        }
+      ],
+      "trace": [
+        48,
+        37
+      ],
+      "answer": 37
+    },
+    {
+      "id": "v96-04-b",
+      "pair_id": "v96-04",
+      "prompt": "A quarry picks the crew whose route is closest to 20 miles. Ada's route is 27 miles and her load is 6 cases of 8 cones apiece. Ben's route is 18 miles and his load is 7 cases of 9 cones apiece. The chosen crew leaves 11 cones from its load at the depot. How many cones does it take?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            5
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            7
+          ]
+        }
+      ],
+      "trace": [
+        63,
+        52
+      ],
+      "answer": 52
+    },
+    {
+      "id": "v96-05-a",
+      "pair_id": "v96-05",
+      "prompt": "Pine received 23 votes. Its benches have 18 slots before 8 are blocked, and it installs 6 benches. Birch received 16 votes. Its benches have 17 slots before 5 are blocked and it installs 7 benches. Only the project with more votes goes ahead, adding 9 loose spots to its bench spaces. How many spots are available?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            8
+          ]
+        }
+      ],
+      "trace": [
+        10,
+        60,
+        69
+      ],
+      "answer": 69
+    },
+    {
+      "id": "v96-05-b",
+      "pair_id": "v96-05",
+      "prompt": "Pine received 16 votes. Its benches have 18 slots before 8 are blocked, and it installs 6 benches. Birch received 23 votes. Its benches have 17 slots before 5 are blocked and it installs 7 benches. Only the project with more votes goes ahead, adding 9 loose spots to its bench spaces. How many spots are available?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            5
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            7
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            8
+          ]
+        }
+      ],
+      "trace": [
+        12,
+        84,
+        93
+      ],
+      "answer": 93
+    },
+    {
+      "id": "v96-06-a",
+      "pair_id": "v96-06",
+      "prompt": "The river team has 30 requests and can fill 7 boxes of 8 pens, holding back 11 pens for checks. The dune team has 17 requests and can fill 6 boxes of 9 pens, holding back 13. Only the team with fewer requests ships pens not held for checks, plus 5 loose pens from a manager. How many pens ship?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            5
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            7
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            8
+          ]
+        }
+      ],
+      "trace": [
+        54,
+        41,
+        46
+      ],
+      "answer": 46
+    },
+    {
+      "id": "v96-06-b",
+      "pair_id": "v96-06",
+      "prompt": "The river team has 17 requests and can fill 7 boxes of 8 pens, holding back 11 pens for checks. The dune team has 30 requests and can fill 6 boxes of 9 pens, holding back 13. Only the team with fewer requests ships pens not held for checks, plus 5 loose pens from a manager. How many pens ship?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            8
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        45,
+        50
+      ],
+      "answer": 50
+    },
+    {
+      "id": "v96-07-a",
+      "pair_id": "v96-07",
+      "prompt": "Rose adds 24 readers. A Rose box holds 36 bookmarks before 8 spoiled ones and 7 for display are set aside. Elm adds 15 readers. An Elm box holds 42 bookmarks before 11 spoiled ones and 9 for display are set aside. The library accepts 4 processed boxes from the campaign adding more readers. How many bookmarks are neither spoiled nor set aside for display?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            8
+          ]
+        }
+      ],
+      "trace": [
+        15,
+        21,
+        84
+      ],
+      "answer": 84
+    },
+    {
+      "id": "v96-07-b",
+      "pair_id": "v96-07",
+      "prompt": "Rose adds 15 readers. A Rose box holds 36 bookmarks before 8 spoiled ones and 7 for display are set aside. Elm adds 24 readers. An Elm box holds 42 bookmarks before 11 spoiled ones and 9 for display are set aside. The library accepts 4 processed boxes from the campaign adding more readers. How many bookmarks are neither spoiled nor set aside for display?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            6
+          ],
+          "right": [
+            "raw",
+            7
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            5
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            8
+          ]
+        }
+      ],
+      "trace": [
+        20,
+        22,
+        88
+      ],
+      "answer": 88
+    },
+    {
+      "id": "v96-08-a",
+      "pair_id": "v96-08",
+      "prompt": "The organizer chooses the supplier whose wait is closest to 25 minutes. One expects 22 minutes and fills each packet with 12 sleeve clips and 8 lid clips, keeping 5 clips per packet for a check. The other expects 34 minutes and fills each packet with 14 sleeve clips and 9 lid clips, keeping 7 for a check. The organizer gets 6 checked packets from the choice. How many clips arrive?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            9
+          ]
+        }
+      ],
+      "trace": [
+        20,
+        15,
+        90
+      ],
+      "answer": 90
+    },
+    {
+      "id": "v96-08-b",
+      "pair_id": "v96-08",
+      "prompt": "The organizer chooses the supplier whose wait is closest to 25 minutes. One expects 34 minutes and fills each packet with 12 sleeve clips and 8 lid clips, keeping 5 clips per packet for a check. The other expects 22 minutes and fills each packet with 14 sleeve clips and 9 lid clips, keeping 7 for a check. The organizer gets 6 checked packets from the choice. How many clips arrive?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            6
+          ],
+          "right": [
+            "raw",
+            7
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            8
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            9
+          ]
+        }
+      ],
+      "trace": [
+        23,
+        16,
+        96
+      ],
+      "answer": 96
+    },
+    {
+      "id": "v96-09-a",
+      "pair_id": "v96-09",
+      "prompt": "East has 29 registrations. Its kit has 11 gray hooks and 7 brass hooks until inspection removes 6 per kit. Its crew orders 5 tested kits. West has 17 registrations. Its kit has 13 gray hooks and 8 brass hooks until inspection removes 9. Its crew orders 4 tested kits. Only the village with more registrations gets its planned kits plus 3 loose good hooks. How many good hooks are delivered?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            10
+          ]
+        }
+      ],
+      "trace": [
+        18,
+        12,
+        60,
+        63
+      ],
+      "answer": 63
+    },
+    {
+      "id": "v96-09-b",
+      "pair_id": "v96-09",
+      "prompt": "East has 17 registrations. Its kit has 11 gray hooks and 7 brass hooks until inspection removes 6 per kit. Its crew orders 5 tested kits. West has 29 registrations. Its kit has 13 gray hooks and 8 brass hooks until inspection removes 9. Its crew orders 4 tested kits. Only the village with more registrations gets its planned kits plus 3 loose good hooks. How many good hooks are delivered?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            6
+          ],
+          "right": [
+            "raw",
+            7
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            8
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            9
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            10
+          ]
+        }
+      ],
+      "trace": [
+        21,
+        12,
+        48,
+        51
+      ],
+      "answer": 51
+    },
+    {
+      "id": "v96-10-a",
+      "pair_id": "v96-10",
+      "prompt": "Grove has 24 appointments and reserves 6 cartons of 8 wraps each. Its nurse hands out 11 wraps, then gets 13 extras. Lake has 32 appointments and reserves 7 cartons of 9 wraps each. Its nurse hands out 12, then gets 14 extras. Only the site with fewer appointments opens. A driver takes 5 wraps from its prepared stock. How many wraps remain there?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            10
+          ]
+        }
+      ],
+      "trace": [
+        48,
+        37,
+        50,
+        45
+      ],
+      "answer": 45
+    },
+    {
+      "id": "v96-10-b",
+      "pair_id": "v96-10",
+      "prompt": "Grove has 32 appointments and reserves 6 cartons of 8 wraps each. Its nurse hands out 11 wraps, then gets 13 extras. Lake has 24 appointments and reserves 7 cartons of 9 wraps each. Its nurse hands out 12, then gets 14 extras. Only the site with fewer appointments opens. A driver takes 5 wraps from its prepared stock. How many wraps remain there?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            6
+          ],
+          "right": [
+            "raw",
+            7
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            8
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            9
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            10
+          ]
+        }
+      ],
+      "trace": [
+        63,
+        51,
+        65,
+        60
+      ],
+      "answer": 60
+    },
+    {
+      "id": "v96-11-a",
+      "pair_id": "v96-11",
+      "prompt": "Alden has 30 signatures and proposes stocking 8 cartons of 7 flags, then placing 11 flags at a gate and 13 at a field. Meyers has 20 signatures and proposes stocking 9 cartons of 6 flags, then placing 12 at a gate and 14 at a field. The plan with more signatures goes ahead. After supplying both locations from its carton stock, a volunteer adds 5 flags to the stock. How many are then in stock?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            10
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        24,
+        32,
+        37
+      ],
+      "answer": 37
+    },
+    {
+      "id": "v96-11-b",
+      "pair_id": "v96-11",
+      "prompt": "Alden has 20 signatures and proposes stocking 8 cartons of 7 flags, then placing 11 flags at a gate and 13 at a field. Meyers has 30 signatures and proposes stocking 9 cartons of 6 flags, then placing 12 at a gate and 14 at a field. The plan with more signatures goes ahead. After supplying both locations from its carton stock, a volunteer adds 5 flags to the stock. How many are then in stock?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            6
+          ],
+          "right": [
+            "raw",
+            7
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            8
+          ],
+          "right": [
+            "raw",
+            9
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            10
+          ]
+        }
+      ],
+      "trace": [
+        54,
+        26,
+        28,
+        33
+      ],
+      "answer": 33
+    },
+    {
+      "id": "v96-12-a",
+      "pair_id": "v96-12",
+      "prompt": "A carpenter wants the route closest to 25 miles. Ash is 23 miles. Each kit for it takes 12 tray pins and 8 pouch pins, but inspection removes 5. Ash needs 6 kits. Elm is 33 miles. Its kits take 14 tray pins and 9 pouch pins before inspection removes 7. Elm needs 4 kits. A separate cupboard has 16 screws. A bin of 107 good pins will supply exactly the number needed after inspection on the chosen route. How many pins stay in the bin?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            12
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        20,
+        15,
+        90,
+        17
+      ],
+      "answer": 17
+    },
+    {
+      "id": "v96-12-b",
+      "pair_id": "v96-12",
+      "prompt": "A carpenter wants the route closest to 25 miles. Ash is 33 miles. Each kit for it takes 12 tray pins and 8 pouch pins, but inspection removes 5. Ash needs 6 kits. Elm is 23 miles. Its kits take 14 tray pins and 9 pouch pins before inspection removes 7. Elm needs 4 kits. A separate cupboard has 16 screws. A bin of 107 good pins will supply exactly the number needed after inspection on the chosen route. How many pins stay in the bin?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            7
+          ],
+          "right": [
+            "raw",
+            8
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            9
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            10
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            12
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        23,
+        16,
+        64,
+        43
+      ],
+      "answer": 43
+    }
+  ]
+}
