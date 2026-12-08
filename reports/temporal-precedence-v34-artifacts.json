@@ -1,0 +1,521 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "37",
+        "--arm",
+        "active",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-active-37"
+      ],
+      "command": "train_neural_temporal_precedence_v34.py",
+      "cpu_s": 56.063572408000006,
+      "job": "temporal-precedence-v34-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/temporal-precedence-v34-fit-active-37-step650-optimizer.npz",
+        "sha256": "72876c24ea868b7be7d05321cf9654e4cbb67c78d85395aebb454785a123b76c",
+        "size": 225282
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 58.133178634001524,
+      "receipt": "reports/temporal-precedence-v34-fit-active-37.json.gz",
+      "receipt_sha256": "bc86a52ac1f8d2d198d40a2a5e92fc7c3b2695be0bbdc93cff00ec3336f0c3d9",
+      "weights": {
+        "path": "checkpoints/temporal-precedence-v34-fit-active-37-step650-weights.npz",
+        "sha256": "3c5c02e227323b5d0a55ff5f73fe03ac47726dc077840a1c4f6c84d82d937a5b",
+        "size": 297058
+      }
+    },
+    {
+      "arguments": [
+        "--temporal-precedence",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-audit-blind-active-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.291704376,
+      "job": "temporal-precedence-v34-audit-blind-active-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.8462976680020802,
+      "receipt": "reports/temporal-precedence-v34-audit-blind-active-37.json.gz",
+      "receipt_sha256": "15c6e7d1365c13f56bc8cccf26f9a9cfaf253f7bd7d20b9acdc57265d7d37778"
+    },
+    {
+      "arguments": [
+        "--temporal-precedence",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_anchor_v33_independent.json",
+        "--fixture-sha",
+        "f22ec2e4995a1b038be8fca2dc18d8234ccf6adef8558198b2fb2bc2d29de9f5",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-audit-prior-active-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.26597608400000006,
+      "job": "temporal-precedence-v34-audit-prior-active-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.8342206189990975,
+      "receipt": "reports/temporal-precedence-v34-audit-prior-active-37.json.gz",
+      "receipt_sha256": "85001a232738821370152406523d9ffd01dc03a9ce3ffc166dad58a48109756b"
+    },
+    {
+      "arguments": [
+        "--temporal-anchor",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-v33-active-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.32729362800000006,
+      "job": "temporal-precedence-v34-v33-active-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 2.1892818920023274,
+      "receipt": "reports/temporal-precedence-v34-v33-active-37.json.gz",
+      "receipt_sha256": "aa22b102f6c8041d3cd7dfe3b7485eb5ddb1ac9c5147a1a4680e5d653393c472"
+    },
+    {
+      "arguments": [
+        "--version",
+        "34",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-pipeline-active-37/result.json"
+      ],
+      "command": "audit_neural_grounded_pipeline_v28.py",
+      "cpu_s": 0.43626316,
+      "job": "temporal-precedence-v34-pipeline-active-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.20045162999304,
+      "receipt": "reports/temporal-precedence-v34-pipeline-active-37.json.gz",
+      "receipt_sha256": "d560540654238d7adecce2d82f4ef4b8e147addc2ac02bf6d9cea11893de204b"
+    },
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "83",
+        "--arm",
+        "active",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-active-83"
+      ],
+      "command": "train_neural_temporal_precedence_v34.py",
+      "cpu_s": 55.519478081,
+      "job": "temporal-precedence-v34-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/temporal-precedence-v34-fit-active-83-step650-optimizer.npz",
+        "sha256": "5182e5b618821b65c43390da1a74f47d9fd32e034f60609e9280afa86d1b7ea4",
+        "size": 225302
+      },
+      "queue_peak_rss_mib": 293,
+      "queue_wall_s": 57.686602211004356,
+      "receipt": "reports/temporal-precedence-v34-fit-active-83.json.gz",
+      "receipt_sha256": "458741ec30a6b483001bd3f974c5d5160e8373d6aaf8adf93767604619923414",
+      "weights": {
+        "path": "checkpoints/temporal-precedence-v34-fit-active-83-step650-weights.npz",
+        "sha256": "b0fc799ebfd8941d0710dca1b301b78da03a7a192ecff7da2ce7af63cef98d17",
+        "size": 296997
+      }
+    },
+    {
+      "arguments": [
+        "--temporal-precedence",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-audit-blind-active-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.2888676560000001,
+      "job": "temporal-precedence-v34-audit-blind-active-83",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.839199859998189,
+      "receipt": "reports/temporal-precedence-v34-audit-blind-active-83.json.gz",
+      "receipt_sha256": "125511d779a4ca02c3de8543c2944f0abddf6e1b97c717e8125319e246f997fb"
+    },
+    {
+      "arguments": [
+        "--temporal-precedence",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_anchor_v33_independent.json",
+        "--fixture-sha",
+        "f22ec2e4995a1b038be8fca2dc18d8234ccf6adef8558198b2fb2bc2d29de9f5",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-audit-prior-active-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.21555094200000002,
+      "job": "temporal-precedence-v34-audit-prior-active-83",
+      "queue_peak_rss_mib": 211,
+      "queue_wall_s": 1.8351716399920406,
+      "receipt": "reports/temporal-precedence-v34-audit-prior-active-83.json.gz",
+      "receipt_sha256": "3630291b55deed2d535812feaf66df8b3f63eefa674af3640c6ca4cbf369bb50"
+    },
+    {
+      "arguments": [
+        "--temporal-anchor",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-v33-active-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.3186356629999998,
+      "job": "temporal-precedence-v34-v33-active-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 2.1904451590089593,
+      "receipt": "reports/temporal-precedence-v34-v33-active-83.json.gz",
+      "receipt_sha256": "156cbbc72506611a928206294e91c7d796b1a377fed4bd82c320b77205ade7b0"
+    },
+    {
+      "arguments": [
+        "--version",
+        "34",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-pipeline-active-83/result.json"
+      ],
+      "command": "audit_neural_grounded_pipeline_v28.py",
+      "cpu_s": 0.5481794409999998,
+      "job": "temporal-precedence-v34-pipeline-active-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.648002682995866,
+      "receipt": "reports/temporal-precedence-v34-pipeline-active-83.json.gz",
+      "receipt_sha256": "f4a442b3ed1b9e08b0953bd4ddfb063373e525062ff58e1850c813768b234963"
+    },
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "37",
+        "--arm",
+        "detached",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-detached-37"
+      ],
+      "command": "train_neural_temporal_precedence_v34.py",
+      "cpu_s": 54.593299028,
+      "job": "temporal-precedence-v34-fit-detached-37",
+      "optimizer": {
+        "path": "checkpoints/temporal-precedence-v34-fit-detached-37-step650-optimizer.npz",
+        "sha256": "489e480667e1d91976cd23f07008439c45fa7d9b7a5514f31e53f00adfb4627e",
+        "size": 225096
+      },
+      "queue_peak_rss_mib": 293,
+      "queue_wall_s": 56.75098941598844,
+      "receipt": "reports/temporal-precedence-v34-fit-detached-37.json.gz",
+      "receipt_sha256": "6e1c24c138bd79af307a95a03b73f42685245fad0cf3dc5583aad7008975ac68",
+      "weights": {
+        "path": "checkpoints/temporal-precedence-v34-fit-detached-37-step650-weights.npz",
+        "sha256": "5dfe98e6080cd51be788c0c738a33f8216c4f71af4a5fa9d5476b310f356a968",
+        "size": 297032
+      }
+    },
+    {
+      "arguments": [
+        "--temporal-precedence",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-detached-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-audit-blind-detached-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.2633489040000001,
+      "job": "temporal-precedence-v34-audit-blind-detached-37",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 2.226702893996844,
+      "receipt": "reports/temporal-precedence-v34-audit-blind-detached-37.json.gz",
+      "receipt_sha256": "3a1528a8643d1620471fbf976a462885ae6ef3d38dd82e8a82319dbfafe138a8"
+    },
+    {
+      "arguments": [
+        "--temporal-precedence",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-detached-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_anchor_v33_independent.json",
+        "--fixture-sha",
+        "f22ec2e4995a1b038be8fca2dc18d8234ccf6adef8558198b2fb2bc2d29de9f5",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-audit-prior-detached-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.24010493100000008,
+      "job": "temporal-precedence-v34-audit-prior-detached-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.8008584560011514,
+      "receipt": "reports/temporal-precedence-v34-audit-prior-detached-37.json.gz",
+      "receipt_sha256": "dda5b4ab2b9ee1058c68e34505f42653510eb536ee7aaa33784e1bebf87918f7"
+    },
+    {
+      "arguments": [
+        "--temporal-anchor",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-detached-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-v33-detached-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.29787503400000004,
+      "job": "temporal-precedence-v34-v33-detached-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.8280306840024423,
+      "receipt": "reports/temporal-precedence-v34-v33-detached-37.json.gz",
+      "receipt_sha256": "64960ff9d44946c2180c01d8984e7f588b58429616602b7877e586b4d2ddc1fb"
+    },
+    {
+      "arguments": [
+        "--version",
+        "34",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-pipeline-detached-37/result.json"
+      ],
+      "command": "audit_neural_grounded_pipeline_v28.py",
+      "cpu_s": 0.37213419400000003,
+      "job": "temporal-precedence-v34-pipeline-detached-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.190661810003803,
+      "receipt": "reports/temporal-precedence-v34-pipeline-detached-37.json.gz",
+      "receipt_sha256": "0d7dab083cd761eaad9776aec81af596a854691ea4ee8865d75730296d4581ef"
+    },
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "83",
+        "--arm",
+        "detached",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-detached-83"
+      ],
+      "command": "train_neural_temporal_precedence_v34.py",
+      "cpu_s": 54.817140349999995,
+      "job": "temporal-precedence-v34-fit-detached-83",
+      "optimizer": {
+        "path": "checkpoints/temporal-precedence-v34-fit-detached-83-step650-optimizer.npz",
+        "sha256": "03d1663e7f7b54d907796816abba3cbb4ee6d0a7e24d5b5495b4c4838cc5efe2",
+        "size": 225308
+      },
+      "queue_peak_rss_mib": 293,
+      "queue_wall_s": 56.75114627399307,
+      "receipt": "reports/temporal-precedence-v34-fit-detached-83.json.gz",
+      "receipt_sha256": "9383ba58692b463f688c5eefe943d2ab9b90a0918d23bb8d84e7b79dde8d0e53",
+      "weights": {
+        "path": "checkpoints/temporal-precedence-v34-fit-detached-83-step650-weights.npz",
+        "sha256": "f7c5a762c9e84a606f3c74315a8edce5758e790d203fbef5c2eca99573629301",
+        "size": 296992
+      }
+    },
+    {
+      "arguments": [
+        "--temporal-precedence",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-detached-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-audit-blind-detached-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.25664813200000003,
+      "job": "temporal-precedence-v34-audit-blind-detached-83",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.8648278309992747,
+      "receipt": "reports/temporal-precedence-v34-audit-blind-detached-83.json.gz",
+      "receipt_sha256": "932f4b189039c7b4d49bd9ccb549d30ab4fbe5411f6ef03551b8e30d16a9cee1"
+    },
+    {
+      "arguments": [
+        "--temporal-precedence",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-detached-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_anchor_v33_independent.json",
+        "--fixture-sha",
+        "f22ec2e4995a1b038be8fca2dc18d8234ccf6adef8558198b2fb2bc2d29de9f5",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-audit-prior-detached-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.228150533,
+      "job": "temporal-precedence-v34-audit-prior-detached-83",
+      "queue_peak_rss_mib": 211,
+      "queue_wall_s": 2.1486614839959657,
+      "receipt": "reports/temporal-precedence-v34-audit-prior-detached-83.json.gz",
+      "receipt_sha256": "8a8f3ef2b8bf93430def0cfd12eea68ff201502ab69848ccebc8947eb0b6190a"
+    },
+    {
+      "arguments": [
+        "--temporal-anchor",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-anchor-v33-fit-detached-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-v33-detached-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.30023412699999996,
+      "job": "temporal-precedence-v34-v33-detached-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.8418096259993035,
+      "receipt": "reports/temporal-precedence-v34-v33-detached-83.json.gz",
+      "receipt_sha256": "6d96510eaa03d755345df836eae8e5133e0be1c0d4ff7e0b8eef2406c8b9ed07"
+    },
+    {
+      "arguments": [
+        "--version",
+        "34",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-pipeline-detached-83/result.json"
+      ],
+      "command": "audit_neural_grounded_pipeline_v28.py",
+      "cpu_s": 0.4780459119999998,
+      "job": "temporal-precedence-v34-pipeline-detached-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 2.3078681680053705,
+      "receipt": "reports/temporal-precedence-v34-pipeline-detached-83.json.gz",
+      "receipt_sha256": "bc40f3771303042e1a34cb957a0ac4dec13c05d6eaa0f41472647541981a0e64"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "temporal-precedence-v34",
+        "--arms",
+        "active",
+        "detached",
+        "--out",
+        "../vm-math-neural-state/temporal-precedence-v34-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.29548482,
+      "job": "temporal-precedence-v34-checkpoint-verify",
+      "queue_peak_rss_mib": 206,
+      "queue_wall_s": 2.2602851309929974,
+      "receipt": "reports/temporal-precedence-v34-checkpoint-verify.json.gz",
+      "receipt_sha256": "b85faf42ebef0eb99a718ec4edf400d7269d1947dcf3f3fd47dc8dbc584ade4a"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}
