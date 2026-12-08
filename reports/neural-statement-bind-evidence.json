@@ -1,0 +1,803 @@
+{
+  "bag/37": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "mode": "bag",
+      "steps": 820,
+      "params": 23528,
+      "vocabulary": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<n>": 4,
+        "a": 5,
+        "all": 6,
+        "altogether": 7,
+        "and": 8,
+        "appear": 9,
+        "are": 10,
+        "arrived": 11,
+        "as": 12,
+        "at": 13,
+        "bill": 14,
+        "charge": 15,
+        "compared": 16,
+        "cost": 17,
+        "count": 18,
+        "counted": 19,
+        "day": 20,
+        "did": 21,
+        "each": 22,
+        "fewer": 23,
+        "for": 24,
+        "has": 25,
+        "have": 26,
+        "in": 27,
+        "is": 28,
+        "items": 29,
+        "labeled": 30,
+        "makes": 31,
+        "more": 32,
+        "number": 33,
+        "of": 34,
+        "on": 35,
+        "per": 36,
+        "photo": 37,
+        "price": 38,
+        "quantity": 39,
+        "than": 40,
+        "the": 41,
+        "there": 42,
+        "total": 43,
+        "when": 44,
+        "with": 45,
+        "without": 46
+      },
+      "train_seal": "38c518150028432f58397aecc9a14067b6ec64f32016980b6a66b05239246b9b",
+      "held": {
+        "n": 224,
+        "inputs": "cae55f47de9fd2f1f9b0cedc8382b82129d8a92e2c1486ee4508a0e68e9f7299",
+        "keys": "783a72cac84a212ed7bf4dcb31231d1e3e346e91fe654447ffeef79484978a05"
+      }
+    },
+    "history": [
+      {
+        "step": 164,
+        "loss": 1.2850675582885742,
+        "relation_accuracy": 0.8333333134651184
+      },
+      {
+        "step": 328,
+        "loss": 1.287266492843628,
+        "relation_accuracy": 0.8125
+      },
+      {
+        "step": 492,
+        "loss": 1.2463293075561523,
+        "relation_accuracy": 0.9375
+      },
+      {
+        "step": 656,
+        "loss": 1.27181077003479,
+        "relation_accuracy": 0.875
+      },
+      {
+        "step": 820,
+        "loss": 1.2768449783325195,
+        "relation_accuracy": 0.8333333134651184
+      }
+    ],
+    "results": {
+      "familiar": {
+        "statements": 112,
+        "statements_exact": 60,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 17,
+        "full_exact": 14
+      },
+      "unseen_layout": {
+        "statements": 112,
+        "statements_exact": 39,
+        "refuses": 8,
+        "refuses_exact": 5,
+        "systems": 56,
+        "correct_endpoint": 9,
+        "full_exact": 4,
+        "false_accept": 1
+      },
+      "unseen_terms": {
+        "statements": 112,
+        "statements_exact": 18,
+        "refuses": 8,
+        "refuses_exact": 0,
+        "systems": 56,
+        "correct_endpoint": 3,
+        "full_exact": 0,
+        "false_accept": 5
+      },
+      "mixed": {
+        "statements": 112,
+        "statements_exact": 49,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 15,
+        "full_exact": 11
+      }
+    },
+    "wall_seconds": 16.55259702400508,
+    "cpu_seconds": 16.535574163,
+    "weights_sha256": "424f1ce7b9f4a9b1091861f9fa86f564d661c123557289202b9f6b0d23b7f148"
+  },
+  "bag/83": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "mode": "bag",
+      "steps": 820,
+      "params": 23528,
+      "vocabulary": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<n>": 4,
+        "a": 5,
+        "all": 6,
+        "altogether": 7,
+        "and": 8,
+        "appear": 9,
+        "are": 10,
+        "arrived": 11,
+        "as": 12,
+        "at": 13,
+        "bill": 14,
+        "charge": 15,
+        "compared": 16,
+        "cost": 17,
+        "count": 18,
+        "counted": 19,
+        "day": 20,
+        "did": 21,
+        "each": 22,
+        "fewer": 23,
+        "for": 24,
+        "has": 25,
+        "have": 26,
+        "in": 27,
+        "is": 28,
+        "items": 29,
+        "labeled": 30,
+        "makes": 31,
+        "more": 32,
+        "number": 33,
+        "of": 34,
+        "on": 35,
+        "per": 36,
+        "photo": 37,
+        "price": 38,
+        "quantity": 39,
+        "than": 40,
+        "the": 41,
+        "there": 42,
+        "total": 43,
+        "when": 44,
+        "with": 45,
+        "without": 46
+      },
+      "train_seal": "38c518150028432f58397aecc9a14067b6ec64f32016980b6a66b05239246b9b",
+      "held": {
+        "n": 224,
+        "inputs": "cae55f47de9fd2f1f9b0cedc8382b82129d8a92e2c1486ee4508a0e68e9f7299",
+        "keys": "783a72cac84a212ed7bf4dcb31231d1e3e346e91fe654447ffeef79484978a05"
+      }
+    },
+    "history": [
+      {
+        "step": 164,
+        "loss": 1.2893812656402588,
+        "relation_accuracy": 0.8541666865348816
+      },
+      {
+        "step": 328,
+        "loss": 1.2738364934921265,
+        "relation_accuracy": 0.8958333134651184
+      },
+      {
+        "step": 492,
+        "loss": 1.2768055200576782,
+        "relation_accuracy": 0.875
+      },
+      {
+        "step": 656,
+        "loss": 1.2744594812393188,
+        "relation_accuracy": 0.8541666865348816
+      },
+      {
+        "step": 820,
+        "loss": 1.2790485620498657,
+        "relation_accuracy": 0.8333333134651184
+      }
+    ],
+    "results": {
+      "familiar": {
+        "statements": 112,
+        "statements_exact": 62,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 15,
+        "full_exact": 12
+      },
+      "unseen_layout": {
+        "statements": 112,
+        "statements_exact": 29,
+        "refuses": 8,
+        "refuses_exact": 5,
+        "systems": 56,
+        "correct_endpoint": 9,
+        "full_exact": 4,
+        "false_accept": 1
+      },
+      "unseen_terms": {
+        "statements": 112,
+        "statements_exact": 0,
+        "refuses": 8,
+        "refuses_exact": 0,
+        "systems": 56,
+        "correct_endpoint": 3,
+        "full_exact": 0,
+        "false_accept": 5
+      },
+      "mixed": {
+        "statements": 112,
+        "statements_exact": 47,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 12,
+        "full_exact": 8
+      }
+    },
+    "wall_seconds": 16.548587319004582,
+    "cpu_seconds": 16.538758423,
+    "weights_sha256": "b6f391218dc964a0a48540eb17850e0170cbe6c8ff2e2f320e9fb071191b936e"
+  },
+  "relative/37": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "mode": "relative",
+      "steps": 820,
+      "params": 23528,
+      "vocabulary": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<n>": 4,
+        "a": 5,
+        "all": 6,
+        "altogether": 7,
+        "and": 8,
+        "appear": 9,
+        "are": 10,
+        "arrived": 11,
+        "as": 12,
+        "at": 13,
+        "bill": 14,
+        "charge": 15,
+        "compared": 16,
+        "cost": 17,
+        "count": 18,
+        "counted": 19,
+        "day": 20,
+        "did": 21,
+        "each": 22,
+        "fewer": 23,
+        "for": 24,
+        "has": 25,
+        "have": 26,
+        "in": 27,
+        "is": 28,
+        "items": 29,
+        "labeled": 30,
+        "makes": 31,
+        "more": 32,
+        "number": 33,
+        "of": 34,
+        "on": 35,
+        "per": 36,
+        "photo": 37,
+        "price": 38,
+        "quantity": 39,
+        "than": 40,
+        "the": 41,
+        "there": 42,
+        "total": 43,
+        "when": 44,
+        "with": 45,
+        "without": 46
+      },
+      "train_seal": "38c518150028432f58397aecc9a14067b6ec64f32016980b6a66b05239246b9b",
+      "held": {
+        "n": 224,
+        "inputs": "cae55f47de9fd2f1f9b0cedc8382b82129d8a92e2c1486ee4508a0e68e9f7299",
+        "keys": "783a72cac84a212ed7bf4dcb31231d1e3e346e91fe654447ffeef79484978a05"
+      }
+    },
+    "history": [
+      {
+        "step": 164,
+        "loss": 0.004542189184576273,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 328,
+        "loss": 0.0014389102580025792,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 492,
+        "loss": 0.0007943626842461526,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 656,
+        "loss": 0.0005065398290753365,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 820,
+        "loss": 0.0003356772940605879,
+        "relation_accuracy": 1.0
+      }
+    ],
+    "results": {
+      "familiar": {
+        "statements": 112,
+        "statements_exact": 112,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 56,
+        "full_exact": 56
+      },
+      "unseen_layout": {
+        "statements": 112,
+        "statements_exact": 39,
+        "refuses": 8,
+        "refuses_exact": 5,
+        "systems": 56,
+        "false_accept": 3,
+        "correct_endpoint": 7,
+        "full_exact": 5
+      },
+      "unseen_terms": {
+        "statements": 112,
+        "statements_exact": 41,
+        "refuses": 8,
+        "refuses_exact": 4,
+        "systems": 56,
+        "correct_endpoint": 6,
+        "full_exact": 3,
+        "false_accept": 2
+      },
+      "mixed": {
+        "statements": 112,
+        "statements_exact": 80,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 30,
+        "full_exact": 24
+      }
+    },
+    "wall_seconds": 18.67661859999498,
+    "cpu_seconds": 18.653033421,
+    "weights_sha256": "07554389c80d5f7a464f71d17b4884fa4bb64cf018692846680d426e244eef24"
+  },
+  "relative/83": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "mode": "relative",
+      "steps": 820,
+      "params": 23528,
+      "vocabulary": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<n>": 4,
+        "a": 5,
+        "all": 6,
+        "altogether": 7,
+        "and": 8,
+        "appear": 9,
+        "are": 10,
+        "arrived": 11,
+        "as": 12,
+        "at": 13,
+        "bill": 14,
+        "charge": 15,
+        "compared": 16,
+        "cost": 17,
+        "count": 18,
+        "counted": 19,
+        "day": 20,
+        "did": 21,
+        "each": 22,
+        "fewer": 23,
+        "for": 24,
+        "has": 25,
+        "have": 26,
+        "in": 27,
+        "is": 28,
+        "items": 29,
+        "labeled": 30,
+        "makes": 31,
+        "more": 32,
+        "number": 33,
+        "of": 34,
+        "on": 35,
+        "per": 36,
+        "photo": 37,
+        "price": 38,
+        "quantity": 39,
+        "than": 40,
+        "the": 41,
+        "there": 42,
+        "total": 43,
+        "when": 44,
+        "with": 45,
+        "without": 46
+      },
+      "train_seal": "38c518150028432f58397aecc9a14067b6ec64f32016980b6a66b05239246b9b",
+      "held": {
+        "n": 224,
+        "inputs": "cae55f47de9fd2f1f9b0cedc8382b82129d8a92e2c1486ee4508a0e68e9f7299",
+        "keys": "783a72cac84a212ed7bf4dcb31231d1e3e346e91fe654447ffeef79484978a05"
+      }
+    },
+    "history": [
+      {
+        "step": 164,
+        "loss": 0.0055558402091264725,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 328,
+        "loss": 0.0017851190641522408,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 492,
+        "loss": 0.0008663537446409464,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 656,
+        "loss": 0.0005438328953459859,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 820,
+        "loss": 0.0003707178111653775,
+        "relation_accuracy": 1.0
+      }
+    ],
+    "results": {
+      "familiar": {
+        "statements": 112,
+        "statements_exact": 112,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 56,
+        "full_exact": 56
+      },
+      "unseen_layout": {
+        "statements": 112,
+        "statements_exact": 51,
+        "refuses": 8,
+        "refuses_exact": 5,
+        "systems": 56,
+        "false_accept": 3,
+        "correct_endpoint": 5,
+        "full_exact": 5
+      },
+      "unseen_terms": {
+        "statements": 112,
+        "statements_exact": 0,
+        "refuses": 8,
+        "refuses_exact": 0,
+        "systems": 56,
+        "correct_endpoint": 8,
+        "full_exact": 0
+      },
+      "mixed": {
+        "statements": 112,
+        "statements_exact": 104,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 50,
+        "full_exact": 48
+      }
+    },
+    "wall_seconds": 18.559564700997726,
+    "cpu_seconds": 18.544472651,
+    "weights_sha256": "645a1cb4743099fedc06d1e425b9a5213b4160b611b5a6062bbac8af86927730"
+  },
+  "ordered/37": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "mode": "ordered",
+      "steps": 820,
+      "params": 23528,
+      "vocabulary": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<n>": 4,
+        "a": 5,
+        "all": 6,
+        "altogether": 7,
+        "and": 8,
+        "appear": 9,
+        "are": 10,
+        "arrived": 11,
+        "as": 12,
+        "at": 13,
+        "bill": 14,
+        "charge": 15,
+        "compared": 16,
+        "cost": 17,
+        "count": 18,
+        "counted": 19,
+        "day": 20,
+        "did": 21,
+        "each": 22,
+        "fewer": 23,
+        "for": 24,
+        "has": 25,
+        "have": 26,
+        "in": 27,
+        "is": 28,
+        "items": 29,
+        "labeled": 30,
+        "makes": 31,
+        "more": 32,
+        "number": 33,
+        "of": 34,
+        "on": 35,
+        "per": 36,
+        "photo": 37,
+        "price": 38,
+        "quantity": 39,
+        "than": 40,
+        "the": 41,
+        "there": 42,
+        "total": 43,
+        "when": 44,
+        "with": 45,
+        "without": 46
+      },
+      "train_seal": "38c518150028432f58397aecc9a14067b6ec64f32016980b6a66b05239246b9b",
+      "held": {
+        "n": 224,
+        "inputs": "cae55f47de9fd2f1f9b0cedc8382b82129d8a92e2c1486ee4508a0e68e9f7299",
+        "keys": "783a72cac84a212ed7bf4dcb31231d1e3e346e91fe654447ffeef79484978a05"
+      }
+    },
+    "history": [
+      {
+        "step": 164,
+        "loss": 0.005195113830268383,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 328,
+        "loss": 0.0014037900837138295,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 492,
+        "loss": 0.0007380462484434247,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 656,
+        "loss": 0.0004757989663630724,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 820,
+        "loss": 0.00032531796023249626,
+        "relation_accuracy": 1.0
+      }
+    ],
+    "results": {
+      "familiar": {
+        "statements": 112,
+        "statements_exact": 112,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 56,
+        "full_exact": 56
+      },
+      "unseen_layout": {
+        "statements": 112,
+        "statements_exact": 53,
+        "refuses": 8,
+        "refuses_exact": 4,
+        "systems": 56,
+        "correct_endpoint": 10,
+        "full_exact": 8,
+        "false_accept": 4
+      },
+      "unseen_terms": {
+        "statements": 112,
+        "statements_exact": 51,
+        "refuses": 8,
+        "refuses_exact": 0,
+        "systems": 56,
+        "correct_endpoint": 11,
+        "full_exact": 8,
+        "false_accept": 5
+      },
+      "mixed": {
+        "statements": 112,
+        "statements_exact": 93,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 40,
+        "full_exact": 37
+      }
+    },
+    "wall_seconds": 22.541664921998745,
+    "cpu_seconds": 22.531480849,
+    "weights_sha256": "7dc159520754a0f1c658a88e2203304b151ec6fd1883d277818e2da1eae9a2ef"
+  },
+  "ordered/83": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "mode": "ordered",
+      "steps": 820,
+      "params": 23528,
+      "vocabulary": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<n>": 4,
+        "a": 5,
+        "all": 6,
+        "altogether": 7,
+        "and": 8,
+        "appear": 9,
+        "are": 10,
+        "arrived": 11,
+        "as": 12,
+        "at": 13,
+        "bill": 14,
+        "charge": 15,
+        "compared": 16,
+        "cost": 17,
+        "count": 18,
+        "counted": 19,
+        "day": 20,
+        "did": 21,
+        "each": 22,
+        "fewer": 23,
+        "for": 24,
+        "has": 25,
+        "have": 26,
+        "in": 27,
+        "is": 28,
+        "items": 29,
+        "labeled": 30,
+        "makes": 31,
+        "more": 32,
+        "number": 33,
+        "of": 34,
+        "on": 35,
+        "per": 36,
+        "photo": 37,
+        "price": 38,
+        "quantity": 39,
+        "than": 40,
+        "the": 41,
+        "there": 42,
+        "total": 43,
+        "when": 44,
+        "with": 45,
+        "without": 46
+      },
+      "train_seal": "38c518150028432f58397aecc9a14067b6ec64f32016980b6a66b05239246b9b",
+      "held": {
+        "n": 224,
+        "inputs": "cae55f47de9fd2f1f9b0cedc8382b82129d8a92e2c1486ee4508a0e68e9f7299",
+        "keys": "783a72cac84a212ed7bf4dcb31231d1e3e346e91fe654447ffeef79484978a05"
+      }
+    },
+    "history": [
+      {
+        "step": 164,
+        "loss": 0.0065631261095404625,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 328,
+        "loss": 0.00204229517839849,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 492,
+        "loss": 0.000929167028516531,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 656,
+        "loss": 0.0006170783308334649,
+        "relation_accuracy": 1.0
+      },
+      {
+        "step": 820,
+        "loss": 0.00042364472756162286,
+        "relation_accuracy": 1.0
+      }
+    ],
+    "results": {
+      "familiar": {
+        "statements": 112,
+        "statements_exact": 112,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 56,
+        "full_exact": 56
+      },
+      "unseen_layout": {
+        "statements": 112,
+        "statements_exact": 31,
+        "refuses": 8,
+        "refuses_exact": 5,
+        "systems": 56,
+        "correct_endpoint": 10,
+        "full_exact": 4
+      },
+      "unseen_terms": {
+        "statements": 112,
+        "statements_exact": 8,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 8,
+        "full_exact": 0
+      },
+      "mixed": {
+        "statements": 112,
+        "statements_exact": 80,
+        "refuses": 8,
+        "refuses_exact": 8,
+        "systems": 56,
+        "correct_endpoint": 28,
+        "full_exact": 24
+      }
+    },
+    "wall_seconds": 18.201295487000607,
+    "cpu_seconds": 18.182116461,
+    "weights_sha256": "c87fb89d62954678ba2932298ade3fc0e11c97bd0772440618020082b41ec9f2"
+  }
+}
