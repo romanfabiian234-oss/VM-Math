@@ -3,6 +3,7 @@ import argparse
 from collections.abc import Mapping
 from hashlib import sha256
 import json
+import re
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from time import process_time
@@ -26,6 +27,9 @@ def same(a,b):
 
 
 def run(root,name,out,threads,arms=("linked","detached"),fit_group=None):
+    if (not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,70}",name) or not 1 <= len(arms) <= 12
+            or len(arms)!=len(set(arms)) or any(not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,29}",v) for v in arms)):
+        raise ValueError("unsafe checkpoint collection identity")
     torch.set_num_threads(threads)
     torch.set_num_interop_threads(1)
     c=process_time()
@@ -58,7 +62,7 @@ if __name__=="__main__":
     p.add_argument("--root",required=True,type=Path)
     p.add_argument("--name",required=True)
     p.add_argument("--out",required=True,type=Path)
-    p.add_argument("--arms",nargs="+",choices=("linked","detached","aligned","permuted","full","swapped","permuted","hard","easy","shuffled","contrast","paired","loo","control","structured","scalar","independent-query","independent-evidence","conditional-query","conditional-evidence","shell","original","ordinal","relational","lexical","attended","global","joint","factorized","shared","scrambled","scoped","pooled","context"),
+    p.add_argument("--arms",nargs="+",
                    default=("linked","detached"))
     p.add_argument("--fit-group",choices=("original","variation","mixture"))
     p.add_argument("--threads",type=int,choices=(1,),default=1)

@@ -1,0 +1,185 @@
+{
+  "cpu_seconds": 0.5410106,
+  "license": "https://github.com/UniversalDependencies/UD_English-EWT/blob/6b021622f3ab7902730f313fa5955a8b8cdd52b8/LICENSE.txt",
+  "license_name": "CC BY-SA 4.0",
+  "limitations": [
+    "Active syntactic candidates, no ground-truth transfer semantic roles.",
+    "Numeral modifier of the annotated object is quantity evidence, not proof of transferred physical stock.",
+    "Near number is NUM within \u00b12 syntactic tokens from object head; may be unrelated.",
+    "Passive, omitted arguments, complex endpoints and other predicates excluded."
+  ],
+  "results": {
+    "candidate_pointer_sha256": "dad0c0cf0919a479c7085c60caed783b082f1901a093ba0076e7512c1e3dc7d2",
+    "candidate_sentences": 155,
+    "counts": {
+      "candidate": 156,
+      "candidate_incoming": 14,
+      "candidate_near_num": 15,
+      "candidate_obj_num": 10,
+      "candidate_outgoing": 142,
+      "listed_verb_predicates": 1327,
+      "no_unique_annotated_endpoint": 349,
+      "no_unique_explicit_nominal_object": 127,
+      "no_unique_explicit_nominal_subject": 612,
+      "passive": 83,
+      "sentences": 12544,
+      "syntactic_tokens": 204578
+    },
+    "endpoint_types": {
+      "iobj": 100,
+      "obl:from": 14,
+      "obl:to": 42
+    },
+    "per_lemma": {
+      "accept": {
+        "no_unique_annotated_endpoint": 10,
+        "no_unique_explicit_nominal_object": 3,
+        "no_unique_explicit_nominal_subject": 12,
+        "passive": 7
+      },
+      "acquire": {
+        "no_unique_annotated_endpoint": 3,
+        "no_unique_explicit_nominal_subject": 7
+      },
+      "borrow": {
+        "no_unique_annotated_endpoint": 1
+      },
+      "bring": {
+        "candidate": 5,
+        "near_num": 0,
+        "no_unique_annotated_endpoint": 26,
+        "no_unique_explicit_nominal_object": 2,
+        "no_unique_explicit_nominal_subject": 35,
+        "obj_num": 0,
+        "passive": 4
+      },
+      "buy": {
+        "candidate": 1,
+        "near_num": 0,
+        "no_unique_annotated_endpoint": 25,
+        "no_unique_explicit_nominal_object": 5,
+        "no_unique_explicit_nominal_subject": 45,
+        "obj_num": 0
+      },
+      "collect": {
+        "candidate": 2,
+        "near_num": 1,
+        "no_unique_annotated_endpoint": 2,
+        "no_unique_explicit_nominal_subject": 4,
+        "obj_num": 0,
+        "passive": 1
+      },
+      "deliver": {
+        "candidate": 1,
+        "near_num": 0,
+        "no_unique_annotated_endpoint": 1,
+        "no_unique_explicit_nominal_object": 7,
+        "no_unique_explicit_nominal_subject": 15,
+        "obj_num": 0,
+        "passive": 5
+      },
+      "donate": {
+        "no_unique_explicit_nominal_subject": 4
+      },
+      "give": {
+        "candidate": 87,
+        "near_num": 9,
+        "no_unique_annotated_endpoint": 18,
+        "no_unique_explicit_nominal_object": 14,
+        "no_unique_explicit_nominal_subject": 120,
+        "obj_num": 8,
+        "passive": 15
+      },
+      "hand": {
+        "candidate": 2,
+        "near_num": 0,
+        "no_unique_explicit_nominal_subject": 3,
+        "obj_num": 0,
+        "passive": 1
+      },
+      "obtain": {
+        "candidate": 1,
+        "near_num": 0,
+        "no_unique_annotated_endpoint": 4,
+        "no_unique_explicit_nominal_subject": 4,
+        "obj_num": 0,
+        "passive": 1
+      },
+      "offer": {
+        "candidate": 4,
+        "near_num": 1,
+        "no_unique_annotated_endpoint": 17,
+        "no_unique_explicit_nominal_object": 4,
+        "no_unique_explicit_nominal_subject": 18,
+        "obj_num": 1,
+        "passive": 4
+      },
+      "pass": {
+        "candidate": 1,
+        "near_num": 0,
+        "no_unique_annotated_endpoint": 8,
+        "no_unique_explicit_nominal_object": 12,
+        "no_unique_explicit_nominal_subject": 14,
+        "obj_num": 0,
+        "passive": 4
+      },
+      "receive": {
+        "candidate": 7,
+        "near_num": 1,
+        "no_unique_annotated_endpoint": 44,
+        "no_unique_explicit_nominal_object": 16,
+        "no_unique_explicit_nominal_subject": 28,
+        "obj_num": 0,
+        "passive": 5
+      },
+      "return": {
+        "candidate": 3,
+        "near_num": 0,
+        "no_unique_annotated_endpoint": 5,
+        "no_unique_explicit_nominal_object": 21,
+        "no_unique_explicit_nominal_subject": 23,
+        "obj_num": 0,
+        "passive": 3
+      },
+      "sell": {
+        "candidate": 2,
+        "near_num": 1,
+        "no_unique_annotated_endpoint": 5,
+        "no_unique_explicit_nominal_object": 2,
+        "no_unique_explicit_nominal_subject": 21,
+        "obj_num": 0,
+        "passive": 1
+      },
+      "send": {
+        "candidate": 37,
+        "near_num": 1,
+        "no_unique_annotated_endpoint": 20,
+        "no_unique_explicit_nominal_object": 12,
+        "no_unique_explicit_nominal_subject": 57,
+        "obj_num": 0,
+        "passive": 18
+      },
+      "ship": {
+        "no_unique_explicit_nominal_subject": 4,
+        "passive": 2
+      },
+      "take": {
+        "candidate": 3,
+        "near_num": 1,
+        "no_unique_annotated_endpoint": 160,
+        "no_unique_explicit_nominal_object": 27,
+        "no_unique_explicit_nominal_subject": 192,
+        "obj_num": 1,
+        "passive": 11
+      },
+      "transfer": {
+        "no_unique_explicit_nominal_object": 2,
+        "no_unique_explicit_nominal_subject": 6,
+        "passive": 1
+      }
+    }
+  },
+  "source": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/6b021622f3ab7902730f313fa5955a8b8cdd52b8/en_ewt-ud-train.conllu",
+  "source_sha256": "fa6b2c9fc048273ee52f9609bcdc5880df366b6b72847e01a353259ea78c2a37",
+  "split": "train"
+}
