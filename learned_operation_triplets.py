@@ -66,7 +66,7 @@ class OperationTriplets(JointFactor):
 
     def rollout_context(self,context,valid,steps,*,with_joint=False,with_cube=False,with_support=False,
                         first_action=None,cached_first=None,anchored=None,first_cube_only=False,with_kind=False,
-                        capture_steps=(),resume=None,with_unit_states=False,with_action_states=False,first_pointer_bias=None,first_operator_bias=None):
+                        capture_steps=(),resume=None,with_unit_states=False,with_action_states=False,first_pointer_bias=None,first_operator_bias=None,register_feedback=None):
         if with_action_states and (not hasattr(self,"rationale_head") or anchored is not None
                                    or resume is not None or first_action is not None or cached_first is not None):
             raise ValueError("rationale observer requires an unforced training rollout")
@@ -114,6 +114,8 @@ class OperationTriplets(JointFactor):
         if first_operator_bias is not None and (cached_first is not None or resume is not None or
                 first_operator_bias.shape!=(len(pool),4)):
             raise ValueError("first operator bias expects an uncached [batch, four moves] tensor")
+        if register_feedback is not None and any(x is not None for x in (cached_first,resume,anchored,first_action)):
+            raise ValueError("register feedback needs unforced uncached rollout")
         snapshots={}
         op_context=self.op_code(self.possible)[None].expand(len(pool),-1,-1)
         output=[]
@@ -156,6 +158,7 @@ class OperationTriplets(JointFactor):
             combine=torch.cat((read_h[:,None,:].expand(-1,4,-1),op_context),-1)
             x=self.before(bank)
             k=self.key(x)
+            if register_feedback is not None and j>0:k=register_feedback.affect(k,j)
             u=torch.einsum("bod,bkd->bok",self.left(combine),k)/self.dot_scale
             v=torch.einsum("bod,bkd->bok",self.right(combine),k)/self.dot_scale
             left=self.left_link(x)[:,None]*self.pair_link(combine).tanh()[:,:,None]
@@ -215,6 +218,8 @@ class OperationTriplets(JointFactor):
                 one=F.one_hot(label.clamp(0,4),num_classes=5).to(dtype=h.dtype)
                 action=torch.where(anchor[:,None],one,action)
             h,bank,visible=advance(h,bank,visible,lv,rv,action)
+            if register_feedback is not None:
+                register_feedback.observe(j,op.argmax(-1),p.argmax(-1),q.argmax(-1))
             if with_unit_states:
                 units.append(bank[:,-1])
             pad=steps-j
