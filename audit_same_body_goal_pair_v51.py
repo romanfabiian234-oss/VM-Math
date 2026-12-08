@@ -15,7 +15,9 @@ from experiment_queue import atomic
 def run(a):
     import torch
     from neural_mixed_depth_story_v30 import collate,choose_dynamic
-    if a.version==52:
+    if a.version==54:
+        from train_neural_goal_coreference_v54 import load_model
+    elif a.version==52:
         from train_neural_goal_conditioned_roles_v52 import load_model
     else:
         from train_neural_same_body_goal_contrast_v51 import load_model
@@ -91,6 +93,6 @@ if __name__=='__main__':
     for k in ('executor-sha','fixture-sha'):p.add_argument('--'+k,required=True)
     p.add_argument('--seed',type=int,choices=(37,83),required=True)
     p.add_argument('--prior',action='store_true')
-    p.add_argument('--version',type=int,choices=(51,52),default=51)
+    p.add_argument('--version',type=int,choices=(51,52,54),default=51)
     p.add_argument('--threads',type=int,choices=(1,),default=1)
     run(p.parse_args())

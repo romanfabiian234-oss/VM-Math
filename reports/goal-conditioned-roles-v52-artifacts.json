@@ -1,0 +1,393 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-fit-active-37"
+      ],
+      "command": "train_neural_goal_conditioned_roles_v52.py",
+      "cpu_s": 104.872428309,
+      "intermediate_weights": {
+        "path": "checkpoints/goal-conditioned-roles-v52-fit-active-37-step300-weights.npz",
+        "sha256": "96bffb4417208e19c7577582e390abfba72fd0754afe736d76d55fc8d46134ad",
+        "size": 324131
+      },
+      "job": "goal-conditioned-roles-v52-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/goal-conditioned-roles-v52-fit-active-37-step650-optimizer.npz",
+        "sha256": "4a560ccda3842f0bf7246204d6165acf1feeadf1acf3238e70dce1cfbb811bfc",
+        "size": 625222
+      },
+      "queue_peak_rss_mib": 330,
+      "queue_wall_s": 106.85402855600114,
+      "receipt": "reports/goal-conditioned-roles-v52-fit-active-37.json.gz",
+      "receipt_sha256": "fb328d077595ce000eb5db39e6fdda4efd0d0507dabe16ac2cd239a180f09430",
+      "weights": {
+        "path": "checkpoints/goal-conditioned-roles-v52-fit-active-37-step650-weights.npz",
+        "sha256": "cf114bdced50d516ca895af45b6a0f20fa115f944f25b0db64917ab1f0167f60",
+        "size": 324162
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_goal_conditioned_roles_v52_independent.json",
+        "--fixture-sha",
+        "72d0468c35df2249364d1091d42d5acdd5b6e2bd0b199ed63ecfca918f7a264a",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-audit-blind-active-37/result.json",
+        "--version",
+        "52"
+      ],
+      "command": "audit_same_body_goal_pair_v51.py",
+      "cpu_s": 0.6333390480000001,
+      "job": "goal-conditioned-roles-v52-audit-blind-active-37",
+      "queue_peak_rss_mib": 215,
+      "queue_wall_s": 2.5691260330058867,
+      "receipt": "reports/goal-conditioned-roles-v52-audit-blind-active-37.json.gz",
+      "receipt_sha256": "f48080576bb10363ce8577fbf1cd7ada87557c9879c60957e246e043f8c3beaf"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_same_body_goal_pair_v51_independent.json",
+        "--fixture-sha",
+        "ee1b547712a515c693550bf31433f52e19b7f86c73112b806a4c3bcd644fe03a",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-audit-prior-active-37/result.json",
+        "--version",
+        "52"
+      ],
+      "command": "audit_same_body_goal_pair_v51.py",
+      "cpu_s": 0.6492886900000001,
+      "job": "goal-conditioned-roles-v52-audit-prior-active-37",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.246366591003607,
+      "receipt": "reports/goal-conditioned-roles-v52-audit-prior-active-37.json.gz",
+      "receipt_sha256": "94fd269e420c1a060de9a954f7bed1b537188a3945516ec4035f95c9c37e2890"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-fit-active-83"
+      ],
+      "command": "train_neural_goal_conditioned_roles_v52.py",
+      "cpu_s": 106.60068728899999,
+      "intermediate_weights": {
+        "path": "checkpoints/goal-conditioned-roles-v52-fit-active-83-step300-weights.npz",
+        "sha256": "65ca60ae2cf9703b521ba4f864a097d18b17eb59ae43de219c7a0a1783421b0e",
+        "size": 324110
+      },
+      "job": "goal-conditioned-roles-v52-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/goal-conditioned-roles-v52-fit-active-83-step650-optimizer.npz",
+        "sha256": "547cb32a60de01bd7e609032145dd0a4ed92a832d40cc0f18e3f0b16a9d5e3b3",
+        "size": 624925
+      },
+      "queue_peak_rss_mib": 329,
+      "queue_wall_s": 108.64204131800216,
+      "receipt": "reports/goal-conditioned-roles-v52-fit-active-83.json.gz",
+      "receipt_sha256": "c38955d55ac44e9bc8193352b1b5f3d82ee56864415f936fb419022c9955c903",
+      "weights": {
+        "path": "checkpoints/goal-conditioned-roles-v52-fit-active-83-step650-weights.npz",
+        "sha256": "6e9ce91abf62f756a7960bf2e4f2ddef012670b65a5701295a2e387804a3c999",
+        "size": 324193
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_goal_conditioned_roles_v52_independent.json",
+        "--fixture-sha",
+        "72d0468c35df2249364d1091d42d5acdd5b6e2bd0b199ed63ecfca918f7a264a",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-audit-blind-active-83/result.json",
+        "--version",
+        "52"
+      ],
+      "command": "audit_same_body_goal_pair_v51.py",
+      "cpu_s": 0.6589086689999999,
+      "job": "goal-conditioned-roles-v52-audit-blind-active-83",
+      "queue_peak_rss_mib": 215,
+      "queue_wall_s": 2.5896132969937753,
+      "receipt": "reports/goal-conditioned-roles-v52-audit-blind-active-83.json.gz",
+      "receipt_sha256": "659f1041e08d2f9557d737a8c0962a1294e19f23f4c2c9e3fc737eb9cb1577d1"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_same_body_goal_pair_v51_independent.json",
+        "--fixture-sha",
+        "ee1b547712a515c693550bf31433f52e19b7f86c73112b806a4c3bcd644fe03a",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-audit-prior-active-83/result.json",
+        "--version",
+        "52"
+      ],
+      "command": "audit_same_body_goal_pair_v51.py",
+      "cpu_s": 0.720911869,
+      "job": "goal-conditioned-roles-v52-audit-prior-active-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.250067418004619,
+      "receipt": "reports/goal-conditioned-roles-v52-audit-prior-active-83.json.gz",
+      "receipt_sha256": "14308c1f06ded9adb2d0c6e3b538c3a7fd8740ed66f7b761ccbaa6515a0ba36a"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-fit-detached-37"
+      ],
+      "command": "train_neural_goal_conditioned_roles_v52.py",
+      "cpu_s": 100.258555284,
+      "intermediate_weights": {
+        "path": "checkpoints/goal-conditioned-roles-v52-fit-detached-37-step300-weights.npz",
+        "sha256": "f37aa182ceaf79d5a54e29673e15033d95c9458374575ae68aa0abb0fc608320",
+        "size": 324045
+      },
+      "job": "goal-conditioned-roles-v52-fit-detached-37",
+      "optimizer": {
+        "path": "checkpoints/goal-conditioned-roles-v52-fit-detached-37-step650-optimizer.npz",
+        "sha256": "c76fcf8b021743885a0fd6aded152094e12472723f7568af5f8565614d179876",
+        "size": 625130
+      },
+      "queue_peak_rss_mib": 328,
+      "queue_wall_s": 102.46850986999925,
+      "receipt": "reports/goal-conditioned-roles-v52-fit-detached-37.json.gz",
+      "receipt_sha256": "483660fbc3a7a663d229fa3f6775a1cf14844dbd3062378e7daa06b7e2c45042",
+      "weights": {
+        "path": "checkpoints/goal-conditioned-roles-v52-fit-detached-37-step650-weights.npz",
+        "sha256": "2ac1daaeb6dc1e17e325f422db3ab770ba10c989479e5e8b60ba908184c40176",
+        "size": 324217
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_goal_conditioned_roles_v52_independent.json",
+        "--fixture-sha",
+        "72d0468c35df2249364d1091d42d5acdd5b6e2bd0b199ed63ecfca918f7a264a",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-audit-blind-detached-37/result.json",
+        "--version",
+        "52"
+      ],
+      "command": "audit_same_body_goal_pair_v51.py",
+      "cpu_s": 0.696074029,
+      "job": "goal-conditioned-roles-v52-audit-blind-detached-37",
+      "queue_peak_rss_mib": 215,
+      "queue_wall_s": 2.6143191379960626,
+      "receipt": "reports/goal-conditioned-roles-v52-audit-blind-detached-37.json.gz",
+      "receipt_sha256": "45a904a92ba5f067f5dfac70157814c99df900b63c4179679808bd9cee6ef0f5"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_same_body_goal_pair_v51_independent.json",
+        "--fixture-sha",
+        "ee1b547712a515c693550bf31433f52e19b7f86c73112b806a4c3bcd644fe03a",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-audit-prior-detached-37/result.json",
+        "--version",
+        "52"
+      ],
+      "command": "audit_same_body_goal_pair_v51.py",
+      "cpu_s": 0.7395040739999998,
+      "job": "goal-conditioned-roles-v52-audit-prior-detached-37",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.6256370909977704,
+      "receipt": "reports/goal-conditioned-roles-v52-audit-prior-detached-37.json.gz",
+      "receipt_sha256": "14107a13ba6142ba270791070009c4e8c5504930afc80519aaf1f4eef5d1a407"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-fit-detached-83"
+      ],
+      "command": "train_neural_goal_conditioned_roles_v52.py",
+      "cpu_s": 101.85942649,
+      "intermediate_weights": {
+        "path": "checkpoints/goal-conditioned-roles-v52-fit-detached-83-step300-weights.npz",
+        "sha256": "7f9aed6205cbe4a79e67e7091be47113f0b48d67e94c99c9cfd7044b1c0ee9b1",
+        "size": 324137
+      },
+      "job": "goal-conditioned-roles-v52-fit-detached-83",
+      "optimizer": {
+        "path": "checkpoints/goal-conditioned-roles-v52-fit-detached-83-step650-optimizer.npz",
+        "sha256": "be2bc5a2c8ecfefd4420d728ea0ab6882dabbd31e91ab6110ec082babd0eebc7",
+        "size": 624545
+      },
+      "queue_peak_rss_mib": 327,
+      "queue_wall_s": 103.96255084099539,
+      "receipt": "reports/goal-conditioned-roles-v52-fit-detached-83.json.gz",
+      "receipt_sha256": "b82b97dd55a7d76d6aa4fa3859a67a474168350251ac00227a258987ed173423",
+      "weights": {
+        "path": "checkpoints/goal-conditioned-roles-v52-fit-detached-83-step650-weights.npz",
+        "sha256": "2f3ebc6837f169992140bae2aa8b4974b7e1de4a61176ac6ab67481fa9163e2b",
+        "size": 324136
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_goal_conditioned_roles_v52_independent.json",
+        "--fixture-sha",
+        "72d0468c35df2249364d1091d42d5acdd5b6e2bd0b199ed63ecfca918f7a264a",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-audit-blind-detached-83/result.json",
+        "--version",
+        "52"
+      ],
+      "command": "audit_same_body_goal_pair_v51.py",
+      "cpu_s": 0.6525712180000001,
+      "job": "goal-conditioned-roles-v52-audit-blind-detached-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.238169062009547,
+      "receipt": "reports/goal-conditioned-roles-v52-audit-blind-detached-83.json.gz",
+      "receipt_sha256": "f4f3d7489b916efa0d39673c704c3079ae49fbee61ca4c606bbe51503a853932"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_same_body_goal_pair_v51_independent.json",
+        "--fixture-sha",
+        "ee1b547712a515c693550bf31433f52e19b7f86c73112b806a4c3bcd644fe03a",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-audit-prior-detached-83/result.json",
+        "--version",
+        "52"
+      ],
+      "command": "audit_same_body_goal_pair_v51.py",
+      "cpu_s": 0.871523031,
+      "job": "goal-conditioned-roles-v52-audit-prior-detached-83",
+      "queue_peak_rss_mib": 215,
+      "queue_wall_s": 2.620741149003152,
+      "receipt": "reports/goal-conditioned-roles-v52-audit-prior-detached-83.json.gz",
+      "receipt_sha256": "7a4cc50a42fc7669e7425f1ff26e9dea5e01899b673eeb94c758b717fbd10ba4"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "goal-conditioned-roles-v52",
+        "--arms",
+        "active",
+        "detached",
+        "--out",
+        "../vm-math-neural-state/goal-conditioned-roles-v52-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.42421654099999984,
+      "job": "goal-conditioned-roles-v52-checkpoint-verify",
+      "queue_peak_rss_mib": 207,
+      "queue_wall_s": 2.243893504011794,
+      "receipt": "reports/goal-conditioned-roles-v52-checkpoint-verify.json.gz",
+      "receipt_sha256": "975c607509a72348e1a1867edfb2397195732a60866dc6ac5886d6af54b0edee"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

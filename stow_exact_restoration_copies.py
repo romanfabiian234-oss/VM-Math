@@ -84,7 +84,13 @@ def run(a):
             summary=json.loads(read_bounded(info))
             if digest(packed)!=summary['compressed_sha256']:raise ValueError('native gzip sealed bytes differ')
             with gzip.open(b,'rb') as f:base=f.read(LIMIT+1)
-            if len(base)>LIMIT or digest(base)!=summary['uncompressed_sha256'] or len(base)!=summary['uncompressed_bytes']:
+            if 'uncompressed_sha256' in summary:
+                expected_raw=(summary.get('uncompressed_sha256'),summary.get('uncompressed_bytes'))
+            elif summary.get('historic_native') is True and summary.get('id')==name:
+                expected_raw=(summary.get('sha256'),summary.get('bytes'))
+            else:
+                raise ValueError('unknown native archive receipt format')
+            if len(base)>LIMIT or (digest(base),len(base))!=expected_raw:
                 raise ValueError('native raw archive differs')
             if a.restore:
                 with gzip.open(delta,'rb') as f:meta=json.loads(f.read(LIMIT+1))

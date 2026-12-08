@@ -1,0 +1,644 @@
+{
+  "rows": [
+    {
+      "id": "v53-01-literal",
+      "parent": "v53-01",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Birch teaches weaving; Willow handles sewing. Birch reserved 24 cones of yarn and accepted 15 more from a neighbor. Willow has its own 11 cones. Birch then sends 7 of its cones to an outside fair. How many cones of yarn are available to Birch?",
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        3
+      ],
+      "answer": 32,
+      "body_sha256": "a23d5a07b154010eaecb3f3309b11c66a194ec24c13d4c95cd003fb686447b1d"
+    },
+    {
+      "id": "v53-01-coreference",
+      "parent": "v53-01",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Birch teaches weaving; Willow handles sewing. Birch reserved 24 cones of yarn and accepted 15 more from a neighbor. Willow has its own 11 cones. Birch then sends 7 of its cones to an outside fair. How many cones of yarn are available to the group that teaches weaving?",
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        3
+      ],
+      "answer": 32,
+      "body_sha256": "a23d5a07b154010eaecb3f3309b11c66a194ec24c13d4c95cd003fb686447b1d"
+    },
+    {
+      "id": "v53-02-literal",
+      "parent": "v53-02",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Beacon maintains the pier; Acorn handles maintenance inland. Beacon had 43 spare bolts, and Acorn counts 15 of its own. Beacon installs 17 of its bolts and later adds 9 newly purchased bolts. How many spare bolts are in the stock of Beacon?",
+      "plan": [
+        0,
+        "-",
+        2,
+        "+",
+        3
+      ],
+      "answer": 35,
+      "body_sha256": "3d560fa4dbe7d73ec50609c06535d9e08318f889fb0fbe9435d2673affac7ef1"
+    },
+    {
+      "id": "v53-02-coreference",
+      "parent": "v53-02",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Beacon maintains the pier; Acorn handles maintenance inland. Beacon had 43 spare bolts, and Acorn counts 15 of its own. Beacon installs 17 of its bolts and later adds 9 newly purchased bolts. How many spare bolts are in the stock of the group that maintains the pier?",
+      "plan": [
+        0,
+        "-",
+        2,
+        "+",
+        3
+      ],
+      "answer": 35,
+      "body_sha256": "3d560fa4dbe7d73ec50609c06535d9e08318f889fb0fbe9435d2673affac7ef1"
+    },
+    {
+      "id": "v53-03-literal",
+      "parent": "v53-03",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Cedar sets up the lights; Ash sells programs. Each Cedar supply carton has 7 clamps. Ash kept 13 plastic clips for programs. Cedar packed 8 full supply cartons and later gave the venue 11 of those clamps. How many clamps remain with Cedar?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "-",
+        3
+      ],
+      "answer": 45,
+      "body_sha256": "484fc009b3ded07efeadcd837ae86a4586264fd4b1692b53bc0f7b0006bb0280"
+    },
+    {
+      "id": "v53-03-coreference",
+      "parent": "v53-03",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Cedar sets up the lights; Ash sells programs. Each Cedar supply carton has 7 clamps. Ash kept 13 plastic clips for programs. Cedar packed 8 full supply cartons and later gave the venue 11 of those clamps. How many clamps remain with the group that sets up the lights?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "-",
+        3
+      ],
+      "answer": 45,
+      "body_sha256": "484fc009b3ded07efeadcd837ae86a4586264fd4b1692b53bc0f7b0006bb0280"
+    },
+    {
+      "id": "v53-04-literal",
+      "parent": "v53-04",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Dahlia researches bees; Lark studies moths. Each Dahlia kit has 6 clear sample tubes. Lark keeps 18 colored containers separately. Each Dahlia kit also has 7 amber sample tubes, and Dahlia buys 9 kits. How many sample tubes are in the kits of Dahlia?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "*",
+        3
+      ],
+      "answer": 117,
+      "body_sha256": "1f9b2a1b044681d5fff6c61fdcafb6c7013b958faff8390248ba85f84b4c4a57"
+    },
+    {
+      "id": "v53-04-coreference",
+      "parent": "v53-04",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Dahlia researches bees; Lark studies moths. Each Dahlia kit has 6 clear sample tubes. Lark keeps 18 colored containers separately. Each Dahlia kit also has 7 amber sample tubes, and Dahlia buys 9 kits. How many sample tubes are in the kits of the group that researches bees?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "*",
+        3
+      ],
+      "answer": 117,
+      "body_sha256": "1f9b2a1b044681d5fff6c61fdcafb6c7013b958faff8390248ba85f84b4c4a57"
+    },
+    {
+      "id": "v53-05-literal",
+      "parent": "v53-05",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Harbor prepares rowing trips; Maple manages trail running. Harbor hands out 14 blank maps, but Maple keeps its 17 for later. Harbor started with 47 maps before handing out its batch. Harbor then sends 8 other blank maps to a friend. How many blank maps remain with Harbor?",
+      "plan": [
+        2,
+        "-",
+        0,
+        "-",
+        3
+      ],
+      "answer": 25,
+      "body_sha256": "0db5ad252de30dbea5675abd11e59d93fd97d4f060f3f6f9cd2a236dfda3ecf0"
+    },
+    {
+      "id": "v53-05-coreference",
+      "parent": "v53-05",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Harbor prepares rowing trips; Maple manages trail running. Harbor hands out 14 blank maps, but Maple keeps its 17 for later. Harbor started with 47 maps before handing out its batch. Harbor then sends 8 other blank maps to a friend. How many blank maps remain with the team that prepares rowing trips?",
+      "plan": [
+        2,
+        "-",
+        0,
+        "-",
+        3
+      ],
+      "answer": 25,
+      "body_sha256": "0db5ad252de30dbea5675abd11e59d93fd97d4f060f3f6f9cd2a236dfda3ecf0"
+    },
+    {
+      "id": "v53-06-literal",
+      "parent": "v53-06",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Ivy puts on outdoor films, while Elm organizes the lectures. Tickets are 9 dollars at the local rate and 16 dollars at full price. Elm orders 8 tickets at full price. Ivy orders 11 at the local rate rather than paying full price. How many dollars are saved by Ivy?",
+      "plan": [
+        1,
+        "-",
+        0,
+        "*",
+        3
+      ],
+      "answer": 77,
+      "body_sha256": "6f1787e0be3bf95409c8872b7fcf50a67fa265b3cafd8892af15c3c0870a9c7f"
+    },
+    {
+      "id": "v53-06-coreference",
+      "parent": "v53-06",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Ivy puts on outdoor films, while Elm organizes the lectures. Tickets are 9 dollars at the local rate and 16 dollars at full price. Elm orders 8 tickets at full price. Ivy orders 11 at the local rate rather than paying full price. How many dollars are saved by the team that puts on outdoor films?",
+      "plan": [
+        1,
+        "-",
+        0,
+        "*",
+        3
+      ],
+      "answer": 77,
+      "body_sha256": "6f1787e0be3bf95409c8872b7fcf50a67fa265b3cafd8892af15c3c0870a9c7f"
+    },
+    {
+      "id": "v53-07-literal",
+      "parent": "v53-07",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Fir reopens the footbridge; Yarrow repairs the trail steps. Each Fir packet supplies 5 cable loops. Yarrow orders 16 bolts. The store fills 12 Fir packets and sets aside 8 additional loose cable loops for Fir. How many cable loops are prepared for Fir?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "+",
+        3
+      ],
+      "answer": 68,
+      "body_sha256": "7b2d0f653d276a1204a2e6dad90d95f7b520a6992b7033908202b83e2108659d"
+    },
+    {
+      "id": "v53-07-coreference",
+      "parent": "v53-07",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Fir reopens the footbridge; Yarrow repairs the trail steps. Each Fir packet supplies 5 cable loops. Yarrow orders 16 bolts. The store fills 12 Fir packets and sets aside 8 additional loose cable loops for Fir. How many cable loops are prepared for the crew that reopens the footbridge?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "+",
+        3
+      ],
+      "answer": 68,
+      "body_sha256": "7b2d0f653d276a1204a2e6dad90d95f7b520a6992b7033908202b83e2108659d"
+    },
+    {
+      "id": "v53-08-literal",
+      "parent": "v53-08",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Laurel tends the fruit trees; Honey manages the flower beds. A nursery lends Laurel 24 watering cans at first and lends Honey 18 different cans. A neighbor lends Laurel another 13 watering cans, and a rental kiosk lends Laurel 7 more. How many watering cans are on loan to Laurel?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "+",
+        3
+      ],
+      "answer": 44,
+      "body_sha256": "dc22c0fd54a59f1f924bdd18b414cb4fd99a62ab9fdbb80acd3a5ecb4e6cb1e0"
+    },
+    {
+      "id": "v53-08-coreference",
+      "parent": "v53-08",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Laurel tends the fruit trees; Honey manages the flower beds. A nursery lends Laurel 24 watering cans at first and lends Honey 18 different cans. A neighbor lends Laurel another 13 watering cans, and a rental kiosk lends Laurel 7 more. How many watering cans are on loan to the group that tends the fruit trees?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "+",
+        3
+      ],
+      "answer": 44,
+      "body_sha256": "dc22c0fd54a59f1f924bdd18b414cb4fd99a62ab9fdbb80acd3a5ecb4e6cb1e0"
+    },
+    {
+      "id": "v53-09-literal",
+      "parent": "v53-09",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Juniper works with stained glass and Hazel works with clay. A sleeve for Juniper contains 3 corner blocks. Hazel requests 14 kiln supports. Each full delivery box for Juniper has 4 sleeves. The courier sends Juniper 8 full delivery boxes. How many corner blocks reach Juniper?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "*",
+        3
+      ],
+      "answer": 96,
+      "body_sha256": "2c2c0664118fe5c4e11e2b76e0109fe8dab2b1fdfd1c7c2134810301501342da"
+    },
+    {
+      "id": "v53-09-coreference",
+      "parent": "v53-09",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Juniper works with stained glass and Hazel works with clay. A sleeve for Juniper contains 3 corner blocks. Hazel requests 14 kiln supports. Each full delivery box for Juniper has 4 sleeves. The courier sends Juniper 8 full delivery boxes. How many corner blocks reach the studio that works with stained glass?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "*",
+        3
+      ],
+      "answer": 96,
+      "body_sha256": "2c2c0664118fe5c4e11e2b76e0109fe8dab2b1fdfd1c7c2134810301501342da"
+    },
+    {
+      "id": "v53-10-literal",
+      "parent": "v53-10",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Clover offers handbound books; Granite sells prints. Clover has 27 paper envelopes on its shelf while Granite has 14 padded mailers. Clover receives 16 more paper envelopes then sends 9 paper envelopes to a class. How many paper envelopes stay in the stock of Clover?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "-",
+        3
+      ],
+      "answer": 34,
+      "body_sha256": "39743d0edc69abf773fb3eeaa483c3cc48fbedaedfcc8a98170deeadc5874720"
+    },
+    {
+      "id": "v53-10-coreference",
+      "parent": "v53-10",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Clover offers handbound books; Granite sells prints. Clover has 27 paper envelopes on its shelf while Granite has 14 padded mailers. Clover receives 16 more paper envelopes then sends 9 paper envelopes to a class. How many paper envelopes stay in the stock of the stall that offers handbound books?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "-",
+        3
+      ],
+      "answer": 34,
+      "body_sha256": "39743d0edc69abf773fb3eeaa483c3cc48fbedaedfcc8a98170deeadc5874720"
+    },
+    {
+      "id": "v53-11-literal",
+      "parent": "v53-11",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Alder runs the splash park; Summit manages the pool. Alder starts with 46 clean mats and Summit with 32. Alder lends 17 clean mats to a camp, while Summit lends 15 of its own. A delivery adds 8 clean mats to Alder's stock. How many clean mats are currently held by Alder?",
+      "plan": [
+        0,
+        "-",
+        2,
+        "+",
+        4
+      ],
+      "answer": 37,
+      "body_sha256": "5c7d52a25804e1cfa06856ccce9f5a3de710e12207ec115ad9d03120d38b103d"
+    },
+    {
+      "id": "v53-11-coreference",
+      "parent": "v53-11",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Alder runs the splash park; Summit manages the pool. Alder starts with 46 clean mats and Summit with 32. Alder lends 17 clean mats to a camp, while Summit lends 15 of its own. A delivery adds 8 clean mats to Alder's stock. How many clean mats are currently held by the team that runs the splash park?",
+      "plan": [
+        0,
+        "-",
+        2,
+        "+",
+        4
+      ],
+      "answer": 37,
+      "body_sha256": "5c7d52a25804e1cfa06856ccce9f5a3de710e12207ec115ad9d03120d38b103d"
+    },
+    {
+      "id": "v53-12-literal",
+      "parent": "v53-12",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Quartz sells fresh flowers; Finch sells dried flowers. Each Quartz cart comes with 8 water buckets and each Finch cart has 11 dry display cups. Quartz takes 6 carts and Finch takes 7. Quartz transfers 12 water buckets to another stand. How many buckets remain with Quartz?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "-",
+        4
+      ],
+      "answer": 36,
+      "body_sha256": "ded24e8193cc5dc97effc7849588aad9b909d2897dbe8a9e096eef6cafb06f86"
+    },
+    {
+      "id": "v53-12-coreference",
+      "parent": "v53-12",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Quartz sells fresh flowers; Finch sells dried flowers. Each Quartz cart comes with 8 water buckets and each Finch cart has 11 dry display cups. Quartz takes 6 carts and Finch takes 7. Quartz transfers 12 water buckets to another stand. How many buckets remain with the stand that sells fresh flowers?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "-",
+        4
+      ],
+      "answer": 36,
+      "body_sha256": "ded24e8193cc5dc97effc7849588aad9b909d2897dbe8a9e096eef6cafb06f86"
+    },
+    {
+      "id": "v53-13-literal",
+      "parent": "v53-13",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Spruce studies urban birds; Sable surveys pond animals. A Spruce field pouch needs 5 round tags. Sable prepares 11 pouches of its own. A Spruce pouch also requires 8 square tags. Sable tracks 18 pond animals this week; Spruce fills 6 pouches. How many tags are needed by Spruce?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "*",
+        4
+      ],
+      "answer": 78,
+      "body_sha256": "5f33ba9cadb10119483f065e82f6a86b0fc635b84ab6f29b7817a1f0ddf81dcb"
+    },
+    {
+      "id": "v53-13-coreference",
+      "parent": "v53-13",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Spruce studies urban birds; Sable surveys pond animals. A Spruce field pouch needs 5 round tags. Sable prepares 11 pouches of its own. A Spruce pouch also requires 8 square tags. Sable tracks 18 pond animals this week; Spruce fills 6 pouches. How many tags are needed by the group that studies urban birds?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "*",
+        4
+      ],
+      "answer": 78,
+      "body_sha256": "5f33ba9cadb10119483f065e82f6a86b0fc635b84ab6f29b7817a1f0ddf81dcb"
+    },
+    {
+      "id": "v53-14-literal",
+      "parent": "v53-14",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Orchid paints tableware; Reed paints tiles. Orchid began with 55 undecorated plates and Reed with 38 undecorated tiles. Orchid removes 19 plates for a guest lesson and Reed uses 17 tiles. Orchid discards 7 other plates because they are cracked. How many undecorated plates remain available to Orchid?",
+      "plan": [
+        0,
+        "-",
+        2,
+        "-",
+        4
+      ],
+      "answer": 29,
+      "body_sha256": "7dfb16aab91835edeef1e098d4d1c6b1c409cacfecf84eacf526fa02c6b10981"
+    },
+    {
+      "id": "v53-14-coreference",
+      "parent": "v53-14",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Orchid paints tableware; Reed paints tiles. Orchid began with 55 undecorated plates and Reed with 38 undecorated tiles. Orchid removes 19 plates for a guest lesson and Reed uses 17 tiles. Orchid discards 7 other plates because they are cracked. How many undecorated plates remain available to the class that paints tableware?",
+      "plan": [
+        0,
+        "-",
+        2,
+        "-",
+        4
+      ],
+      "answer": 29,
+      "body_sha256": "7dfb16aab91835edeef1e098d4d1c6b1c409cacfecf84eacf526fa02c6b10981"
+    },
+    {
+      "id": "v53-15-literal",
+      "parent": "v53-15",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Rowan runs the weekend bike clinic; Elmwood runs the weekday repair service. A rental is 11 dollars at the community rate. A lock costs 7 dollars. The ordinary rental rate is 18 dollars. Elmwood tries 4 rentals at the ordinary rate; Rowan arranges 9 at the community rate instead of the ordinary rate. How many dollars are saved by Rowan?",
+      "plan": [
+        2,
+        "-",
+        0,
+        "*",
+        4
+      ],
+      "answer": 63,
+      "body_sha256": "9911c42ab886d41d8af13411af2bbfb8cdaf850f1dbea4d208a70012cfeb7561"
+    },
+    {
+      "id": "v53-15-coreference",
+      "parent": "v53-15",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Rowan runs the weekend bike clinic; Elmwood runs the weekday repair service. A rental is 11 dollars at the community rate. A lock costs 7 dollars. The ordinary rental rate is 18 dollars. Elmwood tries 4 rentals at the ordinary rate; Rowan arranges 9 at the community rate instead of the ordinary rate. How many dollars are saved by the group that runs the weekend bike clinic?",
+      "plan": [
+        2,
+        "-",
+        0,
+        "*",
+        4
+      ],
+      "answer": 63,
+      "body_sha256": "9911c42ab886d41d8af13411af2bbfb8cdaf850f1dbea4d208a70012cfeb7561"
+    },
+    {
+      "id": "v53-16-literal",
+      "parent": "v53-16",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Bramble monitors water clarity; Garnet tests soil. Each Bramble kit takes 4 sampling vials. Each Garnet kit requires 6 test tubes. The supplier assembles 15 Bramble kits and 13 Garnet kits. The supplier also prepares 9 loose spare vials for Bramble. How many vials does the supplier prepare for Bramble?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "+",
+        4
+      ],
+      "answer": 69,
+      "body_sha256": "ac8d1730a89cdfc20417e70d7cb36062e45f5eee7b4cb6e968de9ae5966dfda3"
+    },
+    {
+      "id": "v53-16-coreference",
+      "parent": "v53-16",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Bramble monitors water clarity; Garnet tests soil. Each Bramble kit takes 4 sampling vials. Each Garnet kit requires 6 test tubes. The supplier assembles 15 Bramble kits and 13 Garnet kits. The supplier also prepares 9 loose spare vials for Bramble. How many vials does the supplier prepare for the team that monitors water clarity?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "+",
+        4
+      ],
+      "answer": 69,
+      "body_sha256": "ac8d1730a89cdfc20417e70d7cb36062e45f5eee7b4cb6e968de9ae5966dfda3"
+    },
+    {
+      "id": "v53-17-literal",
+      "parent": "v53-17",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Topaz catalogs newspapers; Muslin catalogs diaries. A library delivers 20 paper folders to Topaz and 18 plastic sleeves to Muslin. A branch delivers 12 more folders to Topaz and 14 sleeves to Muslin. An archivist brings 7 extra folders to Topaz. How many folders are delivered to Topaz?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "+",
+        4
+      ],
+      "answer": 39,
+      "body_sha256": "94a672d6958cc1498d50eb8f410f2455826a0b229f0afa9e77f496398c3de7c8"
+    },
+    {
+      "id": "v53-17-coreference",
+      "parent": "v53-17",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Topaz catalogs newspapers; Muslin catalogs diaries. A library delivers 20 paper folders to Topaz and 18 plastic sleeves to Muslin. A branch delivers 12 more folders to Topaz and 14 sleeves to Muslin. An archivist brings 7 extra folders to Topaz. How many folders are delivered to the group that catalogs newspapers?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "+",
+        4
+      ],
+      "answer": 39,
+      "body_sha256": "94a672d6958cc1498d50eb8f410f2455826a0b229f0afa9e77f496398c3de7c8"
+    },
+    {
+      "id": "v53-18-literal",
+      "parent": "v53-18",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Elder restores murals; Viola makes theater masks. A pouch for Elder contains 2 fine brushes. A Viola case has 9 drawstrings. Every delivery carton for Elder contains 5 such pouches, and Viola takes 11 cases. Elder takes delivery of 8 cartons. How many brushes arrive for Elder?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "*",
+        4
+      ],
+      "answer": 80,
+      "body_sha256": "e280816a40395ec2b3419fa9d3017e5198649afa1def2f6930b201ef54e21d39"
+    },
+    {
+      "id": "v53-18-coreference",
+      "parent": "v53-18",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Elder restores murals; Viola makes theater masks. A pouch for Elder contains 2 fine brushes. A Viola case has 9 drawstrings. Every delivery carton for Elder contains 5 such pouches, and Viola takes 11 cases. Elder takes delivery of 8 cartons. How many brushes arrive for the crew that restores murals?",
+      "plan": [
+        0,
+        "*",
+        2,
+        "*",
+        4
+      ],
+      "answer": 80,
+      "body_sha256": "e280816a40395ec2b3419fa9d3017e5198649afa1def2f6930b201ef54e21d39"
+    },
+    {
+      "id": "v53-19-literal",
+      "parent": "v53-19",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Olive bakes sourdough; Acacia makes jam. Olive had 27 paper wrappers, and Acacia had 16 labels. Olive receives 14 more wrappers while Acacia receives 13 labels. Olive sends 9 paper wrappers to a demonstration. How many paper wrappers are left with Olive?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "-",
+        4
+      ],
+      "answer": 32,
+      "body_sha256": "2a1731015ed326bfcc2370805b7f2cdc541c6dcd9d5f010b82cbb70b868b8607"
+    },
+    {
+      "id": "v53-19-coreference",
+      "parent": "v53-19",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Olive bakes sourdough; Acacia makes jam. Olive had 27 paper wrappers, and Acacia had 16 labels. Olive receives 14 more wrappers while Acacia receives 13 labels. Olive sends 9 paper wrappers to a demonstration. How many paper wrappers are left with the class that bakes sourdough?",
+      "plan": [
+        0,
+        "+",
+        2,
+        "-",
+        4
+      ],
+      "answer": 32,
+      "body_sha256": "2a1731015ed326bfcc2370805b7f2cdc541c6dcd9d5f010b82cbb70b868b8607"
+    },
+    {
+      "id": "v53-20-literal",
+      "parent": "v53-20",
+      "family": "explicit_alias_rewrite",
+      "variant": "literal",
+      "text": "Aspen restores mantel clocks; Cypress sells watches. An old Aspen cabinet fits 23 clocks, and Cypress displays 16 watches elsewhere. A replacement cabinet fits 14 clocks. Cypress orders 7 unrelated watch trays. Aspen replaces 8 of its clock cabinets. How many clock slots are lost at Aspen?",
+      "plan": [
+        0,
+        "-",
+        2,
+        "*",
+        4
+      ],
+      "answer": 72,
+      "body_sha256": "41d8c67111923e19c2b153739854e493ab079636c30b87b3c35544e2919c953b"
+    },
+    {
+      "id": "v53-20-coreference",
+      "parent": "v53-20",
+      "family": "explicit_alias_rewrite",
+      "variant": "coreference",
+      "text": "Aspen restores mantel clocks; Cypress sells watches. An old Aspen cabinet fits 23 clocks, and Cypress displays 16 watches elsewhere. A replacement cabinet fits 14 clocks. Cypress orders 7 unrelated watch trays. Aspen replaces 8 of its clock cabinets. How many clock slots are lost at the shop that restores mantel clocks?",
+      "plan": [
+        0,
+        "-",
+        2,
+        "*",
+        4
+      ],
+      "answer": 72,
+      "body_sha256": "41d8c67111923e19c2b153739854e493ab079636c30b87b3c35544e2919c953b"
+    }
+  ]
+}
