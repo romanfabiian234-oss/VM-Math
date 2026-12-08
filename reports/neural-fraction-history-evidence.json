@@ -1,0 +1,474 @@
+{
+  "neural-fraction-history-v1-37-distinct": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "distinct",
+      "steps": 900,
+      "params": 22662,
+      "vocab_sha256": "ea7b8809259ac4b6fff2856cb9aa43e2fe935a549203f6659079d9691e3d7cf2",
+      "init_sha256": "4dd4717607d23c190575d5d510f7ac4e09cb40c1750e24491ab2d9f748024cd7"
+    },
+    "results": {
+      "phase_a": {
+        "n": 768,
+        "full": 256,
+        "addition": 0,
+        "subtraction": 0,
+        "refusal": 256,
+        "focus": 768,
+        "predicted": [
+          0,
+          0,
+          768
+        ],
+        "source": {
+          "n": 768,
+          "inputs": "28ecf57dbfd05b0348a44cd91796c2f198e56cddaab3e9c5bfdb887ebaf6748e",
+          "labels": "5e763ab98286d926661da571f90c162c166baf545d1a33a5079b6a09961fb58b"
+        }
+      },
+      "phase_b": {
+        "n": 768,
+        "full": 256,
+        "addition": 0,
+        "subtraction": 0,
+        "refusal": 256,
+        "focus": 768,
+        "predicted": [
+          0,
+          0,
+          768
+        ],
+        "source": {
+          "n": 768,
+          "inputs": "d105967ff1778c0ef8902da6ada926b34051279da53f3a641c2c6652f094f0ec",
+          "labels": "f3b1f830a10a832957d2aab7f0f9271f46f8c09031ba32d742a548b3c698cef0"
+        }
+      },
+      "old_family": {
+        "n": 768,
+        "full": 768,
+        "addition": 256,
+        "subtraction": 256,
+        "refusal": 256,
+        "focus": 768,
+        "predicted": [
+          256,
+          256,
+          256
+        ],
+        "source": {
+          "n": 768,
+          "inputs": "149e3775b930766f6bd5a070d269b3143837913a14ba7db09a1dff82f873d0a0",
+          "labels": "a7464f843bd00ff1a28db160ade88ec95bc1fb922c859875b46a3c35c8af77a6"
+        }
+      }
+    },
+    "weights_sha256": "43eca37fd98e91d23e982a0c1961f89b4fa080588f0fca8efc676ea54cf9c58e",
+    "history": [
+      {
+        "step": 90,
+        "loss": 0.22917799651622772
+      },
+      {
+        "step": 180,
+        "loss": 0.047049328684806824
+      },
+      {
+        "step": 270,
+        "loss": 0.02534037083387375
+      },
+      {
+        "step": 360,
+        "loss": 0.01443341001868248
+      },
+      {
+        "step": 450,
+        "loss": 0.013247160241007805
+      },
+      {
+        "step": 540,
+        "loss": 0.011656196787953377
+      },
+      {
+        "step": 630,
+        "loss": 0.015379780903458595
+      },
+      {
+        "step": 720,
+        "loss": 0.014205535873770714
+      },
+      {
+        "step": 810,
+        "loss": 0.0101173622533679
+      },
+      {
+        "step": 900,
+        "loss": 0.012390479445457458
+      }
+    ],
+    "wall_seconds": 19.804678589003743,
+    "cpu_seconds": 39.517895442,
+    "checkpoint": {
+      "model": "neural-fraction-history-v1-37-distinct-step900.npz",
+      "optimizer": "neural-fraction-history-v1-37-distinct-step900.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "25d6e66954a6d7f77a923e279339d6c69905f976fc4968245d50792f463ae456"
+    }
+  },
+  "neural-fraction-history-v1-37-repeated": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "repeated",
+      "steps": 900,
+      "params": 22662,
+      "vocab_sha256": "ea7b8809259ac4b6fff2856cb9aa43e2fe935a549203f6659079d9691e3d7cf2",
+      "init_sha256": "4dd4717607d23c190575d5d510f7ac4e09cb40c1750e24491ab2d9f748024cd7"
+    },
+    "results": {
+      "phase_a": {
+        "n": 768,
+        "full": 256,
+        "addition": 0,
+        "subtraction": 0,
+        "refusal": 256,
+        "focus": 768,
+        "predicted": [
+          0,
+          0,
+          768
+        ],
+        "source": {
+          "n": 768,
+          "inputs": "28ecf57dbfd05b0348a44cd91796c2f198e56cddaab3e9c5bfdb887ebaf6748e",
+          "labels": "5e763ab98286d926661da571f90c162c166baf545d1a33a5079b6a09961fb58b"
+        }
+      },
+      "phase_b": {
+        "n": 768,
+        "full": 256,
+        "addition": 0,
+        "subtraction": 0,
+        "refusal": 256,
+        "focus": 768,
+        "predicted": [
+          0,
+          0,
+          768
+        ],
+        "source": {
+          "n": 768,
+          "inputs": "d105967ff1778c0ef8902da6ada926b34051279da53f3a641c2c6652f094f0ec",
+          "labels": "f3b1f830a10a832957d2aab7f0f9271f46f8c09031ba32d742a548b3c698cef0"
+        }
+      },
+      "old_family": {
+        "n": 768,
+        "full": 768,
+        "addition": 256,
+        "subtraction": 256,
+        "refusal": 256,
+        "focus": 768,
+        "predicted": [
+          256,
+          256,
+          256
+        ],
+        "source": {
+          "n": 768,
+          "inputs": "149e3775b930766f6bd5a070d269b3143837913a14ba7db09a1dff82f873d0a0",
+          "labels": "a7464f843bd00ff1a28db160ade88ec95bc1fb922c859875b46a3c35c8af77a6"
+        }
+      }
+    },
+    "weights_sha256": "1c5bd0243b38f831a65eae424f9fffc97bb137e56dc4ae5fa5590ba2a89fc246",
+    "history": [
+      {
+        "step": 90,
+        "loss": 0.2514135241508484
+      },
+      {
+        "step": 180,
+        "loss": 0.055438585579395294
+      },
+      {
+        "step": 270,
+        "loss": 0.03310730680823326
+      },
+      {
+        "step": 360,
+        "loss": 0.011507167480885983
+      },
+      {
+        "step": 450,
+        "loss": 0.002901811618357897
+      },
+      {
+        "step": 540,
+        "loss": 0.0018171373521909118
+      },
+      {
+        "step": 630,
+        "loss": 0.0013247976312413812
+      },
+      {
+        "step": 720,
+        "loss": 0.0010500336065888405
+      },
+      {
+        "step": 810,
+        "loss": 0.0009022953454405069
+      },
+      {
+        "step": 900,
+        "loss": 0.0006594689330086112
+      }
+    ],
+    "wall_seconds": 20.637550560000818,
+    "cpu_seconds": 41.168175237,
+    "checkpoint": {
+      "model": "neural-fraction-history-v1-37-repeated-step900.npz",
+      "optimizer": "neural-fraction-history-v1-37-repeated-step900.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "c44d5c14883e222b846dac71df731bc8a9b58d63ead8bebac0918f620c31d308"
+    }
+  },
+  "neural-fraction-history-v1-83-distinct": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "distinct",
+      "steps": 900,
+      "params": 22662,
+      "vocab_sha256": "ea7b8809259ac4b6fff2856cb9aa43e2fe935a549203f6659079d9691e3d7cf2",
+      "init_sha256": "ec0f92cd1fc29f22c29a018a0de3204c186a1e0d4d51bbd6829005deafdc51f8"
+    },
+    "results": {
+      "phase_a": {
+        "n": 768,
+        "full": 443,
+        "addition": 0,
+        "subtraction": 187,
+        "refusal": 256,
+        "focus": 768,
+        "predicted": [
+          0,
+          187,
+          581
+        ],
+        "source": {
+          "n": 768,
+          "inputs": "28ecf57dbfd05b0348a44cd91796c2f198e56cddaab3e9c5bfdb887ebaf6748e",
+          "labels": "5e763ab98286d926661da571f90c162c166baf545d1a33a5079b6a09961fb58b"
+        }
+      },
+      "phase_b": {
+        "n": 768,
+        "full": 452,
+        "addition": 0,
+        "subtraction": 196,
+        "refusal": 256,
+        "focus": 768,
+        "predicted": [
+          0,
+          196,
+          572
+        ],
+        "source": {
+          "n": 768,
+          "inputs": "d105967ff1778c0ef8902da6ada926b34051279da53f3a641c2c6652f094f0ec",
+          "labels": "f3b1f830a10a832957d2aab7f0f9271f46f8c09031ba32d742a548b3c698cef0"
+        }
+      },
+      "old_family": {
+        "n": 768,
+        "full": 768,
+        "addition": 256,
+        "subtraction": 256,
+        "refusal": 256,
+        "focus": 768,
+        "predicted": [
+          256,
+          256,
+          256
+        ],
+        "source": {
+          "n": 768,
+          "inputs": "149e3775b930766f6bd5a070d269b3143837913a14ba7db09a1dff82f873d0a0",
+          "labels": "a7464f843bd00ff1a28db160ade88ec95bc1fb922c859875b46a3c35c8af77a6"
+        }
+      }
+    },
+    "weights_sha256": "454188d8c19c9261474a5b18b4a437151ad1b7636cc258f2ce40a4bbc1d107b3",
+    "history": [
+      {
+        "step": 90,
+        "loss": 0.13726769387722015
+      },
+      {
+        "step": 180,
+        "loss": 0.06818339973688126
+      },
+      {
+        "step": 270,
+        "loss": 0.08412792533636093
+      },
+      {
+        "step": 360,
+        "loss": 0.060383398085832596
+      },
+      {
+        "step": 450,
+        "loss": 0.016129285097122192
+      },
+      {
+        "step": 540,
+        "loss": 0.015037329867482185
+      },
+      {
+        "step": 630,
+        "loss": 0.0016003753989934921
+      },
+      {
+        "step": 720,
+        "loss": 0.0010128321591764688
+      },
+      {
+        "step": 810,
+        "loss": 0.0009314530179835856
+      },
+      {
+        "step": 900,
+        "loss": 0.0007894271402619779
+      }
+    ],
+    "wall_seconds": 21.80295610200119,
+    "cpu_seconds": 43.424236519,
+    "checkpoint": {
+      "model": "neural-fraction-history-v1-83-distinct-step900.npz",
+      "optimizer": "neural-fraction-history-v1-83-distinct-step900.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "50795412151e4e535128a8e76decdc507679febea8442376fb4ced66c635f0c2"
+    }
+  },
+  "neural-fraction-history-v1-83-repeated": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "repeated",
+      "steps": 900,
+      "params": 22662,
+      "vocab_sha256": "ea7b8809259ac4b6fff2856cb9aa43e2fe935a549203f6659079d9691e3d7cf2",
+      "init_sha256": "ec0f92cd1fc29f22c29a018a0de3204c186a1e0d4d51bbd6829005deafdc51f8"
+    },
+    "results": {
+      "phase_a": {
+        "n": 768,
+        "full": 471,
+        "addition": 0,
+        "subtraction": 215,
+        "refusal": 256,
+        "focus": 768,
+        "predicted": [
+          0,
+          215,
+          553
+        ],
+        "source": {
+          "n": 768,
+          "inputs": "28ecf57dbfd05b0348a44cd91796c2f198e56cddaab3e9c5bfdb887ebaf6748e",
+          "labels": "5e763ab98286d926661da571f90c162c166baf545d1a33a5079b6a09961fb58b"
+        }
+      },
+      "phase_b": {
+        "n": 768,
+        "full": 469,
+        "addition": 0,
+        "subtraction": 213,
+        "refusal": 256,
+        "focus": 768,
+        "predicted": [
+          0,
+          213,
+          555
+        ],
+        "source": {
+          "n": 768,
+          "inputs": "d105967ff1778c0ef8902da6ada926b34051279da53f3a641c2c6652f094f0ec",
+          "labels": "f3b1f830a10a832957d2aab7f0f9271f46f8c09031ba32d742a548b3c698cef0"
+        }
+      },
+      "old_family": {
+        "n": 768,
+        "full": 768,
+        "addition": 256,
+        "subtraction": 256,
+        "refusal": 256,
+        "focus": 768,
+        "predicted": [
+          256,
+          256,
+          256
+        ],
+        "source": {
+          "n": 768,
+          "inputs": "149e3775b930766f6bd5a070d269b3143837913a14ba7db09a1dff82f873d0a0",
+          "labels": "a7464f843bd00ff1a28db160ade88ec95bc1fb922c859875b46a3c35c8af77a6"
+        }
+      }
+    },
+    "weights_sha256": "d0fe95c140199ad85d6c4ee6b663a7012035ba0f6505a87e6a1d5bfc081f10d1",
+    "history": [
+      {
+        "step": 90,
+        "loss": 0.13121402263641357
+      },
+      {
+        "step": 180,
+        "loss": 0.06850782036781311
+      },
+      {
+        "step": 270,
+        "loss": 0.08619894087314606
+      },
+      {
+        "step": 360,
+        "loss": 0.042883001267910004
+      },
+      {
+        "step": 450,
+        "loss": 0.004285693168640137
+      },
+      {
+        "step": 540,
+        "loss": 0.0021213514264672995
+      },
+      {
+        "step": 630,
+        "loss": 0.001481854822486639
+      },
+      {
+        "step": 720,
+        "loss": 0.0009252144955098629
+      },
+      {
+        "step": 810,
+        "loss": 0.0007805597269907594
+      },
+      {
+        "step": 900,
+        "loss": 0.0006894287071190774
+      }
+    ],
+    "wall_seconds": 21.315024534997065,
+    "cpu_seconds": 42.480521289,
+    "checkpoint": {
+      "model": "neural-fraction-history-v1-83-repeated-step900.npz",
+      "optimizer": "neural-fraction-history-v1-83-repeated-step900.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "0b6db4d752169aabded154bcb7a643266adc3e4409063bf0cc75babbffdd96e6"
+    }
+  }
+}

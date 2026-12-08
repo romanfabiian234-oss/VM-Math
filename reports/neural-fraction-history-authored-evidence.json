@@ -1,0 +1,469 @@
+{
+  "full_original_question": true,
+  "used_for_training": false,
+  "source_groups": 4,
+  "input_sha256": "09d6a2ea36a072a90294223c855bd906b2e66e5c57d28a9adfc00b68cca659a1",
+  "labels_sha256": "d8f8b1aef0e552bcd060890abf640bf91ae6460d210d5e240d0192a9034a8859",
+  "answers": {
+    "37-distinct": {
+      "n": 8,
+      "full": 1,
+      "valid_correct": 1,
+      "rejections_correct": 0,
+      "cases": [
+        {
+          "id": "C01",
+          "operation": "reject",
+          "roles": null,
+          "result": null,
+          "status": "rejected",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C02",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "25/24",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "subtract",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C03",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-31/2",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C04",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-69/8",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-L11"
+        },
+        {
+          "id": "C05",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "1/6",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C06",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "11/10",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C07",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "51/8",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C08",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-5/12",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G5-U6-L12"
+        }
+      ],
+      "router_sha256": "43eca37fd98e91d23e982a0c1961f89b4fa080588f0fca8efc676ea54cf9c58e"
+    },
+    "37-repeated": {
+      "n": 8,
+      "full": 1,
+      "valid_correct": 1,
+      "rejections_correct": 0,
+      "cases": [
+        {
+          "id": "C01",
+          "operation": "reject",
+          "roles": null,
+          "result": null,
+          "status": "rejected",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C02",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "25/24",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "subtract",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C03",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-31/2",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C04",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-69/8",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-L11"
+        },
+        {
+          "id": "C05",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-1/6",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C06",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-11/10",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C07",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "51/8",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C08",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-5/12",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G5-U6-L12"
+        }
+      ],
+      "router_sha256": "1c5bd0243b38f831a65eae424f9fffc97bb137e56dc4ae5fa5590ba2a89fc246"
+    },
+    "83-distinct": {
+      "n": 8,
+      "full": 4,
+      "valid_correct": 3,
+      "rejections_correct": 1,
+      "cases": [
+        {
+          "id": "C01",
+          "operation": "add",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "199/24",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "add",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C02",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "25/24",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "subtract",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C03",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "31/2",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C04",
+          "operation": "reject",
+          "roles": null,
+          "result": null,
+          "status": "rejected",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-L11"
+        },
+        {
+          "id": "C05",
+          "operation": "reject",
+          "roles": null,
+          "result": null,
+          "status": "rejected",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C06",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "11/10",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C07",
+          "operation": "reject",
+          "roles": null,
+          "result": null,
+          "status": "rejected",
+          "correct": true,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C08",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-5/12",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G5-U6-L12"
+        }
+      ],
+      "router_sha256": "454188d8c19c9261474a5b18b4a437151ad1b7636cc258f2ce40a4bbc1d107b3"
+    },
+    "83-repeated": {
+      "n": 8,
+      "full": 4,
+      "valid_correct": 3,
+      "rejections_correct": 1,
+      "cases": [
+        {
+          "id": "C01",
+          "operation": "add",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "199/24",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "add",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C02",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "25/24",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "subtract",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C03",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "31/2",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C04",
+          "operation": "reject",
+          "roles": null,
+          "result": null,
+          "status": "rejected",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-L11"
+        },
+        {
+          "id": "C05",
+          "operation": "reject",
+          "roles": null,
+          "result": null,
+          "status": "rejected",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C06",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "11/10",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C07",
+          "operation": "reject",
+          "roles": null,
+          "result": null,
+          "status": "rejected",
+          "correct": true,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C08",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "5/12",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G5-U6-L12"
+        }
+      ],
+      "router_sha256": "d0fe95c140199ad85d6c4ee6b663a7012035ba0f6505a87e6a1d5bfc081f10d1"
+    }
+  }
+}

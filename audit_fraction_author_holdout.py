@@ -46,9 +46,9 @@ def bits(value,width):
     return np.asarray([[int(z) for z in f"{value:0{width}b}"]],dtype=np.uint8)
 
 
-def generate(router,source,backend):
+def generate(router,source,backend,packer=packed):
     quant=[annotate(x) for x in source]
-    x,pos,n,*_=packed([(s,0,[0,1]) for s,_ in quant])  # Unused labels are dummy placeholders.
+    x,pos,n,*_=packer([(s,0,[0,1]) for s,_ in quant])  # Unused labels are dummy placeholders.
     with torch.inference_mode():
         k,r=router(x,pos,n)
     lab=k.argmax(1).tolist();role=r.argmax(2).tolist()

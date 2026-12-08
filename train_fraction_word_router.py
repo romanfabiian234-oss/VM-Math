@@ -110,8 +110,8 @@ def vocabulary():
     return {k:i for i,k in enumerate(("<pad>","<unk>",*sorted(set(words(train))|set(VOC_ROLES))))}
 
 
-def packed(rows):
-    vocabulary_map=vocabulary()
+def packed(rows, vocabulary_map=None):
+    vocabulary_map=vocabulary() if vocabulary_map is None else vocabulary_map
     line=[];pos=[];length=[];labels=[];loc=[]
     for s,op,ordered in rows:
         ws=words(s)

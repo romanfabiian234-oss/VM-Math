@@ -12,6 +12,8 @@ from train_discrete_fraction import Gate
 from train_discrete_gcd import Cells
 from train_discrete_rational import Local
 from train_fraction_focus import FocusRouter
+from train_fraction_history import History,pack as history_pack
+from train_fraction_word_router import packed
 
 
 def run(a):
@@ -21,7 +23,8 @@ def run(a):
     examples,keys=json.loads(x),json.loads(y)
     maps={}
     for w in a.routers:
-        r,m=public_model(w);n=m["seed"];router=FocusRouter(m["arm"]).eval();router.load_state_dict(r)
+        r,m=public_model(w);n=m["seed"]
+        router=(History() if a.history else FocusRouter(m["arm"])).eval();router.load_state_dict(r)
         def resolve(k,cls):
             path=a.base/k
             state,info=public_model(path)
@@ -32,7 +35,8 @@ def run(a):
         local,local_meta,_=resolve(f"neural-rational-algebra-v1-{n}-step360.npz",Local)
         if local_meta["gcd_weights_sha256"]!=cell_hash or gate_meta["gcd_weights_sha256"]!=cell_hash or local_meta["division_gate_sha256"]!=gate_hash:
             raise ValueError("wrong arithmetic checkpoint lineage")
-        results=generate(router,examples,(cells.compiled(),gate.compiled(),*local.compile()))
+        results=generate(router,examples,(cells.compiled(),gate.compiled(),*local.compile()),
+                         packer=history_pack if a.history else packed)
         maps[f'{n}-{m["arm"]}']=score(results,keys)|{"router_sha256":sha256(w.read_bytes()).hexdigest()}
     return dict(full_original_question=True,used_for_training=False,source_groups=len({v["source_group"] for v in keys.values()}),
                 input_sha256=sha256(x).hexdigest(),labels_sha256=sha256(y).hexdigest(),answers=maps)
@@ -42,5 +46,6 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--inputs",type=Path,required=True);p.add_argument("--labels",type=Path,required=True)
     p.add_argument("--base",type=Path,required=True);p.add_argument("routers",nargs="+",type=Path)
+    p.add_argument("--history",action="store_true")
     a=p.parse_args();torch.set_num_threads(1)
     print(json.dumps(run(a),indent=2,allow_nan=False))
