@@ -1,0 +1,253 @@
+{
+  "by_final_input_and_result_ceiling": {
+    "127": {
+      "by_accumulator_side": {
+        "left": 397,
+        "right": 332
+      },
+      "by_annotation_depth_and_op": {
+        "2": {
+          "*": 81,
+          "+": 173,
+          "-": 175
+        },
+        "3": {
+          "*": 32,
+          "+": 44,
+          "-": 108
+        },
+        "4": {
+          "*": 10,
+          "+": 15,
+          "-": 67
+        },
+        "5": {
+          "*": 4,
+          "+": 6,
+          "-": 6
+        },
+        "6": {
+          "*": 1,
+          "+": 2,
+          "-": 3
+        },
+        "7": {
+          "*": 1,
+          "-": 1
+        }
+      },
+      "by_op": {
+        "*": 129,
+        "+": 240,
+        "-": 360
+      },
+      "predecessor_gaps": {
+        "1": 728,
+        "2": 1
+      },
+      "rows": 729,
+      "subtraction_by_accumulator_side": {
+        "left": 160,
+        "right": 200
+      },
+      "target_sha256": "9d15754fadeaaf449b790e79f265725fc0df5a6933b338c5ac272c4ffda0af10",
+      "texts_sha256": "9bf83343c120597c99c22d6ec924725bd4f621ae3465bc0174d9ed6f440177d0"
+    },
+    "31": {
+      "by_accumulator_side": {
+        "left": 173,
+        "right": 135
+      },
+      "by_annotation_depth_and_op": {
+        "2": {
+          "*": 32,
+          "+": 73,
+          "-": 78
+        },
+        "3": {
+          "*": 12,
+          "+": 18,
+          "-": 49
+        },
+        "4": {
+          "*": 3,
+          "+": 10,
+          "-": 24
+        },
+        "5": {
+          "+": 5,
+          "-": 1
+        },
+        "6": {
+          "*": 1,
+          "+": 1,
+          "-": 1
+        }
+      },
+      "by_op": {
+        "*": 48,
+        "+": 107,
+        "-": 153
+      },
+      "predecessor_gaps": {
+        "1": 308
+      },
+      "rows": 308,
+      "subtraction_by_accumulator_side": {
+        "left": 80,
+        "right": 73
+      },
+      "target_sha256": "92fb340f23e5fcb59481bea55716e1dbf81ecc8b8963ee245c4372501d8dbc2d",
+      "texts_sha256": "64066ed9d2f83456b98c51a488e5592dc262fb99629ff34617905d73a212dfa9"
+    },
+    "511": {
+      "by_accumulator_side": {
+        "left": 525,
+        "right": 427
+      },
+      "by_annotation_depth_and_op": {
+        "2": {
+          "*": 123,
+          "+": 213,
+          "-": 226
+        },
+        "3": {
+          "*": 41,
+          "+": 64,
+          "-": 130
+        },
+        "4": {
+          "*": 15,
+          "+": 17,
+          "-": 83
+        },
+        "5": {
+          "*": 11,
+          "+": 8,
+          "-": 11
+        },
+        "6": {
+          "*": 2,
+          "+": 2,
+          "-": 4
+        },
+        "7": {
+          "*": 1,
+          "-": 1
+        }
+      },
+      "by_op": {
+        "*": 193,
+        "+": 304,
+        "-": 455
+      },
+      "predecessor_gaps": {
+        "1": 951,
+        "2": 1
+      },
+      "rows": 952,
+      "subtraction_by_accumulator_side": {
+        "left": 200,
+        "right": 255
+      },
+      "target_sha256": "58b269aafae4e4a2c39ba92ecfce2cc7a49c3a131d8cafb1f38b8f94b561329e",
+      "texts_sha256": "bb6b85d208b325c90b81f45bf57e8adb39bd3a4316c33eff24b51c46ab8f64be"
+    }
+  },
+  "ceiling_127_existing_train_overlap": {
+    "V41_ids": 193,
+    "V41_text": 193,
+    "V46_ids": 107,
+    "V46_text": 107,
+    "outside_both": {
+      "by_accumulator_side": {
+        "left": 228,
+        "right": 201
+      },
+      "by_annotation_depth_and_op": {
+        "2": {
+          "*": 45,
+          "+": 102,
+          "-": 67
+        },
+        "3": {
+          "*": 24,
+          "+": 31,
+          "-": 65
+        },
+        "4": {
+          "*": 10,
+          "+": 12,
+          "-": 56
+        },
+        "5": {
+          "*": 4,
+          "+": 3,
+          "-": 4
+        },
+        "6": {
+          "*": 1,
+          "-": 3
+        },
+        "7": {
+          "*": 1,
+          "-": 1
+        }
+      },
+      "by_op": {
+        "*": 85,
+        "+": 148,
+        "-": 196
+      },
+      "predecessor_gaps": {
+        "1": 428,
+        "2": 1
+      },
+      "rows": 429,
+      "subtraction_by_accumulator_side": {
+        "left": 80,
+        "right": 116
+      },
+      "target_sha256": "e5143e987ddf876242cdf517d0d657d39d8145ec8711706040781fa7b3fe5639",
+      "texts_sha256": "e9128c696c85230fe02edcc4725bd097435f86e5d32c6ea9780ebf766aa08c1c"
+    }
+  },
+  "eligible_for_scalar_final_total_check": 4186,
+  "exclusive_rejections": {
+    "ambiguous_raw_number_notation": 183,
+    "last_marker_not_exact_final_gold": 171,
+    "last_marker_not_simple_unsigned_integer_plus_minus_times": 2617,
+    "no_unique_preceding_result_operand": 48,
+    "not_two_or_more_well_formed_markers": 499,
+    "other_operand_not_unique_literal_or_orientation": 1034,
+    "raw_token_capture_outside_capacity": 52,
+    "same_final_operands_no_unique_roles": 54,
+    "unverified_preceding_integer_calculation": 1552,
+    "visible_operand_also_matches_preceding_result": 114
+  },
+  "license": "https://github.com/openai/grade-school-math/blob/3101c7d5072418e28b9008a6636bde82a006892c/LICENSE",
+  "limits": [
+    "Structural annotation/provenance, never independently assigned natural-language roles.",
+    "Unique prior annotation match and unique visible literal are required; equal numeric candidate roles are refused.",
+    "No final or prefix trace is supplied in text. This is final-step-only supervision, not an audited whole plan.",
+    "Ceiling applies to terminal operands/result; unrelated visible digits and earlier calculations may exceed it.",
+    "No TEST, held data, model scores, training or per-row raw publication."
+  ],
+  "scalar_final_total_verified_without_usable_role_receipt": 3037,
+  "source": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/train.jsonl",
+  "source_commit": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "source_rows": 7473,
+  "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+  "split": "TRAIN only",
+  "verified_final_total_annotation_depth": {
+    "2": 1310,
+    "3": 1299,
+    "4": 838,
+    "5": 480,
+    "6": 163,
+    "7": 73,
+    "8": 21,
+    "9": 2
+  },
+  "verified_role_rows_unbounded": 1149
+}
