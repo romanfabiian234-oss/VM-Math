@@ -1,0 +1,556 @@
+{
+  "rows": [
+    {
+      "id": "transfer-paired-raw-held-01-a",
+      "parent": "transfer-paired-raw-held-01",
+      "family": "embedded_quote",
+      "text": "Niko opened with 14 bracket pins and Erva with 12. The confirmed morning ticket reads, “Niko sent 5 bracket pins to Erva.” The closing register shows that Erva sent 3 pins to Niko. How many pins did Niko have when work ended?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 12,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-01-b",
+      "parent": "transfer-paired-raw-held-01",
+      "family": "embedded_quote",
+      "text": "Niko opened with 14 bracket pins and Erva with 12. The confirmed morning ticket reads, “Erva sent 5 bracket pins to Niko.” The closing register shows that Erva sent 3 pins to Niko. How many pins did Niko have when work ended?",
+      "plan": [
+        0,
+        1,
+        2,
+        1,
+        3
+      ],
+      "answer": 22,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-02-a",
+      "parent": "transfer-paired-raw-held-02",
+      "family": "embedded_quote",
+      "text": "Maren started with 18 book cradles and Egan started with 14. An attendant moved 6 from Maren’s shelf onto Egan’s. At close the attendant wrote, “Egan gave 4 cradles to Maren.” What was Egan’s inventory at the end?",
+      "plan": [
+        1,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-02-b",
+      "parent": "transfer-paired-raw-held-02",
+      "family": "embedded_quote",
+      "text": "Maren started with 18 book cradles and Egan started with 14. An attendant moved 6 from Maren’s shelf onto Egan’s. At close the attendant wrote, “Maren gave 4 cradles to Egan.” What was Egan’s inventory at the end?",
+      "plan": [
+        1,
+        1,
+        2,
+        1,
+        3
+      ],
+      "answer": 24,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-03-a",
+      "parent": "transfer-paired-raw-held-03",
+      "family": "embedded_quote",
+      "text": "Tessa opened with 17 clamps and Farid with 15. The checkout slip states, “From Farid to Tessa: 7 clamps.” A later signed receipt records 5 clamps going from Tessa to Farid. How many clamps stayed with Tessa?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 19,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-03-b",
+      "parent": "transfer-paired-raw-held-03",
+      "family": "embedded_quote",
+      "text": "Tessa opened with 17 clamps and Farid with 15. The checkout slip states, “From Tessa to Farid: 7 clamps.” A later signed receipt records 5 clamps going from Tessa to Farid. How many clamps stayed with Tessa?",
+      "plan": [
+        0,
+        -1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 5,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-04-a",
+      "parent": "transfer-paired-raw-held-04",
+      "family": "embedded_quote",
+      "text": "The harbor chandler counted 19 gasket trays in the top bin and 12 in the side bin at opening. In the morning 5 from top were checked in at the side bin. The late note has the clerk saying, “The side bin received 4 from the top bin.” How many trays did the top bin finish with?",
+      "plan": [
+        0,
+        -1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 10,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-04-b",
+      "parent": "transfer-paired-raw-held-04",
+      "family": "embedded_quote",
+      "text": "The harbor chandler counted 19 gasket trays in the top bin and 12 in the side bin at opening. In the morning 5 from top were checked in at the side bin. The late note has the clerk saying, “The top bin received 4 from the side bin.” How many trays did the top bin finish with?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 18,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-05-a",
+      "parent": "transfer-paired-raw-held-05",
+      "family": "contrast_instead",
+      "text": "The freight pouch had 16 roll tags and the stock pouch had 12. Instead of going from freight to stock as planned, 6 went from stock to freight in the morning. Late in the day, freight sent 5 tags to stock. What count did freight finish with?",
+      "plan": [
+        0,
+        1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-05-b",
+      "parent": "transfer-paired-raw-held-05",
+      "family": "contrast_instead",
+      "text": "The freight pouch had 16 roll tags and the stock pouch had 12. Instead of going from stock to freight as planned, 6 went from freight to stock in the morning. Late in the day, freight sent 5 tags to stock. What count did freight finish with?",
+      "plan": [
+        0,
+        -1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 5,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-06-a",
+      "parent": "transfer-paired-raw-held-06",
+      "family": "contrast_instead",
+      "text": "The lead boat started with 15 tarp straps and the escort boat with 17. At the early check 7 straps went from the escort boat to the lead boat. The later handoff sent 4 from the lead boat to the escort boat, not the other way around. How many straps were on the escort boat after both events?",
+      "plan": [
+        1,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 14,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-06-b",
+      "parent": "transfer-paired-raw-held-06",
+      "family": "contrast_instead",
+      "text": "The lead boat started with 15 tarp straps and the escort boat with 17. At the early check 7 straps went from the escort boat to the lead boat. The later handoff sent 4 from the escort boat to the lead boat, not the other way around. How many straps were on the escort boat after both events?",
+      "plan": [
+        1,
+        -1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 6,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-07-a",
+      "parent": "transfer-paired-raw-held-07",
+      "family": "contrast_instead",
+      "text": "The east rack had 14 bolt sleeves and the west rack had 18. For the first order the east rack, rather than the west, donated 5 sleeves to the other rack. At the later recheck, the west rack supplied 6 to the east rack. What quantity stayed on the east rack?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 15,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-07-b",
+      "parent": "transfer-paired-raw-held-07",
+      "family": "contrast_instead",
+      "text": "The east rack had 14 bolt sleeves and the west rack had 18. For the first order the west rack, rather than the east, donated 5 sleeves to the other rack. At the later recheck, the west rack supplied 6 to the east rack. What quantity stayed on the east rack?",
+      "plan": [
+        0,
+        1,
+        2,
+        1,
+        3
+      ],
+      "answer": 25,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-08-a",
+      "parent": "transfer-paired-raw-held-08",
+      "family": "contrast_instead",
+      "text": "The timber case opened with 18 dowel collars, and the metal case opened with 13. The noon delivery brought 6 collars from timber to metal. At dusk timber received 3 collars from metal, instead of giving metal any. How many collars finished in the timber case?",
+      "plan": [
+        0,
+        -1,
+        2,
+        1,
+        3
+      ],
+      "answer": 15,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-08-b",
+      "parent": "transfer-paired-raw-held-08",
+      "family": "contrast_instead",
+      "text": "The timber case opened with 18 dowel collars, and the metal case opened with 13. The noon delivery brought 6 collars from timber to metal. At dusk metal received 3 collars from timber, instead of giving timber any. How many collars finished in the timber case?",
+      "plan": [
+        0,
+        -1,
+        2,
+        -1,
+        3
+      ],
+      "answer": 9,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-09-a",
+      "parent": "transfer-paired-raw-held-09",
+      "family": "retrospective",
+      "text": "The baggage desk opened with 16 plate clips and the service desk with 11. The final move took 4 clips from service to baggage. Looking back at the morning log, the clerk found that service had sent 6 clips to baggage before that. How many clips finished at the baggage desk?",
+      "plan": [
+        0,
+        1,
+        3,
+        1,
+        2
+      ],
+      "answer": 26,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-09-b",
+      "parent": "transfer-paired-raw-held-09",
+      "family": "retrospective",
+      "text": "The baggage desk opened with 16 plate clips and the service desk with 11. The final move took 4 clips from service to baggage. Looking back at the morning log, the clerk found that baggage had sent 6 clips to service before that. How many clips finished at the baggage desk?",
+      "plan": [
+        0,
+        -1,
+        3,
+        1,
+        2
+      ],
+      "answer": 14,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-10-a",
+      "parent": "transfer-paired-raw-held-10",
+      "family": "retrospective",
+      "text": "The outlet cart started with 19 adaptor sleeves and the intake cart with 14. After closing, the record was checked: the final movement took 5 sleeves from intake to outlet. The previous movement had taken 7 from outlet to intake. What quantity did the outlet cart have after both movements?",
+      "plan": [
+        0,
+        -1,
+        3,
+        1,
+        2
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-10-b",
+      "parent": "transfer-paired-raw-held-10",
+      "family": "retrospective",
+      "text": "The outlet cart started with 19 adaptor sleeves and the intake cart with 14. After closing, the record was checked: the final movement took 5 sleeves from outlet to intake. The previous movement had taken 7 from outlet to intake. What quantity did the outlet cart have after both movements?",
+      "plan": [
+        0,
+        -1,
+        3,
+        -1,
+        2
+      ],
+      "answer": 7,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-11-a",
+      "parent": "transfer-paired-raw-held-11",
+      "family": "retrospective",
+      "text": "A card box beside the latch began with 13 metal slips, and a box beside the sign began with 17. The clerk recalls adding 8 slips to the latch box from the sign box in the evening. Back in the morning the clerk had shifted 4 from latch to sign. How many slips did the latch box have at the end?",
+      "plan": [
+        0,
+        -1,
+        3,
+        1,
+        2
+      ],
+      "answer": 17,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-11-b",
+      "parent": "transfer-paired-raw-held-11",
+      "family": "retrospective",
+      "text": "A card box beside the latch began with 13 metal slips, and a box beside the sign began with 17. The clerk recalls adding 8 slips to the latch box from the sign box in the evening. Back in the morning the clerk had shifted 4 from sign to latch. How many slips did the latch box have at the end?",
+      "plan": [
+        0,
+        1,
+        3,
+        1,
+        2
+      ],
+      "answer": 25,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-12-a",
+      "parent": "transfer-paired-raw-held-12",
+      "family": "retrospective",
+      "text": "The frame case held 16 support blocks at opening and the jig case held 13. The shift report begins with the late check-in: 4 blocks went from jig to frame. Earlier, 7 went from frame to jig. What was the jig case’s count after both checks?",
+      "plan": [
+        1,
+        1,
+        3,
+        -1,
+        2
+      ],
+      "answer": 16,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-12-b",
+      "parent": "transfer-paired-raw-held-12",
+      "family": "retrospective",
+      "text": "The frame case held 16 support blocks at opening and the jig case held 13. The shift report begins with the late check-in: 4 blocks went from frame to jig. Earlier, 7 went from frame to jig. What was the jig case’s count after both checks?",
+      "plan": [
+        1,
+        1,
+        3,
+        1,
+        2
+      ],
+      "answer": 24,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-13-a",
+      "parent": "transfer-paired-raw-held-13",
+      "family": "neutral_implied_sender",
+      "text": "The lube cart had 16 collar rings, the gauging shelf had 14, and the hose table had 12. The gauging clerk took 5 from the hose table into the gauging shelf. Next, the lube attendant handed the gauging clerk 4 from the cart. How many rings stayed on the lube cart?",
+      "plan": [
+        0,
+        0,
+        3,
+        -1,
+        4
+      ],
+      "answer": 12,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-13-b",
+      "parent": "transfer-paired-raw-held-13",
+      "family": "neutral_implied_sender",
+      "text": "The lube cart had 16 collar rings, the gauging shelf had 14, and the hose table had 12. The gauging clerk took 5 from the hose table into the gauging shelf. Next, the lube attendant accepted 4 from the gauging clerk and put them on the cart. How many rings stayed on the lube cart?",
+      "plan": [
+        0,
+        0,
+        3,
+        1,
+        4
+      ],
+      "answer": 20,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-14-a",
+      "parent": "transfer-paired-raw-held-14",
+      "family": "neutral_implied_sender",
+      "text": "The till caddy opened with 18 cash seals, the dispatch caddy with 15, and the mail table with 10. First the till attendant supplied the dispatch caddy with 6 from the till. Afterward the dispatcher delivered 4 seals from dispatch to the mail table. How many seals finished in the till caddy?",
+      "plan": [
+        0,
+        -1,
+        3,
+        0,
+        4
+      ],
+      "answer": 12,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-14-b",
+      "parent": "transfer-paired-raw-held-14",
+      "family": "neutral_implied_sender",
+      "text": "The till caddy opened with 18 cash seals, the dispatch caddy with 15, and the mail table with 10. First the till attendant took receipt of 6 from dispatch and put them in the till. Afterward the dispatcher delivered 4 seals from dispatch to the mail table. How many seals finished in the till caddy?",
+      "plan": [
+        0,
+        1,
+        3,
+        0,
+        4
+      ],
+      "answer": 24,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-15-a",
+      "parent": "transfer-paired-raw-held-15",
+      "family": "neutral_implied_sender",
+      "text": "The sprayer’s cart held 13 filter wedges, the scaffold box held 16, and the fitting case held 14. The fitting crew collected 7 from the scaffold box into its fitting case. Later the sprayer got 5 from the scaffold box and stocked the cart. What number of wedges did the sprayer’s cart end with?",
+      "plan": [
+        0,
+        0,
+        3,
+        1,
+        4
+      ],
+      "answer": 18,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-15-b",
+      "parent": "transfer-paired-raw-held-15",
+      "family": "neutral_implied_sender",
+      "text": "The sprayer’s cart held 13 filter wedges, the scaffold box held 16, and the fitting case held 14. The fitting crew collected 7 from the scaffold box into its fitting case. Later the sprayer let the scaffold fitter have 5 from the cart, which went back into the scaffold box. What number of wedges did the sprayer’s cart end with?",
+      "plan": [
+        0,
+        0,
+        3,
+        -1,
+        4
+      ],
+      "answer": 8,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-16-a",
+      "parent": "transfer-paired-raw-held-16",
+      "family": "neutral_implied_sender",
+      "text": "The purple carton opened with 17 grip pins, the ochre carton with 13, and a spare carton with 18. The purple clerk requested and received 4 into the purple carton from ochre. An unrelated worker then put 6 pins from the spare carton into ochre. How many pins finished in the purple carton?",
+      "plan": [
+        0,
+        1,
+        3,
+        0,
+        4
+      ],
+      "answer": 21,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-16-b",
+      "parent": "transfer-paired-raw-held-16",
+      "family": "neutral_implied_sender",
+      "text": "The purple carton opened with 17 grip pins, the ochre carton with 13, and a spare carton with 18. The ochre clerk requested and received 4 into the ochre carton from purple. An unrelated worker then put 6 pins from the spare carton into ochre. How many pins finished in the purple carton?",
+      "plan": [
+        0,
+        -1,
+        3,
+        0,
+        4
+      ],
+      "answer": 13,
+      "status": "unique"
+    },
+    {
+      "id": "transfer-paired-raw-held-null-01-a",
+      "parent": "transfer-paired-raw-held-null-01",
+      "family": "opening",
+      "text": "The greenroom workbench does not have a starting count of latch ends. At prep a worker put 5 in, and before lockup a visitor took 3. The spare bench beside it had 16 originally. What was the greenroom workbench’s last count?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-paired-raw-held-null-02-a",
+      "parent": "transfer-paired-raw-held-null-02",
+      "family": "opening",
+      "text": "The cabinet assigned to calibration was not inventoried at opening. The repair cabinet opened with 18 loop pins. The calibration cabinet gave repair 4 before lunch; repair gave 6 back later. How many pins stayed in calibration?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-paired-raw-held-null-03-a",
+      "parent": "transfer-paired-raw-held-null-03",
+      "family": "unknown_direction",
+      "text": "The blue divider had 15 strip caps and the tan divider had 18. The register describes the first transfer as 5 between those dividers, with neither source nor destination written down. Later the blue divider got 4 new caps. How many finished there?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-paired-raw-held-null-04-a",
+      "parent": "transfer-paired-raw-held-null-04",
+      "family": "unknown_direction",
+      "text": "The plaster cart opened with 14 mold liners, and the paint cart opened with 17. The plaster cart received 3 from stores. After that, 6 liners went between the two carts, but the observer omitted which cart lost liners. What was the plaster cart’s last count?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-paired-raw-held-null-05-a",
+      "parent": "transfer-paired-raw-held-null-05",
+      "family": "missing_quantity",
+      "text": "The relay ledge started with 17 small pegs. A clerk dropped 7 additional pegs there. The package later sent away from that ledge was not counted. A separate package from elsewhere contained 4. How many pegs stayed on the relay ledge?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-paired-raw-held-null-06-a",
+      "parent": "transfer-paired-raw-held-null-06",
+      "family": "missing_quantity",
+      "text": "The barber’s fixture tray had 12 handle sleeves. It took in an uncounted box from the shop, then sent out 5 sleeves. The sample tray independently took in 6. What was the barber’s fixture tray’s ending total?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-paired-raw-held-null-07-a",
+      "parent": "transfer-paired-raw-held-null-07",
+      "family": "conflicting_receipts",
+      "text": "The press-box inventory was 18 guide clamps at opening. Stores supplied 4. For the only later dispatch, the driver’s signed page says 3 clamps left and the receiver’s signed page says 7 left. There is no authoritative correction. What did the press box close with?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    },
+    {
+      "id": "transfer-paired-raw-held-null-08-a",
+      "parent": "transfer-paired-raw-held-null-08",
+      "family": "conflicting_receipts",
+      "text": "The egress table held 16 safety ties and lent 7 out in the morning. For the sole afternoon return, one clerk wrote 5 ties and another wrote 8 in the same space. The amount remains uncertain. How many ties stayed on the table?",
+      "plan": null,
+      "answer": null,
+      "status": "unknown"
+    }
+  ]
+}

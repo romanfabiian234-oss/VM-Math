@@ -13,7 +13,10 @@ def run(a):
     import torch
     from audit_neural_transfer_story import physical
     from neural_transfer_story_antisymmetric import collate
-    from train_neural_transfer_story_antisymmetric_v15 import load_model
+    if a.version==16:
+        from train_neural_transfer_story_raw_pairs_v16 import load_model
+    else:
+        from train_neural_transfer_story_antisymmetric_v15 import load_model
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
     c,w=process_time(),perf_counter()
     data=a.fixture.read_bytes()
@@ -64,6 +67,7 @@ def run(a):
 if __name__=='__main__':
     p=ArgumentParser(description=__doc__)
     p.add_argument('--seed',type=int,choices=(37,83),required=True)
+    p.add_argument('--version',type=int,choices=(15,16),default=15)
     p.add_argument('--weights',type=Path,required=True)
     p.add_argument('--fixture',type=Path,required=True)
     p.add_argument('--fixture-sha',required=True)
