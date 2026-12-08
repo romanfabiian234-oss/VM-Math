@@ -1,0 +1,854 @@
+{
+  "held": {
+    "cpu_seconds": 13.152276731,
+    "partition": "held",
+    "results": [
+      {
+        "labels": {
+          "after_model_stop": {
+            "labels": 268,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 0
+          },
+          "depth_0": {
+            "labels": 966,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 966,
+            "same_predicted_pointer_action": 289
+          },
+          "depth_1": {
+            "labels": 966,
+            "matched_but_numerically_stale": 51,
+            "numerically_reachable": 601,
+            "same_predicted_pointer_action": 183
+          },
+          "depth_2": {
+            "labels": 632,
+            "matched_but_numerically_stale": 26,
+            "numerically_reachable": 305,
+            "same_predicted_pointer_action": 57
+          },
+          "depth_3": {
+            "labels": 446,
+            "matched_but_numerically_stale": 24,
+            "numerically_reachable": 140,
+            "same_predicted_pointer_action": 37
+          },
+          "depth_4": {
+            "labels": 256,
+            "matched_but_numerically_stale": 12,
+            "numerically_reachable": 51,
+            "same_predicted_pointer_action": 14
+          },
+          "depth_5": {
+            "labels": 158,
+            "matched_but_numerically_stale": 8,
+            "numerically_reachable": 17,
+            "same_predicted_pointer_action": 9
+          },
+          "depth_6": {
+            "labels": 82,
+            "matched_but_numerically_stale": 5,
+            "numerically_reachable": 6,
+            "same_predicted_pointer_action": 5
+          },
+          "depth_7": {
+            "labels": 35,
+            "matched_but_numerically_stale": 1,
+            "numerically_reachable": 2,
+            "same_predicted_pointer_action": 1
+          },
+          "depth_8": {
+            "labels": 11,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 0
+          },
+          "input_only": {
+            "labels": 1332,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1327,
+            "same_predicted_pointer_action": 319
+          },
+          "overall": {
+            "labels": 3552,
+            "matched_but_numerically_stale": 127,
+            "numerically_reachable": 2088,
+            "same_predicted_pointer_action": 595
+          },
+          "strict_prefix_correct": {
+            "labels": 1308,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1308,
+            "same_predicted_pointer_action": 381
+          },
+          "strict_prefix_departed": {
+            "labels": 2244,
+            "matched_but_numerically_stale": 127,
+            "numerically_reachable": 780,
+            "same_predicted_pointer_action": 214
+          },
+          "uses_register": {
+            "labels": 2220,
+            "matched_but_numerically_stale": 127,
+            "numerically_reachable": 761,
+            "same_predicted_pointer_action": 276
+          }
+        },
+        "seed": 37,
+        "stop": {
+          "complete_strict_prefix": 39,
+          "existing_expected_final_value": 52,
+          "gold_endings": 966,
+          "model_stop_on_gold_index": 362,
+          "stop_after_expected_value": 33
+        },
+        "weights": "neural-triplet-reconciled37-step2400.npz",
+        "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178"
+      },
+      {
+        "labels": {
+          "after_model_stop": {
+            "labels": 297,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 0
+          },
+          "depth_0": {
+            "labels": 966,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 966,
+            "same_predicted_pointer_action": 274
+          },
+          "depth_1": {
+            "labels": 966,
+            "matched_but_numerically_stale": 43,
+            "numerically_reachable": 605,
+            "same_predicted_pointer_action": 153
+          },
+          "depth_2": {
+            "labels": 632,
+            "matched_but_numerically_stale": 21,
+            "numerically_reachable": 290,
+            "same_predicted_pointer_action": 49
+          },
+          "depth_3": {
+            "labels": 446,
+            "matched_but_numerically_stale": 16,
+            "numerically_reachable": 145,
+            "same_predicted_pointer_action": 23
+          },
+          "depth_4": {
+            "labels": 256,
+            "matched_but_numerically_stale": 12,
+            "numerically_reachable": 47,
+            "same_predicted_pointer_action": 13
+          },
+          "depth_5": {
+            "labels": 158,
+            "matched_but_numerically_stale": 6,
+            "numerically_reachable": 17,
+            "same_predicted_pointer_action": 6
+          },
+          "depth_6": {
+            "labels": 82,
+            "matched_but_numerically_stale": 3,
+            "numerically_reachable": 6,
+            "same_predicted_pointer_action": 3
+          },
+          "depth_7": {
+            "labels": 35,
+            "matched_but_numerically_stale": 2,
+            "numerically_reachable": 3,
+            "same_predicted_pointer_action": 2
+          },
+          "depth_8": {
+            "labels": 11,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 0
+          },
+          "input_only": {
+            "labels": 1332,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1320,
+            "same_predicted_pointer_action": 304
+          },
+          "overall": {
+            "labels": 3552,
+            "matched_but_numerically_stale": 103,
+            "numerically_reachable": 2079,
+            "same_predicted_pointer_action": 523
+          },
+          "strict_prefix_correct": {
+            "labels": 1287,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1287,
+            "same_predicted_pointer_action": 344
+          },
+          "strict_prefix_departed": {
+            "labels": 2265,
+            "matched_but_numerically_stale": 103,
+            "numerically_reachable": 792,
+            "same_predicted_pointer_action": 179
+          },
+          "uses_register": {
+            "labels": 2220,
+            "matched_but_numerically_stale": 103,
+            "numerically_reachable": 759,
+            "same_predicted_pointer_action": 219
+          }
+        },
+        "seed": 37,
+        "stop": {
+          "complete_strict_prefix": 23,
+          "existing_expected_final_value": 31,
+          "gold_endings": 966,
+          "model_stop_on_gold_index": 270,
+          "stop_after_expected_value": 18
+        },
+        "weights": "weights.npz",
+        "weights_sha256": "6f5823baae157e3f366ea22e6bf5f551ec6e2ef0669ea8fa6b3521f73ced680c"
+      },
+      {
+        "labels": {
+          "after_model_stop": {
+            "labels": 228,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 0
+          },
+          "depth_0": {
+            "labels": 966,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 966,
+            "same_predicted_pointer_action": 294
+          },
+          "depth_1": {
+            "labels": 966,
+            "matched_but_numerically_stale": 46,
+            "numerically_reachable": 606,
+            "same_predicted_pointer_action": 153
+          },
+          "depth_2": {
+            "labels": 632,
+            "matched_but_numerically_stale": 22,
+            "numerically_reachable": 302,
+            "same_predicted_pointer_action": 55
+          },
+          "depth_3": {
+            "labels": 446,
+            "matched_but_numerically_stale": 18,
+            "numerically_reachable": 149,
+            "same_predicted_pointer_action": 28
+          },
+          "depth_4": {
+            "labels": 256,
+            "matched_but_numerically_stale": 13,
+            "numerically_reachable": 46,
+            "same_predicted_pointer_action": 16
+          },
+          "depth_5": {
+            "labels": 158,
+            "matched_but_numerically_stale": 9,
+            "numerically_reachable": 19,
+            "same_predicted_pointer_action": 10
+          },
+          "depth_6": {
+            "labels": 82,
+            "matched_but_numerically_stale": 2,
+            "numerically_reachable": 4,
+            "same_predicted_pointer_action": 2
+          },
+          "depth_7": {
+            "labels": 35,
+            "matched_but_numerically_stale": 2,
+            "numerically_reachable": 2,
+            "same_predicted_pointer_action": 2
+          },
+          "depth_8": {
+            "labels": 11,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 0
+          },
+          "input_only": {
+            "labels": 1332,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1326,
+            "same_predicted_pointer_action": 327
+          },
+          "overall": {
+            "labels": 3552,
+            "matched_but_numerically_stale": 112,
+            "numerically_reachable": 2094,
+            "same_predicted_pointer_action": 560
+          },
+          "strict_prefix_correct": {
+            "labels": 1313,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1313,
+            "same_predicted_pointer_action": 378
+          },
+          "strict_prefix_departed": {
+            "labels": 2239,
+            "matched_but_numerically_stale": 112,
+            "numerically_reachable": 781,
+            "same_predicted_pointer_action": 182
+          },
+          "uses_register": {
+            "labels": 2220,
+            "matched_but_numerically_stale": 112,
+            "numerically_reachable": 768,
+            "same_predicted_pointer_action": 233
+          }
+        },
+        "seed": 83,
+        "stop": {
+          "complete_strict_prefix": 31,
+          "existing_expected_final_value": 47,
+          "gold_endings": 966,
+          "model_stop_on_gold_index": 372,
+          "stop_after_expected_value": 30
+        },
+        "weights": "neural-triplet-reconciled83-step2400.npz",
+        "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0"
+      },
+      {
+        "labels": {
+          "after_model_stop": {
+            "labels": 308,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 0
+          },
+          "depth_0": {
+            "labels": 966,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 966,
+            "same_predicted_pointer_action": 288
+          },
+          "depth_1": {
+            "labels": 966,
+            "matched_but_numerically_stale": 46,
+            "numerically_reachable": 601,
+            "same_predicted_pointer_action": 139
+          },
+          "depth_2": {
+            "labels": 632,
+            "matched_but_numerically_stale": 29,
+            "numerically_reachable": 281,
+            "same_predicted_pointer_action": 63
+          },
+          "depth_3": {
+            "labels": 446,
+            "matched_but_numerically_stale": 27,
+            "numerically_reachable": 140,
+            "same_predicted_pointer_action": 36
+          },
+          "depth_4": {
+            "labels": 256,
+            "matched_but_numerically_stale": 8,
+            "numerically_reachable": 49,
+            "same_predicted_pointer_action": 13
+          },
+          "depth_5": {
+            "labels": 158,
+            "matched_but_numerically_stale": 4,
+            "numerically_reachable": 17,
+            "same_predicted_pointer_action": 4
+          },
+          "depth_6": {
+            "labels": 82,
+            "matched_but_numerically_stale": 6,
+            "numerically_reachable": 3,
+            "same_predicted_pointer_action": 6
+          },
+          "depth_7": {
+            "labels": 35,
+            "matched_but_numerically_stale": 1,
+            "numerically_reachable": 3,
+            "same_predicted_pointer_action": 1
+          },
+          "depth_8": {
+            "labels": 11,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1,
+            "same_predicted_pointer_action": 0
+          },
+          "input_only": {
+            "labels": 1332,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1321,
+            "same_predicted_pointer_action": 320
+          },
+          "overall": {
+            "labels": 3552,
+            "matched_but_numerically_stale": 121,
+            "numerically_reachable": 2061,
+            "same_predicted_pointer_action": 550
+          },
+          "strict_prefix_correct": {
+            "labels": 1316,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1316,
+            "same_predicted_pointer_action": 372
+          },
+          "strict_prefix_departed": {
+            "labels": 2236,
+            "matched_but_numerically_stale": 121,
+            "numerically_reachable": 745,
+            "same_predicted_pointer_action": 178
+          },
+          "uses_register": {
+            "labels": 2220,
+            "matched_but_numerically_stale": 121,
+            "numerically_reachable": 740,
+            "same_predicted_pointer_action": 230
+          }
+        },
+        "seed": 83,
+        "stop": {
+          "complete_strict_prefix": 22,
+          "existing_expected_final_value": 32,
+          "gold_endings": 966,
+          "model_stop_on_gold_index": 314,
+          "stop_after_expected_value": 21
+        },
+        "weights": "weights.npz",
+        "weights_sha256": "74afdf8251523992e2cd15df9b246532f9e6d8029b5b9ac7581c7cf65813d882"
+      }
+    ],
+    "rows": 966,
+    "scope": "numeric reachability diagnostic on reference pointer slots; does not certify semantic correctness or supply answers",
+    "source_ids_sha256": "c5de62bbfd6fab2cd1901b40c2004b5957fd8d3d4ebcbd362b29a5012ee0857f",
+    "wall_seconds": 8.487093780000578
+  },
+  "train": {
+    "cpu_seconds": 13.87671743,
+    "partition": "train",
+    "results": [
+      {
+        "labels": {
+          "after_model_stop": {
+            "labels": 117,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 0
+          },
+          "depth_0": {
+            "labels": 1200,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1200,
+            "same_predicted_pointer_action": 818
+          },
+          "depth_1": {
+            "labels": 1183,
+            "matched_but_numerically_stale": 93,
+            "numerically_reachable": 991,
+            "same_predicted_pointer_action": 682
+          },
+          "depth_2": {
+            "labels": 896,
+            "matched_but_numerically_stale": 73,
+            "numerically_reachable": 621,
+            "same_predicted_pointer_action": 364
+          },
+          "depth_3": {
+            "labels": 585,
+            "matched_but_numerically_stale": 55,
+            "numerically_reachable": 288,
+            "same_predicted_pointer_action": 158
+          },
+          "depth_4": {
+            "labels": 347,
+            "matched_but_numerically_stale": 32,
+            "numerically_reachable": 110,
+            "same_predicted_pointer_action": 63
+          },
+          "depth_5": {
+            "labels": 181,
+            "matched_but_numerically_stale": 13,
+            "numerically_reachable": 49,
+            "same_predicted_pointer_action": 22
+          },
+          "depth_6": {
+            "labels": 96,
+            "matched_but_numerically_stale": 2,
+            "numerically_reachable": 16,
+            "same_predicted_pointer_action": 2
+          },
+          "depth_7": {
+            "labels": 35,
+            "matched_but_numerically_stale": 2,
+            "numerically_reachable": 2,
+            "same_predicted_pointer_action": 2
+          },
+          "depth_8": {
+            "labels": 12,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 0
+          },
+          "input_only": {
+            "labels": 1742,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1742,
+            "same_predicted_pointer_action": 1046
+          },
+          "overall": {
+            "labels": 4535,
+            "matched_but_numerically_stale": 270,
+            "numerically_reachable": 3277,
+            "same_predicted_pointer_action": 2111
+          },
+          "strict_prefix_correct": {
+            "labels": 2563,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 2563,
+            "same_predicted_pointer_action": 1631
+          },
+          "strict_prefix_departed": {
+            "labels": 1972,
+            "matched_but_numerically_stale": 270,
+            "numerically_reachable": 714,
+            "same_predicted_pointer_action": 480
+          },
+          "uses_register": {
+            "labels": 2793,
+            "matched_but_numerically_stale": 270,
+            "numerically_reachable": 1535,
+            "same_predicted_pointer_action": 1065
+          }
+        },
+        "seed": 37,
+        "stop": {
+          "complete_strict_prefix": 268,
+          "existing_expected_final_value": 290,
+          "gold_endings": 1200,
+          "model_stop_on_gold_index": 651,
+          "stop_after_expected_value": 260
+        },
+        "weights": "neural-triplet-reconciled37-step2400.npz",
+        "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178"
+      },
+      {
+        "labels": {
+          "after_model_stop": {
+            "labels": 164,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 0
+          },
+          "depth_0": {
+            "labels": 1200,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1200,
+            "same_predicted_pointer_action": 817
+          },
+          "depth_1": {
+            "labels": 1183,
+            "matched_but_numerically_stale": 93,
+            "numerically_reachable": 993,
+            "same_predicted_pointer_action": 654
+          },
+          "depth_2": {
+            "labels": 896,
+            "matched_but_numerically_stale": 99,
+            "numerically_reachable": 595,
+            "same_predicted_pointer_action": 369
+          },
+          "depth_3": {
+            "labels": 585,
+            "matched_but_numerically_stale": 65,
+            "numerically_reachable": 271,
+            "same_predicted_pointer_action": 165
+          },
+          "depth_4": {
+            "labels": 347,
+            "matched_but_numerically_stale": 34,
+            "numerically_reachable": 105,
+            "same_predicted_pointer_action": 68
+          },
+          "depth_5": {
+            "labels": 181,
+            "matched_but_numerically_stale": 15,
+            "numerically_reachable": 49,
+            "same_predicted_pointer_action": 25
+          },
+          "depth_6": {
+            "labels": 96,
+            "matched_but_numerically_stale": 8,
+            "numerically_reachable": 17,
+            "same_predicted_pointer_action": 8
+          },
+          "depth_7": {
+            "labels": 35,
+            "matched_but_numerically_stale": 3,
+            "numerically_reachable": 1,
+            "same_predicted_pointer_action": 3
+          },
+          "depth_8": {
+            "labels": 12,
+            "matched_but_numerically_stale": 4,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 4
+          },
+          "input_only": {
+            "labels": 1742,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1742,
+            "same_predicted_pointer_action": 1041
+          },
+          "overall": {
+            "labels": 4535,
+            "matched_but_numerically_stale": 321,
+            "numerically_reachable": 3231,
+            "same_predicted_pointer_action": 2113
+          },
+          "strict_prefix_correct": {
+            "labels": 2520,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 2520,
+            "same_predicted_pointer_action": 1585
+          },
+          "strict_prefix_departed": {
+            "labels": 2015,
+            "matched_but_numerically_stale": 321,
+            "numerically_reachable": 711,
+            "same_predicted_pointer_action": 528
+          },
+          "uses_register": {
+            "labels": 2793,
+            "matched_but_numerically_stale": 321,
+            "numerically_reachable": 1489,
+            "same_predicted_pointer_action": 1072
+          }
+        },
+        "seed": 37,
+        "stop": {
+          "complete_strict_prefix": 265,
+          "existing_expected_final_value": 277,
+          "gold_endings": 1200,
+          "model_stop_on_gold_index": 596,
+          "stop_after_expected_value": 241
+        },
+        "weights": "weights.npz",
+        "weights_sha256": "6f5823baae157e3f366ea22e6bf5f551ec6e2ef0669ea8fa6b3521f73ced680c"
+      },
+      {
+        "labels": {
+          "after_model_stop": {
+            "labels": 79,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 0
+          },
+          "depth_0": {
+            "labels": 1200,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1200,
+            "same_predicted_pointer_action": 780
+          },
+          "depth_1": {
+            "labels": 1183,
+            "matched_but_numerically_stale": 91,
+            "numerically_reachable": 982,
+            "same_predicted_pointer_action": 675
+          },
+          "depth_2": {
+            "labels": 896,
+            "matched_but_numerically_stale": 74,
+            "numerically_reachable": 623,
+            "same_predicted_pointer_action": 363
+          },
+          "depth_3": {
+            "labels": 585,
+            "matched_but_numerically_stale": 81,
+            "numerically_reachable": 271,
+            "same_predicted_pointer_action": 171
+          },
+          "depth_4": {
+            "labels": 347,
+            "matched_but_numerically_stale": 43,
+            "numerically_reachable": 109,
+            "same_predicted_pointer_action": 79
+          },
+          "depth_5": {
+            "labels": 181,
+            "matched_but_numerically_stale": 14,
+            "numerically_reachable": 51,
+            "same_predicted_pointer_action": 22
+          },
+          "depth_6": {
+            "labels": 96,
+            "matched_but_numerically_stale": 8,
+            "numerically_reachable": 14,
+            "same_predicted_pointer_action": 9
+          },
+          "depth_7": {
+            "labels": 35,
+            "matched_but_numerically_stale": 2,
+            "numerically_reachable": 3,
+            "same_predicted_pointer_action": 2
+          },
+          "depth_8": {
+            "labels": 12,
+            "matched_but_numerically_stale": 2,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 2
+          },
+          "input_only": {
+            "labels": 1742,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1741,
+            "same_predicted_pointer_action": 1033
+          },
+          "overall": {
+            "labels": 4535,
+            "matched_but_numerically_stale": 315,
+            "numerically_reachable": 3253,
+            "same_predicted_pointer_action": 2103
+          },
+          "strict_prefix_correct": {
+            "labels": 2493,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 2493,
+            "same_predicted_pointer_action": 1552
+          },
+          "strict_prefix_departed": {
+            "labels": 2042,
+            "matched_but_numerically_stale": 315,
+            "numerically_reachable": 760,
+            "same_predicted_pointer_action": 551
+          },
+          "uses_register": {
+            "labels": 2793,
+            "matched_but_numerically_stale": 315,
+            "numerically_reachable": 1512,
+            "same_predicted_pointer_action": 1070
+          }
+        },
+        "seed": 83,
+        "stop": {
+          "complete_strict_prefix": 259,
+          "existing_expected_final_value": 273,
+          "gold_endings": 1200,
+          "model_stop_on_gold_index": 680,
+          "stop_after_expected_value": 237
+        },
+        "weights": "neural-triplet-reconciled83-step2400.npz",
+        "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0"
+      },
+      {
+        "labels": {
+          "after_model_stop": {
+            "labels": 184,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 0
+          },
+          "depth_0": {
+            "labels": 1200,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1200,
+            "same_predicted_pointer_action": 812
+          },
+          "depth_1": {
+            "labels": 1183,
+            "matched_but_numerically_stale": 82,
+            "numerically_reachable": 999,
+            "same_predicted_pointer_action": 706
+          },
+          "depth_2": {
+            "labels": 896,
+            "matched_but_numerically_stale": 77,
+            "numerically_reachable": 625,
+            "same_predicted_pointer_action": 358
+          },
+          "depth_3": {
+            "labels": 585,
+            "matched_but_numerically_stale": 67,
+            "numerically_reachable": 292,
+            "same_predicted_pointer_action": 170
+          },
+          "depth_4": {
+            "labels": 347,
+            "matched_but_numerically_stale": 35,
+            "numerically_reachable": 114,
+            "same_predicted_pointer_action": 71
+          },
+          "depth_5": {
+            "labels": 181,
+            "matched_but_numerically_stale": 9,
+            "numerically_reachable": 52,
+            "same_predicted_pointer_action": 18
+          },
+          "depth_6": {
+            "labels": 96,
+            "matched_but_numerically_stale": 4,
+            "numerically_reachable": 14,
+            "same_predicted_pointer_action": 6
+          },
+          "depth_7": {
+            "labels": 35,
+            "matched_but_numerically_stale": 3,
+            "numerically_reachable": 4,
+            "same_predicted_pointer_action": 3
+          },
+          "depth_8": {
+            "labels": 12,
+            "matched_but_numerically_stale": 3,
+            "numerically_reachable": 0,
+            "same_predicted_pointer_action": 3
+          },
+          "input_only": {
+            "labels": 1742,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 1739,
+            "same_predicted_pointer_action": 1056
+          },
+          "overall": {
+            "labels": 4535,
+            "matched_but_numerically_stale": 280,
+            "numerically_reachable": 3300,
+            "same_predicted_pointer_action": 2147
+          },
+          "strict_prefix_correct": {
+            "labels": 2576,
+            "matched_but_numerically_stale": 0,
+            "numerically_reachable": 2576,
+            "same_predicted_pointer_action": 1637
+          },
+          "strict_prefix_departed": {
+            "labels": 1959,
+            "matched_but_numerically_stale": 280,
+            "numerically_reachable": 724,
+            "same_predicted_pointer_action": 510
+          },
+          "uses_register": {
+            "labels": 2793,
+            "matched_but_numerically_stale": 280,
+            "numerically_reachable": 1561,
+            "same_predicted_pointer_action": 1091
+          }
+        },
+        "seed": 83,
+        "stop": {
+          "complete_strict_prefix": 261,
+          "existing_expected_final_value": 267,
+          "gold_endings": 1200,
+          "model_stop_on_gold_index": 568,
+          "stop_after_expected_value": 235
+        },
+        "weights": "weights.npz",
+        "weights_sha256": "74afdf8251523992e2cd15df9b246532f9e6d8029b5b9ac7581c7cf65813d882"
+      }
+    ],
+    "rows": 1200,
+    "scope": "numeric reachability diagnostic on reference pointer slots; does not certify semantic correctness or supply answers",
+    "source_ids_sha256": "7d898facb827a6c6c19eb8e027d4ee176a6362a98f6951a0eb060e8bd167ec2f",
+    "wall_seconds": 8.797151205002592
+  }
+}
