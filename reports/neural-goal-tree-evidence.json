@@ -1,0 +1,948 @@
+{
+  "checkpoint_validation": "exact four model weights, AdamW state, metadata and history",
+  "evaluation": [
+    {
+      "cpu_seconds": 15.707185420999998,
+      "gsm_test_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+      "held_program_sha256": "55b587980c0bb82439e89ad4d3584b786e1a3cae6a01dc1b76f4c927c92042aa",
+      "pass_seed_gate": false,
+      "peak_rss_mib": 246.90625,
+      "relations_sha256": "8f95d87511098edd51486bbe58e4a599ca32394610d05123bb6eb1bc774d56a8",
+      "results": {
+        "parent": {
+          "config": {
+            "architecture": "goal-tree-v0",
+            "batch": 32,
+            "lr": 0.001,
+            "optimizer": "AdamW",
+            "params": 352005,
+            "pinned_train_sha256": "f738b42166cd3cc9c686de05552e3f9c59181a7864c884b08f50f82186d6faa0",
+            "route": "parent",
+            "seed": 37,
+            "train_rows": 1601,
+            "vocabulary": "questions of checked fit only",
+            "width": 64
+          },
+          "scores": {
+            "gsm": {
+              "correct_answer": 23,
+              "correct_answer_indices": [
+                28,
+                52,
+                55,
+                59,
+                149,
+                335,
+                352,
+                372,
+                538,
+                588,
+                663,
+                677,
+                755,
+                932,
+                975,
+                983,
+                990,
+                1034,
+                1054,
+                1148,
+                1163,
+                1185,
+                1232
+              ],
+              "correct_root_operator": 0,
+              "entered_planner": 1305,
+              "exact_tree": 0,
+              "exact_tree_indices": [],
+              "predicted_operations": {
+                "1": 262,
+                "2": 646,
+                "3": 296,
+                "4": 55,
+                "5": 34,
+                "6": 8,
+                "7": 2,
+                "8": 2
+              },
+              "route_status": {
+                "finished": 936,
+                "invalid_or_unsupported": 369,
+                "outside_text_scope": 14
+              },
+              "rows": 1319
+            },
+            "held": {
+              "correct_answer": 10,
+              "correct_answer_indices": [
+                8,
+                35,
+                100,
+                112,
+                175,
+                181,
+                189,
+                226,
+                265,
+                280
+              ],
+              "correct_root_operator": 158,
+              "entered_planner": 362,
+              "exact_tree": 5,
+              "exact_tree_indices": [
+                100,
+                175,
+                226,
+                265,
+                280
+              ],
+              "predicted_operations": {
+                "1": 69,
+                "2": 204,
+                "3": 73,
+                "4": 11,
+                "5": 2,
+                "6": 2,
+                "8": 1
+              },
+              "route_status": {
+                "finished": 284,
+                "invalid_or_unsupported": 78
+              },
+              "rows": 362
+            },
+            "relations": {
+              "correct_answer": 1,
+              "correct_answer_indices": [
+                7
+              ],
+              "correct_pairs": 0,
+              "correct_root_operator": 14,
+              "entered_planner": 24,
+              "exact_tree": 0,
+              "exact_tree_indices": [],
+              "exact_tree_pairs": 0,
+              "predicted_operations": {
+                "1": 6,
+                "2": 9,
+                "3": 9
+              },
+              "route_status": {
+                "finished": 23,
+                "invalid_or_unsupported": 1
+              },
+              "rows": 24
+            }
+          },
+          "weights_sha256": "e7553f85b6bc62d67e44b13edc6f785bd4a61760223c5d5b0b0fd06654938931"
+        },
+        "previous": {
+          "config": {
+            "architecture": "goal-tree-v0",
+            "batch": 32,
+            "lr": 0.001,
+            "optimizer": "AdamW",
+            "params": 352005,
+            "pinned_train_sha256": "f738b42166cd3cc9c686de05552e3f9c59181a7864c884b08f50f82186d6faa0",
+            "route": "previous",
+            "seed": 37,
+            "train_rows": 1601,
+            "vocabulary": "questions of checked fit only",
+            "width": 64
+          },
+          "scores": {
+            "gsm": {
+              "correct_answer": 28,
+              "correct_answer_indices": [
+                3,
+                31,
+                40,
+                52,
+                112,
+                170,
+                222,
+                224,
+                352,
+                435,
+                492,
+                522,
+                579,
+                663,
+                708,
+                799,
+                835,
+                863,
+                957,
+                959,
+                975,
+                978,
+                1054,
+                1134,
+                1146,
+                1148,
+                1163,
+                1222
+              ],
+              "correct_root_operator": 0,
+              "entered_planner": 1305,
+              "exact_tree": 0,
+              "exact_tree_indices": [],
+              "predicted_operations": {
+                "2": 782,
+                "3": 437,
+                "4": 63,
+                "5": 16,
+                "6": 5,
+                "7": 1,
+                "8": 1
+              },
+              "route_status": {
+                "finished": 917,
+                "invalid_or_unsupported": 388,
+                "outside_text_scope": 14
+              },
+              "rows": 1319
+            },
+            "held": {
+              "correct_answer": 8,
+              "correct_answer_indices": [
+                100,
+                171,
+                182,
+                208,
+                265,
+                280,
+                303,
+                318
+              ],
+              "correct_root_operator": 165,
+              "entered_planner": 362,
+              "exact_tree": 6,
+              "exact_tree_indices": [
+                100,
+                171,
+                208,
+                265,
+                280,
+                318
+              ],
+              "predicted_operations": {
+                "2": 234,
+                "3": 111,
+                "4": 14,
+                "5": 3
+              },
+              "route_status": {
+                "finished": 265,
+                "invalid_or_unsupported": 97
+              },
+              "rows": 362
+            },
+            "relations": {
+              "correct_answer": 0,
+              "correct_answer_indices": [],
+              "correct_pairs": 0,
+              "correct_root_operator": 10,
+              "entered_planner": 24,
+              "exact_tree": 0,
+              "exact_tree_indices": [],
+              "exact_tree_pairs": 0,
+              "predicted_operations": {
+                "2": 13,
+                "3": 11
+              },
+              "route_status": {
+                "finished": 16,
+                "invalid_or_unsupported": 8
+              },
+              "rows": 24
+            }
+          },
+          "weights_sha256": "12ec307345d93c7aad8cc461e651fa3c4f96ad883e7b693e9983800ada469624"
+        }
+      },
+      "seed": 37,
+      "wall_seconds": 9.804569408999669
+    },
+    {
+      "cpu_seconds": 16.405980597,
+      "gsm_test_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+      "held_program_sha256": "55b587980c0bb82439e89ad4d3584b786e1a3cae6a01dc1b76f4c927c92042aa",
+      "pass_seed_gate": false,
+      "peak_rss_mib": 246.5390625,
+      "relations_sha256": "8f95d87511098edd51486bbe58e4a599ca32394610d05123bb6eb1bc774d56a8",
+      "results": {
+        "parent": {
+          "config": {
+            "architecture": "goal-tree-v0",
+            "batch": 32,
+            "lr": 0.001,
+            "optimizer": "AdamW",
+            "params": 352005,
+            "pinned_train_sha256": "f738b42166cd3cc9c686de05552e3f9c59181a7864c884b08f50f82186d6faa0",
+            "route": "parent",
+            "seed": 83,
+            "train_rows": 1601,
+            "vocabulary": "questions of checked fit only",
+            "width": 64
+          },
+          "scores": {
+            "gsm": {
+              "correct_answer": 22,
+              "correct_answer_indices": [
+                52,
+                55,
+                59,
+                83,
+                113,
+                117,
+                164,
+                200,
+                435,
+                453,
+                469,
+                486,
+                612,
+                677,
+                697,
+                819,
+                845,
+                1063,
+                1163,
+                1250,
+                1291,
+                1307
+              ],
+              "correct_root_operator": 0,
+              "entered_planner": 1305,
+              "exact_tree": 0,
+              "exact_tree_indices": [],
+              "predicted_operations": {
+                "1": 255,
+                "2": 728,
+                "3": 204,
+                "4": 54,
+                "5": 40,
+                "6": 12,
+                "7": 7,
+                "8": 5
+              },
+              "route_status": {
+                "finished": 960,
+                "invalid_or_unsupported": 345,
+                "outside_text_scope": 14
+              },
+              "rows": 1319
+            },
+            "held": {
+              "correct_answer": 7,
+              "correct_answer_indices": [
+                86,
+                100,
+                171,
+                211,
+                222,
+                324,
+                352
+              ],
+              "correct_root_operator": 163,
+              "entered_planner": 362,
+              "exact_tree": 5,
+              "exact_tree_indices": [
+                86,
+                100,
+                171,
+                211,
+                352
+              ],
+              "predicted_operations": {
+                "1": 108,
+                "2": 179,
+                "3": 47,
+                "4": 9,
+                "5": 14,
+                "6": 2,
+                "8": 3
+              },
+              "route_status": {
+                "finished": 306,
+                "invalid_or_unsupported": 56
+              },
+              "rows": 362
+            },
+            "relations": {
+              "correct_answer": 0,
+              "correct_answer_indices": [],
+              "correct_pairs": 0,
+              "correct_root_operator": 13,
+              "entered_planner": 24,
+              "exact_tree": 0,
+              "exact_tree_indices": [],
+              "exact_tree_pairs": 0,
+              "predicted_operations": {
+                "1": 6,
+                "2": 11,
+                "3": 7
+              },
+              "route_status": {
+                "finished": 24
+              },
+              "rows": 24
+            }
+          },
+          "weights_sha256": "30dbbe674d8b02a209542dd48aee1d8b03086e0082f72834e122061de88a4654"
+        },
+        "previous": {
+          "config": {
+            "architecture": "goal-tree-v0",
+            "batch": 32,
+            "lr": 0.001,
+            "optimizer": "AdamW",
+            "params": 352005,
+            "pinned_train_sha256": "f738b42166cd3cc9c686de05552e3f9c59181a7864c884b08f50f82186d6faa0",
+            "route": "previous",
+            "seed": 83,
+            "train_rows": 1601,
+            "vocabulary": "questions of checked fit only",
+            "width": 64
+          },
+          "scores": {
+            "gsm": {
+              "correct_answer": 30,
+              "correct_answer_indices": [
+                3,
+                59,
+                105,
+                112,
+                117,
+                127,
+                131,
+                164,
+                182,
+                253,
+                402,
+                435,
+                469,
+                492,
+                507,
+                579,
+                654,
+                685,
+                697,
+                740,
+                817,
+                824,
+                863,
+                975,
+                1042,
+                1054,
+                1142,
+                1163,
+                1194,
+                1250
+              ],
+              "correct_root_operator": 0,
+              "entered_planner": 1305,
+              "exact_tree": 0,
+              "exact_tree_indices": [],
+              "predicted_operations": {
+                "1": 3,
+                "2": 829,
+                "3": 357,
+                "4": 72,
+                "5": 31,
+                "6": 7,
+                "7": 6
+              },
+              "route_status": {
+                "finished": 945,
+                "invalid_or_unsupported": 360,
+                "outside_text_scope": 14
+              },
+              "rows": 1319
+            },
+            "held": {
+              "correct_answer": 8,
+              "correct_answer_indices": [
+                62,
+                66,
+                100,
+                109,
+                137,
+                171,
+                226,
+                303
+              ],
+              "correct_root_operator": 158,
+              "entered_planner": 362,
+              "exact_tree": 6,
+              "exact_tree_indices": [
+                62,
+                66,
+                100,
+                137,
+                171,
+                226
+              ],
+              "predicted_operations": {
+                "1": 1,
+                "2": 271,
+                "3": 66,
+                "4": 13,
+                "5": 9,
+                "6": 2
+              },
+              "route_status": {
+                "finished": 286,
+                "invalid_or_unsupported": 76
+              },
+              "rows": 362
+            },
+            "relations": {
+              "correct_answer": 0,
+              "correct_answer_indices": [],
+              "correct_pairs": 0,
+              "correct_root_operator": 7,
+              "entered_planner": 24,
+              "exact_tree": 0,
+              "exact_tree_indices": [],
+              "exact_tree_pairs": 0,
+              "predicted_operations": {
+                "2": 15,
+                "3": 9
+              },
+              "route_status": {
+                "finished": 23,
+                "invalid_or_unsupported": 1
+              },
+              "rows": 24
+            }
+          },
+          "weights_sha256": "ef379e62b1be63cf8105bf4d03e1387ba5b03e5208887429646acab33ada63cf"
+        }
+      },
+      "seed": 83,
+      "wall_seconds": 10.36822859500171
+    }
+  ],
+  "full_suite": {
+    "passed": true,
+    "seconds": 8.014,
+    "tests": 616
+  },
+  "queue": [
+    {
+      "event": "policy",
+      "logical_cpu_budget": 8,
+      "max_heavy": 2,
+      "reserve_mib": 1536,
+      "time_unix": 1796708555.430554
+    },
+    {
+      "event": "start",
+      "heavy": 1,
+      "job": "goal-tree-37-parent",
+      "mem_available_mib": 8853,
+      "threads": 1,
+      "time_unix": 1796708555.4338539
+    },
+    {
+      "event": "start",
+      "heavy": 2,
+      "job": "goal-tree-37-previous",
+      "mem_available_mib": 8853,
+      "threads": 1,
+      "time_unix": 1796708555.4367752
+    },
+    {
+      "event": "queue_appended",
+      "jobs": 98,
+      "time_unix": 1796708577.1909966
+    },
+    {
+      "event": "complete",
+      "job": "goal-tree-37-parent",
+      "peak_rss_mib": 308,
+      "threads": 1,
+      "time_unix": 1796708616.142859
+    },
+    {
+      "event": "start",
+      "heavy": 2,
+      "job": "goal-tree-83-parent",
+      "mem_available_mib": 8627,
+      "threads": 1,
+      "time_unix": 1796708616.1482112
+    },
+    {
+      "event": "complete",
+      "job": "goal-tree-37-previous",
+      "peak_rss_mib": 306,
+      "threads": 1,
+      "time_unix": 1796708617.2022004
+    },
+    {
+      "event": "start",
+      "heavy": 2,
+      "job": "goal-tree-83-previous",
+      "mem_available_mib": 8690,
+      "threads": 1,
+      "time_unix": 1796708617.211322
+    },
+    {
+      "event": "complete",
+      "job": "goal-tree-83-parent",
+      "peak_rss_mib": 308,
+      "threads": 1,
+      "time_unix": 1796708678.5895042
+    },
+    {
+      "event": "start",
+      "heavy": 2,
+      "job": "goal-tree-external-37",
+      "mem_available_mib": 8620,
+      "threads": 2,
+      "time_unix": 1796708678.5972939
+    },
+    {
+      "event": "complete",
+      "job": "goal-tree-83-previous",
+      "peak_rss_mib": 308,
+      "threads": 1,
+      "time_unix": 1796708679.999865
+    },
+    {
+      "event": "start",
+      "heavy": 2,
+      "job": "goal-tree-external-83",
+      "mem_available_mib": 8692,
+      "threads": 2,
+      "time_unix": 1796708680.00687
+    },
+    {
+      "event": "complete",
+      "job": "goal-tree-external-37",
+      "peak_rss_mib": 247,
+      "threads": 2,
+      "time_unix": 1796708690.1810012
+    },
+    {
+      "event": "complete",
+      "job": "goal-tree-external-83",
+      "peak_rss_mib": 247,
+      "threads": 2,
+      "time_unix": 1796708691.94112
+    },
+    {
+      "counts": {
+        "complete": 97,
+        "failed": 1,
+        "pending": 0,
+        "running": 0
+      },
+      "event": "leave",
+      "time_unix": 1796708691.9455497
+    }
+  ],
+  "route_diagnosis": {
+    "held_rows": 362,
+    "oracle_either_tree": [
+      {
+        "both": 3,
+        "either": 8,
+        "parent": 5,
+        "previous": 6,
+        "seed": 37
+      },
+      {
+        "both": 2,
+        "either": 9,
+        "parent": 5,
+        "previous": 6,
+        "seed": 83
+      }
+    ],
+    "results": {
+      "37:parent": {
+        "correct_rows": [
+          2021,
+          3502,
+          4615,
+          5394,
+          5665
+        ],
+        "counts": {
+          "both_children_at_correct_root": 5,
+          "neither_child_at_correct_root": 96,
+          "one_child_at_correct_root": 57,
+          "predict_repeated_in_distinct_rows": 115,
+          "reference_distinct_leaf_rows": 194,
+          "root_correct": 158
+        }
+      },
+      "37:previous": {
+        "correct_rows": [
+          2021,
+          3439,
+          4263,
+          5394,
+          5665,
+          6401
+        ],
+        "counts": {
+          "both_children_at_correct_root": 6,
+          "neither_child_at_correct_root": 97,
+          "one_child_at_correct_root": 62,
+          "predict_repeated_in_distinct_rows": 132,
+          "reference_distinct_leaf_rows": 194,
+          "root_correct": 165
+        }
+      },
+      "83:parent": {
+        "correct_rows": [
+          1871,
+          2021,
+          3439,
+          4317,
+          7256
+        ],
+        "counts": {
+          "both_children_at_correct_root": 5,
+          "neither_child_at_correct_root": 86,
+          "one_child_at_correct_root": 72,
+          "predict_repeated_in_distinct_rows": 105,
+          "reference_distinct_leaf_rows": 194,
+          "root_correct": 163
+        }
+      },
+      "83:previous": {
+        "correct_rows": [
+          1288,
+          1360,
+          2021,
+          2675,
+          3439,
+          4615
+        ],
+        "counts": {
+          "both_children_at_correct_root": 6,
+          "neither_child_at_correct_root": 95,
+          "one_child_at_correct_root": 57,
+          "predict_repeated_in_distinct_rows": 125,
+          "reference_distinct_leaf_rows": 194,
+          "root_correct": 158
+        }
+      }
+    }
+  },
+  "training": [
+    {
+      "config": {
+        "architecture": "goal-tree-v0",
+        "batch": 32,
+        "lr": 0.001,
+        "optimizer": "AdamW",
+        "params": 352005,
+        "pinned_train_sha256": "f738b42166cd3cc9c686de05552e3f9c59181a7864c884b08f50f82186d6faa0",
+        "route": "previous",
+        "seed": 37,
+        "train_rows": 1601,
+        "vocabulary": "questions of checked fit only",
+        "width": 64
+      },
+      "cpu_seconds": 54.69011294,
+      "elapsed_total_seconds": 59.8094701350019,
+      "history": [
+        {
+          "loss": 2.2038702964782715,
+          "step": 100
+        },
+        {
+          "loss": 1.9943751096725464,
+          "step": 200
+        },
+        {
+          "loss": 1.8032649755477905,
+          "step": 300
+        },
+        {
+          "loss": 1.7091336250305176,
+          "step": 400
+        },
+        {
+          "loss": 1.372269630432129,
+          "step": 500
+        },
+        {
+          "loss": 1.0365512371063232,
+          "step": 600
+        },
+        {
+          "loss": 1.1165690422058105,
+          "step": 700
+        }
+      ],
+      "peak_rss_mib": 308.62109375,
+      "starting_step": 0,
+      "steps": 700,
+      "wall_seconds": 54.781986286001484,
+      "weights_sha256": "12ec307345d93c7aad8cc461e651fa3c4f96ad883e7b693e9983800ada469624"
+    },
+    {
+      "config": {
+        "architecture": "goal-tree-v0",
+        "batch": 32,
+        "lr": 0.001,
+        "optimizer": "AdamW",
+        "params": 352005,
+        "pinned_train_sha256": "f738b42166cd3cc9c686de05552e3f9c59181a7864c884b08f50f82186d6faa0",
+        "route": "parent",
+        "seed": 37,
+        "train_rows": 1601,
+        "vocabulary": "questions of checked fit only",
+        "width": 64
+      },
+      "cpu_seconds": 53.529631198000004,
+      "elapsed_total_seconds": 58.552319803999126,
+      "history": [
+        {
+          "loss": 2.114799737930298,
+          "step": 100
+        },
+        {
+          "loss": 1.9286917448043823,
+          "step": 200
+        },
+        {
+          "loss": 1.6802170276641846,
+          "step": 300
+        },
+        {
+          "loss": 1.6270639896392822,
+          "step": 400
+        },
+        {
+          "loss": 1.3340997695922852,
+          "step": 500
+        },
+        {
+          "loss": 1.003309965133667,
+          "step": 600
+        },
+        {
+          "loss": 1.0298651456832886,
+          "step": 700
+        }
+      ],
+      "peak_rss_mib": 308.31640625,
+      "starting_step": 0,
+      "steps": 700,
+      "wall_seconds": 53.596604810001736,
+      "weights_sha256": "e7553f85b6bc62d67e44b13edc6f785bd4a61760223c5d5b0b0fd06654938931"
+    },
+    {
+      "config": {
+        "architecture": "goal-tree-v0",
+        "batch": 32,
+        "lr": 0.001,
+        "optimizer": "AdamW",
+        "params": 352005,
+        "pinned_train_sha256": "f738b42166cd3cc9c686de05552e3f9c59181a7864c884b08f50f82186d6faa0",
+        "route": "previous",
+        "seed": 83,
+        "train_rows": 1601,
+        "vocabulary": "questions of checked fit only",
+        "width": 64
+      },
+      "cpu_seconds": 56.125167581,
+      "elapsed_total_seconds": 60.7887904349991,
+      "history": [
+        {
+          "loss": 2.038343667984009,
+          "step": 100
+        },
+        {
+          "loss": 1.9162746667861938,
+          "step": 200
+        },
+        {
+          "loss": 1.817725419998169,
+          "step": 300
+        },
+        {
+          "loss": 1.4788973331451416,
+          "step": 400
+        },
+        {
+          "loss": 1.5068976879119873,
+          "step": 500
+        },
+        {
+          "loss": 1.2109041213989258,
+          "step": 600
+        },
+        {
+          "loss": 0.9191197156906128,
+          "step": 700
+        }
+      ],
+      "peak_rss_mib": 308.47265625,
+      "starting_step": 0,
+      "steps": 700,
+      "wall_seconds": 56.19282543400186,
+      "weights_sha256": "ef379e62b1be63cf8105bf4d03e1387ba5b03e5208887429646acab33ada63cf"
+    },
+    {
+      "config": {
+        "architecture": "goal-tree-v0",
+        "batch": 32,
+        "lr": 0.001,
+        "optimizer": "AdamW",
+        "params": 352005,
+        "pinned_train_sha256": "f738b42166cd3cc9c686de05552e3f9c59181a7864c884b08f50f82186d6faa0",
+        "route": "parent",
+        "seed": 83,
+        "train_rows": 1601,
+        "vocabulary": "questions of checked fit only",
+        "width": 64
+      },
+      "cpu_seconds": 55.639933625,
+      "elapsed_total_seconds": 60.62304684400078,
+      "history": [
+        {
+          "loss": 2.016329526901245,
+          "step": 100
+        },
+        {
+          "loss": 1.9456583261489868,
+          "step": 200
+        },
+        {
+          "loss": 1.7080869674682617,
+          "step": 300
+        },
+        {
+          "loss": 1.4186320304870605,
+          "step": 400
+        },
+        {
+          "loss": 1.4388964176177979,
+          "step": 500
+        },
+        {
+          "loss": 1.1242618560791016,
+          "step": 600
+        },
+        {
+          "loss": 0.9166992902755737,
+          "step": 700
+        }
+      ],
+      "peak_rss_mib": 307.70703125,
+      "starting_step": 0,
+      "steps": 700,
+      "wall_seconds": 55.69985393400202,
+      "weights_sha256": "30dbbe674d8b02a209542dd48aee1d8b03086e0082f72834e122061de88a4654"
+    }
+  ]
+}
