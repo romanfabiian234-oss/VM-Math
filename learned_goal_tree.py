@@ -127,7 +127,7 @@ class GoalTree(nn.Module):
         return torch.stack(logits,1),torch.stack(pointers,1)
 
     @torch.inference_mode()
-    def free(self,token,positions,visible):
+    def free(self,token,positions,visible,*,repeat_penalty=0.):
         context,start=self.encode(token,positions,visible)
         b=len(token)
         stack=[[(0,0)] for _ in range(b)]
@@ -135,6 +135,8 @@ class GoalTree(nn.Module):
         states=[start]
         actions=[torch.full((b,),START)]
         counts=[0]*b
+        if not 0.<=repeat_penalty<=1.: raise ValueError("bounded repeat diagnostic")
+        used=torch.zeros_like(visible)
         idx=torch.arange(b)
         for j in range(2*CAP+1):
             if not any(stack): break
@@ -144,6 +146,8 @@ class GoalTree(nn.Module):
             role=torch.tensor([r for _,r in ids])
             prev=torch.stack(actions,1)[idx,route]
             h,o,l=self.step(context,torch.stack(states,1)[idx,route],prev,role)
+            if repeat_penalty:
+                l=l-repeat_penalty*used
             chosen=o.argmax(-1)
             if j==0:
                 chosen=o[:,:4].argmax(-1)
@@ -152,7 +156,10 @@ class GoalTree(nn.Module):
                     continue
                 if counts[k]==CAP: chosen[k]=LEAF
                 v=int(chosen[k])
-                trace[k].append((v,int(l[k].argmax()) if v==LEAF else None))
+                pos=int(l[k].argmax()) if v==LEAF else None
+                trace[k].append((v,pos))
+                if repeat_penalty and pos is not None:
+                    used[k,pos]=True
                 if v!=LEAF:
                     counts[k]+=1
                     stack[k].extend(((j+1,2),(j+1,1)))

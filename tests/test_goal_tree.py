@@ -19,6 +19,18 @@ class GoalTreeTest(unittest.TestCase):
                 self.assertEqual(len(program),10)
                 self.assertEqual(t[1],0)
 
+    def test_soft_repeat_only_changes_a_tied_familiar_pointer(self):
+        x,p,m=batch_inputs([([2,3,4],[1,2])])
+        n=GoalTree(6,"previous",16).eval()
+        with torch.no_grad():
+            for t in n.parameters(): t.zero_()
+            n.operator.bias[4]=1.
+        a=n.free(x,p,m)[0]
+        b=n.free(x,p,m,repeat_penalty=.75)[0]
+        self.assertEqual(a,[(0,None),(4,0),(4,0)])
+        self.assertEqual(b,[(0,None),(4,0),(4,1)])
+        self.assertEqual(n.free(x,p,m,repeat_penalty=0.)[0],a)
+
     def test_same_root_scores_and_parameter_shapes(self):
         x,p,m=batch_inputs([([2,3,4,5],[1,2,3])])
         t=("operator",1,("operator",0,("number",(1,)),("number",(0,))),("number",(2,)))
