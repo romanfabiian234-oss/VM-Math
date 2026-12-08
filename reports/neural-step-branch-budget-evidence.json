@@ -1,0 +1,829 @@
+{
+  "runs": [
+    {
+      "config": {
+        "seed": 37,
+        "base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+        "train_ids": "253acfde5cafcfdc99aa369fcf22bed8058c620ff17e314faf830c0bf1b5f958",
+        "held_ids": "c5de62bbfd6fab2cd1901b40c2004b5957fd8d3d4ebcbd362b29a5012ee0857f"
+      },
+      "train": {
+        "rows": 1600,
+        "excluded": 0,
+        "baseline": 316,
+        "baseline_pairs": null,
+        "availability": [
+          1600,
+          1600,
+          1599
+        ],
+        "new_answers": [
+          60,
+          63,
+          86
+        ],
+        "first_only_oracle": 376,
+        "any_oracle": 516,
+        "additional_later_unique": 140,
+        "complete_reference_base": 329,
+        "complete_reference_new": [
+          34,
+          49,
+          69
+        ],
+        "same_budget_first": {
+          "correct": 325,
+          "gained": 10,
+          "lost": 1,
+          "evaluated": 400,
+          "accepted": 38,
+          "steps": [
+            400,
+            0,
+            0
+          ],
+          "paired": null
+        },
+        "same_budget_dynamic": {
+          "correct": 330,
+          "gained": 16,
+          "lost": 2,
+          "evaluated": 400,
+          "accepted": 55,
+          "steps": [
+            67,
+            131,
+            202
+          ],
+          "paired": null
+        }
+      },
+      "held": {
+        "rows": 966,
+        "excluded": 0,
+        "baseline": 36,
+        "baseline_pairs": null,
+        "availability": [
+          966,
+          966,
+          965
+        ],
+        "new_answers": [
+          12,
+          22,
+          6
+        ],
+        "first_only_oracle": 48,
+        "any_oracle": 75,
+        "additional_later_unique": 27,
+        "complete_reference_base": 25,
+        "complete_reference_new": [
+          8,
+          16,
+          0
+        ],
+        "same_budget_first": {
+          "correct": 39,
+          "gained": 3,
+          "lost": 0,
+          "evaluated": 241,
+          "accepted": 42,
+          "steps": [
+            241,
+            0,
+            0
+          ],
+          "paired": null
+        },
+        "same_budget_dynamic": {
+          "correct": 36,
+          "gained": 0,
+          "lost": 0,
+          "evaluated": 241,
+          "accepted": 33,
+          "steps": [
+            39,
+            110,
+            92
+          ],
+          "paired": null
+        }
+      },
+      "gsm": {
+        "rows": 1319,
+        "excluded": 5,
+        "baseline": 44,
+        "baseline_pairs": null,
+        "availability": [
+          1314,
+          1314,
+          1313
+        ],
+        "new_answers": [
+          23,
+          35,
+          20
+        ],
+        "first_only_oracle": 67,
+        "any_oracle": 118,
+        "additional_later_unique": 51,
+        "complete_reference_base": 0,
+        "complete_reference_new": [
+          0,
+          0,
+          0
+        ],
+        "same_budget_first": {
+          "correct": 48,
+          "gained": 5,
+          "lost": 1,
+          "evaluated": 329,
+          "accepted": 56,
+          "steps": [
+            329,
+            0,
+            0
+          ],
+          "paired": null
+        },
+        "same_budget_dynamic": {
+          "correct": 48,
+          "gained": 5,
+          "lost": 1,
+          "evaluated": 329,
+          "accepted": 49,
+          "steps": [
+            55,
+            133,
+            141
+          ],
+          "paired": null
+        }
+      },
+      "svamp": {
+        "rows": 1000,
+        "excluded": 0,
+        "baseline": 29,
+        "baseline_pairs": null,
+        "availability": [
+          1000,
+          1000,
+          992
+        ],
+        "new_answers": [
+          15,
+          22,
+          27
+        ],
+        "first_only_oracle": 44,
+        "any_oracle": 91,
+        "additional_later_unique": 47,
+        "complete_reference_base": 0,
+        "complete_reference_new": [
+          0,
+          0,
+          0
+        ],
+        "same_budget_first": {
+          "correct": 30,
+          "gained": 2,
+          "lost": 1,
+          "evaluated": 250,
+          "accepted": 27,
+          "steps": [
+            250,
+            0,
+            0
+          ],
+          "paired": null
+        },
+        "same_budget_dynamic": {
+          "correct": 31,
+          "gained": 2,
+          "lost": 0,
+          "evaluated": 250,
+          "accepted": 22,
+          "steps": [
+            53,
+            119,
+            78
+          ],
+          "paired": null
+        }
+      },
+      "asdiv": {
+        "rows": 1128,
+        "excluded": 0,
+        "baseline": 77,
+        "baseline_pairs": null,
+        "availability": [
+          1128,
+          1128,
+          1118
+        ],
+        "new_answers": [
+          35,
+          32,
+          54
+        ],
+        "first_only_oracle": 112,
+        "any_oracle": 191,
+        "additional_later_unique": 79,
+        "complete_reference_base": 0,
+        "complete_reference_new": [
+          0,
+          0,
+          0
+        ],
+        "same_budget_first": {
+          "correct": 79,
+          "gained": 3,
+          "lost": 1,
+          "evaluated": 282,
+          "accepted": 25,
+          "steps": [
+            282,
+            0,
+            0
+          ],
+          "paired": null
+        },
+        "same_budget_dynamic": {
+          "correct": 79,
+          "gained": 2,
+          "lost": 0,
+          "evaluated": 282,
+          "accepted": 21,
+          "steps": [
+            52,
+            162,
+            68
+          ],
+          "paired": null
+        }
+      },
+      "pairs": {
+        "rows": 384,
+        "excluded": 0,
+        "baseline": 0,
+        "baseline_pairs": 0,
+        "availability": [
+          384,
+          384,
+          384
+        ],
+        "new_answers": [
+          0,
+          1,
+          0
+        ],
+        "first_only_oracle": 0,
+        "any_oracle": 1,
+        "additional_later_unique": 1,
+        "complete_reference_base": 0,
+        "complete_reference_new": [
+          0,
+          0,
+          0
+        ],
+        "same_budget_first": {
+          "correct": 0,
+          "gained": 0,
+          "lost": 0,
+          "evaluated": 96,
+          "accepted": 10,
+          "steps": [
+            96,
+            0,
+            0
+          ],
+          "paired": 0
+        },
+        "same_budget_dynamic": {
+          "correct": 0,
+          "gained": 0,
+          "lost": 0,
+          "evaluated": 96,
+          "accepted": 11,
+          "steps": [
+            55,
+            27,
+            14
+          ],
+          "paired": 0
+        }
+      },
+      "timing": {
+        "ms_per_example": {
+          "greedy": 1.3801743906185493,
+          "first": 1.731895796893923,
+          "dynamic": 2.557019664067184
+        },
+        "raw": {
+          "greedy": [
+            1.620596703105548,
+            1.9027758046945564,
+            1.3181931875010378,
+            1.3801743906185493,
+            1.1678001718564701
+          ],
+          "first": [
+            1.731895796893923,
+            1.639784023439006,
+            1.9293818359358283,
+            1.6264591093886338,
+            1.9312949140442015
+          ],
+          "dynamic": [
+            2.987872351553733,
+            2.3579501015831283,
+            2.664089773446676,
+            2.557019664067184,
+            2.3048326562502552
+          ]
+        },
+        "proposal_counts": [
+          [
+            "greedy",
+            0
+          ],
+          [
+            "greedy",
+            0
+          ],
+          [
+            "greedy",
+            0
+          ],
+          [
+            "greedy",
+            0
+          ],
+          [
+            "greedy",
+            0
+          ],
+          [
+            "first",
+            32
+          ],
+          [
+            "first",
+            32
+          ],
+          [
+            "first",
+            32
+          ],
+          [
+            "first",
+            32
+          ],
+          [
+            "first",
+            32
+          ],
+          [
+            "dynamic",
+            32
+          ],
+          [
+            "dynamic",
+            32
+          ],
+          [
+            "dynamic",
+            32
+          ],
+          [
+            "dynamic",
+            32
+          ],
+          [
+            "dynamic",
+            32
+          ]
+        ],
+        "examples": 128,
+        "torch_threads": 1
+      },
+      "weights_sha256": "ece346ee12078634ab6f38cf83d6d7858d438859b2747100ae660b6ad0ce3a86",
+      "wall_seconds": 83.78614311599813,
+      "cpu_seconds": 232.050334587,
+      "peak_rss_mib": 337.765625
+    },
+    {
+      "config": {
+        "seed": 83,
+        "base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+        "train_ids": "253acfde5cafcfdc99aa369fcf22bed8058c620ff17e314faf830c0bf1b5f958",
+        "held_ids": "c5de62bbfd6fab2cd1901b40c2004b5957fd8d3d4ebcbd362b29a5012ee0857f"
+      },
+      "train": {
+        "rows": 1600,
+        "excluded": 0,
+        "baseline": 262,
+        "baseline_pairs": null,
+        "availability": [
+          1600,
+          1600,
+          1599
+        ],
+        "new_answers": [
+          62,
+          79,
+          59
+        ],
+        "first_only_oracle": 324,
+        "any_oracle": 450,
+        "additional_later_unique": 126,
+        "complete_reference_base": 276,
+        "complete_reference_new": [
+          48,
+          61,
+          45
+        ],
+        "same_budget_first": {
+          "correct": 271,
+          "gained": 11,
+          "lost": 2,
+          "evaluated": 400,
+          "accepted": 73,
+          "steps": [
+            400,
+            0,
+            0
+          ],
+          "paired": null
+        },
+        "same_budget_dynamic": {
+          "correct": 283,
+          "gained": 21,
+          "lost": 0,
+          "evaluated": 400,
+          "accepted": 66,
+          "steps": [
+            121,
+            165,
+            114
+          ],
+          "paired": null
+        }
+      },
+      "held": {
+        "rows": 966,
+        "excluded": 0,
+        "baseline": 34,
+        "baseline_pairs": null,
+        "availability": [
+          966,
+          966,
+          964
+        ],
+        "new_answers": [
+          19,
+          23,
+          16
+        ],
+        "first_only_oracle": 53,
+        "any_oracle": 89,
+        "additional_later_unique": 36,
+        "complete_reference_base": 21,
+        "complete_reference_new": [
+          8,
+          16,
+          2
+        ],
+        "same_budget_first": {
+          "correct": 40,
+          "gained": 6,
+          "lost": 0,
+          "evaluated": 241,
+          "accepted": 49,
+          "steps": [
+            241,
+            0,
+            0
+          ],
+          "paired": null
+        },
+        "same_budget_dynamic": {
+          "correct": 37,
+          "gained": 5,
+          "lost": 2,
+          "evaluated": 241,
+          "accepted": 45,
+          "steps": [
+            75,
+            104,
+            62
+          ],
+          "paired": null
+        }
+      },
+      "gsm": {
+        "rows": 1319,
+        "excluded": 5,
+        "baseline": 44,
+        "baseline_pairs": null,
+        "availability": [
+          1314,
+          1314,
+          1313
+        ],
+        "new_answers": [
+          19,
+          23,
+          14
+        ],
+        "first_only_oracle": 63,
+        "any_oracle": 96,
+        "additional_later_unique": 33,
+        "complete_reference_base": 0,
+        "complete_reference_new": [
+          0,
+          0,
+          0
+        ],
+        "same_budget_first": {
+          "correct": 51,
+          "gained": 8,
+          "lost": 1,
+          "evaluated": 329,
+          "accepted": 72,
+          "steps": [
+            329,
+            0,
+            0
+          ],
+          "paired": null
+        },
+        "same_budget_dynamic": {
+          "correct": 48,
+          "gained": 4,
+          "lost": 0,
+          "evaluated": 329,
+          "accepted": 50,
+          "steps": [
+            99,
+            131,
+            99
+          ],
+          "paired": null
+        }
+      },
+      "svamp": {
+        "rows": 1000,
+        "excluded": 0,
+        "baseline": 39,
+        "baseline_pairs": null,
+        "availability": [
+          1000,
+          1000,
+          990
+        ],
+        "new_answers": [
+          21,
+          25,
+          28
+        ],
+        "first_only_oracle": 60,
+        "any_oracle": 110,
+        "additional_later_unique": 50,
+        "complete_reference_base": 0,
+        "complete_reference_new": [
+          0,
+          0,
+          0
+        ],
+        "same_budget_first": {
+          "correct": 43,
+          "gained": 4,
+          "lost": 0,
+          "evaluated": 250,
+          "accepted": 27,
+          "steps": [
+            250,
+            0,
+            0
+          ],
+          "paired": null
+        },
+        "same_budget_dynamic": {
+          "correct": 43,
+          "gained": 5,
+          "lost": 1,
+          "evaluated": 250,
+          "accepted": 28,
+          "steps": [
+            98,
+            133,
+            19
+          ],
+          "paired": null
+        }
+      },
+      "asdiv": {
+        "rows": 1128,
+        "excluded": 0,
+        "baseline": 84,
+        "baseline_pairs": null,
+        "availability": [
+          1128,
+          1128,
+          1106
+        ],
+        "new_answers": [
+          38,
+          38,
+          47
+        ],
+        "first_only_oracle": 122,
+        "any_oracle": 197,
+        "additional_later_unique": 75,
+        "complete_reference_base": 0,
+        "complete_reference_new": [
+          0,
+          0,
+          0
+        ],
+        "same_budget_first": {
+          "correct": 87,
+          "gained": 4,
+          "lost": 1,
+          "evaluated": 282,
+          "accepted": 32,
+          "steps": [
+            282,
+            0,
+            0
+          ],
+          "paired": null
+        },
+        "same_budget_dynamic": {
+          "correct": 90,
+          "gained": 8,
+          "lost": 2,
+          "evaluated": 282,
+          "accepted": 28,
+          "steps": [
+            114,
+            157,
+            11
+          ],
+          "paired": null
+        }
+      },
+      "pairs": {
+        "rows": 384,
+        "excluded": 0,
+        "baseline": 2,
+        "baseline_pairs": 0,
+        "availability": [
+          384,
+          384,
+          384
+        ],
+        "new_answers": [
+          1,
+          2,
+          3
+        ],
+        "first_only_oracle": 3,
+        "any_oracle": 8,
+        "additional_later_unique": 5,
+        "complete_reference_base": 0,
+        "complete_reference_new": [
+          0,
+          0,
+          0
+        ],
+        "same_budget_first": {
+          "correct": 1,
+          "gained": 0,
+          "lost": 1,
+          "evaluated": 96,
+          "accepted": 15,
+          "steps": [
+            96,
+            0,
+            0
+          ],
+          "paired": 0
+        },
+        "same_budget_dynamic": {
+          "correct": 3,
+          "gained": 1,
+          "lost": 0,
+          "evaluated": 96,
+          "accepted": 12,
+          "steps": [
+            34,
+            25,
+            37
+          ],
+          "paired": 0
+        }
+      },
+      "timing": {
+        "ms_per_example": {
+          "greedy": 1.2551723828266859,
+          "first": 1.9687844609279637,
+          "dynamic": 2.7636887109565578
+        },
+        "raw": {
+          "greedy": [
+            1.3877107656128373,
+            1.265877703104934,
+            1.2551723828266859,
+            1.2503897968656474,
+            1.2512005390590275
+          ],
+          "first": [
+            1.9704149297012918,
+            1.8862148984624127,
+            1.9687844609279637,
+            2.307178249992603,
+            1.9203920078041392
+          ],
+          "dynamic": [
+            3.1605596250017243,
+            2.8440723203004836,
+            2.7636887109565578,
+            2.30865705469796,
+            2.205101250012831
+          ]
+        },
+        "proposal_counts": [
+          [
+            "greedy",
+            0
+          ],
+          [
+            "greedy",
+            0
+          ],
+          [
+            "greedy",
+            0
+          ],
+          [
+            "greedy",
+            0
+          ],
+          [
+            "greedy",
+            0
+          ],
+          [
+            "first",
+            32
+          ],
+          [
+            "first",
+            32
+          ],
+          [
+            "first",
+            32
+          ],
+          [
+            "first",
+            32
+          ],
+          [
+            "first",
+            32
+          ],
+          [
+            "dynamic",
+            32
+          ],
+          [
+            "dynamic",
+            32
+          ],
+          [
+            "dynamic",
+            32
+          ],
+          [
+            "dynamic",
+            32
+          ],
+          [
+            "dynamic",
+            32
+          ]
+        ],
+        "examples": 128,
+        "torch_threads": 1
+      },
+      "weights_sha256": "2fdab699d64f5581542d23136686d4618db92437d3b1366b85e4b044c204c064",
+      "wall_seconds": 87.35541357200054,
+      "cpu_seconds": 242.93908171500001,
+      "peak_rss_mib": 338.58984375
+    }
+  ],
+  "regression_tests": 545
+}

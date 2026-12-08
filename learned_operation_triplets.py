@@ -44,7 +44,8 @@ class OperationTriplets(JointFactor):
                                     first_action=first_action,anchored=anchored,with_kind=with_kind)
 
     def rollout_context(self,context,valid,steps,*,with_joint=False,with_cube=False,with_support=False,
-                        first_action=None,cached_first=None,anchored=None,first_cube_only=False,with_kind=False):
+                        first_action=None,cached_first=None,anchored=None,first_cube_only=False,with_kind=False,
+                        capture_steps=(),resume=None):
         pool,actual,support=context
         if first_action is not None and (self.training or first_action.shape!=(len(pool),3)
                                          or first_action.dtype!=torch.long):
@@ -55,13 +56,27 @@ class OperationTriplets(JointFactor):
             raise ValueError("checked prefixes may only be used in training")
         if cached_first is not None and (first_action is None or with_joint or with_cube or with_kind):
             raise ValueError("cached first scores require a forced-only continuation")
-        bank=torch.cat((actual,self.constants.weight[None].expand(len(pool),-1,-1)),1)
-        visible=F.pad(valid,(0,COUNT),value=self.enabled)
+        start=0
+        if capture_steps and (len(set(capture_steps))!=len(capture_steps) or
+                              any(type(j) is not int or not 0<=j<steps for j in capture_steps)):
+            raise ValueError("invalid snapshot indices")
+        if capture_steps and (self.training or first_action is not None or resume is not None):
+            raise ValueError("only the original inference can capture snapshots")
+        if resume is not None:
+            if self.training or first_action is None or capture_steps or anchored is not None:
+                raise ValueError("suffix cache requires a forced inference continuation")
+            start,h,bank,visible=resume
+            if not isinstance(start,int) or not 0<=start<steps or bank.shape[:2]!=(len(pool),valid.shape[1]+COUNT+start) or visible.shape!=bank.shape[:2] or h.shape!=pool.shape:
+                raise ValueError("suffix cache shape does not match the original rollout")
+        else:
+            bank=torch.cat((actual,self.constants.weight[None].expand(len(pool),-1,-1)),1)
+            visible=F.pad(valid,(0,COUNT),value=self.enabled)
+            h=self.initial(pool)
         if cached_first is not None:
             a,b,c=cached_first
-            if a.shape!=(len(pool),5) or b.shape!=(len(pool),bank.shape[1]+steps) or c.shape!=b.shape:
+            if a.shape!=(len(pool),5) or b.shape!=(len(pool),bank.shape[1]+steps-start) or c.shape!=b.shape:
                 raise ValueError("cached first scores have the wrong bank shape")
-        h=self.initial(pool)
+        snapshots={}
         op_context=self.op_code(self.possible)[None].expand(len(pool),-1,-1)
         output=[]
         cases=[]
@@ -79,8 +94,10 @@ class OperationTriplets(JointFactor):
             move=self.mix(torch.cat((lv,rv,action),-1))
             return self.update(move,h),torch.cat((bank,move[:,None]),1),F.pad(visible,(0,1),value=True)
 
-        for j in range(steps):
-            if j==0 and cached_first is not None:
+        for j in range(start,steps):
+            if j in capture_steps:
+                snapshots[j]=(j,h,bank,visible)
+            if j==start and cached_first is not None:
                 op_0,left_0,right_0=cached_first
                 h,bank,visible=advance(h,bank,visible,bank[ids,forced_l],bank[ids,forced_r],
                                        F.one_hot(forced_op,num_classes=5).to(dtype=h.dtype))
@@ -124,7 +141,7 @@ class OperationTriplets(JointFactor):
             lv=torch.einsum("bk,bkd->bd",choice(p),bank)
             rv=torch.einsum("bk,bkd->bd",choice(q),bank)
             action=choice(op)
-            if first_action is not None and j==0:
+            if first_action is not None and j==start:
                 lv,rv=bank[ids,forced_l],bank[ids,forced_r]
                 action=F.one_hot(forced_op,num_classes=5).to(dtype=h.dtype)
             if anchored is not None:
@@ -162,6 +179,8 @@ class OperationTriplets(JointFactor):
             if support is None:
                 raise ValueError("no support head")
             result=(*result,support)
+        if capture_steps:
+            result=(*result,snapshots)
         return result
 
 
