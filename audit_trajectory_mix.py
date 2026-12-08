@@ -95,7 +95,8 @@ def run(a):
             scores[key][name]=item
         changes[name]={}
         for seed in (37,83):
-            c0,c1=("predicted","prefix") if a.family=="trajectory" else ("aux","linked")
+            c0,c1={"trajectory":("predicted","prefix"),"operand_kind":("aux","linked"),
+                   "query_reread":("whole","query"),"repair_curriculum":("matched","mined")}[a.family]
             b,p=f"{seed}_{c0}",f"{seed}_{c1}"
             changes[name][str(seed)]=paired_changes(correct[b],correct[p])
     return dict(results=scores,changes=changes,held_ids_sha256=sha256(json.dumps(
@@ -108,7 +109,7 @@ if __name__=="__main__":
     p.add_argument("--gsm",type=Path,required=True)
     p.add_argument("--svamp",type=Path,required=True)
     p.add_argument("--asdiv",type=Path,required=True)
-    p.add_argument("--family",choices=("trajectory","operand_kind"),default="trajectory")
+    p.add_argument("--family",choices=("trajectory","operand_kind","query_reread","repair_curriculum"),default="trajectory")
     p.add_argument("--threads",type=int,choices=(1,2,3),default=2)
     p.add_argument("--arithmetic",type=Path,default=Path("checkpoints/neural-digit37-pairs.npz"))
     p.add_argument("--division",type=Path,default=Path("checkpoints/neural-division-select37.npz"))

@@ -34,10 +34,20 @@ def run(a):
     voc,constants,panels=prepare(a.data)
     if c.get("triplets")!="reconciled" or c.get("support_route") or c["seed"]!=a.seed or v!=voc or [str(x) for x in constants]!=c["constants"]:
         raise ValueError("incompatible published starting model")
+    if a.mode in ("whole","query"):
+        from learned_query_rereader import QueryRereader
+        reader=QueryRereader(v,a.mode)
+        result=reader.load_state_dict(net.state_dict(),strict=False)
+        added={k for k in reader.state_dict() if k.startswith("query_")}
+        if set(result.missing_keys)!=added or result.unexpected_keys:
+            raise ValueError("unexpected reader state")
+        net=reader
     opt=torch.optim.AdamW(net.parameters(),lr=.00035)
     source_sha=sha256(a.base.read_bytes()).hexdigest()
     cfg=dict(**c,trajectory=a.mode,trajectory_lr=.00035,trajectory_total=a.steps,
              trajectory_base_sha256=source_sha)
+    if a.mode in ("whole","query"):
+        cfg["query_reread"]=a.mode
     a.out.mkdir(parents=True,exist_ok=True)
     checkpoint=a.out/"resume.pt"
     start=0
@@ -90,7 +100,7 @@ if __name__=="__main__":
     p.add_argument("--data",type=Path,required=True)
     p.add_argument("--base",type=Path,required=True)
     p.add_argument("--out",type=Path,required=True)
-    p.add_argument("--mode",choices=("predicted","prefix"),required=True)
+    p.add_argument("--mode",choices=("predicted","prefix","whole","query"),required=True)
     p.add_argument("--seed",type=int,choices=(37,83),required=True)
     p.add_argument("--steps",type=int,default=700)
     p.add_argument("--threads",type=int,choices=(1,2,3),default=2)
