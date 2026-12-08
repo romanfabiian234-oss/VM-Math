@@ -1,0 +1,1800 @@
+{
+  "37": {
+    "aggregate_filters": {
+      "accepted": 295,
+      "accepted_steps_2": 253,
+      "accepted_steps_3": 37,
+      "accepted_steps_4": 5,
+      "excluded_previous_exact_fingerprint": 37,
+      "excluded_previous_near_four_gram": 16,
+      "excluded_within_panel_exact_fingerprint": 1,
+      "excluded_within_panel_near_four_gram": 2,
+      "single_step": 1030,
+      "source_rows": 1492,
+      "unverified_formula": 111
+    },
+    "aggregate_sha256": "f8619f1d9da7ea9202de9fea6cec02292a193aa876637602f1d489a8c73dc006",
+    "asdiv_filters": {
+      "mismatch": 7,
+      "non_scalar_annotation": 213,
+      "out_of_scope": 399,
+      "raw": 2305,
+      "scored": 1128,
+      "unsupported_annotation": 558,
+      "verified_annotation": 1527
+    },
+    "cpu_seconds": 63.01166093100001,
+    "matched_observer_mask": {
+      "candidates": 131,
+      "detached_right": 8,
+      "eligible": 11,
+      "linked_right": 7
+    },
+    "models": {
+      "baseline": {
+        "config": {
+          "arm": "enhanced",
+          "batch": 32,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "joint_operands": "triplet",
+          "seed": 37,
+          "triplets": "reconciled",
+          "version": 1
+        },
+        "external": {
+          "aggregate": {
+            "counts": {
+              "correct": 16,
+              "finished": 214,
+              "invalid_or_unsupported": 81
+            },
+            "paired_vs_base": {
+              "both": 16,
+              "delta": 0,
+              "discordant": 0,
+              "gained": 0,
+              "lost": 0,
+              "p_exploratory": 1.0
+            },
+            "rows": 295
+          },
+          "asdiv": {
+            "counts": {
+              "correct": 77,
+              "finished": 830,
+              "invalid_or_unsupported": 298
+            },
+            "paired_vs_base": {
+              "both": 77,
+              "delta": 0,
+              "discordant": 0,
+              "gained": 0,
+              "lost": 0,
+              "p_exploratory": 1.0
+            },
+            "rows": 1128
+          },
+          "goal_pairs": {
+            "counts": {
+              "both_in_pairs": 0,
+              "finished": 317,
+              "invalid_or_unsupported": 67
+            },
+            "paired_vs_base": {
+              "both": 0,
+              "delta": 0,
+              "discordant": 0,
+              "gained": 0,
+              "lost": 0,
+              "p_exploratory": 1.0
+            },
+            "rows": 384
+          },
+          "gsm": {
+            "counts": {
+              "correct": 44,
+              "finished": 861,
+              "input_out_of_scope": 5,
+              "invalid_or_unsupported": 453
+            },
+            "paired_vs_base": {
+              "both": 44,
+              "delta": 0,
+              "discordant": 0,
+              "gained": 0,
+              "lost": 0,
+              "p_exploratory": 1.0
+            },
+            "rows": 1319
+          },
+          "svamp": {
+            "counts": {
+              "correct": 29,
+              "finished": 629,
+              "invalid_or_unsupported": 371
+            },
+            "paired_vs_base": {
+              "both": 29,
+              "delta": 0,
+              "discordant": 0,
+              "gained": 0,
+              "lost": 0,
+              "p_exploratory": 1.0
+            },
+            "rows": 1000
+          }
+        },
+        "structural": {
+          "exact_program": 25,
+          "first_operation": 527,
+          "rows": 966
+        },
+        "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178"
+      },
+      "detached": {
+        "config": {
+          "arm": "enhanced",
+          "authentic_pool": 4144,
+          "authentic_rationale_observer": "detached",
+          "auxiliary_weight": 0.2,
+          "batch": 32,
+          "case_count": 625,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "excluded_review_records": 48,
+          "initial_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+          "joint_operands": "triplet",
+          "review_sha256": "8904e410aeac8e3bc93f2f866d858e65ce1913cbc484c00974dddbe1fe1ab832",
+          "sampler": "24 general + 8 anchored, fixed RNG",
+          "seed": 37,
+          "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+          "steps_train": 850,
+          "triplets": "reconciled",
+          "version": 1
+        },
+        "external": {
+          "aggregate": {
+            "counts": {
+              "correct": 18,
+              "finished": 203,
+              "invalid_or_unsupported": 92
+            },
+            "paired_vs_base": {
+              "both": 7,
+              "delta": 2,
+              "discordant": 20,
+              "gained": 11,
+              "lost": 9,
+              "p_exploratory": 0.8238029479980469
+            },
+            "rows": 295
+          },
+          "asdiv": {
+            "counts": {
+              "correct": 74,
+              "finished": 803,
+              "invalid_or_unsupported": 325
+            },
+            "paired_vs_base": {
+              "both": 46,
+              "delta": -3,
+              "discordant": 59,
+              "gained": 28,
+              "lost": 31,
+              "p_exploratory": 0.7948436539828609
+            },
+            "rows": 1128
+          },
+          "goal_pairs": {
+            "counts": {
+              "both_in_pairs": 0,
+              "correct": 3,
+              "finished": 296,
+              "invalid_or_unsupported": 88
+            },
+            "paired_vs_base": {
+              "both": 0,
+              "delta": 3,
+              "discordant": 3,
+              "gained": 3,
+              "lost": 0,
+              "p_exploratory": 0.25
+            },
+            "rows": 384
+          },
+          "gsm": {
+            "counts": {
+              "correct": 43,
+              "did_not_stop": 1,
+              "finished": 809,
+              "input_out_of_scope": 5,
+              "invalid_or_unsupported": 504
+            },
+            "paired_vs_base": {
+              "both": 24,
+              "delta": -1,
+              "discordant": 39,
+              "gained": 19,
+              "lost": 20,
+              "p_exploratory": 1.0
+            },
+            "rows": 1319
+          },
+          "svamp": {
+            "counts": {
+              "correct": 33,
+              "finished": 618,
+              "invalid_or_unsupported": 382
+            },
+            "paired_vs_base": {
+              "both": 15,
+              "delta": 4,
+              "discordant": 32,
+              "gained": 18,
+              "lost": 14,
+              "p_exploratory": 0.5966148958541453
+            },
+            "rows": 1000
+          }
+        },
+        "observer_own_mask": {
+          "candidate_positions": 131,
+          "eligible": 13,
+          "right": 10
+        },
+        "structural": {
+          "exact_program": 24,
+          "first_operation": 518,
+          "rows": 966
+        },
+        "training": {
+          "config": {
+            "arm": "enhanced",
+            "authentic_pool": 4144,
+            "authentic_rationale_observer": "detached",
+            "auxiliary_weight": 0.2,
+            "batch": 32,
+            "case_count": 625,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "excluded_review_records": 48,
+            "initial_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+            "joint_operands": "triplet",
+            "review_sha256": "8904e410aeac8e3bc93f2f866d858e65ce1913cbc484c00974dddbe1fe1ab832",
+            "sampler": "24 general + 8 anchored, fixed RNG",
+            "seed": 37,
+            "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+            "steps_train": 850,
+            "triplets": "reconciled",
+            "version": 1
+          },
+          "cpu_seconds": 265.953595734,
+          "groups": {
+            "candidate_positions": 6800,
+            "step_2_candidates": 5202,
+            "step_2_used": 4214,
+            "step_3_candidates": 1315,
+            "step_3_used": 775,
+            "step_4_candidates": 188,
+            "step_4_used": 72,
+            "step_5_candidates": 95,
+            "step_5_used": 15,
+            "usable_positions": 5076
+          },
+          "history": [
+            {
+              "cumulative": {
+                "candidate_positions": 800,
+                "step_2_candidates": 607,
+                "step_2_used": 437,
+                "step_3_candidates": 161,
+                "step_3_used": 49,
+                "step_4_candidates": 24,
+                "step_4_used": 6,
+                "step_5_candidates": 8,
+                "step_5_used": 1,
+                "usable_positions": 493
+              },
+              "plan_loss": 1.671221375465393,
+              "rationale_loss": 0.5775449872016907,
+              "step": 100,
+              "usable_in_last_batch": 5
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 1600,
+                "step_2_candidates": 1208,
+                "step_2_used": 892,
+                "step_3_candidates": 331,
+                "step_3_used": 122,
+                "step_4_candidates": 41,
+                "step_4_used": 9,
+                "step_5_candidates": 20,
+                "step_5_used": 1,
+                "usable_positions": 1024
+              },
+              "plan_loss": 1.9906654357910156,
+              "rationale_loss": 0.7645333409309387,
+              "step": 200,
+              "usable_in_last_batch": 7
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 2400,
+                "step_2_candidates": 1811,
+                "step_2_used": 1362,
+                "step_3_candidates": 484,
+                "step_3_used": 212,
+                "step_4_candidates": 70,
+                "step_4_used": 15,
+                "step_5_candidates": 35,
+                "step_5_used": 3,
+                "usable_positions": 1592
+              },
+              "plan_loss": 1.6750428676605225,
+              "rationale_loss": 0.5014128088951111,
+              "step": 300,
+              "usable_in_last_batch": 6
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 3200,
+                "step_2_candidates": 2423,
+                "step_2_used": 1841,
+                "step_3_candidates": 639,
+                "step_3_used": 309,
+                "step_4_candidates": 92,
+                "step_4_used": 23,
+                "step_5_candidates": 46,
+                "step_5_used": 6,
+                "usable_positions": 2179
+              },
+              "plan_loss": 1.6057077646255493,
+              "rationale_loss": 0.6469421982765198,
+              "step": 400,
+              "usable_in_last_batch": 4
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 4000,
+                "step_2_candidates": 3036,
+                "step_2_used": 2347,
+                "step_3_candidates": 794,
+                "step_3_used": 413,
+                "step_4_candidates": 113,
+                "step_4_used": 34,
+                "step_5_candidates": 57,
+                "step_5_used": 6,
+                "usable_positions": 2800
+              },
+              "plan_loss": 1.443098545074463,
+              "rationale_loss": 0.4623272120952606,
+              "step": 500,
+              "usable_in_last_batch": 7
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 4800,
+                "step_2_candidates": 3663,
+                "step_2_used": 2885,
+                "step_3_candidates": 940,
+                "step_3_used": 514,
+                "step_4_candidates": 132,
+                "step_4_used": 39,
+                "step_5_candidates": 65,
+                "step_5_used": 9,
+                "usable_positions": 3447
+              },
+              "plan_loss": 1.9268155097961426,
+              "rationale_loss": 0.6519227623939514,
+              "step": 600,
+              "usable_in_last_batch": 6
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 5600,
+                "step_2_candidates": 4271,
+                "step_2_used": 3399,
+                "step_3_candidates": 1091,
+                "step_3_used": 621,
+                "step_4_candidates": 157,
+                "step_4_used": 51,
+                "step_5_candidates": 81,
+                "step_5_used": 13,
+                "usable_positions": 4084
+              },
+              "plan_loss": 1.6856086254119873,
+              "rationale_loss": 0.46755075454711914,
+              "step": 700,
+              "usable_in_last_batch": 6
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 6400,
+                "step_2_candidates": 4891,
+                "step_2_used": 3940,
+                "step_3_candidates": 1243,
+                "step_3_used": 722,
+                "step_4_candidates": 176,
+                "step_4_used": 65,
+                "step_5_candidates": 90,
+                "step_5_used": 14,
+                "usable_positions": 4741
+              },
+              "plan_loss": 1.8007540702819824,
+              "rationale_loss": 0.30983349680900574,
+              "step": 800,
+              "usable_in_last_batch": 7
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 6800,
+                "step_2_candidates": 5202,
+                "step_2_used": 4214,
+                "step_3_candidates": 1315,
+                "step_3_used": 775,
+                "step_4_candidates": 188,
+                "step_4_used": 72,
+                "step_5_candidates": 95,
+                "step_5_used": 15,
+                "usable_positions": 5076
+              },
+              "plan_loss": 1.8924789428710938,
+              "rationale_loss": 0.48067957162857056,
+              "step": 850,
+              "usable_in_last_batch": 5
+            }
+          ],
+          "peak_rss_mib": 407.62109375,
+          "starting_step": 0,
+          "steps": 850,
+          "total_seconds": 139.4321125940005,
+          "wall_seconds": 133.47398388199872,
+          "weights_sha256": "cdfc2714a9ec2022abf51b0ca22c6e32ace23117b034ede2487a477264c1e54b"
+        },
+        "weights_sha256": "cdfc2714a9ec2022abf51b0ca22c6e32ace23117b034ede2487a477264c1e54b"
+      },
+      "linked": {
+        "config": {
+          "arm": "enhanced",
+          "authentic_pool": 4144,
+          "authentic_rationale_observer": "linked",
+          "auxiliary_weight": 0.2,
+          "batch": 32,
+          "case_count": 625,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "excluded_review_records": 48,
+          "initial_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+          "joint_operands": "triplet",
+          "review_sha256": "8904e410aeac8e3bc93f2f866d858e65ce1913cbc484c00974dddbe1fe1ab832",
+          "sampler": "24 general + 8 anchored, fixed RNG",
+          "seed": 37,
+          "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+          "steps_train": 850,
+          "triplets": "reconciled",
+          "version": 1
+        },
+        "external": {
+          "aggregate": {
+            "counts": {
+              "correct": 20,
+              "finished": 202,
+              "invalid_or_unsupported": 93
+            },
+            "paired_vs_base": {
+              "both": 9,
+              "delta": 4,
+              "discordant": 18,
+              "gained": 11,
+              "lost": 7,
+              "p_exploratory": 0.480682373046875
+            },
+            "rows": 295
+          },
+          "asdiv": {
+            "counts": {
+              "correct": 80,
+              "finished": 795,
+              "invalid_or_unsupported": 333
+            },
+            "paired_vs_base": {
+              "both": 43,
+              "delta": 3,
+              "discordant": 71,
+              "gained": 37,
+              "lost": 34,
+              "p_exploratory": 0.8125886494061618
+            },
+            "rows": 1128
+          },
+          "goal_pairs": {
+            "counts": {
+              "both_in_pairs": 0,
+              "correct": 1,
+              "finished": 307,
+              "invalid_or_unsupported": 77
+            },
+            "paired_vs_base": {
+              "both": 0,
+              "delta": 1,
+              "discordant": 1,
+              "gained": 1,
+              "lost": 0,
+              "p_exploratory": 1.0
+            },
+            "rows": 384
+          },
+          "gsm": {
+            "counts": {
+              "correct": 42,
+              "did_not_stop": 1,
+              "finished": 823,
+              "input_out_of_scope": 5,
+              "invalid_or_unsupported": 490
+            },
+            "paired_vs_base": {
+              "both": 21,
+              "delta": -2,
+              "discordant": 44,
+              "gained": 21,
+              "lost": 23,
+              "p_exploratory": 0.880395821280672
+            },
+            "rows": 1319
+          },
+          "svamp": {
+            "counts": {
+              "correct": 33,
+              "finished": 602,
+              "invalid_or_unsupported": 398
+            },
+            "paired_vs_base": {
+              "both": 15,
+              "delta": 4,
+              "discordant": 32,
+              "gained": 18,
+              "lost": 14,
+              "p_exploratory": 0.5966148958541453
+            },
+            "rows": 1000
+          }
+        },
+        "observer_own_mask": {
+          "candidate_positions": 131,
+          "eligible": 12,
+          "right": 7
+        },
+        "structural": {
+          "exact_program": 24,
+          "first_operation": 514,
+          "rows": 966
+        },
+        "training": {
+          "config": {
+            "arm": "enhanced",
+            "authentic_pool": 4144,
+            "authentic_rationale_observer": "linked",
+            "auxiliary_weight": 0.2,
+            "batch": 32,
+            "case_count": 625,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "excluded_review_records": 48,
+            "initial_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+            "joint_operands": "triplet",
+            "review_sha256": "8904e410aeac8e3bc93f2f866d858e65ce1913cbc484c00974dddbe1fe1ab832",
+            "sampler": "24 general + 8 anchored, fixed RNG",
+            "seed": 37,
+            "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+            "steps_train": 850,
+            "triplets": "reconciled",
+            "version": 1
+          },
+          "cpu_seconds": 264.145122803,
+          "groups": {
+            "candidate_positions": 6800,
+            "step_2_candidates": 5202,
+            "step_2_used": 4212,
+            "step_3_candidates": 1315,
+            "step_3_used": 756,
+            "step_4_candidates": 188,
+            "step_4_used": 70,
+            "step_5_candidates": 95,
+            "step_5_used": 14,
+            "usable_positions": 5052
+          },
+          "history": [
+            {
+              "cumulative": {
+                "candidate_positions": 800,
+                "step_2_candidates": 607,
+                "step_2_used": 436,
+                "step_3_candidates": 161,
+                "step_3_used": 50,
+                "step_4_candidates": 24,
+                "step_4_used": 6,
+                "step_5_candidates": 8,
+                "step_5_used": 1,
+                "usable_positions": 493
+              },
+              "plan_loss": 1.6802703142166138,
+              "rationale_loss": 0.6331127285957336,
+              "step": 100,
+              "usable_in_last_batch": 4
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 1600,
+                "step_2_candidates": 1208,
+                "step_2_used": 888,
+                "step_3_candidates": 331,
+                "step_3_used": 124,
+                "step_4_candidates": 41,
+                "step_4_used": 8,
+                "step_5_candidates": 20,
+                "step_5_used": 1,
+                "usable_positions": 1021
+              },
+              "plan_loss": 1.9532291889190674,
+              "rationale_loss": 0.718080461025238,
+              "step": 200,
+              "usable_in_last_batch": 7
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 2400,
+                "step_2_candidates": 1811,
+                "step_2_used": 1360,
+                "step_3_candidates": 484,
+                "step_3_used": 214,
+                "step_4_candidates": 70,
+                "step_4_used": 14,
+                "step_5_candidates": 35,
+                "step_5_used": 3,
+                "usable_positions": 1591
+              },
+              "plan_loss": 1.7397041320800781,
+              "rationale_loss": 0.49567320942878723,
+              "step": 300,
+              "usable_in_last_batch": 6
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 3200,
+                "step_2_candidates": 2423,
+                "step_2_used": 1839,
+                "step_3_candidates": 639,
+                "step_3_used": 307,
+                "step_4_candidates": 92,
+                "step_4_used": 22,
+                "step_5_candidates": 46,
+                "step_5_used": 6,
+                "usable_positions": 2174
+              },
+              "plan_loss": 1.6059893369674683,
+              "rationale_loss": 0.6107742786407471,
+              "step": 400,
+              "usable_in_last_batch": 4
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 4000,
+                "step_2_candidates": 3036,
+                "step_2_used": 2343,
+                "step_3_candidates": 794,
+                "step_3_used": 408,
+                "step_4_candidates": 113,
+                "step_4_used": 30,
+                "step_5_candidates": 57,
+                "step_5_used": 6,
+                "usable_positions": 2787
+              },
+              "plan_loss": 1.407740592956543,
+              "rationale_loss": 0.4158882200717926,
+              "step": 500,
+              "usable_in_last_batch": 7
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 4800,
+                "step_2_candidates": 3663,
+                "step_2_used": 2886,
+                "step_3_candidates": 940,
+                "step_3_used": 508,
+                "step_4_candidates": 132,
+                "step_4_used": 35,
+                "step_5_candidates": 65,
+                "step_5_used": 9,
+                "usable_positions": 3438
+              },
+              "plan_loss": 2.030142068862915,
+              "rationale_loss": 0.5968859791755676,
+              "step": 600,
+              "usable_in_last_batch": 6
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 5600,
+                "step_2_candidates": 4271,
+                "step_2_used": 3399,
+                "step_3_candidates": 1091,
+                "step_3_used": 608,
+                "step_4_candidates": 157,
+                "step_4_used": 49,
+                "step_5_candidates": 81,
+                "step_5_used": 12,
+                "usable_positions": 4068
+              },
+              "plan_loss": 1.5507819652557373,
+              "rationale_loss": 0.28736695647239685,
+              "step": 700,
+              "usable_in_last_batch": 6
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 6400,
+                "step_2_candidates": 4891,
+                "step_2_used": 3941,
+                "step_3_candidates": 1243,
+                "step_3_used": 702,
+                "step_4_candidates": 176,
+                "step_4_used": 63,
+                "step_5_candidates": 90,
+                "step_5_used": 13,
+                "usable_positions": 4719
+              },
+              "plan_loss": 1.8209278583526611,
+              "rationale_loss": 0.2590219974517822,
+              "step": 800,
+              "usable_in_last_batch": 7
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 6800,
+                "step_2_candidates": 5202,
+                "step_2_used": 4212,
+                "step_3_candidates": 1315,
+                "step_3_used": 756,
+                "step_4_candidates": 188,
+                "step_4_used": 70,
+                "step_5_candidates": 95,
+                "step_5_used": 14,
+                "usable_positions": 5052
+              },
+              "plan_loss": 1.9786409139633179,
+              "rationale_loss": 0.4076139032840729,
+              "step": 850,
+              "usable_in_last_batch": 5
+            }
+          ],
+          "peak_rss_mib": 407.25390625,
+          "starting_step": 0,
+          "steps": 850,
+          "total_seconds": 138.52120536499933,
+          "wall_seconds": 132.46040231499865,
+          "weights_sha256": "fb1e9f0546f588aebeaf4d5a2b1f5f0e011a81eee4240ffb25df217dc89fbad0"
+        },
+        "weights_sha256": "fb1e9f0546f588aebeaf4d5a2b1f5f0e011a81eee4240ffb25df217dc89fbad0"
+      }
+    },
+    "peak_rss_mib": 329.9296875,
+    "seed": 37,
+    "wall_seconds": 34.72051811499841
+  },
+  "83": {
+    "aggregate_filters": {
+      "accepted": 295,
+      "accepted_steps_2": 253,
+      "accepted_steps_3": 37,
+      "accepted_steps_4": 5,
+      "excluded_previous_exact_fingerprint": 37,
+      "excluded_previous_near_four_gram": 16,
+      "excluded_within_panel_exact_fingerprint": 1,
+      "excluded_within_panel_near_four_gram": 2,
+      "single_step": 1030,
+      "source_rows": 1492,
+      "unverified_formula": 111
+    },
+    "aggregate_sha256": "f8619f1d9da7ea9202de9fea6cec02292a193aa876637602f1d489a8c73dc006",
+    "asdiv_filters": {
+      "mismatch": 7,
+      "non_scalar_annotation": 213,
+      "out_of_scope": 399,
+      "raw": 2305,
+      "scored": 1128,
+      "unsupported_annotation": 558,
+      "verified_annotation": 1527
+    },
+    "cpu_seconds": 65.258154581,
+    "matched_observer_mask": {
+      "candidates": 131,
+      "detached_right": 12,
+      "eligible": 16,
+      "linked_right": 11
+    },
+    "models": {
+      "baseline": {
+        "config": {
+          "arm": "enhanced",
+          "batch": 32,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "joint_operands": "triplet",
+          "seed": 83,
+          "triplets": "reconciled",
+          "version": 1
+        },
+        "external": {
+          "aggregate": {
+            "counts": {
+              "correct": 24,
+              "finished": 208,
+              "invalid_or_unsupported": 87
+            },
+            "paired_vs_base": {
+              "both": 24,
+              "delta": 0,
+              "discordant": 0,
+              "gained": 0,
+              "lost": 0,
+              "p_exploratory": 1.0
+            },
+            "rows": 295
+          },
+          "asdiv": {
+            "counts": {
+              "correct": 84,
+              "finished": 838,
+              "invalid_or_unsupported": 290
+            },
+            "paired_vs_base": {
+              "both": 84,
+              "delta": 0,
+              "discordant": 0,
+              "gained": 0,
+              "lost": 0,
+              "p_exploratory": 1.0
+            },
+            "rows": 1128
+          },
+          "goal_pairs": {
+            "counts": {
+              "both_in_pairs": 0,
+              "correct": 2,
+              "finished": 265,
+              "invalid_or_unsupported": 119
+            },
+            "paired_vs_base": {
+              "both": 2,
+              "delta": 0,
+              "discordant": 0,
+              "gained": 0,
+              "lost": 0,
+              "p_exploratory": 1.0
+            },
+            "rows": 384
+          },
+          "gsm": {
+            "counts": {
+              "correct": 44,
+              "finished": 883,
+              "input_out_of_scope": 5,
+              "invalid_or_unsupported": 431
+            },
+            "paired_vs_base": {
+              "both": 44,
+              "delta": 0,
+              "discordant": 0,
+              "gained": 0,
+              "lost": 0,
+              "p_exploratory": 1.0
+            },
+            "rows": 1319
+          },
+          "svamp": {
+            "counts": {
+              "correct": 39,
+              "finished": 681,
+              "invalid_or_unsupported": 319
+            },
+            "paired_vs_base": {
+              "both": 39,
+              "delta": 0,
+              "discordant": 0,
+              "gained": 0,
+              "lost": 0,
+              "p_exploratory": 1.0
+            },
+            "rows": 1000
+          }
+        },
+        "structural": {
+          "exact_program": 21,
+          "first_operation": 524,
+          "rows": 966
+        },
+        "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0"
+      },
+      "detached": {
+        "config": {
+          "arm": "enhanced",
+          "authentic_pool": 4144,
+          "authentic_rationale_observer": "detached",
+          "auxiliary_weight": 0.2,
+          "batch": 32,
+          "case_count": 625,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "excluded_review_records": 48,
+          "initial_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+          "joint_operands": "triplet",
+          "review_sha256": "8904e410aeac8e3bc93f2f866d858e65ce1913cbc484c00974dddbe1fe1ab832",
+          "sampler": "24 general + 8 anchored, fixed RNG",
+          "seed": 83,
+          "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+          "steps_train": 850,
+          "triplets": "reconciled",
+          "version": 1
+        },
+        "external": {
+          "aggregate": {
+            "counts": {
+              "correct": 29,
+              "finished": 209,
+              "invalid_or_unsupported": 86
+            },
+            "paired_vs_base": {
+              "both": 15,
+              "delta": 5,
+              "discordant": 23,
+              "gained": 14,
+              "lost": 9,
+              "p_exploratory": 0.4048728942871094
+            },
+            "rows": 295
+          },
+          "asdiv": {
+            "counts": {
+              "correct": 75,
+              "finished": 799,
+              "invalid_or_unsupported": 329
+            },
+            "paired_vs_base": {
+              "both": 42,
+              "delta": -9,
+              "discordant": 75,
+              "gained": 33,
+              "lost": 42,
+              "p_exploratory": 0.3556992390814875
+            },
+            "rows": 1128
+          },
+          "goal_pairs": {
+            "counts": {
+              "both_in_pairs": 0,
+              "correct": 1,
+              "finished": 268,
+              "invalid_or_unsupported": 116
+            },
+            "paired_vs_base": {
+              "both": 1,
+              "delta": -1,
+              "discordant": 1,
+              "gained": 0,
+              "lost": 1,
+              "p_exploratory": 1.0
+            },
+            "rows": 384
+          },
+          "gsm": {
+            "counts": {
+              "correct": 37,
+              "finished": 844,
+              "input_out_of_scope": 5,
+              "invalid_or_unsupported": 470
+            },
+            "paired_vs_base": {
+              "both": 19,
+              "delta": -7,
+              "discordant": 43,
+              "gained": 18,
+              "lost": 25,
+              "p_exploratory": 0.3603776529357674
+            },
+            "rows": 1319
+          },
+          "svamp": {
+            "counts": {
+              "correct": 36,
+              "finished": 674,
+              "invalid_or_unsupported": 326
+            },
+            "paired_vs_base": {
+              "both": 21,
+              "delta": -3,
+              "discordant": 33,
+              "gained": 15,
+              "lost": 18,
+              "p_exploratory": 0.7283324808813632
+            },
+            "rows": 1000
+          }
+        },
+        "observer_own_mask": {
+          "candidate_positions": 131,
+          "eligible": 16,
+          "right": 12
+        },
+        "structural": {
+          "exact_program": 18,
+          "first_operation": 511,
+          "rows": 966
+        },
+        "training": {
+          "config": {
+            "arm": "enhanced",
+            "authentic_pool": 4144,
+            "authentic_rationale_observer": "detached",
+            "auxiliary_weight": 0.2,
+            "batch": 32,
+            "case_count": 625,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "excluded_review_records": 48,
+            "initial_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+            "joint_operands": "triplet",
+            "review_sha256": "8904e410aeac8e3bc93f2f866d858e65ce1913cbc484c00974dddbe1fe1ab832",
+            "sampler": "24 general + 8 anchored, fixed RNG",
+            "seed": 83,
+            "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+            "steps_train": 850,
+            "triplets": "reconciled",
+            "version": 1
+          },
+          "cpu_seconds": 268.00951224,
+          "groups": {
+            "candidate_positions": 6800,
+            "step_2_candidates": 5163,
+            "step_2_used": 3967,
+            "step_3_candidates": 1311,
+            "step_3_used": 713,
+            "step_4_candidates": 204,
+            "step_4_used": 72,
+            "step_5_candidates": 122,
+            "step_5_used": 14,
+            "usable_positions": 4766
+          },
+          "history": [
+            {
+              "cumulative": {
+                "candidate_positions": 800,
+                "step_2_candidates": 612,
+                "step_2_used": 394,
+                "step_3_candidates": 146,
+                "step_3_used": 55,
+                "step_4_candidates": 34,
+                "step_4_used": 2,
+                "step_5_candidates": 8,
+                "step_5_used": 0,
+                "usable_positions": 451
+              },
+              "plan_loss": 2.0436878204345703,
+              "rationale_loss": 0.6446993350982666,
+              "step": 100,
+              "usable_in_last_batch": 3
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 1600,
+                "step_2_candidates": 1215,
+                "step_2_used": 830,
+                "step_3_candidates": 306,
+                "step_3_used": 125,
+                "step_4_candidates": 55,
+                "step_4_used": 4,
+                "step_5_candidates": 24,
+                "step_5_used": 0,
+                "usable_positions": 959
+              },
+              "plan_loss": 1.6198463439941406,
+              "rationale_loss": 0.6639009714126587,
+              "step": 200,
+              "usable_in_last_batch": 8
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 2400,
+                "step_2_candidates": 1818,
+                "step_2_used": 1309,
+                "step_3_candidates": 464,
+                "step_3_used": 204,
+                "step_4_candidates": 77,
+                "step_4_used": 6,
+                "step_5_candidates": 41,
+                "step_5_used": 0,
+                "usable_positions": 1519
+              },
+              "plan_loss": 1.7009254693984985,
+              "rationale_loss": 0.8687888979911804,
+              "step": 300,
+              "usable_in_last_batch": 6
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 3200,
+                "step_2_candidates": 2433,
+                "step_2_used": 1765,
+                "step_3_candidates": 614,
+                "step_3_used": 281,
+                "step_4_candidates": 99,
+                "step_4_used": 7,
+                "step_5_candidates": 54,
+                "step_5_used": 1,
+                "usable_positions": 2054
+              },
+              "plan_loss": 1.7581546306610107,
+              "rationale_loss": 0.48352232575416565,
+              "step": 400,
+              "usable_in_last_batch": 5
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 4000,
+                "step_2_candidates": 3035,
+                "step_2_used": 2230,
+                "step_3_candidates": 771,
+                "step_3_used": 363,
+                "step_4_candidates": 128,
+                "step_4_used": 15,
+                "step_5_candidates": 66,
+                "step_5_used": 3,
+                "usable_positions": 2611
+              },
+              "plan_loss": 1.789116382598877,
+              "rationale_loss": 0.48547473549842834,
+              "step": 500,
+              "usable_in_last_batch": 7
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 4800,
+                "step_2_candidates": 3658,
+                "step_2_used": 2748,
+                "step_3_candidates": 907,
+                "step_3_used": 448,
+                "step_4_candidates": 150,
+                "step_4_used": 28,
+                "step_5_candidates": 85,
+                "step_5_used": 7,
+                "usable_positions": 3231
+              },
+              "plan_loss": 1.6194188594818115,
+              "rationale_loss": 0.49964818358421326,
+              "step": 600,
+              "usable_in_last_batch": 7
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 5600,
+                "step_2_candidates": 4258,
+                "step_2_used": 3220,
+                "step_3_candidates": 1072,
+                "step_3_used": 550,
+                "step_4_candidates": 169,
+                "step_4_used": 42,
+                "step_5_candidates": 101,
+                "step_5_used": 9,
+                "usable_positions": 3821
+              },
+              "plan_loss": 1.7486953735351562,
+              "rationale_loss": 0.5144280791282654,
+              "step": 700,
+              "usable_in_last_batch": 6
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 6400,
+                "step_2_candidates": 4859,
+                "step_2_used": 3721,
+                "step_3_candidates": 1231,
+                "step_3_used": 658,
+                "step_4_candidates": 194,
+                "step_4_used": 64,
+                "step_5_candidates": 116,
+                "step_5_used": 13,
+                "usable_positions": 4456
+              },
+              "plan_loss": 1.5118156671524048,
+              "rationale_loss": 0.39465412497520447,
+              "step": 800,
+              "usable_in_last_batch": 6
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 6800,
+                "step_2_candidates": 5163,
+                "step_2_used": 3967,
+                "step_3_candidates": 1311,
+                "step_3_used": 713,
+                "step_4_candidates": 204,
+                "step_4_used": 72,
+                "step_5_candidates": 122,
+                "step_5_used": 14,
+                "usable_positions": 4766
+              },
+              "plan_loss": 1.5877084732055664,
+              "rationale_loss": 0.39515307545661926,
+              "step": 850,
+              "usable_in_last_batch": 6
+            }
+          ],
+          "peak_rss_mib": 404.1484375,
+          "starting_step": 0,
+          "steps": 850,
+          "total_seconds": 140.21602813799836,
+          "wall_seconds": 134.53722671800278,
+          "weights_sha256": "befbf00f049e12dd94f718aee9886f46281e8351272f89431d5c7240473b3f35"
+        },
+        "weights_sha256": "befbf00f049e12dd94f718aee9886f46281e8351272f89431d5c7240473b3f35"
+      },
+      "linked": {
+        "config": {
+          "arm": "enhanced",
+          "authentic_pool": 4144,
+          "authentic_rationale_observer": "linked",
+          "auxiliary_weight": 0.2,
+          "batch": 32,
+          "case_count": 625,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "excluded_review_records": 48,
+          "initial_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+          "joint_operands": "triplet",
+          "review_sha256": "8904e410aeac8e3bc93f2f866d858e65ce1913cbc484c00974dddbe1fe1ab832",
+          "sampler": "24 general + 8 anchored, fixed RNG",
+          "seed": 83,
+          "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+          "steps_train": 850,
+          "triplets": "reconciled",
+          "version": 1
+        },
+        "external": {
+          "aggregate": {
+            "counts": {
+              "correct": 27,
+              "finished": 210,
+              "invalid_or_unsupported": 85
+            },
+            "paired_vs_base": {
+              "both": 16,
+              "delta": 3,
+              "discordant": 19,
+              "gained": 11,
+              "lost": 8,
+              "p_exploratory": 0.6476058959960938
+            },
+            "rows": 295
+          },
+          "asdiv": {
+            "counts": {
+              "correct": 81,
+              "finished": 827,
+              "invalid_or_unsupported": 301
+            },
+            "paired_vs_base": {
+              "both": 46,
+              "delta": -3,
+              "discordant": 73,
+              "gained": 35,
+              "lost": 38,
+              "p_exploratory": 0.8151212352249975
+            },
+            "rows": 1128
+          },
+          "goal_pairs": {
+            "counts": {
+              "both_in_pairs": 0,
+              "correct": 1,
+              "finished": 265,
+              "invalid_or_unsupported": 119
+            },
+            "paired_vs_base": {
+              "both": 1,
+              "delta": -1,
+              "discordant": 1,
+              "gained": 0,
+              "lost": 1,
+              "p_exploratory": 1.0
+            },
+            "rows": 384
+          },
+          "gsm": {
+            "counts": {
+              "correct": 34,
+              "finished": 849,
+              "input_out_of_scope": 5,
+              "invalid_or_unsupported": 465
+            },
+            "paired_vs_base": {
+              "both": 19,
+              "delta": -10,
+              "discordant": 40,
+              "gained": 15,
+              "lost": 25,
+              "p_exploratory": 0.1538599441628321
+            },
+            "rows": 1319
+          },
+          "svamp": {
+            "counts": {
+              "correct": 38,
+              "finished": 684,
+              "invalid_or_unsupported": 316
+            },
+            "paired_vs_base": {
+              "both": 21,
+              "delta": -1,
+              "discordant": 35,
+              "gained": 17,
+              "lost": 18,
+              "p_exploratory": 1.0
+            },
+            "rows": 1000
+          }
+        },
+        "observer_own_mask": {
+          "candidate_positions": 131,
+          "eligible": 16,
+          "right": 11
+        },
+        "structural": {
+          "exact_program": 16,
+          "first_operation": 511,
+          "rows": 966
+        },
+        "training": {
+          "config": {
+            "arm": "enhanced",
+            "authentic_pool": 4144,
+            "authentic_rationale_observer": "linked",
+            "auxiliary_weight": 0.2,
+            "batch": 32,
+            "case_count": 625,
+            "constants": [
+              "2",
+              "100",
+              "3",
+              "60",
+              "1",
+              "4",
+              "7",
+              "12",
+              "5",
+              "6",
+              "10",
+              "30"
+            ],
+            "excluded_review_records": 48,
+            "initial_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+            "joint_operands": "triplet",
+            "review_sha256": "8904e410aeac8e3bc93f2f866d858e65ce1913cbc484c00974dddbe1fe1ab832",
+            "sampler": "24 general + 8 anchored, fixed RNG",
+            "seed": 83,
+            "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+            "steps_train": 850,
+            "triplets": "reconciled",
+            "version": 1
+          },
+          "cpu_seconds": 265.86553971499995,
+          "groups": {
+            "candidate_positions": 6800,
+            "step_2_candidates": 5163,
+            "step_2_used": 3964,
+            "step_3_candidates": 1311,
+            "step_3_used": 709,
+            "step_4_candidates": 204,
+            "step_4_used": 75,
+            "step_5_candidates": 122,
+            "step_5_used": 20,
+            "usable_positions": 4768
+          },
+          "history": [
+            {
+              "cumulative": {
+                "candidate_positions": 800,
+                "step_2_candidates": 612,
+                "step_2_used": 397,
+                "step_3_candidates": 146,
+                "step_3_used": 55,
+                "step_4_candidates": 34,
+                "step_4_used": 3,
+                "step_5_candidates": 8,
+                "step_5_used": 0,
+                "usable_positions": 455
+              },
+              "plan_loss": 2.1198580265045166,
+              "rationale_loss": 0.6612423658370972,
+              "step": 100,
+              "usable_in_last_batch": 3
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 1600,
+                "step_2_candidates": 1215,
+                "step_2_used": 832,
+                "step_3_candidates": 306,
+                "step_3_used": 123,
+                "step_4_candidates": 55,
+                "step_4_used": 5,
+                "step_5_candidates": 24,
+                "step_5_used": 0,
+                "usable_positions": 960
+              },
+              "plan_loss": 1.6459038257598877,
+              "rationale_loss": 0.6081162691116333,
+              "step": 200,
+              "usable_in_last_batch": 8
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 2400,
+                "step_2_candidates": 1818,
+                "step_2_used": 1309,
+                "step_3_candidates": 464,
+                "step_3_used": 199,
+                "step_4_candidates": 77,
+                "step_4_used": 8,
+                "step_5_candidates": 41,
+                "step_5_used": 2,
+                "usable_positions": 1518
+              },
+              "plan_loss": 1.7037744522094727,
+              "rationale_loss": 0.8211297988891602,
+              "step": 300,
+              "usable_in_last_batch": 6
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 3200,
+                "step_2_candidates": 2433,
+                "step_2_used": 1764,
+                "step_3_candidates": 614,
+                "step_3_used": 280,
+                "step_4_candidates": 99,
+                "step_4_used": 11,
+                "step_5_candidates": 54,
+                "step_5_used": 3,
+                "usable_positions": 2058
+              },
+              "plan_loss": 1.806368350982666,
+              "rationale_loss": 0.44942814111709595,
+              "step": 400,
+              "usable_in_last_batch": 5
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 4000,
+                "step_2_candidates": 3035,
+                "step_2_used": 2229,
+                "step_3_candidates": 771,
+                "step_3_used": 360,
+                "step_4_candidates": 128,
+                "step_4_used": 22,
+                "step_5_candidates": 66,
+                "step_5_used": 6,
+                "usable_positions": 2617
+              },
+              "plan_loss": 1.786440372467041,
+              "rationale_loss": 0.3945605754852295,
+              "step": 500,
+              "usable_in_last_batch": 7
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 4800,
+                "step_2_candidates": 3658,
+                "step_2_used": 2743,
+                "step_3_candidates": 907,
+                "step_3_used": 447,
+                "step_4_candidates": 150,
+                "step_4_used": 33,
+                "step_5_candidates": 85,
+                "step_5_used": 11,
+                "usable_positions": 3234
+              },
+              "plan_loss": 1.6326467990875244,
+              "rationale_loss": 0.4396509528160095,
+              "step": 600,
+              "usable_in_last_batch": 7
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 5600,
+                "step_2_candidates": 4258,
+                "step_2_used": 3219,
+                "step_3_candidates": 1072,
+                "step_3_used": 546,
+                "step_4_candidates": 169,
+                "step_4_used": 45,
+                "step_5_candidates": 101,
+                "step_5_used": 12,
+                "usable_positions": 3822
+              },
+              "plan_loss": 1.7328267097473145,
+              "rationale_loss": 0.40505218505859375,
+              "step": 700,
+              "usable_in_last_batch": 6
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 6400,
+                "step_2_candidates": 4859,
+                "step_2_used": 3721,
+                "step_3_candidates": 1231,
+                "step_3_used": 657,
+                "step_4_candidates": 194,
+                "step_4_used": 67,
+                "step_5_candidates": 116,
+                "step_5_used": 17,
+                "usable_positions": 4462
+              },
+              "plan_loss": 1.452682375907898,
+              "rationale_loss": 0.3545262813568115,
+              "step": 800,
+              "usable_in_last_batch": 6
+            },
+            {
+              "cumulative": {
+                "candidate_positions": 6800,
+                "step_2_candidates": 5163,
+                "step_2_used": 3964,
+                "step_3_candidates": 1311,
+                "step_3_used": 709,
+                "step_4_candidates": 204,
+                "step_4_used": 75,
+                "step_5_candidates": 122,
+                "step_5_used": 20,
+                "usable_positions": 4768
+              },
+              "plan_loss": 1.5955623388290405,
+              "rationale_loss": 0.3454159200191498,
+              "step": 850,
+              "usable_in_last_batch": 6
+            }
+          ],
+          "peak_rss_mib": 409.98828125,
+          "starting_step": 0,
+          "steps": 850,
+          "total_seconds": 139.12130434899882,
+          "wall_seconds": 133.3186423920015,
+          "weights_sha256": "09f87509cbefe032d2f0aacb45b4fab8409980d5275b21225855ee5e4ba74824"
+        },
+        "weights_sha256": "09f87509cbefe032d2f0aacb45b4fab8409980d5275b21225855ee5e4ba74824"
+      }
+    },
+    "peak_rss_mib": 330.27734375,
+    "seed": 83,
+    "wall_seconds": 35.79268355599925
+  },
+  "independent_confirmation": {
+    "correct_given_verified_program": 15,
+    "elapsed_seconds": 0.9686868949975178,
+    "manifest": {
+      "excluded": {
+        "rationale-a-07": "The length can refer to the original strip rather than one of the cut pieces."
+      },
+      "independent_semantic_review": {
+        "passes": 15,
+        "rows": 16
+      },
+      "sources": {
+        "rationale_blind_a.json": "5686671db22339e806b924fcdafaf1a33b0316f72c180409521b70840a272e5f",
+        "rationale_blind_b.json": "368653c0782f6eaded3df3c38a4a760f0183c5db7c42a4495a283a71df446be5"
+      },
+      "target": "Three-step same-condition neutral holdout, exact bounded integer arithmetic only. No tuning or training on this material."
+    },
+    "n": 15,
+    "results": {
+      "37:baseline": {
+        "exact_answers_ids": [],
+        "neural": {
+          "finished": 9,
+          "invalid_or_unsupported": 6
+        },
+        "program": {
+          "exact_program": 0,
+          "first_operation": 5,
+          "rows": 15
+        },
+        "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178"
+      },
+      "37:detached": {
+        "exact_answers_ids": [],
+        "neural": {
+          "finished": 14,
+          "invalid_or_unsupported": 1
+        },
+        "program": {
+          "exact_program": 0,
+          "first_operation": 6,
+          "rows": 15
+        },
+        "weights_sha256": "cdfc2714a9ec2022abf51b0ca22c6e32ace23117b034ede2487a477264c1e54b"
+      },
+      "37:linked": {
+        "exact_answers_ids": [],
+        "neural": {
+          "finished": 11,
+          "invalid_or_unsupported": 4
+        },
+        "program": {
+          "exact_program": 0,
+          "first_operation": 6,
+          "rows": 15
+        },
+        "weights_sha256": "fb1e9f0546f588aebeaf4d5a2b1f5f0e011a81eee4240ffb25df217dc89fbad0"
+      },
+      "83:baseline": {
+        "exact_answers_ids": [
+          "rationale-b-04"
+        ],
+        "neural": {
+          "correct": 1,
+          "finished": 9,
+          "invalid_or_unsupported": 6
+        },
+        "program": {
+          "exact_program": 0,
+          "first_operation": 5,
+          "rows": 15
+        },
+        "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0"
+      },
+      "83:detached": {
+        "exact_answers_ids": [
+          "rationale-b-02"
+        ],
+        "neural": {
+          "correct": 1,
+          "finished": 10,
+          "invalid_or_unsupported": 5
+        },
+        "program": {
+          "exact_program": 0,
+          "first_operation": 7,
+          "rows": 15
+        },
+        "weights_sha256": "befbf00f049e12dd94f718aee9886f46281e8351272f89431d5c7240473b3f35"
+      },
+      "83:linked": {
+        "exact_answers_ids": [
+          "rationale-b-02"
+        ],
+        "neural": {
+          "correct": 1,
+          "finished": 9,
+          "invalid_or_unsupported": 6
+        },
+        "program": {
+          "exact_program": 0,
+          "first_operation": 7,
+          "rows": 15
+        },
+        "weights_sha256": "09f87509cbefe032d2f0aacb45b4fab8409980d5275b21225855ee5e4ba74824"
+      }
+    },
+    "scope_status": {
+      "finished": 15
+    }
+  }
+}
