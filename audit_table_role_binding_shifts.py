@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 import torch
 
-from train_table_role_binding import Bind, measure, sample
+from train_table_role_binding import ANCHORS, Bind, TokenBind, measure, sample
 from portable_optimizer import public_model
 
 
@@ -37,14 +37,24 @@ def audit(model, data):
                 max_permuted_score_delta=float(torch.maximum((s-z).abs().amax(), (t-v).abs().amax())))
 
 
-def run(paths):
+def new_template_panel():
+    r,c,x,source,y,p=sample(np.random.default_rng(879121),640,8,5,"new_keys",(3,))
+    i=torch.arange(len(p))
+    def marker(name):
+        return torch.full_like(i,ANCHORS[name])
+    q=torch.stack((r[i,p[:,0]],source[:,5],r[i,p[:,1]],marker("is"),
+                   marker("for"),c[i,p[:,2]],marker("at")),dim=1)
+    return r,c,x,q,y,p
+
+
+def run(paths, extended=False):
     torch.set_num_threads(2)
     models = {}
     for path in paths:
         state, meta = public_model(path)
-        model = Bind()
+        model = TokenBind() if meta.get("architecture")=="token" else Bind()
         model.load_state_dict(state)
-        models[f"{meta['seed']}-{meta['arm']}"] = model.eval()
+        models[f"{meta['seed']}-{meta['arm']}"+("-token" if meta.get("architecture")=="token" else "")] = model.eval()
     out = {}
     for j, (keys, syntax, size) in enumerate(product(("known", "new_keys"), ("known", "new"), ("small", "large"))):
         dims = (4, 3) if size == "small" else (8, 5)
@@ -52,11 +62,17 @@ def run(paths):
                       (0, 1, 2) if syntax == "known" else (3,))
         out[f"{keys}:{syntax}:{size}"] = dict(panel_sha256=sha256(b"".join(v.numpy().tobytes() for v in data)).hexdigest(),
                                             arms={k: audit(m, data) for k, m in models.items()})
+    if extended:
+        data=new_template_panel()
+        out["new_keys:new_stress:large"]=dict(
+            panel_sha256=sha256(b"".join(v.numpy().tobytes() for v in data)).hexdigest(),
+            arms={k:audit(m,data) for k,m in models.items()})
     return out
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("weights", nargs="+", type=Path)
+    p.add_argument("--extended",action="store_true")
     a = p.parse_args()
-    print(json.dumps(run(a.weights), indent=2, allow_nan=False))
+    print(json.dumps(run(a.weights,a.extended), indent=2, allow_nan=False))

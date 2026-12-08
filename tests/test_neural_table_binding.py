@@ -26,3 +26,16 @@ class BindingTest(unittest.TestCase):
         d[2].zero_()
         with self.assertRaisesRegex(ValueError, "unchanged comparison"):
             audit(Bind().eval(), d)
+
+    def test_stress_template_keeps_exact_direction(self):
+        from audit_table_role_binding_shifts import new_template_panel
+        from train_table_role_binding import ANCHORS, TokenBind
+        d = new_template_panel()
+        r, c, x, q, y, p = d
+        i = torch.arange(len(p))
+        lhs, rhs = x[i, p[:, 0], p[:, 2]], x[i, p[:, 1], p[:, 2]]
+        self.assertTrue(torch.equal(y.bool(), torch.where(q[:, 1].eq(ANCHORS["above"]), lhs > rhs, lhs < rhs)))
+        self.assertEqual(sum(x.numel() for x in TokenBind().parameters()),
+                         sum(x.numel() for x in Bind().parameters()))
+        result = audit(TokenBind().eval(), tuple(v[:32] for v in d))
+        self.assertLess(result["max_permuted_score_delta"], 1e-5)

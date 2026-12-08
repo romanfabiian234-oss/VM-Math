@@ -82,14 +82,38 @@ def measure(model,d):
                 single_allowed_pairs_are_balanced=True)
 
 
+class TokenBind(Bind):
+    """Identify command positions with neural scores; route literal names without supervision at inference."""
+    def forward(self,r,c,x,q):
+        entity=q<N
+        z=torch.where(entity[...,None],self.ids(q.clamp_max(N-1)),
+                      self.symbol((q-N).clamp(0,len(ANCHORS)-1)))
+        states,tail=self.read(z)
+        backward,_=self.read(z.flip(1))
+        states=(states+backward.flip(1))*.5
+        h=tail.squeeze(0)
+        def bind(ids,projection):
+            score=(projection(states)*z).sum(-1)/(48**.5)
+            match=ids[:,:,None].eq(q[:,None,:]) & entity[:,None,:]
+            return score[:,None,:].masked_fill(~match,-24).logsumexp(-1)
+        l,d,a=bind(r,self.src),bind(r,self.dst),bind(c,self.col)
+        col=(x*a.softmax(1)[:,None,:]).sum(-1)
+        ls=(col*l.softmax(1)).sum(-1)
+        ds=(col*d.softmax(1)).sum(-1)
+        score=self.answer(torch.cat((h,ls[:,None],ds[:,None]),1)).flatten()
+        return score,(l,d,a)
+
+
 def run(a):
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1);torch.manual_seed(a.seed)
     t,cpu=perf_counter(),process_time()
-    model=Bind()
+    arch=getattr(a,"arch","last")
+    model=TokenBind() if arch=="token" else Bind()
     opt=torch.optim.AdamW(model.parameters(),lr=.002)
     cfg=dict(version=1,seed=a.seed,arm=a.arm,steps=STEPS,
              params=sum(p.numel() for p in model.parameters()),
              init_sha256=sha256(b"".join(t.detach().numpy().tobytes() for t in model.state_dict().values())).hexdigest())
+    if arch!="last":cfg["architecture"]=arch
     a.out.mkdir(parents=True,exist_ok=True);cp=a.out/"resume.pt"
     if a.resume:
         d=torch.load(cp,weights_only=True,map_location="cpu")
@@ -137,5 +161,6 @@ if __name__=="__main__":
     p.add_argument("--seed",type=int,choices=(37,83),required=True)
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--threads",type=int,default=2)
+    p.add_argument("--arch",choices=("last","token"),default="last")
     p.add_argument("--resume",action="store_true")
     print(json.dumps(run(p.parse_args()),indent=2,allow_nan=False))
