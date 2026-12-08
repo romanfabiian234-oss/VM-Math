@@ -1,0 +1,257 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "true",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-relation-v68-fit-true-37",
+        "--steps",
+        "800",
+        "--train-parents",
+        "5000",
+        "--dev-parents",
+        "500"
+      ],
+      "command": "train_wordnet_relation_v68.py",
+      "cpu_s": 10.119889221,
+      "job": "wordnet-relation-v68-fit-true-37",
+      "optimizer": {
+        "path": "checkpoints/wordnet-relation-v68-fit-true-37-step800-optimizer.npz",
+        "sha256": "ee4e23f4466c6d108466a15563104506e6edfba00da7014e27a32af2712570ec",
+        "size": 524689
+      },
+      "queue_peak_rss_mib": 423,
+      "queue_wall_s": 12.612337000013213,
+      "receipt": "reports/wordnet-relation-v68-fit-true-37.json.gz",
+      "receipt_sha256": "ac618e4ec81c60eda53e564cc2bc55df0abb1b6e76a77d92f2ecef70436ecbd8",
+      "weights": {
+        "path": "checkpoints/wordnet-relation-v68-fit-true-37-step800-weights.npz",
+        "sha256": "23bad3aa4b9d235c4feec1bb0294b13862c060b1c578eb1e7ea064211a91e8c8",
+        "size": 260983
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "true",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-relation-v68-transfer-true-37/result.json",
+        "--weights",
+        "../vm-math-neural-state/wordnet-relation-v68-fit-true-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_word_relation_v68_independent.json"
+      ],
+      "command": "audit_word_relation_transfer_v68.py",
+      "cpu_s": 6.105530759,
+      "job": "wordnet-relation-v68-transfer-true-37",
+      "queue_peak_rss_mib": 378,
+      "queue_wall_s": 8.097677993006073,
+      "receipt": "reports/wordnet-relation-v68-transfer-true-37.json.gz",
+      "receipt_sha256": "1b07a21b9f18b31767c02c7927d32c52a2078ad41e15200a5c24838038cb680a"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "shuffled",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-relation-v68-fit-shuffled-37",
+        "--steps",
+        "800",
+        "--train-parents",
+        "5000",
+        "--dev-parents",
+        "500"
+      ],
+      "command": "train_wordnet_relation_v68.py",
+      "cpu_s": 10.34055489,
+      "job": "wordnet-relation-v68-fit-shuffled-37",
+      "optimizer": {
+        "path": "checkpoints/wordnet-relation-v68-fit-shuffled-37-step800-optimizer.npz",
+        "sha256": "830194be3653dbc5d49c0291600d635ec88ac32051b8c865fa11db826d042b17",
+        "size": 521805
+      },
+      "queue_peak_rss_mib": 423,
+      "queue_wall_s": 12.93471929799125,
+      "receipt": "reports/wordnet-relation-v68-fit-shuffled-37.json.gz",
+      "receipt_sha256": "e245cb743c1529c9747e2c28ed99fedf3de9c2e2d9a7165f688b3b6d76a0cc1d",
+      "weights": {
+        "path": "checkpoints/wordnet-relation-v68-fit-shuffled-37-step800-weights.npz",
+        "sha256": "3fd41b674a24394b07a2c0d206931f7a364e3f6d2f0bbd02e528106f0ac6933f",
+        "size": 260957
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "shuffled",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-relation-v68-transfer-shuffled-37/result.json",
+        "--weights",
+        "../vm-math-neural-state/wordnet-relation-v68-fit-shuffled-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_word_relation_v68_independent.json"
+      ],
+      "command": "audit_word_relation_transfer_v68.py",
+      "cpu_s": 6.59509182,
+      "job": "wordnet-relation-v68-transfer-shuffled-37",
+      "queue_peak_rss_mib": 378,
+      "queue_wall_s": 8.735069721005857,
+      "receipt": "reports/wordnet-relation-v68-transfer-shuffled-37.json.gz",
+      "receipt_sha256": "c4cd910c2eb88bbec2719dbe835eb96b47b765cb38ed0430a17d27eb7b3918b7"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "true",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-relation-v68-fit-true-83",
+        "--steps",
+        "800",
+        "--train-parents",
+        "5000",
+        "--dev-parents",
+        "500"
+      ],
+      "command": "train_wordnet_relation_v68.py",
+      "cpu_s": 10.515323287,
+      "job": "wordnet-relation-v68-fit-true-83",
+      "optimizer": {
+        "path": "checkpoints/wordnet-relation-v68-fit-true-83-step800-optimizer.npz",
+        "sha256": "498d729594d079ac55ff12508f805d1eaa75b5bf1c737f094592176e5b3d748b",
+        "size": 526195
+      },
+      "queue_peak_rss_mib": 422,
+      "queue_wall_s": 12.637807860999601,
+      "receipt": "reports/wordnet-relation-v68-fit-true-83.json.gz",
+      "receipt_sha256": "4b853a3dee9d3c29995eb78ba40652599d7fca5c64cbbb9b70fd73ed251e7bd5",
+      "weights": {
+        "path": "checkpoints/wordnet-relation-v68-fit-true-83-step800-weights.npz",
+        "sha256": "030e26fcf800c6a31aac4f87a9ab746da0d77a409ea1cec6010e86d341428400",
+        "size": 260959
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "true",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-relation-v68-transfer-true-83/result.json",
+        "--weights",
+        "../vm-math-neural-state/wordnet-relation-v68-fit-true-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_word_relation_v68_independent.json"
+      ],
+      "command": "audit_word_relation_transfer_v68.py",
+      "cpu_s": 6.234706042,
+      "job": "wordnet-relation-v68-transfer-true-83",
+      "queue_peak_rss_mib": 378,
+      "queue_wall_s": 8.100140135007678,
+      "receipt": "reports/wordnet-relation-v68-transfer-true-83.json.gz",
+      "receipt_sha256": "e80ede6b8b9ba1c838e0595b8996ab687653bbd1102c87e343f5107a212b9675"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "shuffled",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-relation-v68-fit-shuffled-83",
+        "--steps",
+        "800",
+        "--train-parents",
+        "5000",
+        "--dev-parents",
+        "500"
+      ],
+      "command": "train_wordnet_relation_v68.py",
+      "cpu_s": 10.608042663,
+      "job": "wordnet-relation-v68-fit-shuffled-83",
+      "optimizer": {
+        "path": "checkpoints/wordnet-relation-v68-fit-shuffled-83-step800-optimizer.npz",
+        "sha256": "d89e0dbbdd41e384b7122b5533981d57d883bd8f8003b89791661b3a7b5b473e",
+        "size": 524597
+      },
+      "queue_peak_rss_mib": 422,
+      "queue_wall_s": 13.304240858997218,
+      "receipt": "reports/wordnet-relation-v68-fit-shuffled-83.json.gz",
+      "receipt_sha256": "62cda5e06ff4301eb51c374a9c7d554c963b41a82aa305ea513d9a8006e535cc",
+      "weights": {
+        "path": "checkpoints/wordnet-relation-v68-fit-shuffled-83-step800-weights.npz",
+        "sha256": "dfe754d04ff3e9a50492b470890b690fdec88b4758a630e6c2bdf8dc55089119",
+        "size": 260917
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "shuffled",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-oewn2024-v68.xml.gz",
+        "--out",
+        "../vm-math-neural-state/wordnet-relation-v68-transfer-shuffled-83/result.json",
+        "--weights",
+        "../vm-math-neural-state/wordnet-relation-v68-fit-shuffled-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_word_relation_v68_independent.json"
+      ],
+      "command": "audit_word_relation_transfer_v68.py",
+      "cpu_s": 6.430989948,
+      "job": "wordnet-relation-v68-transfer-shuffled-83",
+      "queue_peak_rss_mib": 378,
+      "queue_wall_s": 8.705985565000447,
+      "receipt": "reports/wordnet-relation-v68-transfer-shuffled-83.json.gz",
+      "receipt_sha256": "e77354e064665fff2d698c9567d6cb72e2d0982a23a5fca340b0d8748bb8db27"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "wordnet-relation-v68",
+        "--out",
+        "../vm-math-neural-state/wordnet-relation-v68-checkpoint-verify/result.json",
+        "--arms",
+        "true",
+        "shuffled"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.20362220899999994,
+      "job": "wordnet-relation-v68-checkpoint-verify",
+      "queue_peak_rss_mib": 207,
+      "queue_wall_s": 2.226743011007784,
+      "receipt": "reports/wordnet-relation-v68-checkpoint-verify.json.gz",
+      "receipt_sha256": "6c9533c971364d6adadc9dcefb2bfdf1d82d996c8fa68c3890343bf6ec1d2e87"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}
