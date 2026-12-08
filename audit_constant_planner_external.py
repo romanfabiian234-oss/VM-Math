@@ -125,7 +125,7 @@ def load_checkpoint(params):
 
 @torch.no_grad()
 def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_cache=None,
-             offline=True,loaded=None,batch_size=40,trace_audit=False):
+             offline=True,loaded=None,batch_size=40,trace_audit=False,batch_predict=None):
     if not 1<=batch_size<=96 or core is None and not offline:
         raise ValueError("invalid neural evaluation conditions")
     net,vocab,contract=load_checkpoint(params) if loaded is None else loaded
@@ -167,7 +167,9 @@ def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_ca
         part=bank[k:k+batch_size]
         data=[x[1] for x in part]
         tok,pos,used,*_=batch(data,np.arange(len(data)))
-        success=[x.argmax(-1).tolist() for x in net(tok,pos,used,LIMIT)]
+        pred=(net(tok,pos,used,LIMIT) if batch_predict is None else
+              batch_predict(tok,pos,used,LIMIT,tuple(qset[i]["question"] for i,_,_ in part)))
+        success=[x.argmax(-1).tolist() for x in pred]
         programs=[tuple(zip(*trace,strict=True)) for trace in zip(*success,strict=True)]
         shapes={}
         if trace_audit:

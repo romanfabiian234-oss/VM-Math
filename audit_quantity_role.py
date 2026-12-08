@@ -28,11 +28,11 @@ from train_constant_planner import CORE
 PIN="0821323d2b79e0ec7bd925a318f5e76d1caf91e8e1e2d675d72d54ea6007e64d"
 
 
-def load(panel,prior):
+def load(panel,prior,*,pin=PIN,pairs=15):
     raw=panel.read_bytes()
-    if sha256(raw).hexdigest()!=PIN: raise ValueError("changed role panel")
+    if sha256(raw).hexdigest()!=pin: raise ValueError("changed role panel")
     q=json.loads(raw); out=[];seen=Deny(())
-    if len(q)!=15 or len({r[0] for r in q})!=15: raise ValueError("role-pair count")
+    if len(q)!=pairs or len({r[0] for r in q})!=pairs: raise ValueError("role-pair count")
     for ident,body,a,b in q:
         start=[]
         for i,(query,expr,result) in enumerate((a,b)):

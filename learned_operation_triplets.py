@@ -57,15 +57,16 @@ class OperationTriplets(JointFactor):
             return pool,actual,support,(self.step_key(states),self.step_value(states),tok.ne(0))
         return pool,actual,support
 
-    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False,with_support=False,first_action=None,anchored=None,with_kind=False,with_unit_states=False,with_action_states=False):
+    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False,with_support=False,first_action=None,anchored=None,with_kind=False,with_unit_states=False,with_action_states=False,first_pointer_bias=None):
         return self.rollout_context(self.planner_context(tok,positions,valid),valid,steps,
                                     with_joint=with_joint,with_cube=with_cube,with_support=with_support,
                                     first_action=first_action,anchored=anchored,with_kind=with_kind,
-                                    with_unit_states=with_unit_states,with_action_states=with_action_states)
+                                    with_unit_states=with_unit_states,with_action_states=with_action_states,
+                                    first_pointer_bias=first_pointer_bias)
 
     def rollout_context(self,context,valid,steps,*,with_joint=False,with_cube=False,with_support=False,
                         first_action=None,cached_first=None,anchored=None,first_cube_only=False,with_kind=False,
-                        capture_steps=(),resume=None,with_unit_states=False,with_action_states=False):
+                        capture_steps=(),resume=None,with_unit_states=False,with_action_states=False,first_pointer_bias=None):
         if with_action_states and (not hasattr(self,"rationale_head") or anchored is not None
                                    or resume is not None or first_action is not None or cached_first is not None):
             raise ValueError("rationale observer requires an unforced training rollout")
@@ -107,6 +108,9 @@ class OperationTriplets(JointFactor):
             a,b,c=cached_first
             if a.shape!=(len(pool),5) or b.shape!=(len(pool),bank.shape[1]+steps-start) or c.shape!=b.shape:
                 raise ValueError("cached first scores have the wrong bank shape")
+        if first_pointer_bias is not None and (cached_first is not None or resume is not None or
+                first_pointer_bias.shape!=(len(pool),valid.shape[1],2)):
+            raise ValueError("first pointer bias needs an uncached [batch, mentions, left/right] tensor")
         snapshots={}
         op_context=self.op_code(self.possible)[None].expand(len(pool),-1,-1)
         output=[]
@@ -156,6 +160,10 @@ class OperationTriplets(JointFactor):
             cross=torch.einsum("boid,bjd->boij",left,right)/32**.5
             available=visible[:,None,:,None]&visible[:,None,None,:]
             score=(u[:,:,:,None]+v[:,:,None,:]+cross).masked_fill(~available,-1e4)
+            if j==0 and first_pointer_bias is not None:
+                du=F.pad(first_pointer_bias[:,:,0],(0,COUNT))
+                dv=F.pad(first_pointer_bias[:,:,1],(0,COUNT))
+                score=(score+du[:,None,:,None]+dv[:,None,None,:]).masked_fill(~available,-1e4)
             if self.support_route=="linked":
                 evidence=2*self.support_gain.tanh().clamp_min(0)*F.logsigmoid(support).clamp_min(-6.)
                 evidence=F.pad(evidence,(0,COUNT+j))
