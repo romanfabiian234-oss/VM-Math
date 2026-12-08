@@ -89,3 +89,32 @@ class NeuralContrast(unittest.TestCase):
         q="Mira read three books and returned 2."
         s,t=annotation(q,"<<3-2=1>> #### 1",word_numbers=True)
         self.assertEqual((len(s),t[0].result),(2,1))
+
+    def test_query_scope_keeps_decimal_dot_inside_number(self):
+        from learned_goal_focus import GoalFocus
+        v=['<pad>','.','?','a','2','5','x']
+        model=GoalFocus(v)
+        views=model.scope(torch.tensor([[3,4,1,5,1,6,2],[3,4,1,5,6,2,0],[3,4,1,0,0,0,0]]))
+        self.assertEqual(views.int().tolist(),[[0,0,0,0,0,1,1],[0,1,1,1,1,1,0],[1,1,1,0,0,0,0]])
+        plain=GoalFocus(v,False)
+        self.assertEqual(plain.scope(torch.tensor([[3,4,1,0,0,0,0]])).int().tolist(),[[1,1,1,0,0,0,0]])
+
+    def test_arithmetic_cache_does_not_change_a_result(self):
+        from fractions import Fraction as Q
+        from pathlib import Path
+        import numpy as np
+        from audit_neural_plan_execution import arithmetic
+        from batched_neural_math import replay_all
+        from learned_division_selector import Ranker
+        root=Path("checkpoints")
+        frozen=arithmetic(root/"neural-digit37-pairs.npz")
+        division=Ranker()
+        with np.load(root/"neural-division-select37.npz",allow_pickle=False) as f:
+            division.load_state_dict({"score.weight":torch.from_numpy(f["score.weight"].copy())})
+        plan=[[(2,0,1),(3,18,1),(4,0,0)]]*2
+        evidence=[(Q(29),Q(100))]*2
+        truth=replay_all(plan,evidence,(),18,frozen,division)
+        cache={}
+        self.assertEqual(replay_all(plan,evidence,(),18,frozen,division,cache=cache),truth)
+        self.assertEqual(replay_all(plan,evidence,(),18,frozen,division,cache=cache),truth)
+        self.assertEqual(truth,[("finished",29),("finished",29)])

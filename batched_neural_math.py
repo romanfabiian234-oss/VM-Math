@@ -49,7 +49,7 @@ def step_all(neural,division,ops,*,wide=True):
     return out
 
 
-def replay_all(programs,evidence,constants,offset,core,division):
+def replay_all(programs,evidence,constants,offset,core,division,cache=None):
     memory=[{**dict(enumerate(v)),**{offset-len(constants)+j:c for j,c in enumerate(constants)}} for v in evidence]
     from operator import add,sub,mul,truediv
     stopped={}
@@ -79,8 +79,15 @@ def replay_all(programs,evidence,constants,offset,core,division):
                 except ZeroDivisionError:
                     t=None
                 values.append(t)
-        else:
+        elif cache is None:
             values=step_all(core,division,ops)
+        else:
+            missing=list(dict.fromkeys(k for k in ops if k not in cache))
+            if missing:
+                cache.update(zip(missing,step_all(core,division,missing),strict=True))
+            values=[cache[k] for k in ops]
+            if len(cache)>50000:
+                cache.clear()
         for i,v in zip(nodes,values,strict=True):
             if v is None or max(v.numerator.bit_length(),v.denominator.bit_length())>128:
                 stopped[i]=("invalid_or_unsupported",None)

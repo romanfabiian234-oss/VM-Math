@@ -151,6 +151,20 @@ def run(a):
     torch.manual_seed(a.seed)
     v,constants,panels=prepare(a.data)
     net=ConstantFactor(len(v),a.arm=="enhanced")
+    input_sha=None
+    if a.encoder is not None:
+        data=a.encoder.read_bytes()
+        input_sha=sha256(data).hexdigest()
+        with np.load(a.encoder,allow_pickle=False) as e:
+            if e["vocab"].tolist()!=v:
+                raise ValueError("pretrained encoder has a different lexical vocabulary")
+            mapping={k:torch.from_numpy(e[k].copy()) for k in e.files if k.startswith(("enc.","emb."))}
+            dest={k for k in net.state_dict() if k.startswith(("enc.","emb."))}
+            if set(mapping)!=dest:
+                raise ValueError("missing or unknown encoder tensors")
+            r=net.load_state_dict(mapping,strict=False)
+            if r.unexpected_keys or any(k.startswith(("enc.","emb.")) for k in r.missing_keys):
+                raise ValueError("inconsistent pretrained encoder layout")
     opt=torch.optim.AdamW(net.parameters(),lr=.001)
     fit=panels[a.arm]["train"]
     transfer=[]
@@ -165,6 +179,8 @@ def run(a):
     root=a.out
     root.mkdir(parents=True,exist_ok=True)
     contract=dict(arm=a.arm,seed=a.seed,batch=a.batch,version=1,constants=[str(x) for x in constants])
+    if input_sha:
+        contract["encoder_sha256"]=input_sha
     if transfer_audit:
         contract["mathqa_sha256"]=transfer_audit["archive_sha256"]
         contract["mathqa_updates"]=a.transfer_steps
@@ -218,6 +234,7 @@ if __name__=="__main__":
     p.add_argument("--threads",type=int,default=3)
     p.add_argument("--resume",action="store_true")
     p.add_argument("--mathqa",type=Path)
+    p.add_argument("--encoder",type=Path)
     p.add_argument("--transfer-steps",type=int,default=1200)
     a=p.parse_args()
     if not 1<=a.steps<=16000 or not 8<=a.batch<=96 or not 1<=a.threads<=6:
