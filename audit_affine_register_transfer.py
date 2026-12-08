@@ -53,9 +53,9 @@ def seal(n,k):
 
 
 def load(w):
-    net=Register()
     with np.load(w,allow_pickle=False) as z:
         conf=json.loads(str(z["metadata"]))
+        net=Register(modulus=conf.get("modulus",P),ring=conf.get("ring","none"))
         if set(z.files)-{"metadata"}!=set(net.state_dict()):raise ValueError("weights are not the sealed architecture")
         net.load_state_dict({k:torch.from_numpy(z[k].copy()) for k in net.state_dict()})
     return net.eval(),conf

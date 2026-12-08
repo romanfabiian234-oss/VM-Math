@@ -1,0 +1,73 @@
+{
+  "company_held_candidates": 26,
+  "counts": {
+    "arithmetically_screened": 817,
+    "arithmetically_screened_1_ops": 469,
+    "arithmetically_screened_2_ops": 340,
+    "arithmetically_screened_3_ops": 4,
+    "arithmetically_screened_4_ops": 4,
+    "exact_plain_text_support": 1402,
+    "filing_and_duplicate_safe": 261,
+    "has_table_or_no_support": 4793,
+    "implicit_or_unsupported_literal": 255,
+    "missing_or_ambiguous_visible_literal": 85,
+    "not_two_distinct_roles": 4,
+    "over_model_context": 209,
+    "over_model_quantity_scope": 2,
+    "safe_and_new_company": 26,
+    "safe_filing_company_seen": 235,
+    "screened_devtest_nearcopy": 45,
+    "screened_shared_filing": 511,
+    "supports_cross_missing_table": 56,
+    "unknown_operations": 30
+  },
+  "cpu_seconds": 1.967508732,
+  "dev_test_companies": 119,
+  "dev_test_rows": 2030,
+  "packet_sha256": "14d9a8ef3f706fd9d471f3e11b1777bec399d4155743e18353bfdf207f4eb32c",
+  "peak_rss_mib": 545.44921875,
+  "revision": "0f16e2867befa6840783e58be38c9efb9229d742",
+  "sample": 8,
+  "sample_by_ops": {
+    "1": 4,
+    "2": 4
+  },
+  "scope": "No gold table; contiguous source support; literal physical proof; no dev/test filing or near-copy, held companies required for packet",
+  "source_hashes": {
+    "dev": "a847fb7e0d61a3125a1e2909852df6b89f1ee64d2c5ff1bf689e332214deee51",
+    "test": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+    "train": "49f237eb9779b569473b26b08048867d04635a7cc39ad6a7a5664c55bb428db6"
+  },
+  "status": "SCREEN_ONLY_NOT_TRAIN_READY",
+  "train_companies": 135,
+  "train_rows": 6251,
+  "wall_seconds": 1.988694141000451,
+  "blind_review": {
+    "packet_sha256": "be66f27e80a8d027b2b72a44776622f7e3e907d831040caf3f9c367a8e91068e",
+    "reviewer_count": 2,
+    "agreed": 8,
+    "accepted": 4,
+    "train_ready": 0,
+    "rejected_tags": {
+      "f00": "annual vs combined scope",
+      "f03": "listed components not exhaustive",
+      "f05": "reporting scale absent",
+      "f07": "possible upper bounds used as expected amount"
+    },
+    "source_sentences_in_public_evidence": false
+  },
+  "adjacent_context_check": {
+    "f03": {
+      "base_tokens": 102,
+      "one_line_each_side_tokens": 146,
+      "two_lines_each_side_tokens": 185,
+      "usable_archive_label_still_unverified": true
+    },
+    "f05": {
+      "base_tokens": 97,
+      "one_line_each_side_tokens": 136,
+      "two_lines_each_side_tokens": 197,
+      "scale_terms_detected": false
+    }
+  }
+}
