@@ -1,0 +1,533 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "37",
+        "--arm",
+        "active",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-active-37"
+      ],
+      "command": "train_neural_temporal_equivariance_v35.py",
+      "cpu_s": 83.017712715,
+      "job": "temporal-equivariance-v35-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/temporal-equivariance-v35-fit-active-37-step650-optimizer.npz",
+        "sha256": "f7073de73e9a6bf3863daf41179e2e162d03ba1e1f54c2689f30c53c56052fcd",
+        "size": 226628
+      },
+      "queue_peak_rss_mib": 298,
+      "queue_wall_s": 85.62659944700135,
+      "receipt": "reports/temporal-equivariance-v35-fit-active-37.json.gz",
+      "receipt_sha256": "56004176d94c9480bc932d4de7df554b2a65a4428deff4a706eced84210c42a5",
+      "weights": {
+        "path": "checkpoints/temporal-equivariance-v35-fit-active-37-step650-weights.npz",
+        "sha256": "602f9538e50f1ad7357767618367a0836fea917e80575bfd7744055aa6f9e9d3",
+        "size": 297437
+      }
+    },
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "83",
+        "--arm",
+        "active",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-active-83"
+      ],
+      "command": "train_neural_temporal_equivariance_v35.py",
+      "cpu_s": 80.721811687,
+      "job": "temporal-equivariance-v35-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/temporal-equivariance-v35-fit-active-83-step650-optimizer.npz",
+        "sha256": "57cdb0b1b8327d90b97a5ad1d8f8a611990f4b683f0e58ba105fb017d5cdb25f",
+        "size": 226584
+      },
+      "queue_peak_rss_mib": 299,
+      "queue_wall_s": 83.38027595900348,
+      "receipt": "reports/temporal-equivariance-v35-fit-active-83.json.gz",
+      "receipt_sha256": "487e88505da583964d123c156953912682cba63a6e9ef222519f19081d8a7869",
+      "weights": {
+        "path": "checkpoints/temporal-equivariance-v35-fit-active-83-step650-weights.npz",
+        "sha256": "fab45e38e10f0b40e4a4a23465c6c724391847486e710e558565cb039e6963cd",
+        "size": 297395
+      }
+    },
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "37",
+        "--arm",
+        "detached",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-detached-37"
+      ],
+      "command": "train_neural_temporal_equivariance_v35.py",
+      "cpu_s": 64.96522803900001,
+      "job": "temporal-equivariance-v35-fit-detached-37",
+      "optimizer": {
+        "path": "checkpoints/temporal-equivariance-v35-fit-detached-37-step650-optimizer.npz",
+        "sha256": "3795b45c13e55eca1dd948a8dbdc19c48422f9d2e96974087337e4f11149377f",
+        "size": 226588
+      },
+      "queue_peak_rss_mib": 299,
+      "queue_wall_s": 67.04042893300357,
+      "receipt": "reports/temporal-equivariance-v35-fit-detached-37.json.gz",
+      "receipt_sha256": "163044d75e103491577efcfb2dade8b415ffe076f856a45cac0c3db4812e7074",
+      "weights": {
+        "path": "checkpoints/temporal-equivariance-v35-fit-detached-37-step650-weights.npz",
+        "sha256": "343f5ea6dbb370eb922cb68bb75a295760ea71171741c783d212c8a3a583637e",
+        "size": 297433
+      }
+    },
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "83",
+        "--arm",
+        "detached",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-detached-83"
+      ],
+      "command": "train_neural_temporal_equivariance_v35.py",
+      "cpu_s": 65.587967109,
+      "job": "temporal-equivariance-v35-fit-detached-83",
+      "optimizer": {
+        "path": "checkpoints/temporal-equivariance-v35-fit-detached-83-step650-optimizer.npz",
+        "sha256": "f470bb337c478007e61820d2d5b01dc0d165521dd36769d0e25b0505d3db90fb",
+        "size": 226609
+      },
+      "queue_peak_rss_mib": 299,
+      "queue_wall_s": 67.3848929710075,
+      "receipt": "reports/temporal-equivariance-v35-fit-detached-83.json.gz",
+      "receipt_sha256": "1804194de9b6aa057fd6e705ba3638faff074d36b68f07323939908a48565370",
+      "weights": {
+        "path": "checkpoints/temporal-equivariance-v35-fit-detached-83-step650-weights.npz",
+        "sha256": "ad65d75b3951131230d54051dbf7e7e7c2886a764e50e98bb164fffa9cc47d5b",
+        "size": 297416
+      }
+    },
+    {
+      "arguments": [
+        "--temporal-equivariance",
+        "--aligned-js",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_equivariance_v35_independent.json",
+        "--fixture-sha",
+        "d20d3048f7e7c3cc3c32772e086ebd3bf7087c37aeed1b749a5e823b5426364c",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-audit-blind-active-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.3839394140000001,
+      "job": "temporal-equivariance-v35-audit-blind-active-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.166827191002085,
+      "receipt": "reports/temporal-equivariance-v35-audit-blind-active-37.json.gz",
+      "receipt_sha256": "e7ebc4d90694ede28a045a880d054888a47e92f4c60d07eeea74fc4473cbf97b"
+    },
+    {
+      "arguments": [
+        "--temporal-equivariance",
+        "--aligned-js",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-audit-prior-active-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.2980219929999999,
+      "job": "temporal-equivariance-v35-audit-prior-active-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.8345385389984585,
+      "receipt": "reports/temporal-equivariance-v35-audit-prior-active-37.json.gz",
+      "receipt_sha256": "ebf810a2c25656a0952cffe5285829a6627e05d6ab0ffdbeea00b582206c8160"
+    },
+    {
+      "arguments": [
+        "--temporal-precedence",
+        "--aligned-js",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_equivariance_v35_independent.json",
+        "--fixture-sha",
+        "d20d3048f7e7c3cc3c32772e086ebd3bf7087c37aeed1b749a5e823b5426364c",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-audit-v34-active-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.308464348,
+      "job": "temporal-equivariance-v35-audit-v34-active-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.224469055989175,
+      "receipt": "reports/temporal-equivariance-v35-audit-v34-active-37.json.gz",
+      "receipt_sha256": "0db5ca642bd1d26398d0fd7eb600f0f9f19de47e0a6382a8fe7bb9f6ceca83b2"
+    },
+    {
+      "arguments": [
+        "--version",
+        "35",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_temporal_equivariance_v35_independent.json",
+        "--fixture-sha",
+        "d20d3048f7e7c3cc3c32772e086ebd3bf7087c37aeed1b749a5e823b5426364c",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-pipeline-active-37/result.json"
+      ],
+      "command": "audit_neural_grounded_pipeline_v28.py",
+      "cpu_s": 0.3854759619999999,
+      "job": "temporal-equivariance-v35-pipeline-active-37",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.2324409050052054,
+      "receipt": "reports/temporal-equivariance-v35-pipeline-active-37.json.gz",
+      "receipt_sha256": "b54d255e7dced087d36680caea37346e06a4393273c0e6d41b05100126604cd2"
+    },
+    {
+      "arguments": [
+        "--temporal-equivariance",
+        "--aligned-js",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_equivariance_v35_independent.json",
+        "--fixture-sha",
+        "d20d3048f7e7c3cc3c32772e086ebd3bf7087c37aeed1b749a5e823b5426364c",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-audit-blind-active-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.3331443700000001,
+      "job": "temporal-equivariance-v35-audit-blind-active-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.887515064998297,
+      "receipt": "reports/temporal-equivariance-v35-audit-blind-active-83.json.gz",
+      "receipt_sha256": "822e996f684c37c1a0b65e1636fdbd61e59edcb586128182a1533f707a7dc0b6"
+    },
+    {
+      "arguments": [
+        "--temporal-equivariance",
+        "--aligned-js",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-audit-prior-active-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.276440373,
+      "job": "temporal-equivariance-v35-audit-prior-active-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.841658819001168,
+      "receipt": "reports/temporal-equivariance-v35-audit-prior-active-83.json.gz",
+      "receipt_sha256": "e818c351c023a8daded7bf8bde263db48c7c7184dafba2e8b008761b0e828cca"
+    },
+    {
+      "arguments": [
+        "--temporal-precedence",
+        "--aligned-js",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_equivariance_v35_independent.json",
+        "--fixture-sha",
+        "d20d3048f7e7c3cc3c32772e086ebd3bf7087c37aeed1b749a5e823b5426364c",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-audit-v34-active-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.33726013199999993,
+      "job": "temporal-equivariance-v35-audit-v34-active-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.9034445970028173,
+      "receipt": "reports/temporal-equivariance-v35-audit-v34-active-83.json.gz",
+      "receipt_sha256": "e7c374e951bbf63ec6fec81d4fc28a80269fb1a1a475a60af3dab07c39f03b8e"
+    },
+    {
+      "arguments": [
+        "--version",
+        "35",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_temporal_equivariance_v35_independent.json",
+        "--fixture-sha",
+        "d20d3048f7e7c3cc3c32772e086ebd3bf7087c37aeed1b749a5e823b5426364c",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-pipeline-active-83/result.json"
+      ],
+      "command": "audit_neural_grounded_pipeline_v28.py",
+      "cpu_s": 0.4180583659999999,
+      "job": "temporal-equivariance-v35-pipeline-active-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.2021400679950602,
+      "receipt": "reports/temporal-equivariance-v35-pipeline-active-83.json.gz",
+      "receipt_sha256": "c7f9b4abc3f1bbc224d755a6b08726b88c0f1fdb24e874dc2ccb48c5b955c511"
+    },
+    {
+      "arguments": [
+        "--temporal-equivariance",
+        "--aligned-js",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-detached-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_equivariance_v35_independent.json",
+        "--fixture-sha",
+        "d20d3048f7e7c3cc3c32772e086ebd3bf7087c37aeed1b749a5e823b5426364c",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-audit-blind-detached-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.326178866,
+      "job": "temporal-equivariance-v35-audit-blind-detached-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.8780877590033924,
+      "receipt": "reports/temporal-equivariance-v35-audit-blind-detached-37.json.gz",
+      "receipt_sha256": "05241523a36d0a3f870bb2819ba03ab0b6271b8fde9d6d74d32b89c5e5e80385"
+    },
+    {
+      "arguments": [
+        "--temporal-equivariance",
+        "--aligned-js",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-detached-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-audit-prior-detached-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.3016206079999999,
+      "job": "temporal-equivariance-v35-audit-prior-detached-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.8778827000060119,
+      "receipt": "reports/temporal-equivariance-v35-audit-prior-detached-37.json.gz",
+      "receipt_sha256": "6c7589a97760d25471ec3d2465b747443711431079393894239fe260ac5c9e41"
+    },
+    {
+      "arguments": [
+        "--temporal-precedence",
+        "--aligned-js",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-detached-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_equivariance_v35_independent.json",
+        "--fixture-sha",
+        "d20d3048f7e7c3cc3c32772e086ebd3bf7087c37aeed1b749a5e823b5426364c",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-audit-v34-detached-37/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.4627974819999998,
+      "job": "temporal-equivariance-v35-audit-v34-detached-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 2.297258303995477,
+      "receipt": "reports/temporal-equivariance-v35-audit-v34-detached-37.json.gz",
+      "receipt_sha256": "4eb445c63335219cd08115d43c754c78ba34658c55dd84edf060122c03b321a6"
+    },
+    {
+      "arguments": [
+        "--version",
+        "35",
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_temporal_equivariance_v35_independent.json",
+        "--fixture-sha",
+        "d20d3048f7e7c3cc3c32772e086ebd3bf7087c37aeed1b749a5e823b5426364c",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-pipeline-detached-37/result.json"
+      ],
+      "command": "audit_neural_grounded_pipeline_v28.py",
+      "cpu_s": 0.41065196300000006,
+      "job": "temporal-equivariance-v35-pipeline-detached-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.8304231320071267,
+      "receipt": "reports/temporal-equivariance-v35-pipeline-detached-37.json.gz",
+      "receipt_sha256": "151bd250658c6a79e1593f47c3a489766ef8603ca0a4db6356289b84b4f146cb"
+    },
+    {
+      "arguments": [
+        "--temporal-equivariance",
+        "--aligned-js",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-detached-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_equivariance_v35_independent.json",
+        "--fixture-sha",
+        "d20d3048f7e7c3cc3c32772e086ebd3bf7087c37aeed1b749a5e823b5426364c",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-audit-blind-detached-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.348274607,
+      "job": "temporal-equivariance-v35-audit-blind-detached-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.880479216997628,
+      "receipt": "reports/temporal-equivariance-v35-audit-blind-detached-83.json.gz",
+      "receipt_sha256": "b6cf1bda70bea3bf4b72848d53e64b57d0da47feda55f4507691df9c97374d79"
+    },
+    {
+      "arguments": [
+        "--temporal-equivariance",
+        "--aligned-js",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-detached-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_precedence_v34_independent.json",
+        "--fixture-sha",
+        "4b39fdf04ab1918ff7688cfe67bbba247abbb7f4ae12f2e1d384fbc676013703",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-audit-prior-detached-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.377971638,
+      "job": "temporal-equivariance-v35-audit-prior-detached-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.8853757559991209,
+      "receipt": "reports/temporal-equivariance-v35-audit-prior-detached-83.json.gz",
+      "receipt_sha256": "7ba8342c9563fe7344d97a387db5ba534be5273f877d67ec1f96ff7fde03a812"
+    },
+    {
+      "arguments": [
+        "--temporal-precedence",
+        "--aligned-js",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-precedence-v34-fit-detached-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_temporal_equivariance_v35_independent.json",
+        "--fixture-sha",
+        "d20d3048f7e7c3cc3c32772e086ebd3bf7087c37aeed1b749a5e823b5426364c",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-audit-v34-detached-83/result.json"
+      ],
+      "command": "audit_mixed_depth_v30.py",
+      "cpu_s": 0.3451780500000001,
+      "job": "temporal-equivariance-v35-audit-v34-detached-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.237318924002466,
+      "receipt": "reports/temporal-equivariance-v35-audit-v34-detached-83.json.gz",
+      "receipt_sha256": "e92a520ecab874c5650804c8471e95e184d091821761da910673484f020c1802"
+    },
+    {
+      "arguments": [
+        "--version",
+        "35",
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/temporal-equivariance-v35-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_temporal_equivariance_v35_independent.json",
+        "--fixture-sha",
+        "d20d3048f7e7c3cc3c32772e086ebd3bf7087c37aeed1b749a5e823b5426364c",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-pipeline-detached-83/result.json"
+      ],
+      "command": "audit_neural_grounded_pipeline_v28.py",
+      "cpu_s": 0.5131774599999999,
+      "job": "temporal-equivariance-v35-pipeline-detached-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 2.6255568289925577,
+      "receipt": "reports/temporal-equivariance-v35-pipeline-detached-83.json.gz",
+      "receipt_sha256": "e69e5b16fcd9344302eee3eeb9288edf336b051c27d7c7a237b0d1f191aaa0b4"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "temporal-equivariance-v35",
+        "--arms",
+        "active",
+        "detached",
+        "--out",
+        "../vm-math-neural-state/temporal-equivariance-v35-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.33242721399999997,
+      "job": "temporal-equivariance-v35-checkpoint-verify",
+      "queue_peak_rss_mib": 208,
+      "queue_wall_s": 2.237723130994709,
+      "receipt": "reports/temporal-equivariance-v35-checkpoint-verify.json.gz",
+      "receipt_sha256": "a69d1d6c48d064ddb120ed24d73d756e3a8b1df82fff78216203093ca07a3b07"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

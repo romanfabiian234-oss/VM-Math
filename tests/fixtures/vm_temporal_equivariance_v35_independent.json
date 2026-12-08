@@ -1,0 +1,924 @@
+{
+  "rows": [
+    {
+      "id": "temporal-equivariance-v35-held-01-a",
+      "parent": "temporal-equivariance-v35-held-01",
+      "family": "shift_landmarks",
+      "text": "At the dock’s opening count, a gear trunk held 17 eye collars. A demonstration pouch held 4 decorative rings that were not stored in the gear trunk. A delivery before the morning briefing added 6 collars to the gear trunk. At the midday tag check, a fitter removed 4 collars from the gear trunk. During evening cleanup, a porter returned 3 collars to the gear trunk. What was the trunk’s collar count immediately after the midday tag check?",
+      "depth": 2,
+      "event_order": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "anchor_index": 3,
+      "plan": [
+        0,
+        "+",
+        2,
+        "-",
+        3
+      ],
+      "answer": 19
+    },
+    {
+      "id": "temporal-equivariance-v35-held-01-b",
+      "parent": "temporal-equivariance-v35-held-01",
+      "family": "shift_landmarks",
+      "text": "A delivery before the morning briefing added 6 collars to the gear trunk. At the midday tag check, a fitter removed 4 collars from the gear trunk. At the dock’s opening count, a gear trunk held 17 eye collars. A demonstration pouch held 4 decorative rings that were not stored in the gear trunk. During evening cleanup, a porter returned 3 collars to the gear trunk. What was the trunk’s collar count immediately after the midday tag check?",
+      "depth": 2,
+      "event_order": [
+        2,
+        0,
+        1,
+        4
+      ],
+      "anchor_index": 1,
+      "plan": [
+        2,
+        "+",
+        0,
+        "-",
+        1
+      ],
+      "answer": 19
+    },
+    {
+      "id": "temporal-equivariance-v35-held-02-a",
+      "parent": "temporal-equivariance-v35-held-02",
+      "family": "shift_landmarks",
+      "text": "At setup, the surveyor sets out 3 empty packet boxes for a job. At packing, the surveyor fills each box with 6 marker clips. Before release, a tester takes 5 clips from the entire shipment. An unrelated desk keeps 7 temporary marker clips for a later job. At the loading check, the runner puts 4 loose marker clips in the shipment as well. How many marker clips remain in the shipment at release?",
+      "depth": 3,
+      "event_order": [
+        0,
+        1,
+        4,
+        2
+      ],
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "*",
+        1,
+        "+",
+        4,
+        "-",
+        2
+      ],
+      "answer": 17
+    },
+    {
+      "id": "temporal-equivariance-v35-held-02-b",
+      "parent": "temporal-equivariance-v35-held-02",
+      "family": "shift_landmarks",
+      "text": "Before release, a tester takes 5 clips from the entire shipment. At packing, the surveyor fills each box with 6 marker clips. At setup, the surveyor sets out 3 empty packet boxes for a job. An unrelated desk keeps 7 temporary marker clips for a later job. At the loading check, the runner puts 4 loose marker clips in the shipment as well. How many marker clips remain in the shipment at release?",
+      "depth": 3,
+      "event_order": [
+        2,
+        1,
+        4,
+        0
+      ],
+      "anchor_index": 0,
+      "plan": [
+        2,
+        "*",
+        1,
+        "+",
+        4,
+        "-",
+        0
+      ],
+      "answer": 17
+    },
+    {
+      "id": "temporal-equivariance-v35-held-03-a",
+      "parent": "temporal-equivariance-v35-held-03",
+      "family": "shift_landmarks",
+      "text": "In the late afternoon the supply messenger delivered 4 float tags to the drawer. Before daylight, the pond booth’s drawer contained 20 float tags. During the morning clearance the attendant issued 8 float tags from the drawer. The visitor board holds 9 name tags and is not used for float tags. In the noon round another worker issued 5 more float tags from the drawer. How many float tags remained immediately after the noon round?",
+      "depth": 2,
+      "event_order": [
+        1,
+        2,
+        4,
+        0
+      ],
+      "anchor_index": 4,
+      "plan": [
+        1,
+        "-",
+        2,
+        "-",
+        4
+      ],
+      "answer": 7
+    },
+    {
+      "id": "temporal-equivariance-v35-held-03-b",
+      "parent": "temporal-equivariance-v35-held-03",
+      "family": "shift_landmarks",
+      "text": "In the noon round another worker issued 5 more float tags from the drawer. During the morning clearance the attendant issued 8 float tags from the drawer. In the late afternoon the supply messenger delivered 4 float tags to the drawer. The visitor board holds 9 name tags and is not used for float tags. Before daylight, the pond booth’s drawer contained 20 float tags. How many float tags remained immediately after the noon round?",
+      "depth": 2,
+      "event_order": [
+        4,
+        1,
+        0,
+        2
+      ],
+      "anchor_index": 0,
+      "plan": [
+        4,
+        "-",
+        1,
+        "-",
+        0
+      ],
+      "answer": 7
+    },
+    {
+      "id": "temporal-equivariance-v35-held-04-a",
+      "parent": "temporal-equivariance-v35-held-04",
+      "family": "shift_landmarks",
+      "text": "At the start of design, each sample packet is to contain 7 fiber cards. Before design approval, the engineer adds 4 acrylic cards to the design for every packet. At production, the plant fills 5 packets with that approved mix. The front-office display holds 11 laminated cards not sent in the shipment. During final checking, the inspector takes 3 cards in total from the shipment’s packets. How many cards remain in the shipment after final checking?",
+      "depth": 3,
+      "event_order": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "anchor_index": 4,
+      "plan": [
+        0,
+        "+",
+        1,
+        "*",
+        2,
+        "-",
+        4
+      ],
+      "answer": 52
+    },
+    {
+      "id": "temporal-equivariance-v35-held-04-b",
+      "parent": "temporal-equivariance-v35-held-04",
+      "family": "shift_landmarks",
+      "text": "At the start of design, each sample packet is to contain 7 fiber cards. The front-office display holds 11 laminated cards not sent in the shipment. During final checking, the inspector takes 3 cards in total from the shipment’s packets. At production, the plant fills 5 packets with that approved mix. Before design approval, the engineer adds 4 acrylic cards to the design for every packet. How many cards remain in the shipment after final checking?",
+      "depth": 3,
+      "event_order": [
+        0,
+        4,
+        3,
+        2
+      ],
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "+",
+        4,
+        "*",
+        3,
+        "-",
+        2
+      ],
+      "answer": 52
+    },
+    {
+      "id": "temporal-equivariance-v35-held-05-a",
+      "parent": "temporal-equivariance-v35-held-05",
+      "family": "shift_landmarks",
+      "text": "Before the first practice, the mechanic withdraws 6 pads from the service basket. Between sessions, a courier adds 8 pads to the service basket. After the second session, a volunteer takes 3 from the service basket. A rink’s service basket opens with 14 stopper pads. What pad count does the mechanic see at the start of the second session?",
+      "depth": 2,
+      "event_order": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "anchor_index": 1,
+      "plan": [
+        3,
+        "-",
+        0,
+        "+",
+        1
+      ],
+      "answer": 16
+    },
+    {
+      "id": "temporal-equivariance-v35-held-05-b",
+      "parent": "temporal-equivariance-v35-held-05",
+      "family": "shift_landmarks",
+      "text": "Before the first practice, the mechanic withdraws 6 pads from the service basket. A rink’s service basket opens with 14 stopper pads. After the second session, a volunteer takes 3 from the service basket. Between sessions, a courier adds 8 pads to the service basket. What pad count does the mechanic see at the start of the second session?",
+      "depth": 2,
+      "event_order": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "anchor_index": 3,
+      "plan": [
+        1,
+        "-",
+        0,
+        "+",
+        3
+      ],
+      "answer": 16
+    },
+    {
+      "id": "temporal-equivariance-v35-held-06-a",
+      "parent": "temporal-equivariance-v35-held-06",
+      "family": "dependency_clauses",
+      "text": "Before any lunch-kit preparation, the recipe calls for 12 label rings per kit. A test kit in the warehouse holds 5 rings and never goes into this shipment. At fitting, which happens before packing, the assembler discards 5 defective rings from every kit. The packing stage produces 4 complete kits at the reduced count, before inspection. At inspection, stores adds 3 loose label rings to the shipment. How many label rings are in the shipment after inspection?",
+      "depth": 3,
+      "event_order": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "anchor_index": 4,
+      "plan": [
+        0,
+        "-",
+        2,
+        "*",
+        3,
+        "+",
+        4
+      ],
+      "answer": 31
+    },
+    {
+      "id": "temporal-equivariance-v35-held-06-b",
+      "parent": "temporal-equivariance-v35-held-06",
+      "family": "dependency_clauses",
+      "text": "At inspection, stores adds 3 loose label rings to the shipment. A test kit in the warehouse holds 5 rings and never goes into this shipment. At fitting, which happens before packing, the assembler discards 5 defective rings from every kit. Before any lunch-kit preparation, the recipe calls for 12 label rings per kit. The packing stage produces 4 complete kits at the reduced count, before inspection. How many label rings are in the shipment after inspection?",
+      "depth": 3,
+      "event_order": [
+        3,
+        2,
+        4,
+        0
+      ],
+      "anchor_index": 0,
+      "plan": [
+        3,
+        "-",
+        2,
+        "*",
+        4,
+        "+",
+        0
+      ],
+      "answer": 31
+    },
+    {
+      "id": "temporal-equivariance-v35-held-07-a",
+      "parent": "temporal-equivariance-v35-held-07",
+      "family": "dependency_clauses",
+      "text": "Before the mat crew starts, its tool bag contains 18 hook pads. The stores delivery, which precedes track setup, gives the tool bag 7 new pads. A temporary card reader uses 13 disposable labels and does not use hook pads. At track setup, which happens before the runner returns, the crew takes 4 pads from the bag. The returning runner places 6 pads into the tool bag. How many pads were in the tool bag after track setup but before the runner returned?",
+      "depth": 2,
+      "event_order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "anchor_index": 3,
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        3
+      ],
+      "answer": 21
+    },
+    {
+      "id": "temporal-equivariance-v35-held-07-b",
+      "parent": "temporal-equivariance-v35-held-07",
+      "family": "dependency_clauses",
+      "text": "Before the mat crew starts, its tool bag contains 18 hook pads. A temporary card reader uses 13 disposable labels and does not use hook pads. The stores delivery, which precedes track setup, gives the tool bag 7 new pads. The returning runner places 6 pads into the tool bag. At track setup, which happens before the runner returns, the crew takes 4 pads from the bag. How many pads were in the tool bag after track setup but before the runner returned?",
+      "depth": 2,
+      "event_order": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "anchor_index": 4,
+      "plan": [
+        0,
+        "+",
+        2,
+        "-",
+        4
+      ],
+      "answer": 21
+    },
+    {
+      "id": "temporal-equivariance-v35-held-08-a",
+      "parent": "temporal-equivariance-v35-held-08",
+      "family": "dependency_clauses",
+      "text": "Before assembly, one complete test case has 4 empty sleeve compartments. For quality control, a person takes 5 guides out of the cases altogether. An old case with 9 aluminum tags sits separately and is not shipped. For production the shop fills 3 matching cases using that fitted design, before selection for quality control. In the fitting stage each compartment receives 6 tape guides, before any cases are replicated. How many guides are left in the cases after quality control?",
+      "depth": 3,
+      "event_order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "anchor_index": 1,
+      "plan": [
+        0,
+        "*",
+        4,
+        "*",
+        3,
+        "-",
+        1
+      ],
+      "answer": 67
+    },
+    {
+      "id": "temporal-equivariance-v35-held-08-b",
+      "parent": "temporal-equivariance-v35-held-08",
+      "family": "dependency_clauses",
+      "text": "For quality control, a person takes 5 guides out of the cases altogether. An old case with 9 aluminum tags sits separately and is not shipped. Before assembly, one complete test case has 4 empty sleeve compartments. In the fitting stage each compartment receives 6 tape guides, before any cases are replicated. For production the shop fills 3 matching cases using that fitted design, before selection for quality control. How many guides are left in the cases after quality control?",
+      "depth": 3,
+      "event_order": [
+        2,
+        3,
+        4,
+        0
+      ],
+      "anchor_index": 0,
+      "plan": [
+        2,
+        "*",
+        3,
+        "*",
+        4,
+        "-",
+        0
+      ],
+      "answer": 67
+    },
+    {
+      "id": "temporal-equivariance-v35-held-09-a",
+      "parent": "temporal-equivariance-v35-held-09",
+      "family": "dependency_clauses",
+      "text": "The parts order puts 5 fresh loops in the desk, before inspection takes place. The wheel desk holds 21 cotter loops just before opening the job. During inspection, a technician removes 7 loops from the wheel desk. During prep the assistant signs 8 loops out of the wheel desk before bringing the parts order. How many loops were in the wheel desk after the parts order, before inspection?",
+      "depth": 2,
+      "event_order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "anchor_index": 0,
+      "plan": [
+        1,
+        "-",
+        3,
+        "+",
+        0
+      ],
+      "answer": 18
+    },
+    {
+      "id": "temporal-equivariance-v35-held-09-b",
+      "parent": "temporal-equivariance-v35-held-09",
+      "family": "dependency_clauses",
+      "text": "During prep the assistant signs 8 loops out of the wheel desk before bringing the parts order. During inspection, a technician removes 7 loops from the wheel desk. The parts order puts 5 fresh loops in the desk, before inspection takes place. The wheel desk holds 21 cotter loops just before opening the job. How many loops were in the wheel desk after the parts order, before inspection?",
+      "depth": 2,
+      "event_order": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "anchor_index": 2,
+      "plan": [
+        3,
+        "-",
+        0,
+        "+",
+        2
+      ],
+      "answer": 18
+    },
+    {
+      "id": "temporal-equivariance-v35-held-10-a",
+      "parent": "temporal-equivariance-v35-held-10",
+      "family": "dependency_clauses",
+      "text": "The first design card calls for 9 reed marks in one kit, before any adjustment. The layout helper adds 4 reed marks to the kit design before proofreading. An exhibit poster shows 12 old marks that are not a kit design. Proofreading removes 5 marks from that changed design, before production. During production the shop builds 6 kits at the proofread count. How many reed marks are in all the produced kits?",
+      "depth": 3,
+      "event_order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "anchor_index": 4,
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        3,
+        "*",
+        4
+      ],
+      "answer": 48
+    },
+    {
+      "id": "temporal-equivariance-v35-held-10-b",
+      "parent": "temporal-equivariance-v35-held-10",
+      "family": "dependency_clauses",
+      "text": "During production the shop builds 6 kits at the proofread count. Proofreading removes 5 marks from that changed design, before production. The layout helper adds 4 reed marks to the kit design before proofreading. An exhibit poster shows 12 old marks that are not a kit design. The first design card calls for 9 reed marks in one kit, before any adjustment. How many reed marks are in all the produced kits?",
+      "depth": 3,
+      "event_order": [
+        4,
+        2,
+        1,
+        0
+      ],
+      "anchor_index": 0,
+      "plan": [
+        4,
+        "+",
+        2,
+        "-",
+        1,
+        "*",
+        0
+      ],
+      "answer": 48
+    },
+    {
+      "id": "temporal-equivariance-v35-held-11-a",
+      "parent": "temporal-equivariance-v35-held-11",
+      "family": "workplace_alias",
+      "text": "Before fitting, a technician puts 7 markers into the stepping tray. At fitting, the technician takes 5 markers out of the stepping tray. During cleanup, a second technician drops 4 markers into the stepping tray. A tray with 7 ceramic samples is on display and is not the stepping tray. At opening the lab’s stepping tray holds 16 bead markers. The amber tag records the stepping tray immediately after fitting, before cleanup. What count does the amber tag record?",
+      "depth": 2,
+      "event_order": [
+        4,
+        0,
+        1,
+        2
+      ],
+      "anchor_index": 1,
+      "plan": [
+        4,
+        "+",
+        0,
+        "-",
+        1
+      ],
+      "answer": 18
+    },
+    {
+      "id": "temporal-equivariance-v35-held-11-b",
+      "parent": "temporal-equivariance-v35-held-11",
+      "family": "workplace_alias",
+      "text": "At fitting, the technician takes 5 markers out of the stepping tray. A tray with 7 ceramic samples is on display and is not the stepping tray. During cleanup, a second technician drops 4 markers into the stepping tray. At opening the lab’s stepping tray holds 16 bead markers. Before fitting, a technician puts 7 markers into the stepping tray. The amber tag records the stepping tray immediately after fitting, before cleanup. What count does the amber tag record?",
+      "depth": 2,
+      "event_order": [
+        3,
+        4,
+        0,
+        2
+      ],
+      "anchor_index": 0,
+      "plan": [
+        3,
+        "+",
+        4,
+        "-",
+        0
+      ],
+      "answer": 18
+    },
+    {
+      "id": "temporal-equivariance-v35-held-12-a",
+      "parent": "temporal-equivariance-v35-held-12",
+      "family": "workplace_alias",
+      "text": "At the line release, the factory outfits 5 aprons to the approved specification. At the outset one testing apron is supplied with 16 paper clasps. A discontinued apron uses 8 threaded buttons and is not part of the release. At approval the supervisor returns 4 clasps to the specification. At a dry fit, a technician removes 6 clasps from the apron’s specification. By roll call, the line release has finished; the workshop uses the two expressions for the same completed state. How many clasps are fitted by the roll call?",
+      "depth": 3,
+      "event_order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "anchor_index": 0,
+      "plan": [
+        1,
+        "-",
+        4,
+        "+",
+        3,
+        "*",
+        0
+      ],
+      "answer": 70
+    },
+    {
+      "id": "temporal-equivariance-v35-held-12-b",
+      "parent": "temporal-equivariance-v35-held-12",
+      "family": "workplace_alias",
+      "text": "At a dry fit, a technician removes 6 clasps from the apron’s specification. A discontinued apron uses 8 threaded buttons and is not part of the release. At the line release, the factory outfits 5 aprons to the approved specification. At approval the supervisor returns 4 clasps to the specification. At the outset one testing apron is supplied with 16 paper clasps. By roll call, the line release has finished; the workshop uses the two expressions for the same completed state. How many clasps are fitted by the roll call?",
+      "depth": 3,
+      "event_order": [
+        4,
+        0,
+        3,
+        2
+      ],
+      "anchor_index": 2,
+      "plan": [
+        4,
+        "-",
+        0,
+        "+",
+        3,
+        "*",
+        2
+      ],
+      "answer": 70
+    },
+    {
+      "id": "temporal-equivariance-v35-held-13-a",
+      "parent": "temporal-equivariance-v35-held-13",
+      "family": "workplace_alias",
+      "text": "The vehicle crew sets aside 5 empty handling bins at setup. During first loading the crew fills the bins with 4 jack clamps apiece. During the safety check a driver takes 6 clamps from the loaded shipment in all. Before the truck leaves, an assistant brings 3 loose clamps and puts them with the remaining shipment. The driver calls the count after the safety check the green-tape check; the assistant has not yet arrived then. How many clamps were available at the green-tape check?",
+      "depth": 2,
+      "event_order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "*",
+        1,
+        "-",
+        2
+      ],
+      "answer": 14
+    },
+    {
+      "id": "temporal-equivariance-v35-held-13-b",
+      "parent": "temporal-equivariance-v35-held-13",
+      "family": "workplace_alias",
+      "text": "The vehicle crew sets aside 5 empty handling bins at setup. During the safety check a driver takes 6 clamps from the loaded shipment in all. Before the truck leaves, an assistant brings 3 loose clamps and puts them with the remaining shipment. During first loading the crew fills the bins with 4 jack clamps apiece. The driver calls the count after the safety check the green-tape check; the assistant has not yet arrived then. How many clamps were available at the green-tape check?",
+      "depth": 2,
+      "event_order": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "anchor_index": 1,
+      "plan": [
+        0,
+        "*",
+        3,
+        "-",
+        1
+      ],
+      "answer": 14
+    },
+    {
+      "id": "temporal-equivariance-v35-held-14-a",
+      "parent": "temporal-equivariance-v35-held-14",
+      "family": "workplace_alias",
+      "text": "The seating plan initially calls for 5 brass rings per attendant’s kit. The vendor’s demonstration box holds 6 loose nuts and does not ship. During the design update it gains 2 steel rings per kit. During closeout, the shipping clerk adds 3 extra rings loose alongside the kits. During fulfillment, the shop builds 8 matching kits with that complete mix. The dispatch slip records the completed order at closeout, including the loose extras. How many rings are on the dispatch slip?",
+      "depth": 3,
+      "event_order": [
+        0,
+        2,
+        4,
+        3
+      ],
+      "anchor_index": 3,
+      "plan": [
+        0,
+        "+",
+        2,
+        "*",
+        4,
+        "+",
+        3
+      ],
+      "answer": 59
+    },
+    {
+      "id": "temporal-equivariance-v35-held-14-b",
+      "parent": "temporal-equivariance-v35-held-14",
+      "family": "workplace_alias",
+      "text": "During fulfillment, the shop builds 8 matching kits with that complete mix. During closeout, the shipping clerk adds 3 extra rings loose alongside the kits. The vendor’s demonstration box holds 6 loose nuts and does not ship. During the design update it gains 2 steel rings per kit. The seating plan initially calls for 5 brass rings per attendant’s kit. The dispatch slip records the completed order at closeout, including the loose extras. How many rings are on the dispatch slip?",
+      "depth": 3,
+      "event_order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "anchor_index": 1,
+      "plan": [
+        4,
+        "+",
+        3,
+        "*",
+        0,
+        "+",
+        1
+      ],
+      "answer": 59
+    },
+    {
+      "id": "temporal-equivariance-v35-held-15-a",
+      "parent": "temporal-equivariance-v35-held-15",
+      "family": "workplace_alias",
+      "text": "At the cordon check, the lead takes 7 covers for the next event. At opening the portrait counter holds 25 ticket covers. At the later refill a printer puts 5 new covers on the counter. An unrelated glass cabinet holds 10 sample photographs. Before the cordon check, an assistant takes 8 covers for an event. The short count is written immediately after the cordon check, before the later refill. How many covers were there at the short count?",
+      "depth": 2,
+      "event_order": [
+        1,
+        4,
+        0,
+        2
+      ],
+      "anchor_index": 0,
+      "plan": [
+        1,
+        "-",
+        4,
+        "-",
+        0
+      ],
+      "answer": 10
+    },
+    {
+      "id": "temporal-equivariance-v35-held-15-b",
+      "parent": "temporal-equivariance-v35-held-15",
+      "family": "workplace_alias",
+      "text": "Before the cordon check, an assistant takes 8 covers for an event. At the later refill a printer puts 5 new covers on the counter. An unrelated glass cabinet holds 10 sample photographs. At the cordon check, the lead takes 7 covers for the next event. At opening the portrait counter holds 25 ticket covers. The short count is written immediately after the cordon check, before the later refill. How many covers were there at the short count?",
+      "depth": 2,
+      "event_order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "anchor_index": 3,
+      "plan": [
+        4,
+        "-",
+        0,
+        "-",
+        3
+      ],
+      "answer": 10
+    },
+    {
+      "id": "temporal-equivariance-v35-held-16-a",
+      "parent": "temporal-equivariance-v35-held-16",
+      "family": "retrospective_notes",
+      "text": "The oldest register entry says the stanchion desk opened with 17 route fasteners. The setup note records that a fitter took 4 fasteners from the desk before the stores delivery. The stores receipt shows 6 new fasteners went onto the desk during work. A sign elsewhere advertises 12 colored fasteners that never go to the stanchion desk. The clerk’s closing message records 3 more fasteners removed from the desk. How many route fasteners did the clerk have after the closing removal?",
+      "depth": 3,
+      "event_order": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "anchor_index": 4,
+      "plan": [
+        0,
+        "-",
+        1,
+        "+",
+        2,
+        "-",
+        4
+      ],
+      "answer": 16
+    },
+    {
+      "id": "temporal-equivariance-v35-held-16-b",
+      "parent": "temporal-equivariance-v35-held-16",
+      "family": "retrospective_notes",
+      "text": "The stores receipt shows 6 new fasteners went onto the desk during work. The oldest register entry says the stanchion desk opened with 17 route fasteners. The clerk’s closing message records 3 more fasteners removed from the desk. A sign elsewhere advertises 12 colored fasteners that never go to the stanchion desk. The setup note records that a fitter took 4 fasteners from the desk before the stores delivery. How many route fasteners did the clerk have after the closing removal?",
+      "depth": 3,
+      "event_order": [
+        1,
+        4,
+        0,
+        2
+      ],
+      "anchor_index": 2,
+      "plan": [
+        1,
+        "-",
+        4,
+        "+",
+        0,
+        "-",
+        2
+      ],
+      "answer": 16
+    },
+    {
+      "id": "temporal-equivariance-v35-held-17-a",
+      "parent": "temporal-equivariance-v35-held-17",
+      "family": "retrospective_notes",
+      "text": "The earliest inventory shows the volunteer station started with 7 empty cans. The later receipt says the station added 5 loose pegs ahead of dispatch. The loading sheet says each can was filled with 4 tent pegs. The delivery clerk’s final message reports taking 3 pegs out of the station’s stock after dispatch. How many tent pegs were available immediately before dispatch?",
+      "depth": 2,
+      "event_order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "anchor_index": 1,
+      "plan": [
+        0,
+        "*",
+        2,
+        "+",
+        1
+      ],
+      "answer": 33
+    },
+    {
+      "id": "temporal-equivariance-v35-held-17-b",
+      "parent": "temporal-equivariance-v35-held-17",
+      "family": "retrospective_notes",
+      "text": "The earliest inventory shows the volunteer station started with 7 empty cans. The delivery clerk’s final message reports taking 3 pegs out of the station’s stock after dispatch. The loading sheet says each can was filled with 4 tent pegs. The later receipt says the station added 5 loose pegs ahead of dispatch. How many tent pegs were available immediately before dispatch?",
+      "depth": 2,
+      "event_order": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "anchor_index": 3,
+      "plan": [
+        0,
+        "*",
+        2,
+        "+",
+        3
+      ],
+      "answer": 33
+    },
+    {
+      "id": "temporal-equivariance-v35-held-18-a",
+      "parent": "temporal-equivariance-v35-held-18",
+      "family": "retrospective_notes",
+      "text": "The archived starting log lists 22 camera bands in the packing bin. The standing display still had its 6 demo bands, which were never part of the packing bin. The late delivery receipt lists 6 bands put back in the packing bin. After that delivery, the closeout slip shows 4 bands taken from the packing bin. An early work order shows 9 bands taken out for a rehearsal before the late delivery. How many bands were in the packing bin after the closeout withdrawal?",
+      "depth": 3,
+      "event_order": [
+        0,
+        4,
+        2,
+        3
+      ],
+      "anchor_index": 3,
+      "plan": [
+        0,
+        "-",
+        4,
+        "+",
+        2,
+        "-",
+        3
+      ],
+      "answer": 15
+    },
+    {
+      "id": "temporal-equivariance-v35-held-18-b",
+      "parent": "temporal-equivariance-v35-held-18",
+      "family": "retrospective_notes",
+      "text": "After that delivery, the closeout slip shows 4 bands taken from the packing bin. An early work order shows 9 bands taken out for a rehearsal before the late delivery. The standing display still had its 6 demo bands, which were never part of the packing bin. The archived starting log lists 22 camera bands in the packing bin. The late delivery receipt lists 6 bands put back in the packing bin. How many bands were in the packing bin after the closeout withdrawal?",
+      "depth": 3,
+      "event_order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "anchor_index": 0,
+      "plan": [
+        3,
+        "-",
+        1,
+        "+",
+        4,
+        "-",
+        0
+      ],
+      "answer": 15
+    },
+    {
+      "id": "temporal-equivariance-v35-held-19-a",
+      "parent": "temporal-equivariance-v35-held-19",
+      "family": "retrospective_notes",
+      "text": "The original dock tally lists 13 clamp guides on a supply bench. An earlier receipt shows the bench received 5 guides before the job pickup. The manager’s ticket book contains 8 blank tickets, not clamp guides. The midday job ticket shows that 7 guides left the supply bench. The late ticket shows that another 4 guides left the bench after the midday job. How many clamp guides were on the supply bench just after the midday job ticket?",
+      "depth": 2,
+      "event_order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "anchor_index": 3,
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        3
+      ],
+      "answer": 11
+    },
+    {
+      "id": "temporal-equivariance-v35-held-19-b",
+      "parent": "temporal-equivariance-v35-held-19",
+      "family": "retrospective_notes",
+      "text": "The late ticket shows that another 4 guides left the bench after the midday job. The manager’s ticket book contains 8 blank tickets, not clamp guides. The midday job ticket shows that 7 guides left the supply bench. An earlier receipt shows the bench received 5 guides before the job pickup. The original dock tally lists 13 clamp guides on a supply bench. How many clamp guides were on the supply bench just after the midday job ticket?",
+      "depth": 2,
+      "event_order": [
+        4,
+        3,
+        2,
+        0
+      ],
+      "anchor_index": 2,
+      "plan": [
+        4,
+        "+",
+        3,
+        "-",
+        2
+      ],
+      "answer": 11
+    },
+    {
+      "id": "temporal-equivariance-v35-held-20-a",
+      "parent": "temporal-equivariance-v35-held-20",
+      "family": "retrospective_notes",
+      "text": "The last addition receipt shows 5 loose spacer arms placed beside the cases before dispatch. The original courier inventory has 3 loaded cases. A packing receipt shows each loaded case holds 7 spacer arms. The driver’s dispatch record lists 4 spacer arms withdrawn from the combined shipment. How many spacer arms stayed in the shipment after dispatch?",
+      "depth": 3,
+      "event_order": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "anchor_index": 3,
+      "plan": [
+        1,
+        "*",
+        2,
+        "+",
+        0,
+        "-",
+        3
+      ],
+      "answer": 22
+    },
+    {
+      "id": "temporal-equivariance-v35-held-20-b",
+      "parent": "temporal-equivariance-v35-held-20",
+      "family": "retrospective_notes",
+      "text": "The driver’s dispatch record lists 4 spacer arms withdrawn from the combined shipment. The original courier inventory has 3 loaded cases. The last addition receipt shows 5 loose spacer arms placed beside the cases before dispatch. A packing receipt shows each loaded case holds 7 spacer arms. How many spacer arms stayed in the shipment after dispatch?",
+      "depth": 3,
+      "event_order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "anchor_index": 0,
+      "plan": [
+        1,
+        "*",
+        3,
+        "+",
+        2,
+        "-",
+        0
+      ],
+      "answer": 22
+    }
+  ]
+}
