@@ -1,0 +1,9 @@
+# Transfer learned operator hierarchy into rational equation input
+
+Zero-fit transfer: preserve the existing certified scope and operator ranking weights, assigning left-to-right occurrence IDs to independent literal payloads. Only the learned scoring picks the binary split. The input language is bounded ASCII, explicit infix binary operators, parentheses, one equality and one variable x. Start with unsigned integer literals represented in bits; division produces rationals. No symbolic oracle runs online. No change to defaults or old modular grammar.
+
+Before inference, require every supported held-out expression to match the independently parsed AST's complete operand order and operator trace. Require exact status, every affinely valid node, residuals and answer on the sealed same cases in two independently weighted stacks. Preserve structural rejections, overflow, and expose unary grammar exclusions as measured coverage, not model success. Compare the unchanged old input contract on the same expression sides; improvement in available input is not a new learned arithmetic claim.
+
+## First experiment (16-bit, preregistered gate: FAIL)
+
+The transferred parser matched the independent AST on all **176/176** supported sides per seed; the old modular input contract admitted **148/176** of those sides. The new route correctly refused all 12 malformed cases and excluded all eight unary cases as declared. The full exact gate passed **85/88** per seed, not 88/88. Both seeds hit the same three terminal overflows. In all three the typed graphs and A/B residuals matched, but the reduced solution numerators are 101,927, 99,102 and 196,608, beyond 16 bits. These were honest refusals, not wrong accepted answers. Thus the input transfer is accurate on these tests, but the original end-to-end acceptance criterion failed. The next distinct test compares bounded fixed width and retry only on observed overflow.
