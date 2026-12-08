@@ -37,7 +37,10 @@ def replay(plan,nums):
 def run(a):
     import torch
     from neural_gsm8k_two_step_planner import collate,choose
-    from train_neural_gsm8k_two_step_v19 import load_model
+    if a.version==20:
+        from train_neural_gsm8k_equiv_v20 import load_model
+    else:
+        from train_neural_gsm8k_two_step_v19 import load_model
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
     c,w=process_time(),perf_counter()
     raw=a.fixture.read_bytes()
@@ -57,26 +60,31 @@ def run(a):
             logits=model(**batch)
             answer=choose(logits,num_count=len(nums))
             gold=r['plan'];fst,ref=replay(gold,nums)
+            if any(structural(candidate)!=structural(gold) or replay(candidate,nums)[1]!=ref
+                   for candidate in r.get('equivalent_plans',())):
+                raise ValueError('invalid declared plan equivalence')
             if ref!=r['answer'] or not 0<=fst<=127 or not 0<=ref<=127:
                 raise ValueError('independent fixture failed exact replay')
             p=answer['plan']
             s,t=replay(p,nums) if p else (None,None)
             correct=p is not None and structural(p)==structural(gold)
             exact=p==gold
+            allowed=r.get('equivalent_plans')
+            contract=bool(p is not None and (p in allowed if allowed is not None else correct))
             numeric=t==ref
             if correct and not numeric:raise ValueError('structure canon conflated different expressions')
-            f=dict(rows=1,exact_plan=exact,structure_equivalent=correct,checked_answer=numeric,
+            f=dict(rows=1,exact_plan=exact,structure_equivalent=correct,contract_plan=contract,checked_answer=numeric,
                    answer_only=numeric and not correct,initial_pointer=bool(p and p[0]==gold[0]),
                    physical_set=bool(p and set(p[::2])==set(gold[::2])),
                    ordered_op_pair=bool(p and p[1::2]==gold[1::2]),valid_prediction=bool(p and 0<=s<=127 and 0<=t<=127),
                    allocations=answer['combinations_considered'])
             for k in ('total','family:'+r['family'],'op_pair:'+''.join(gold[1::2]),'within31' if max(fst,ref)<=31 else 'above31'):
                 counts[k].update(f)
-            parents[r['parent']].append((exact,correct,numeric))
-            details.append(dict(id=r['id'],predicted=p,exact_plan=exact,structure_equivalent=correct,checked_answer=numeric))
+            parents[r['parent']].append((exact,correct,numeric,contract))
+            details.append(dict(id=r['id'],predicted=p,exact_plan=exact,structure_equivalent=correct,contract_plan=contract,checked_answer=numeric))
     if len(parents)!=20 or any(len(x)!=2 for x in parents.values()):
         raise ValueError('expected 20 independent pairs')
-    for i,k in enumerate(('exact','structure','answer')):
+    for i,k in enumerate(('exact','structure','answer','contract')):
         counts['total']['paired_'+k]=sum(all(row[i] for row in x) for x in parents.values())
     a.out.parent.mkdir(parents=True,exist_ok=True)
     if a.out.exists():raise FileExistsError(a.out)
@@ -89,6 +97,7 @@ def run(a):
 if __name__=='__main__':
     p=ArgumentParser(description=__doc__)
     p.add_argument('--seed',type=int,choices=(37,83),required=True)
+    p.add_argument('--version',type=int,choices=(19,20),default=19)
     p.add_argument('--weights',type=Path,required=True)
     p.add_argument('--fixture',type=Path,required=True)
     p.add_argument('--fixture-sha',required=True)
