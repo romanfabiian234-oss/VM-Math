@@ -15,7 +15,7 @@ class FactOrderTest(unittest.TestCase):
 
     def test_rejects_directional_pronouns_and_missing_counts(self):
         q="Jamie counts 18 buttons in a drawer. She then finds 12 buttons in a box. How many buttons are there in total?"
-        with self.assertRaisesRegex(ValueError,"potential_dependency"):
+        with self.assertRaisesRegex(ValueError,"potential_temporal_or_referential_dependency"):
             audited_swap(dict(question=q,answer="Compute <<18+12=30>>.\n#### 30"))
 
     def test_aligned_pointer_order_is_allowed_only_when_commutative(self):
