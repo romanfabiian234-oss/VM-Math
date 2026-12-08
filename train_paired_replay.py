@@ -13,6 +13,9 @@ from audit_constant_planner_external import load_checkpoint
 from learned_arithmetic_chain import save
 from learned_operation_triplets import OperationTriplets,triplet_loss
 from paired_pointer_corpus import load
+from paired_gradient import set_domain_gradients
+
+DOMAIN_GRADIENT_MODES = ("fixed-grad", "capped-grad")
 from train_constant_planner import batch,prepare
 from train_paired_context import extended_vocab
 
@@ -56,6 +59,11 @@ def run(a):
     c=dict(cfg,paired_replay=a.mode,paired_source_sha256=sha256(data.read_bytes()).hexdigest(),
            paired_initial_sha256=sha256(a.base.read_bytes()).hexdigest(),paired_lr=.00035,
            vocabulary_size=len(vocab),paired_fraction=.25 if a.mode=="replay" else 0.)
+    split_grad=a.mode in DOMAIN_GRADIENT_MODES
+    if split_grad:
+        c.update(paired_fraction=.25, domain_loss_weights=[.75,.25],
+                 gradient_norm_ratio_cap=1. if a.mode=="capped-grad" else None,
+                 global_gradient_clip=1., normalization="domain_mean_then_weighted")
     a.out.mkdir(parents=True,exist_ok=True)
     ck=a.out/"resume.pt"
     history=[]
@@ -70,20 +78,39 @@ def run(a):
     elif ck.exists():
         raise FileExistsError(ck)
     net.train()
+    named=list(net.named_parameters())
     t,cs=perf_counter(),process_time()
     for j in range(first+1,a.steps+1):
         common,rare=sample(len(ordinary),len(custom)//2,cfg["batch"],cfg["seed"],j,a.mode)
         rows=[ordinary[i] for i in common]+[custom[i] for i in rare]
-        x,p,m,o,l,r=batch(rows,np.arange(len(rows)))
-        op,_,_,cube=net(x,p,m,o.shape[1],with_cube=True)
-        loss=triplet_loss(op,cube,o,l,r)
+        def loss_for(examples):
+            x,p,m,o,l,r=batch(examples,np.arange(len(examples)))
+            op,_,_,cube=net(x,p,m,o.shape[1],with_cube=True)
+            return triplet_loss(op,cube,o,l,r)
         opt.zero_grad(set_to_none=True)
-        loss.backward()
-        torch.nn.utils.clip_grad_norm_(net.parameters(),1.)
+        milestone=j%100==0 or j==a.steps
+        domain_info={}
+        if split_grad:
+            n=len(common)
+            real_loss,syn_loss=loss_for(rows[:n]),loss_for(rows[n:])
+            scale,alignment=set_domain_gradients(
+                named,real_loss,syn_loss,capped=a.mode=="capped-grad",
+                by_group=milestone or j%10==0)
+            loss=.75*real_loss.detach()+.25*syn_loss.detach()
+            if milestone or j%10==0:
+                domain_info=dict(real_loss=float(real_loss.detach()),synthetic_loss=float(syn_loss.detach()),
+                                 synthetic_scale=scale,alignment=alignment)
+        else:
+            loss=loss_for(rows)
+            loss.backward()
+        unclipped=torch.nn.utils.clip_grad_norm_(net.parameters(),1.)
         opt.step()
-        if j%100==0 or j==a.steps:
+        if domain_info or milestone:
             z=dict(step=j,loss=float(loss.detach()))
+            if domain_info:
+                z.update(domain_info,mixed_norm_before_clip=float(unclipped))
             history.append(z)
+        if milestone:
             save(ck,dict(step=j,contract=c,history=history,model=net.state_dict(),optimizer=opt.state_dict()))
             print(json.dumps(z),flush=True)
     wall,cpu=perf_counter()-t,process_time()-cs
@@ -105,7 +132,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("gsm","base","data","out"):
         p.add_argument("--"+k,type=Path,required=True)
-    p.add_argument("--mode",choices=("ordinary","replay"),required=True)
+    p.add_argument("--mode",choices=("ordinary","replay",*DOMAIN_GRADIENT_MODES),required=True)
     p.add_argument("--steps",type=int,default=850)
     p.add_argument("--threads",type=int,choices=(1,2,3),default=2)
     p.add_argument("--resume",action="store_true")
