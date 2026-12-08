@@ -101,7 +101,27 @@ class BindingNet(nn.Module):
         selected=torch.einsum("bm,bmd->bd",choice(u),contextual)
         v=torch.einsum("bd,bmd->bm",self.right(torch.cat((h,selected),-1)),contextual)/contextual.shape[-1]**.5
         v=v.masked_fill(~visible,-1e4)
+        return self.heads(h,u,v,selected,contextual)
+
+    def heads(self,h,u,v,selected,contextual):
         return self.op(h),u,v
+
+
+class ContextualBinding(BindingNet):
+    """Predict the operation after resolving the two proposed quantities."""
+    def __init__(self,linked,d=72):
+        super().__init__(False,d=d)
+        self.linked=linked
+        self.local_operator=nn.Sequential(nn.Linear(4*d,d),nn.GELU(),nn.Linear(d,3))
+        nn.init.zeros_(self.local_operator[-1].weight)
+        nn.init.zeros_(self.local_operator[-1].bias)
+
+    def heads(self,h,u,v,selected,contextual):
+        out=self.op(h)
+        if self.linked:
+            other=torch.einsum("bm,bmd->bd",choice(v),contextual)
+            out=out+self.local_operator(torch.cat((h,selected,other),-1))
+        return out,u,v
 
 
 @torch.no_grad()
@@ -117,21 +137,23 @@ def test(net,data,core,division):
         hit=(gold==pred)
         # Permit swapped arguments only for the commutative operations.
         swapped=(gold[:,1:]==pred[:,1:].flip(-1)).all(-1)&(gold[:,0]!=1)
-        full=hit[:,0]&(hit[:,1:].all(-1)|swapped)
+        pointed=hit[:,1:].all(-1)|swapped
+        full=hit[:,0]&pointed
         program=[]
         for row,(op,l,r) in zip(rows,pred.tolist(),strict=True):
             values=[Q(w) for w in split_words(row.story) if w.isdigit()]
             program.append((op,values[l],values[r]))
         values=step_all(core,division,program)
         good=[v==row.answer for v,row in zip(values,rows,strict=True)]
-        counts.update(op=int(hit[:,0].sum()),exact=int(full.sum()),
+        counts.update(op=int(hit[:,0].sum()),both_operands=int(pointed.sum()),exact=int(full.sum()),
                       both=int((full[::2]&full[1::2]).sum()),
                       final_answers=sum(good),final_both=sum(x and y for x,y in zip(good[::2],good[1::2],strict=True)),
                       neural_arithmetic_refused=sum(v is None for v in values))
         for j,(x,y) in enumerate(zip(rows[::2],rows[1::2],strict=True)):
             assert x.family==y.family
             ix=2*j
-            by_family[x.family].update(pairs=1,exact_both=int(full[ix]&full[ix+1]),num_both=int(good[ix] and good[ix+1]))
+            by_family[x.family].update(pairs=1,exact_both=int(full[ix]&full[ix+1]),num_both=int(good[ix] and good[ix+1]),
+                                        op=int(hit[ix:ix+2,0].sum()),both_operands=int(pointed[ix:ix+2].sum()))
     return dict(**counts,by_family=by_family)
 
 
@@ -139,7 +161,7 @@ def run(a):
     torch.set_num_threads(a.threads)
     torch.set_num_interop_threads(1)
     torch.manual_seed(a.seed)
-    fit=panel(475129,4600)
+    fit=panel(475129,4600,diverse=a.operation_from_operands is not None)
     held={k:panel(v,480,**opt) for k,v,opt in (
          ("seen_style_new_problems",612079,{}),
          ("new_names",612079,dict(fresh_names=True)),
@@ -148,9 +170,12 @@ def run(a):
     fit_bodies={p[0].story for p in fit}
     if any(fit_bodies.intersection(p[0].story for p in h) for h in held.values()):
         raise ValueError("unseen panel contains a training story")
-    net=BindingNet(a.identity=="surface")
+    net=(BindingNet(a.identity=="surface") if a.operation_from_operands is None
+         else ContextualBinding(a.operation_from_operands=="enabled"))
     opt=torch.optim.AdamW(net.parameters(),lr=.001)
     cfg=dict(identity=a.identity,seed=a.seed,version=1,batch=a.batch,panel=panel_hash(fit))
+    if a.operation_from_operands is not None:
+        cfg.update(study="operation_from_operands",operation_from_operands=a.operation_from_operands,diverse_training=True)
     a.out.mkdir(exist_ok=True,parents=True)
     p=a.out/"resume.pt"
     step=0
@@ -204,6 +229,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--identity",choices=("none","surface"),required=True)
     p.add_argument("--steps",type=int,default=1400)
+    p.add_argument("--operation-from-operands",choices=("disabled","enabled"))
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--seed",type=int,default=37)
     p.add_argument("--threads",type=int,default=3)
@@ -214,4 +240,6 @@ if __name__=="__main__":
     a=p.parse_args()
     if not 8<=a.batch<=64 or a.batch%2 or not 1<=a.steps<=5000 or not 1<=a.threads<=4:
         p.error("invalid controlled local budget")
+    if a.operation_from_operands is not None and a.identity!="none":
+        p.error("operation comparison fixes surface signal off")
     run(a)

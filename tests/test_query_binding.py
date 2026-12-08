@@ -2,12 +2,12 @@ import unittest
 import torch
 
 from binding_panel import panel,split_words
-from learned_query_binding import BindingNet, rows_batch
+from learned_query_binding import BindingNet, ContextualBinding, rows_batch
 
 
 class QueryBinding(unittest.TestCase):
     def test_pairs_same_story_different_targets_and_valid_programs(self):
-        for flags in ({},{"fresh_names":True,"fresh_phrases":True}):
+        for flags in ({},{"fresh_names":True,"fresh_phrases":True},{"diverse":True}):
             for l,r in panel(83643,100,**flags):
                 self.assertEqual(l.story,r.story)
                 self.assertNotEqual(l.ask,r.ask)
@@ -31,3 +31,13 @@ class QueryBinding(unittest.TestCase):
         x1[1].sum().backward()
         self.assertTrue(torch.isfinite(b.echo.grad).all())
         self.assertGreater(float(b.echo.grad.abs()),0)
+
+    def test_operation_residual_is_zero_initially_but_learns(self):
+        a,b=ContextualBinding(False),ContextualBinding(True)
+        b.load_state_dict(a.state_dict())
+        x=rows_batch([r for p in panel(778,4,diverse=True) for r in p])
+        y,z=a(*x[:-1]),b(*x[:-1])
+        for u,v in zip(y,z,strict=True):
+            self.assertTrue(torch.equal(u,v))
+        torch.nn.functional.cross_entropy(z[0],x[-1][:,0]).backward()
+        self.assertGreater(float(b.local_operator[-1].weight.grad.abs().sum()),0)

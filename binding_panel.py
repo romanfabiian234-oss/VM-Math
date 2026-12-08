@@ -29,7 +29,7 @@ def split_words(text):
     return WORD.findall(text.lower())
 
 
-def panel(seed,n,*,fresh_names=False,fresh_phrases=False,transfers=True):
+def panel(seed,n,*,fresh_names=False,fresh_phrases=False,transfers=True,diverse=False):
     r=Random(seed)
     out=[]
     seen=set()
@@ -46,6 +46,12 @@ def panel(seed,n,*,fresh_names=False,fresh_phrases=False,transfers=True):
                    else f"A delivery of {u} {thing} went from {left}'s stock to {right}.")
             distractor=(f"{noise} set aside {z} {thing}." if not fresh_phrases
                         else f"Separately {z} {thing} were reserved by {noise}.")
+            if diverse and not fresh_phrases:
+                event=r.choice((event,f"{right} received {u} {thing} from {left}.",
+                   f"{left} delivered {u} of the {thing} to {right}.",
+                   f"From {left}, {right} took a delivery of {u} {thing}.",
+                   f"{u} of the {thing} left {left} and were added to {right}'s supply."))
+                distractor=r.choice((distractor,f"{noise} reserved {z} of the {thing} separately."))
             items=[event,distractor]
             r.shuffle(items)
             story=" ".join(init+items)
@@ -55,9 +61,22 @@ def panel(seed,n,*,fresh_names=False,fresh_phrases=False,transfers=True):
             opening=[(left,a,u,ops[0]),(right,b,v,ops[1]),(noise,c,z,ops[2])]
             def phr(p,i,k,o):
                 if not fresh_phrases:
-                    return (f"{p} started with {i} {thing} and gained {k}.",
-                            f"{p} started with {i} {thing} and spent {k}.",
-                            f"{p} keeps {i} boxes with {k} {thing} in every box.")[o]
+                    ordinary=(f"{p} started with {i} {thing} and gained {k}.",
+                              f"{p} started with {i} {thing} and spent {k}.",
+                              f"{p} keeps {i} boxes with {k} {thing} in every box.")[o]
+                    if not diverse:
+                        return ordinary
+                    variants=((
+                        f"{p} had {i} {thing}; then a further {k} were added.",
+                        f"Adding {k} to the {i} {thing} raised the stock of {p}.",
+                        f"{i} {thing} belonged to {p} and the total grew by {k}."),
+                       (f"{p} had {i} {thing}; then their supply shrank by {k}.",
+                        f"After removing {k} from {i}, {p} had fewer {thing}.",
+                        f"{i} {thing} belonged to {p}, who gave away {k}."),
+                       (f"{p} has {i} bundles, and the content of each bundle is {k} {thing}.",
+                        f"There are {k} {thing} in each of the {i} boxes held by {p}.",
+                        f"To store the {thing}, {p} fills {i} packages with {k} apiece."))[o]
+                    return r.choice((ordinary,*variants))
                 return (f"On top of the {i} {thing} already owned by {p}, {k} were added.",
                         f"The supply of {i} {thing} belonging to {p} shrank by {k}.",
                         f"Every one of the {i} bundles for {p} contains {k} {thing}.")[o]
@@ -74,6 +93,9 @@ def panel(seed,n,*,fresh_names=False,fresh_phrases=False,transfers=True):
         indexed={int(v):i for i,v in enumerate(x for x in split_words(story) if x.isdigit())}
         asks=(f"How many {thing} does {{}} have now?" if not fresh_phrases else
               f"What is the resulting total of {thing} for {{}}?")
+        if diverse and not fresh_phrases:
+            asks=r.choice((asks,f"What is the total quantity of {thing} held by {{}} at the end?",
+                           f"Count the total number of {thing} for {{}} after the changes."))
         rows=[Example(story,asks.format(p),o,indexed[x],indexed[y],value,family)
               for p,o,x,y,value in labels]
         if r.random()<.5:
