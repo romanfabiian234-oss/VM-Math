@@ -1,0 +1,404 @@
+{
+  "37": {
+    "config": {
+      "seed": 37,
+      "cutoff": -1.6181714348814897,
+      "features": [
+        "depth",
+        "quantities",
+        "length",
+        "mean_operation_gap",
+        "weak_operation_gap",
+        "mean_left_gap",
+        "mean_right_gap",
+        "stop_gap",
+        "reuse",
+        "repeated_inputs",
+        "mean_log_op_probability"
+      ],
+      "train_ids_sha256": "b19806a65dbeb665e27622a7bd99c66b71365bd8aeb2b89c12443ee6b48960ab",
+      "base_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+      "config": "confidence_only_LBFGS_L2_.02"
+    },
+    "benchmarks": {
+      "gsm": {
+        "0.25": {
+          "coverage_count": 215,
+          "learned_correct": 30,
+          "baseline_correct": 18,
+          "reverse_learned_correct": 30,
+          "reverse_baseline_correct": 18,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.5": {
+          "coverage_count": 430,
+          "learned_correct": 34,
+          "baseline_correct": 25,
+          "reverse_learned_correct": 34,
+          "reverse_baseline_correct": 25,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.75": {
+          "coverage_count": 645,
+          "learned_correct": 38,
+          "baseline_correct": 35,
+          "reverse_learned_correct": 38,
+          "reverse_baseline_correct": 35,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        }
+      },
+      "held": {
+        "0.25": {
+          "coverage_count": 161,
+          "learned_correct": 23,
+          "baseline_correct": 14,
+          "reverse_learned_correct": 23,
+          "reverse_baseline_correct": 14,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.5": {
+          "coverage_count": 323,
+          "learned_correct": 30,
+          "baseline_correct": 22,
+          "reverse_learned_correct": 30,
+          "reverse_baseline_correct": 22,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.75": {
+          "coverage_count": 484,
+          "learned_correct": 34,
+          "baseline_correct": 33,
+          "reverse_learned_correct": 34,
+          "reverse_baseline_correct": 33,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        }
+      },
+      "svamp": {
+        "0.25": {
+          "coverage_count": 157,
+          "learned_correct": 11,
+          "baseline_correct": 5,
+          "reverse_learned_correct": 11,
+          "reverse_baseline_correct": 5,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.5": {
+          "coverage_count": 314,
+          "learned_correct": 16,
+          "baseline_correct": 13,
+          "reverse_learned_correct": 16,
+          "reverse_baseline_correct": 13,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.75": {
+          "coverage_count": 471,
+          "learned_correct": 21,
+          "baseline_correct": 23,
+          "reverse_learned_correct": 21,
+          "reverse_baseline_correct": 23,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        }
+      },
+      "asdiv": {
+        "0.25": {
+          "coverage_count": 207,
+          "learned_correct": 38,
+          "baseline_correct": 31,
+          "reverse_learned_correct": 38,
+          "reverse_baseline_correct": 31,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.5": {
+          "coverage_count": 415,
+          "learned_correct": 58,
+          "baseline_correct": 45,
+          "reverse_learned_correct": 58,
+          "reverse_baseline_correct": 45,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.75": {
+          "coverage_count": 622,
+          "learned_correct": 67,
+          "baseline_correct": 62,
+          "reverse_learned_correct": 67,
+          "reverse_baseline_correct": 62,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        }
+      },
+      "roles": {
+        "0.25": {
+          "coverage_count": 5,
+          "learned_correct": 0,
+          "baseline_correct": 0,
+          "reverse_learned_correct": 0,
+          "reverse_baseline_correct": 0,
+          "swapped_learned": 2,
+          "swapped_baseline": 0
+        },
+        "0.5": {
+          "coverage_count": 11,
+          "learned_correct": 0,
+          "baseline_correct": 0,
+          "reverse_learned_correct": 0,
+          "reverse_baseline_correct": 0,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.75": {
+          "coverage_count": 17,
+          "learned_correct": 0,
+          "baseline_correct": 0,
+          "reverse_learned_correct": 0,
+          "reverse_baseline_correct": 0,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        }
+      },
+      "wording": {
+        "0.25": {
+          "coverage_count": 5,
+          "learned_correct": 0,
+          "baseline_correct": 0,
+          "reverse_learned_correct": 0,
+          "reverse_baseline_correct": 0,
+          "swapped_learned": 0,
+          "swapped_baseline": 2
+        },
+        "0.5": {
+          "coverage_count": 10,
+          "learned_correct": 0,
+          "baseline_correct": 0,
+          "reverse_learned_correct": 0,
+          "reverse_baseline_correct": 0,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.75": {
+          "coverage_count": 15,
+          "learned_correct": 0,
+          "baseline_correct": 1,
+          "reverse_learned_correct": 0,
+          "reverse_baseline_correct": 1,
+          "swapped_learned": 0,
+          "swapped_baseline": 2
+        }
+      }
+    },
+    "weights_sha256": "728f7d751dd8c3725586eddaa2513c1b0906ab72a9a707463469c2e7e3ad9110",
+    "wall_seconds": 21.651085509998666,
+    "cpu_seconds": 38.889211773999996
+  },
+  "83": {
+    "config": {
+      "seed": 83,
+      "cutoff": -1.9045868394686936,
+      "features": [
+        "depth",
+        "quantities",
+        "length",
+        "mean_operation_gap",
+        "weak_operation_gap",
+        "mean_left_gap",
+        "mean_right_gap",
+        "stop_gap",
+        "reuse",
+        "repeated_inputs",
+        "mean_log_op_probability"
+      ],
+      "train_ids_sha256": "b19806a65dbeb665e27622a7bd99c66b71365bd8aeb2b89c12443ee6b48960ab",
+      "base_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+      "config": "confidence_only_LBFGS_L2_.02"
+    },
+    "benchmarks": {
+      "gsm": {
+        "0.25": {
+          "coverage_count": 220,
+          "learned_correct": 25,
+          "baseline_correct": 15,
+          "reverse_learned_correct": 25,
+          "reverse_baseline_correct": 15,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.5": {
+          "coverage_count": 441,
+          "learned_correct": 34,
+          "baseline_correct": 25,
+          "reverse_learned_correct": 34,
+          "reverse_baseline_correct": 25,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.75": {
+          "coverage_count": 662,
+          "learned_correct": 40,
+          "baseline_correct": 35,
+          "reverse_learned_correct": 40,
+          "reverse_baseline_correct": 35,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        }
+      },
+      "held": {
+        "0.25": {
+          "coverage_count": 171,
+          "learned_correct": 25,
+          "baseline_correct": 16,
+          "reverse_learned_correct": 25,
+          "reverse_baseline_correct": 16,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.5": {
+          "coverage_count": 343,
+          "learned_correct": 27,
+          "baseline_correct": 22,
+          "reverse_learned_correct": 27,
+          "reverse_baseline_correct": 22,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.75": {
+          "coverage_count": 515,
+          "learned_correct": 32,
+          "baseline_correct": 31,
+          "reverse_learned_correct": 32,
+          "reverse_baseline_correct": 31,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        }
+      },
+      "svamp": {
+        "0.25": {
+          "coverage_count": 170,
+          "learned_correct": 16,
+          "baseline_correct": 9,
+          "reverse_learned_correct": 16,
+          "reverse_baseline_correct": 9,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.5": {
+          "coverage_count": 340,
+          "learned_correct": 23,
+          "baseline_correct": 24,
+          "reverse_learned_correct": 23,
+          "reverse_baseline_correct": 24,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.75": {
+          "coverage_count": 510,
+          "learned_correct": 28,
+          "baseline_correct": 32,
+          "reverse_learned_correct": 28,
+          "reverse_baseline_correct": 32,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        }
+      },
+      "asdiv": {
+        "0.25": {
+          "coverage_count": 209,
+          "learned_correct": 44,
+          "baseline_correct": 37,
+          "reverse_learned_correct": 44,
+          "reverse_baseline_correct": 37,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.5": {
+          "coverage_count": 419,
+          "learned_correct": 63,
+          "baseline_correct": 58,
+          "reverse_learned_correct": 63,
+          "reverse_baseline_correct": 58,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.75": {
+          "coverage_count": 628,
+          "learned_correct": 66,
+          "baseline_correct": 69,
+          "reverse_learned_correct": 66,
+          "reverse_baseline_correct": 69,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        }
+      },
+      "roles": {
+        "0.25": {
+          "coverage_count": 6,
+          "learned_correct": 0,
+          "baseline_correct": 0,
+          "reverse_learned_correct": 0,
+          "reverse_baseline_correct": 0,
+          "swapped_learned": 0,
+          "swapped_baseline": 2
+        },
+        "0.5": {
+          "coverage_count": 12,
+          "learned_correct": 0,
+          "baseline_correct": 0,
+          "reverse_learned_correct": 0,
+          "reverse_baseline_correct": 0,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.75": {
+          "coverage_count": 18,
+          "learned_correct": 0,
+          "baseline_correct": 0,
+          "reverse_learned_correct": 0,
+          "reverse_baseline_correct": 0,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        }
+      },
+      "wording": {
+        "0.25": {
+          "coverage_count": 4,
+          "learned_correct": 0,
+          "baseline_correct": 0,
+          "reverse_learned_correct": 0,
+          "reverse_baseline_correct": 0,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.5": {
+          "coverage_count": 8,
+          "learned_correct": 0,
+          "baseline_correct": 0,
+          "reverse_learned_correct": 0,
+          "reverse_baseline_correct": 0,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        },
+        "0.75": {
+          "coverage_count": 12,
+          "learned_correct": 0,
+          "baseline_correct": 0,
+          "reverse_learned_correct": 0,
+          "reverse_baseline_correct": 0,
+          "swapped_learned": 0,
+          "swapped_baseline": 0
+        }
+      }
+    },
+    "weights_sha256": "45591e889620ee8767957e1404916f7791ec3926a584e0e93b07c31f188e6bf0",
+    "wall_seconds": 21.312890481000068,
+    "cpu_seconds": 38.099887212
+  }
+}

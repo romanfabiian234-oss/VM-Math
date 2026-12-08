@@ -125,7 +125,8 @@ def load_checkpoint(params):
 
 @torch.no_grad()
 def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_cache=None,
-             offline=True,loaded=None,batch_size=40,trace_audit=False,batch_predict=None):
+             offline=True,loaded=None,batch_size=40,trace_audit=False,batch_predict=None,
+             batch_observer=None,with_finished_indices=False):
     if not 1<=batch_size<=96 or core is None and not offline:
         raise ValueError("invalid neural evaluation conditions")
     net,vocab,contract=load_checkpoint(params) if loaded is None else loaded
@@ -148,6 +149,7 @@ def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_ca
     modes=(("neural",core),("offline_verify",None)) if offline else (("neural",core),)
     outcomes={mode:set() for mode,_ in modes}
     result={mode:Counter() for mode in outcomes}
+    finished={mode:set() for mode in outcomes}
     trace_counts=Counter()
     for j,row in enumerate(qset):
         q=row["question"]
@@ -171,6 +173,8 @@ def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_ca
               batch_predict(tok,pos,used,LIMIT,tuple(qset[i]["question"] for i,_,_ in part)))
         success=[x.argmax(-1).tolist() for x in pred]
         programs=[tuple(zip(*trace,strict=True)) for trace in zip(*success,strict=True)]
+        if batch_observer is not None:
+            batch_observer(tuple(i for i,_,_ in part),pred,programs,tok,used)
         shapes={}
         if trace_audit:
             from neural_trace_metrics import compare_shape
@@ -181,6 +185,7 @@ def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_ca
             results=replay_all(programs,[row[2] for row in part],constants,CORE,active,division,cache=arith_cache if active is not None else None)
             for (tag,pred),(i,_,_) in zip(results,part,strict=True):
                 result[mode][tag]+=1
+                if with_finished_indices and tag=="finished":finished[mode].add(i)
                 try:
                     gold=Q(separate(qset[i]["answer"])[1]) if "answer" in qset[i] else None
                 except (ValueError,ZeroDivisionError):
@@ -200,6 +205,8 @@ def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_ca
         res["neural_trace_shape"]=trace_counts
     if with_indices:
         res["verified_indices"]={k:sorted(v) for k,v in outcomes.items()}
+    if with_finished_indices:
+        res["finished_indices"]={k:sorted(v) for k,v in finished.items()}
     return res
 
 
