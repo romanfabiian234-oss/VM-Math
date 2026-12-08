@@ -119,11 +119,15 @@ def panel(aggregate,gsm,svamp,asdiv):
             continue
         unique.add(tag)
         phrase=POINT_ZERO.sub(r"\1",q)
-        rows.append(dict(question=phrase,answer=f"#### {expected}",steps=n))
+        codes={"+":0,"-":1,"*":2,"/":3}
+        operations=[v for k,v in prog if k=="binary"]
+        reference=[codes[v] for v in operations] if all(v in codes for v in operations) else None
+        rows.append(dict(question=phrase,answer=f"#### {expected}",steps=n,reference_operator_ids=reference))
         counts["accepted"]+=1
         counts[f"accepted_steps_{n}"]+=1
     # Seal order and normalized text and target without publishing any rows.
-    seal=sha256(json.dumps(rows,ensure_ascii=True,sort_keys=True,separators=(",",":")).encode()).hexdigest()
+    sealed=[{k:v for k,v in r.items() if k!="reference_operator_ids"} for r in rows]
+    seal=sha256(json.dumps(sealed,ensure_ascii=True,sort_keys=True,separators=(",",":")).encode()).hexdigest()
     if seal!=PANEL_PIN:
         raise ValueError("panel differs from the sealed, pre-evaluation manifest")
     return rows,counts,seal
@@ -146,7 +150,7 @@ def run(a):
     scores=[]
     start=time.perf_counter()
     for weights in a.weights:
-        m=evaluate(weights,rows,core,ranker,with_indices=True,arith_cache=cache)
+        m=evaluate(weights,rows,core,ranker,with_indices=True,arith_cache=cache,trace_audit=True)
         indices=set(m.pop("verified_indices")["neural"])
         correct.append(indices)
         m["paired_against_first"]=paired_changes(correct[0],indices)

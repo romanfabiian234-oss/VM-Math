@@ -89,7 +89,13 @@ def run(a):
         extra,fit_info=pairs(vocab,2800,True,4017,varied=a.varied) if a.paired_every else ([],{})
         extra=[tuple(lift(row) for row in group) for group in extra]
     held, held_info=pairs(vocab,480,False,605733)
-    if a.link:
+    length_sampling=None
+    if a.length_curriculum:
+        from neural_length_mix import buckets,sample_short,BUCKET_WEIGHTS
+        from learned_operation_triplets import OperationTriplets,triplet_loss
+        length_sampling=buckets(fit)
+        model=OperationTriplets(len(vocab),True,True)
+    elif a.link:
         from learned_goal_link import GoalLink
         model=GoalLink(vocab)
     elif a.stop_hazard:
@@ -108,6 +114,8 @@ def run(a):
         if a.link and (set(old.missing_keys)!={"local_score.weight","local_key.weight",
                            "query_key.weight","link_scale"} or old.unexpected_keys):
             raise ValueError("base lacks other parameters than the link")
+        if a.length_curriculum and (first.get("triplets")!="reconciled" or first.get("triplet_width",96)!=96):
+            raise ValueError("course uses the same narrow reconciled base")
         if a.stop_hazard and (first.get("joint_operands")!="strict" or set(old.missing_keys)!=
                          {"length.weight","length.bias","strength"} or old.unexpected_keys):
             raise ValueError("STOP comparison requires the strict joint base and no existing length head")
@@ -121,6 +129,11 @@ def run(a):
         arch["training_wording"]="varied"
     if a.link:
         arch["goal_link"]="question"
+    if a.length_curriculum:
+        arch.update(study="length_curriculum",triplets="reconciled",joint_operands="triplet",
+                    length_curriculum=a.length_curriculum,source_length_buckets=[len(z) for z in length_sampling])
+        if a.length_curriculum=="short_mix":
+            arch["sampling_bucket_weights"]=list(BUCKET_WEIGHTS)
     if a.stop_hazard:
         arch.update(study="stop_hazard",joint_operands="strict",stop_hazard=a.stop_hazard,
                     auxiliary_length_weight=.3)
@@ -154,9 +167,15 @@ def run(a):
             indices=np.arange(len(rows))
         else:
             rows=fit
-            indices=rng.integers(0,len(fit),a.batch)
+            indices=(sample_short(rng,length_sampling,a.batch) if a.length_curriculum=="short_mix"
+                     else rng.integers(0,len(fit),a.batch))
         tok,pos,valid,ops,left,right=batch(rows,indices)
-        if a.stop_hazard:
+        if a.length_curriculum:
+            action,_,_,cube=model(tok,pos,valid,ops.shape[1],with_cube=True)
+            primary=triplet_loss(action,cube,ops,left,right)
+            rank=primary.new_zeros(())
+            total=primary
+        elif a.stop_hazard:
             action,_,_,joint,dist=model(tok,pos,valid,ops.shape[1],with_joint=True,with_length=True)
             primary=joint_loss(action,joint,ops,left,right)
             rank=primary.new_zeros(())
@@ -208,6 +227,7 @@ if __name__=="__main__":
     p.add_argument("--paired-every",type=int,choices=(0,3,6,9),default=3)
     p.add_argument("--numeric-source",choices=("original","variant"))
     p.add_argument("--stop-hazard",choices=("auxiliary","linked"))
+    p.add_argument("--length-curriculum",choices=("uniform","short_mix"))
     p.add_argument("--varied",action="store_true")
     a=p.parse_args()
     if not 1<=a.steps<=8000 or not 1<=a.threads<=6 or not 8<=a.batch<=96 or a.batch%2 or (not a.paired_every and (a.weight or a.varied)):
@@ -216,4 +236,6 @@ if __name__=="__main__":
         p.error("numeric comparison locks architecture, every ninth batch, and no ranking")
     if a.stop_hazard and (a.weight or a.paired_every or a.link or a.varied or a.numeric_source):
         p.error("stop comparison requires a strict joint base and natural-only shared training")
+    if a.length_curriculum and (a.weight or a.paired_every or a.link or a.varied or a.numeric_source or a.stop_hazard):
+        p.error("length curriculum compares only the sampling distribution")
     print(json.dumps(run(a),indent=2))

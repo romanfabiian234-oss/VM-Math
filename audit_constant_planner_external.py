@@ -112,7 +112,7 @@ def load_checkpoint(params):
 
 @torch.no_grad()
 def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_cache=None,
-             offline=True,loaded=None,batch_size=40):
+             offline=True,loaded=None,batch_size=40,trace_audit=False):
     if not 1<=batch_size<=96 or core is None and not offline:
         raise ValueError("invalid neural evaluation conditions")
     net,vocab,contract=load_checkpoint(params) if loaded is None else loaded
@@ -135,6 +135,7 @@ def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_ca
     modes=(("neural",core),("offline_verify",None)) if offline else (("neural",core),)
     outcomes={mode:set() for mode,_ in modes}
     result={mode:Counter() for mode in outcomes}
+    trace_counts=Counter()
     for j,row in enumerate(qset):
         q=row["question"]
         digits=mentions(q,words=contract["arm"]!="literal")
@@ -155,6 +156,12 @@ def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_ca
         tok,pos,used,*_=batch(data,np.arange(len(data)))
         success=[x.argmax(-1).tolist() for x in net(tok,pos,used,LIMIT)]
         programs=[tuple(zip(*trace,strict=True)) for trace in zip(*success,strict=True)]
+        shapes={}
+        if trace_audit:
+            from neural_trace_metrics import compare_shape
+            for (i,_,_),prog in zip(part,programs,strict=True):
+                shapes[i]=compare_shape(prog,qset[i].get("reference_operator_ids"))
+                trace_counts.update(shapes[i])
         for mode,active in modes:
             results=replay_all(programs,[row[2] for row in part],constants,CORE,active,division,cache=arith_cache if active is not None else None)
             for (tag,pred),(i,_,_) in zip(results,part,strict=True):
@@ -166,12 +173,16 @@ def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_ca
                 if tag=="finished" and gold is not None and pred==gold:
                     result[mode]["correct"]+=1
                     outcomes[mode].add(i)
+                    if mode=="neural" and shapes.get(i):
+                        trace_counts.update({"answer_correct_"+k:v for k,v in shapes[i].items()})
     if pairs:
         for mode in result:
             result[mode]["both_in_pairs"]=sum(j in outcomes[mode] and j+1 in outcomes[mode]
                                                for j in range(0,len(qset),2))
     res=dict(questions=len(qset),weights_sha256=sha256(params.read_bytes()).hexdigest(),
              counters=result,config=contract)
+    if trace_audit:
+        res["neural_trace_shape"]=trace_counts
     if with_indices:
         res["verified_indices"]={k:sorted(v) for k,v in outcomes.items()}
     return res
