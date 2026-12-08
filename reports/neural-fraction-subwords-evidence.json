@@ -1,0 +1,426 @@
+{
+  "neural-fraction-subwords-v1-37-opaque": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "opaque",
+      "steps": 680,
+      "params": 35718,
+      "vocab_sha256": "a7869f9f001d9ba3d17fbe69821c472d3c2dca06d33bba6fa9bac4a61d973451",
+      "init_sha256": "6c7d063f97327390df251ee6749ee9d6a3926482d913493b6a0b90ac2d525674"
+    },
+    "history": [
+      {
+        "step": 68,
+        "loss": 0.563607394695282
+      },
+      {
+        "step": 136,
+        "loss": 0.484436571598053
+      },
+      {
+        "step": 204,
+        "loss": 0.3990902602672577
+      },
+      {
+        "step": 272,
+        "loss": 0.44884270429611206
+      },
+      {
+        "step": 340,
+        "loss": 0.3462222218513489
+      },
+      {
+        "step": 408,
+        "loss": 0.3790128231048584
+      },
+      {
+        "step": 476,
+        "loss": 0.40955397486686707
+      },
+      {
+        "step": 544,
+        "loss": 0.4130505323410034
+      },
+      {
+        "step": 612,
+        "loss": 0.41872844099998474
+      },
+      {
+        "step": 680,
+        "loss": 0.40255701541900635
+      }
+    ],
+    "results": {
+      "control_words": {
+        "n": 768,
+        "exact": 582,
+        "adds": 192,
+        "subs": 102,
+        "rejects": 288,
+        "reject_count": 384,
+        "focus": 768,
+        "seal": {
+          "n": 768,
+          "inputs": "3f3a8423c6fd54ef5a9d841dd95856eee7aefb78519b069d106aebc0f3103bbb",
+          "labels": "c7b0ed787347346647e8442d9089272eb556cc26431b626e2c7f7db75b1a4b58"
+        }
+      },
+      "unseen_inflections": {
+        "n": 768,
+        "exact": 329,
+        "adds": 58,
+        "subs": 81,
+        "rejects": 190,
+        "reject_count": 384,
+        "focus": 768,
+        "seal": {
+          "n": 768,
+          "inputs": "520fb648fedf93f19211936e88f091394b585b9aa72b3bab2b7189e90727cd6b",
+          "labels": "8dcc7ddad8e35604f2f6abe893aedafbd8d2b4faef4a61c932d006b0663eefb9"
+        }
+      },
+      "unrelated_forms": {
+        "n": 768,
+        "exact": 385,
+        "adds": 192,
+        "subs": 97,
+        "rejects": 96,
+        "reject_count": 384,
+        "focus": 768,
+        "seal": {
+          "n": 768,
+          "inputs": "40b8152a607ea08daf2de5291b732454be154ede1985c8dfb00085e6446becef",
+          "labels": "0e9212036fbdd08ab81f8bd85f5ff59027419e9e351751b418c1c9d06350aaa6"
+        }
+      }
+    },
+    "weights_sha256": "b34eb71c25595106537420474931ccb3f843fdd783396bdc6433e428f8c44451",
+    "wall_seconds": 20.27060148500459,
+    "cpu_seconds": 40.112541226000005,
+    "checkpoint": {
+      "model": "neural-fraction-subwords-v1-37-opaque-step680.npz",
+      "optimizer": "neural-fraction-subwords-v1-37-opaque-step680.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "39c5a5ac8548baa7c948e3da1b1e0987d3b99d6ad2ae761d8d1e243f870d2a61"
+    }
+  },
+  "neural-fraction-subwords-v1-37-subword": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "subword",
+      "steps": 680,
+      "params": 35718,
+      "vocab_sha256": "a7869f9f001d9ba3d17fbe69821c472d3c2dca06d33bba6fa9bac4a61d973451",
+      "init_sha256": "6c7d063f97327390df251ee6749ee9d6a3926482d913493b6a0b90ac2d525674"
+    },
+    "history": [
+      {
+        "step": 68,
+        "loss": 0.5168752074241638
+      },
+      {
+        "step": 136,
+        "loss": 0.501296877861023
+      },
+      {
+        "step": 204,
+        "loss": 0.39998602867126465
+      },
+      {
+        "step": 272,
+        "loss": 0.4535314738750458
+      },
+      {
+        "step": 340,
+        "loss": 0.34591588377952576
+      },
+      {
+        "step": 408,
+        "loss": 0.37988874316215515
+      },
+      {
+        "step": 476,
+        "loss": 0.4106854498386383
+      },
+      {
+        "step": 544,
+        "loss": 0.41409286856651306
+      },
+      {
+        "step": 612,
+        "loss": 0.41860607266426086
+      },
+      {
+        "step": 680,
+        "loss": 0.4039236903190613
+      }
+    ],
+    "results": {
+      "control_words": {
+        "n": 768,
+        "exact": 582,
+        "adds": 192,
+        "subs": 102,
+        "rejects": 288,
+        "reject_count": 384,
+        "focus": 768,
+        "seal": {
+          "n": 768,
+          "inputs": "3f3a8423c6fd54ef5a9d841dd95856eee7aefb78519b069d106aebc0f3103bbb",
+          "labels": "c7b0ed787347346647e8442d9089272eb556cc26431b626e2c7f7db75b1a4b58"
+        }
+      },
+      "unseen_inflections": {
+        "n": 768,
+        "exact": 414,
+        "adds": 58,
+        "subs": 81,
+        "rejects": 275,
+        "reject_count": 384,
+        "focus": 768,
+        "seal": {
+          "n": 768,
+          "inputs": "520fb648fedf93f19211936e88f091394b585b9aa72b3bab2b7189e90727cd6b",
+          "labels": "8dcc7ddad8e35604f2f6abe893aedafbd8d2b4faef4a61c932d006b0663eefb9"
+        }
+      },
+      "unrelated_forms": {
+        "n": 768,
+        "exact": 385,
+        "adds": 192,
+        "subs": 97,
+        "rejects": 96,
+        "reject_count": 384,
+        "focus": 768,
+        "seal": {
+          "n": 768,
+          "inputs": "40b8152a607ea08daf2de5291b732454be154ede1985c8dfb00085e6446becef",
+          "labels": "0e9212036fbdd08ab81f8bd85f5ff59027419e9e351751b418c1c9d06350aaa6"
+        }
+      }
+    },
+    "weights_sha256": "b160efc4df40242f37ff35e44a2bf24fdeefbae057f408c23f0981dec1596a90",
+    "wall_seconds": 20.64842987299926,
+    "cpu_seconds": 40.949063453,
+    "checkpoint": {
+      "model": "neural-fraction-subwords-v1-37-subword-step680.npz",
+      "optimizer": "neural-fraction-subwords-v1-37-subword-step680.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "fcc26998f1467dd53ffa519d66f3c4c81dc69b72356431bee62f4a86b4758a06"
+    }
+  },
+  "neural-fraction-subwords-v1-83-opaque": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "opaque",
+      "steps": 680,
+      "params": 35718,
+      "vocab_sha256": "a7869f9f001d9ba3d17fbe69821c472d3c2dca06d33bba6fa9bac4a61d973451",
+      "init_sha256": "c7f9893f9014c6467ad8c6151b81aae35078dc5fe4f45ee933a78639a464a8ae"
+    },
+    "history": [
+      {
+        "step": 68,
+        "loss": 0.3441915810108185
+      },
+      {
+        "step": 136,
+        "loss": 0.3714735209941864
+      },
+      {
+        "step": 204,
+        "loss": 0.43727049231529236
+      },
+      {
+        "step": 272,
+        "loss": 0.40000054240226746
+      },
+      {
+        "step": 340,
+        "loss": 0.40126121044158936
+      },
+      {
+        "step": 408,
+        "loss": 0.4174124300479889
+      },
+      {
+        "step": 476,
+        "loss": 0.4536129832267761
+      },
+      {
+        "step": 544,
+        "loss": 0.408203661441803
+      },
+      {
+        "step": 612,
+        "loss": 0.393976092338562
+      },
+      {
+        "step": 680,
+        "loss": 0.3796533942222595
+      }
+    ],
+    "results": {
+      "control_words": {
+        "n": 768,
+        "exact": 582,
+        "adds": 192,
+        "subs": 102,
+        "rejects": 288,
+        "reject_count": 384,
+        "focus": 768,
+        "seal": {
+          "n": 768,
+          "inputs": "3f3a8423c6fd54ef5a9d841dd95856eee7aefb78519b069d106aebc0f3103bbb",
+          "labels": "c7b0ed787347346647e8442d9089272eb556cc26431b626e2c7f7db75b1a4b58"
+        }
+      },
+      "unseen_inflections": {
+        "n": 768,
+        "exact": 338,
+        "adds": 58,
+        "subs": 73,
+        "rejects": 207,
+        "reject_count": 384,
+        "focus": 768,
+        "seal": {
+          "n": 768,
+          "inputs": "520fb648fedf93f19211936e88f091394b585b9aa72b3bab2b7189e90727cd6b",
+          "labels": "8dcc7ddad8e35604f2f6abe893aedafbd8d2b4faef4a61c932d006b0663eefb9"
+        }
+      },
+      "unrelated_forms": {
+        "n": 768,
+        "exact": 292,
+        "adds": 192,
+        "subs": 4,
+        "rejects": 96,
+        "reject_count": 384,
+        "focus": 768,
+        "seal": {
+          "n": 768,
+          "inputs": "40b8152a607ea08daf2de5291b732454be154ede1985c8dfb00085e6446becef",
+          "labels": "0e9212036fbdd08ab81f8bd85f5ff59027419e9e351751b418c1c9d06350aaa6"
+        }
+      }
+    },
+    "weights_sha256": "0c4895bc77926773e3a8a9be5ba81699c726988f55f5948f3d59a7659b8db9dd",
+    "wall_seconds": 20.774220601000707,
+    "cpu_seconds": 41.185667751000004,
+    "checkpoint": {
+      "model": "neural-fraction-subwords-v1-83-opaque-step680.npz",
+      "optimizer": "neural-fraction-subwords-v1-83-opaque-step680.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "76cca03783bca41bd8ffc479bece76844aa984700982dd7b5a49a6e064671040"
+    }
+  },
+  "neural-fraction-subwords-v1-83-subword": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "subword",
+      "steps": 680,
+      "params": 35718,
+      "vocab_sha256": "a7869f9f001d9ba3d17fbe69821c472d3c2dca06d33bba6fa9bac4a61d973451",
+      "init_sha256": "c7f9893f9014c6467ad8c6151b81aae35078dc5fe4f45ee933a78639a464a8ae"
+    },
+    "history": [
+      {
+        "step": 68,
+        "loss": 0.36401405930519104
+      },
+      {
+        "step": 136,
+        "loss": 0.3803326487541199
+      },
+      {
+        "step": 204,
+        "loss": 0.43112796545028687
+      },
+      {
+        "step": 272,
+        "loss": 0.40125471353530884
+      },
+      {
+        "step": 340,
+        "loss": 0.4049786627292633
+      },
+      {
+        "step": 408,
+        "loss": 0.4168238937854767
+      },
+      {
+        "step": 476,
+        "loss": 0.45116040110588074
+      },
+      {
+        "step": 544,
+        "loss": 0.3599483072757721
+      },
+      {
+        "step": 612,
+        "loss": 0.2808223068714142
+      },
+      {
+        "step": 680,
+        "loss": 0.19714081287384033
+      }
+    ],
+    "results": {
+      "control_words": {
+        "n": 768,
+        "exact": 649,
+        "adds": 188,
+        "subs": 93,
+        "rejects": 368,
+        "reject_count": 384,
+        "focus": 768,
+        "seal": {
+          "n": 768,
+          "inputs": "3f3a8423c6fd54ef5a9d841dd95856eee7aefb78519b069d106aebc0f3103bbb",
+          "labels": "c7b0ed787347346647e8442d9089272eb556cc26431b626e2c7f7db75b1a4b58"
+        }
+      },
+      "unseen_inflections": {
+        "n": 768,
+        "exact": 442,
+        "adds": 19,
+        "subs": 111,
+        "rejects": 312,
+        "reject_count": 384,
+        "focus": 768,
+        "seal": {
+          "n": 768,
+          "inputs": "520fb648fedf93f19211936e88f091394b585b9aa72b3bab2b7189e90727cd6b",
+          "labels": "8dcc7ddad8e35604f2f6abe893aedafbd8d2b4faef4a61c932d006b0663eefb9"
+        }
+      },
+      "unrelated_forms": {
+        "n": 768,
+        "exact": 450,
+        "adds": 192,
+        "subs": 95,
+        "rejects": 163,
+        "reject_count": 384,
+        "focus": 768,
+        "seal": {
+          "n": 768,
+          "inputs": "40b8152a607ea08daf2de5291b732454be154ede1985c8dfb00085e6446becef",
+          "labels": "0e9212036fbdd08ab81f8bd85f5ff59027419e9e351751b418c1c9d06350aaa6"
+        }
+      }
+    },
+    "weights_sha256": "f434f02115161c701faa4c7bf63cd22e5f9c9587b066a6f73b9049f594abd7f4",
+    "wall_seconds": 20.67966048800008,
+    "cpu_seconds": 41.036942876,
+    "checkpoint": {
+      "model": "neural-fraction-subwords-v1-83-subword-step680.npz",
+      "optimizer": "neural-fraction-subwords-v1-83-subword-step680.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "8c911c3072c9388ac1c04ce8592385fa2b608a2496de797362497219e82e5a39"
+    }
+  }
+}
