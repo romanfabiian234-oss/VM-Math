@@ -33,3 +33,14 @@ class TableComparisonTest(unittest.TestCase):
         self.assertTrue(torch.equal(v,-model.readout(a,b,-op)))
         self.assertEqual(v[1].item(),0.)
         self.assertEqual(sum(x.numel() for x in Compare("free").parameters()),sum(x.numel() for x in model.parameters()))
+
+    def test_float_adjacent_hold_panel_has_exactly_one_representable_increment(self):
+        import numpy as np
+        from audit_table_hard_binding import panels
+        panel=dict(panels())["one_ulp"]
+        _,_,x,_,y,p,_=panel[0]
+        i=torch.arange(len(p))
+        a,b=(x[i,p[:,j],p[:,2]].numpy() for j in (0,1))
+        self.assertTrue((np.nextafter(a,b)==b).all())
+        self.assertTrue(torch.equal(y,~panel[1][4]))
+        self.assertTrue(torch.equal(y,panel[3][4]))
