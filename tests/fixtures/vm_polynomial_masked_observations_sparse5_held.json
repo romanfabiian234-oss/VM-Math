@@ -1,0 +1,634 @@
+{
+  "rows": [
+    {
+      "id": "poly-masked-sparse5-held-01",
+      "family": "three_forks",
+      "skeleton": "(((x @0 4) @1 (x @2 7)) @3 (6 @4 x))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "31"
+        },
+        {
+          "x": "0",
+          "y": "10"
+        },
+        {
+          "x": "2",
+          "y": "-4"
+        },
+        {
+          "x": "5",
+          "y": "-25"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "+",
+          "-",
+          "*",
+          "+",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-02",
+      "family": "two_forks_left_chain",
+      "skeleton": "((((x @0 5) @1 8) @2 x) @3 (4 @4 x))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "-5"
+        },
+        {
+          "x": "0",
+          "y": "4"
+        },
+        {
+          "x": "2",
+          "y": "10"
+        },
+        {
+          "x": "4",
+          "y": "16"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "*",
+          "+",
+          "-",
+          "-",
+          "+"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-03",
+      "family": "right_spine",
+      "skeleton": "(9 @0 (x @1 (3 @2 (x @3 (2 @4 x)))))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-2",
+          "y": "35"
+        },
+        {
+          "x": "0",
+          "y": "9"
+        },
+        {
+          "x": "3",
+          "y": "15"
+        },
+        {
+          "x": "5",
+          "y": "49"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "-",
+          "+",
+          "*",
+          "*",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-04",
+      "family": "left_spine",
+      "skeleton": "(((((x @0 3) @1 x) @2 7) @3 x) @4 4)",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "-88"
+        },
+        {
+          "x": "0",
+          "y": "-28"
+        },
+        {
+          "x": "2",
+          "y": "12"
+        },
+        {
+          "x": "4",
+          "y": "52"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "*",
+          "+",
+          "-",
+          "+",
+          "*"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-05",
+      "family": "center_reverse",
+      "skeleton": "((7 @0 (x @1 (4 @2 x))) @3 (x @4 6))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "126"
+        },
+        {
+          "x": "0",
+          "y": "-42"
+        },
+        {
+          "x": "1",
+          "y": "-50"
+        },
+        {
+          "x": "5",
+          "y": "-2"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "+",
+          "*",
+          "-",
+          "*",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-06",
+      "family": "cross_branch",
+      "skeleton": "((x @0 (5 @1 x)) @2 ((x @3 7) @4 x))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-4",
+          "y": "60"
+        },
+        {
+          "x": "0",
+          "y": "0"
+        },
+        {
+          "x": "2",
+          "y": "-18"
+        },
+        {
+          "x": "5",
+          "y": "-30"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "-",
+          "*",
+          "+",
+          "-",
+          "*"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-07",
+      "family": "balanced_offsets",
+      "skeleton": "(((4 @0 x) @1 x) @2 (x @3 (x @4 8)))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "12"
+        },
+        {
+          "x": "0",
+          "y": "0"
+        },
+        {
+          "x": "2",
+          "y": "-8"
+        },
+        {
+          "x": "5",
+          "y": "-20"
+        }
+      ],
+      "status": "ambiguous",
+      "answers": [
+        [
+          "+",
+          "*",
+          "-",
+          "*",
+          "+"
+        ],
+        [
+          "-",
+          "*",
+          "+",
+          "*",
+          "-"
+        ],
+        [
+          "*",
+          "+",
+          "-",
+          "+",
+          "*"
+        ],
+        [
+          "*",
+          "-",
+          "+",
+          "-",
+          "*"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-08",
+      "family": "fractional_spine",
+      "skeleton": "(8 @0 (((x @1 6) @2 x) @3 (x @4 3)))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3/2",
+          "y": "-1"
+        },
+        {
+          "x": "0",
+          "y": "11"
+        },
+        {
+          "x": "7/4",
+          "y": "-73/8"
+        },
+        {
+          "x": "3",
+          "y": "-46"
+        }
+      ],
+      "status": "unique",
+      "answers": [
+        [
+          "-",
+          "*",
+          "*",
+          "+",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-09",
+      "family": "fractional_cross",
+      "skeleton": "((x @0 (3 @1 x)) @2 ((7 @3 x) @4 x))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3/2",
+          "y": "21"
+        },
+        {
+          "x": "1/3",
+          "y": "21"
+        },
+        {
+          "x": "11/5",
+          "y": "21"
+        },
+        {
+          "x": "4",
+          "y": "21"
+        }
+      ],
+      "status": "ambiguous",
+      "answers": [
+        [
+          "+",
+          "-",
+          "*",
+          "+",
+          "-"
+        ],
+        [
+          "+",
+          "-",
+          "*",
+          "-",
+          "+"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-10",
+      "family": "neutral_leaf",
+      "skeleton": "(((x @0 0) @1 (x @2 7)) @3 (6 @4 x))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "39"
+        },
+        {
+          "x": "0",
+          "y": "6"
+        },
+        {
+          "x": "2",
+          "y": "-6"
+        },
+        {
+          "x": "4",
+          "y": "-10"
+        }
+      ],
+      "status": "ambiguous",
+      "answers": [
+        [
+          "+",
+          "*",
+          "-",
+          "+",
+          "-"
+        ],
+        [
+          "-",
+          "*",
+          "-",
+          "+",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-11",
+      "family": "neutral_tip_roots",
+      "skeleton": "((x @0 5) @1 ((x @2 2) @3 (x @4 3)))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "2",
+          "y": "10"
+        },
+        {
+          "x": "3",
+          "y": "15"
+        }
+      ],
+      "status": "ambiguous",
+      "answers": [
+        [
+          "*",
+          "+",
+          "-",
+          "*",
+          "-"
+        ],
+        [
+          "*",
+          "-",
+          "-",
+          "*",
+          "-"
+        ],
+        [
+          "*",
+          "*",
+          "-",
+          "-",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-12",
+      "family": "neutral_constant_tip",
+      "skeleton": "((((x @0 4) @1 (x @2 9)) @3 x) @4 0)",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "-84"
+        },
+        {
+          "x": "0",
+          "y": "0"
+        },
+        {
+          "x": "2",
+          "y": "-24"
+        },
+        {
+          "x": "4",
+          "y": "-112"
+        }
+      ],
+      "status": "ambiguous",
+      "answers": [
+        [
+          "+",
+          "-",
+          "*",
+          "*",
+          "+"
+        ],
+        [
+          "+",
+          "-",
+          "*",
+          "*",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-13",
+      "family": "symmetric_branches",
+      "skeleton": "(((x @0 4) @1 (x @2 4)) @3 (2 @4 x))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "0",
+          "y": "2"
+        },
+        {
+          "x": "1",
+          "y": "1"
+        },
+        {
+          "x": "4",
+          "y": "-2"
+        }
+      ],
+      "status": "ambiguous",
+      "answers": [
+        [
+          "+",
+          "-",
+          "+",
+          "+",
+          "-"
+        ],
+        [
+          "-",
+          "-",
+          "-",
+          "+",
+          "-"
+        ],
+        [
+          "*",
+          "-",
+          "*",
+          "+",
+          "-"
+        ]
+      ]
+    },
+    {
+      "id": "poly-masked-sparse5-held-14",
+      "family": "inconsistent_duplicate",
+      "skeleton": "(((x @0 6) @1 (5 @2 x)) @3 (x @4 2))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "3",
+          "y": "19"
+        },
+        {
+          "x": "3",
+          "y": "20"
+        }
+      ],
+      "status": "none",
+      "answers": []
+    },
+    {
+      "id": "poly-masked-sparse5-held-15",
+      "family": "inconsistent_perturbation",
+      "skeleton": "((x @0 (7 @1 x)) @2 ((x @3 8) @4 5))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-3",
+          "y": "11"
+        },
+        {
+          "x": "0",
+          "y": "20"
+        },
+        {
+          "x": "3",
+          "y": "29"
+        },
+        {
+          "x": "5",
+          "y": "36"
+        }
+      ],
+      "status": "none",
+      "answers": []
+    },
+    {
+      "id": "poly-masked-sparse5-held-16",
+      "family": "inconsistent_fraction",
+      "skeleton": "((3 @0 (x @1 7)) @2 (x @3 (x @4 4)))",
+      "choices": [
+        "+",
+        "-",
+        "*"
+      ],
+      "observations": [
+        {
+          "x": "-1/3",
+          "y": "13"
+        },
+        {
+          "x": "0",
+          "y": "14"
+        },
+        {
+          "x": "7/3",
+          "y": "91/5"
+        }
+      ],
+      "status": "none",
+      "answers": []
+    }
+  ]
+}
