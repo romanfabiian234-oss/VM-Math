@@ -9,7 +9,7 @@ from train_constant_planner import COUNT
 
 
 class OperationTriplets(JointFactor):
-    def __init__(self,v,enabled,fusion,d=96,*,support=None,kind_mode=None):
+    def __init__(self,v,enabled,fusion,d=96,*,support=None,kind_mode=None,step_reading=None):
         if d not in (96,128):
             raise ValueError("unregistered hidden width")
         super().__init__(v,enabled,d=d)
@@ -29,13 +29,23 @@ class OperationTriplets(JointFactor):
             self.kind_head=nn.Linear(d+24,9)
             nn.init.zeros_(self.kind_head.weight)
             nn.init.zeros_(self.kind_head.bias)
+        if step_reading not in (None,"static","dynamic"):
+            raise ValueError("unregistered step reading mode")
+        self.step_reading=step_reading
+        if step_reading:
+            self.step_query=nn.Linear(d,d,bias=False)
+            self.step_key=nn.Linear(d,d,bias=False)
+            self.step_value=nn.Linear(d,d,bias=False)
+            self.step_read_gain=nn.Parameter(torch.tensor(0.))
         self.register_buffer("possible",torch.eye(5)[:4],persistent=False)
 
     def planner_context(self,tok,positions,valid):
-        _,pool,actual=self.encode(tok,positions,valid)
+        states,pool,actual=self.encode(tok,positions,valid)
         support=None
         if self.support_route:
             support=self.support_head(torch.cat((actual,pool[:,None].expand_as(actual)),-1)).squeeze(-1)
+        if self.step_reading:
+            return pool,actual,support,(self.step_key(states),self.step_value(states),tok.ne(0))
         return pool,actual,support
 
     def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False,with_support=False,first_action=None,anchored=None,with_kind=False):
@@ -46,7 +56,13 @@ class OperationTriplets(JointFactor):
     def rollout_context(self,context,valid,steps,*,with_joint=False,with_cube=False,with_support=False,
                         first_action=None,cached_first=None,anchored=None,first_cube_only=False,with_kind=False,
                         capture_steps=(),resume=None):
-        pool,actual,support=context
+        memory=None
+        if self.step_reading:
+            pool,actual,support,memory=context
+            keys,values,text_mask=memory
+            anchor_h=self.initial(pool)
+        else:
+            pool,actual,support=context
         if first_action is not None and (self.training or first_action.shape!=(len(pool),3)
                                          or first_action.dtype!=torch.long):
             raise ValueError("forced first action is an inference-only [op,left,right] tensor")
@@ -103,8 +119,15 @@ class OperationTriplets(JointFactor):
                                        F.one_hot(forced_op,num_classes=5).to(dtype=h.dtype))
                 output.append((op_0,left_0,right_0))
                 continue
-            op=self.op(h)
-            combine=torch.cat((h[:,None,:].expand(-1,4,-1),op_context),-1)
+            read_h=h
+            if memory is not None:
+                query=self.step_query(h if self.step_reading=="dynamic" else anchor_h)
+                scores=torch.bmm(keys,query.unsqueeze(2)).squeeze(2)/self.dot_scale
+                weights=scores.masked_fill(~text_mask,-1e4).softmax(-1)
+                found=torch.bmm(weights.unsqueeze(1),values).squeeze(1)
+                read_h=h+self.step_read_gain.tanh()*found
+            op=self.op(read_h)
+            combine=torch.cat((read_h[:,None,:].expand(-1,4,-1),op_context),-1)
             x=self.before(bank)
             k=self.key(x)
             u=torch.einsum("bod,bkd->bok",self.left(combine),k)/self.dot_scale

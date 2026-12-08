@@ -12,12 +12,12 @@ import torch
 from audit_constant_planner_external import load_checkpoint
 from learned_arithmetic_chain import save
 from learned_operation_triplets import OperationTriplets,triplet_loss
-from paired_pointer_corpus import load
 from paired_gradient import set_domain_gradients
-
-DOMAIN_GRADIENT_MODES = ("fixed-grad", "capped-grad")
+from paired_pointer_corpus import load
 from train_constant_planner import batch,prepare
 from train_paired_context import extended_vocab
+
+DOMAIN_GRADIENT_MODES = ("fixed-grad", "capped-grad")
 
 
 def sample(ordinary,pairs,size,seed,j,mode):
@@ -41,10 +41,12 @@ def run(a):
     vocab=extended_vocab(old,data)
     custom=[x[0] for x in load(a.data,vocab,constants,"train")]
     ordinary=panel["enhanced"]["train"]
-    net=OperationTriplets(len(vocab),True,True)
+    reading=getattr(a,"step_reading",None)
+    net=OperationTriplets(len(vocab),True,True,step_reading=reading)
     dest=net.state_dict()
     src=base.state_dict()
-    if set(dest)!=set(src):
+    extra={"step_query.weight","step_key.weight","step_value.weight","step_read_gain"} if reading else set()
+    if set(dest)-set(src)!=extra or set(src)-set(dest):
         raise ValueError("incompatible warm state")
     with torch.no_grad():
         for k,t in src.items():
@@ -64,6 +66,10 @@ def run(a):
         c.update(paired_fraction=.25, domain_loss_weights=[.75,.25],
                  gradient_norm_ratio_cap=1. if a.mode=="capped-grad" else None,
                  global_gradient_clip=1., normalization="domain_mean_then_weighted")
+    if reading:
+        if a.mode!="fixed-grad":
+            raise ValueError("the step-reader experiment uses fixed-grad only")
+        c.update(step_reading=reading,read_parameters=sum(dest[k].numel() for k in extra))
     a.out.mkdir(parents=True,exist_ok=True)
     ck=a.out/"resume.pt"
     history=[]
@@ -134,6 +140,7 @@ if __name__=="__main__":
         p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--mode",choices=("ordinary","replay",*DOMAIN_GRADIENT_MODES),required=True)
     p.add_argument("--steps",type=int,default=850)
+    p.add_argument("--step-reading",choices=("static","dynamic"))
     p.add_argument("--threads",type=int,choices=(1,2,3),default=2)
     p.add_argument("--resume",action="store_true")
     a=p.parse_args()
