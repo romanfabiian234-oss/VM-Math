@@ -86,3 +86,29 @@ class TestPivotRisk(unittest.TestCase):
         self.assertEqual(len(d),8)
         self.assertEqual(h["fixture_sha"],"3a1dc28d92a229a35570e287a1be65b7d435743a59800c392bdd49b9ed7829c8")
         self.assertEqual(sum(r[-1] for r in d),1)
+
+    def test_active_enrichment_seals_a_distinct_paired_cohort(self):
+        from pivot_risk_active_enrichment import sealed_cases
+        from pivot_risk_experiment import source_seal
+        d=sealed_cases()
+        self.assertEqual(len(d),24)
+        self.assertEqual(source_seal([(i,f,a) for i,f,a,_ in d]),
+                         "66ea3828e368cb12853f662c52835b02f7e4f89d65e5933368a1b50b73eca2de")
+        self.assertFalse({tuple(sorted(a)) for i,f,a,k in d}&
+                         {tuple(sorted(a)) for s in ("train","held") for i,f,a in cases(s)})
+        self.assertTrue(all(admitted(a,24) for i,f,a,k in d))
+
+    def test_active_pair_collection_prefers_only_observed_complete_branch(self):
+        from tempfile import TemporaryDirectory
+        import json
+        from pivot_risk_active_enrichment import pair_rows
+        with TemporaryDirectory() as p:
+            a=Path(p)/"test.json"
+            win=dict(completed=1,features=[1.0]*FEATURE_DIM)
+            loss=dict(completed=0,features=[0.0]*FEATURE_DIM)
+            a.write_text(json.dumps(dict(screen_sha256="mock-fixture-no-math",
+             records=[dict(id="fixture_active",branches=[loss,win])])))
+            d,n=pair_rows([a],active=True)
+            self.assertEqual(n,1)
+            self.assertEqual(tuple(d["fixture_active"].shape),(1,2,FEATURE_DIM))
+            self.assertTrue((d["fixture_active"][0,0]==1.0).all())
