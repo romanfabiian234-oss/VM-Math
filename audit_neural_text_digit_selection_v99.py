@@ -67,7 +67,9 @@ def run(a, *, model_api=None, min_rows=30):
     for k,v in pairs.items():
         if len(v)!=2:raise ValueError('incomplete authored pair')
         stats['paired'].update(dict(pairs=1,both_composed=int(all(i['composed_correct'] for i in v)),both_direct=int(all(i['direct_correct'] for i in v)),
-                                  both_masked_direct=int(all(i['masked_direct_correct'] for i in v))))
+                                  both_masked_direct=int(all(i['masked_direct_correct'] for i in v)),
+                                  both_bindings_exact=int(all(i['eligible_exact'] for i in v)),
+                                  both_goals_exact=int(all(i['goal_exact'] for i in v))))
     if a.out.exists():raise FileExistsError(a.out)
     a.out.parent.mkdir(parents=True,exist_ok=True)
     atomic(a.out,dict(results=stats,timing=timers,weights_sha256=sha256(a.weights.read_bytes()).hexdigest(),

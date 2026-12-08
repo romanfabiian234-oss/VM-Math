@@ -1,0 +1,544 @@
+{
+  "items": [
+    {
+      "id": "v100-01",
+      "prompt": "A wildlife garage measures water for bird baths at 37 liters, for grazing-animal troughs at 62 liters, and for another bird bath at 26 liters. Other grazing-animal troughs take 48 liters and 73 liters. What is the smallest amount recorded for a bird bath?",
+      "values": [
+        37,
+        62,
+        26,
+        48,
+        73
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "pair_id": "v100-p01",
+      "group": "short/animal-supplies"
+    },
+    {
+      "id": "v100-02",
+      "prompt": "A wildlife garage measures water for bird baths at 37 liters, for grazing-animal troughs at 62 liters, and for another bird bath at 26 liters. Other grazing-animal troughs take 48 liters and 73 liters. What is the smallest amount recorded for a grazing-animal trough?",
+      "values": [
+        37,
+        62,
+        26,
+        48,
+        73
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "pair_id": "v100-p01",
+      "group": "short/animal-supplies"
+    },
+    {
+      "id": "v100-03",
+      "prompt": "A costume team logs 42 mask fittings, 28 puppet fittings, 53 mask fittings, 47 puppet fittings, and 38 mask fittings at its different rehearsal sessions. A separate note mentions 61 coat hangers. What is the highest session count for puppet fittings?",
+      "values": [
+        42,
+        28,
+        53,
+        47,
+        38,
+        61
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "pair_id": "v100-p02",
+      "group": "short/drama-program"
+    },
+    {
+      "id": "v100-04",
+      "prompt": "A costume team logs 42 mask fittings, 28 puppet fittings, 53 mask fittings, 47 puppet fittings, and 38 mask fittings at its different rehearsal sessions. A separate note mentions 61 coat hangers. What is the highest session count for mask fittings?",
+      "values": [
+        42,
+        28,
+        53,
+        47,
+        38,
+        61
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "pair_id": "v100-p02",
+      "group": "short/drama-program"
+    },
+    {
+      "id": "v100-05",
+      "prompt": "A town tracks 81 bags of sand for one road job and 63 buckets of gravel for a path. A second path takes 59 buckets of gravel, a second road takes 76 bags of sand, and a final path takes 68 buckets of gravel. What is the lowest gravel figure for a path, in buckets?",
+      "values": [
+        81,
+        63,
+        59,
+        76,
+        68
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "pair_id": "v100-p03",
+      "group": "short/town-paving"
+    },
+    {
+      "id": "v100-06",
+      "prompt": "A town tracks 81 bags of sand for one road job and 63 buckets of gravel for a path. A second path takes 59 buckets of gravel, a second road takes 76 bags of sand, and a final path takes 68 buckets of gravel. What is the lowest sand figure for a road, in bags?",
+      "values": [
+        81,
+        63,
+        59,
+        76,
+        68
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "pair_id": "v100-p03",
+      "group": "short/town-paving"
+    },
+    {
+      "id": "v100-07",
+      "prompt": "A nursery sets out 8 cherry seeds from one tray and 13 pear seeds from another. It later sets out 17 more pear seeds from a different tray and 9 cherry seeds from a separate tray. A nearby packet contains 29 lettuce seeds. Which tray supplied the greatest number of cherry seeds? Give the count.",
+      "values": [
+        8,
+        13,
+        17,
+        9,
+        29
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "pair_id": "v100-p04",
+      "group": "short/seed-banks"
+    },
+    {
+      "id": "v100-08",
+      "prompt": "A nursery sets out 8 cherry seeds from one tray and 13 pear seeds from another. It later sets out 17 more pear seeds from a different tray and 9 cherry seeds from a separate tray. A nearby packet contains 29 lettuce seeds. Which tray supplied the greatest number of pear seeds? Give the count.",
+      "values": [
+        8,
+        13,
+        17,
+        9,
+        29
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "pair_id": "v100-p04",
+      "group": "short/seed-banks"
+    },
+    {
+      "id": "v100-09",
+      "prompt": "A summer fair counts 121 juice bottles and 104 juice bottles in separate deliveries. Its first water delivery has 63 bottles. A chalk box holds 27 chalks, and the next water delivery has 71 bottles. What is the smaller count for a water delivery?",
+      "values": [
+        121,
+        104,
+        63,
+        27,
+        71
+      ],
+      "eligible": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "pair_id": "v100-p05",
+      "group": "short/summer-supplies"
+    },
+    {
+      "id": "v100-10",
+      "prompt": "A summer fair counts 121 juice bottles and 104 juice bottles in separate deliveries. Its first water delivery has 63 bottles. A chalk box holds 27 chalks, and the next water delivery has 71 bottles. What is the smaller count for a juice delivery?",
+      "values": [
+        121,
+        104,
+        63,
+        27,
+        71
+      ],
+      "eligible": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 1,
+      "pair_id": "v100-p05",
+      "group": "short/summer-supplies"
+    },
+    {
+      "id": "v100-11",
+      "prompt": "A stage stores 14 plywood panels on a cart and 7 canvas panels on a shelf. A rack holds 16 canvas panels. A cupboard holds 9 plywood panels. A crate holds 15 canvas panels, and a floor bin holds 13 plywood panels. What is the greatest count for a location stocking plywood panels?",
+      "values": [
+        14,
+        7,
+        16,
+        9,
+        15,
+        13
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 0,
+      "pair_id": "v100-p06",
+      "group": "short/stage-storage"
+    },
+    {
+      "id": "v100-12",
+      "prompt": "A stage stores 14 plywood panels on a cart and 7 canvas panels on a shelf. A rack holds 16 canvas panels. A cupboard holds 9 plywood panels. A crate holds 15 canvas panels, and a floor bin holds 13 plywood panels. What is the greatest count for a location stocking canvas panels?",
+      "values": [
+        14,
+        7,
+        16,
+        9,
+        15,
+        13
+      ],
+      "eligible": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "pair_id": "v100-p06",
+      "group": "short/stage-storage"
+    },
+    {
+      "id": "v100-13",
+      "prompt": "One carton run uses 8630 black clips, a sleeve run uses 8031 gray ties, another carton run uses 8199 black clips, and subsequent sleeve runs use 8080 and 7951 gray ties. What is the lowest gray-tie count among the sleeve runs?",
+      "values": [
+        8630,
+        8031,
+        8199,
+        8080,
+        7951
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "pair_id": "v100-p07",
+      "group": "long/warehouse-wrapping"
+    },
+    {
+      "id": "v100-14",
+      "prompt": "One carton run uses 8630 black clips, a sleeve run uses 8031 gray ties, another carton run uses 8199 black clips, and subsequent sleeve runs use 8080 and 7951 gray ties. What is the lowest black-clip count among the carton runs?",
+      "values": [
+        8630,
+        8031,
+        8199,
+        8080,
+        7951
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "pair_id": "v100-p07",
+      "group": "long/warehouse-wrapping"
+    },
+    {
+      "id": "v100-15",
+      "prompt": "A city has counts of 201932 bus boardings and 218184 tram boardings. Further districts report 217980 bus boardings, 219025 tram boardings, and 202955 bus boardings respectively. Which of these was the highest reported bus boarding count?",
+      "values": [
+        201932,
+        218184,
+        217980,
+        219025,
+        202955
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "pair_id": "v100-p08",
+      "group": "long/transport-catalog"
+    },
+    {
+      "id": "v100-16",
+      "prompt": "A city has counts of 201932 bus boardings and 218184 tram boardings. Further districts report 217980 bus boardings, 219025 tram boardings, and 202955 bus boardings respectively. Which of these was the highest reported tram boarding count?",
+      "values": [
+        201932,
+        218184,
+        217980,
+        219025,
+        202955
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 3,
+      "pair_id": "v100-p08",
+      "group": "long/transport-catalog"
+    },
+    {
+      "id": "v100-17",
+      "prompt": "A park district logs 1370808 native plant cuttings, 1350001 reusable pots, 1369077 ornamental plant cuttings, 1369124 ornamental plant cuttings, and 1369690 native plant cuttings from different programs. What was the smallest reported count of ornamental plant cuttings for a single program?",
+      "values": [
+        1370808,
+        1350001,
+        1369077,
+        1369124,
+        1369690
+      ],
+      "eligible": [
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 2,
+      "pair_id": "v100-p09",
+      "group": "long/garden-club"
+    },
+    {
+      "id": "v100-18",
+      "prompt": "A park district logs 1370808 native plant cuttings, 1350001 reusable pots, 1369077 ornamental plant cuttings, 1369124 ornamental plant cuttings, and 1369690 native plant cuttings from different programs. What was the smallest reported count of native plant cuttings for a single program?",
+      "values": [
+        1370808,
+        1350001,
+        1369077,
+        1369124,
+        1369690
+      ],
+      "eligible": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "pair_id": "v100-p09",
+      "group": "long/garden-club"
+    },
+    {
+      "id": "v100-19",
+      "prompt": "A reporting office counts 25160990 radio weather notices, 25159860 printed brochures, 25161710 radio weather notices, 25162801 unused folders, and 25160109 printed brochures in separate annual records. What is the largest yearly count of radio weather notices?",
+      "values": [
+        25160990,
+        25159860,
+        25161710,
+        25162801,
+        25160109
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "pair_id": "v100-p10",
+      "group": "long/weather-tallies"
+    },
+    {
+      "id": "v100-20",
+      "prompt": "A reporting office counts 25160990 radio weather notices, 25159860 printed brochures, 25161710 radio weather notices, 25162801 unused folders, and 25160109 printed brochures in separate annual records. What is the largest yearly count of printed brochures?",
+      "values": [
+        25160990,
+        25159860,
+        25161710,
+        25162801,
+        25160109
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 4,
+      "pair_id": "v100-p10",
+      "group": "long/weather-tallies"
+    },
+    {
+      "id": "v100-21",
+      "prompt": "Field workers record 188207 river trout at a bend, 180366 lake trout at a pier, 188990 river trout at a weir, 180310 lake trout at a cove, 187995 river trout below a bridge, and 180355 lake trout by an island. Which lake-trout tally is smallest?",
+      "values": [
+        188207,
+        180366,
+        188990,
+        180310,
+        187995,
+        180355
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 0,
+      "answer_index": 3,
+      "pair_id": "v100-p11",
+      "group": "long/river-surveys"
+    },
+    {
+      "id": "v100-22",
+      "prompt": "Field workers record 188207 river trout at a bend, 180366 lake trout at a pier, 188990 river trout at a weir, 180310 lake trout at a cove, 187995 river trout below a bridge, and 180355 lake trout by an island. Which river-trout tally is smallest?",
+      "values": [
+        188207,
+        180366,
+        188990,
+        180310,
+        187995,
+        180355
+      ],
+      "eligible": [
+        true,
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 0,
+      "answer_index": 4,
+      "pair_id": "v100-p11",
+      "group": "long/river-surveys"
+    },
+    {
+      "id": "v100-23",
+      "prompt": "A historical project stores 880322 scanned label cards, 873106 scanned newspapers, 874209 scanned photographs, 872771 scanned newspapers, and 873900 scanned photographs in separate collections. What is the highest count of scanned photographs in any collection listed?",
+      "values": [
+        880322,
+        873106,
+        874209,
+        872771,
+        873900
+      ],
+      "eligible": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "intent": 1,
+      "answer_index": 2,
+      "pair_id": "v100-p12",
+      "group": "long/document-archive"
+    },
+    {
+      "id": "v100-24",
+      "prompt": "A historical project stores 880322 scanned label cards, 873106 scanned newspapers, 874209 scanned photographs, 872771 scanned newspapers, and 873900 scanned photographs in separate collections. What is the highest count of scanned newspapers in any collection listed?",
+      "values": [
+        880322,
+        873106,
+        874209,
+        872771,
+        873900
+      ],
+      "eligible": [
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "intent": 1,
+      "answer_index": 1,
+      "pair_id": "v100-p12",
+      "group": "long/document-archive"
+    }
+  ]
+}

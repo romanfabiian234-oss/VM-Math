@@ -1,0 +1,200 @@
+[
+  {
+    "methods": {
+      "explicit_group_from_generator_metadata_oracle": {
+        "correct_candidate_labels": 11520,
+        "correct_selection_using_oracle_intent_and_amounts": 2304,
+        "eligible_total": 6912,
+        "exact_mask": 2304,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 4608,
+        "true_positive": 6912
+      },
+      "raw_pm3_query_word_max": {
+        "correct_candidate_labels": 5607,
+        "correct_selection_using_oracle_intent_and_amounts": 632,
+        "eligible_total": 6912,
+        "exact_mask": 75,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 2567,
+        "true_positive": 3040
+      },
+      "raw_pm5_query_word_max": {
+        "correct_candidate_labels": 5349,
+        "correct_selection_using_oracle_intent_and_amounts": 563,
+        "eligible_total": 6912,
+        "exact_mask": 64,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 2832,
+        "true_positive": 2517
+      },
+      "raw_pm8_query_word_max": {
+        "correct_candidate_labels": 8721,
+        "correct_selection_using_oracle_intent_and_amounts": 1325,
+        "eligible_total": 6912,
+        "exact_mask": 721,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 3541,
+        "true_positive": 5180
+      },
+      "whole_record_query_bigram_max": {
+        "correct_candidate_labels": 10679,
+        "correct_selection_using_oracle_intent_and_amounts": 2012,
+        "eligible_total": 6912,
+        "exact_mask": 1816,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 4436,
+        "true_positive": 6243
+      },
+      "whole_record_query_nonuniversal_word_max": {
+        "correct_candidate_labels": 9814,
+        "correct_selection_using_oracle_intent_and_amounts": 1713,
+        "eligible_total": 6912,
+        "exact_mask": 1313,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 4257,
+        "true_positive": 5557
+      },
+      "whole_record_query_word_max": {
+        "correct_candidate_labels": 9814,
+        "correct_selection_using_oracle_intent_and_amounts": 1713,
+        "eligible_total": 6912,
+        "exact_mask": 1313,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 4257,
+        "true_positive": 5557
+      },
+      "width_position_only": {
+        "correct_candidate_labels": 6912,
+        "correct_selection_using_oracle_intent_and_amounts": 599,
+        "eligible_total": 6912,
+        "exact_mask": 0,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 0,
+        "true_positive": 6912
+      }
+    },
+    "note": "No amount enters eligibility heuristics. End-to-end column separately adds exact oracle values and intent after the predicted mask; not a learned or held score. Metadata alias is an oracle visibility check, generic overlap is raw. Position prior trained as simple observed counts on five distinct batch blocks; no transformer fit.",
+    "receipts": {
+      "eligible_any_group_word": 6912,
+      "eligible_exact_group": 6912,
+      "eligible_total": 6912,
+      "foil_any_group_word": 4608,
+      "foil_exact_group": 0,
+      "foil_total": 4608,
+      "layout_first_candidate_eligible": 1391,
+      "layout_last_candidate_eligible": 1374,
+      "records_uniform_query_overlap": 71
+    },
+    "rows": 2304,
+    "scope": "original_V99_TRAIN_synthetic_only",
+    "seed": 37
+  },
+  {
+    "methods": {
+      "explicit_group_from_generator_metadata_oracle": {
+        "correct_candidate_labels": 11520,
+        "correct_selection_using_oracle_intent_and_amounts": 2304,
+        "eligible_total": 6912,
+        "exact_mask": 2304,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 4608,
+        "true_positive": 6912
+      },
+      "raw_pm3_query_word_max": {
+        "correct_candidate_labels": 5547,
+        "correct_selection_using_oracle_intent_and_amounts": 652,
+        "eligible_total": 6912,
+        "exact_mask": 73,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 2509,
+        "true_positive": 3038
+      },
+      "raw_pm5_query_word_max": {
+        "correct_candidate_labels": 5330,
+        "correct_selection_using_oracle_intent_and_amounts": 599,
+        "eligible_total": 6912,
+        "exact_mask": 69,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 2830,
+        "true_positive": 2500
+      },
+      "raw_pm8_query_word_max": {
+        "correct_candidate_labels": 8768,
+        "correct_selection_using_oracle_intent_and_amounts": 1395,
+        "eligible_total": 6912,
+        "exact_mask": 727,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 3584,
+        "true_positive": 5184
+      },
+      "whole_record_query_bigram_max": {
+        "correct_candidate_labels": 10672,
+        "correct_selection_using_oracle_intent_and_amounts": 2036,
+        "eligible_total": 6912,
+        "exact_mask": 1823,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 4458,
+        "true_positive": 6214
+      },
+      "whole_record_query_nonuniversal_word_max": {
+        "correct_candidate_labels": 9810,
+        "correct_selection_using_oracle_intent_and_amounts": 1754,
+        "eligible_total": 6912,
+        "exact_mask": 1339,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 4311,
+        "true_positive": 5499
+      },
+      "whole_record_query_word_max": {
+        "correct_candidate_labels": 9810,
+        "correct_selection_using_oracle_intent_and_amounts": 1754,
+        "eligible_total": 6912,
+        "exact_mask": 1339,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 4311,
+        "true_positive": 5499
+      },
+      "width_position_only": {
+        "correct_candidate_labels": 6912,
+        "correct_selection_using_oracle_intent_and_amounts": 601,
+        "eligible_total": 6912,
+        "exact_mask": 0,
+        "foil_total": 4608,
+        "never_selects_a_candidate": 0,
+        "true_negative": 0,
+        "true_positive": 6912
+      }
+    },
+    "note": "No amount enters eligibility heuristics. End-to-end column separately adds exact oracle values and intent after the predicted mask; not a learned or held score. Metadata alias is an oracle visibility check, generic overlap is raw. Position prior trained as simple observed counts on five distinct batch blocks; no transformer fit.",
+    "receipts": {
+      "eligible_any_group_word": 6912,
+      "eligible_exact_group": 6912,
+      "eligible_total": 6912,
+      "foil_any_group_word": 4608,
+      "foil_exact_group": 0,
+      "foil_total": 4608,
+      "layout_first_candidate_eligible": 1428,
+      "layout_last_candidate_eligible": 1378,
+      "records_uniform_query_overlap": 63
+    },
+    "rows": 2304,
+    "scope": "original_V99_TRAIN_synthetic_only",
+    "seed": 83
+  }
+]
