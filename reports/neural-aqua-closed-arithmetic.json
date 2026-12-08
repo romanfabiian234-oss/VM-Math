@@ -1,0 +1,39 @@
+{
+  "blind_review_worthwhile": false,
+  "blind_sha256": "79a3df782a852885b0a7de31a54e8012e6453acad7e961d3d44d95e8ed60e40f",
+  "cpu_seconds": 5.009511331000001,
+  "eligible_before_human_review": 1,
+  "packet_sha256": "41db89ca4722f4e93cbf422927f4742e83ad10cff7c9f0e8a6d89c9cf6b984c7",
+  "peak_rss_mib": 557.5078125,
+  "preflight_sample": 8192,
+  "prior_index_count": 13750,
+  "rejected": {
+    "ambiguous_operand_provenance": 1,
+    "annotation:last_result_differs": 1,
+    "annotation:new_unexplained_operand": 8,
+    "annotation:reference_mismatch": 2,
+    "duplicate_label": 7,
+    "duplicate_train_family": 1905,
+    "matches_aqua_holdout_or_mathqa": 2802,
+    "neural_executor_scope": 1,
+    "no_1_to_4_explicit_equalities": 70,
+    "nonliteral_or_noninteger_label": 912,
+    "not_2_to_18_visible_quantities": 286,
+    "not_atomic_equality_lines": 639,
+    "question_not_closed_integer_scope": 1517,
+    "rationale_has_units_or_percent": 40
+  },
+  "revision": "26b64ed1f22208c6742f47df547dfd65088ec30d",
+  "scope": "private exact arithmetic labels; no claims of meaning or near-dupes outside checked panels",
+  "selected": 1,
+  "sources_sha256": {
+    "dev": "4a52301d8a49ae0b286f8e697f9c5da1b109b247b825b47b4c6de34312dceec5",
+    "test": "de41581881ef95c5588c44ddc701c77fd480839241dd422a0d181262af24520c",
+    "train": "35b70c7cb1660c34d302bb932dfd3656ce3d05e8c982c797767fec31d7d1e0ba"
+  },
+  "status": "SCREEN_ONLY_NOT_TRAIN_READY",
+  "strata": {
+    "2:div": 1
+  },
+  "wall_seconds": 5.053702458004409
+}
