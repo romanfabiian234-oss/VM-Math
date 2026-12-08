@@ -1,0 +1,523 @@
+{
+  "runs": [
+    {
+      "cpu_seconds": 10.078323648000001,
+      "held_ids_sha256": "c5de62bbfd6fab2cd1901b40c2004b5957fd8d3d4ebcbd362b29a5012ee0857f",
+      "peak_rss_mib": 254.1796875,
+      "results": [
+        {
+          "by_reference_length": {
+            "2": {
+              "exact_stop": 23,
+              "overrun_after_complete": 13,
+              "wrong_operands": 91,
+              "wrong_operator": 207
+            },
+            "3": {
+              "early_stop_after_prefix": 3,
+              "exact_stop": 1,
+              "overrun_after_complete": 1,
+              "wrong_operands": 53,
+              "wrong_operator": 128
+            },
+            "4": {
+              "early_stop_after_prefix": 1,
+              "exact_stop": 1,
+              "wrong_operands": 69,
+              "wrong_operator": 119
+            },
+            "5": {
+              "early_stop_after_prefix": 1,
+              "wrong_operands": 36,
+              "wrong_operator": 61
+            },
+            "6": {
+              "early_stop_after_prefix": 2,
+              "wrong_operands": 29,
+              "wrong_operator": 45
+            },
+            "7": {
+              "early_stop_after_prefix": 1,
+              "wrong_operands": 22,
+              "wrong_operator": 24
+            },
+            "8": {
+              "wrong_operands": 10,
+              "wrong_operator": 14
+            },
+            "9": {
+              "wrong_operands": 5,
+              "wrong_operator": 6
+            }
+          },
+          "counts": {
+            "early_stop_after_prefix": 8,
+            "early_stop_at_start": 0,
+            "exact_stop": 25,
+            "overrun_after_complete": 14,
+            "wrong_operands": 315,
+            "wrong_operator": 604
+          },
+          "reference_prefix_survival": {
+            "0": 966,
+            "1": 289,
+            "2": 78,
+            "3": 12,
+            "4": 2
+          },
+          "rows": 966,
+          "seed": 37,
+          "stop_margin": {
+            "reached_nonterminal_states": {
+              "quartiles": [
+                -7.8737664222717285,
+                -6.592456817626953,
+                -5.456390142440796
+              ],
+              "rows": 1308
+            },
+            "reached_reference_end": {
+              "quartiles": [
+                -0.8124755918979645,
+                1.0786535739898682,
+                2.2644364833831787
+              ],
+              "rows": 39
+            }
+          },
+          "weights": "neural-triplet-reconciled37-step2400.npz",
+          "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178"
+        },
+        {
+          "by_reference_length": {
+            "2": {
+              "early_stop_after_prefix": 2,
+              "exact_stop": 19,
+              "overrun_after_complete": 9,
+              "wrong_operands": 100,
+              "wrong_operator": 204
+            },
+            "3": {
+              "early_stop_after_prefix": 2,
+              "exact_stop": 1,
+              "wrong_operands": 58,
+              "wrong_operator": 125
+            },
+            "4": {
+              "early_stop_after_prefix": 1,
+              "exact_stop": 1,
+              "wrong_operands": 65,
+              "wrong_operator": 123
+            },
+            "5": {
+              "wrong_operands": 32,
+              "wrong_operator": 66
+            },
+            "6": {
+              "wrong_operands": 35,
+              "wrong_operator": 41
+            },
+            "7": {
+              "wrong_operands": 22,
+              "wrong_operator": 25
+            },
+            "8": {
+              "wrong_operands": 10,
+              "wrong_operator": 14
+            },
+            "9": {
+              "wrong_operands": 6,
+              "wrong_operator": 5
+            }
+          },
+          "counts": {
+            "early_stop_after_prefix": 5,
+            "early_stop_at_start": 0,
+            "exact_stop": 21,
+            "overrun_after_complete": 9,
+            "wrong_operands": 328,
+            "wrong_operator": 603
+          },
+          "reference_prefix_survival": {
+            "0": 966,
+            "1": 264,
+            "2": 69,
+            "3": 9,
+            "4": 1
+          },
+          "rows": 966,
+          "seed": 37,
+          "stop_margin": {
+            "reached_nonterminal_states": {
+              "quartiles": [
+                -9.022233486175537,
+                -7.49390983581543,
+                -6.057051181793213
+              ],
+              "rows": 1279
+            },
+            "reached_reference_end": {
+              "quartiles": [
+                -0.7070703953504562,
+                1.1642741560935974,
+                2.613137185573578
+              ],
+              "rows": 30
+            }
+          },
+          "weights": "neural-paired-domain37-fixed-grad-step850.npz",
+          "weights_sha256": "a5a7b598948aa28e55319bdd4e5a8cce4946b01da026a820853b4f62e6fdb3bc"
+        }
+      ],
+      "wall_seconds": 7.300353701997665
+    },
+    {
+      "cpu_seconds": 9.457927869,
+      "held_ids_sha256": "c5de62bbfd6fab2cd1901b40c2004b5957fd8d3d4ebcbd362b29a5012ee0857f",
+      "peak_rss_mib": 254.01953125,
+      "results": [
+        {
+          "by_reference_length": {
+            "2": {
+              "exact_stop": 20,
+              "overrun_after_complete": 10,
+              "wrong_operands": 90,
+              "wrong_operator": 214
+            },
+            "3": {
+              "early_stop_after_prefix": 2,
+              "exact_stop": 1,
+              "wrong_operands": 49,
+              "wrong_operator": 134
+            },
+            "4": {
+              "early_stop_after_prefix": 2,
+              "wrong_operands": 67,
+              "wrong_operator": 121
+            },
+            "5": {
+              "early_stop_after_prefix": 2,
+              "wrong_operands": 32,
+              "wrong_operator": 64
+            },
+            "6": {
+              "wrong_operands": 33,
+              "wrong_operator": 43
+            },
+            "7": {
+              "wrong_operands": 24,
+              "wrong_operator": 23
+            },
+            "8": {
+              "wrong_operands": 12,
+              "wrong_operator": 12
+            },
+            "9": {
+              "wrong_operands": 5,
+              "wrong_operator": 6
+            }
+          },
+          "counts": {
+            "early_stop_after_prefix": 6,
+            "early_stop_at_start": 0,
+            "exact_stop": 21,
+            "overrun_after_complete": 10,
+            "wrong_operands": 312,
+            "wrong_operator": 617
+          },
+          "reference_prefix_survival": {
+            "0": 966,
+            "1": 294,
+            "2": 75,
+            "3": 8,
+            "4": 1
+          },
+          "rows": 966,
+          "seed": 83,
+          "stop_margin": {
+            "reached_nonterminal_states": {
+              "quartiles": [
+                -7.719937324523926,
+                -6.590846061706543,
+                -5.412214279174805
+              ],
+              "rows": 1313
+            },
+            "reached_reference_end": {
+              "quartiles": [
+                -0.4456295520067215,
+                1.10249662399292,
+                3.16086745262146
+              ],
+              "rows": 31
+            }
+          },
+          "weights": "neural-triplet-reconciled83-step2400.npz",
+          "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0"
+        },
+        {
+          "by_reference_length": {
+            "2": {
+              "early_stop_after_prefix": 5,
+              "exact_stop": 19,
+              "overrun_after_complete": 8,
+              "wrong_operands": 93,
+              "wrong_operator": 209
+            },
+            "3": {
+              "early_stop_after_prefix": 3,
+              "exact_stop": 4,
+              "wrong_operands": 56,
+              "wrong_operator": 123
+            },
+            "4": {
+              "early_stop_after_prefix": 2,
+              "wrong_operands": 68,
+              "wrong_operator": 120
+            },
+            "5": {
+              "early_stop_after_prefix": 1,
+              "wrong_operands": 36,
+              "wrong_operator": 61
+            },
+            "6": {
+              "exact_stop": 1,
+              "wrong_operands": 34,
+              "wrong_operator": 41
+            },
+            "7": {
+              "wrong_operands": 22,
+              "wrong_operator": 25
+            },
+            "8": {
+              "wrong_operands": 11,
+              "wrong_operator": 13
+            },
+            "9": {
+              "wrong_operands": 6,
+              "wrong_operator": 5
+            }
+          },
+          "counts": {
+            "early_stop_after_prefix": 11,
+            "early_stop_at_start": 0,
+            "exact_stop": 24,
+            "overrun_after_complete": 8,
+            "wrong_operands": 326,
+            "wrong_operator": 597
+          },
+          "reference_prefix_survival": {
+            "0": 966,
+            "1": 285,
+            "2": 74,
+            "3": 11,
+            "4": 2,
+            "5": 1,
+            "6": 1
+          },
+          "rows": 966,
+          "seed": 83,
+          "stop_margin": {
+            "reached_nonterminal_states": {
+              "quartiles": [
+                -8.755541563034058,
+                -7.356496810913086,
+                -5.917320609092712
+              ],
+              "rows": 1308
+            },
+            "reached_reference_end": {
+              "quartiles": [
+                0.10541316866874695,
+                1.9283500909805298,
+                3.5180861949920654
+              ],
+              "rows": 32
+            }
+          },
+          "weights": "neural-paired-domain83-fixed-grad-step850.npz",
+          "weights_sha256": "a2e1db8290d420d7596301d9e8419316eb7a483c13490c4b6ec8d76fd467b831"
+        }
+      ],
+      "wall_seconds": 7.013447803998133
+    }
+  ],
+  "cpu_queue": [
+    {
+      "event": "policy",
+      "time_unix": 1796707787.6142035,
+      "max_heavy": 2,
+      "logical_cpu_budget": 8,
+      "reserve_mib": 1536
+    },
+    {
+      "event": "start",
+      "time_unix": 1796707787.6168768,
+      "job": "stop-first-departure-37",
+      "threads": 2,
+      "mem_available_mib": 8846,
+      "heavy": 1
+    },
+    {
+      "event": "start",
+      "time_unix": 1796707787.6199646,
+      "job": "stop-first-departure-83",
+      "threads": 2,
+      "mem_available_mib": 8846,
+      "heavy": 2
+    },
+    {
+      "event": "complete",
+      "time_unix": 1796707797.0974517,
+      "job": "stop-first-departure-83",
+      "peak_rss_mib": 252,
+      "threads": 2
+    },
+    {
+      "event": "complete",
+      "time_unix": 1796707797.4580426,
+      "job": "stop-first-departure-37",
+      "peak_rss_mib": 251,
+      "threads": 2
+    },
+    {
+      "event": "leave",
+      "time_unix": 1796707797.4637246,
+      "counts": {
+        "pending": 0,
+        "running": 0,
+        "complete": 80,
+        "failed": 1
+      }
+    }
+  ],
+  "conditional_oracle": [
+    {
+      "cpu_seconds": 7.839921468,
+      "held_ids_sha256": "c5de62bbfd6fab2cd1901b40c2004b5957fd8d3d4ebcbd362b29a5012ee0857f",
+      "peak_rss_mib": 289.5546875,
+      "results": [
+        {
+          "errors": {
+            "first": {
+              "wrong_operands": 238,
+              "wrong_operands_correct_if_operation_fixed": 0,
+              "wrong_operands_correct_if_pointers_fixed": 173,
+              "wrong_operator": 439,
+              "wrong_operator_correct_if_operation_fixed": 151,
+              "wrong_operator_correct_if_pointers_fixed": 224
+            },
+            "later": {
+              "wrong_operands": 77,
+              "wrong_operands_correct_if_operation_fixed": 0,
+              "wrong_operands_correct_if_pointers_fixed": 60,
+              "wrong_operator": 165,
+              "wrong_operator_correct_if_operation_fixed": 72,
+              "wrong_operator_correct_if_pointers_fixed": 85
+            }
+          },
+          "seed": 37,
+          "totals": {
+            "early_stop_after_prefix": 8,
+            "exact_stop": 25,
+            "overrun_after_complete": 14,
+            "wrong_operands": 315,
+            "wrong_operator": 604
+          },
+          "weights": "neural-triplet-reconciled37-step2400.npz",
+          "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178"
+        }
+      ],
+      "rows": 966,
+      "wall_seconds": 6.183892342000036
+    },
+    {
+      "cpu_seconds": 8.055172688,
+      "held_ids_sha256": "c5de62bbfd6fab2cd1901b40c2004b5957fd8d3d4ebcbd362b29a5012ee0857f",
+      "peak_rss_mib": 291.77734375,
+      "results": [
+        {
+          "errors": {
+            "first": {
+              "wrong_operands": 230,
+              "wrong_operands_correct_if_operation_fixed": 0,
+              "wrong_operands_correct_if_pointers_fixed": 170,
+              "wrong_operator": 442,
+              "wrong_operator_correct_if_operation_fixed": 174,
+              "wrong_operator_correct_if_pointers_fixed": 226
+            },
+            "later": {
+              "wrong_operands": 82,
+              "wrong_operands_correct_if_operation_fixed": 0,
+              "wrong_operands_correct_if_pointers_fixed": 67,
+              "wrong_operator": 175,
+              "wrong_operator_correct_if_operation_fixed": 77,
+              "wrong_operator_correct_if_pointers_fixed": 86
+            }
+          },
+          "seed": 83,
+          "totals": {
+            "early_stop_after_prefix": 6,
+            "exact_stop": 21,
+            "overrun_after_complete": 10,
+            "wrong_operands": 312,
+            "wrong_operator": 617
+          },
+          "weights": "neural-triplet-reconciled83-step2400.npz",
+          "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0"
+        }
+      ],
+      "rows": 966,
+      "wall_seconds": 6.424053548998927
+    }
+  ],
+  "conditional_oracle_queue": [
+    {
+      "event": "policy",
+      "time_unix": 1796707871.846001,
+      "max_heavy": 2,
+      "logical_cpu_budget": 8,
+      "reserve_mib": 1536
+    },
+    {
+      "event": "start",
+      "time_unix": 1796707871.8500338,
+      "job": "cross-op-rescue-oracle-37",
+      "threads": 2,
+      "mem_available_mib": 8853,
+      "heavy": 1
+    },
+    {
+      "event": "start",
+      "time_unix": 1796707871.8526988,
+      "job": "cross-op-rescue-oracle-83",
+      "threads": 2,
+      "mem_available_mib": 8853,
+      "heavy": 2
+    },
+    {
+      "event": "complete",
+      "time_unix": 1796707880.6284523,
+      "job": "cross-op-rescue-oracle-37",
+      "peak_rss_mib": 289,
+      "threads": 2
+    },
+    {
+      "event": "complete",
+      "time_unix": 1796707880.9877415,
+      "job": "cross-op-rescue-oracle-83",
+      "peak_rss_mib": 292,
+      "threads": 2
+    },
+    {
+      "event": "leave",
+      "time_unix": 1796707880.992034,
+      "counts": {
+        "pending": 0,
+        "running": 0,
+        "complete": 82,
+        "failed": 1
+      }
+    }
+  ]
+}
