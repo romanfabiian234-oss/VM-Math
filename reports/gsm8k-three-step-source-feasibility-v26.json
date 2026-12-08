@@ -1,0 +1,176 @@
+{
+  "by_ceiling": {
+    "127": {
+      "complete_exactly_four_digits": {
+        "operation_triplets": {
+          "***": 1,
+          "*++": 2,
+          "*+-": 3,
+          "*-*": 1,
+          "*--": 2,
+          "+*-": 1,
+          "+++": 1,
+          "++-": 2,
+          "+-+": 1,
+          "+--": 1,
+          "-+-": 1
+        },
+        "rows": 16,
+        "texts_sha256": "918ca264093be9bd7771dbdc38347cbf56a83bab64e5cbab52f962a0c97bf61f"
+      },
+      "complete_with_up_to_four_distractors": {
+        "operation_triplets": {
+          "***": 1,
+          "*++": 2,
+          "*+-": 3,
+          "*-*": 2,
+          "*--": 2,
+          "+*-": 1,
+          "+++": 1,
+          "++-": 2,
+          "+-+": 1,
+          "+--": 1,
+          "-+-": 1
+        },
+        "rows": 17,
+        "texts_sha256": "a77d01e9df0c3c4078ddb5b9111a372b485e00c055ba842479b018e50c98dcb2"
+      },
+      "separate_longer_prefix_exactly_four_digits": {
+        "operation_triplets": {
+          "*-+": 1,
+          "*--": 1
+        },
+        "rows": 2,
+        "texts_sha256": "4340747b59dd80cb3540eee29643f4f10aa7a39f143eb00391f0cfc95c970fc8"
+      },
+      "separate_longer_prefix_with_up_to_four_distractors": {
+        "operation_triplets": {
+          "*-+": 1,
+          "*--": 1,
+          "++-": 1,
+          "+-+": 1,
+          "--+": 1
+        },
+        "rows": 5,
+        "texts_sha256": "6aa2e34d090075d4dfdb0f440ae179e0bac99b4d1691421cdda90b5b302d7d41"
+      }
+    },
+    "31": {
+      "complete_exactly_four_digits": {
+        "operation_triplets": {
+          "++-": 1,
+          "+--": 1
+        },
+        "rows": 2,
+        "texts_sha256": "44e00f01167a8f786c2647b4b1e60e412df1b315df2701fa3df3d010c36260bd"
+      },
+      "complete_with_up_to_four_distractors": {
+        "operation_triplets": {
+          "++-": 1,
+          "+--": 1
+        },
+        "rows": 2,
+        "texts_sha256": "44e00f01167a8f786c2647b4b1e60e412df1b315df2701fa3df3d010c36260bd"
+      },
+      "separate_longer_prefix_exactly_four_digits": {
+        "operation_triplets": {},
+        "rows": 0,
+        "texts_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "separate_longer_prefix_with_up_to_four_distractors": {
+        "operation_triplets": {
+          "+-+": 1
+        },
+        "rows": 1,
+        "texts_sha256": "948d5d6e3349eadc184137f2b436f082a008d9eee75d51347dfc93d479748735"
+      }
+    },
+    "511": {
+      "complete_exactly_four_digits": {
+        "operation_triplets": {
+          "***": 1,
+          "**-": 1,
+          "*++": 2,
+          "*+-": 4,
+          "*-*": 1,
+          "*--": 2,
+          "+*-": 1,
+          "+++": 1,
+          "++-": 2,
+          "+-+": 2,
+          "+--": 1,
+          "-+*": 1,
+          "-+-": 1
+        },
+        "rows": 20,
+        "texts_sha256": "56f18fecb57f57e133cc35d1cf6420812b7333aaffe1a8566cdbce4a3c89899e"
+      },
+      "complete_with_up_to_four_distractors": {
+        "operation_triplets": {
+          "***": 1,
+          "**-": 1,
+          "*++": 2,
+          "*+-": 4,
+          "*-*": 2,
+          "*--": 2,
+          "+*-": 1,
+          "+++": 1,
+          "++-": 2,
+          "+-+": 2,
+          "+--": 1,
+          "-+*": 1,
+          "-+-": 1
+        },
+        "rows": 21,
+        "texts_sha256": "6db3206c911b1dbe8f033c3e9ef5ab5a09e857e258ae6499957eaf745d75dbe4"
+      },
+      "separate_longer_prefix_exactly_four_digits": {
+        "operation_triplets": {
+          "*-+": 1,
+          "*--": 1
+        },
+        "rows": 2,
+        "texts_sha256": "4340747b59dd80cb3540eee29643f4f10aa7a39f143eb00391f0cfc95c970fc8"
+      },
+      "separate_longer_prefix_with_up_to_four_distractors": {
+        "operation_triplets": {
+          "*-+": 1,
+          "*--": 1,
+          "++-": 1,
+          "+-+": 1,
+          "-*+": 1,
+          "--+": 1
+        },
+        "rows": 6,
+        "texts_sha256": "f440c15832f38c73dfd29a2d9f3fef19abda8dbf5ea5eb851c2939e1fc088832"
+      }
+    }
+  },
+  "complete_rejections": {
+    "ambiguous_digit_notation": 14,
+    "final_marker_not_equal_exact_trace_result": 12,
+    "intermediate_coincides_with_visible_literal": 5,
+    "not_a_unique_sequential_dependency": 379,
+    "not_exact_simple_unsigned_integer_plus_minus_times": 1496,
+    "raw_shape_outside_4_to_8_digits_192_tokens": 65,
+    "source_literals_not_unique_physical_tokens": 5,
+    "source_values_not_four_distinct_literals": 127,
+    "wrong_calculator_span_count": 5336
+  },
+  "license_url": "https://github.com/openai/grade-school-math/blob/3101c7d5072418e28b9008a6636bde82a006892c/LICENSE",
+  "prefix_rejections": {
+    "ambiguous_digit_notation": 3,
+    "intermediate_coincides_with_visible_literal": 1,
+    "next_step_does_not_consume_prefix_result_once": 30,
+    "not_a_unique_sequential_dependency": 501,
+    "not_exact_simple_unsigned_integer_plus_minus_times": 2024,
+    "raw_shape_outside_4_to_8_digits_192_tokens": 19,
+    "source_literals_not_unique_physical_tokens": 4,
+    "source_values_not_four_distinct_literals": 71,
+    "wrong_calculator_span_count": 4811
+  },
+  "source": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/train.jsonl",
+  "source_rows": 7473,
+  "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+  "split": "train"
+}

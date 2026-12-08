@@ -37,6 +37,9 @@ def run(a):
             exclusive_bytes(p,raw,data['mtime_ns'])
             return dict(restored=k,sha256=data['uncompressed_sha256'],bytes=len(raw))
         if not 1<=a.maximum<=60:raise ValueError('bound native archive size')
+        minimum=getattr(a,'minimum_bytes',2_000_000)
+        saving=getattr(a,'minimum_saving',131072)
+        if minimum<262144 or saving<32768:raise ValueError('refusing tiny archival churn')
         cutoff=datetime.fromisoformat(a.finished_before.replace('Z','+00:00'))
         if cutoff.tzinfo is None:raise ValueError('cutoff must name a timezone')
         protect={i for j in active for i in j['needs']}
@@ -52,11 +55,11 @@ def run(a):
             if not rr or Path(rr).name!='resume.pt' or (repo/Path(rr)).resolve()!=p.resolve()                 or not p.is_file() or not p.resolve().is_relative_to(state)                 or any(i.is_symlink() for i in (p.parent,p,gz,meta)) or gz.exists() or meta.exists():continue
             if any(v==str(p.parent.resolve()) or v.startswith(str(p.parent.resolve())+'/') for v in paths):continue
             st=p.stat()
-            if st.st_nlink!=1 or not 2_000_000<=st.st_size<=LIMIT:continue
+            if st.st_nlink!=1 or not minimum<=st.st_size<=LIMIT:continue
             raw=p.read_bytes()
             if not raw.startswith(b'PK\x03\x04'):continue
             compressed=gzip.compress(raw,compresslevel=1,mtime=0)
-            if st.st_size-len(compressed)<131072:continue
+            if st.st_size-len(compressed)<saving:continue
             info=dict(id=k,uncompressed_bytes=len(raw),uncompressed_sha256=sha256(raw).hexdigest(),
                       compressed_bytes=len(compressed),compressed_sha256=sha256(compressed).hexdigest(),mtime_ns=st.st_mtime_ns)
             if a.apply:
@@ -78,6 +81,7 @@ def run(a):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--repo',type=Path,required=True);p.add_argument('--state',type=Path,required=True);p.add_argument('--manifest',type=Path,required=True)
+    p.add_argument('--minimum-bytes',type=int,default=2_000_000);p.add_argument('--minimum-saving',type=int,default=131072)
     p.add_argument('--finished-before',default='2026-12-08T17:30:00Z');p.add_argument('--maximum',type=int,default=60)
     mode=p.add_mutually_exclusive_group();mode.add_argument('--apply',action='store_true');mode.add_argument('--restore')
     a=p.parse_args();c=process_time()
