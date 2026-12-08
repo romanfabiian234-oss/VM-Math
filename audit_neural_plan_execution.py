@@ -40,12 +40,22 @@ def arithmetic(path):
 NEURAL_OPERATION=(0,1,3)  # Planner multiplication is digit-model class 3.
 
 
-def calc(neural,op,x,y):
+def calc(neural,op,x,y,divider=None):
     # A neural domain guard: no exact evaluator supplies any value to
     # the network. Outside the published unsigned modular domain we refuse.
-    if op==3 or x.denominator!=1 or y.denominator!=1 or not(0<=x<10**8 and 0<=y<10**8):
+    if x.denominator!=1 or y.denominator!=1 or not(0<=x<10**8 and 0<=y<10**8):
         return None
     i,j=int(x),int(y)
+    if op==3:
+        if divider is None or not 1<=j<=99:
+            return None
+        from learned_division_selector import run_digits
+        d=torch.tensor([list(map(int,str(j).zfill(2)))])
+        n=torch.tensor([list(map(int,str(i).zfill(8)))])
+        q,r,valid=run_digits(divider,neural,n,d)
+        if not bool(valid[0]) or bool((r[0]!=0).any()):
+            return None
+        return Q(int("".join(map(str,q[0].tolist()))))
     if op==2:
         if j>=10 and i<10:
             i,j=j,i
@@ -64,7 +74,7 @@ def calc(neural,op,x,y):
     return Q(int("".join(str(int(a)) for a in reversed(digit[0,0].argmax(-1)))))
 
 
-def replay(program,evidence,mode,model):
+def replay(program,evidence,mode,model,divider=None):
     mem={i:v for i,v in enumerate(evidence)}
     answer=None
     for j,(op,a,b) in enumerate(program):
@@ -74,7 +84,7 @@ def replay(program,evidence,mode,model):
         if u is None or v is None:
             return "unavailable_pointer",None
         try:
-            answer=(add,sub,mul,truediv)[op](u,v) if mode=="offline_verify" else calc(model,op,u,v)
+            answer=(add,sub,mul,truediv)[op](u,v) if mode=="offline_verify" else calc(model,op,u,v,divider)
         except ZeroDivisionError:
             return "unsupported_arithmetic",None
         if answer is None or max(answer.numerator.bit_length(),answer.denominator.bit_length())>192:
@@ -93,6 +103,16 @@ def run(a):
     rows=row["structural_holdout"]
     checks=records["structural_holdout"]
     totals={m:Counter() for m in ("offline_verify","neural_chain")}
+    selected=None
+    if getattr(a,"division",None) is not None:
+        from learned_division_selector import Ranker
+        with np.load(a.division,allow_pickle=False) as saved:
+            contract=json.loads(str(saved["metadata"]))
+            if contract["base_sha256"]!=hashlib.sha256(a.arithmetic.read_bytes()).hexdigest():
+                raise ValueError("division checkpoint expects different arithmetic weights")
+            selected=Ranker()
+            selected.load_state_dict({"score.weight":torch.from_numpy(saved["score.weight"].copy())})
+        totals["with_learned_division"]=Counter()
     disagree=0
     for i in range(0,len(rows),32):
         tok,index,visible,*_=batch(rows[i:i+32],np.arange(min(len(rows)-i,32)))
@@ -102,11 +122,11 @@ def run(a):
             vs,gold=checks[i+j]
             answer={}
             for mode in totals:
-                tag,v=replay(program,vs,mode,f)
+                tag,v=replay(program,vs,mode,f,selected if mode=="with_learned_division" else None)
                 totals[mode][tag]+=1
                 totals[mode]["correct"]+=int(tag=="finished" and v==gold)
                 answer[mode]=(tag,v)
-            if all(z[0]=="finished" for z in answer.values()):
+            if all(answer[k][0]=="finished" for k in ("offline_verify","neural_chain")):
                 disagree+=answer["offline_verify"][1]!=answer["neural_chain"][1]
     return dict(n=len(rows),frozen_planner=a.architecture,disagree_both_finished=disagree,
                 models=totals,weights_sha256=hashlib.sha256(a.weights.read_bytes()).hexdigest(),
@@ -118,6 +138,7 @@ if __name__=="__main__":
     p.add_argument("data",type=Path)
     p.add_argument("weights",type=Path)
     p.add_argument("--architecture",choices=("legacy","packed","factor"),default="legacy")
+    p.add_argument("--division",type=Path)
     p.add_argument("--arithmetic",type=Path,default=Path("checkpoints/neural-digit37-pairs.npz"))
     args=p.parse_args()
     print(json.dumps(run(args),indent=2))
