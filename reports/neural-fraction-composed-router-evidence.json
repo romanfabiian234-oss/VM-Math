@@ -1,0 +1,626 @@
+{
+  "neural-fraction-composed-router-v1-37-opaque": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "opaque",
+      "steps": 760,
+      "params": 35963,
+      "vocab_sha256": "a7869f9f001d9ba3d17fbe69821c472d3c2dca06d33bba6fa9bac4a61d973451",
+      "init_sha256": "0313f4215420295e6c8b0e361adb3e639d84f235820b073041d4e3a4668efb02"
+    },
+    "history": [
+      {
+        "step": 76,
+        "loss": 0.721280574798584
+      },
+      {
+        "step": 152,
+        "loss": 0.6290124654769897
+      },
+      {
+        "step": 228,
+        "loss": 0.5097607374191284
+      },
+      {
+        "step": 304,
+        "loss": 0.4562445282936096
+      },
+      {
+        "step": 380,
+        "loss": 0.6201276779174805
+      },
+      {
+        "step": 456,
+        "loss": 0.373909056186676
+      },
+      {
+        "step": 532,
+        "loss": 0.434262216091156
+      },
+      {
+        "step": 608,
+        "loss": 0.26924991607666016
+      },
+      {
+        "step": 684,
+        "loss": 0.16265809535980225
+      },
+      {
+        "step": 760,
+        "loss": 0.16030895709991455
+      }
+    ],
+    "results": {
+      "known_combo": {
+        "joint": {
+          "full": 336,
+          "false_accepts": 0,
+          "false_rejections": 0,
+          "paired": null
+        },
+        "factor": {
+          "full": 336,
+          "false_accepts": 0,
+          "false_rejections": 0,
+          "paired": null
+        },
+        "n": 384,
+        "reject_gold": 192,
+        "scope": 384,
+        "intent": 384,
+        "seal": {
+          "n": 384,
+          "inputs": "c5070d5a5aaaad0446725b7827d4f374b74b100170913005f3881bef87c7f838",
+          "labels": "552ebc4dbabb693d86d0799082b2722585a67b343e233647de8a9ddd4857d4e1"
+        }
+      },
+      "novel_inflected_combo": {
+        "joint": {
+          "full": 248,
+          "false_accepts": 23,
+          "false_rejections": 102,
+          "paired": null
+        },
+        "factor": {
+          "full": 256,
+          "false_accepts": 0,
+          "false_rejections": 128,
+          "paired": null
+        },
+        "n": 384,
+        "reject_gold": 256,
+        "scope": 384,
+        "intent": 128,
+        "seal": {
+          "n": 384,
+          "inputs": "11497c33acc14dd2e27156dc1e15e2993fa94fd56a42cf4d7e7b133bede06e68",
+          "labels": "cbc256e0b6f2166613b2ce94ad18ebecaa9bbf71fef0f5fb60f6c5faf823c9ea"
+        }
+      },
+      "novel_unrelated_combo": {
+        "joint": {
+          "full": 263,
+          "false_accepts": 57,
+          "false_rejections": 0,
+          "paired": null
+        },
+        "factor": {
+          "full": 256,
+          "false_accepts": 0,
+          "false_rejections": 128,
+          "paired": null
+        },
+        "n": 384,
+        "reject_gold": 256,
+        "scope": 384,
+        "intent": 128,
+        "seal": {
+          "n": 384,
+          "inputs": "6fcbb68f9dc26d408f2926a34a53f43daeeea126bd6139717afc0305438006dd",
+          "labels": "34d51bf7605c9a109748561fc28636974d390b374b6fe810d1b116e0f1dea1b0"
+        }
+      },
+      "inflected_compatibility_twins": {
+        "joint": {
+          "full": 191,
+          "false_accepts": 26,
+          "false_rejections": 134,
+          "paired": 16
+        },
+        "factor": {
+          "full": 206,
+          "false_accepts": 0,
+          "false_rejections": 160,
+          "paired": 14
+        },
+        "n": 384,
+        "reject_gold": 192,
+        "scope": 384,
+        "intent": 64,
+        "seal": {
+          "n": 384,
+          "inputs": "d9b093e95b006dc1eee6f042386bb276b9c7b3d0013329c60abfacc487b14192",
+          "labels": "19dcc3f3c6d08fa98e9895e7e751f6db818427c0a51d816057039538057d7ae2"
+        }
+      }
+    },
+    "weights_sha256": "a1b4d6320c9ad04b21df9c944c79319bafdd95168709b0b6c25a4326676878ef",
+    "wall_seconds": 38.73036469300132,
+    "cpu_seconds": 77.121997179,
+    "checkpoint": {
+      "model": "neural-fraction-composed-router-v1-37-opaque-step760.npz",
+      "optimizer": "neural-fraction-composed-router-v1-37-opaque-step760.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "ed11cfc422648df71ad185ff3d11d05b13af43758a75202095e92146ff6099c4"
+    }
+  },
+  "neural-fraction-composed-router-v1-37-subword": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "subword",
+      "steps": 760,
+      "params": 35963,
+      "vocab_sha256": "a7869f9f001d9ba3d17fbe69821c472d3c2dca06d33bba6fa9bac4a61d973451",
+      "init_sha256": "0313f4215420295e6c8b0e361adb3e639d84f235820b073041d4e3a4668efb02"
+    },
+    "history": [
+      {
+        "step": 76,
+        "loss": 0.6986920237541199
+      },
+      {
+        "step": 152,
+        "loss": 0.6235077977180481
+      },
+      {
+        "step": 228,
+        "loss": 0.5283036828041077
+      },
+      {
+        "step": 304,
+        "loss": 0.503242015838623
+      },
+      {
+        "step": 380,
+        "loss": 0.3682193160057068
+      },
+      {
+        "step": 456,
+        "loss": 0.15866126120090485
+      },
+      {
+        "step": 532,
+        "loss": 0.16069355607032776
+      },
+      {
+        "step": 608,
+        "loss": 0.16198839247226715
+      },
+      {
+        "step": 684,
+        "loss": 0.15773141384124756
+      },
+      {
+        "step": 760,
+        "loss": 0.15843001008033752
+      }
+    ],
+    "results": {
+      "known_combo": {
+        "joint": {
+          "full": 344,
+          "false_accepts": 0,
+          "false_rejections": 0,
+          "paired": null
+        },
+        "factor": {
+          "full": 344,
+          "false_accepts": 0,
+          "false_rejections": 0,
+          "paired": null
+        },
+        "n": 384,
+        "reject_gold": 192,
+        "scope": 384,
+        "intent": 384,
+        "seal": {
+          "n": 384,
+          "inputs": "c5070d5a5aaaad0446725b7827d4f374b74b100170913005f3881bef87c7f838",
+          "labels": "552ebc4dbabb693d86d0799082b2722585a67b343e233647de8a9ddd4857d4e1"
+        }
+      },
+      "novel_inflected_combo": {
+        "joint": {
+          "full": 238,
+          "false_accepts": 32,
+          "false_rejections": 64,
+          "paired": null
+        },
+        "factor": {
+          "full": 283,
+          "false_accepts": 0,
+          "false_rejections": 32,
+          "paired": null
+        },
+        "n": 384,
+        "reject_gold": 256,
+        "scope": 384,
+        "intent": 256,
+        "seal": {
+          "n": 384,
+          "inputs": "11497c33acc14dd2e27156dc1e15e2993fa94fd56a42cf4d7e7b133bede06e68",
+          "labels": "cbc256e0b6f2166613b2ce94ad18ebecaa9bbf71fef0f5fb60f6c5faf823c9ea"
+        }
+      },
+      "novel_unrelated_combo": {
+        "joint": {
+          "full": 220,
+          "false_accepts": 69,
+          "false_rejections": 64,
+          "paired": null
+        },
+        "factor": {
+          "full": 289,
+          "false_accepts": 0,
+          "false_rejections": 64,
+          "paired": null
+        },
+        "n": 384,
+        "reject_gold": 256,
+        "scope": 384,
+        "intent": 256,
+        "seal": {
+          "n": 384,
+          "inputs": "6fcbb68f9dc26d408f2926a34a53f43daeeea126bd6139717afc0305438006dd",
+          "labels": "34d51bf7605c9a109748561fc28636974d390b374b6fe810d1b116e0f1dea1b0"
+        }
+      },
+      "inflected_compatibility_twins": {
+        "joint": {
+          "full": 160,
+          "false_accepts": 64,
+          "false_rejections": 64,
+          "paired": 0
+        },
+        "factor": {
+          "full": 240,
+          "false_accepts": 0,
+          "false_rejections": 32,
+          "paired": 48
+        },
+        "n": 384,
+        "reject_gold": 192,
+        "scope": 384,
+        "intent": 192,
+        "seal": {
+          "n": 384,
+          "inputs": "d9b093e95b006dc1eee6f042386bb276b9c7b3d0013329c60abfacc487b14192",
+          "labels": "19dcc3f3c6d08fa98e9895e7e751f6db818427c0a51d816057039538057d7ae2"
+        }
+      }
+    },
+    "weights_sha256": "01d2c26552919085578192f93cd308bcf47fd642dea2dcfb19a5f7bce41e9766",
+    "wall_seconds": 37.74776558599842,
+    "cpu_seconds": 75.09933021399999,
+    "checkpoint": {
+      "model": "neural-fraction-composed-router-v1-37-subword-step760.npz",
+      "optimizer": "neural-fraction-composed-router-v1-37-subword-step760.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "1be0562d548261c8f86a613f260fd77ab0525034db2969ad75e04be06844a2d2"
+    }
+  },
+  "neural-fraction-composed-router-v1-83-opaque": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "opaque",
+      "steps": 760,
+      "params": 35963,
+      "vocab_sha256": "a7869f9f001d9ba3d17fbe69821c472d3c2dca06d33bba6fa9bac4a61d973451",
+      "init_sha256": "9ce0b4a0f434b4d29bf429fcbc2eb6e9b739a1a8d752ba6ca25a16364bf55ca5"
+    },
+    "history": [
+      {
+        "step": 76,
+        "loss": 0.45770931243896484
+      },
+      {
+        "step": 152,
+        "loss": 0.6516404747962952
+      },
+      {
+        "step": 228,
+        "loss": 0.5643138289451599
+      },
+      {
+        "step": 304,
+        "loss": 0.6822819709777832
+      },
+      {
+        "step": 380,
+        "loss": 0.6427705883979797
+      },
+      {
+        "step": 456,
+        "loss": 0.5476899743080139
+      },
+      {
+        "step": 532,
+        "loss": 0.40697017312049866
+      },
+      {
+        "step": 608,
+        "loss": 0.16864724457263947
+      },
+      {
+        "step": 684,
+        "loss": 0.15292306244373322
+      },
+      {
+        "step": 760,
+        "loss": 0.15999428927898407
+      }
+    ],
+    "results": {
+      "known_combo": {
+        "joint": {
+          "full": 328,
+          "false_accepts": 0,
+          "false_rejections": 0,
+          "paired": null
+        },
+        "factor": {
+          "full": 328,
+          "false_accepts": 0,
+          "false_rejections": 0,
+          "paired": null
+        },
+        "n": 384,
+        "reject_gold": 192,
+        "scope": 384,
+        "intent": 384,
+        "seal": {
+          "n": 384,
+          "inputs": "c5070d5a5aaaad0446725b7827d4f374b74b100170913005f3881bef87c7f838",
+          "labels": "552ebc4dbabb693d86d0799082b2722585a67b343e233647de8a9ddd4857d4e1"
+        }
+      },
+      "novel_inflected_combo": {
+        "joint": {
+          "full": 301,
+          "false_accepts": 32,
+          "false_rejections": 32,
+          "paired": null
+        },
+        "factor": {
+          "full": 264,
+          "false_accepts": 32,
+          "false_rejections": 79,
+          "paired": null
+        },
+        "n": 384,
+        "reject_gold": 256,
+        "scope": 384,
+        "intent": 228,
+        "seal": {
+          "n": 384,
+          "inputs": "11497c33acc14dd2e27156dc1e15e2993fa94fd56a42cf4d7e7b133bede06e68",
+          "labels": "cbc256e0b6f2166613b2ce94ad18ebecaa9bbf71fef0f5fb60f6c5faf823c9ea"
+        }
+      },
+      "novel_unrelated_combo": {
+        "joint": {
+          "full": 256,
+          "false_accepts": 64,
+          "false_rejections": 0,
+          "paired": null
+        },
+        "factor": {
+          "full": 289,
+          "false_accepts": 64,
+          "false_rejections": 0,
+          "paired": null
+        },
+        "n": 384,
+        "reject_gold": 256,
+        "scope": 384,
+        "intent": 256,
+        "seal": {
+          "n": 384,
+          "inputs": "6fcbb68f9dc26d408f2926a34a53f43daeeea126bd6139717afc0305438006dd",
+          "labels": "34d51bf7605c9a109748561fc28636974d390b374b6fe810d1b116e0f1dea1b0"
+        }
+      },
+      "inflected_compatibility_twins": {
+        "joint": {
+          "full": 309,
+          "false_accepts": 11,
+          "false_rejections": 32,
+          "paired": 121
+        },
+        "factor": {
+          "full": 284,
+          "false_accepts": 0,
+          "false_rejections": 74,
+          "paired": 92
+        },
+        "n": 384,
+        "reject_gold": 192,
+        "scope": 384,
+        "intent": 236,
+        "seal": {
+          "n": 384,
+          "inputs": "d9b093e95b006dc1eee6f042386bb276b9c7b3d0013329c60abfacc487b14192",
+          "labels": "19dcc3f3c6d08fa98e9895e7e751f6db818427c0a51d816057039538057d7ae2"
+        }
+      }
+    },
+    "weights_sha256": "ab4cad5c9b9e72bf9a21e6d28897d9b397a4f2d76cca86b10717bedab3f72071",
+    "wall_seconds": 37.810191584001586,
+    "cpu_seconds": 75.241386885,
+    "checkpoint": {
+      "model": "neural-fraction-composed-router-v1-83-opaque-step760.npz",
+      "optimizer": "neural-fraction-composed-router-v1-83-opaque-step760.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "895054c3e3f66b55b3c2d2008e975883f5013f091ad8c5c7628c520e23c715c5"
+    }
+  },
+  "neural-fraction-composed-router-v1-83-subword": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "subword",
+      "steps": 760,
+      "params": 35963,
+      "vocab_sha256": "a7869f9f001d9ba3d17fbe69821c472d3c2dca06d33bba6fa9bac4a61d973451",
+      "init_sha256": "9ce0b4a0f434b4d29bf429fcbc2eb6e9b739a1a8d752ba6ca25a16364bf55ca5"
+    },
+    "history": [
+      {
+        "step": 76,
+        "loss": 0.498844712972641
+      },
+      {
+        "step": 152,
+        "loss": 0.652549684047699
+      },
+      {
+        "step": 228,
+        "loss": 0.5636102557182312
+      },
+      {
+        "step": 304,
+        "loss": 0.6350228786468506
+      },
+      {
+        "step": 380,
+        "loss": 0.20173895359039307
+      },
+      {
+        "step": 456,
+        "loss": 0.16383080184459686
+      },
+      {
+        "step": 532,
+        "loss": 0.1575048714876175
+      },
+      {
+        "step": 608,
+        "loss": 0.16042429208755493
+      },
+      {
+        "step": 684,
+        "loss": 0.15464375913143158
+      },
+      {
+        "step": 760,
+        "loss": 0.15735334157943726
+      }
+    ],
+    "results": {
+      "known_combo": {
+        "joint": {
+          "full": 335,
+          "false_accepts": 0,
+          "false_rejections": 0,
+          "paired": null
+        },
+        "factor": {
+          "full": 335,
+          "false_accepts": 0,
+          "false_rejections": 0,
+          "paired": null
+        },
+        "n": 384,
+        "reject_gold": 192,
+        "scope": 384,
+        "intent": 384,
+        "seal": {
+          "n": 384,
+          "inputs": "c5070d5a5aaaad0446725b7827d4f374b74b100170913005f3881bef87c7f838",
+          "labels": "552ebc4dbabb693d86d0799082b2722585a67b343e233647de8a9ddd4857d4e1"
+        }
+      },
+      "novel_inflected_combo": {
+        "joint": {
+          "full": 256,
+          "false_accepts": 0,
+          "false_rejections": 128,
+          "paired": null
+        },
+        "factor": {
+          "full": 256,
+          "false_accepts": 0,
+          "false_rejections": 128,
+          "paired": null
+        },
+        "n": 384,
+        "reject_gold": 256,
+        "scope": 384,
+        "intent": 96,
+        "seal": {
+          "n": 384,
+          "inputs": "11497c33acc14dd2e27156dc1e15e2993fa94fd56a42cf4d7e7b133bede06e68",
+          "labels": "cbc256e0b6f2166613b2ce94ad18ebecaa9bbf71fef0f5fb60f6c5faf823c9ea"
+        }
+      },
+      "novel_unrelated_combo": {
+        "joint": {
+          "full": 291,
+          "false_accepts": 0,
+          "false_rejections": 93,
+          "paired": null
+        },
+        "factor": {
+          "full": 256,
+          "false_accepts": 0,
+          "false_rejections": 128,
+          "paired": null
+        },
+        "n": 384,
+        "reject_gold": 256,
+        "scope": 384,
+        "intent": 128,
+        "seal": {
+          "n": 384,
+          "inputs": "6fcbb68f9dc26d408f2926a34a53f43daeeea126bd6139717afc0305438006dd",
+          "labels": "34d51bf7605c9a109748561fc28636974d390b374b6fe810d1b116e0f1dea1b0"
+        }
+      },
+      "inflected_compatibility_twins": {
+        "joint": {
+          "full": 192,
+          "false_accepts": 0,
+          "false_rejections": 192,
+          "paired": 0
+        },
+        "factor": {
+          "full": 192,
+          "false_accepts": 0,
+          "false_rejections": 192,
+          "paired": 0
+        },
+        "n": 384,
+        "reject_gold": 192,
+        "scope": 384,
+        "intent": 0,
+        "seal": {
+          "n": 384,
+          "inputs": "d9b093e95b006dc1eee6f042386bb276b9c7b3d0013329c60abfacc487b14192",
+          "labels": "19dcc3f3c6d08fa98e9895e7e751f6db818427c0a51d816057039538057d7ae2"
+        }
+      }
+    },
+    "weights_sha256": "fa84f8fcaf6530ce6e28f23ee2aa5cc759e6273b5e00fee876f5976f94b90a6a",
+    "wall_seconds": 37.89596148099372,
+    "cpu_seconds": 75.395616962,
+    "checkpoint": {
+      "model": "neural-fraction-composed-router-v1-83-subword-step760.npz",
+      "optimizer": "neural-fraction-composed-router-v1-83-subword-step760.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "af925f9fa96fab920b43e86586daf76819ecb7a05127aa6885e3c754f39f2fd7"
+    }
+  }
+}
