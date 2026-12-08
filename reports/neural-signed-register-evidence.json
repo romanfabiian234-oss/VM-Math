@@ -1,0 +1,434 @@
+{
+  "neural-signed-register-v1-37": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "steps": 360,
+      "params": 110,
+      "backend_weights": {
+        "neural-gcd-discrete-v1-37-step600.npz": "ffa5338d19fa16b5b1c8380b0d576c7278bc72c643d922d25ec774192b402dac",
+        "neural-division-fraction-v1-37-step350.npz": "4428764de0e3de64c002063c508479115b6760154438bd03bd41dcdee0e5d7e1",
+        "neural-rational-algebra-v1-37-step360.npz": "8e2238a31fd33787bb36f9c8bf79fb990f2d0158c7344e7ac28772e6aa7138d4"
+      }
+    },
+    "results": {
+      "6:signed_grid": {
+        "n": 48,
+        "input_sha256": "afd6831119eb6f373d2a148442a82508b19d3d6141fe41be4501deb866fd721c",
+        "reference_sha256": "d2cb06cac783341f02eadc42a377daa0ddd2c01f8b9ca471d6d2bb8849350780",
+        "exact": 48,
+        "endpoints": 48,
+        "trace_exact": 48,
+        "expected_rejected": 0,
+        "rejected_reasons": {
+          "-1": 0,
+          "-2": 0,
+          "-3": 0
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 192,
+        "wall_with_trace_s": 0.02492700800212333
+      },
+      "6:boundary_and_early_reject": {
+        "n": 9,
+        "input_sha256": "0f150387bd305dd4141cb8cd0aa040e1964d689db6b153f6956e2c7028c33e7b",
+        "reference_sha256": "8a1729d02da5b761085139cad1e34dc718cbda35d8b5e8680981e8817289795c",
+        "exact": 9,
+        "endpoints": 9,
+        "trace_exact": 9,
+        "expected_rejected": 7,
+        "rejected_reasons": {
+          "-1": 1,
+          "-2": 3,
+          "-3": 3
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 11,
+        "wall_with_trace_s": 0.01830865299416473
+      },
+      "6:random_reuse": {
+        "n": 144,
+        "input_sha256": "19ea376b9b23a1aeaf83c37008d296645ea76b912c283e51d239b5aac6618c52",
+        "reference_sha256": "16c2a940db9671c3eb126cf1f1dbd22c1384b2f4fa534509e874108d6ea1279e",
+        "exact": 144,
+        "endpoints": 144,
+        "trace_exact": 144,
+        "expected_rejected": 84,
+        "rejected_reasons": {
+          "-1": 0,
+          "-2": 0,
+          "-3": 84
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 289,
+        "wall_with_trace_s": 0.04395494300115388
+      },
+      "16:signed_grid": {
+        "n": 48,
+        "input_sha256": "ee7e8139e36e8a1f9f1de3a277090abea1da09882d521d4e64a4ee2caa7a31f1",
+        "reference_sha256": "d2cb06cac783341f02eadc42a377daa0ddd2c01f8b9ca471d6d2bb8849350780",
+        "exact": 48,
+        "endpoints": 48,
+        "trace_exact": 48,
+        "expected_rejected": 0,
+        "rejected_reasons": {
+          "-1": 0,
+          "-2": 0,
+          "-3": 0
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 192,
+        "wall_with_trace_s": 0.08738016700226581
+      },
+      "16:boundary_and_early_reject": {
+        "n": 9,
+        "input_sha256": "cf90e6f53d169fcf810acec3e8bf7828f04d068dde22856d26301372e26d33c8",
+        "reference_sha256": "8a1729d02da5b761085139cad1e34dc718cbda35d8b5e8680981e8817289795c",
+        "exact": 9,
+        "endpoints": 9,
+        "trace_exact": 9,
+        "expected_rejected": 7,
+        "rejected_reasons": {
+          "-1": 1,
+          "-2": 3,
+          "-3": 3
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 11,
+        "wall_with_trace_s": 0.08887473300273996
+      },
+      "16:random_reuse": {
+        "n": 144,
+        "input_sha256": "f534752b540eda1aba8030d03e4be13e4d6e617ed97cad98a48ab978770f8642",
+        "reference_sha256": "f6eb36b7249d3547e65e9f92e85e0b602303b031a3858a8c867137bd58df0a5d",
+        "exact": 144,
+        "endpoints": 144,
+        "trace_exact": 144,
+        "expected_rejected": 20,
+        "rejected_reasons": {
+          "-1": 0,
+          "-2": 0,
+          "-3": 20
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 533,
+        "wall_with_trace_s": 0.2710123079959885
+      },
+      "30:signed_grid": {
+        "n": 48,
+        "input_sha256": "1960ef9fc4ebc28e7ec0854f7c73f854f2f94c4f662c087f38abc845fcad9236",
+        "reference_sha256": "d2cb06cac783341f02eadc42a377daa0ddd2c01f8b9ca471d6d2bb8849350780",
+        "exact": 48,
+        "endpoints": 48,
+        "trace_exact": 48,
+        "expected_rejected": 0,
+        "rejected_reasons": {
+          "-1": 0,
+          "-2": 0,
+          "-3": 0
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 192,
+        "wall_with_trace_s": 0.2773872560064774
+      },
+      "30:boundary_and_early_reject": {
+        "n": 9,
+        "input_sha256": "e1213637e036bd9f445ee95891ed7e4151ae4bf752a3247454b600c301095ec6",
+        "reference_sha256": "8a1729d02da5b761085139cad1e34dc718cbda35d8b5e8680981e8817289795c",
+        "exact": 9,
+        "endpoints": 9,
+        "trace_exact": 9,
+        "expected_rejected": 7,
+        "rejected_reasons": {
+          "-1": 1,
+          "-2": 3,
+          "-3": 3
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 11,
+        "wall_with_trace_s": 0.24064408199774334
+      },
+      "30:random_reuse": {
+        "n": 144,
+        "input_sha256": "c20445ec8044d0d20f86d49cffc92244535a4d6f570f5be1cba61616282b7f5b",
+        "reference_sha256": "ad70e90d36c84adc45fc399520efde5106ceb47c869b69cd7958e82ba02de625",
+        "exact": 144,
+        "endpoints": 144,
+        "trace_exact": 144,
+        "expected_rejected": 0,
+        "rejected_reasons": {
+          "-1": 0,
+          "-2": 0,
+          "-3": 0
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 576,
+        "wall_with_trace_s": 0.4977342479978688
+      }
+    },
+    "history": [
+      {
+        "step": 90,
+        "loss": 0.004249565303325653
+      },
+      {
+        "step": 180,
+        "loss": 0.0010373641271144152
+      },
+      {
+        "step": 270,
+        "loss": 0.0005578815471380949
+      },
+      {
+        "step": 360,
+        "loss": 0.0003818063996732235
+      }
+    ],
+    "weights_sha256": "ebccf03e073899860bdde81999ca99038e2301bc0e6970bbda11574abc9910e1",
+    "local_batch": 8,
+    "local_single": 8,
+    "fit_wall_seconds": 0.19041004299651831,
+    "wall_seconds": 1.8102092779954546,
+    "cpu_seconds": 2.009628002,
+    "checkpoint": {
+      "model": "neural-signed-register-v1-37-step360.npz",
+      "optimizer": "neural-signed-register-v1-37-step360.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "fc41917f8240b0cd097897d3cdac2cf76baf2ddfa8d286d2c5a11da23579739d"
+    }
+  },
+  "neural-signed-register-v1-83": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "steps": 360,
+      "params": 110,
+      "backend_weights": {
+        "neural-gcd-discrete-v1-83-step600.npz": "0c7cd38b66f2aa096fa32b49cb475ca81df664c3b727c11cef934ba9c612e3ed",
+        "neural-division-fraction-v1-83-step350.npz": "c7b30624a71496788e19abab830fc585af8644d9e74e2d86d301603b6aba1b6f",
+        "neural-rational-algebra-v1-83-step360.npz": "8f964b1355d2f839c729f02abb2ef9ad112da649c07b8cdee4c6de076bfd151a"
+      }
+    },
+    "results": {
+      "6:signed_grid": {
+        "n": 48,
+        "input_sha256": "afd6831119eb6f373d2a148442a82508b19d3d6141fe41be4501deb866fd721c",
+        "reference_sha256": "d2cb06cac783341f02eadc42a377daa0ddd2c01f8b9ca471d6d2bb8849350780",
+        "exact": 48,
+        "endpoints": 48,
+        "trace_exact": 48,
+        "expected_rejected": 0,
+        "rejected_reasons": {
+          "-1": 0,
+          "-2": 0,
+          "-3": 0
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 192,
+        "wall_with_trace_s": 0.027614330007054377
+      },
+      "6:boundary_and_early_reject": {
+        "n": 9,
+        "input_sha256": "0f150387bd305dd4141cb8cd0aa040e1964d689db6b153f6956e2c7028c33e7b",
+        "reference_sha256": "8a1729d02da5b761085139cad1e34dc718cbda35d8b5e8680981e8817289795c",
+        "exact": 9,
+        "endpoints": 9,
+        "trace_exact": 9,
+        "expected_rejected": 7,
+        "rejected_reasons": {
+          "-1": 1,
+          "-2": 3,
+          "-3": 3
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 11,
+        "wall_with_trace_s": 0.0181582899967907
+      },
+      "6:random_reuse": {
+        "n": 144,
+        "input_sha256": "19ea376b9b23a1aeaf83c37008d296645ea76b912c283e51d239b5aac6618c52",
+        "reference_sha256": "16c2a940db9671c3eb126cf1f1dbd22c1384b2f4fa534509e874108d6ea1279e",
+        "exact": 144,
+        "endpoints": 144,
+        "trace_exact": 144,
+        "expected_rejected": 84,
+        "rejected_reasons": {
+          "-1": 0,
+          "-2": 0,
+          "-3": 84
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 289,
+        "wall_with_trace_s": 0.04365030399640091
+      },
+      "16:signed_grid": {
+        "n": 48,
+        "input_sha256": "ee7e8139e36e8a1f9f1de3a277090abea1da09882d521d4e64a4ee2caa7a31f1",
+        "reference_sha256": "d2cb06cac783341f02eadc42a377daa0ddd2c01f8b9ca471d6d2bb8849350780",
+        "exact": 48,
+        "endpoints": 48,
+        "trace_exact": 48,
+        "expected_rejected": 0,
+        "rejected_reasons": {
+          "-1": 0,
+          "-2": 0,
+          "-3": 0
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 192,
+        "wall_with_trace_s": 0.08594176600308856
+      },
+      "16:boundary_and_early_reject": {
+        "n": 9,
+        "input_sha256": "cf90e6f53d169fcf810acec3e8bf7828f04d068dde22856d26301372e26d33c8",
+        "reference_sha256": "8a1729d02da5b761085139cad1e34dc718cbda35d8b5e8680981e8817289795c",
+        "exact": 9,
+        "endpoints": 9,
+        "trace_exact": 9,
+        "expected_rejected": 7,
+        "rejected_reasons": {
+          "-1": 1,
+          "-2": 3,
+          "-3": 3
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 11,
+        "wall_with_trace_s": 0.07768831599969417
+      },
+      "16:random_reuse": {
+        "n": 144,
+        "input_sha256": "f534752b540eda1aba8030d03e4be13e4d6e617ed97cad98a48ab978770f8642",
+        "reference_sha256": "f6eb36b7249d3547e65e9f92e85e0b602303b031a3858a8c867137bd58df0a5d",
+        "exact": 144,
+        "endpoints": 144,
+        "trace_exact": 144,
+        "expected_rejected": 20,
+        "rejected_reasons": {
+          "-1": 0,
+          "-2": 0,
+          "-3": 20
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 533,
+        "wall_with_trace_s": 0.2990638039991609
+      },
+      "30:signed_grid": {
+        "n": 48,
+        "input_sha256": "1960ef9fc4ebc28e7ec0854f7c73f854f2f94c4f662c087f38abc845fcad9236",
+        "reference_sha256": "d2cb06cac783341f02eadc42a377daa0ddd2c01f8b9ca471d6d2bb8849350780",
+        "exact": 48,
+        "endpoints": 48,
+        "trace_exact": 48,
+        "expected_rejected": 0,
+        "rejected_reasons": {
+          "-1": 0,
+          "-2": 0,
+          "-3": 0
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 192,
+        "wall_with_trace_s": 0.2920136159955291
+      },
+      "30:boundary_and_early_reject": {
+        "n": 9,
+        "input_sha256": "e1213637e036bd9f445ee95891ed7e4151ae4bf752a3247454b600c301095ec6",
+        "reference_sha256": "8a1729d02da5b761085139cad1e34dc718cbda35d8b5e8680981e8817289795c",
+        "exact": 9,
+        "endpoints": 9,
+        "trace_exact": 9,
+        "expected_rejected": 7,
+        "rejected_reasons": {
+          "-1": 1,
+          "-2": 3,
+          "-3": 3
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 11,
+        "wall_with_trace_s": 0.2692789209977491
+      },
+      "30:random_reuse": {
+        "n": 144,
+        "input_sha256": "c20445ec8044d0d20f86d49cffc92244535a4d6f570f5be1cba61616282b7f5b",
+        "reference_sha256": "ad70e90d36c84adc45fc399520efde5106ceb47c869b69cd7958e82ba02de625",
+        "exact": 144,
+        "endpoints": 144,
+        "trace_exact": 144,
+        "expected_rejected": 0,
+        "rejected_reasons": {
+          "-1": 0,
+          "-2": 0,
+          "-3": 0
+        },
+        "false_accepts": 0,
+        "canonical_zero_failures": 0,
+        "dispatch_failures": 0,
+        "observations": 576,
+        "wall_with_trace_s": 0.5089432849999866
+      }
+    },
+    "history": [
+      {
+        "step": 90,
+        "loss": 0.0025026248767971992
+      },
+      {
+        "step": 180,
+        "loss": 0.0007967146229930222
+      },
+      {
+        "step": 270,
+        "loss": 0.0004665948508772999
+      },
+      {
+        "step": 360,
+        "loss": 0.00032362333149649203
+      }
+    ],
+    "weights_sha256": "923a9803d4f3e875b1d6b6feb57716f421110a8c10daa4c6f197871fd92e26ab",
+    "local_batch": 8,
+    "local_single": 8,
+    "fit_wall_seconds": 0.1735644090003916,
+    "wall_seconds": 1.8591248640004778,
+    "cpu_seconds": 2.042346155,
+    "checkpoint": {
+      "model": "neural-signed-register-v1-83-step360.npz",
+      "optimizer": "neural-signed-register-v1-83-step360.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "e9181447a8a04dde05e72b9de6e11a3ced826d5a26e9d670e68c013b3b8c21d7"
+    }
+  }
+}
