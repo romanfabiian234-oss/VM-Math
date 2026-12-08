@@ -1,0 +1,1184 @@
+{
+  "rows": [
+    {
+      "id": "temporal-event-op-v37-held-01-a",
+      "parent": "temporal-event-op-v37-held-01",
+      "family": "direct_source_direction",
+      "text": "The charter desk opened with 17 belt loops. During the morning handoff, a courier donated 6 loops to the charter desk. During the midday stocktake a helper took 4 loops from that desk. During the late pickup a trainer returned 3 loops to the charter desk. How many loops were on the desk after the midday stocktake?",
+      "depth": 2,
+      "event_order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        2
+      ],
+      "answer": 19,
+      "event_operators": [
+        null,
+        "+",
+        "-",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-01-b",
+      "parent": "temporal-event-op-v37-held-01",
+      "family": "direct_source_direction",
+      "text": "The charter desk opened with 17 belt loops. During the morning handoff, a courier collected 6 loops from the charter desk. During the midday stocktake a helper took 4 loops from that desk. During the late pickup a trainer returned 3 loops to the charter desk. How many loops were on the desk after the midday stocktake?",
+      "depth": 2,
+      "event_order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "-",
+        1,
+        "-",
+        2
+      ],
+      "answer": 7,
+      "event_operators": [
+        null,
+        "-",
+        "-",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-02-a",
+      "parent": "temporal-event-op-v37-held-02",
+      "family": "direct_source_direction",
+      "text": "At the next visit a checker removed 7 pegs from the maple trunk. The maple trunk opened with 18 tally pegs. After closing a helper added 4 pegs to the maple trunk. A crate for unused signage held 7 marker rods throughout. At startup a runner delivered 5 pegs to the maple trunk. How many pegs were there after the helper’s addition?",
+      "depth": 3,
+      "event_order": [
+        1,
+        4,
+        0,
+        2
+      ],
+      "anchor_index": 2,
+      "plan": [
+        1,
+        "+",
+        4,
+        "-",
+        0,
+        "+",
+        2
+      ],
+      "answer": 20,
+      "event_operators": [
+        "-",
+        null,
+        "+",
+        null,
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-02-b",
+      "parent": "temporal-event-op-v37-held-02",
+      "family": "direct_source_direction",
+      "text": "At the next visit a checker delivered 7 pegs to the maple trunk. The maple trunk opened with 18 tally pegs. After closing a helper added 4 pegs to the maple trunk. A crate for unused signage held 7 marker rods throughout. At startup a runner delivered 5 pegs to the maple trunk. How many pegs were there after the helper’s addition?",
+      "depth": 3,
+      "event_order": [
+        1,
+        4,
+        0,
+        2
+      ],
+      "anchor_index": 2,
+      "plan": [
+        1,
+        "+",
+        4,
+        "+",
+        0,
+        "+",
+        2
+      ],
+      "answer": 34,
+      "event_operators": [
+        "+",
+        null,
+        "+",
+        null,
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-03-a",
+      "parent": "temporal-event-op-v37-held-03",
+      "family": "direct_source_direction",
+      "text": "At closing the supplier delivered 3 tabs to the stone bench. Before work the caretaker took 8 tabs from the stone bench. Before dawn the stone bench held 21 template tabs. During the midday check the courier removed 5 tabs from the stone bench. What was the tab count after the midday check?",
+      "depth": 2,
+      "event_order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "anchor_index": 3,
+      "plan": [
+        2,
+        "-",
+        1,
+        "-",
+        3
+      ],
+      "answer": 8,
+      "event_operators": [
+        "+",
+        "-",
+        null,
+        "-"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-03-b",
+      "parent": "temporal-event-op-v37-held-03",
+      "family": "direct_source_direction",
+      "text": "At closing the supplier delivered 3 tabs to the stone bench. Before work the caretaker took 8 tabs from the stone bench. Before dawn the stone bench held 21 template tabs. During the midday check the courier delivered 5 tabs to the stone bench. What was the tab count after the midday check?",
+      "depth": 2,
+      "event_order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "anchor_index": 3,
+      "plan": [
+        2,
+        "-",
+        1,
+        "+",
+        3
+      ],
+      "answer": 18,
+      "event_operators": [
+        "+",
+        "-",
+        null,
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-04-a",
+      "parent": "temporal-event-op-v37-held-04",
+      "family": "direct_source_direction",
+      "text": "At setup a stagehand added 5 loops to the cradle. During cleanup a carpenter took 4 loops from the label cradle. The nearby trolley kept its 5 empty cartons all day. At rehearsal an assistant took 6 loops from the cradle. The label cradle began the day with 16 copper loops. How many copper loops stayed in the cradle after cleanup?",
+      "depth": 3,
+      "event_order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "anchor_index": 1,
+      "plan": [
+        4,
+        "+",
+        0,
+        "-",
+        3,
+        "-",
+        1
+      ],
+      "answer": 11,
+      "event_operators": [
+        "+",
+        "-",
+        null,
+        "-",
+        null
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-04-b",
+      "parent": "temporal-event-op-v37-held-04",
+      "family": "direct_source_direction",
+      "text": "At setup a stagehand added 5 loops to the cradle. During cleanup a carpenter brought 4 loops to the label cradle. The nearby trolley kept its 5 empty cartons all day. At rehearsal an assistant took 6 loops from the cradle. The label cradle began the day with 16 copper loops. How many copper loops stayed in the cradle after cleanup?",
+      "depth": 3,
+      "event_order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "anchor_index": 1,
+      "plan": [
+        4,
+        "+",
+        0,
+        "-",
+        3,
+        "+",
+        1
+      ],
+      "answer": 19,
+      "event_operators": [
+        "+",
+        "+",
+        null,
+        "-",
+        null
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-05-a",
+      "parent": "temporal-event-op-v37-held-05",
+      "family": "direct_source_direction",
+      "text": "The cedar rack opened with 15 scoring slips. Late in the shift a fitter took 6 slips from the rack. At the checkpoint, a helper added 4 slips to the cedar rack. Early in the shift the runner handed 7 slips to the cedar keeper. How many scoring slips were there after the checkpoint addition?",
+      "depth": 2,
+      "event_order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "+",
+        3,
+        "+",
+        2
+      ],
+      "answer": 26,
+      "event_operators": [
+        null,
+        "-",
+        "+",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-05-b",
+      "parent": "temporal-event-op-v37-held-05",
+      "family": "direct_source_direction",
+      "text": "The cedar rack opened with 15 scoring slips. Late in the shift a fitter took 6 slips from the rack. At the checkpoint, a helper added 4 slips to the cedar rack. Early in the shift the runner borrowed 7 slips from the cedar keeper. How many scoring slips were there after the checkpoint addition?",
+      "depth": 2,
+      "event_order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "-",
+        3,
+        "+",
+        2
+      ],
+      "answer": 12,
+      "event_operators": [
+        null,
+        "-",
+        "+",
+        "-"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-06-a",
+      "parent": "temporal-event-op-v37-held-06",
+      "family": "affirmed_over_negated",
+      "text": "The repair shelf opened with 19 hollow nuts. A practice shelf had 6 sample washers that never moved. In the morning the shelf received 6 nuts, rather than issuing them. At the label check an assistant took 5 nuts from the shelf. At the final round a supplier gave the shelf 4 new nuts. How many hollow nuts were on the shelf after the final round?",
+      "depth": 3,
+      "event_order": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "anchor_index": 4,
+      "plan": [
+        0,
+        "+",
+        2,
+        "-",
+        3,
+        "+",
+        4
+      ],
+      "answer": 24,
+      "event_operators": [
+        null,
+        null,
+        "+",
+        "-",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-06-b",
+      "parent": "temporal-event-op-v37-held-06",
+      "family": "affirmed_over_negated",
+      "text": "The repair shelf opened with 19 hollow nuts. A practice shelf had 6 sample washers that never moved. In the morning the shelf issued 6 nuts, rather than receiving them. At the label check an assistant took 5 nuts from the shelf. At the final round a supplier gave the shelf 4 new nuts. How many hollow nuts were on the shelf after the final round?",
+      "depth": 3,
+      "event_order": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "anchor_index": 4,
+      "plan": [
+        0,
+        "-",
+        2,
+        "-",
+        3,
+        "+",
+        4
+      ],
+      "answer": 12,
+      "event_operators": [
+        null,
+        null,
+        "-",
+        "-",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-07-a",
+      "parent": "temporal-event-op-v37-held-07",
+      "family": "affirmed_over_negated",
+      "text": "At the second inspection, the pouch received 3 passes, rather than issuing them. The gate pouch opened with 14 red passes. At the terminal gate the usher took 5 passes from the pouch. At the first inspection, a courier gave the pouch 6 new passes. How many red passes were in the pouch after the second inspection?",
+      "depth": 2,
+      "event_order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "anchor_index": 0,
+      "plan": [
+        1,
+        "+",
+        3,
+        "+",
+        0
+      ],
+      "answer": 23,
+      "event_operators": [
+        "+",
+        null,
+        "-",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-07-b",
+      "parent": "temporal-event-op-v37-held-07",
+      "family": "affirmed_over_negated",
+      "text": "At the second inspection, the pouch issued 3 passes, rather than receiving them. The gate pouch opened with 14 red passes. At the terminal gate the usher took 5 passes from the pouch. At the first inspection, a courier gave the pouch 6 new passes. How many red passes were in the pouch after the second inspection?",
+      "depth": 2,
+      "event_order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "anchor_index": 0,
+      "plan": [
+        1,
+        "+",
+        3,
+        "-",
+        0
+      ],
+      "answer": 17,
+      "event_operators": [
+        "-",
+        null,
+        "-",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-08-a",
+      "parent": "temporal-event-op-v37-held-08",
+      "family": "affirmed_over_negated",
+      "text": "At close the actual adjustment added 8 clips to stock, rather than removing them. During setup a worker took 7 clips from the box. The calibration box began with 22 caliper clips. The schematic shows 9 spring positions unrelated to the clips. At lunch printing supplied the box with 4 new clips. What was the caliper clip stock after the closing adjustment?",
+      "depth": 3,
+      "event_order": [
+        2,
+        1,
+        4,
+        0
+      ],
+      "anchor_index": 0,
+      "plan": [
+        2,
+        "-",
+        1,
+        "+",
+        4,
+        "+",
+        0
+      ],
+      "answer": 27,
+      "event_operators": [
+        "+",
+        "-",
+        null,
+        null,
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-08-b",
+      "parent": "temporal-event-op-v37-held-08",
+      "family": "affirmed_over_negated",
+      "text": "At close the actual adjustment removed 8 clips from stock, rather than adding them. During setup a worker took 7 clips from the box. The calibration box began with 22 caliper clips. The schematic shows 9 spring positions unrelated to the clips. At lunch printing supplied the box with 4 new clips. What was the caliper clip stock after the closing adjustment?",
+      "depth": 3,
+      "event_order": [
+        2,
+        1,
+        4,
+        0
+      ],
+      "anchor_index": 0,
+      "plan": [
+        2,
+        "-",
+        1,
+        "+",
+        4,
+        "-",
+        0
+      ],
+      "answer": 11,
+      "event_operators": [
+        "-",
+        "-",
+        null,
+        null,
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-09-a",
+      "parent": "temporal-event-op-v37-held-09",
+      "family": "affirmed_over_negated",
+      "text": "At dawn the tray issued 4 clamps, rather than receiving them. At the packing desk later a runner took 6 clamps from the tray. At the warmup check the owner added 7 clamps. The tinted tray opened with 18 pane clamps. How many clamps were on the tinted tray at the warmup check?",
+      "depth": 2,
+      "event_order": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "anchor_index": 2,
+      "plan": [
+        3,
+        "-",
+        0,
+        "+",
+        2
+      ],
+      "answer": 21,
+      "event_operators": [
+        "-",
+        "-",
+        "+",
+        null
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-09-b",
+      "parent": "temporal-event-op-v37-held-09",
+      "family": "affirmed_over_negated",
+      "text": "At dawn the tray received 4 clamps, rather than issuing them. At the packing desk later a runner took 6 clamps from the tray. At the warmup check the owner added 7 clamps. The tinted tray opened with 18 pane clamps. How many clamps were on the tinted tray at the warmup check?",
+      "depth": 2,
+      "event_order": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "anchor_index": 2,
+      "plan": [
+        3,
+        "+",
+        0,
+        "+",
+        2
+      ],
+      "answer": 29,
+      "event_operators": [
+        "+",
+        "-",
+        "+",
+        null
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-10-a",
+      "parent": "temporal-event-op-v37-held-10",
+      "family": "affirmed_over_negated",
+      "text": "The repair nook opened with 16 shade hooks. Before closing the dispatcher collected 3 shade hooks from the nook. The spare window held 5 cloth rings, not shade hooks. The corrected midday slip says the nook lost 7 hooks, rather than gaining them. The early job returned 5 shade hooks to the nook. How many hooks were in the nook after the dispatcher collected theirs?",
+      "depth": 3,
+      "event_order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "anchor_index": 1,
+      "plan": [
+        0,
+        "+",
+        4,
+        "-",
+        3,
+        "-",
+        1
+      ],
+      "answer": 11,
+      "event_operators": [
+        null,
+        "-",
+        null,
+        "-",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-10-b",
+      "parent": "temporal-event-op-v37-held-10",
+      "family": "affirmed_over_negated",
+      "text": "The repair nook opened with 16 shade hooks. Before closing the dispatcher collected 3 shade hooks from the nook. The spare window held 5 cloth rings, not shade hooks. The corrected midday slip says the nook gained 7 hooks, rather than losing them. The early job returned 5 shade hooks to the nook. How many hooks were in the nook after the dispatcher collected theirs?",
+      "depth": 3,
+      "event_order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "anchor_index": 1,
+      "plan": [
+        0,
+        "+",
+        4,
+        "+",
+        3,
+        "-",
+        1
+      ],
+      "answer": 25,
+      "event_operators": [
+        null,
+        "-",
+        null,
+        "+",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-11-a",
+      "parent": "temporal-event-op-v37-held-11",
+      "family": "whole_set_or_loose_units",
+      "text": "A sorting sheet has 9 paper settings at opening. An early revision adds 4 settings to the sheet. At the next instruction the packer prepares 3 full copies. At loading a clerk removes 5 settings from the resulting stock. A full copy replicates the updated sheet, and the copy count is the total count of sets including the original. How many settings were present after the next instruction, before loading?",
+      "depth": 2,
+      "event_order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "+",
+        1,
+        "*",
+        2
+      ],
+      "answer": 39,
+      "event_operators": [
+        null,
+        "+",
+        "*",
+        "-"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-11-b",
+      "parent": "temporal-event-op-v37-held-11",
+      "family": "whole_set_or_loose_units",
+      "text": "A sorting sheet has 9 paper settings at opening. An early revision adds 4 settings to the sheet. At the next instruction the packer adds 3 loose settings. At loading a clerk removes 5 settings from the resulting stock. A full copy replicates the updated sheet, and the copy count is the total count of sets including the original. How many settings were present after the next instruction, before loading?",
+      "depth": 2,
+      "event_order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "+",
+        1,
+        "+",
+        2
+      ],
+      "answer": 16,
+      "event_operators": [
+        null,
+        "+",
+        "+",
+        "-"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-12-a",
+      "parent": "temporal-event-op-v37-held-12",
+      "family": "whole_set_or_loose_units",
+      "text": "At the next check a fitter takes 3 clasps out of the resulting stock. A separate model shelf has 4 bell cords that are not clasps. A reference lot began with 6 bell clasps. At final shipping the clerk puts 5 loose clasps into the order. At the first order the shop prepares 4 full copies. A full copy is a complete reference lot; the stated number is the total count of lots. How many bell clasps go out at final shipping?",
+      "depth": 3,
+      "event_order": [
+        2,
+        4,
+        0,
+        3
+      ],
+      "anchor_index": 3,
+      "plan": [
+        2,
+        "*",
+        4,
+        "-",
+        0,
+        "+",
+        3
+      ],
+      "answer": 26,
+      "event_operators": [
+        "-",
+        null,
+        null,
+        "+",
+        "*"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-12-b",
+      "parent": "temporal-event-op-v37-held-12",
+      "family": "whole_set_or_loose_units",
+      "text": "At the next check a fitter takes 3 clasps out of the resulting stock. A separate model shelf has 4 bell cords that are not clasps. A reference lot began with 6 bell clasps. At final shipping the clerk puts 5 loose clasps into the order. At the first order the shop includes 4 loose clasps. A full copy is a complete reference lot; the stated number is the total count of lots. How many bell clasps go out at final shipping?",
+      "depth": 3,
+      "event_order": [
+        2,
+        4,
+        0,
+        3
+      ],
+      "anchor_index": 3,
+      "plan": [
+        2,
+        "+",
+        4,
+        "-",
+        0,
+        "+",
+        3
+      ],
+      "answer": 12,
+      "event_operators": [
+        "-",
+        null,
+        null,
+        "+",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-13-a",
+      "parent": "temporal-event-op-v37-held-13",
+      "family": "whole_set_or_loose_units",
+      "text": "After the check the photographer returns 4 loose cards to the collection. At first filing the helper creates 5 full copies. The starter placard holds 7 decal cards at the outset. At the preflight check the runner takes 3 decal cards from the resulting collection. When full copies are requested, the requested number is the total number of identical sets. How many decal cards were there immediately after the preflight check?",
+      "depth": 2,
+      "event_order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "anchor_index": 3,
+      "plan": [
+        2,
+        "*",
+        1,
+        "-",
+        3
+      ],
+      "answer": 32,
+      "event_operators": [
+        "+",
+        "*",
+        null,
+        "-"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-13-b",
+      "parent": "temporal-event-op-v37-held-13",
+      "family": "whole_set_or_loose_units",
+      "text": "After the check the photographer returns 4 loose cards to the collection. At first filing the helper adds 5 loose cards. The starter placard holds 7 decal cards at the outset. At the preflight check the runner takes 3 decal cards from the resulting collection. When full copies are requested, the requested number is the total number of identical sets. How many decal cards were there immediately after the preflight check?",
+      "depth": 2,
+      "event_order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "anchor_index": 3,
+      "plan": [
+        2,
+        "+",
+        1,
+        "-",
+        3
+      ],
+      "answer": 9,
+      "event_operators": [
+        "+",
+        "+",
+        null,
+        "-"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-14-a",
+      "parent": "temporal-event-op-v37-held-14",
+      "family": "whole_set_or_loose_units",
+      "text": "At template repair the maker removes 5 liners. At production the factory makes 3 complete sets. At template approval a helper adds 4 liners. A sample board shows 7 support holes unrelated to the liners. A standard board starts off with 12 slot liners. A complete set contains the full approved template; the stated set count is the production total. How many liners were in the supply after production?",
+      "depth": 3,
+      "event_order": [
+        4,
+        0,
+        2,
+        1
+      ],
+      "anchor_index": 1,
+      "plan": [
+        4,
+        "-",
+        0,
+        "+",
+        2,
+        "*",
+        1
+      ],
+      "answer": 33,
+      "event_operators": [
+        "-",
+        "*",
+        "+",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-14-b",
+      "parent": "temporal-event-op-v37-held-14",
+      "family": "whole_set_or_loose_units",
+      "text": "At template repair the maker removes 5 liners. At production the factory adds 3 loose liners. At template approval a helper adds 4 liners. A sample board shows 7 support holes unrelated to the liners. A standard board starts off with 12 slot liners. A complete set contains the full approved template; the stated set count is the production total. How many liners were in the supply after production?",
+      "depth": 3,
+      "event_order": [
+        4,
+        0,
+        2,
+        1
+      ],
+      "anchor_index": 1,
+      "plan": [
+        4,
+        "-",
+        0,
+        "+",
+        2,
+        "+",
+        1
+      ],
+      "answer": 14,
+      "event_operators": [
+        "-",
+        "+",
+        "+",
+        null,
+        null
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-15-a",
+      "parent": "temporal-event-op-v37-held-15",
+      "family": "whole_set_or_loose_units",
+      "text": "The pattern kit began with 24 buckle tabs. Later a tester takes 5 tabs from the shipment as a whole. During packaging the clerk makes 4 full copies. During fitting the sample loses 7 buckle tabs. A copy is a complete fitted kit and the stated number is the total number of kits. What was the total tab count at packaging, before the test withdrawal?",
+      "depth": 2,
+      "event_order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "-",
+        3,
+        "*",
+        2
+      ],
+      "answer": 68,
+      "event_operators": [
+        null,
+        "-",
+        "*",
+        "-"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-15-b",
+      "parent": "temporal-event-op-v37-held-15",
+      "family": "whole_set_or_loose_units",
+      "text": "The pattern kit began with 24 buckle tabs. Later a tester takes 5 tabs from the shipment as a whole. During packaging the clerk adds 4 loose tabs. During fitting the sample loses 7 buckle tabs. A copy is a complete fitted kit and the stated number is the total number of kits. What was the total tab count at packaging, before the test withdrawal?",
+      "depth": 2,
+      "event_order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "anchor_index": 2,
+      "plan": [
+        0,
+        "-",
+        3,
+        "+",
+        2
+      ],
+      "answer": 21,
+      "event_operators": [
+        null,
+        "-",
+        "+",
+        "-"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-16-a",
+      "parent": "temporal-event-op-v37-held-16",
+      "family": "interleaved_confirmations",
+      "text": "The scanner cradle held 11 felt sliders at startup. The early confirmed handoff brought 4 sliders into the cradle. A detached counter has 4 paper pads not included in the order. At alignment a fitter took 3 sliders out of the cradle. The final order specifies 2 complete packs. A complete pack duplicates all sliders left after alignment; the pack count specifies the total number of packs. How many sliders are in the final order?",
+      "depth": 3,
+      "event_order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "anchor_index": 4,
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        3,
+        "*",
+        4
+      ],
+      "answer": 24,
+      "event_operators": [
+        null,
+        "+",
+        null,
+        "-",
+        "*"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-16-b",
+      "parent": "temporal-event-op-v37-held-16",
+      "family": "interleaved_confirmations",
+      "text": "The scanner cradle held 11 felt sliders at startup. The early confirmed handoff brought 4 sliders into the cradle. A detached counter has 4 paper pads not included in the order. At alignment a fitter took 3 sliders out of the cradle. The final order specifies 2 additional sliders. A complete pack duplicates all sliders left after alignment; the pack count specifies the total number of packs. How many sliders are in the final order?",
+      "depth": 3,
+      "event_order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "anchor_index": 4,
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        3,
+        "+",
+        4
+      ],
+      "answer": 14,
+      "event_operators": [
+        null,
+        "+",
+        null,
+        "-",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-17-a",
+      "parent": "temporal-event-op-v37-held-17",
+      "family": "interleaved_confirmations",
+      "text": "At the confirmed packing action, 4 full copies were prepared. The assembly template had 15 narrow sleeves at opening. The test engineer later took 5 sleeves from the resulting stock. An earlier update puts 6 sleeves into the template. Prepared loose sleeves are added to the packing stock. Full copies instead specify the total count of complete updated templates. What was the sleeve count immediately after packing, before the engineer’s test?",
+      "depth": 2,
+      "event_order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "anchor_index": 0,
+      "plan": [
+        1,
+        "+",
+        3,
+        "*",
+        0
+      ],
+      "answer": 84,
+      "event_operators": [
+        "*",
+        null,
+        "-",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-17-b",
+      "parent": "temporal-event-op-v37-held-17",
+      "family": "interleaved_confirmations",
+      "text": "At the confirmed packing action, 4 loose sleeves were prepared. The assembly template had 15 narrow sleeves at opening. The test engineer later took 5 sleeves from the resulting stock. An earlier update puts 6 sleeves into the template. Prepared loose sleeves are added to the packing stock. Full copies instead specify the total count of complete updated templates. What was the sleeve count immediately after packing, before the engineer’s test?",
+      "depth": 2,
+      "event_order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "anchor_index": 0,
+      "plan": [
+        1,
+        "+",
+        3,
+        "+",
+        0
+      ],
+      "answer": 25,
+      "event_operators": [
+        "+",
+        null,
+        "-",
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-18-a",
+      "parent": "temporal-event-op-v37-held-18",
+      "family": "interleaved_confirmations",
+      "text": "Just before close a courier puts 3 pegs in. The separate instruction board displays 9 unused accessory pins. The signed opening correction adds 5 pegs to that drawer. At opening the sail drawer contained 17 cleat pegs. At midday the sailmaker takes 6 pegs out. How many cleat pegs remained at closing?",
+      "depth": 3,
+      "event_order": [
+        3,
+        2,
+        4,
+        0
+      ],
+      "anchor_index": 0,
+      "plan": [
+        3,
+        "+",
+        2,
+        "-",
+        4,
+        "+",
+        0
+      ],
+      "answer": 19,
+      "event_operators": [
+        "+",
+        null,
+        "+",
+        null,
+        "-"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-18-b",
+      "parent": "temporal-event-op-v37-held-18",
+      "family": "interleaved_confirmations",
+      "text": "Just before close a courier puts 3 pegs in. The separate instruction board displays 9 unused accessory pins. The signed opening correction subtracts 5 pegs from that drawer. At opening the sail drawer contained 17 cleat pegs. At midday the sailmaker takes 6 pegs out. How many cleat pegs remained at closing?",
+      "depth": 3,
+      "event_order": [
+        3,
+        2,
+        4,
+        0
+      ],
+      "anchor_index": 0,
+      "plan": [
+        3,
+        "-",
+        2,
+        "-",
+        4,
+        "+",
+        0
+      ],
+      "answer": 9,
+      "event_operators": [
+        "+",
+        null,
+        "-",
+        null,
+        "-"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-19-a",
+      "parent": "temporal-event-op-v37-held-19",
+      "family": "interleaved_confirmations",
+      "text": "The confirmed movement put 6 tags into the intake station. A courier later brought 3 new tags to the intake station. A second movement removed 5 tags from the intake station. The intake station had 20 plate tags at the start. How many tags were there after the second movement?",
+      "depth": 2,
+      "event_order": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "anchor_index": 2,
+      "plan": [
+        3,
+        "+",
+        0,
+        "-",
+        2
+      ],
+      "answer": 21,
+      "event_operators": [
+        "+",
+        "+",
+        "-",
+        null
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-19-b",
+      "parent": "temporal-event-op-v37-held-19",
+      "family": "interleaved_confirmations",
+      "text": "The confirmed movement took 6 tags from the intake station. A courier later brought 3 new tags to the intake station. A second movement removed 5 tags from the intake station. The intake station had 20 plate tags at the start. How many tags were there after the second movement?",
+      "depth": 2,
+      "event_order": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "anchor_index": 2,
+      "plan": [
+        3,
+        "-",
+        0,
+        "-",
+        2
+      ],
+      "answer": 9,
+      "event_operators": [
+        "-",
+        "+",
+        "-",
+        null
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-20-a",
+      "parent": "temporal-event-op-v37-held-20",
+      "family": "interleaved_confirmations",
+      "text": "The radio workshop starts with 13 strap labels on its reference board. At dispatch the organizer removes 7 labels across the supply. At completion the shop makes 5 identical boards. An unrelated electronics cabinet has 5 spare ferrules and no strap labels. At editing it adds 4 labels to the board. An identical board is a copy of the entire edited board; the number given is the total board count. How many labels stayed in the total supply after dispatch?",
+      "depth": 3,
+      "event_order": [
+        0,
+        4,
+        2,
+        1
+      ],
+      "anchor_index": 1,
+      "plan": [
+        0,
+        "+",
+        4,
+        "*",
+        2,
+        "-",
+        1
+      ],
+      "answer": 78,
+      "event_operators": [
+        null,
+        "-",
+        "*",
+        null,
+        "+"
+      ]
+    },
+    {
+      "id": "temporal-event-op-v37-held-20-b",
+      "parent": "temporal-event-op-v37-held-20",
+      "family": "interleaved_confirmations",
+      "text": "The radio workshop starts with 13 strap labels on its reference board. At dispatch the organizer removes 7 labels across the supply. At completion the shop adds 5 loose labels. An unrelated electronics cabinet has 5 spare ferrules and no strap labels. At editing it adds 4 labels to the board. An identical board is a copy of the entire edited board; the number given is the total board count. How many labels stayed in the total supply after dispatch?",
+      "depth": 3,
+      "event_order": [
+        0,
+        4,
+        2,
+        1
+      ],
+      "anchor_index": 1,
+      "plan": [
+        0,
+        "+",
+        4,
+        "+",
+        2,
+        "-",
+        1
+      ],
+      "answer": 15,
+      "event_operators": [
+        null,
+        "-",
+        "+",
+        null,
+        "+"
+      ]
+    }
+  ]
+}

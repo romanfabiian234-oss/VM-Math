@@ -1,0 +1,149 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "37",
+        "--arm",
+        "active",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-event-replay-v37-fit-active-37"
+      ],
+      "command": "train_neural_temporal_event_op_v37.py",
+      "cpu_s": 54.43364562,
+      "job": "temporal-event-replay-v37-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/temporal-event-replay-v37-fit-active-37-step650-optimizer.npz",
+        "sha256": "a94f89c9c515d288f90fa800f7b50c889d162ade616ba4f1ec424208593ec56b",
+        "size": 233005
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 56.81337406899547,
+      "receipt": "reports/temporal-event-replay-v37-fit-active-37.json.gz",
+      "receipt_sha256": "d934c33f98898c0de584345f9557c25c17d6e1b9ad1a0fbfa296e8884567a388",
+      "weights": {
+        "path": "checkpoints/temporal-event-replay-v37-fit-active-37-step650-weights.npz",
+        "sha256": "932a619c7a392ae40d554ffe4a0689a1b3f2371c320de2c01cf0436a81d1e590",
+        "size": 300760
+      }
+    },
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "83",
+        "--arm",
+        "active",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-event-replay-v37-fit-active-83"
+      ],
+      "command": "train_neural_temporal_event_op_v37.py",
+      "cpu_s": 54.079071684,
+      "job": "temporal-event-replay-v37-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/temporal-event-replay-v37-fit-active-83-step650-optimizer.npz",
+        "sha256": "777e86eec8522b23d028ea1d74b5f2913d5be186fd11a1fb9bfb1f340745eabb",
+        "size": 232810
+      },
+      "queue_peak_rss_mib": 295,
+      "queue_wall_s": 56.37013671599561,
+      "receipt": "reports/temporal-event-replay-v37-fit-active-83.json.gz",
+      "receipt_sha256": "2bdfab32d980959753cc163f9c5bbafc77bd58138b530e1080b9678e15ac4325",
+      "weights": {
+        "path": "checkpoints/temporal-event-replay-v37-fit-active-83-step650-weights.npz",
+        "sha256": "9b88b471a2ababca9d01583a73f11b3029b72838c45c5aeaf375127a25190559",
+        "size": 300667
+      }
+    },
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "37",
+        "--arm",
+        "detached",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-event-replay-v37-fit-detached-37"
+      ],
+      "command": "train_neural_temporal_event_op_v37.py",
+      "cpu_s": 56.015078205,
+      "job": "temporal-event-replay-v37-fit-detached-37",
+      "optimizer": {
+        "path": "checkpoints/temporal-event-replay-v37-fit-detached-37-step650-optimizer.npz",
+        "sha256": "766fc43ad06d8c94cbca5be377943d28b176f3a14a4bff50c7508198d0decfa3",
+        "size": 233060
+      },
+      "queue_peak_rss_mib": 295,
+      "queue_wall_s": 57.98878155500279,
+      "receipt": "reports/temporal-event-replay-v37-fit-detached-37.json.gz",
+      "receipt_sha256": "01d3d07d60f6c658568bc25beb1ce597c194aaeca7d9fbe1081e3bcc1126aac4",
+      "weights": {
+        "path": "checkpoints/temporal-event-replay-v37-fit-detached-37-step650-weights.npz",
+        "sha256": "c79e86249846f489b6dc1530c246b45fe1f328e66300f312bf22b2929e0219d1",
+        "size": 300797
+      }
+    },
+    {
+      "arguments": [
+        "--parents",
+        "216",
+        "--seed",
+        "83",
+        "--arm",
+        "detached",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/temporal-event-replay-v37-fit-detached-83"
+      ],
+      "command": "train_neural_temporal_event_op_v37.py",
+      "cpu_s": 55.288200724,
+      "job": "temporal-event-replay-v37-fit-detached-83",
+      "optimizer": {
+        "path": "checkpoints/temporal-event-replay-v37-fit-detached-83-step650-optimizer.npz",
+        "sha256": "ec4a1352bc3081ea084f26654373931abc875decaecab0260cbf95ba35803e2d",
+        "size": 232843
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 57.194091554003535,
+      "receipt": "reports/temporal-event-replay-v37-fit-detached-83.json.gz",
+      "receipt_sha256": "fd7fd8334895e39c9b5227b790878a306b3ff597df970790d335976c14b516ed",
+      "weights": {
+        "path": "checkpoints/temporal-event-replay-v37-fit-detached-83-step650-weights.npz",
+        "sha256": "9862399aea5cb42b468f4045ba1fd810beaae8a7ec65cfbf5590a30de3ee34c8",
+        "size": 300741
+      }
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "temporal-event-replay-v37",
+        "--arms",
+        "active",
+        "detached",
+        "--out",
+        "../vm-math-neural-state/temporal-event-replay-v37-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.294967537,
+      "job": "temporal-event-replay-v37-checkpoint-verify",
+      "queue_peak_rss_mib": 206,
+      "queue_wall_s": 2.259107973004575,
+      "receipt": "reports/temporal-event-replay-v37-checkpoint-verify.json.gz",
+      "receipt_sha256": "d9fa242ec4595b4943d86f99eed813717ced9edcea4816adcc0a8bb6727dda27"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

@@ -1,0 +1,25 @@
+--- train_neural_temporal_event_op_v37.py
++++ train_neural_temporal_event_op_v37.py
+@@ -188,10 +188,10 @@
+         if (event_logits.shape != (*owned_num.shape, 3) or direct.shape != owned_num.shape
+                 or not bool(((direct >= 0).sum(-1) == 3).all())):
+             raise ValueError("event operator heads must have exactly three verified active targets per row")
+-        for j,i in enumerate(idx):
+-            for physical,native in enumerate(physical_event_ops[i]):
++        for batch_index,row_index in enumerate(idx):
++            for physical,native in enumerate(physical_event_ops[row_index]):
+                 expected = -1 if native is None else EVENT_OPS.index(native)
+-                if int(direct[j,physical]) != expected:
++                if int(direct[batch_index,physical]) != expected:
+                     raise ValueError("event operator helper differs from verified raw labels")
+         event_loss = event_operator_loss(event_logits,direct)
+         event_exact = int(((event_logits.argmax(-1) == direct) & (direct >= 0)).sum())
+@@ -223,6 +223,8 @@
+                                   rng=torch.get_rng_state(), history=history, contract=cfg))
+             print(json.dumps(history[-1], allow_nan=False), flush=True)
+             c,w,segment_start=ct,cw,j
++    if not checkpoint.is_file() or not history or history[-1]["step"] != a.steps:
++        raise RuntimeError("completed training must leave the exact final checkpoint")
+     weight = a.out/"weights.npz"
+     tmp = weight.with_suffix(".tmp")
+     with tmp.open("wb") as f:

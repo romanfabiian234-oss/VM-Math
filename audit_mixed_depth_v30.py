@@ -26,7 +26,9 @@ def semantically_equal(p,q):
 def run(a):
     import torch
     from neural_mixed_depth_story_v30 import collate,choose_dynamic,choose_at_depth
-    if a.temporal_equivariance:
+    if a.temporal_event_op:
+        from train_neural_temporal_event_op_v37 import load_model
+    elif a.temporal_equivariance:
         from train_neural_temporal_equivariance_v35 import load_model
     elif a.temporal_precedence:
         from train_neural_temporal_precedence_v34 import load_model
@@ -42,9 +44,12 @@ def run(a):
     if len(rows)!=40 or len({r['text'] for r in rows})!=40:raise ValueError('unexpected independent inventory')
     net,cfg=load_model(a.weights)
     if cfg['seed']!=a.seed:raise ValueError('seed mismatch')
-    precedence_mode=a.temporal_precedence or a.temporal_equivariance
+    precedence_mode=a.temporal_precedence or a.temporal_equivariance or a.temporal_event_op
     anchor_mode=a.temporal_anchor or precedence_mode
     permutation_panel=all('event_order' in r for r in rows)
+    operation_panel=permutation_panel and all('event_operators' in r for r in rows)
+    if a.aligned_js and operation_panel:
+        raise ValueError('algebra interventions are not a text-permutation panel')
     cnt=[0];dynamic_ms=[];static_ms=[]
     def hook(*_):
         cnt[0]+=1
@@ -93,7 +98,7 @@ def run(a):
                     anchor_ok=anchor==label
                     c1['anchor_correct']=anchor_ok
                     c1['depth_and_anchor_correct']=anchor_ok and prediction==truth
-                rank_ok=None
+                rank_ok=None;event_ok=None;local_count=None
                 ordered_values=None
                 if permutation_panel:
                     order=r['event_order']
@@ -101,6 +106,22 @@ def run(a):
                         or list(gold[::2])!=order[:truth+1]):
                         raise ValueError('chronological annotation differs')
                     ordered_values=[digits[i] for i in order]
+                    if operation_panel:
+                        from neural_mixed_depth_story_v30 import OPS
+                        ref=r['event_operators']
+                        if (len(ref)!=len(digits) or [i for i in range(len(ref)) if ref[i] is not None]!=sorted(order[1:]) or
+                            any(ref[j] not in OPS for j in order[1:]) or [ref[j] for j in order[1:truth+1]]!=gold[1::2]):
+                            raise ValueError('event operations include non-event or differ from verified plan')
+                        if a.temporal_event_op:
+                            local=out[True]['event_operator_logits'][0].argmax(-1)
+                            picked=[OPS[int(local[i])] for i in order[1:]]
+                            local_count=sum(p==ref[i] for p,i in zip(picked,order[1:],strict=True))
+                            event_ok=local_count==3
+                            c1.update(event_op_labels=3,event_op_correct=local_count,all_event_ops=event_ok)
+                            # Operations attached to an independently identified position are diagnostic only.
+                            trimmed=[gold[0]]
+                            for j,i in enumerate(order[1:truth+1]):trimmed.extend((picked[j],i))
+                            c1['known_pointers_local_head_numeric']=replay(trimmed,digits)[-1]==r['answer']
                     if a.aligned_js:
                         aligned[r['parent']].append((out[False],batch['num_mask'],order,truth))
                     if precedence_mode:
@@ -113,14 +134,20 @@ def run(a):
                     keys.append('family:'+r['family'])
                 for key in keys:
                     counts[key].update(c1)
-                groups[r['parent']].append((truth,prediction==truth,good,digits,anchor_ok,rank_ok,ordered_values,r['answer'],gold[1::2]))
+                groups[r['parent']].append((truth,prediction==truth,good,digits,anchor_ok,rank_ok,ordered_values,r['answer'],gold[1::2],event_ok,r.get('event_order')))
                 details.append(dict(id=r['id'],predicted_depth=prediction,actual_steps=steps[True],
                                     predicted_plan=p,correct_depth=prediction==truth,**c1))
     finally:handle.remove()
     if len(groups)!=20 or any(len(v)!=2 for v in groups.values()):
         raise ValueError('unexpected paired scope')
+    if operation_panel:
+        if any(v[0][0]!=v[1][0] or v[0][3]!=v[1][3] or v[0][7]==v[1][7] or
+               v[0][10]!=v[1][10] or sum(l!=r for l,r in zip(v[0][8],v[1][8],strict=True))!=1 for v in groups.values()):
+            raise ValueError('expected one operation intervention preserving visible values and chronology')
+        if a.temporal_event_op:
+            counts['total']['pairs_both_event_heads']=sum(all(w[9] for w in v) for v in groups.values())
     if permutation_panel:
-        if any(v[0][0]!=v[1][0] or v[0][6:]!=v[1][6:] for v in groups.values()):
+        if not operation_panel and any(v[0][0]!=v[1][0] or v[0][6:9]!=v[1][6:9] for v in groups.values()):
             raise ValueError('permuting a story changed its chronology or task')
         if precedence_mode:
             counts['total']['pairs_both_precedence']=sum(all(r[5] for r in v) for v in groups.values())
@@ -165,6 +192,7 @@ if __name__=='__main__':
     modes.add_argument('--temporal-anchor',action='store_true')
     modes.add_argument('--temporal-precedence',action='store_true')
     modes.add_argument('--temporal-equivariance',action='store_true')
+    modes.add_argument('--temporal-event-op',action='store_true')
     p.add_argument('--aligned-js',action='store_true')
     p.add_argument('--threads',type=int,choices=(1,),default=1)
     run(p.parse_args())
