@@ -1,0 +1,1300 @@
+{
+  "rows": [
+    {
+      "id": "refusal-v25-held-01-a",
+      "parent": "refusal-v25-held-01",
+      "family": "missing_magnitude",
+      "text": "A repair bench opened with 18 cable ends. A box of 5 ends arrived and added to its stock. A worker later took 4 from the bench. How many ends were on the bench afterward?",
+      "status": "unique",
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        2
+      ],
+      "answer": 19
+    },
+    {
+      "id": "refusal-v25-held-01-b",
+      "parent": "refusal-v25-held-01",
+      "family": "missing_magnitude",
+      "text": "A repair bench opened with 18 cable ends. A box of 5 unused screws stood nearby while an uncounted delivery of ends added to the bench stock. A worker later took 4 ends from the bench. How many ends were on the bench afterward?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Delivery contained 2 ends",
+          "values": [
+            18,
+            2,
+            4
+          ],
+          "operations": [
+            "+",
+            "-"
+          ],
+          "intermediate": 20,
+          "answer": 16
+        },
+        {
+          "assumption": "Delivery contained 7 ends",
+          "values": [
+            18,
+            7,
+            4
+          ],
+          "operations": [
+            "+",
+            "-"
+          ],
+          "intermediate": 25,
+          "answer": 21
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-02-a",
+      "parent": "refusal-v25-held-02",
+      "family": "missing_magnitude",
+      "text": "The left drying rack had 23 leaf clips. The right rack had 8 clips and was untouched. A bag labeled 6 held bolts for a different order. The worker took an uncounted parcel of leaf clips from the left rack, then added 3 clips. What was the left rack’s count at close?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Parcel held 4 clips",
+          "values": [
+            23,
+            4,
+            3
+          ],
+          "operations": [
+            "-",
+            "+"
+          ],
+          "intermediate": 19,
+          "answer": 22
+        },
+        {
+          "assumption": "Parcel held 9 clips",
+          "values": [
+            23,
+            9,
+            3
+          ],
+          "operations": [
+            "-",
+            "+"
+          ],
+          "intermediate": 14,
+          "answer": 17
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-02-b",
+      "parent": "refusal-v25-held-02",
+      "family": "missing_magnitude",
+      "text": "The left drying rack had 23 leaf clips. The right rack had 8 clips and was untouched. The worker took 6 clips from the left rack, then added 3. What was the left rack’s count at close?",
+      "status": "unique",
+      "plan": [
+        0,
+        "-",
+        2,
+        "+",
+        3
+      ],
+      "answer": 20
+    },
+    {
+      "id": "refusal-v25-held-03-a",
+      "parent": "refusal-v25-held-03",
+      "family": "missing_magnitude",
+      "text": "There were 7 freezer bins. They held 4 bag ties apiece. The dispatcher added 5 loose bag ties outside the bins. How many ties were dispatched?",
+      "status": "unique",
+      "plan": [
+        0,
+        "*",
+        1,
+        "+",
+        2
+      ],
+      "answer": 33
+    },
+    {
+      "id": "refusal-v25-held-03-b",
+      "parent": "refusal-v25-held-03",
+      "family": "missing_magnitude",
+      "text": "There were 7 freezer bins. Each held the same unrecorded number of ties. The label 4 is an aisle number and does not give a tie count. The dispatcher added 5 loose bag ties outside the bins. How many ties were dispatched?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Each freezer bin held 3 ties",
+          "values": [
+            7,
+            3,
+            5
+          ],
+          "operations": [
+            "*",
+            "+"
+          ],
+          "intermediate": 21,
+          "answer": 26
+        },
+        {
+          "assumption": "Each freezer bin held 6 ties",
+          "values": [
+            7,
+            6,
+            5
+          ],
+          "operations": [
+            "*",
+            "+"
+          ],
+          "intermediate": 42,
+          "answer": 47
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-04-a",
+      "parent": "refusal-v25-held-04",
+      "family": "missing_magnitude",
+      "text": "Each practice panel had slots for 12 peg covers. There were 4 unused screws on the bench, unrelated to the slots. The installer leaves the same unrecorded number of slots empty on every panel. There are 5 panels. How many peg covers are used?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Installer leaves 3 slots empty per panel",
+          "values": [
+            12,
+            3,
+            5
+          ],
+          "operations": [
+            "-",
+            "*"
+          ],
+          "intermediate": 9,
+          "answer": 45
+        },
+        {
+          "assumption": "Installer leaves 6 slots empty per panel",
+          "values": [
+            12,
+            6,
+            5
+          ],
+          "operations": [
+            "-",
+            "*"
+          ],
+          "intermediate": 6,
+          "answer": 30
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-04-b",
+      "parent": "refusal-v25-held-04",
+      "family": "missing_magnitude",
+      "text": "Each practice panel had slots for 12 peg covers. An installer leaves 4 slots empty per panel. There are 5 panels. How many peg covers are used?",
+      "status": "unique",
+      "plan": [
+        0,
+        "-",
+        1,
+        "*",
+        2
+      ],
+      "answer": 40
+    },
+    {
+      "id": "refusal-v25-held-05-a",
+      "parent": "refusal-v25-held-05",
+      "family": "missing_magnitude",
+      "text": "The stationery desk started with 17 paper guards. It issued 6 to a print shop and then issued 3 to the folding room. How many guards remained?",
+      "status": "unique",
+      "plan": [
+        0,
+        "-",
+        1,
+        "-",
+        2
+      ],
+      "answer": 8
+    },
+    {
+      "id": "refusal-v25-held-05-b",
+      "parent": "refusal-v25-held-05",
+      "family": "missing_magnitude",
+      "text": "The stationery desk started with 17 paper guards. It issued a bundle of uncounted size to the print shop. A separate receipt for 6 covers is unrelated. The desk then issued 3 guards to the folding room. How many guards remained?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Print shop received 4 guards",
+          "values": [
+            17,
+            4,
+            3
+          ],
+          "operations": [
+            "-",
+            "-"
+          ],
+          "intermediate": 13,
+          "answer": 10
+        },
+        {
+          "assumption": "Print shop received 9 guards",
+          "values": [
+            17,
+            9,
+            3
+          ],
+          "operations": [
+            "-",
+            "-"
+          ],
+          "intermediate": 8,
+          "answer": 5
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-06-a",
+      "parent": "refusal-v25-held-06",
+      "family": "missing_magnitude",
+      "text": "The coat stand began with 13 tags. A guide dropped an uncounted group of tags on it; a card mentioning 4 umbrellas is unrelated. A second guide added 7 tags. How many tags were on the stand after both arrivals?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "First guide added 3 tags",
+          "values": [
+            13,
+            3,
+            7
+          ],
+          "operations": [
+            "+",
+            "+"
+          ],
+          "intermediate": 16,
+          "answer": 23
+        },
+        {
+          "assumption": "First guide added 6 tags",
+          "values": [
+            13,
+            6,
+            7
+          ],
+          "operations": [
+            "+",
+            "+"
+          ],
+          "intermediate": 19,
+          "answer": 26
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-06-b",
+      "parent": "refusal-v25-held-06",
+      "family": "missing_magnitude",
+      "text": "The coat stand began with 13 tags. A guide dropped 4 new tags on it; a second guide added 7. How many tags were on the stand after both arrivals?",
+      "status": "unique",
+      "plan": [
+        0,
+        "+",
+        1,
+        "+",
+        2
+      ],
+      "answer": 24
+    },
+    {
+      "id": "refusal-v25-held-07-a",
+      "parent": "refusal-v25-held-07",
+      "family": "target_account",
+      "text": "The striped rack opened with 14 spools and the plain rack with 19. A worker took 5 from each rack, then put 3 new spools on each. The issue form identifies the display rack as the striped rack. How many spools ended on the display rack?",
+      "status": "unique",
+      "plan": [
+        0,
+        "-",
+        2,
+        "+",
+        3
+      ],
+      "answer": 12
+    },
+    {
+      "id": "refusal-v25-held-07-b",
+      "parent": "refusal-v25-held-07",
+      "family": "target_account",
+      "text": "The striped rack opened with 14 spools and the plain rack with 19. A worker took 5 from each rack, then put 3 new spools on each. The issue form asks for the display rack but does not say whether that is striped or plain. How many spools ended on the display rack?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Display rack is striped",
+          "values": [
+            14,
+            5,
+            3
+          ],
+          "operations": [
+            "-",
+            "+"
+          ],
+          "intermediate": 9,
+          "answer": 12
+        },
+        {
+          "assumption": "Display rack is plain",
+          "values": [
+            19,
+            5,
+            3
+          ],
+          "operations": [
+            "-",
+            "+"
+          ],
+          "intermediate": 14,
+          "answer": 17
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-08-a",
+      "parent": "refusal-v25-held-08",
+      "family": "target_account",
+      "text": "The red container held 17 spring cases and the gold container held 12. Both containers received 6 from stores and later each gave 4 away. The prepared container’s label was lost, so it may be red or gold. How many cases were in the prepared container afterward?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Prepared container is red",
+          "values": [
+            17,
+            6,
+            4
+          ],
+          "operations": [
+            "+",
+            "-"
+          ],
+          "intermediate": 23,
+          "answer": 19
+        },
+        {
+          "assumption": "Prepared container is gold",
+          "values": [
+            12,
+            6,
+            4
+          ],
+          "operations": [
+            "+",
+            "-"
+          ],
+          "intermediate": 18,
+          "answer": 14
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-08-b",
+      "parent": "refusal-v25-held-08",
+      "family": "target_account",
+      "text": "The red container held 17 spring cases and the gold container held 12. Both containers received 6 from stores and later each gave 4 away. The prepared container was marked gold. How many cases were in the prepared container afterward?",
+      "status": "unique",
+      "plan": [
+        1,
+        "+",
+        2,
+        "-",
+        3
+      ],
+      "answer": 14
+    },
+    {
+      "id": "refusal-v25-held-09-a",
+      "parent": "refusal-v25-held-09",
+      "family": "target_account",
+      "text": "At the start the boat shed held 15 pole sleeves and the shore shed held 21. Each shed lost 7 to the crew, and then each lost 3 to a separate job. The form names the reserve shed as the shore shed. How many sleeves stayed in the reserve shed?",
+      "status": "unique",
+      "plan": [
+        1,
+        "-",
+        2,
+        "-",
+        3
+      ],
+      "answer": 11
+    },
+    {
+      "id": "refusal-v25-held-09-b",
+      "parent": "refusal-v25-held-09",
+      "family": "target_account",
+      "text": "At the start the boat shed held 15 pole sleeves and the shore shed held 21. Each shed lost 7 to the crew, and then each lost 3 to a separate job. The form asks for the reserve shed but does not say which shed it means. How many sleeves stayed in the reserve shed?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Reserve shed is boat",
+          "values": [
+            15,
+            7,
+            3
+          ],
+          "operations": [
+            "-",
+            "-"
+          ],
+          "intermediate": 8,
+          "answer": 5
+        },
+        {
+          "assumption": "Reserve shed is shore",
+          "values": [
+            21,
+            7,
+            3
+          ],
+          "operations": [
+            "-",
+            "-"
+          ],
+          "intermediate": 14,
+          "answer": 11
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-10-a",
+      "parent": "refusal-v25-held-10",
+      "family": "target_account",
+      "text": "The walnut cart opened with 16 cord clips and the maple cart with 11. A worker added 4 to each cart, followed by a separate addition of 6 to each. The outbound sheet does not say which cart went to the dock. How many clips were on the dock cart?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Dock cart was walnut",
+          "values": [
+            16,
+            4,
+            6
+          ],
+          "operations": [
+            "+",
+            "+"
+          ],
+          "intermediate": 20,
+          "answer": 26
+        },
+        {
+          "assumption": "Dock cart was maple",
+          "values": [
+            11,
+            4,
+            6
+          ],
+          "operations": [
+            "+",
+            "+"
+          ],
+          "intermediate": 15,
+          "answer": 21
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-10-b",
+      "parent": "refusal-v25-held-10",
+      "family": "target_account",
+      "text": "The walnut cart opened with 16 cord clips and the maple cart with 11. A worker added 4 to each cart, followed by a separate addition of 6 to each. The cart sent to the dock was walnut. How many clips were on the dock cart?",
+      "status": "unique",
+      "plan": [
+        0,
+        "+",
+        2,
+        "+",
+        3
+      ],
+      "answer": 26
+    },
+    {
+      "id": "refusal-v25-held-11-a",
+      "parent": "refusal-v25-held-11",
+      "family": "target_account",
+      "text": "The morning packet has 7 red labels and the afternoon packet has 9. A shipment uses 4 identical packets of a single kind, plus 5 loose red labels. The order identifies the afternoon kind. How many red labels are in the shipment?",
+      "status": "unique",
+      "plan": [
+        1,
+        "*",
+        2,
+        "+",
+        3
+      ],
+      "answer": 41
+    },
+    {
+      "id": "refusal-v25-held-11-b",
+      "parent": "refusal-v25-held-11",
+      "family": "target_account",
+      "text": "The morning packet has 7 red labels and the afternoon packet has 9. A shipment uses 4 identical packets of a single kind, plus 5 loose red labels. The order no longer says which kind was used. How many red labels are in the shipment?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "The morning kind was used",
+          "values": [
+            7,
+            4,
+            5
+          ],
+          "operations": [
+            "*",
+            "+"
+          ],
+          "intermediate": 28,
+          "answer": 33
+        },
+        {
+          "assumption": "The afternoon kind was used",
+          "values": [
+            9,
+            4,
+            5
+          ],
+          "operations": [
+            "*",
+            "+"
+          ],
+          "intermediate": 36,
+          "answer": 41
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-12-a",
+      "parent": "refusal-v25-held-12",
+      "family": "target_account",
+      "text": "A shallow rack holds 8 hinge shims per shelf, and a deep rack holds 11 per shelf. The shipping report does not identify which rack is sent, only that 5 full shelves are loaded on it. During inspection 3 shims are removed from the loaded rack. How many shims travel?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Loaded rack is shallow",
+          "values": [
+            8,
+            5,
+            3
+          ],
+          "operations": [
+            "*",
+            "-"
+          ],
+          "intermediate": 40,
+          "answer": 37
+        },
+        {
+          "assumption": "Loaded rack is deep",
+          "values": [
+            11,
+            5,
+            3
+          ],
+          "operations": [
+            "*",
+            "-"
+          ],
+          "intermediate": 55,
+          "answer": 52
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-12-b",
+      "parent": "refusal-v25-held-12",
+      "family": "target_account",
+      "text": "A shallow rack holds 8 hinge shims per shelf, and a deep rack holds 11 per shelf. Only the deep rack is sent, with 5 full shelves loaded. During inspection 3 shims are removed from the loaded rack. How many shims travel?",
+      "status": "unique",
+      "plan": [
+        1,
+        "*",
+        2,
+        "-",
+        3
+      ],
+      "answer": 52
+    },
+    {
+      "id": "refusal-v25-held-13-a",
+      "parent": "refusal-v25-held-13",
+      "family": "ambiguous_sequence",
+      "text": "A singalong kit has 7 music sheets initially. The work order lists two jobs: add 4 sheets to the then-current set, and replace the then-current set with 3 identical complete sets. The staff added sheets before copying. How many sheets did they end with?",
+      "status": "unique",
+      "plan": [
+        0,
+        "+",
+        1,
+        "*",
+        2
+      ],
+      "answer": 33
+    },
+    {
+      "id": "refusal-v25-held-13-b",
+      "parent": "refusal-v25-held-13",
+      "family": "ambiguous_sequence",
+      "text": "A singalong kit has 7 music sheets initially. The work order lists two jobs: add 4 sheets to the then-current set, and replace the then-current set with 3 identical complete sets. Both jobs were done but their order was lost. How many sheets did they end with?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Add before copying",
+          "values": [
+            7,
+            4,
+            3
+          ],
+          "operations": [
+            "+",
+            "*"
+          ],
+          "intermediate": 11,
+          "answer": 33
+        },
+        {
+          "assumption": "Copy before adding",
+          "values": [
+            7,
+            3,
+            4
+          ],
+          "operations": [
+            "*",
+            "+"
+          ],
+          "intermediate": 21,
+          "answer": 25
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-14-a",
+      "parent": "refusal-v25-held-14",
+      "family": "ambiguous_sequence",
+      "text": "The packing rehearsal started with 9 signal cards. One logged action removes 3 cards from the current group; the other replaces the current group with 4 identical copies of the group. The log gives no order for those actions. How many cards were left afterward?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Remove then copy",
+          "values": [
+            9,
+            3,
+            4
+          ],
+          "operations": [
+            "-",
+            "*"
+          ],
+          "intermediate": 6,
+          "answer": 24
+        },
+        {
+          "assumption": "Copy then remove",
+          "values": [
+            9,
+            4,
+            3
+          ],
+          "operations": [
+            "*",
+            "-"
+          ],
+          "intermediate": 36,
+          "answer": 33
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-14-b",
+      "parent": "refusal-v25-held-14",
+      "family": "ambiguous_sequence",
+      "text": "The packing rehearsal started with 9 signal cards. One logged action removes 3 cards from the current group; the other replaces the current group with 4 identical copies of the group. The card removal happened before copying. How many cards were left afterward?",
+      "status": "unique",
+      "plan": [
+        0,
+        "-",
+        1,
+        "*",
+        2
+      ],
+      "answer": 24
+    },
+    {
+      "id": "refusal-v25-held-15-a",
+      "parent": "refusal-v25-held-15",
+      "family": "ambiguous_sequence",
+      "text": "A route-guide set began with 8 sheets. An editor duplicates the then-current collection into 5 copies, including the original as one copy, and separately inserts 3 loose sheets into the then-current collection. The duplication occurred first. How many sheets were in the collection at the end?",
+      "status": "unique",
+      "plan": [
+        0,
+        "*",
+        1,
+        "+",
+        2
+      ],
+      "answer": 43
+    },
+    {
+      "id": "refusal-v25-held-15-b",
+      "parent": "refusal-v25-held-15",
+      "family": "ambiguous_sequence",
+      "text": "A route-guide set began with 8 sheets. An editor duplicates the then-current collection into 5 copies, including the original as one copy, and separately inserts 3 loose sheets into the then-current collection. The order of these actions is unknown. How many sheets were in the collection at the end?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Copy then add",
+          "values": [
+            8,
+            5,
+            3
+          ],
+          "operations": [
+            "*",
+            "+"
+          ],
+          "intermediate": 40,
+          "answer": 43
+        },
+        {
+          "assumption": "Add then copy",
+          "values": [
+            8,
+            3,
+            5
+          ],
+          "operations": [
+            "+",
+            "*"
+          ],
+          "intermediate": 11,
+          "answer": 55
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-16-a",
+      "parent": "refusal-v25-held-16",
+      "family": "ambiguous_sequence",
+      "text": "The tooling order starts with a template bag containing 11 clips. The planner replaces the then-current stock with 3 equal copies and also removes 5 clips from the then-current stock in a separate action. The sequence is not recorded. How many clips were present after both actions?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Copy then remove",
+          "values": [
+            11,
+            3,
+            5
+          ],
+          "operations": [
+            "*",
+            "-"
+          ],
+          "intermediate": 33,
+          "answer": 28
+        },
+        {
+          "assumption": "Remove then copy",
+          "values": [
+            11,
+            5,
+            3
+          ],
+          "operations": [
+            "-",
+            "*"
+          ],
+          "intermediate": 6,
+          "answer": 18
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-16-b",
+      "parent": "refusal-v25-held-16",
+      "family": "ambiguous_sequence",
+      "text": "The tooling order starts with a template bag containing 11 clips. The planner replaces the then-current stock with 3 equal copies and also removes 5 clips from the then-current stock in a separate action. The copying happened before the removal. How many clips were present after both actions?",
+      "status": "unique",
+      "plan": [
+        0,
+        "*",
+        1,
+        "-",
+        2
+      ],
+      "answer": 28
+    },
+    {
+      "id": "refusal-v25-held-17-a",
+      "parent": "refusal-v25-held-17",
+      "family": "ambiguous_sequence",
+      "text": "A craft class begins with a reference bundle of 6 paper leaves. Two tasks are logged: add 7 loose leaves to the current stock and replace the current stock with 4 identical copies of the then-current bundle in total. The teacher’s note says the leaves were added first. What was the closing count?",
+      "status": "unique",
+      "plan": [
+        0,
+        "+",
+        1,
+        "*",
+        2
+      ],
+      "answer": 52
+    },
+    {
+      "id": "refusal-v25-held-17-b",
+      "parent": "refusal-v25-held-17",
+      "family": "ambiguous_sequence",
+      "text": "A craft class begins with a reference bundle of 6 paper leaves. Two tasks are logged: add 7 loose leaves to the current stock and replace the current stock with 4 identical copies of the then-current bundle in total. No note gives their order. What was the closing count?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Addition came first",
+          "values": [
+            6,
+            7,
+            4
+          ],
+          "operations": [
+            "+",
+            "*"
+          ],
+          "intermediate": 13,
+          "answer": 52
+        },
+        {
+          "assumption": "Duplication came first",
+          "values": [
+            6,
+            4,
+            7
+          ],
+          "operations": [
+            "*",
+            "+"
+          ],
+          "intermediate": 24,
+          "answer": 31
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-18-a",
+      "parent": "refusal-v25-held-18",
+      "family": "ambiguous_sequence",
+      "text": "The expo workbench opened with 12 laminated slips. A helper removed 4 from the current stock in one step, and a copier replaced current stock with a total of 5 copies of every slip then in it in another step. The log does not identify which operation happened first. What was the final slip count?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Removal before copying",
+          "values": [
+            12,
+            4,
+            5
+          ],
+          "operations": [
+            "-",
+            "*"
+          ],
+          "intermediate": 8,
+          "answer": 40
+        },
+        {
+          "assumption": "Copying before removal",
+          "values": [
+            12,
+            5,
+            4
+          ],
+          "operations": [
+            "*",
+            "-"
+          ],
+          "intermediate": 60,
+          "answer": 56
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-18-b",
+      "parent": "refusal-v25-held-18",
+      "family": "ambiguous_sequence",
+      "text": "The expo workbench opened with 12 laminated slips. A helper removed 4 from the current stock in one step, and a copier replaced current stock with a total of 5 copies of every slip then in it in another step. The clerk confirmed that removal happened before copying. What was the final slip count?",
+      "status": "unique",
+      "plan": [
+        0,
+        "-",
+        1,
+        "*",
+        2
+      ],
+      "answer": 40
+    },
+    {
+      "id": "refusal-v25-held-19-a",
+      "parent": "refusal-v25-held-19",
+      "family": "unresolved_conflict",
+      "text": "The flight pouch opened with 18 card snaps and received 4 more. The first slip for the single dispatch says 3 snaps were shipped; the duplicate records 7 shipped. The supervisor verified the first slip as correct. How many snaps stayed?",
+      "status": "unique",
+      "plan": [
+        0,
+        "+",
+        1,
+        "-",
+        2
+      ],
+      "answer": 19
+    },
+    {
+      "id": "refusal-v25-held-19-b",
+      "parent": "refusal-v25-held-19",
+      "family": "unresolved_conflict",
+      "text": "The flight pouch opened with 18 card snaps and received 4 more. The first slip for the single dispatch says 3 snaps were shipped; the duplicate records 7 shipped. Neither slip has been verified. How many snaps stayed?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "The first dispatch receipt is right",
+          "values": [
+            18,
+            4,
+            3
+          ],
+          "operations": [
+            "+",
+            "-"
+          ],
+          "intermediate": 22,
+          "answer": 19
+        },
+        {
+          "assumption": "The duplicate receipt is right",
+          "values": [
+            18,
+            4,
+            7
+          ],
+          "operations": [
+            "+",
+            "-"
+          ],
+          "intermediate": 22,
+          "answer": 15
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-20-a",
+      "parent": "refusal-v25-held-20",
+      "family": "unresolved_conflict",
+      "text": "A kit drawer began with 20 spare washers and then sold 6. The rider reported an incoming bundle of 4 washers while the clerk reported 8 for the same delivery. The disagreement has not been settled. How many washers finished in the drawer?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Rider count is right",
+          "values": [
+            20,
+            6,
+            4
+          ],
+          "operations": [
+            "-",
+            "+"
+          ],
+          "intermediate": 14,
+          "answer": 18
+        },
+        {
+          "assumption": "Clerk count is right",
+          "values": [
+            20,
+            6,
+            8
+          ],
+          "operations": [
+            "-",
+            "+"
+          ],
+          "intermediate": 14,
+          "answer": 22
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-20-b",
+      "parent": "refusal-v25-held-20",
+      "family": "unresolved_conflict",
+      "text": "A kit drawer began with 20 spare washers and then sold 6. The rider reported an incoming bundle of 4 washers while the clerk reported 8 for the same delivery. The rider’s count was checked against the bundle and accepted. How many washers finished in the drawer?",
+      "status": "unique",
+      "plan": [
+        0,
+        "-",
+        1,
+        "+",
+        2
+      ],
+      "answer": 18
+    },
+    {
+      "id": "refusal-v25-held-21-a",
+      "parent": "refusal-v25-held-21",
+      "family": "unresolved_conflict",
+      "text": "A consignment has 5 complete boxes holding 6 guide brackets each. The original late pickup note gives a removal count of 3 and its copy gives 7. A check confirmed the count on the copy. How many guide brackets stayed in the consignment?",
+      "status": "unique",
+      "plan": [
+        0,
+        "*",
+        1,
+        "-",
+        3
+      ],
+      "answer": 23
+    },
+    {
+      "id": "refusal-v25-held-21-b",
+      "parent": "refusal-v25-held-21",
+      "family": "unresolved_conflict",
+      "text": "A consignment has 5 complete boxes holding 6 guide brackets each. The original late pickup note gives a removal count of 3 and its copy gives 7. No correction says which count to use. How many guide brackets stayed in the consignment?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Pickup was 3 brackets",
+          "values": [
+            5,
+            6,
+            3
+          ],
+          "operations": [
+            "*",
+            "-"
+          ],
+          "intermediate": 30,
+          "answer": 27
+        },
+        {
+          "assumption": "Pickup was 7 brackets",
+          "values": [
+            5,
+            6,
+            7
+          ],
+          "operations": [
+            "*",
+            "-"
+          ],
+          "intermediate": 30,
+          "answer": 23
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-22-a",
+      "parent": "refusal-v25-held-22",
+      "family": "unresolved_conflict",
+      "text": "The pressing case had 19 string guides. A sampler used 5. The next report gives a later removal of 4, while its duplicate gives 7 for that same removal. Neither report has been verified. How many guides stayed in the case?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Actual later removal was 4",
+          "values": [
+            19,
+            5,
+            4
+          ],
+          "operations": [
+            "-",
+            "-"
+          ],
+          "intermediate": 14,
+          "answer": 10
+        },
+        {
+          "assumption": "Actual later removal was 7",
+          "values": [
+            19,
+            5,
+            7
+          ],
+          "operations": [
+            "-",
+            "-"
+          ],
+          "intermediate": 14,
+          "answer": 7
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-22-b",
+      "parent": "refusal-v25-held-22",
+      "family": "unresolved_conflict",
+      "text": "The pressing case had 19 string guides. A sampler used 5. The next report gives a later removal of 4, while its duplicate gives 7 for that same removal. The duplicate was confirmed against the actual pieces. How many guides stayed in the case?",
+      "status": "unique",
+      "plan": [
+        0,
+        "-",
+        1,
+        "-",
+        3
+      ],
+      "answer": 7
+    },
+    {
+      "id": "refusal-v25-held-23-a",
+      "parent": "refusal-v25-held-23",
+      "family": "unresolved_conflict",
+      "text": "The circle table counted 13 button covers at opening and got 4 new ones at the first break. The only later box was reported by one clerk to have brought 6 and by another to have brought 8. The box was checked and the second clerk’s count verified. How many covers ended on the table?",
+      "status": "unique",
+      "plan": [
+        0,
+        "+",
+        1,
+        "+",
+        3
+      ],
+      "answer": 25
+    },
+    {
+      "id": "refusal-v25-held-23-b",
+      "parent": "refusal-v25-held-23",
+      "family": "unresolved_conflict",
+      "text": "The circle table counted 13 button covers at opening and got 4 new ones at the first break. The only later box was reported by one clerk to have brought 6 and by another to have brought 8. The box could not be checked. How many covers ended on the table?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "First clerk is correct",
+          "values": [
+            13,
+            4,
+            6
+          ],
+          "operations": [
+            "+",
+            "+"
+          ],
+          "intermediate": 17,
+          "answer": 23
+        },
+        {
+          "assumption": "Second clerk is correct",
+          "values": [
+            13,
+            4,
+            8
+          ],
+          "operations": [
+            "+",
+            "+"
+          ],
+          "intermediate": 17,
+          "answer": 25
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-24-a",
+      "parent": "refusal-v25-held-24",
+      "family": "unresolved_conflict",
+      "text": "Each trial carton began with 15 paper handles. The first return report records a removal of 7 from each carton, while a duplicate records 9. Neither record is more authoritative. There are 6 cartons. How many handles did they ship?",
+      "status": "unknown",
+      "plan": null,
+      "answer": null,
+      "witness": [
+        {
+          "assumption": "Seven were removed per carton",
+          "values": [
+            15,
+            7,
+            6
+          ],
+          "operations": [
+            "-",
+            "*"
+          ],
+          "intermediate": 8,
+          "answer": 48
+        },
+        {
+          "assumption": "Nine were removed per carton",
+          "values": [
+            15,
+            9,
+            6
+          ],
+          "operations": [
+            "-",
+            "*"
+          ],
+          "intermediate": 6,
+          "answer": 36
+        }
+      ]
+    },
+    {
+      "id": "refusal-v25-held-24-b",
+      "parent": "refusal-v25-held-24",
+      "family": "unresolved_conflict",
+      "text": "Each trial carton began with 15 paper handles. The first return report records a removal of 7 from each carton, while a duplicate records 9. The supervisor confirms the duplicate. There are 6 cartons. How many handles did they ship?",
+      "status": "unique",
+      "plan": [
+        0,
+        "-",
+        2,
+        "*",
+        3
+      ],
+      "answer": 36
+    }
+  ]
+}
