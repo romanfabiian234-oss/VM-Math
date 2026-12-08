@@ -131,7 +131,11 @@ def run(a):
         if ck.exists(): raise FileExistsError(ck)
         old,hist=0,[]
     wall,cpu=perf_counter(),process_time()
-    for step in range(old+1,total+1):
+    pause=getattr(a,"pause_after",None)
+    if pause is not None and not old<pause<total:
+        raise ValueError("pause boundary must follow last checkpoint and precede completion")
+    through=pause if pause is not None else total
+    for step in range(old+1,through+1):
         warm=step<=warm_end
         for group in optimizer.param_groups: group["lr"]=cfg["warm_lr" if warm else "fit_lr"]
         if warm:
@@ -150,11 +154,14 @@ def run(a):
         value.backward()
         torch.nn.utils.clip_grad_norm_(net.parameters(),1.)
         optimizer.step()
-        if step%100==0 or step in (total,warm_end):
+        if step%100==0 or step in (total,warm_end,pause):
             report=dict(step=step,phase="language" if warm else "planner",loss=float(value.detach()),**diag)
             hist.append(report)
             save(ck,dict(step=step,model=net.state_dict(),optimizer=optimizer.state_dict(),contract=cfg,history=hist))
             print(json.dumps(report),flush=True)
+    if pause is not None:
+        return dict(status="paused",step=pause,history=hist,start=old,config=cfg,
+                    wall_seconds=perf_counter()-wall,cpu_seconds=process_time()-cpu)
     w=a.out/"weights.npz"
     with w.with_suffix(".tmp").open("wb") as f:
         np.savez_compressed(f,metadata=np.asarray(json.dumps(cfg,sort_keys=True)),vocab=np.asarray(vocab),
@@ -172,12 +179,15 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     for k in ("gsm","corpus","out"):
         p.add_argument("--"+k,type=Path,required=True)
-    p.add_argument("--arm",choices=("ordered","scrambled"),required=True)
+    p.add_argument("--arm",choices=("ordered","scrambled","no-warmup"),required=True)
     p.add_argument("--seed",type=int,choices=(37,83),required=True)
     p.add_argument("--warm-steps",type=int,default=300)
     p.add_argument("--fit-steps",type=int,default=500)
     p.add_argument("--threads",type=int,choices=(1,2),default=2)
     p.add_argument("--resume",action="store_true")
+    p.add_argument("--pause-after",type=int)
     a=p.parse_args()
-    if not 1<=a.warm_steps<=500 or not 1<=a.fit_steps<=700: p.error("bounded paired pilot only")
+    if not 1<=a.fit_steps<=700 or (
+            a.arm=="no-warmup" and a.warm_steps!=0 or a.arm!="no-warmup" and not 1<=a.warm_steps<=500):
+        p.error("bounded matched planner pilot only; no-warmup requires zero warm steps")
     print(json.dumps(run(a),indent=2,allow_nan=False))
