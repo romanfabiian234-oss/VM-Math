@@ -8,7 +8,7 @@ from learned_scaled_gauss import _readonly_array, _work_row
 
 
 def gauss_shadow(s, n, d, b, ar, select, *, cap=30, precision_select=None, max_size=6,
-                 _reuse_receipts=False, _receipt_local=False):
+                 _reuse_receipts=False, _receipt_local=False, _scratch_cap=None):
     """Keep the stored width narrow when only an operation's temporaries need cap.
 
     The selector and runtime guards have the same semantics as scaled gauss.
@@ -51,6 +51,12 @@ def gauss_shadow(s, n, d, b, ar, select, *, cap=30, precision_select=None, max_s
         if precision_select is not None:
             raise ValueError("receipt reuse isolates the original reactive precision policy")
         out["receipt_events"]=[]
+    if _scratch_cap is not None:
+        if (not _reuse_receipts or not _receipt_local or type(_scratch_cap) is not int
+                or not cap <= _scratch_cap <= 60):
+            raise ValueError("invalid operation-local scratch cap")
+        out["scratch_events"]=[]
+        out["scratch_costs"]=dict(multiply=0,scratch_subtract=0,wide_bit_products=0)
 
     def fail(status, *where):
         out.update(status=status, failure=where)
@@ -59,11 +65,17 @@ def gauss_shadow(s, n, d, b, ar, select, *, cap=30, precision_select=None, max_s
     def operate(phase, col, row, lanes, plan):
         nonlocal n, d, width
         narrow = width
-        if _reuse_receipts and narrow < cap:
+        if _reuse_receipts and (narrow < cap or (_scratch_cap is not None and phase=="eliminate")):
             from width_receipt_kernel import execute_receipt
-            z=execute_receipt(*lanes,plan,b,ar,cap=cap)
+            z=execute_receipt(*lanes,plan,b,ar,cap=cap,scratch_cap=_scratch_cap)
             out["calls"]+=z["attempted_lanes"]
             effective=z["width"];value=z["value"]
+            scratch=z.get("scratch")
+            if scratch is not None:
+                out["scratch_events"].append(dict(col=col,phase=phase,row=row,**scratch))
+                for key,count in scratch["costs"].items():
+                    out["scratch_costs"][key]+=count
+                out["calls"]+=scratch["costs"]["multiply"]+scratch["costs"]["scratch_subtract"]
             if effective!=narrow:
                 # Retain the actual narrow transcript and the logical cap
                 # transcript (which includes exact reused canonical writes).
@@ -83,7 +95,8 @@ def gauss_shadow(s, n, d, b, ar, select, *, cap=30, precision_select=None, max_s
                     out["shadow_events"].append(dict(col=col,phase=phase,row=row,old_width=narrow,
                         attempt_width=cap,reason="retry",store_width=width,
                         status=ERR[int(z["codes"][bad[0]])] if len(bad) else "ok"))
-            out["arithmetic"].append((col,phase,row,z["codes"],z["stages"],z["trace"]))
+            out["arithmetic"].append((col,phase,row,z.get("ordinary_codes",z["codes"]),
+                                      z.get("ordinary_stages",z["stages"]),z["trace"]))
             out["arithmetic_widths"].append(effective)
             if effective!=narrow or z["fallback"]:
                 out["receipt_events"].append(dict(col=col,phase=phase,row=row,prior_width=narrow,
@@ -211,7 +224,7 @@ def gauss_receipt(s,n,d,b,ar,select,*,cap=30,max_size=6):
 
 
 
-def gauss_shadow_receipt(s,n,d,b,ar,select,*,cap=30,max_size=6):
+def gauss_shadow_receipt(s,n,d,b,ar,select,*,cap=30,max_size=6,scratch_cap=None):
     """Opt-in operation-local carry: use canonical receipts, keep narrow where possible."""
     return gauss_shadow(s,n,d,b,ar,select,cap=cap,max_size=max_size,
-                        _reuse_receipts=True,_receipt_local=True)
+                        _reuse_receipts=True,_receipt_local=True,_scratch_cap=scratch_cap)

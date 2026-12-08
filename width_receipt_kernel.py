@@ -9,7 +9,7 @@ from four_op_register_runtime import execute, magnitudes
 PLANS = {((3, 0, 1),): 2, ((2, 1, 2), (1, 0, 3)): 3}
 
 
-def execute_receipt(s, n, d, program, backend, routes, *, cap=30):
+def execute_receipt(s, n, d, program, backend, routes, *, cap=30, scratch_cap=None):
     """Run a known row program; resume at cap without recomputing its receipts.
 
     Trace format matches execute's effective pass. Narrow evidence is retained
@@ -19,6 +19,9 @@ def execute_receipt(s, n, d, program, backend, routes, *, cap=30):
     Attempted lanes counts planned operations reached, including failed guards
     at a stage but excluding rejection of an initial denominator. Reused
     counts narrow magnitude evaluations retained in lieu of a full cap pass.
+    Optional scratch_cap admits only known eliminate lanes whose product
+    alone overflows at cap. Their separate scratch metadata does not rewrite
+    any ordinary trace or claim a stored wide product.
     """
     if not all(isinstance(x, np.ndarray) for x in (s, n, d, routes)):
         raise ValueError("expected bit arrays and learned routes")
@@ -42,6 +45,8 @@ def execute_receipt(s, n, d, program, backend, routes, *, cap=30):
             and not np.any((routes < 0) | (routes > 3))):
         raise ValueError("unsupported plan, precision, bits, or learned routes")
     tables, _, adder, _ = backend
+    if scratch_cap is not None and (type(scratch_cap) is not int or not cap <= scratch_cap <= 60):
+        raise ValueError("invalid fused scratch cap")
     tables.validate()
     routes = routes.astype(np.uint8, copy=False)
     k = len(common)
@@ -104,9 +109,34 @@ def execute_receipt(s, n, d, program, backend, routes, *, cap=30):
         ok = codes == 1
         value = (sign[:, -1] * ok, np.where(ok[:, None], a[:, -1], 0),
                  np.where(ok[:, None], b[:, -1], 0))
-        return dict(value=value, codes=codes, stages=stages, width=w, attempted_lanes=attempted,
-                    reused=reused, trace=trace, fallback=fallback,
-                    narrow_codes=narrow_codes, narrow_stages=narrow_stages, narrow_trace=narrow_trace)
+        out = dict(value=value, codes=codes, stages=stages, width=w, attempted_lanes=attempted,
+                   reused=reused, trace=trace, fallback=fallback,
+                   narrow_codes=narrow_codes, narrow_stages=narrow_stages, narrow_trace=narrow_trace)
+        if scratch_cap is None or w != cap or k != 2 or np.any((codes != 1) & (codes != -3)):
+            return out
+        eligible = np.flatnonzero((codes == -3) & (stages == 0))
+        if not len(eligible):
+            return out
+        from fused_row_scratch import fused_subtract
+        source_n, source_d = pad(n[eligible], w), pad(d[eligible], w)
+        parts = [fused_subtract(s[batch], source_n[i:i+256], source_d[i:i+256],
+                                backend, routes, scratch_cap=scratch_cap)
+                 for i in range(0, len(eligible), 256)
+                 for batch in (eligible[i:i+256],)]
+        recovered = tuple(np.concatenate(x, axis=0) for x in zip(*(q[0] for q in parts)))
+        sc = np.concatenate([q[1] for q in parts])
+        costs = {key: sum(q[2][key] for q in parts) for key in parts[0][2]}
+        accepted = sc == 1
+        combined_codes, combined_stages = codes.copy(), stages.copy()
+        combined_codes[eligible[accepted]] = 1
+        combined_stages[eligible[accepted]] = -1
+        for whole, part in zip(value, recovered, strict=True):
+            whole[eligible[accepted]] = part[accepted]
+        out.update(codes=combined_codes, stages=combined_stages,
+                   ordinary_codes=codes, ordinary_stages=stages,
+                   scratch=dict(register_width=w, scratch_cap=scratch_cap, lanes=eligible,
+                                codes=sc, value=recovered, costs=costs))
+        return out
 
     def fallback(w, reason):
         # In unsupported/error paths report the existing runtime, not a partial emulation.
