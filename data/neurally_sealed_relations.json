@@ -1,0 +1,98 @@
+[
+  {
+    "id": "rel-01", "domain": "market",
+    "story": "At the Saturday market, the pottery booth logged 38 dollars in cash receipts and the weaving booth logged 17 dollars. The organizer then adds a 6-dollar adjustment to the figure requested on the form.",
+    "variants": [
+      ["The form asks for the booths' combined cash receipts. What adjusted figure goes on the form?", "(38+17)+6", 61],
+      ["The form asks how much more cash the pottery booth took in than the weaving booth. What adjusted figure goes on the form?", "(38-17)+6", 27]
+    ]
+  },
+  {
+    "id": "rel-02", "domain": "market",
+    "story": "The usher has a stack of 84 coupons. A volunteer brings 5 more coupons after the usher has read the note.",
+    "variants": [
+      ["The note says to hold back 7 coupons and hand out what's left along with the new ones. How many coupons are available to hand out tonight?", "(84-7)+5", 82],
+      ["The note says to split the stack evenly among 7 events and use just the share for tonight along with the new coupons. How many coupons are available to hand out tonight?", "(84/7)+5", 17]
+    ]
+  },
+  {
+    "id": "rel-03", "domain": "market",
+    "story": "A music shop takes in a batch of identical used guitar pedals. The note for the batch contains a dollar figure of 48 and a count of 8 pedals. The shop charges a 13-dollar pickup fee on every order.",
+    "variants": [
+      ["The dollar figure is the price of each pedal. The customer buys the whole batch. How many dollars does the customer pay?", "(48*8)+13", 397],
+      ["The dollar figure is the price of the whole batch, split evenly among the pedals. The customer buys a single pedal. How many dollars does the customer pay?", "(48/8)+13", 19]
+    ]
+  },
+  {
+    "id": "rel-04", "domain": "stockroom",
+    "story": "A prop room has 42 plywood panels near the door and 15 on a rear rack. After the clerk selects a batch, 4 panels in that batch are found to be unusable.",
+    "variants": [
+      ["The batch consists of everything in both locations. How many usable panels are in the batch?", "(42+15)-4", 53],
+      ["The clerk first moves enough panels from the door to an empty cart so that the piles by the door and on the rear rack are the same size. Only the panels moved to the cart go into the batch. How many usable panels are in the batch?", "(42-15)-4", 23]
+    ]
+  },
+  {
+    "id": "rel-05", "domain": "stockroom",
+    "story": "A repair shop sets aside 96 washers for a job, with 12 washers already sitting in a separate tray from an earlier job. The shop has an instruction for the new washers only.",
+    "variants": [
+      ["The instruction assigns 8 of the new washers to a display and sends the rest to the tray. How many washers are in the tray afterward?", "(96-8)+12", 100],
+      ["The instruction shares the new washers equally among 8 workstations. The tray gets the share for a single workstation. How many washers are in the tray afterward?", "(96/8)+12", 24]
+    ]
+  },
+  {
+    "id": "rel-06", "domain": "stockroom",
+    "story": "A community theater has identical-sized cartons of ticket rolls. A delivery note gives 63 rolls and 9 cartons. The box office adds 5 loose rolls to the requested shipment.",
+    "variants": [
+      ["The roll count applies to each carton, and the shipment is all the cartons. How many rolls go out in the shipment?", "(63*9)+5", 572],
+      ["The roll count applies to the entire delivery, split evenly among the cartons, and the shipment is a single carton. How many rolls go out in the shipment?", "(63/9)+5", 12]
+    ]
+  },
+  {
+    "id": "rel-07", "domain": "travel",
+    "story": "A walking club's map marks route sections of 26 miles and 11 miles. A 3-mile stretch within the reported portion is closed.",
+    "variants": [
+      ["The report should cover both sections end to end, with no overlap. How many miles of the reported route are open?", "(26+11)-3", 34],
+      ["The shorter section lies entirely within the longer section. The report should cover only the parts of the longer section outside the shorter section. How many miles of the reported route are open?", "(26-11)-3", 12]
+    ]
+  },
+  {
+    "id": "rel-08", "domain": "travel",
+    "story": "A river tour brochure quotes a distance of 68 kilometers and describes a route with 4 stretches of equal length. Owing to shallow water, the boat stops 2 kilometers short of its scheduled endpoint.",
+    "variants": [
+      ["The quoted distance is for the whole route, but today's boat is scheduled to cover just the first stretch. How many kilometers does the boat travel?", "(68/4)-2", 15],
+      ["The quoted distance is for a single stretch, and today's boat is scheduled to cover the whole route. How many kilometers does the boat travel?", "(68*4)-2", 270]
+    ]
+  },
+  {
+    "id": "rel-09", "domain": "travel",
+    "story": "A shuttle dispatcher allows time for a scheduled run plus a fixed 7-minute stop at the station. The dispatch sheet gives a driving-time figure of 54 minutes and lists 6 legs of equal driving time.",
+    "variants": [
+      ["The driving-time figure is the time to complete all the legs together. The scheduled run uses a single leg. How many minutes does the dispatcher allow?", "(54/6)+7", 16],
+      ["The driving-time figure applies separately to each leg. The scheduled run uses all the legs. How many minutes does the dispatcher allow?", "(54*6)+7", 331]
+    ]
+  },
+  {
+    "id": "rel-10", "domain": "garden",
+    "story": "The school garden has 72 tulip bulbs in storage and adds 9 bulbs from a donation to the display bed. The plan includes a note for the bulbs from storage.",
+    "variants": [
+      ["The note says to share the stored bulbs equally among 6 beds, including the display bed. How many bulbs are slated for the display bed in all?", "(72/6)+9", 21],
+      ["The note says to reserve 6 of the stored bulbs and put the rest directly in the display bed. How many bulbs are slated for the display bed in all?", "(72-6)+9", 75]
+    ]
+  },
+  {
+    "id": "rel-11", "domain": "garden",
+    "story": "A nursery has a flat with room for 35 seedlings and another with room for 21. The grower leaves 5 places empty and plants in every other space reserved on today's form.",
+    "variants": [
+      ["The form reserves all the space across both flats. How many seedlings will be planted in the reserved space?", "(35+21)-5", 51],
+      ["The form reserves only the extra space the larger flat offers over the smaller flat. How many seedlings will be planted in the reserved space?", "(35-21)-5", 9]
+    ]
+  },
+  {
+    "id": "rel-12", "domain": "garden",
+    "story": "A greenhouse has a stock tank containing 48 liters of liquid fertilizer. The crew adds 3 liters of plain water to the amount of fertilizer drawn for the batch.",
+    "variants": [
+      ["The mixing card directs the crew to split the tank contents into 8 equal portions and use just a single portion. How many liters are in the batch after the water goes in?", "(48/8)+3", 9],
+      ["The mixing card directs the crew to leave 8 liters in the tank and use the rest. How many liters are in the batch after the water goes in?", "(48-8)+3", 43]
+    ]
+  }
+]
