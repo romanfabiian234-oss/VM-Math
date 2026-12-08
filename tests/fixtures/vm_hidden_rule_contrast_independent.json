@@ -1,0 +1,2949 @@
+{
+  "schema": "vm_hidden_rule_contrast_independent/v1",
+  "rows": [
+    {
+      "id": "hidden-contrast-01-a",
+      "parent": "hidden-contrast-01",
+      "query": [
+        0,
+        -2,
+        0
+      ],
+      "demos": [
+        [
+          [
+            1,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            2,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            1
+          ],
+          2
+        ]
+      ],
+      "status": "unique",
+      "answer": -3,
+      "consistent_behaviors": 6,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "other",
+        "le",
+        7,
+        3
+      ],
+      "audit_orbit_sha256": "e60e1b9d21c69b53039f60292bc6d5e7a55c6369ebedf2dbc8320fef10ea0c5e",
+      "rule_id": "e940b8997c2919ef",
+      "audit_informative_branches": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "hidden-contrast-01-b",
+      "parent": "hidden-contrast-01",
+      "query": [
+        0,
+        -2,
+        0
+      ],
+      "demos": [
+        [
+          [
+            1,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            2,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            1
+          ],
+          2
+        ]
+      ],
+      "status": "unique",
+      "answer": 0,
+      "consistent_behaviors": 2,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "zero",
+        "lt",
+        2,
+        6
+      ],
+      "audit_orbit_sha256": "e505a3dc9cdd136d44468d37a7e20136b1ecb914ac1b582ca3d334d4cf91a708",
+      "rule_id": "82928160a11fae37",
+      "audit_informative_branches": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "hidden-contrast-02-a",
+      "parent": "hidden-contrast-02",
+      "query": [
+        1,
+        2,
+        0
+      ],
+      "demos": [
+        [
+          [
+            0,
+            -2,
+            1
+          ],
+          3
+        ],
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            -2
+          ],
+          0
+        ]
+      ],
+      "status": "unique",
+      "answer": -1,
+      "consistent_behaviors": 3,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "eq",
+        1,
+        6
+      ],
+      "audit_orbit_sha256": "f4a37c66cb7560e7e281c5f40ecaa1e27bb91ad6a0713ae17b0d11adcc96ac52",
+      "rule_id": "0c29adda09eea4f3",
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-contrast-02-b",
+      "parent": "hidden-contrast-02",
+      "query": [
+        1,
+        2,
+        0
+      ],
+      "demos": [
+        [
+          [
+            0,
+            -2,
+            1
+          ],
+          3
+        ],
+        [
+          [
+            -2,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            -2
+          ],
+          1
+        ]
+      ],
+      "status": "unique",
+      "answer": 3,
+      "consistent_behaviors": 2,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "zero",
+        "le",
+        3,
+        0
+      ],
+      "audit_orbit_sha256": "d387b2398fe922ebcb3f654ec08c22344caf2f6da3b16aa5c4376b0f3f65de7d",
+      "rule_id": "0ee4c688f86fa11d",
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-contrast-03-a",
+      "parent": "hidden-contrast-03",
+      "query": [
+        0,
+        -1,
+        0
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            2,
+            2
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            -1,
+            2
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          2
+        ]
+      ],
+      "status": "unique",
+      "answer": 0,
+      "consistent_behaviors": 2,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "other",
+        "le",
+        0,
+        4
+      ],
+      "audit_orbit_sha256": "f99fdd974231ca8dca89c7edffc080f2bdbbc833949dbaee9774c63724b3a9fe",
+      "rule_id": "f99fdd974231ca8d",
+      "audit_informative_branches": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "hidden-contrast-03-b",
+      "parent": "hidden-contrast-03",
+      "query": [
+        0,
+        -1,
+        0
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            2,
+            2
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            -1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          2
+        ]
+      ],
+      "status": "unique",
+      "answer": 1,
+      "consistent_behaviors": 11,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "other",
+        "le",
+        6,
+        3
+      ],
+      "audit_orbit_sha256": "d876c171ed13c0463c38a89bec65cd6d2c92044fab2fee5505721efa27da2d0c",
+      "rule_id": "00be73faad1c0f68",
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-contrast-04-a",
+      "parent": "hidden-contrast-04",
+      "query": [
+        -1,
+        1,
+        2
+      ],
+      "demos": [
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            0,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            -1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            -1,
+            -1
+          ],
+          0
+        ]
+      ],
+      "status": "unique",
+      "answer": 2,
+      "consistent_behaviors": 26,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "other",
+        "le",
+        4,
+        3
+      ],
+      "audit_orbit_sha256": "fbaa1184068a295e75ad42dc3ac766d00680636408cc62ffa0e5a6aece469321",
+      "rule_id": "b9b13a91949d5344",
+      "audit_informative_branches": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "hidden-contrast-04-b",
+      "parent": "hidden-contrast-04",
+      "query": [
+        -1,
+        1,
+        2
+      ],
+      "demos": [
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            0,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            -1,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            2,
+            -1
+          ],
+          -3
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            -1,
+            -1
+          ],
+          0
+        ]
+      ],
+      "status": "unique",
+      "answer": 0,
+      "consistent_behaviors": 1,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "le",
+        3,
+        0
+      ],
+      "audit_orbit_sha256": "f8bc0a9e18fd085b5f5517dc5232ce1c82cc4b67cc3e024f7855be088b65d999",
+      "rule_id": "d6370b65ef573909",
+      "audit_informative_branches": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "hidden-contrast-05-a",
+      "parent": "hidden-contrast-05",
+      "query": [
+        2,
+        -1,
+        0
+      ],
+      "demos": [
+        [
+          [
+            -2,
+            -1,
+            2
+          ],
+          4
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -2,
+            -1
+          ],
+          4
+        ]
+      ],
+      "status": "unique",
+      "answer": 3,
+      "consistent_behaviors": 4,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "zero",
+        "lt",
+        4,
+        1
+      ],
+      "audit_orbit_sha256": "e219191d0f3fe6b6975b63b2c8d92e8b78fcf3bde8f5669c62a4c6e4a5108aae",
+      "rule_id": "28291b8b576f1bf2",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-contrast-05-b",
+      "parent": "hidden-contrast-05",
+      "query": [
+        2,
+        -1,
+        0
+      ],
+      "demos": [
+        [
+          [
+            -2,
+            -1,
+            2
+          ],
+          4
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -2,
+            -1
+          ],
+          -3
+        ]
+      ],
+      "status": "unique",
+      "answer": -2,
+      "consistent_behaviors": 8,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "other",
+        "eq",
+        2,
+        3
+      ],
+      "audit_orbit_sha256": "fa0c61bbedb1b5ca12c4bfbdf5c4634aa26132c14582dbe98f467c88a10cebcf",
+      "rule_id": "6894a8d81bb91e99",
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-contrast-06-a",
+      "parent": "hidden-contrast-06",
+      "query": [
+        -2,
+        0,
+        -1
+      ],
+      "demos": [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            -2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            -1,
+            2,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            2,
+            0
+          ],
+          1
+        ]
+      ],
+      "status": "unique",
+      "answer": -2,
+      "consistent_behaviors": 4,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "le",
+        4,
+        7
+      ],
+      "audit_orbit_sha256": "da5595cd770ef676529348f420a3a54337db7ec3d7e6c3601ec10249d986e422",
+      "rule_id": "9f4cd978008af93e",
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-contrast-06-b",
+      "parent": "hidden-contrast-06",
+      "query": [
+        -2,
+        0,
+        -1
+      ],
+      "demos": [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            -2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            -1,
+            2,
+            -2
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            2,
+            0
+          ],
+          1
+        ]
+      ],
+      "status": "unique",
+      "answer": -1,
+      "consistent_behaviors": 4,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "other",
+        "lt",
+        5,
+        7
+      ],
+      "audit_orbit_sha256": "fcc26cc2d18f39d16607038835a4d5443ba8000947a3f13f35bb92f1913e0843",
+      "rule_id": "bfa200c0920a7987",
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-contrast-07-a",
+      "parent": "hidden-contrast-07",
+      "query": [
+        1,
+        -2,
+        0
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            -2,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            -2,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            2,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          2
+        ]
+      ],
+      "status": "unique",
+      "answer": -1,
+      "consistent_behaviors": 1,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "eq",
+        7,
+        5
+      ],
+      "audit_orbit_sha256": "fa678279da3b26b387a6998f2474cb499d6853eb431e37e661976dcb82206d4f",
+      "rule_id": "fb2a6138bc40a48f",
+      "audit_informative_branches": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "hidden-contrast-07-b",
+      "parent": "hidden-contrast-07",
+      "query": [
+        1,
+        -2,
+        0
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            1,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            -2,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            -2,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            2,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            2,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            2
+          ],
+          2
+        ]
+      ],
+      "status": "unique",
+      "answer": 1,
+      "consistent_behaviors": 2,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "zero",
+        "eq",
+        1,
+        0
+      ],
+      "audit_orbit_sha256": "e7ae1e2eb39fde0ce2c16551fd2241c38f37f779916127437c7ef95681d24faf",
+      "rule_id": "93a1c417b3a61989",
+      "audit_informative_branches": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "hidden-contrast-08-a",
+      "parent": "hidden-contrast-08",
+      "query": [
+        -2,
+        0,
+        2
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            2,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            -1,
+            2
+          ],
+          0
+        ]
+      ],
+      "status": "unique",
+      "answer": -2,
+      "consistent_behaviors": 1,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "le",
+        6,
+        2
+      ],
+      "audit_orbit_sha256": "d604d2f53a239a54577b91dfb17805ec14727a7193883c05b7d8735daa7a1822",
+      "rule_id": "d604d2f53a239a54",
+      "audit_informative_branches": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hidden-contrast-08-b",
+      "parent": "hidden-contrast-08",
+      "query": [
+        -2,
+        0,
+        2
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            2,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            2,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            1,
+            -1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            -1,
+            2
+          ],
+          0
+        ]
+      ],
+      "status": "unique",
+      "answer": 3,
+      "consistent_behaviors": 2,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "zero",
+        "le",
+        6,
+        3
+      ],
+      "audit_orbit_sha256": "f4a0b7fe7f2beed600db7d4a6296d0e396e92d4d8640116ade0031afeb974db9",
+      "rule_id": "bf6d1ae80bbf8984",
+      "audit_informative_branches": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "hidden-contrast-09-a",
+      "parent": "hidden-contrast-09",
+      "query": [
+        0,
+        0,
+        -2
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            -1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -2,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            -2
+          ],
+          2
+        ]
+      ],
+      "status": "unique",
+      "answer": 1,
+      "consistent_behaviors": 4,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        2,
+        1,
+        0,
+        "-",
+        "zero",
+        "le",
+        6,
+        4
+      ],
+      "audit_orbit_sha256": "f4d22684e96b164b6d2721de0f942a6341ac79cf57ff27f22417f3e2a729335d",
+      "rule_id": "847a57e1eb2a6f29",
+      "audit_informative_branches": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "hidden-contrast-09-b",
+      "parent": "hidden-contrast-09",
+      "query": [
+        0,
+        0,
+        -2
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            -1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            -2,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            -2
+          ],
+          -4
+        ]
+      ],
+      "status": "unique",
+      "answer": -2,
+      "consistent_behaviors": 3,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "lt",
+        1,
+        0
+      ],
+      "audit_orbit_sha256": "ec4bbc6410ff3c1adffa4da6485502af2b131faee4e9ca2f56c8d24e8810dabb",
+      "rule_id": "290fd06e687d9def",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-contrast-10-a",
+      "parent": "hidden-contrast-10",
+      "query": [
+        -1,
+        1,
+        -1
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            0,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            -2,
+            0
+          ],
+          -3
+        ],
+        [
+          [
+            1,
+            2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            2,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          -2
+        ]
+      ],
+      "status": "unique",
+      "answer": 0,
+      "consistent_behaviors": 3,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "-",
+        "zero",
+        "lt",
+        7,
+        2
+      ],
+      "audit_orbit_sha256": "e66126352f2bb941b4fbcdd3fae82a72474a06a43cb8d2267edd169efa397a89",
+      "rule_id": "4d7324d0e2e535b8",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-contrast-10-b",
+      "parent": "hidden-contrast-10",
+      "query": [
+        -1,
+        1,
+        -1
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            0,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            -2,
+            0
+          ],
+          -3
+        ],
+        [
+          [
+            1,
+            2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            2,
+            -2
+          ],
+          4
+        ],
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          -2
+        ]
+      ],
+      "status": "unique",
+      "answer": 2,
+      "consistent_behaviors": 1,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "+",
+        "other",
+        "eq",
+        7,
+        1
+      ],
+      "audit_orbit_sha256": "e344a662ed154bc2b0b0102620d2bc2a0828b9ce1a13111536143670a7ff190c",
+      "rule_id": "208cb2d802e6d519",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-contrast-11-a",
+      "parent": "hidden-contrast-11",
+      "query": [
+        -2,
+        -2,
+        -2
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            2,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            -1,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            -1,
+            1,
+            -1
+          ],
+          2
+        ]
+      ],
+      "status": "unique",
+      "answer": 3,
+      "consistent_behaviors": 1,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "lt",
+        5,
+        6
+      ],
+      "audit_orbit_sha256": "ef9e345c65cc3e8cec3ea39e3a86f85487a6e1493c91b2747ecfa765eed272a5",
+      "rule_id": "4dfb3c9a3ddebb2c",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-contrast-11-b",
+      "parent": "hidden-contrast-11",
+      "query": [
+        -2,
+        -2,
+        -2
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            -1,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            2,
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            -1,
+            1,
+            -1
+          ],
+          2
+        ]
+      ],
+      "status": "unique",
+      "answer": -4,
+      "consistent_behaviors": 1,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "zero",
+        "le",
+        0,
+        6
+      ],
+      "audit_orbit_sha256": "d54b9993a2be7e5f29f0523d6c74cf5d4787dafc3a3ddaf50966c5e29fb1fd95",
+      "rule_id": "5d3696f7a7cad9c6",
+      "audit_informative_branches": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "hidden-contrast-12-a",
+      "parent": "hidden-contrast-12",
+      "query": [
+        2,
+        -1,
+        -2
+      ],
+      "demos": [
+        [
+          [
+            2,
+            1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            1,
+            -1
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            2,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            -1,
+            1
+          ],
+          -2
+        ]
+      ],
+      "status": "unique",
+      "answer": -2,
+      "consistent_behaviors": 4,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        1,
+        0,
+        2,
+        "-",
+        "other",
+        "le",
+        7,
+        4
+      ],
+      "audit_orbit_sha256": "f6bd8beabe24d597edb9f5b7e73e81bc4c9e56fa85537bf67caf3d70a00a4fc1",
+      "rule_id": "6c9545d175378bd9",
+      "audit_informative_branches": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "hidden-contrast-12-b",
+      "parent": "hidden-contrast-12",
+      "query": [
+        2,
+        -1,
+        -2
+      ],
+      "demos": [
+        [
+          [
+            2,
+            1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            1,
+            -1
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            2,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            0,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            -1,
+            -1
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            -1,
+            1
+          ],
+          2
+        ]
+      ],
+      "status": "unique",
+      "answer": -3,
+      "consistent_behaviors": 4,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "other",
+        "le",
+        0,
+        2
+      ],
+      "audit_orbit_sha256": "faef98ce5c1f78f0e2d5dd1df8979032332e2e74a13068ec3f683cbfffa9e865",
+      "rule_id": "baf8caa1445e5a85",
+      "audit_informative_branches": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "hidden-contrast-13-a",
+      "parent": "hidden-contrast-13",
+      "query": [
+        1,
+        0,
+        -1
+      ],
+      "demos": [
+        [
+          [
+            0,
+            2,
+            -1
+          ],
+          -3
+        ],
+        [
+          [
+            0,
+            -2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            0,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            -2,
+            2
+          ],
+          2
+        ]
+      ],
+      "status": "unique",
+      "answer": -1,
+      "consistent_behaviors": 3,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        2,
+        0,
+        1,
+        "-",
+        "other",
+        "lt",
+        1,
+        3
+      ],
+      "audit_orbit_sha256": "ef42d5d2186eed04162d016626151816a58c6b9cec00fcdc9d9c259e065392ea",
+      "rule_id": "92fb88c79f5ef116",
+      "audit_informative_branches": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "hidden-contrast-13-b",
+      "parent": "hidden-contrast-13",
+      "query": [
+        1,
+        0,
+        -1
+      ],
+      "demos": [
+        [
+          [
+            0,
+            2,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            0,
+            -2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            -2,
+            0,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            -2,
+            2
+          ],
+          2
+        ]
+      ],
+      "status": "unique",
+      "answer": 1,
+      "consistent_behaviors": 7,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "lt",
+        0,
+        1
+      ],
+      "audit_orbit_sha256": "d021c6ee98658b7bb6f6fe365b8527e1395b4296e12e83e0e9b489b972643707",
+      "rule_id": "d021c6ee98658b7b",
+      "audit_informative_branches": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "hidden-contrast-14-a",
+      "parent": "hidden-contrast-14",
+      "query": [
+        1,
+        0,
+        -2
+      ],
+      "demos": [
+        [
+          [
+            1,
+            -1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            -1,
+            0
+          ],
+          1
+        ]
+      ],
+      "status": "unique",
+      "answer": 3,
+      "consistent_behaviors": 6,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "zero",
+        "lt",
+        0,
+        6
+      ],
+      "audit_orbit_sha256": "d71515716360a3d1ea1af63478559a4db4c4ea5a06e0d7d5926de5e17c66f407",
+      "rule_id": "5501b55fffcecc59",
+      "audit_informative_branches": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "hidden-contrast-14-b",
+      "parent": "hidden-contrast-14",
+      "query": [
+        1,
+        0,
+        -2
+      ],
+      "demos": [
+        [
+          [
+            1,
+            -1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            0,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            1,
+            -1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            0
+          ],
+          1
+        ]
+      ],
+      "status": "unique",
+      "answer": 1,
+      "consistent_behaviors": 1,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "zero",
+        "eq",
+        5,
+        0
+      ],
+      "audit_orbit_sha256": "f9a4a63aff9af8bbefd253d0c4416890f6f99b33a3edb8159b42c1dd3ea63485",
+      "rule_id": "f9a4a63aff9af8bb",
+      "audit_informative_branches": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hidden-contrast-15-a",
+      "parent": "hidden-contrast-15",
+      "query": [
+        0,
+        0,
+        2
+      ],
+      "demos": [
+        [
+          [
+            -2,
+            -1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            -1,
+            -2,
+            2
+          ],
+          -4
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            -2,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            2,
+            1
+          ],
+          0
+        ]
+      ],
+      "status": "unique",
+      "answer": -2,
+      "consistent_behaviors": 2,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "zero",
+        "le",
+        3,
+        4
+      ],
+      "audit_orbit_sha256": "ed2b25052b5d41ba1d03b1de682eed130a7255fde60d411c3f73eb3bb81042c6",
+      "rule_id": "aa38460c47b104ef",
+      "audit_informative_branches": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "hidden-contrast-15-b",
+      "parent": "hidden-contrast-15",
+      "query": [
+        0,
+        0,
+        2
+      ],
+      "demos": [
+        [
+          [
+            -2,
+            -1,
+            0
+          ],
+          -1
+        ],
+        [
+          [
+            -2,
+            2,
+            0
+          ],
+          2
+        ],
+        [
+          [
+            -1,
+            -2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            -2,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            2,
+            2,
+            1
+          ],
+          0
+        ]
+      ],
+      "status": "unique",
+      "answer": 0,
+      "consistent_behaviors": 2,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        2,
+        1,
+        "+",
+        "zero",
+        "lt",
+        2,
+        1
+      ],
+      "audit_orbit_sha256": "e3014ee9d6f4b7ab9a63fd89eaf59e0efe2c4f3fe6cbd649f1b24272eb785e91",
+      "rule_id": "36587ef30eb4ea52",
+      "audit_informative_branches": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "hidden-contrast-16-a",
+      "parent": "hidden-contrast-16",
+      "query": [
+        0,
+        -1,
+        1
+      ],
+      "demos": [
+        [
+          [
+            0,
+            -2,
+            1
+          ],
+          -3
+        ],
+        [
+          [
+            -1,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            -2,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            -2,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            -1,
+            0,
+            -2
+          ],
+          -2
+        ]
+      ],
+      "status": "unique",
+      "answer": -2,
+      "consistent_behaviors": 4,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "other",
+        "lt",
+        3,
+        2
+      ],
+      "audit_orbit_sha256": "ecdb46c291beb63c6392f7f775aedd2065c0369f9fc19a837c276093742fc9f3",
+      "rule_id": "f573fdbca8c36c0c",
+      "audit_informative_branches": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "hidden-contrast-16-b",
+      "parent": "hidden-contrast-16",
+      "query": [
+        0,
+        -1,
+        1
+      ],
+      "demos": [
+        [
+          [
+            0,
+            -2,
+            1
+          ],
+          -2
+        ],
+        [
+          [
+            -1,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            -2,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            -2,
+            0
+          ],
+          -2
+        ],
+        [
+          [
+            -1,
+            0,
+            -2
+          ],
+          -2
+        ]
+      ],
+      "status": "unique",
+      "answer": -1,
+      "consistent_behaviors": 4,
+      "family": "fresh_same_input_intervention",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "other",
+        "lt",
+        4,
+        7
+      ],
+      "audit_orbit_sha256": "f46225ce564260ffbbd8a2071052301afb2e9da98c0a4eb30d59eeb9f065e519",
+      "rule_id": "81769c6be1fc196e",
+      "audit_informative_branches": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hidden-contrast-ambiguous-01",
+      "parent": "hidden-contrast-ambiguous-01",
+      "query": [
+        -2,
+        1,
+        -2
+      ],
+      "demos": [
+        [
+          [
+            2,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            -2,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -1,
+            2,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            -1,
+            0
+          ],
+          -1
+        ]
+      ],
+      "status": "ambiguous",
+      "answer": null,
+      "consistent_behaviors": 15,
+      "family": "ambiguous",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "zero",
+        "lt",
+        2,
+        3
+      ],
+      "audit_orbit_sha256": "e9caf94e25258d55e65874f65a3af2320ae4dfaada7b98511ae55b318b2b5d97",
+      "rule_id": "5119a7b660538157",
+      "audit_informative_branches": [
+        1,
+        1
+      ],
+      "audit_second_orbit_sha256": "f424c9c6bf79d81a5e77a29fc0f06a870e7822758c09874b58ea0233d781cc93"
+    },
+    {
+      "id": "hidden-contrast-ambiguous-02",
+      "parent": "hidden-contrast-ambiguous-02",
+      "query": [
+        0,
+        2,
+        1
+      ],
+      "demos": [
+        [
+          [
+            -1,
+            -1,
+            -2
+          ],
+          -1
+        ],
+        [
+          [
+            0,
+            1,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            -1,
+            2,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            -2,
+            2
+          ],
+          -1
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          2
+        ]
+      ],
+      "status": "ambiguous",
+      "answer": null,
+      "consistent_behaviors": 11,
+      "family": "ambiguous",
+      "audit_rule": [
+        1,
+        2,
+        0,
+        "-",
+        "zero",
+        "le",
+        5,
+        3
+      ],
+      "audit_orbit_sha256": "db9728444ed22e26eafa191306cc83ac900b43cac272cb07ec453b17186146f7",
+      "rule_id": "db9728444ed22e26",
+      "audit_informative_branches": [
+        2,
+        2
+      ],
+      "audit_second_orbit_sha256": "f926efb65de457bda624d198c9c8d68f40a79d7a397339ca4914de4b863e652e"
+    },
+    {
+      "id": "hidden-contrast-ambiguous-03",
+      "parent": "hidden-contrast-ambiguous-03",
+      "query": [
+        -2,
+        0,
+        -2
+      ],
+      "demos": [
+        [
+          [
+            -2,
+            0,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            1,
+            -1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -2,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            2,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            2,
+            -2
+          ],
+          0
+        ]
+      ],
+      "status": "ambiguous",
+      "answer": null,
+      "consistent_behaviors": 15,
+      "family": "ambiguous",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "+",
+        "other",
+        "le",
+        4,
+        0
+      ],
+      "audit_orbit_sha256": "e1a3feaeaf7f7f84bba136048154d32df1ea6fdf697c6398cc6318267f11119e",
+      "rule_id": "235eccf03cc43e69",
+      "audit_informative_branches": [
+        3,
+        1
+      ],
+      "audit_second_orbit_sha256": "f67e67284d8136341d5152219b7cb1efb2c55a076659dc6db0e3d706fe9b1841"
+    },
+    {
+      "id": "hidden-contrast-ambiguous-04",
+      "parent": "hidden-contrast-ambiguous-04",
+      "query": [
+        -1,
+        -2,
+        -2
+      ],
+      "demos": [
+        [
+          [
+            -2,
+            2,
+            1
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            -1,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            -2,
+            1,
+            -1
+          ],
+          -3
+        ],
+        [
+          [
+            2,
+            2,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            2,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            2,
+            0,
+            -2
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          2
+        ]
+      ],
+      "status": "ambiguous",
+      "answer": null,
+      "consistent_behaviors": 6,
+      "family": "ambiguous",
+      "audit_rule": [
+        0,
+        1,
+        2,
+        "-",
+        "zero",
+        "le",
+        0,
+        3
+      ],
+      "audit_orbit_sha256": "e9ac49f81bb43c0525018c739814c2283cbe107ee5e8fed29e41d0de79d82b5b",
+      "rule_id": "09c02f4d2924b5a2",
+      "audit_informative_branches": [
+        1,
+        6
+      ],
+      "audit_second_orbit_sha256": "f8c020028513388bd2f02411cb7c005ef5af88d2588ba6567cb924f4e501e050"
+    },
+    {
+      "id": "hidden-contrast-contradictory-01",
+      "parent": "hidden-contrast-contradictory-01",
+      "query": [
+        2,
+        0,
+        -1
+      ],
+      "demos": [
+        [
+          [
+            0,
+            -1,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            -1,
+            0
+          ],
+          -1
+        ]
+      ],
+      "status": "contradictory",
+      "answer": null,
+      "consistent_behaviors": 0,
+      "family": "contradictory",
+      "audit_locally_possible_corruption_position": 3
+    },
+    {
+      "id": "hidden-contrast-contradictory-02",
+      "parent": "hidden-contrast-contradictory-02",
+      "query": [
+        -1,
+        -1,
+        -1
+      ],
+      "demos": [
+        [
+          [
+            -2,
+            -1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            2,
+            -1,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            2,
+            2,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            -1,
+            -1
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          1
+        ]
+      ],
+      "status": "contradictory",
+      "answer": null,
+      "consistent_behaviors": 0,
+      "family": "contradictory",
+      "audit_locally_possible_corruption_position": 2
+    },
+    {
+      "id": "hidden-contrast-contradictory-03",
+      "parent": "hidden-contrast-contradictory-03",
+      "query": [
+        -2,
+        -2,
+        2
+      ],
+      "demos": [
+        [
+          [
+            2,
+            2,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            -1,
+            2
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            -2,
+            -1
+          ],
+          4
+        ],
+        [
+          [
+            -2,
+            1,
+            -1
+          ],
+          -3
+        ],
+        [
+          [
+            0,
+            0,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            0,
+            0
+          ],
+          -1
+        ]
+      ],
+      "status": "contradictory",
+      "answer": null,
+      "consistent_behaviors": 0,
+      "family": "contradictory",
+      "audit_locally_possible_corruption_position": 3
+    },
+    {
+      "id": "hidden-contrast-contradictory-04",
+      "parent": "hidden-contrast-contradictory-04",
+      "query": [
+        0,
+        -2,
+        2
+      ],
+      "demos": [
+        [
+          [
+            -2,
+            1,
+            2
+          ],
+          3
+        ],
+        [
+          [
+            -1,
+            -1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            -1,
+            2
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            -1,
+            2,
+            -2
+          ],
+          0
+        ],
+        [
+          [
+            -2,
+            0,
+            -2
+          ],
+          -2
+        ],
+        [
+          [
+            0,
+            0,
+            -2
+          ],
+          -2
+        ]
+      ],
+      "status": "contradictory",
+      "answer": null,
+      "consistent_behaviors": 0,
+      "family": "contradictory",
+      "audit_locally_possible_corruption_position": 4
+    }
+  ]
+}

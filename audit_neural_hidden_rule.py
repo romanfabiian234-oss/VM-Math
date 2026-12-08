@@ -96,9 +96,20 @@ def run(a):
             raise ValueError(f"sealed answer differs from complete version space: {row['id']}")
         allrows.append((row,q,value,status))
     totals=defaultdict(Counter);parents=defaultdict(list);details=[]
+    group_targets=defaultdict(list)
+    for row,q,y,status in allrows:
+        group_targets[row["parent"]].append((row["id"],y))
+    evidence=defaultdict(list)
     for row,q,value,status in allrows:
+        margin=None
         if score is not None:
             t=score(model,q);pred=t["prediction"]
+            sib=group_targets[row["parent"]]
+            if len(sib)==2 and value is not None:
+                other=next((y for k,y in sib if k!=row["id"]),None)
+                if other is not None and value!=other:
+                    margin=float(t["scores"][value+7])-float(t["scores"][other+7])
+                    evidence[row["parent"]].append(margin)
         elif lookup is not None:
             pred=lookup.run(q,prior_only=a.mode=="prior")
         else:pred=None
@@ -110,13 +121,15 @@ def run(a):
                              accepted=pred is not None,false_accept=value is None and pred is not None,
                              refused=pred is None,wrong_value=value is not None and pred is not None and pred!=value)
         parents[row["parent"]].append((hit,value is not None))
-        details.append(dict(id=row["id"],parent=row["parent"],status=status,target=value,prediction=pred,exact=hit))
+        details.append(dict(id=row["id"],parent=row["parent"],status=status,target=value,prediction=pred,exact=hit,evidence_margin=margin))
     pairs={k:dict(rows=len(v),pair=len(v)==2 and all(h for h,_ in v),
                   supported_pair=len(v)==2 and all(t for _,t in v)) for k,v in parents.items()}
     timing=dict(cpu_seconds=process_time()-c)
     d=dict(mode=a.mode,seed=a.seed,results=totals,parents=pairs,
            complete_pairs=sum(v["pair"] for v in pairs.values()),
            complete_supported_pairs=sum(v["pair"] and v["supported_pair"] for v in pairs.values()),
+           exclusive_evidence_pairs=sum(len(v)==2 and all(x>0 for x in v) for v in evidence.values()),
+           eligible_evidence_pairs=sum(len(v)==2 for v in evidence.values()),
            details=details,config=meta,fixture_sha256=digest,weights_sha256=weight_sha,
            wall_seconds=perf_counter()-w,**timing)
     a.out.parent.mkdir(parents=True,exist_ok=True)
