@@ -70,9 +70,12 @@ def decimal_step(core,division,ops):
     return results
 
 
-def replay_decimal(plans,observations,offset,core,division):
-    memory=[dict(enumerate(v)) for v in observations]
-    stopped={};latest={};cache={}
+def replay_decimal(plans,observations,offset,core,division,*,constants=(),cache=None):
+    fixed={offset-len(constants)+i:v for i,v in enumerate(constants)}
+    memory=[{**dict(enumerate(v)),**fixed} for v in observations]
+    stopped={};latest={}
+    if cache is None:
+        cache={}
     for j,actions in enumerate(zip(*plans,strict=True)):
         good=[];updates=[]
         for k,(op,x,y) in enumerate(actions):
@@ -97,4 +100,6 @@ def replay_decimal(plans,observations,offset,core,division):
                 else:
                     latest[k]=value
                     memory[k][offset+j]=value
+            if len(cache)>50000:
+                cache.clear()
     return [stopped.get(k,("did_not_stop",None)) for k in range(len(plans))]

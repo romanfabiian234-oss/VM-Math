@@ -17,8 +17,8 @@ from train_constant_planner import CORE
 MANIFEST=Path(__file__).resolve().parent/"experiments/typed_quantities/manifest.json"
 
 
-def get_records(root,split):
-    info=json.loads(MANIFEST.read_text())[split]
+def get_records(root,split,manifest=MANIFEST):
+    info=json.loads(manifest.read_text())[split]
     path=root/(split+".jsonl")
     if path.stat().st_size!=info["bytes"]:
         raise ValueError("typed split byte count changed")

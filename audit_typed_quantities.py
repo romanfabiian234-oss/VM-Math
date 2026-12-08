@@ -137,7 +137,7 @@ def run(a):
         if vocab[:len(v0)]!=v0 or seed not in (None,config["seed"]):
             raise ValueError("vocabulary/seed mismatch")
         seed=config["seed"]
-        mode=config.get("typed_quantity_supervision","baseline")
+        mode=config.get("typed_surface_arm",config.get("typed_quantity_supervision","baseline"))
         if mode in out:
             raise ValueError("duplicate arm")
         d=dict(weights_sha256=sha256(path.read_bytes()).hexdigest(),config=config,external={},
@@ -155,9 +155,10 @@ def run(a):
         if mode!="baseline":
             d["sealed"]=synthetic(net,vocab,config,dev,core,division,for_replay)
         out[mode]=d
-    if set(out)!={"baseline","detached","linked"}:
+    possible={"baseline","detached","linked"} if not a.surface else {"baseline","detached","surface-v1"}
+    if set(out)!=possible:
         raise ValueError("missing comparison arm")
-    if {out[k]["config"]["typed_initial_sha256"] for k in ("detached","linked")}!={out["baseline"]["weights_sha256"]}:
+    if {out[k]["config"]["typed_initial_sha256"] for k in possible-{"baseline"}}!={out["baseline"]["weights_sha256"]}:
         raise ValueError("unequal warm start")
     return dict(panels=pins,models=out,seed=seed,asdiv_filters=filters,
                 wall_seconds=perf_counter()-start,cpu_seconds=process_time()-cpu,
@@ -169,6 +170,7 @@ if __name__=="__main__":
     for arg in ("data","gsm","svamp","asdiv"):
         p.add_argument("--"+arg,required=True,type=Path)
     p.add_argument("weights",nargs=3,type=Path)
+    p.add_argument("--surface",action="store_true")
     p.add_argument("--threads",type=int,choices=(1,2),default=2)
     p.add_argument("--arithmetic",type=Path,default=Path("checkpoints/neural-digit37-pairs.npz"))
     p.add_argument("--division",type=Path,default=Path("checkpoints/neural-division-select37.npz"))

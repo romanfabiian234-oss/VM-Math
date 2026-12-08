@@ -97,7 +97,8 @@ def run(a):
     for w in a.weights:
         obj=load_checkpoint(w)
         net,vocab,c=obj
-        k=f'{c["seed"]}:{c.get("typed_quantity_supervision","baseline")}'
+        mode=c.get("typed_surface_arm",c.get("typed_quantity_supervision","baseline"))
+        k=f'{c["seed"]}:{mode}'
         if k in result:
             raise ValueError("repeated model")
         z=evaluate(w,rows,core,d,pairs=True,offline=False,with_indices=True,batch_size=64,loaded=obj,arith_cache=cache)

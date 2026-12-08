@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from experiment_queue import atomic,lockfile,measured_cap,plan,read,valid
+from experiment_queue import atomic,deadline_policy,fits_deadline,lockfile,measured_cap,plan,read,valid
 import os
 import json
 import subprocess
@@ -43,6 +43,25 @@ class ResourceQueueTests(unittest.TestCase):
             self.assertIsNotNone(lock)
             os.close(lock)
 
+
+    def test_finish_by_keeps_job_timeout_and_reporting_reserve(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)
+            self.assertIsNone(deadline_policy(p))
+            self.assertTrue(fits_deadline({"timeout":440},None,1000))
+            atomic(p/"deadline.json",{"finish_by":"2026-12-08T23:00:00+00:00","report_reserve_seconds":300})
+            policy=deadline_policy(p)
+            deadline=policy[0]
+            self.assertTrue(fits_deadline({"timeout":440},policy,deadline-740))
+            self.assertFalse(fits_deadline({"timeout":440},policy,deadline-739))
+            self.assertFalse(fits_deadline({"timeout":20},policy,deadline))
+
+    def test_deadline_rejects_ambiguous_naive_clock(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)
+            atomic(p/"deadline.json",{"finish_by":"2026-12-08T15:00:00","report_reserve_seconds":300})
+            with self.assertRaises(ValueError):
+                deadline_policy(p)
 
     def test_measured_cap_uses_only_quality_matched_repetitions(self):
         def case(n,t,h="same"):

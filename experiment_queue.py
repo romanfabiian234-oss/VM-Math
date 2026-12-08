@@ -4,6 +4,7 @@ A declared thread limit is enforced through the child's CLI/environment.
 RSS is observed, not hard-limited by this tool; reserve enough headroom.
 """
 import argparse
+from datetime import datetime
 import fcntl
 import hashlib
 import json
@@ -43,6 +44,24 @@ def lockfile(path):
     except BlockingIOError:
         os.close(fd)
         return None
+
+
+def deadline_policy(storage):
+    path=storage/"deadline.json"
+    if not path.exists():
+        return None
+    cfg=read(path)
+    if set(cfg)!={"finish_by","report_reserve_seconds"}:
+        raise ValueError("invalid experiment deadline record")
+    end=datetime.fromisoformat(cfg["finish_by"])
+    reserve=cfg["report_reserve_seconds"]
+    if end.tzinfo is None or type(reserve) is not int or not 30<=reserve<=900:
+        raise ValueError("use a timezone-aware deadline and reporting reserve")
+    return end.timestamp(),reserve
+
+
+def fits_deadline(job,policy,now):
+    return policy is None or now+job["timeout"]+policy[1]<=policy[0]
 
 
 def available_memory():
@@ -166,6 +185,7 @@ def run(a):
 
 def run_locked(a,storage,global_dir):
     jobs=clean_jobs(read(a.manifest))
+    policy=deadline_policy(storage)
     current=storage/"queue.json"
     data=read(current) if current.exists() else {}
     if not set(data)<=set(jobs):
@@ -254,7 +274,8 @@ def run_locked(a,storage,global_dir):
         while time.monotonic()-begin<a.start_window_s:
             ready=[]
             for k,j in jobs.items():
-                if data[k]["status"]!="pending" or not all(data[q]["status"]=="complete" for q in j["needs"]):
+                if (data[k]["status"]!="pending" or not all(data[q]["status"]=="complete" for q in j["needs"])
+                        or not fits_deadline(j,policy,time.time())):
                     continue
                 observed=[v["wall_s"] for m,v in data.items()
                           if v["status"]=="complete" and "wall_s" in v
@@ -305,7 +326,11 @@ def run_locked(a,storage,global_dir):
         if not active:
             if not pending or time.monotonic()-begin>=a.start_window_s:
                 break
-            ready=any(all(data[x]["status"]=="complete" for x in jobs[k]["needs"]) for k in pending)
+            dependencies_clear=[k for k in pending if all(data[x]["status"]=="complete" for x in jobs[k]["needs"])]
+            ready=any(fits_deadline(jobs[k],policy,time.time()) for k in dependencies_clear)
+            if dependencies_clear and not ready:
+                emit("waiting_to_resume",pending=len(pending),reason="deadline_admission")
+                break
             blocked_since=blocked_since or time.monotonic()
             if not ready or time.monotonic()-blocked_since>8:
                 emit("waiting_to_resume",pending=len(pending),reason="dependencies" if not ready else "resource_reserve")

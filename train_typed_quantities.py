@@ -17,7 +17,7 @@ from learned_quantity_supervision import loss,prefix_mask
 from paired_gradient import set_domain_gradients
 from train_constant_planner import batch,prepare
 from train_paired_replay import sample
-from typed_quantity_corpus import as_tensors,compile_pairs,get_records
+from typed_quantity_corpus import MANIFEST,as_tensors,compile_pairs,get_records
 
 COEFF=.20
 
@@ -45,7 +45,7 @@ def run(a):
     if orig!=old or cfg.get("triplets")!="reconciled" or cfg.get("triplet_width",96)!=96 or (
         any(cfg.get(k) for k in ("typed_quantity_supervision","step_reading","operand_kind","support_route"))):
         raise ValueError("wrong base for matched experiment")
-    records,pin=get_records(a.data,"train")
+    records,pin=get_records(a.data,"train",getattr(a,"manifest",MANIFEST))
     seen={w for pair in records for row in pair["variants"] for w in tokens(row["text"])}
     vocab=old+sorted(seen-set(old))
     extras=compile_pairs(records,vocab)
@@ -63,6 +63,13 @@ def run(a):
     net.load_state_dict(dest)
     opt=torch.optim.AdamW(net.parameters(),lr=.00035)
     contract=make_contract(cfg,a,pin,vocab)
+    surface=getattr(a,"surface_arm",None)
+    if surface:
+        if a.arm!="detached" or a.manifest==MANIFEST:
+            raise ValueError("surface experiment requires detached matching and its own manifest")
+        contract["typed_surface_arm"]=surface
+    elif getattr(a,"manifest",MANIFEST)!=MANIFEST:
+        raise ValueError("alternate training content must declare its surface experiment")
     a.out.mkdir(parents=True,exist_ok=True)
     checkpoint=a.out/"resume.pt"
     if a.resume:
@@ -123,6 +130,8 @@ if __name__=="__main__":
     for arg in ("base","gsm","data","out"):
         p.add_argument("--"+arg,type=Path,required=True)
     p.add_argument("--arm",choices=("detached","linked"),required=True)
+    p.add_argument("--manifest",type=Path,default=MANIFEST)
+    p.add_argument("--surface-arm",choices=("surface-v1",))
     p.add_argument("--steps",type=int,default=850)
     p.add_argument("--threads",type=int,choices=(1,2),default=2)
     p.add_argument("--resume",action="store_true")
