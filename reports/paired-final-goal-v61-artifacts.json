@@ -1,0 +1,517 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--parents",
+        "216",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-active-37"
+      ],
+      "command": "train_neural_paired_final_goal_v61.py",
+      "cpu_s": 51.757829069,
+      "job": "paired-final-goal-v61-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/paired-final-goal-v61-fit-active-37-step650-optimizer.npz",
+        "sha256": "1e871e1b8c4e51a36a879b5e248d0429d79da6652e1582df48824931373046d6",
+        "size": 515170
+      },
+      "queue_peak_rss_mib": 298,
+      "queue_wall_s": 53.8755827099958,
+      "receipt": "reports/paired-final-goal-v61-fit-active-37.json.gz",
+      "receipt_sha256": "bdf4c2d99447cb53d5cf377ece2d3affaa7b13f72b848ca21a749bcc5eea62e9",
+      "weights": {
+        "path": "checkpoints/paired-final-goal-v61-fit-active-37-step650-weights.npz",
+        "sha256": "04e1cd16a279927882f7b007170ea4dcda3614984b499b3e6c8b5fa7b526121b",
+        "size": 287311
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-fresh-active-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_paired_final_goal_v61_independent.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.08199673499999993,
+      "job": "paired-final-goal-v61-fresh-active-37",
+      "queue_peak_rss_mib": 208,
+      "queue_wall_s": 1.569470333008212,
+      "receipt": "reports/paired-final-goal-v61-fresh-active-37.json.gz",
+      "receipt_sha256": "d4c1d4dbe4a6586721e4fc74c2c2963e3763a442098e17551ad21e6db8aaee9e"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "prior",
+        "--weights",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-prior-active-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.15428169800000013,
+      "job": "paired-final-goal-v61-prior-active-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.9802660240093246,
+      "receipt": "reports/paired-final-goal-v61-prior-active-37.json.gz",
+      "receipt_sha256": "9443e0f66753fe328804aafdaec23de1def9959f15bc7f50c923a9a51c2bf61a"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "external",
+        "--weights",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-external-active-37/result.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.504534053,
+      "job": "paired-final-goal-v61-external-active-37",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.3168252010073047,
+      "receipt": "reports/paired-final-goal-v61-external-active-37.json.gz",
+      "receipt_sha256": "ef7f302a63743f6c0400a7b222805b17a8d56f0fd0fd54006574137baea0a678"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--parents",
+        "216",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-detached-37"
+      ],
+      "command": "train_neural_paired_final_goal_v61.py",
+      "cpu_s": 50.483654261,
+      "job": "paired-final-goal-v61-fit-detached-37",
+      "optimizer": {
+        "path": "checkpoints/paired-final-goal-v61-fit-detached-37-step650-optimizer.npz",
+        "sha256": "1aee17c86b5908d4c42fdec8acefb7b0bbbd7c1354af92eb72cd875839bfa7ee",
+        "size": 515370
+      },
+      "queue_peak_rss_mib": 297,
+      "queue_wall_s": 52.31711355099105,
+      "receipt": "reports/paired-final-goal-v61-fit-detached-37.json.gz",
+      "receipt_sha256": "4c74d6d73caa0446716d8b18b81e962d1a64c73a3c0aba6eec40dec782ef0efb",
+      "weights": {
+        "path": "checkpoints/paired-final-goal-v61-fit-detached-37-step650-weights.npz",
+        "sha256": "ca6926b915daefdb1fd84be4e9d26b169c70bd29276afe69652278e73b6447b9",
+        "size": 287347
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-detached-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-fresh-detached-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_paired_final_goal_v61_independent.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.08400697099999999,
+      "job": "paired-final-goal-v61-fresh-detached-37",
+      "queue_peak_rss_mib": 191,
+      "queue_wall_s": 1.5727227720053634,
+      "receipt": "reports/paired-final-goal-v61-fresh-detached-37.json.gz",
+      "receipt_sha256": "8831caa0b64c9de941ca626afccb0870e7f44af825622e6304ad81aafa2212b7"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--cohort",
+        "prior",
+        "--weights",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-detached-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-prior-detached-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.145682718,
+      "job": "paired-final-goal-v61-prior-detached-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.9805396979936631,
+      "receipt": "reports/paired-final-goal-v61-prior-detached-37.json.gz",
+      "receipt_sha256": "344476909bc69c925cead495256d796d6a6593bc99f6fbf3e86ad9ceacb5f4e4"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--cohort",
+        "external",
+        "--weights",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-detached-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-external-detached-37/result.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.40038292900000005,
+      "job": "paired-final-goal-v61-external-detached-37",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.065920309003559,
+      "receipt": "reports/paired-final-goal-v61-external-detached-37.json.gz",
+      "receipt_sha256": "d82baa6acd76188e9250543b1f7ccef64fa1ac2166a408a03026e7101b28f71f"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "prior-local",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-local-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-fresh-prior-local-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_paired_final_goal_v61_independent.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.09893307600000001,
+      "job": "paired-final-goal-v61-fresh-prior-local-37",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.9349154859955888,
+      "receipt": "reports/paired-final-goal-v61-fresh-prior-local-37.json.gz",
+      "receipt_sha256": "37a86dd084f2fdaff8203571b3096bd4272113b8d06d030b8b64b496a6a041e4"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "prior-local",
+        "--seed",
+        "37",
+        "--cohort",
+        "prior",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-local-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-prior-prior-local-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.15407646799999997,
+      "job": "paired-final-goal-v61-prior-prior-local-37",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.9452451580000343,
+      "receipt": "reports/paired-final-goal-v61-prior-prior-local-37.json.gz",
+      "receipt_sha256": "d59cdfd0ad87e3fa2c67d66601c747cd5fcde23ea2cc4fa3156bedb14150cf1f"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--parents",
+        "216",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-active-83"
+      ],
+      "command": "train_neural_paired_final_goal_v61.py",
+      "cpu_s": 52.943885994,
+      "job": "paired-final-goal-v61-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/paired-final-goal-v61-fit-active-83-step650-optimizer.npz",
+        "sha256": "be099b993577edf059c6ee39d7556ca5eeb4407c60e2de426c9809466c73cd68",
+        "size": 516105
+      },
+      "queue_peak_rss_mib": 299,
+      "queue_wall_s": 55.34007193600701,
+      "receipt": "reports/paired-final-goal-v61-fit-active-83.json.gz",
+      "receipt_sha256": "ca2cd1ed83a161cf152f04ccab32c0ca3e3bd3fc7d63c7f87a71b4a9e0f19a3a",
+      "weights": {
+        "path": "checkpoints/paired-final-goal-v61-fit-active-83-step650-weights.npz",
+        "sha256": "115f18612fa8f5d41919d680463cf692aed7d7a76e6a7780f764bb673270eec6",
+        "size": 287347
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-fresh-active-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_paired_final_goal_v61_independent.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.09002533800000001,
+      "job": "paired-final-goal-v61-fresh-active-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.5745249110041186,
+      "receipt": "reports/paired-final-goal-v61-fresh-active-83.json.gz",
+      "receipt_sha256": "e404ae347c0ef3e9518d82522bbe233ece85eba813974928fb3639419b64ccc5"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "prior",
+        "--weights",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-prior-active-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.14367808599999998,
+      "job": "paired-final-goal-v61-prior-active-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.9711467629967956,
+      "receipt": "reports/paired-final-goal-v61-prior-active-83.json.gz",
+      "receipt_sha256": "769d5ec3c6e881082bc12530575a1d57cca157ac446f87e95336a106fae09d02"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "external",
+        "--weights",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-external-active-83/result.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.5217208539999998,
+      "job": "paired-final-goal-v61-external-active-83",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.4253443560010055,
+      "receipt": "reports/paired-final-goal-v61-external-active-83.json.gz",
+      "receipt_sha256": "b86926b518122974b2b6e6a85a4fce2c99045bdcf2699134f318cec1f87baa67"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--parents",
+        "216",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-detached-83"
+      ],
+      "command": "train_neural_paired_final_goal_v61.py",
+      "cpu_s": 50.591476888,
+      "job": "paired-final-goal-v61-fit-detached-83",
+      "optimizer": {
+        "path": "checkpoints/paired-final-goal-v61-fit-detached-83-step650-optimizer.npz",
+        "sha256": "db4ceae72a0484564df58fa9fd60022072fa576d921d38881dfa2a5fb89257a6",
+        "size": 514532
+      },
+      "queue_peak_rss_mib": 299,
+      "queue_wall_s": 52.340387301010196,
+      "receipt": "reports/paired-final-goal-v61-fit-detached-83.json.gz",
+      "receipt_sha256": "dc93b74e46a522dfeea6945f5267ff07969b8b85691d19b68dd8c718d740d870",
+      "weights": {
+        "path": "checkpoints/paired-final-goal-v61-fit-detached-83-step650-weights.npz",
+        "sha256": "8414c928d12d537991f0189137c6634b7b6878b9f6067b78159a23c7b0b579df",
+        "size": 287287
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-detached-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-fresh-detached-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_paired_final_goal_v61_independent.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.10293503600000009,
+      "job": "paired-final-goal-v61-fresh-detached-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.5568162979907356,
+      "receipt": "reports/paired-final-goal-v61-fresh-detached-83.json.gz",
+      "receipt_sha256": "aaff45f5b5b225ed1a29dff8eec18704344c3fd492218355e8dffe29d0d1f919"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--cohort",
+        "prior",
+        "--weights",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-detached-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-prior-detached-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.125789559,
+      "job": "paired-final-goal-v61-prior-detached-83",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.9457069349882659,
+      "receipt": "reports/paired-final-goal-v61-prior-detached-83.json.gz",
+      "receipt_sha256": "32e30c9f7905e87de22a866f36e5240b701d5a3f05d74bd555c24cbbaed07c23"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--cohort",
+        "external",
+        "--weights",
+        "../vm-math-neural-state/paired-final-goal-v61-fit-detached-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-external-detached-83/result.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.44810707400000016,
+      "job": "paired-final-goal-v61-external-detached-83",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.329468766998616,
+      "receipt": "reports/paired-final-goal-v61-external-detached-83.json.gz",
+      "receipt_sha256": "ec8aaeed2493c42f25d215675bddb45c1ca44b4d814ff4c0044c005a8626aefe"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "prior-local",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-local-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-fresh-prior-local-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_paired_final_goal_v61_independent.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.11666429000000011,
+      "job": "paired-final-goal-v61-fresh-prior-local-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.975400395996985,
+      "receipt": "reports/paired-final-goal-v61-fresh-prior-local-83.json.gz",
+      "receipt_sha256": "aaf44c76b02d1bea92305267b6fa59185b0932325f020dfee0d4182f23ceebd5"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "prior-local",
+        "--seed",
+        "83",
+        "--cohort",
+        "prior",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-local-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-prior-prior-local-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json"
+      ],
+      "command": "audit_paired_final_goal_v61.py",
+      "cpu_s": 0.138041941,
+      "job": "paired-final-goal-v61-prior-prior-local-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.9436298179934965,
+      "receipt": "reports/paired-final-goal-v61-prior-prior-local-83.json.gz",
+      "receipt_sha256": "5c24b4d79e1acd36cebc70a79c3b90897a8109bd79a63f4e6803b1fe179afa63"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "paired-final-goal-v61",
+        "--out",
+        "../vm-math-neural-state/paired-final-goal-v61-checkpoint-verify/result.json",
+        "--arms",
+        "active",
+        "detached"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.24840107200000006,
+      "job": "paired-final-goal-v61-checkpoint-verify",
+      "queue_peak_rss_mib": 203,
+      "queue_wall_s": 2.0148143480037106,
+      "receipt": "reports/paired-final-goal-v61-checkpoint-verify.json.gz",
+      "receipt_sha256": "e2b8cb8cad8390d609eaec2f5cac1fa3486d0376f60bf8faa16762d6fdc367d7"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

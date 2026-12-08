@@ -1,0 +1,555 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-active-37"
+      ],
+      "command": "train_neural_lexical_calibrated_goal_v62.py",
+      "cpu_s": 36.180715975,
+      "job": "lexical-calibrated-goal-v62-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/lexical-calibrated-goal-v62-fit-active-37-step650-optimizer.npz",
+        "sha256": "117947e51ed93d83acc27e2d6c7acfa0ba8c54d09bc1471402d51bf118617889",
+        "size": 513053
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 38.368072646000655,
+      "receipt": "reports/lexical-calibrated-goal-v62-fit-active-37.json.gz",
+      "receipt_sha256": "e61870f35611327a7f889fe0ea8fda9129d6b6de6c3287ee4279cf4e8f8f6b3f",
+      "weights": {
+        "path": "checkpoints/lexical-calibrated-goal-v62-fit-active-37-step650-weights.npz",
+        "sha256": "9ac7c2e0604a085ff36eae2cd55efda448beb323e5b723df06592b37fdcbd991",
+        "size": 288355
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fresh-active-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_lexical_calibrated_goal_v62_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.09415605100000013,
+      "job": "lexical-calibrated-goal-v62-fresh-active-37",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 2.0426362510042964,
+      "receipt": "reports/lexical-calibrated-goal-v62-fresh-active-37.json.gz",
+      "receipt_sha256": "a6197f1405dada769ec0d49b0594b7858d5316e4ce5fccc01bede05d5e470eaf"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "prior",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-prior-active-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.130364441,
+      "job": "lexical-calibrated-goal-v62-prior-active-37",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.9095076100056758,
+      "receipt": "reports/lexical-calibrated-goal-v62-prior-active-37.json.gz",
+      "receipt_sha256": "c80458f901a48aab4d16b1c8b4aa99be476cdbefbb1d52298e9598ecbcf5c3bd"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "paraphrase",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-paraphrase-active-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_paired_final_goal_v61_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.11930772200000006,
+      "job": "lexical-calibrated-goal-v62-paraphrase-active-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.9042088889982551,
+      "receipt": "reports/lexical-calibrated-goal-v62-paraphrase-active-37.json.gz",
+      "receipt_sha256": "d0b0c76d723087ad9dac17ad87d01ebaabc013f251295f1061e272f7f017ca4c"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "external",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-external-active-37/result.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.44834021600000007,
+      "job": "lexical-calibrated-goal-v62-external-active-37",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.3825857040064875,
+      "receipt": "reports/lexical-calibrated-goal-v62-external-active-37.json.gz",
+      "receipt_sha256": "fbe50deda616d8ed631eb3ec16f64910bfe0bda7473869ef0971c1103a4356e9"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-detached-37"
+      ],
+      "command": "train_neural_lexical_calibrated_goal_v62.py",
+      "cpu_s": 35.765011578,
+      "job": "lexical-calibrated-goal-v62-fit-detached-37",
+      "optimizer": {
+        "path": "checkpoints/lexical-calibrated-goal-v62-fit-detached-37-step650-optimizer.npz",
+        "sha256": "fc8a4dfdad1ab12686dda24c8aac2cb03aeb58721dac72ac7163441ad90fdfe1",
+        "size": 513049
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 38.163616321005975,
+      "receipt": "reports/lexical-calibrated-goal-v62-fit-detached-37.json.gz",
+      "receipt_sha256": "7c9f86f7f827fca845bc44a787cec6d4a461f68d5d29e26ed39f5e046f672ecc",
+      "weights": {
+        "path": "checkpoints/lexical-calibrated-goal-v62-fit-detached-37-step650-weights.npz",
+        "sha256": "38d111532c605d3e7a7507e785963e18ba218e8467182f0d4cab1a6a1ccfa1e8",
+        "size": 288315
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-detached-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fresh-detached-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_lexical_calibrated_goal_v62_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.12344415499999983,
+      "job": "lexical-calibrated-goal-v62-fresh-detached-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.5408227449952392,
+      "receipt": "reports/lexical-calibrated-goal-v62-fresh-detached-37.json.gz",
+      "receipt_sha256": "3683bff75537ad5894c859177aa034bf475466101aae10900237fe6e6352f548"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--cohort",
+        "prior",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-detached-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-prior-detached-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.188310011,
+      "job": "lexical-calibrated-goal-v62-prior-detached-37",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.9675485339976149,
+      "receipt": "reports/lexical-calibrated-goal-v62-prior-detached-37.json.gz",
+      "receipt_sha256": "8c8258d06c6ef98b566fd1a4e301b9dee3a92b53586215f9ae2d079b6b47f46c"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--cohort",
+        "paraphrase",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-detached-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-paraphrase-detached-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_paired_final_goal_v61_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.10654592099999993,
+      "job": "lexical-calibrated-goal-v62-paraphrase-detached-37",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.8893654049898032,
+      "receipt": "reports/lexical-calibrated-goal-v62-paraphrase-detached-37.json.gz",
+      "receipt_sha256": "ce42e46282502e8d8ee305f822c14c6250d6eb70fb00ec2f8e67d2fbd1ac2795"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--cohort",
+        "external",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-detached-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-external-detached-37/result.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.483851974,
+      "job": "lexical-calibrated-goal-v62-external-detached-37",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.36786415700044,
+      "receipt": "reports/lexical-calibrated-goal-v62-external-detached-37.json.gz",
+      "receipt_sha256": "bf37f86dd34688f093155460fcb9903ba318f6a4711f588926ac4552d5ad3a83"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "prior-local",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-local-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fresh-prior-local-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_lexical_calibrated_goal_v62_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.08859783799999987,
+      "job": "lexical-calibrated-goal-v62-fresh-prior-local-37",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.9043199230072787,
+      "receipt": "reports/lexical-calibrated-goal-v62-fresh-prior-local-37.json.gz",
+      "receipt_sha256": "15100b6c2a43c4b541abccbd0149669f7145dd27f3e65bc25bc0611c659077c3"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-active-83"
+      ],
+      "command": "train_neural_lexical_calibrated_goal_v62.py",
+      "cpu_s": 36.655226660000004,
+      "job": "lexical-calibrated-goal-v62-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/lexical-calibrated-goal-v62-fit-active-83-step650-optimizer.npz",
+        "sha256": "fed0cb8813994b3ec8ee6790812bf3cc5035699ae166b6634dad7cce3adee48e",
+        "size": 512504
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 38.8148440829973,
+      "receipt": "reports/lexical-calibrated-goal-v62-fit-active-83.json.gz",
+      "receipt_sha256": "b56b4f1edac422317e25d0305f4d001b58043b709857084f23d25620c8fe8cb1",
+      "weights": {
+        "path": "checkpoints/lexical-calibrated-goal-v62-fit-active-83-step650-weights.npz",
+        "sha256": "a59398c6731d5a4445ff33f2e196027e0d5842e108f7052a5d6817ebbecbcc29",
+        "size": 288237
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fresh-active-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_lexical_calibrated_goal_v62_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.1084781250000002,
+      "job": "lexical-calibrated-goal-v62-fresh-active-83",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 2.0413140910095535,
+      "receipt": "reports/lexical-calibrated-goal-v62-fresh-active-83.json.gz",
+      "receipt_sha256": "4fb686c750e12faab399b0601a6592c98b02d74420cd035763c9362cb216f5db"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "prior",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-prior-active-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.18947717399999986,
+      "job": "lexical-calibrated-goal-v62-prior-active-83",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 2.0408963860099902,
+      "receipt": "reports/lexical-calibrated-goal-v62-prior-active-83.json.gz",
+      "receipt_sha256": "42327170b5772ff3c775a1feaefd3dd49c1eea2fc33b8cfafc8a644d8d15e0cc"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "paraphrase",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-paraphrase-active-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_paired_final_goal_v61_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.12830459100000002,
+      "job": "lexical-calibrated-goal-v62-paraphrase-active-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 1.9628169189963955,
+      "receipt": "reports/lexical-calibrated-goal-v62-paraphrase-active-83.json.gz",
+      "receipt_sha256": "5bde7766e6eaee2343eee5aa50c6b4771118e1e1e88f721832432fe917412382"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "external",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-external-active-83/result.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.5052360499999999,
+      "job": "lexical-calibrated-goal-v62-external-active-83",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.3741256249923026,
+      "receipt": "reports/lexical-calibrated-goal-v62-external-active-83.json.gz",
+      "receipt_sha256": "736aea9717f0526d8c69fe9fba0e59c99baebded101a3c33523b5892aa2a8b9a"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-detached-83"
+      ],
+      "command": "train_neural_lexical_calibrated_goal_v62.py",
+      "cpu_s": 35.117448867,
+      "job": "lexical-calibrated-goal-v62-fit-detached-83",
+      "optimizer": {
+        "path": "checkpoints/lexical-calibrated-goal-v62-fit-detached-83-step650-optimizer.npz",
+        "sha256": "90cfa8fd8c4b8d23fb784102e9b5b278e680c20f3c3ae77afd143d5ec0486b1d",
+        "size": 512562
+      },
+      "queue_peak_rss_mib": 293,
+      "queue_wall_s": 37.0871083039965,
+      "receipt": "reports/lexical-calibrated-goal-v62-fit-detached-83.json.gz",
+      "receipt_sha256": "f5d111fd1c3373f1a304a22464452cc64888b9be62ff8f8ff6a8c7f9d81c8725",
+      "weights": {
+        "path": "checkpoints/lexical-calibrated-goal-v62-fit-detached-83-step650-weights.npz",
+        "sha256": "0a96c55190ba491ddccce90a1d7e66f7f5e71f5a26e4d41604bec306135e4c7a",
+        "size": 288266
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-detached-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fresh-detached-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_lexical_calibrated_goal_v62_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.09308105499999986,
+      "job": "lexical-calibrated-goal-v62-fresh-detached-83",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.9801750119950157,
+      "receipt": "reports/lexical-calibrated-goal-v62-fresh-detached-83.json.gz",
+      "receipt_sha256": "11bb9507d547a11f5577fcb8a67be481325d4999d7a2a74fd68d254c776697f8"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--cohort",
+        "prior",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-detached-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-prior-detached-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_final_action_clause_v58_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.12599770700000001,
+      "job": "lexical-calibrated-goal-v62-prior-detached-83",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 2.088605322991498,
+      "receipt": "reports/lexical-calibrated-goal-v62-prior-detached-83.json.gz",
+      "receipt_sha256": "74d9f8a8a45234e8b2c7b6275b3069a36f3782878a2d62760fe9de09f674f934"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--cohort",
+        "paraphrase",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-detached-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-paraphrase-detached-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_paired_final_goal_v61_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.0872205319999999,
+      "job": "lexical-calibrated-goal-v62-paraphrase-detached-83",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 2.00105077700573,
+      "receipt": "reports/lexical-calibrated-goal-v62-paraphrase-detached-83.json.gz",
+      "receipt_sha256": "fbdb12d4116fc3f5619ddb2f5b3ad47c3c6d98798caa005153c67223cf6010c0"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--cohort",
+        "external",
+        "--weights",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fit-detached-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-external-detached-83/result.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.42185235099999985,
+      "job": "lexical-calibrated-goal-v62-external-detached-83",
+      "queue_peak_rss_mib": 216,
+      "queue_wall_s": 2.0632950800063554,
+      "receipt": "reports/lexical-calibrated-goal-v62-external-detached-83.json.gz",
+      "receipt_sha256": "87c79d6e44a7ece72a2d2f0564a3e043fa4f88b6a14bac4002ec1017759a8310"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "prior-local",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/final-action-clause-v58-fit-local-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-fresh-prior-local-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_lexical_calibrated_goal_v62_independent.json"
+      ],
+      "command": "audit_lexical_calibrated_goal_v62.py",
+      "cpu_s": 0.09885403399999992,
+      "job": "lexical-calibrated-goal-v62-fresh-prior-local-83",
+      "queue_peak_rss_mib": 210,
+      "queue_wall_s": 1.9803052219940582,
+      "receipt": "reports/lexical-calibrated-goal-v62-fresh-prior-local-83.json.gz",
+      "receipt_sha256": "9c3ecc290f4ddcc43c323e7dd042bb90564b28e83c8b3e0c197a3f2a827bfe17"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "lexical-calibrated-goal-v62",
+        "--out",
+        "../vm-math-neural-state/lexical-calibrated-goal-v62-checkpoint-verify/result.json",
+        "--arms",
+        "active",
+        "detached"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.24158493400000003,
+      "job": "lexical-calibrated-goal-v62-checkpoint-verify",
+      "queue_peak_rss_mib": 204,
+      "queue_wall_s": 2.001875999994809,
+      "receipt": "reports/lexical-calibrated-goal-v62-checkpoint-verify.json.gz",
+      "receipt_sha256": "47af714aebcf3721505ceb7e3a810d335aa23a2b4a35378054a1f2447913e539"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}
