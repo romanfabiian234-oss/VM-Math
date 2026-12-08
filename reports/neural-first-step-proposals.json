@@ -1,0 +1,54 @@
+{
+  "test_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "results": [
+    {
+      "seed": 37,
+      "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178",
+      "counts": {
+        "cases": 922,
+        "op_match": 527,
+        "greedy": 167,
+        "joint1": 50,
+        "joint2": 73,
+        "joint4": 107,
+        "four_rescues_greedy": 73
+      },
+      "excluded": {
+        "new_unexplained_operand": 158,
+        "unexpected_numeric_form": 92,
+        "last_result_differs": 68,
+        "reference_mismatch": 27,
+        "annotation_budget": 18,
+        "question_operand_budget": 10,
+        "unused_calculation": 14,
+        "non_arithmetic_annotation": 7,
+        "scope": 3
+      }
+    },
+    {
+      "seed": 83,
+      "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0",
+      "counts": {
+        "cases": 922,
+        "op_match": 532,
+        "greedy": 182,
+        "joint1": 47,
+        "joint2": 73,
+        "joint4": 111,
+        "four_rescues_greedy": 67
+      },
+      "excluded": {
+        "new_unexplained_operand": 158,
+        "unexpected_numeric_form": 92,
+        "last_result_differs": 68,
+        "reference_mismatch": 27,
+        "annotation_budget": 18,
+        "question_operand_budget": 10,
+        "unused_calculation": 14,
+        "non_arithmetic_annotation": 7,
+        "scope": 3
+      }
+    }
+  ],
+  "caveat": "gold labels used only offline; a first-action match is not a correct whole program or answer"
+}
