@@ -96,6 +96,8 @@ def verify(source, result):
     Source accepts an exact augmented matrix of ints/Fractions/rational strings
     or the original tuple of packed NumPy sign/numerator/denominator registers.
     The gauss record and arithmetic streams must be complete and in order.
+    Optional early promotions widen at the start of their named operation;
+    unlike a reactive promotion, they need not be justified by an overflow.
     Result status is checked, not used as an oracle for constructing a path.
     """
     try:
@@ -115,10 +117,22 @@ def _verify(source, result):
     records = sequence(result["records"], size*(size+1), "state journal")
     arithmetic = sequence(result["arithmetic"], size*size+1, "arithmetic journal")
     promotions = sequence(result["promotions"], 1, "promotions")
-    width = integer(promotions[0][3]) if promotions else final_width
+    early = sequence(result.get("early_promotions", ()), 1, "early promotions")
+    need(len(promotions)+len(early) <= 1, "multiple width decisions")
+    decisions = promotions or early
+    if decisions:
+        choice = sequence(decisions[0], 5, "width decision")
+        need(len(choice) == 5, "wrong width decision shape")
+        col, stage, row, lo, hi = choice
+        need(0 <= integer(col) < size and 0 <= integer(row) < size
+             and stage in ("normalize", "eliminate"), "bad width decision coordinates")
+        width = integer(lo)
+        need(width < integer(hi) == final_width, "bad width decision bounds")
+    else:
+        width = final_width
     need(1 <= width <= final_width <= 30 and packed_width in (None, width), "inconsistent widths")
     need(all(q is None or fits(q, width) for row in a for q in row), "literal exceeds input width")
-    ri = ai = pi = wi = 0
+    ri = ai = pi = wi = ei = 0
     columns = []
 
     def compare_state(value):
@@ -134,7 +148,8 @@ def _verify(source, result):
         ri += 1
 
     def complete():
-        need((ri, ai, pi, wi) == (len(records), len(arithmetic), len(pivots), len(promotions)),
+        need((ri, ai, pi, wi, ei) ==
+             (len(records), len(arithmetic), len(pivots), len(promotions), len(early)),
              "unexpected journal suffix")
         need(width == final_width, "final width mismatch")
         need(tuple(result["pivot_columns"]) == tuple(columns), "pivot columns differ")
@@ -150,7 +165,19 @@ def _verify(source, result):
                     final_status=status)
 
     def step(col, stage, row, values):
-        nonlocal ai, wi, width
+        nonlocal ai, wi, ei, width
+        if ei < len(early) and tuple(early[ei][:3]) == (col, stage, row):
+            _, _, _, lo, hi = early[ei]
+            need(integer(lo) == width and width < integer(hi) == final_width,
+                 "invalid early promotion")
+            # All live registers were already verified in the old width.
+            # Left-padding the unsigned magnitudes/denominators with zero
+            # preserves their exact rational values (and leaves signs alone).
+            # Subsequent arithmetic traces and snapshots must use the new width.
+            need(all(fits(q, width) for line in a for q in line),
+                 "early promotion would extend an invalid live register")
+            width = integer(hi)
+            ei += 1
         while True:
             need(ai < len(arithmetic), f"missing arithmetic for {stage} {col}:{row}")
             c, k, i, codes, stages, entries = arithmetic[ai]

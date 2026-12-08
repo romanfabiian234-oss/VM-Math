@@ -22,7 +22,8 @@ def _readonly_array(value):
     return np.frombuffer(value.tobytes(), dtype=value.dtype).reshape(value.shape)
 
 
-def gauss(s, n, d, b, ar, select, *, promote_to=None, state_select=None, pivot_prefix=()):
+def gauss(s, n, d, b, ar, select, *, promote_to=None, state_select=None, pivot_prefix=(),
+          precision_select=None, operation_observer=None):
     """Solve one typed N×N system (2 <= N <= 6) without a scalar oracle.
 
     The caller's select(eligible, unit) gets independent boolean vectors, with
@@ -36,7 +37,14 @@ def gauss(s, n, d, b, ar, select, *, promote_to=None, state_select=None, pivot_p
     and masks, after any earlier promotions and before the pivot operation.
     pivot_prefix is a contiguous sequence of row decisions starting at column
     zero (including -1 for skipped columns). Decisions are replayed from the
-    original inputs through the same arithmetic and guards, without callbacks.
+    original inputs through the same arithmetic and guards, without calling
+    either pivot selector on those columns.
+    precision_select(phase, col, row, width, cap, s, n, d) may request early
+    zero-padding, strictly by returning a boolean. It sees the packed operand
+    lanes of a new operation only when width < cap. The observer
+    (phase, col, row, width, s, n, d, codes) sees the packed inputs and lane
+    statuses of every attempt, including reactive retries. Both see immutable
+    copies; early promotions are recorded separately from reactive promotions.
     """
     if (not all(isinstance(z, np.ndarray) for z in (s, n, d))
             or n.ndim != 3 or not 2 <= n.shape[0] <= 6
@@ -49,6 +57,8 @@ def gauss(s, n, d, b, ar, select, *, promote_to=None, state_select=None, pivot_p
     size, cells, width = n.shape
     if state_select is not None and not callable(state_select):
         raise ValueError("invalid stateful pivot selector")
+    if any(fn is not None and not callable(fn) for fn in (precision_select, operation_observer)):
+        raise ValueError("invalid precision hook")
     if not isinstance(pivot_prefix, (tuple, list)) or len(pivot_prefix) > size:
         raise ValueError("invalid contiguous pivot prefix")
     pivot_prefix = tuple(pivot_prefix)
@@ -63,20 +73,41 @@ def gauss(s, n, d, b, ar, select, *, promote_to=None, state_select=None, pivot_p
     out = dict(status="pending", width=width, pivots=[], records=[], arithmetic=[],
                failure=None, calls=0, final=None, rank=None, augmented_rank=None,
                pivot_columns=[], free_columns=None, free_variables=None,
-               witness=None, contradiction=None, promotions=[])
+               witness=None, contradiction=None, promotions=[], early_promotions=[])
 
     def fail(status, *where):
         out.update(status=status, failure=where)
         return out
 
-    def promote(codes,col,stage,row):
+    def widen(log, col, stage, row):
         nonlocal n,d,width
-        if not (width<cap and np.any(codes==-3) and np.all((codes==1)|(codes==-3))):
-            return False
-        out["promotions"].append((col,stage,row,width,cap))
+        out[log].append((col,stage,row,width,cap))
         n,d=pad(n,cap),pad(d,cap)
         width=cap;out["width"]=width
+
+    def promote(codes,col,stage,row):
+        if not (width<cap and np.any(codes==-3) and np.all((codes==1)|(codes==-3))):
+            return False
+        widen("promotions",col,stage,row)
         return True
+
+    def early(stage, col, row, s_lane, n_lane, d_lane):
+        if precision_select is None or width >= cap:
+            return False
+        choice = precision_select(stage, col, row, width, cap, *(
+            _readonly_array(x) for x in (s_lane, n_lane, d_lane)
+        ))
+        if not isinstance(choice, (bool, np.bool_)):
+            raise ValueError("precision selector must return a boolean")
+        if choice:
+            widen("early_promotions", col, stage, row)
+        return choice
+
+    def observe(stage, col, row, s_lane, n_lane, d_lane, codes):
+        if operation_observer is not None:
+            operation_observer(stage, col, row, width, *(
+                _readonly_array(x) for x in (s_lane, n_lane, d_lane, codes)
+            ))
 
     invalid = np.argwhere(~presence(d.reshape(-1, width), t).reshape(size, cells).astype(bool))
     if len(invalid):
@@ -116,9 +147,12 @@ def gauss(s, n, d, b, ar, select, *, promote_to=None, state_select=None, pivot_p
                 sr = np.stack((s[rank], np.repeat(s[rank, col], cells)), axis=1)
                 nr = np.stack((n[rank], np.repeat(n[rank, col:col+1], cells, axis=0)), axis=1)
                 dr = np.stack((d[rank], np.repeat(d[rank, col:col+1], cells, axis=0)), axis=1)
+                if early("normalize", col, rank, sr, nr, dr):
+                    continue
                 res, codes, stages, trace, calls = _work_row(sr, nr, dr, ((3, 0, 1),), b, ar)
                 out["calls"] += calls
                 out["arithmetic"].append((col, "normalize", rank, codes.copy(), stages.copy(), trace))
+                observe("normalize", col, rank, sr, nr, dr, codes)
                 if not promote(codes,col,"normalize",rank):break
             if not (codes == 1).all():
                 cell = int(np.flatnonzero(codes != 1)[0])
@@ -133,9 +167,12 @@ def gauss(s, n, d, b, ar, select, *, promote_to=None, state_select=None, pivot_p
                 sr = np.stack((s[target], np.repeat(s[target, col], cells), s[rank]), axis=1)
                 nr = np.stack((n[target], np.repeat(n[target, col:col+1], cells, axis=0), n[rank]), axis=1)
                 dr = np.stack((d[target], np.repeat(d[target, col:col+1], cells, axis=0), d[rank]), axis=1)
+                if early("eliminate", col, target, sr, nr, dr):
+                    continue
                 res, codes, stages, trace, calls = _work_row(sr, nr, dr, ((2, 1, 2), (1, 0, 3)), b, ar)
                 out["calls"] += calls
                 out["arithmetic"].append((col, "eliminate", target, codes.copy(), stages.copy(), trace))
+                observe("eliminate", col, target, sr, nr, dr, codes)
                 if not promote(codes,col,"eliminate",target):break
             if not (codes == 1).all():
                 cell = int(np.flatnonzero(codes != 1)[0])
