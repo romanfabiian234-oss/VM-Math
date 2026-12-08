@@ -1,0 +1,71 @@
+{
+  "attributed_cpu": {
+    "attributed_complete": 2679,
+    "counted_cpu_seconds": 46547.319,
+    "note": "Only matching completed results with explicit in-process CPU seconds; excludes jobs without metrics, failed or replaced attempts, external tools and all Dots quota.",
+    "omitted": {
+      "cpu_exceeds_attribution_bound": 3,
+      "failed_jobs_not_attributed": 123,
+      "no_explicit_cpu_seconds": 41
+    },
+    "queue_counts": {
+      "complete": 2723,
+      "failed": 123
+    },
+    "utc_window": [
+      "2026-12-08T04:50:39Z",
+      "2026-12-08T23:00:00Z"
+    ]
+  },
+  "observed_at_utc": "2026-12-08T22:45:54.033910Z",
+  "scope": "Queue records only. No active jobs at this observation. Not an account quota or measure of continuous agent availability.",
+  "script_classes": {
+    "audit_*": {
+      "complete": 1805,
+      "failed": 64,
+      "last_attempt_wall_s": 14955.238
+    },
+    "other": {
+      "complete": 189,
+      "failed": 15,
+      "last_attempt_wall_s": 5589.086
+    },
+    "train_*": {
+      "complete": 595,
+      "failed": 37,
+      "last_attempt_wall_s": 24465.044
+    },
+    "verify_*": {
+      "complete": 134,
+      "failed": 7,
+      "last_attempt_wall_s": 2302.315
+    }
+  },
+  "snapshot": {
+    "commit": "ffa13096bc139e4e26ca23464e22b7165eed4f83",
+    "gate": true,
+    "receipt": "immutable-suite-v91-final-2244.json.gz",
+    "receipt_sha256": "1454ed7f628e36418ba2b70bc3076af108ae344379f8572e9119e782a139b444",
+    "tests": 1115
+  },
+  "wall": {
+    "job_counts": {
+      "complete": 2723,
+      "failed": 123
+    },
+    "known_interval_sum_seconds": 47311.683,
+    "known_interval_union_seconds": 25462.338,
+    "max_individual_sampled_rss_mib": 527,
+    "note": "Completed snapshot intervals only; may miss interrupted attempts. Interval seconds are not CPU seconds, agent active time, or account usage.",
+    "peak_concurrent_observed": 2,
+    "skipped_records": {
+      "not_entirely_in_window_or_bad_clock": 46,
+      "unfinished_or_missing_clock": 74
+    },
+    "sum_child_wall_when_available": 47211.033,
+    "utc_window": [
+      "2026-12-08T04:50:39Z",
+      "2026-12-08T23:00:00Z"
+    ]
+  }
+}
