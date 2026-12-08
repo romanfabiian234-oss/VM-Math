@@ -203,6 +203,11 @@ def run(a):
     if a.lexical:
         test.update(new_names=ledger_pairs(92641,320,(3,4,5,6),names=True),
                     new_phrases=ledger_pairs(92641,320,(3,4,5,6),phrases=True))
+    if a.factor_study:
+        test.update(fresh_recomposition=ledger_pairs(
+            66213,320,(3,4,5,6),names=True,phrases=True,structural=True,matched_atoms=True,recomposed=True),
+            long_fresh_recomposition=ledger_pairs(
+            66214,320,(9,10,11,12),names=True,phrases=True,structural=True,matched_atoms=True,recomposed=True))
     if a.role_study:
         test.update(structural=ledger_pairs(18267,320,(3,4,5,6),names=True,phrases=True,structural=True),
                     long_structural=ledger_pairs(51298,320,(9,10,11,12),names=True,phrases=True,structural=True))
@@ -210,13 +215,24 @@ def run(a):
     if any(seen.intersection(p[0].body for p in q) for q in test.values()):
         raise ValueError("train/evaluation overlap")
     voc=vocabulary(train,reserve_entities=a.lexical)
-    net=SignLedger(len(voc),a.mode=="contextual",role_heads=a.role_study)
+    if a.factor_study:
+        from factored_neural_ledger import FactoredLedger
+        net=FactoredLedger(voc,a.factor_study=="factor")
+        lookup=set(voc)|FIXTURE_NAMES
+        for k in ("fresh_recomposition","long_fresh_recomposition"):
+            if any(x not in lookup and not x.isdigit() for pair in test[k] for r in pair
+                   for x in split_words(r.body+" "+r.ask)):
+                raise ValueError("unmatched vocabulary in known-atom panel")
+    else:
+        net=SignLedger(len(voc),a.mode=="contextual",role_heads=a.role_study)
     opt=torch.optim.AdamW(net.parameters(),lr=.001)
     cfg=dict(mode=a.mode,seed=a.seed,batch=a.batch,version=1,training_panel=seal(train))
     if a.lexical:
         cfg.update(lexical=True,canonical_names=a.canonical_names)
     if a.role_study:
         cfg.update(role_study=a.role_study,aux_weight=.35 if a.role_study=="aux" else 0)
+    if a.factor_study:
+        cfg.update(factor_study=a.factor_study)
     a.out.mkdir(parents=True,exist_ok=True)
     loc=a.out/"resume.pt"
     start_step=0
@@ -282,6 +298,7 @@ if __name__=="__main__":
     p.add_argument("--batch",type=int,default=24)
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--lexical",action="store_true")
+    p.add_argument("--factor-study",choices=("shortcut","factor"))
     p.add_argument("--role-study",choices=("control","aux"))
     p.add_argument("--resume",action="store_true")
     p.add_argument("--canonical-names",action="store_true")
@@ -294,4 +311,6 @@ if __name__=="__main__":
         p.error("canonical names require the matched lexical study")
     if a.role_study and not (a.canonical_names and a.mode=="contextual"):
         p.error("role study requires contextual canonical inputs")
+    if a.factor_study and a.role_study!="aux":
+        p.error("factored comparison requires role supervision for both arms")
     run(a)

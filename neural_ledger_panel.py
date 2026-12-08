@@ -17,11 +17,13 @@ class LedgerQuestion:
     intent:int=field(default=-100,repr=False,compare=False)
 
 
-def ledger_pairs(seed,n,n_events,*,names=False,phrases=False,diverse=False,structural=False,matched_atoms=False):
+def ledger_pairs(seed,n,n_events,*,names=False,phrases=False,diverse=False,structural=False,matched_atoms=False,recomposed=False):
     if structural and not phrases:
         raise ValueError("structural panel requires held phrases")
     if matched_atoms and not structural:
         raise ValueError("known-atom panel requires held structure")
+    if recomposed and not matched_atoms:
+        raise ValueError("recomposed stories require known atoms")
     r=Random(seed)
     families=[]
     seen=set()
@@ -59,6 +61,11 @@ def ledger_pairs(seed,n,n_events,*,names=False,phrases=False,diverse=False,struc
                          if v is None else
                          (f"From {u}, {x} {thing} were delivered to {v}.",
                           f"The {x} {thing} that {v} received were from {u}."))
+            if recomposed:
+                options=((f"At the start, the stock of {u} held {x} {thing}.",)
+                         if v is None else
+                         (f"To {v}, {u} gave {x} {thing} out of the stock.",
+                          f"{v} took from {u} a shipment of {x} {thing}."))
             if diverse and not phrases:
                 extra=((f"{u} owned an opening supply of {x} {thing}.",
                         f"{x} {thing} belonged to {u} at the start.")
@@ -105,6 +112,10 @@ def ledger_pairs(seed,n,n_events,*,names=False,phrases=False,diverse=False,struc
                 asks=(f"For {person}, work out the total {thing} remaining in stock now?",
                       f"For {person}, how many {thing} arrived?",
                       f"For {person}, count how many {thing} were sent away?")
+            if recomposed:
+                asks=(f"Count the {thing} that {person} does have in stock now?",
+                      f"Work out how many {thing} were delivered to {person}.",
+                      f"How many {thing} were taken out of the supply of {person}?")
             question=asks[mode]
             if diverse and not phrases:
                 extra=(f"Work out the supply of {thing} remaining for {person}.",
