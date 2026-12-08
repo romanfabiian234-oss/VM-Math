@@ -55,7 +55,7 @@ def run(a):
     return dict(rows=240, planner_batches=10, batch_size=24, forced_unroll_steps=LIMIT,
                 repeats=5,threads=2,operation="planner forward only, no tokenization or arithmetic",
                 process_peak_rss_mib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,
-                models=[dict(sha256=sha256(p.read_bytes()).hexdigest(),architecture=cfg.get("joint_operands",cfg.get("attention_passes","gru")),
+                models=[dict(sha256=sha256(p.read_bytes()).hexdigest(),architecture=cfg.get("triplets",cfg.get("joint_operands",cfg.get("attention_passes","gru"))),
                            runs_seconds=x,median_milliseconds_per_question=1000*statistics.median(x)/240)
                         for p,(_,_,cfg),x in zip(a.weights,models,elapsed,strict=True)])
 

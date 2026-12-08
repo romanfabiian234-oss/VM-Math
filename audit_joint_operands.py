@@ -88,7 +88,9 @@ def run(data,weights,*,oracle_length=False):
                 gold=truth.gather(-1,top)
                 n=int(used.sum())
                 permits=a[used]==op[used]
-                candidate_counts.update(actions=n,top1=int(gold[:,0].sum()),
+                decoded=b[used]*output[3].shape[-1]+c[used]
+                picked=truth.gather(-1,decoded[:,None]).squeeze(-1)
+                candidate_counts.update(actions=n,top1=int(picked.sum()),
                                          top5=int(gold.any(-1).sum()),
                                          top5_with_operation=int((gold.any(-1)&permits).sum()))
             strict=selected(l,b)&selected(r,c)

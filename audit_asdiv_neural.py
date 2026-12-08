@@ -36,7 +36,8 @@ def verified_rows(path,gsm):
         try:
             expected=number(m[1])
             l,r=formula.split("=",1)
-            x,y=execute(parse(l),Q),execute(parse(r),Q)
+            left=parse(l)
+            x,y=execute(left,Q),execute(parse(r),Q)
             inventory=literals(body,ask)
         except (Unsupported,ArithmeticError,ValueError):
             counts["unsupported_annotation"]+=1
@@ -57,7 +58,9 @@ def verified_rows(path,gsm):
             counts["duplicate_ASDiv_family"]+=1
             continue
         seen.add(tag)
-        result.append(dict(question=phrase,answer=f"#### {expected}"))
+        binary=[value for kind,value in left if kind=="binary"]
+        result.append(dict(question=phrase,answer=f"#### {expected}",
+                           steps=len(binary),last_op=binary[-1] if binary else "literal"))
     counts["scored"]=len(result)
     return result,counts
 
@@ -76,8 +79,17 @@ def run(a):
     scores=[evaluate(w,rows,core,ranking,with_indices=True,arith_cache=used) for w in a.weights]
     answers=[score.pop("verified_indices")["neural"] for score in scores]
     if answers:
+        groups={
+            "one_operation":{i for i,row in enumerate(rows) if row["steps"]==1},
+            "multiple_operations":{i for i,row in enumerate(rows) if row["steps"]>1},
+        }
+        for op,name in (("+","addition"),("-","subtraction"),("*","multiplication"),("/","division")):
+            groups["last_"+name]={i for i,row in enumerate(rows) if row["last_op"]==op}
         for score,correct in zip(scores,answers,strict=True):
             score["paired_against_first"]=paired_changes(answers[0],correct)
+            truth=set(correct)
+            score["strata"]={k:{"rows":len(ids),"correct":len(ids&truth)}
+                             for k,ids in groups.items()}
     return dict(source_sha256=PIN,source_filters=checks,models=scores,
                 wall_seconds=time.perf_counter()-start)
 
