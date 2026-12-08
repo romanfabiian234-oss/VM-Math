@@ -1,0 +1,354 @@
+[
+  {
+    "id": "inverse-lang-cf-01-a",
+    "parent": "inverse-lang-cf-01",
+    "family": "rate_time",
+    "text": "The enamel booth coats 4 badges per minute. The enamel booth worked for 6 minutes today. The timer did not include setup. How many badges did the enamel booth coat today?",
+    "roles": [
+      "4 badges per minute",
+      "6 minutes"
+    ],
+    "equation": "4*6=x",
+    "answer": "24",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-cf-01-b",
+    "parent": "inverse-lang-cf-01",
+    "family": "rate_time",
+    "text": "The enamel booth coats 4 badges per minute. The powder booth worked for 6 minutes today. The timer did not include setup. How many badges did the enamel booth coat today?",
+    "roles": [
+      "4 badges per minute",
+      "6 minutes"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_binding"
+  },
+  {
+    "id": "inverse-lang-cf-02-a",
+    "parent": "inverse-lang-cf-02",
+    "family": "rate_time",
+    "text": "The orchard sorter handled 24 quinces during the morning run. The morning run lasted 8 minutes. The packing table was not used. How many quinces per minute did the sorter handle during the morning run?",
+    "roles": [
+      "24 quinces",
+      "8 minutes"
+    ],
+    "equation": "24/8=x",
+    "answer": "3",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-cf-02-b",
+    "parent": "inverse-lang-cf-02",
+    "family": "rate_time",
+    "text": "The orchard sorter handled 24 quinces during the morning run. The evening run lasted 8 minutes. The packing table was not used. How many quinces per minute did the sorter handle during the morning run?",
+    "roles": [
+      "24 quinces",
+      "8 minutes"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_binding"
+  },
+  {
+    "id": "inverse-lang-cf-03-a",
+    "parent": "inverse-lang-cf-03",
+    "family": "rate_time",
+    "text": "The blue arm bundles 3 hoses per minute. It must complete 27 hoses for the depot. The depot order is assigned to the blue arm. How many minutes does the depot order take on the assigned arm?",
+    "roles": [
+      "27 hoses",
+      "3 hoses per minute"
+    ],
+    "equation": "3*x=27",
+    "answer": "9",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-cf-03-b",
+    "parent": "inverse-lang-cf-03",
+    "family": "rate_time",
+    "text": "The blue arm bundles 3 hoses per minute. It must complete 27 hoses for the depot. The depot order is assigned to the white arm. How many minutes does the depot order take on the assigned arm?",
+    "roles": [
+      "27 hoses",
+      "3 hoses per minute"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_binding"
+  },
+  {
+    "id": "inverse-lang-cf-04-a",
+    "parent": "inverse-lang-cf-04",
+    "family": "rate_time",
+    "text": "A cement cart unloads 28 pavers in the east yard. Its shift in the east yard included 7 minutes of unloading. The gates were not closed during either shift. What was its unloading rate in pavers per minute in the east yard?",
+    "roles": [
+      "28 pavers",
+      "7 minutes"
+    ],
+    "equation": "28/7=x",
+    "answer": "4",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-cf-04-b",
+    "parent": "inverse-lang-cf-04",
+    "family": "rate_time",
+    "text": "A cement cart unloads 28 pavers in the east yard. Its shift in the west yard included 7 minutes of unloading. The gates were not closed during either shift. What was its unloading rate in pavers per minute in the east yard?",
+    "roles": [
+      "28 pavers",
+      "7 minutes"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_binding"
+  },
+  {
+    "id": "inverse-lang-cf-05-a",
+    "parent": "inverse-lang-cf-05",
+    "family": "equal_output",
+    "text": "The manual frame stretches 3 canvases per hour and ran for 10 hours. The powered frame ran for 6 hours. Both produced the same number that day. No canvas tore. How many canvases per hour did the powered frame stretch that day?",
+    "roles": [
+      "3 canvases per hour",
+      "10 hours",
+      "6 hours"
+    ],
+    "equation": "6*x=3*10",
+    "answer": "5",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-cf-05-b",
+    "parent": "inverse-lang-cf-05",
+    "family": "equal_output",
+    "text": "The manual frame stretches 3 canvases per hour and ran for 10 hours. The powered frame ran for 6 hours. Both produced the same number the previous day. No canvas tore. How many canvases per hour did the powered frame stretch that day?",
+    "roles": [
+      "3 canvases per hour",
+      "10 hours",
+      "6 hours"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_binding"
+  },
+  {
+    "id": "inverse-lang-cf-06-a",
+    "parent": "inverse-lang-cf-06",
+    "family": "equal_output",
+    "text": "South and north workshops produced equal numbers of emblems this month. South produced 6 emblems per day for 5 days. North logged 10 days on this month's job. How many emblems per day did north produce this month?",
+    "roles": [
+      "6 emblems per day",
+      "5 days",
+      "10 days"
+    ],
+    "equation": "10*x=6*5",
+    "answer": "3",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-cf-06-b",
+    "parent": "inverse-lang-cf-06",
+    "family": "equal_output",
+    "text": "South and north workshops produced equal numbers of emblems this month. South produced 6 emblems per day for 5 days. North logged 10 days on last month's job alone, not this month's. How many emblems per day did north produce this month?",
+    "roles": [
+      "6 emblems per day",
+      "5 days",
+      "10 days"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_binding"
+  },
+  {
+    "id": "inverse-lang-cf-07-a",
+    "parent": "inverse-lang-cf-07",
+    "family": "equal_output",
+    "text": "The slow cutter makes 4 mats per minute and took 9 minutes in trial A. The fast cutter took 6 minutes in trial B. Trial B produced as many mats as trial A. What was the fast cutter's rate in mats per minute in trial B?",
+    "roles": [
+      "4 mats per minute",
+      "9 minutes",
+      "6 minutes"
+    ],
+    "equation": "6*x=4*9",
+    "answer": "6",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-cf-07-b",
+    "parent": "inverse-lang-cf-07",
+    "family": "equal_output",
+    "text": "The slow cutter makes 4 mats per minute and took 9 minutes in trial A. The fast cutter took 6 minutes in trial B. Trial B produced as many mats as an earlier unrelated run, not trial A. What was the fast cutter's rate in mats per minute in trial B?",
+    "roles": [
+      "4 mats per minute",
+      "9 minutes",
+      "6 minutes"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_binding"
+  },
+  {
+    "id": "inverse-lang-cf-08-a",
+    "parent": "inverse-lang-cf-08",
+    "family": "equal_output",
+    "text": "The small crane lifts 5 beams per hour. It lifted beams for 12 hours in the first shift. The larger crane lifted the same number in the second shift. The larger crane recorded 8 hours of lift time in the second shift. How many beams per hour did the larger crane lift in the second shift?",
+    "roles": [
+      "5 beams per hour",
+      "12 hours",
+      "8 hours"
+    ],
+    "equation": "8*x=5*12",
+    "answer": "15/2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-cf-08-b",
+    "parent": "inverse-lang-cf-08",
+    "family": "equal_output",
+    "text": "The small crane lifts 5 beams per hour. It lifted beams for 12 hours in the first shift. The larger crane lifted the same number in the second shift. The larger crane recorded 8 hours of lift time in the first shift only, not the second. How many beams per hour did the larger crane lift in the second shift?",
+    "roles": [
+      "5 beams per hour",
+      "12 hours",
+      "8 hours"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_binding"
+  },
+  {
+    "id": "inverse-lang-cf-09-a",
+    "parent": "inverse-lang-cf-09",
+    "family": "parallel_rates",
+    "text": "The east conveyor moves 4 cases per minute. The west conveyor moves 7 cases per minute. Both conveyors ran together for 6 minutes in the shipment. The label printer was not on. How many cases did they move together for the shipment?",
+    "roles": [
+      "4 cases per minute",
+      "7 cases per minute",
+      "6 minutes"
+    ],
+    "equation": "x=(4+7)*6",
+    "answer": "66",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-cf-09-b",
+    "parent": "inverse-lang-cf-09",
+    "family": "parallel_rates",
+    "text": "The east conveyor moves 4 cases per minute. The west conveyor moves 7 cases per minute. Both conveyors ran together for 6 minutes in the rehearsal. The label printer was not on. How many cases did they move together for the shipment?",
+    "roles": [
+      "4 cases per minute",
+      "7 cases per minute",
+      "6 minutes"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_binding"
+  },
+  {
+    "id": "inverse-lang-cf-10-a",
+    "parent": "inverse-lang-cf-10",
+    "family": "parallel_rates",
+    "text": "The green loom turns out 2 scarves per hour, and the gold loom turns out 5 scarves per hour. Both looms have to work together on the main order. A count of 28 scarves belongs to the main order. How many hours will the looms need together for the main order?",
+    "roles": [
+      "2 scarves per hour",
+      "5 scarves per hour",
+      "28 scarves"
+    ],
+    "equation": "(2+5)*x=28",
+    "answer": "4",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-cf-10-b",
+    "parent": "inverse-lang-cf-10",
+    "family": "parallel_rates",
+    "text": "The green loom turns out 2 scarves per hour, and the gold loom turns out 5 scarves per hour. Both looms have to work together on the main order. A count of 28 scarves belongs to the display order rather than the main order. How many hours will the looms need together for the main order?",
+    "roles": [
+      "2 scarves per hour",
+      "5 scarves per hour",
+      "28 scarves"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_binding"
+  },
+  {
+    "id": "inverse-lang-cf-11-a",
+    "parent": "inverse-lang-cf-11",
+    "family": "parallel_rates",
+    "text": "A steel scoop sorts 3 shells per second, and a brass scoop sorts 8 shells per second. Both sorted different shells together for 5 seconds in the public demonstration. A third scoop was not used. How many shells did the two scoops sort together in the public demonstration?",
+    "roles": [
+      "3 shells per second",
+      "8 shells per second",
+      "5 seconds"
+    ],
+    "equation": "x=(3+8)*5",
+    "answer": "55",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-cf-11-b",
+    "parent": "inverse-lang-cf-11",
+    "family": "parallel_rates",
+    "text": "A steel scoop sorts 3 shells per second, and a brass scoop sorts 8 shells per second. Both sorted different shells together for 5 seconds in the practice run, not the public demonstration. A third scoop was not used. How many shells did the two scoops sort together in the public demonstration?",
+    "roles": [
+      "3 shells per second",
+      "8 shells per second",
+      "5 seconds"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_binding"
+  },
+  {
+    "id": "inverse-lang-cf-12-a",
+    "parent": "inverse-lang-cf-12",
+    "family": "parallel_rates",
+    "text": "The first crew harvests 4 melons per hour and the second harvests 6 melons per hour. Both crews are scheduled to work together on the east plot. The count of 25 melons is for the east plot. How many hours must they work together to harvest the fruit on the east plot?",
+    "roles": [
+      "4 melons per hour",
+      "6 melons per hour",
+      "25 melons"
+    ],
+    "equation": "(4+6)*x=25",
+    "answer": "5/2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-cf-12-b",
+    "parent": "inverse-lang-cf-12",
+    "family": "parallel_rates",
+    "text": "The first crew harvests 4 melons per hour and the second harvests 6 melons per hour. Both crews are scheduled to work together on the east plot. The count of 25 melons is for the west plot only, not the east plot. How many hours must they work together to harvest the fruit on the east plot?",
+    "roles": [
+      "4 melons per hour",
+      "6 melons per hour",
+      "25 melons"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_binding"
+  }
+]

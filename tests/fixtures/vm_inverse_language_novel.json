@@ -1,0 +1,412 @@
+[
+  {
+    "id": "inverse-lang-novel-01-a",
+    "parent": "inverse-lang-novel-01",
+    "family": "rate_time",
+    "text": "The press imprinted 28 coasters in 7 minutes of steady production. Its setup occupied 3 minutes before production began. What was the production rate in coasters per minute?",
+    "roles": [
+      "28 coasters",
+      "7 minutes"
+    ],
+    "equation": "28/7=x",
+    "answer": "4",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-01-b",
+    "parent": "inverse-lang-novel-01",
+    "family": "rate_time",
+    "text": "Once production begins, the press imprints 4 coasters per minute. It then runs without interruption for 7 minutes. Setup took 3 minutes beforehand. How many coasters does the press imprint during production?",
+    "roles": [
+      "4 coasters per minute",
+      "7 minutes"
+    ],
+    "equation": "4*7=x",
+    "answer": "28",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-02-a",
+    "parent": "inverse-lang-novel-02",
+    "family": "rate_time",
+    "text": "A drying rack releases 18 tiles in 9 seconds when the gate opens. In a prior test the warning light stayed on for 4 seconds; that was not part of this run. How many tiles per second does the rack release?",
+    "roles": [
+      "18 tiles",
+      "9 seconds"
+    ],
+    "equation": "18/9=x",
+    "answer": "2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-02-b",
+    "parent": "inverse-lang-novel-02",
+    "family": "rate_time",
+    "text": "The rack releases 2 tiles per second. It spends 4 seconds waiting before the gate opens. How many seconds of actual release are needed to send 18 tiles out?",
+    "roles": [
+      "18 tiles",
+      "2 tiles per second"
+    ],
+    "equation": "2*x=18",
+    "answer": "9",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-03-a",
+    "parent": "inverse-lang-novel-03",
+    "family": "rate_time",
+    "text": "The orchard crew collected 30 baskets in 12 hours at a steady pace. No baskets were gathered during the separate 5 hours of equipment repair. What was the collection rate in baskets per hour?",
+    "roles": [
+      "30 baskets",
+      "12 hours"
+    ],
+    "equation": "30/12=x",
+    "answer": "5/2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-03-b",
+    "parent": "inverse-lang-novel-03",
+    "family": "rate_time",
+    "text": "During active picking the orchard crew collects 3 baskets per hour. They stop for 2 hours, then pick for 8 hours at that same pace. How many baskets do they collect during those active picking hours?",
+    "roles": [
+      "3 baskets per hour",
+      "8 hours"
+    ],
+    "equation": "3*8=x",
+    "answer": "24",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-04-a",
+    "parent": "inverse-lang-novel-04",
+    "family": "rate_time",
+    "text": "A kiln finishes 21 bricks in 6 hours at a steady throughput. The settings sheet originally allowed 10 hours, but the run ended earlier. How many bricks per hour did the kiln finish in the actual run?",
+    "roles": [
+      "21 bricks",
+      "6 hours"
+    ],
+    "equation": "21/6=x",
+    "answer": "7/2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-04-b",
+    "parent": "inverse-lang-novel-04",
+    "family": "rate_time",
+    "text": "The kiln now finishes 4 bricks per hour. A discarded work order listed 30 bricks; the current order contains 22 bricks. How many hours of production does the current order require?",
+    "roles": [
+      "22 bricks",
+      "4 bricks per hour"
+    ],
+    "equation": "4*x=22",
+    "answer": "11/2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-05-a",
+    "parent": "inverse-lang-novel-05",
+    "family": "equal_output",
+    "text": "Two dispensers each released the same number of beads in separate trials. The brass one took 8 seconds at 3 beads per second. The steel one took 6 seconds. How many beads per second did the steel dispenser release?",
+    "roles": [
+      "3 beads per second",
+      "8 seconds",
+      "6 seconds"
+    ],
+    "equation": "6*x=3*8",
+    "answer": "4",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-05-b",
+    "parent": "inverse-lang-novel-05",
+    "family": "equal_output",
+    "text": "The steel dispenser ran for 6 seconds at 5 beads per second. A brass dispenser took 8 seconds to release the same number. What was the brass dispenser's rate in beads per second?",
+    "roles": [
+      "5 beads per second",
+      "6 seconds",
+      "8 seconds"
+    ],
+    "equation": "8*x=5*6",
+    "answer": "15/4",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-06-a",
+    "parent": "inverse-lang-novel-06",
+    "family": "equal_output",
+    "text": "One crew installed a set of shutters in 10 days, working at 6 shutters per day. A second crew installed an equal number in 15 days. How many shutters per day did the second crew install?",
+    "roles": [
+      "6 shutters per day",
+      "10 days",
+      "15 days"
+    ],
+    "equation": "15*x=6*10",
+    "answer": "4",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-06-b",
+    "parent": "inverse-lang-novel-06",
+    "family": "equal_output",
+    "text": "Crew B worked at 4 shutters per day for 15 days. Crew A took 10 days to install the same number. An older project for Crew A took 18 days, but covered another building. What was Crew A's rate in shutters per day on this job?",
+    "roles": [
+      "4 shutters per day",
+      "15 days",
+      "10 days"
+    ],
+    "equation": "10*x=4*15",
+    "answer": "6",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-07-a",
+    "parent": "inverse-lang-novel-07",
+    "family": "equal_output",
+    "text": "The north washer cleaned a load in 12 minutes. The south washer cleaned an equal load in 8 minutes at 3 aprons per minute. How many aprons per minute did the north washer clean?",
+    "roles": [
+      "3 aprons per minute",
+      "8 minutes",
+      "12 minutes"
+    ],
+    "equation": "12*x=3*8",
+    "answer": "2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-07-b",
+    "parent": "inverse-lang-novel-07",
+    "family": "equal_output",
+    "text": "The north washer worked at 5 aprons per minute for 12 minutes. The south washer finished the same number in 8 minutes of washing after an extra 2 minutes of filling. How many aprons per minute did the south washer clean while washing?",
+    "roles": [
+      "5 aprons per minute",
+      "12 minutes",
+      "8 minutes"
+    ],
+    "equation": "8*x=5*12",
+    "answer": "15/2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-08-a",
+    "parent": "inverse-lang-novel-08",
+    "family": "equal_output",
+    "text": "The old roaster baked at 6 pretzels per minute for 7 minutes. Its replacement made the same batch size in 9 minutes. A spare oven was off the whole time. What was the replacement's output in pretzels per minute?",
+    "roles": [
+      "6 pretzels per minute",
+      "7 minutes",
+      "9 minutes"
+    ],
+    "equation": "9*x=6*7",
+    "answer": "14/3",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-08-b",
+    "parent": "inverse-lang-novel-08",
+    "family": "equal_output",
+    "text": "The replacement roaster baked at 4 pretzels per minute for 9 minutes. The old roaster baked the same number in 7 minutes after 3 minutes of preheating. How many pretzels per minute did the old roaster bake, excluding preheating?",
+    "roles": [
+      "4 pretzels per minute",
+      "9 minutes",
+      "7 minutes"
+    ],
+    "equation": "7*x=4*9",
+    "answer": "36/7",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-09-a",
+    "parent": "inverse-lang-novel-09",
+    "family": "parallel_rates",
+    "text": "One mill grinds 3 sacks per hour and another grinds 5 sacks per hour. Both run together for 7 hours. A retired mill could grind 2 sacks per hour but is unplugged. How many sacks do the working mills grind together?",
+    "roles": [
+      "3 sacks per hour",
+      "5 sacks per hour",
+      "7 hours"
+    ],
+    "equation": "x=(3+5)*7",
+    "answer": "56",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-09-b",
+    "parent": "inverse-lang-novel-09",
+    "family": "parallel_rates",
+    "text": "A retired mill remains unplugged. The two working mills grind 3 sacks per hour and 5 sacks per hour. How many hours must they grind together to finish 28 sacks?",
+    "roles": [
+      "3 sacks per hour",
+      "5 sacks per hour",
+      "28 sacks"
+    ],
+    "equation": "(3+5)*x=28",
+    "answer": "7/2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-10-a",
+    "parent": "inverse-lang-novel-10",
+    "family": "parallel_rates",
+    "text": "One chute sends 6 pebbles per second down a slide; a second sends 8 pebbles per second. They run together for 5 seconds. How many pebbles reach the slide while both operate?",
+    "roles": [
+      "6 pebbles per second",
+      "8 pebbles per second",
+      "5 seconds"
+    ],
+    "equation": "x=(6+8)*5",
+    "answer": "70",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-10-b",
+    "parent": "inverse-lang-novel-10",
+    "family": "parallel_rates",
+    "text": "The two chutes send 6 pebbles per second and 8 pebbles per second onto the slide. A posted target of 21 pebbles was discarded; the actual target is 28 pebbles. How many seconds do the chutes need together to reach the actual target?",
+    "roles": [
+      "6 pebbles per second",
+      "8 pebbles per second",
+      "28 pebbles"
+    ],
+    "equation": "(6+8)*x=28",
+    "answer": "2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-11-a",
+    "parent": "inverse-lang-novel-11",
+    "family": "parallel_rates",
+    "text": "A mural team consists of two crews doing different stretches of wall at 2 panels per day and 7 panels per day. They work together for 4 days. How many panels do the crews complete together?",
+    "roles": [
+      "2 panels per day",
+      "7 panels per day",
+      "4 days"
+    ],
+    "equation": "x=(2+7)*4",
+    "answer": "36",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-11-b",
+    "parent": "inverse-lang-novel-11",
+    "family": "parallel_rates",
+    "text": "Two mural crews work together at 2 panels per day and 7 panels per day. They need to complete 27 panels. The game room separately needs 15 panels and is not part of this job. How many days do the crews need together for the job?",
+    "roles": [
+      "2 panels per day",
+      "7 panels per day",
+      "27 panels"
+    ],
+    "equation": "(2+7)*x=27",
+    "answer": "3",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-12-a",
+    "parent": "inverse-lang-novel-12",
+    "family": "parallel_rates",
+    "text": "The red and green lathes cut different pieces at 4 spindles per hour and 9 spindles per hour. The lathes work together for 6 hours, without a pause. How many spindles do they cut altogether?",
+    "roles": [
+      "4 spindles per hour",
+      "9 spindles per hour",
+      "6 hours"
+    ],
+    "equation": "x=(4+9)*6",
+    "answer": "78",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-12-b",
+    "parent": "inverse-lang-novel-12",
+    "family": "parallel_rates",
+    "text": "The red and green lathes work together at 4 spindles per hour and 9 spindles per hour. How many hours do they need to cut 26 spindles if both stay on?",
+    "roles": [
+      "4 spindles per hour",
+      "9 spindles per hour",
+      "26 spindles"
+    ],
+    "equation": "(4+9)*x=26",
+    "answer": "2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-novel-control-01",
+    "parent": "inverse-lang-novel-control-01",
+    "family": "control",
+    "text": "The press that imprints key rings was retired; it used to finish 6 key rings per minute. A different press ran today for 8 minutes, but its rate is not recorded. How many key rings did the new press imprint today?",
+    "roles": [
+      "6 key rings per minute",
+      "8 minutes"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_target_rate"
+  },
+  {
+    "id": "inverse-lang-novel-control-02",
+    "parent": "inverse-lang-novel-control-02",
+    "family": "control",
+    "text": "Two pottery wheels make 3 cups per hour and 5 cups per hour when switched on. They were in the studio for 9 hours, but nobody logged how long they were switched on. How many cups did the wheels actually make while operating together?",
+    "roles": [
+      "3 cups per hour",
+      "5 cups per hour",
+      "9 hours"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_active_time"
+  },
+  {
+    "id": "inverse-lang-novel-control-03",
+    "parent": "inverse-lang-novel-control-03",
+    "family": "control",
+    "text": "The spinner ran continuously at 0 ribbons per minute. How many minutes would it take at that rate to make 18 ribbons?",
+    "roles": [
+      "0 ribbons per minute",
+      "18 ribbons"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "inconsistent_zero_rate"
+  },
+  {
+    "id": "inverse-lang-novel-control-04",
+    "parent": "inverse-lang-novel-control-04",
+    "family": "control",
+    "text": "One of two feeders moved 12 corks in its own trial. One trial lasted 6 seconds and the other lasted 8 seconds; each feeder kept the same speed as the other, but the sheet never says which trial moved the stated count. How many corks did the other trial move?",
+    "roles": [
+      "12 corks",
+      "6 seconds",
+      "8 seconds"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "ambiguous_role"
+  }
+]

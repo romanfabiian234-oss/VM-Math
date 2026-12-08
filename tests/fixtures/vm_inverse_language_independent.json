@@ -1,0 +1,413 @@
+[
+  {
+    "id": "inverse-lang-held-01-a",
+    "parent": "inverse-lang-held-01",
+    "family": "rate_time",
+    "text": "At a steady pace, the bindery finishes 24 journals in 8 hours. What is its output in journals per hour?",
+    "roles": [
+      "24 journals",
+      "8 hours"
+    ],
+    "equation": "24/8=x",
+    "answer": "3",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-01-b",
+    "parent": "inverse-lang-held-01",
+    "family": "rate_time",
+    "text": "The same bindery keeps a steady pace of 3 journals per hour. How many journals does it finish in 8 hours?",
+    "roles": [
+      "3 journals per hour",
+      "8 hours"
+    ],
+    "equation": "3*8=x",
+    "answer": "24",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-02-a",
+    "parent": "inverse-lang-held-02",
+    "family": "rate_time",
+    "text": "A pump transfers 18 gallons in 6 minutes without changing speed. How many gallons per minute does it transfer?",
+    "roles": [
+      "18 gallons",
+      "6 minutes"
+    ],
+    "equation": "18/6=x",
+    "answer": "3",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-02-b",
+    "parent": "inverse-lang-held-02",
+    "family": "rate_time",
+    "text": "A pump transfers water at 3 gallons per minute. How many minutes will it take to transfer 18 gallons?",
+    "roles": [
+      "18 gallons",
+      "3 gallons per minute"
+    ],
+    "equation": "3*x=18",
+    "answer": "6",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-03-a",
+    "parent": "inverse-lang-held-03",
+    "family": "rate_time",
+    "text": "In 12 minutes, a wrapping station finishes 30 parcels at a uniform pace. How many parcels per minute does it wrap?",
+    "roles": [
+      "30 parcels",
+      "12 minutes"
+    ],
+    "equation": "30/12=x",
+    "answer": "5/2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-03-b",
+    "parent": "inverse-lang-held-03",
+    "family": "rate_time",
+    "text": "A wrapping station runs at 3 parcels per minute. How many parcels can it wrap in 7 minutes at that pace?",
+    "roles": [
+      "3 parcels per minute",
+      "7 minutes"
+    ],
+    "equation": "x=3*7",
+    "answer": "21",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-04-a",
+    "parent": "inverse-lang-held-04",
+    "family": "rate_time",
+    "text": "A scanner feeds 21 pages in 6 seconds, with no change of speed. How many pages per second does it feed?",
+    "roles": [
+      "21 pages",
+      "6 seconds"
+    ],
+    "equation": "21/6=x",
+    "answer": "7/2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-04-b",
+    "parent": "inverse-lang-held-04",
+    "family": "rate_time",
+    "text": "A scanner runs at 4 pages per second. How many seconds does it take to feed 22 pages? A partial second is allowed.",
+    "roles": [
+      "22 pages",
+      "4 pages per second"
+    ],
+    "equation": "4*x=22",
+    "answer": "11/2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-05-a",
+    "parent": "inverse-lang-held-05",
+    "family": "equal_output",
+    "text": "The older scanner takes 9 minutes and the replacement takes 6 minutes to scan the same packet. The older scanner processes 4 pages per minute. How many pages per minute does the replacement process?",
+    "roles": [
+      "4 pages per minute",
+      "9 minutes",
+      "6 minutes"
+    ],
+    "equation": "x*6=4*9",
+    "answer": "6",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-05-b",
+    "parent": "inverse-lang-held-05",
+    "family": "equal_output",
+    "text": "The replacement scanner takes 6 minutes and works at 8 pages per minute. The older scanner takes 9 minutes to scan the same packet. How many pages per minute does the older scanner process?",
+    "roles": [
+      "8 pages per minute",
+      "6 minutes",
+      "9 minutes"
+    ],
+    "equation": "x*9=8*6",
+    "answer": "16/3",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-06-a",
+    "parent": "inverse-lang-held-06",
+    "family": "equal_output",
+    "text": "Lane A took 12 minutes to load a batch of crates; lane B took 8 minutes to load an equal batch. Lane A loaded 6 crates per minute. How many crates per minute did lane B load?",
+    "roles": [
+      "6 crates per minute",
+      "12 minutes",
+      "8 minutes"
+    ],
+    "equation": "8*x=6*12",
+    "answer": "9",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-06-b",
+    "parent": "inverse-lang-held-06",
+    "family": "equal_output",
+    "text": "Lane A took 12 minutes to load a batch of crates; lane B took 8 minutes to load an equal batch. Lane B loaded 5 crates per minute. How many crates per minute did lane A load?",
+    "roles": [
+      "5 crates per minute",
+      "8 minutes",
+      "12 minutes"
+    ],
+    "equation": "12*x=5*8",
+    "answer": "10/3",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-07-a",
+    "parent": "inverse-lang-held-07",
+    "family": "equal_output",
+    "text": "The west line labels a batch in 10 minutes. The east line labels the same number in 15 minutes at 8 bottles per minute. How many bottles per minute does the west line label?",
+    "roles": [
+      "8 bottles per minute",
+      "15 minutes",
+      "10 minutes"
+    ],
+    "equation": "10*x=8*15",
+    "answer": "12",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-07-b",
+    "parent": "inverse-lang-held-07",
+    "family": "equal_output",
+    "text": "At 9 bottles per minute, the west line labels a batch in 10 minutes. The east line takes 15 minutes to label the same number. How many bottles per minute does the east line label?",
+    "roles": [
+      "9 bottles per minute",
+      "10 minutes",
+      "15 minutes"
+    ],
+    "equation": "15*x=9*10",
+    "answer": "6",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-08-a",
+    "parent": "inverse-lang-held-08",
+    "family": "equal_output",
+    "text": "One tap fills a tank in 11 seconds at 6 liters per second. Another fills the same tank in 9 seconds. How many liters per second does the second tap supply?",
+    "roles": [
+      "6 liters per second",
+      "11 seconds",
+      "9 seconds"
+    ],
+    "equation": "9*x=6*11",
+    "answer": "22/3",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-08-b",
+    "parent": "inverse-lang-held-08",
+    "family": "equal_output",
+    "text": "Two taps fill the same tank in separate trials. The first took 11 seconds. The second supplied 4 liters per second for 9 seconds. How many liters per second did the first tap supply?",
+    "roles": [
+      "4 liters per second",
+      "9 seconds",
+      "11 seconds"
+    ],
+    "equation": "11*x=4*9",
+    "answer": "36/11",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-09-a",
+    "parent": "inverse-lang-held-09",
+    "family": "parallel_rates",
+    "text": "A small tap provides 2 liters per minute and a large tap provides 3 liters per minute. Both run together for 8 minutes. How many liters flow out in total?",
+    "roles": [
+      "2 liters per minute",
+      "3 liters per minute",
+      "8 minutes"
+    ],
+    "equation": "x=(2+3)*8",
+    "answer": "40",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-09-b",
+    "parent": "inverse-lang-held-09",
+    "family": "parallel_rates",
+    "text": "The small tap supplies 2 liters per minute and the large tap supplies 3 liters per minute. How many minutes must they run together to provide 22 liters?",
+    "roles": [
+      "2 liters per minute",
+      "3 liters per minute",
+      "22 liters"
+    ],
+    "equation": "(2+3)*x=22",
+    "answer": "22/5",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-10-a",
+    "parent": "inverse-lang-held-10",
+    "family": "parallel_rates",
+    "text": "One packaging line seals 4 bags per minute, and another seals 8 bags per minute. Both lines operate together for 6 minutes. How many bags do they seal together?",
+    "roles": [
+      "4 bags per minute",
+      "8 bags per minute",
+      "6 minutes"
+    ],
+    "equation": "x=(4+8)*6",
+    "answer": "72",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-10-b",
+    "parent": "inverse-lang-held-10",
+    "family": "parallel_rates",
+    "text": "The packaging lines seal 4 bags per minute and 8 bags per minute, respectively. Together, how many minutes would they take to seal 30 bags?",
+    "roles": [
+      "4 bags per minute",
+      "8 bags per minute",
+      "30 bags"
+    ],
+    "equation": "(4+8)*x=30",
+    "answer": "5/2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-11-a",
+    "parent": "inverse-lang-held-11",
+    "family": "parallel_rates",
+    "text": "At a busy desk, one printer produces 6 pages per minute and another produces 9 pages per minute. They run together for 7 minutes. How many pages do the printers produce altogether?",
+    "roles": [
+      "6 pages per minute",
+      "9 pages per minute",
+      "7 minutes"
+    ],
+    "equation": "(6+9)*7=x",
+    "answer": "105",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-11-b",
+    "parent": "inverse-lang-held-11",
+    "family": "parallel_rates",
+    "text": "The desk has printers that produce 6 pages per minute and 9 pages per minute. If they start together, how many minutes will it take them to produce 24 pages?",
+    "roles": [
+      "6 pages per minute",
+      "9 pages per minute",
+      "24 pages"
+    ],
+    "equation": "24=(6+9)*x",
+    "answer": "8/5",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-12-a",
+    "parent": "inverse-lang-held-12",
+    "family": "parallel_rates",
+    "text": "Two robots move different bins onto a belt at 3 bins per second and 5 bins per second. They move bins together for 4 seconds. How many bins reach the belt?",
+    "roles": [
+      "3 bins per second",
+      "5 bins per second",
+      "4 seconds"
+    ],
+    "equation": "x=(3+5)*4",
+    "answer": "32",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-held-12-b",
+    "parent": "inverse-lang-held-12",
+    "family": "parallel_rates",
+    "text": "The robots move different bins at 3 bins per second and 5 bins per second. Working together, how many seconds would it take to put 28 bins onto the belt?",
+    "roles": [
+      "3 bins per second",
+      "5 bins per second",
+      "28 bins"
+    ],
+    "equation": "(3+5)*x=28",
+    "answer": "7/2",
+    "status": "unique",
+    "reason": null
+  },
+  {
+    "id": "inverse-lang-control-01",
+    "parent": "inverse-lang-control-01",
+    "family": "control",
+    "text": "A feeder operates at 0 envelopes per minute and has to feed 12 envelopes. How many minutes will that take?",
+    "roles": [
+      "0 envelopes per minute",
+      "12 envelopes"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "inconsistent_zero_rate"
+  },
+  {
+    "id": "inverse-lang-control-02",
+    "parent": "inverse-lang-control-02",
+    "family": "control",
+    "text": "Two runs on the same machine took 8 minutes and 4 minutes. Exactly 12 labels came from one run, but the sheet does not say which. How many labels did the other run produce?",
+    "roles": [
+      "8 minutes",
+      "4 minutes",
+      "12 labels"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "ambiguous_role"
+  },
+  {
+    "id": "inverse-lang-control-03",
+    "parent": "inverse-lang-control-03",
+    "family": "control",
+    "text": "An engraver works at 6 plaques per hour. A customer ordered 24 plaques and the workshop shut for a break of 2 hours. How many plaques did the engraver actually finish?",
+    "roles": [
+      "6 plaques per hour",
+      "24 plaques",
+      "2 hours"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "missing_quantity"
+  },
+  {
+    "id": "inverse-lang-control-04",
+    "parent": "inverse-lang-control-04",
+    "family": "control",
+    "text": "Two printers operate together and print 25 pages in 5 minutes. A separate copier produces 9 pages. What is each printer's individual rate?",
+    "roles": [
+      "25 pages",
+      "5 minutes",
+      "9 pages"
+    ],
+    "equation": null,
+    "answer": null,
+    "status": "refused",
+    "reason": "unsupported_multi_unknown"
+  }
+]
