@@ -64,16 +64,16 @@ def snapshot(triple, shape, width=None, *, incoming=False):
             tuple(vec(*row) for row in zip(s, n, d, strict=True))), w
 
 
-def parse_source(source):
+def parse_source(source, *, max_size=6):
     if isinstance(source, (tuple, list)) and len(source) == 3 and hasattr(source[0], "shape"):
         g = tuple(source[0].shape)
-        need(len(g) == 2 and 2 <= g[0] <= 6 and g[1] == g[0]+1, "invalid source shape")
+        need(len(g) == 2 and 2 <= g[0] <= max_size and g[1] == g[0]+1, "invalid source shape")
         return snapshot(source, g, incoming=True)
-    n = len(sequence(source, 6, "source"))
+    n = len(sequence(source, max_size, "source"))
     need(2 <= n, "invalid source size")
     out = []
     for row in source:
-        need(len(sequence(row, 7, "source row")) == n+1, "invalid source row")
+        need(len(sequence(row, max_size+1, "source row")) == n+1, "invalid source row")
         rr = []
         for q in row:
             need(isinstance(q, (int, Fraction, str)) and not isinstance(q, bool), "source is not exact")
@@ -90,24 +90,27 @@ def fits(q, width):
     return abs(q.numerator).bit_length() <= width and q.denominator.bit_length() <= width
 
 
-def verify(source, result):
+def verify(source, result, *, max_size=6):
     """Return a diagnostic, exact replay certificate, or bounded-refusal certificate.
 
     Source accepts an exact augmented matrix of ints/Fractions/rational strings
     or the original tuple of packed NumPy sign/numerator/denominator registers.
+    Explicitly set max_size=7 or 8 to verify a larger system; the default
+    envelope remains 2–6 variables and the bit-width bound remains 30.
     The gauss record and arithmetic streams must be complete and in order.
     Optional early promotions widen at the start of their named operation;
     unlike a reactive promotion, they need not be justified by an overflow.
     Result status is checked, not used as an oracle for constructing a path.
     """
     try:
-        return _verify(source, result)
+        need(type(max_size) is int and 2 <= max_size <= 8, "invalid verifier size cap")
+        return _verify(source, result, max_size=max_size)
     except (Invalid, ArithmeticError, TypeError, ValueError, KeyError, IndexError, AttributeError) as e:
         return dict(ok=False, certificate=None, diagnostic=str(e) or type(e).__name__)
 
 
-def _verify(source, result):
-    initial, packed_width = parse_source(source)
+def _verify(source, result, *, max_size=6):
+    initial, packed_width = parse_source(source, max_size=max_size)
     size = len(initial)
     shape = size, size+1
     a = [list(row) for row in initial]

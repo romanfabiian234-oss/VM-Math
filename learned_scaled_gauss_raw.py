@@ -97,12 +97,22 @@ def eval_graph(graph,dim,b,ar,route):
     return out("ok",None,atoms[-1])
 
 
-def equations(rows,variables,adj,parser,unary,b,ar,route,select,*,width=24):
+def equations(rows,variables,adj,parser,unary,b,ar,route,select,*,width=24,
+              max_size=6,promote_to=None,use_receipts=False):
+    """Lower the restricted raw syntax, then optionally widen typed elimination.
+
+    The affine graphs and residual rows always execute at width. Neither
+    promotion nor receipt reuse retries raw parsing or graph arithmetic.
+    """
+    if type(max_size) is not int or not 2<=max_size<=8 or type(use_receipts) is not bool:
+        raise ValueError("invalid raw system options")
     d=len(variables) if isinstance(variables,str) else 0;k=d+1
-    if (not 2<=d<=6 or len(set(variables))!=d or not re.fullmatch(r"[a-z]+",variables)
+    if (not 2<=d<=max_size or len(set(variables))!=d or not re.fullmatch(r"[a-z]+",variables)
         or not isinstance(rows,(tuple,list)) or len(rows)!=d):
         return dict(status="system_bound",stage="notation",system=None,graph=[],row_trace=[],explicit=[])
-    if (type(width) is not int or not 1<=width<=30 or adj.shape!=(7,7,7) or
+    if (type(width) is not int or not 1<=width<=30 or
+        (promote_to is not None and (type(promote_to) is not int or not width<=promote_to<=30)) or
+        adj.shape!=(7,7,7) or
         adj.dtype.kind not in "iu" or np.any((adj<0)|(adj>2)) or route.shape!=(4,2,2,2) or
         route.dtype.kind not in "iu" or np.any((route<0)|(route>7))):
         raise ValueError("width or learned decisions out of contract")
@@ -126,6 +136,12 @@ def equations(rows,variables,adj,parser,unary,b,ar,route,select,*,width=24):
         result["row_trace"].append(records(opaque))
         if not (ok==1).all():result["status"]="overflow" if (ok==-3).any() else "arithmetic_error";return result
         rr.append(z)
-    z=gauss(*(np.stack(r) for r in zip(*rr)),b,ar,select)
+    registers=tuple(np.stack(r) for r in zip(*rr))
+    if use_receipts:
+        from learned_gauss_width_shadow import gauss_receipt
+        z=gauss_receipt(*registers,b,ar,select,cap=width if promote_to is None else promote_to,
+                        max_size=max_size)
+    else:
+        z=gauss(*registers,b,ar,select,promote_to=promote_to,max_size=max_size)
     result.update(stage="system",status=z["status"],system=z)
     return result

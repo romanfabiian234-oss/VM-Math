@@ -7,7 +7,8 @@ from learned_gauss_three import ERR, certify
 from learned_scaled_gauss import _readonly_array, _work_row
 
 
-def gauss_shadow(s, n, d, b, ar, select, *, cap=30, precision_select=None, _reuse_receipts=False, _receipt_local=False):
+def gauss_shadow(s, n, d, b, ar, select, *, cap=30, precision_select=None, max_size=6,
+                 _reuse_receipts=False, _receipt_local=False):
     """Keep the stored width narrow when only an operation's temporaries need cap.
 
     The selector and runtime guards have the same semantics as scaled gauss.
@@ -20,8 +21,10 @@ def gauss_shadow(s, n, d, b, ar, select, *, cap=30, precision_select=None, _reus
     col, phase, row, old_width, attempt_width, reason, store_width, and status.
     The reason is early or retry, and status is ok or an arithmetic error.
     """
+    if type(max_size) is not int or not 2 <= max_size <= 8:
+        raise ValueError("invalid matrix size bound")
     if (not all(isinstance(z, np.ndarray) for z in (s, n, d))
-            or n.ndim != 3 or not 2 <= n.shape[0] <= 6
+            or n.ndim != 3 or not 2 <= n.shape[0] <= max_size
             or n.shape[1] != n.shape[0]+1 or not 1 <= n.shape[2] <= 30
             or n.shape != d.shape or s.shape != n.shape[:2]
             or any(z.dtype.kind not in "biu" or np.any((z != 0) & (z != 1))
@@ -202,12 +205,13 @@ def gauss_shadow(s, n, d, b, ar, select, *, cap=30, precision_select=None, _reus
 
 
 
-def gauss_receipt(s,n,d,b,ar,select,*,cap=30):
+def gauss_receipt(s,n,d,b,ar,select,*,cap=30,max_size=6):
     """Opt-in global reactive policy with retained exact learned row writes."""
-    return gauss_shadow(s,n,d,b,ar,select,cap=cap,_reuse_receipts=True)
+    return gauss_shadow(s,n,d,b,ar,select,cap=cap,max_size=max_size,_reuse_receipts=True)
 
 
 
-def gauss_shadow_receipt(s,n,d,b,ar,select,*,cap=30):
+def gauss_shadow_receipt(s,n,d,b,ar,select,*,cap=30,max_size=6):
     """Opt-in operation-local carry: use canonical receipts, keep narrow where possible."""
-    return gauss_shadow(s,n,d,b,ar,select,cap=cap,_reuse_receipts=True,_receipt_local=True)
+    return gauss_shadow(s,n,d,b,ar,select,cap=cap,max_size=max_size,
+                        _reuse_receipts=True,_receipt_local=True)

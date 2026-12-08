@@ -23,9 +23,10 @@ def _readonly_array(value):
 
 
 def gauss(s, n, d, b, ar, select, *, promote_to=None, state_select=None, pivot_prefix=(),
-          precision_select=None, operation_observer=None):
-    """Solve one typed N×N system (2 <= N <= 6) without a scalar oracle.
+          precision_select=None, operation_observer=None, max_size=6):
+    """Solve one typed N×N system without a scalar oracle.
 
+    The default dimension bound is 6; callers may opt in to 7 or 8.
     The caller's select(eligible, unit) gets independent boolean vectors, with
     unit indicating an eligible pivot of either sign. It returns an eligible
     row index, or -1 iff no row is eligible. Traces are owned snapshots. A
@@ -46,8 +47,10 @@ def gauss(s, n, d, b, ar, select, *, promote_to=None, state_select=None, pivot_p
     statuses of every attempt, including reactive retries. Both see immutable
     copies; early promotions are recorded separately from reactive promotions.
     """
+    if type(max_size) is not int or not 2 <= max_size <= 8:
+        raise ValueError("invalid matrix size bound")
     if (not all(isinstance(z, np.ndarray) for z in (s, n, d))
-            or n.ndim != 3 or not 2 <= n.shape[0] <= 6
+            or n.ndim != 3 or not 2 <= n.shape[0] <= max_size
             or n.shape[1] != n.shape[0]+1 or not 1 <= n.shape[2] <= 30
             or n.shape != d.shape or s.shape != n.shape[:2]
             or any(z.dtype.kind not in "biu" or np.any((z != 0) & (z != 1))
