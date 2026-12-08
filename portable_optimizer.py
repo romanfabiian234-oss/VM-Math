@@ -12,6 +12,13 @@ from learned_arithmetic_chain import save
 
 LIMIT=24_000_000
 STATE_FIELDS={"step","exp_avg","exp_avg_sq","max_exp_avg_sq"}
+RNG_KEY="cpu_rng"
+
+
+def _checked_rng(a):
+    if a.dtype!=np.uint8 or a.ndim!=1 or not 1<=len(a)<=16_384:
+        raise ValueError("unsupported CPU RNG state")
+    return a
 
 
 def open_checked(path):
@@ -53,9 +60,16 @@ def dump(native,weights,destination):
             data[f"adam.{i}.{k}"]=v.detach().numpy()
     if not data or not source["step"]>0:
         raise ValueError("missing trained optimizer state")
+    rng=source.get("rng")
+    if rng is not None:
+        if not isinstance(rng,torch.Tensor):
+            raise ValueError("CPU RNG state must be a tensor")
+        data[RNG_KEY]=_checked_rng(rng.detach().numpy())
     info=dict(version=1,weights_sha256=sha256(weights.read_bytes()).hexdigest(),
               contract=contract,step=source["step"],history=source["history"],
               optimizer_groups=opt["param_groups"])
+    if rng is not None:
+        info["has_cpu_rng"]=True
     tmp=destination.with_suffix(".tmp")
     with tmp.open("wb") as f:
         np.savez_compressed(f,**data,metadata=np.asarray(json.dumps(info,sort_keys=True,allow_nan=False)))
@@ -78,8 +92,11 @@ def restore(weights,portable,destination):
             if "betas" in g:
                 g["betas"]=tuple(g["betas"])
         state={}
+        has_rng=meta.get("has_cpu_rng",False)
+        if type(has_rng) is not bool or has_rng!=(RNG_KEY in z.files):
+            raise ValueError("CPU RNG receipt differs from archive")
         for key in z.files:
-            if key=="metadata":
+            if key in ("metadata",RNG_KEY):
                 continue
             prefix,i,field=key.split(".")
             if prefix!="adam" or int(i) not in names or field not in STATE_FIELDS:
@@ -92,6 +109,8 @@ def restore(weights,portable,destination):
             raise ValueError("incomplete optimizer moments")
         out=dict(step=meta["step"],model=model,optimizer=dict(state=state,param_groups=groups),
                  history=meta["history"],contract=contract)
+        if has_rng:
+            out["rng"]=torch.from_numpy(_checked_rng(z[RNG_KEY]).copy())
     save(destination,out)
 
 
