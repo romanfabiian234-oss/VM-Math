@@ -12,7 +12,9 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 from learned_arithmetic_chain import save
-from learned_gsm_baseline import Q,UNK,tokens,read,vocabulary
+from learned_gsm_baseline import Q,UNK,tokens,read,vocabulary,separate
+from fractions import Fraction
+from neural_trace_corpus import LITERAL
 from neural_trace_corpus import annotation,Unresolved
 
 
@@ -22,13 +24,14 @@ LIMIT=10
 WORDS=140
 
 
-def split(path):
+def split(path,*,include_records=False):
     raw=read(path,"train")
     vocab,d=vocabulary(raw)
     # Key uses only structure of verified labels: other rows with the same
     # operator/reuse pattern never go across this internal transfer split.
     sets={"train":[],"structural_holdout":[]}
     groups={k:set() for k in sets}
+    records={k:[] for k in sets}
     for row in raw:
         question=row["question"]
         try:
@@ -54,8 +57,14 @@ def split(path):
         tag="structural_holdout" if digest[0]%5==0 else "train"
         groups[tag].add(key)
         sets[tag].append((u,ix,variants))
+        if include_records:
+            values=tuple(Fraction(m.group().replace(",","")) for m in LITERAL.finditer(question))
+            if len(values)!=len(ix):
+                raise ValueError("different lexical operand inventory")
+            records[tag].append((values,Fraction(separate(row["answer"])[1])))
     assert not groups["train"]&groups["structural_holdout"]
-    return vocab,sets,{k:len(g) for k,g in groups.items()}
+    core=(vocab,sets,{k:len(g) for k,g in groups.items()})
+    return (*core,records) if include_records else core
 
 
 def batch(rows,ids):

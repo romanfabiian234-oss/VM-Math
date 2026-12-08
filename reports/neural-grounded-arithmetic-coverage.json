@@ -1,0 +1,54 @@
+{
+  "train": {
+    "n": 1908,
+    "features_per_task": {
+      "division": 739,
+      "multidigit_times": 259,
+      "fraction": 266,
+      "signed": 1
+    },
+    "features_per_step": {
+      "division": 967,
+      "fraction": 521,
+      "multidigit_times": 335,
+      "signed": 3
+    },
+    "exact_combinations": {
+      "original_domain": 898,
+      "division": 508,
+      "fraction+multidigit_times": 7,
+      "multidigit_times": 159,
+      "division+multidigit_times": 76,
+      "division+fraction": 137,
+      "fraction": 105,
+      "division+fraction+multidigit_times": 17,
+      "division+signed": 1
+    }
+  },
+  "structural_holdout": {
+    "n": 438,
+    "features_per_task": {
+      "division": 199,
+      "fraction": 69,
+      "multidigit_times": 52,
+      "signed": 1
+    },
+    "features_per_step": {
+      "division": 243,
+      "fraction": 150,
+      "multidigit_times": 62,
+      "signed": 4
+    },
+    "exact_combinations": {
+      "division": 136,
+      "division+fraction": 39,
+      "original_domain": 191,
+      "multidigit_times": 28,
+      "fraction": 19,
+      "division+multidigit_times": 13,
+      "division+fraction+multidigit_times": 10,
+      "division+signed": 1,
+      "fraction+multidigit_times": 1
+    }
+  }
+}

@@ -13,7 +13,7 @@ from torch.nn import functional as F
 from learned_trace_planner import Planner,batch,split
 
 
-def pass_with_prefix(net,tok,positions,valid,op,left,right,mode):
+def pass_with_prefix(net,tok,positions,valid,op,left,right,mode,*,scores=False):
     states,_=net.enc(net.emb(tok))
     mask=(tok!=0).unsqueeze(-1)
     h=net.initial((states*mask).sum(1)/mask.sum(1))
@@ -21,10 +21,13 @@ def pass_with_prefix(net,tok,positions,valid,op,left,right,mode):
     bank=states[b,positions]
     result=[]
     for j in range(op.shape[1]):
-        a=net.op(h).argmax(-1)
-        q=torch.einsum("bd,bkd->bk",net.left(h),bank).masked_fill(~valid,-1e4).argmax(-1)
-        s=torch.einsum("bd,bkd->bk",net.right(h),bank).masked_fill(~valid,-1e4).argmax(-1)
-        result.append((a,q,s))
+        opscores=net.op(h)
+        leftscores=torch.einsum("bd,bkd->bk",net.left(h),bank).masked_fill(~valid,-1e4)
+        rightscores=torch.einsum("bd,bkd->bk",net.right(h),bank).masked_fill(~valid,-1e4)
+        a,q,s=(v.argmax(-1) for v in (opscores,leftscores,rightscores))
+        jpad=op.shape[1]-j
+        result.append((opscores,F.pad(leftscores,(0,jpad),value=-1e4),
+                       F.pad(rightscores,(0,jpad),value=-1e4)) if scores else (a,q,s))
         arity=bank.shape[1]
         o=F.one_hot(a,5).float()
         l=F.one_hot(q,arity).float()
