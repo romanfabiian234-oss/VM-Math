@@ -284,7 +284,8 @@ def _digest(data):
     return sha256(data).hexdigest()
 
 
-def fit(a):
+def fit(a, *, model_class=EventEdgeLinker, batch_collate=collate, row_encoder=encode_row,
+        variant=None, variant_source=None):
     torch.set_num_threads(a.threads)
     torch.set_num_interop_threads(1)
     cpu,wall=process_time(),perf_counter()
@@ -295,7 +296,7 @@ def fit(a):
     if isinstance(rows,dict):rows=rows["rows"]
     if not isinstance(rows,list) or not 12<=len(rows)<=4000:
         raise ValueError("unexpected event-edge corpus size")
-    rows=[encode_row(r,supervised=True) for r in rows]
+    rows=[row_encoder(r,supervised=True) for r in rows]
     coverage=dict(rows=len(rows),supported=sum(r["gold"]>=0 for r in rows),
                   link_rows=sum(r["link_known"] for r in rows),
                   links=sum(len(r["links"]) for r in rows),
@@ -312,7 +313,7 @@ def fit(a):
     for j in range(1,a.steps+1):
         order_sha.update(sampled(j).astype("<i8",copy=False).tobytes())
     torch.manual_seed(a.seed)
-    model=EventEdgeLinker()
+    model=model_class()
     task_params=[p for k,p in model.named_parameters() if not k.startswith("aux_")]
     aux_params=[p for k,p in model.named_parameters() if k.startswith("aux_")]
     cfg=dict(schema=SCHEMA,arm=a.arm,seed=a.seed,steps=a.steps,threads=a.threads,lr=.003,
@@ -321,6 +322,9 @@ def fit(a):
              encoded_input_sha256=encoded_sha,fit_order_sha256=order_sha.hexdigest(),
              parameters=sum(v.numel() for v in model.parameters()),
              initialization_sha256=_digest(b"".join(v.detach().numpy().tobytes() for v in model.state_dict().values())))
+    if variant is not None:
+        cfg.update(variant=variant,variant_source_sha256=_digest(variant_source.read_bytes()),
+                   alignment_feature_sha256=_digest(b"".join(r["word_features"].tobytes() for r in rows)))
     opt=torch.optim.AdamW(model.parameters(),lr=cfg["lr"],weight_decay=cfg["weight_decay"])
     a.out.mkdir(parents=True,exist_ok=True)
     cp=a.out/"resume.pt"
@@ -338,7 +342,7 @@ def fit(a):
     window_cpu,window_wall=cpu,wall
     model.train()
     for step in range(old+1,a.steps+1):
-        batch=collate([rows[i] for i in sampled(step)])
+        batch=batch_collate([rows[i] for i in sampled(step)])
         loss,parts,scores=objective(model,batch,a.arm)
         opt.zero_grad(set_to_none=True)
         loss.backward()
