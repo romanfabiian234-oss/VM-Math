@@ -1,0 +1,144 @@
+{
+  "by_family": {
+    "cash": {
+      "fractional_operand": 1,
+      "integer_in_scope": 10
+    },
+    "geometry": {
+      "fractional_operand": 7,
+      "nonintegral_quotient": 4
+    },
+    "grouping": {
+      "integer_in_scope": 9,
+      "nonintegral_quotient": 2
+    },
+    "inventory": {
+      "integer_in_scope": 7
+    },
+    "proportion": {
+      "integer_in_scope": 4,
+      "nonintegral_quotient": 5
+    },
+    "time_rate": {
+      "integer_in_scope": 9,
+      "nonintegral_quotient": 1
+    }
+  },
+  "first_arithmetic_scope_limit": {
+    "fractional_operand": 8,
+    "integer_in_scope": 39,
+    "nonintegral_quotient": 12
+  },
+  "given_exact_plan_correct": 59,
+  "given_plan_neural_arithmetic_correct": 39,
+  "given_plan_neural_correct_ids": [
+    "b-01",
+    "b-02",
+    "b-03",
+    "b-04",
+    "b-05",
+    "b-07",
+    "b-08",
+    "b-09",
+    "b-10",
+    "b-12",
+    "b-25",
+    "b-26",
+    "b-28",
+    "b-30",
+    "b-32",
+    "b-34",
+    "b-36",
+    "blind-a-02",
+    "blind-a-03",
+    "blind-a-04",
+    "blind-a-05",
+    "blind-a-06",
+    "blind-a-07",
+    "blind-a-08",
+    "blind-a-09",
+    "blind-a-12",
+    "blind-a-25",
+    "blind-a-26",
+    "blind-a-28",
+    "blind-a-29",
+    "blind-a-30",
+    "blind-a-33",
+    "blind-a-34",
+    "blind-a-35",
+    "blind-a-36",
+    "blind-c-01",
+    "blind-c-03",
+    "blind-c-05",
+    "blind-c-06"
+  ],
+  "given_plan_neural_status": {
+    "finished": 39,
+    "invalid_or_unsupported": 20
+  },
+  "panel_sha256": "e524f9f5d13df4cff0189ade9e069e980ccee89b361f88fabf7733cf85a2ee98",
+  "predicted_plan_replay_diagnostic": [
+    {
+      "counters": {
+        "neural": {
+          "finished": 33,
+          "invalid_or_unsupported": 26
+        },
+        "offline_verify": {
+          "finished": 59
+        }
+      },
+      "exact_arithmetic_verified_ids": [],
+      "mode": "original",
+      "seed": 37,
+      "weights_sha256": "f1fdbb376b1a92116287d6192aa07025c644c2f8c287553d08411d31454e0178"
+    },
+    {
+      "counters": {
+        "neural": {
+          "finished": 42,
+          "invalid_or_unsupported": 17
+        },
+        "offline_verify": {
+          "finished": 59
+        }
+      },
+      "exact_arithmetic_verified_ids": [],
+      "mode": "original",
+      "seed": 83,
+      "weights_sha256": "05d2955825c81fe6c6e5958ed8f133c25e56b42bbc3c38fb3f4adf7d77d978c0"
+    },
+    {
+      "counters": {
+        "neural": {
+          "finished": 32,
+          "invalid_or_unsupported": 27
+        },
+        "offline_verify": {
+          "finished": 59
+        }
+      },
+      "exact_arithmetic_verified_ids": [],
+      "mode": "fixed-grad",
+      "seed": 37,
+      "weights_sha256": "a5a7b598948aa28e55319bdd4e5a8cce4946b01da026a820853b4f62e6fdb3bc"
+    },
+    {
+      "counters": {
+        "neural": {
+          "finished": 38,
+          "invalid_or_unsupported": 21
+        },
+        "offline_verify": {
+          "finished": 59
+        }
+      },
+      "exact_arithmetic_verified_ids": [],
+      "mode": "fixed-grad",
+      "seed": 83,
+      "weights_sha256": "a2e1db8290d420d7596301d9e8419316eb7a483c13490c4b6ec8d76fd467b831"
+    }
+  ],
+  "questions": 59,
+  "wall_seconds": 1.3813613969978178
+}
