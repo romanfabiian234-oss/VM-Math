@@ -24,9 +24,20 @@ COUNT=12
 CORE=MENTIONS+COUNT
 
 
-def prepare(path):
+def prepare(path,lexical=None):
     raw=read(path,"train")
     v,d=vocabulary(raw)
+    if lexical:
+        from neural_open_lexicon import VOCAB_ADD,CAP,encode
+        v=v+list(VOCAB_ADD)
+        d={w:i for i,w in enumerate(v)}
+        limit=CAP
+        def words_of(text):
+            return encode(text,d,lexical)
+    else:
+        limit=WORDS
+        def words_of(text):
+            return [d.get(w,UNK) for w in tokens(text)]
     values=[Fraction(k) for k,n in sample([r for r in raw if even(r["question"])],True)["missing"] if n>=5][:COUNT]
     if len(values)!=COUNT:
         raise ValueError("expected twelve predeclared choices")
@@ -34,7 +45,7 @@ def prepare(path):
     labels={k:{} for k in modes}
     for k,r in enumerate(raw):
         question=r["question"]
-        words=[Q,*[d.get(w,UNK) for w in tokens(question)]]
+        words=[Q,*words_of(question)]
         for mode in modes:
             extra=mode=="enhanced"
             implicit=values if extra else ()
@@ -42,9 +53,9 @@ def prepare(path):
                 spans,trace=annotation(question,r["answer"],word_numbers=mode!="literal",constants=implicit)
             except Unresolved:
                 continue
-            if len(trace)>=LIMIT or len(words)>WORDS:
+            if len(trace)>=LIMIT or len(words)>limit:
                 continue
-            ii=[1+len(tokens(question[:x])) for x,_ in spans]
+            ii=[1+len(words_of(question[:x])) for x,_ in spans]
             if not ii or max(ii)>=len(words):
                 continue
             m=len(ii)
@@ -100,14 +111,20 @@ class ConstantFactor(Factor):
         self.constants=nn.Embedding(COUNT,d)
         nn.init.normal_(self.constants.weight,std=.04)
 
-    def forward(self,tok,positions,valid,steps):
-        b=torch.arange(len(tok))[:,None]
+    def encode(self,tok,positions,valid):
+        b=torch.arange(len(tok),device=tok.device)[:,None]
         yes=b.expand_as(positions)[valid]
         flags=torch.zeros_like(tok)
         flags[yes,positions[valid]]=1
         states,res=encode_packed(self.enc,self.emb(tok)+flags[:,:,None]*self.anchor,tok)
-        actual=states[b,positions]
-        bank=torch.cat((actual,self.constants.weight[None].expand(len(tok),-1,-1)),1)
+        return states,res,states[b,positions]
+
+    def forward(self,tok,positions,valid,steps):
+        _,res,actual=self.encode(tok,positions,valid)
+        return self.decode(res,actual,valid,steps)
+
+    def decode(self,res,actual,valid,steps,mention_bias=None):
+        bank=torch.cat((actual,self.constants.weight[None].expand(len(res),-1,-1)),1)
         valid=F.pad(valid,(0,COUNT),value=self.enabled)
         h=self.initial(res)
         outs=[]
@@ -117,8 +134,13 @@ class ConstantFactor(Factor):
             hint=self.op_code(o)
             k=self.key(self.before(bank))
             q=(torch.einsum("bd,bkd->bk",self.left(torch.cat((h,hint),-1)),k)/9.8).masked_fill(~valid,-1e4)
+            bias=F.pad(mention_bias,(0,COUNT+j)) if mention_bias is not None else None
+            if bias is not None:
+                q=(q+bias).masked_fill(~valid,-1e4)
             lv=torch.einsum("bk,bkd->bd",choice(q),bank)
             s=(torch.einsum("bd,bkd->bk",self.right(torch.cat((h,hint,lv),-1)),k)/9.8).masked_fill(~valid,-1e4)
+            if bias is not None:
+                s=(s+bias).masked_fill(~valid,-1e4)
             rv=torch.einsum("bk,bkd->bd",choice(s),bank)
             vec=self.mix(torch.cat((lv,rv,o),-1))
             h=self.update(vec,h)
@@ -149,8 +171,12 @@ def run(a):
     torch.set_num_threads(a.threads)
     torch.set_num_interop_threads(1)
     torch.manual_seed(a.seed)
-    v,constants,panels=prepare(a.data)
-    net=ConstantFactor(len(v),a.arm=="enhanced")
+    v,constants,panels=prepare(a.data,a.lexical)
+    if a.attention:
+        from learned_recurrent_attention import AttentiveFactor
+        net=AttentiveFactor(len(v),a.arm=="enhanced",a.attention)
+    else:
+        net=ConstantFactor(len(v),a.arm=="enhanced")
     input_sha=None
     if a.encoder is not None:
         data=a.encoder.read_bytes()
@@ -179,6 +205,10 @@ def run(a):
     root=a.out
     root.mkdir(parents=True,exist_ok=True)
     contract=dict(arm=a.arm,seed=a.seed,batch=a.batch,version=1,constants=[str(x) for x in constants])
+    if a.attention:
+        contract["attention_passes"]=a.attention
+    if a.lexical:
+        contract["lexical_mode"]=a.lexical
     if input_sha:
         contract["encoder_sha256"]=input_sha
     if transfer_audit:
@@ -235,8 +265,10 @@ if __name__=="__main__":
     p.add_argument("--resume",action="store_true")
     p.add_argument("--mathqa",type=Path)
     p.add_argument("--encoder",type=Path)
+    p.add_argument("--attention",type=int,choices=(1,3))
+    p.add_argument("--lexical",choices=("masked","spelled"))
     p.add_argument("--transfer-steps",type=int,default=1200)
     a=p.parse_args()
-    if not 1<=a.steps<=16000 or not 8<=a.batch<=96 or not 1<=a.threads<=6:
-        p.error("invalid local budget")
+    if not 1<=a.steps<=16000 or not 8<=a.batch<=96 or not 1<=a.threads<=6 or (a.attention and a.encoder) or (a.lexical and (a.attention or a.encoder or a.mathqa)):
+        p.error("invalid local budget or incompatible encoder/data combination")
     print(json.dumps(run(a),indent=2))

@@ -81,19 +81,39 @@ def contrast():
     return out
 
 
-@torch.no_grad()
-def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_cache=None):
+def load_checkpoint(params):
     with np.load(params,allow_pickle=False) as z:
         vocab=z["vocab"].tolist()
         contract=json.loads(str(z["metadata"]))
-        if "goal_focus" in contract:
+        if "attention_passes" in contract:
+            from learned_recurrent_attention import AttentiveFactor
+            net=AttentiveFactor(len(vocab),contract["arm"]=="enhanced",contract["attention_passes"])
+        elif "goal_link" in contract:
+            from learned_goal_link import GoalLink
+            net=GoalLink(vocab)
+        elif "goal_focus" in contract:
             from learned_goal_focus import GoalFocus
             net=GoalFocus(vocab,contract["goal_focus"]=="question")
         else:
             net=ConstantFactor(len(vocab),contract["arm"]=="enhanced")
         net.load_state_dict({k:torch.from_numpy(z[k].copy()) for k in z.files if k not in {"vocab","metadata"}})
-    net.eval()
+    return net.eval(),vocab,contract
+
+
+@torch.no_grad()
+def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_cache=None):
+    net,vocab,contract=load_checkpoint(params)
     dictionary={w:i for i,w in enumerate(vocab)}
+    lexical=contract.get("lexical_mode")
+    if lexical:
+        from neural_open_lexicon import CAP,encode
+        limit=CAP
+        def words_of(text):
+            return encode(text,dictionary,lexical)
+    else:
+        limit=WORDS
+        def words_of(text):
+            return [dictionary.get(w,UNK) for w in tokens(text)]
     use=contract["arm"]=="enhanced"
     constants=[Q(z) for z in contract["constants"]] if use else []
     bank=[]
@@ -104,12 +124,12 @@ def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_ca
     for j,row in enumerate(qset):
         q=row["question"]
         digits=mentions(q,words=contract["arm"]!="literal")
-        u=[PROMPT,*[dictionary.get(w,UNK) for w in tokens(q)]]
-        if not 1<=len(digits)<=MENTIONS or len(u)>WORDS:
+        u=[PROMPT,*words_of(q)]
+        if not 1<=len(digits)<=MENTIONS or len(u)>limit:
             for k in result:
                 result[k]["input_out_of_scope"]+=1
             continue
-        idx=[1+len(tokens(q[:l])) for (l,_),_ in digits]
+        idx=[1+len(words_of(q[:l])) for (l,_),_ in digits]
         if max(idx)>=len(u):
             for k in result:
                 result[k]["input_out_of_scope"]+=1
@@ -151,7 +171,10 @@ if __name__=="__main__":
     probes=p.add_mutually_exclusive_group()
     probes.add_argument("--contrast",action="store_true")
     probes.add_argument("--goal-pairs",action="store_true")
+    probes.add_argument("--goal-swap-holdout",action="store_true")
+    probes.add_argument("--goal-swap-fresh",action="store_true")
     p.add_argument("--division",type=Path,default=Path("checkpoints/neural-division-select37.npz"))
+    p.add_argument("--spelling-slices",action="store_true")
     args=p.parse_args()
     torch.set_num_threads(2)
     d=Ranker()
@@ -160,9 +183,39 @@ if __name__=="__main__":
         if meta["base_sha256"]!=sha256(args.arithmetic.read_bytes()).hexdigest():
             raise ValueError("wrong arithmetic model")
         d.load_state_dict({"score.weight":torch.from_numpy(z["score.weight"].copy())})
-    q=contrast() if args.contrast else goal_pairs() if args.goal_pairs else read(args.data,"test")
+    synthetic=args.goal_swap_holdout or args.goal_swap_fresh
+    if synthetic:
+        from learned_gsm_baseline import vocabulary
+        from neural_contrast_corpus import pairs
+        q=[]
+        v,_=vocabulary(read(args.data,"train"))
+        pairs(v,480,False,792413 if args.goal_swap_fresh else 605733,records=q)
+    else:
+        q=contrast() if args.contrast else goal_pairs() if args.goal_pairs else read(args.data,"test")
     f=arithmetic(args.arithmetic)
     t=time.perf_counter()
     cache={}
-    result=[evaluate(k,q,f,d,pairs=args.contrast or args.goal_pairs,arith_cache=cache) for k in args.weights]
+    result=[]
+    for k in args.weights:
+        model=evaluate(k,q,f,d,pairs=args.contrast or args.goal_pairs or synthetic,
+                       with_indices=synthetic or args.spelling_slices,arith_cache=cache)
+        good={m:set(v) for m,v in model.pop("verified_indices",{}).items()}
+        if args.spelling_slices:
+            with np.load(k,allow_pickle=False) as z:
+                vocab=set(z["vocab"])
+            changed={i for i,row in enumerate(q) if any(
+                w.isalpha() and w.isascii() and len(w)<=28 and w not in vocab
+                for w in tokens(row["question"]))}
+            model["spelling_slices"]={
+                "unknown_word":dict(rows=len(changed),**{m:len(v&changed) for m,v in good.items()}),
+                "all_known":dict(rows=len(q)-len(changed),**{m:len(v-changed) for m,v in good.items()}),
+            }
+        if synthetic:
+            eligible={j for j in range(0,len(q),2)
+                      if all(Q(separate(q[i]["answer"])[1])>=0 for i in (j,j+1))}
+            model["nonnegative_answer_pairs"]={
+                "pairs":len(eligible),
+                **{m:sum(j in v and j+1 in v for j in eligible) for m,v in good.items()},
+            }
+        result.append(model)
     print(json.dumps(dict(evaluations=result,wall_seconds=time.perf_counter()-t),indent=2))

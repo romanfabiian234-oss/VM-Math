@@ -1,0 +1,177 @@
+"""Matched neural training with/without ranking the real goal over its story twin."""
+import argparse
+from hashlib import sha256
+import json
+from pathlib import Path
+import resource
+import time
+
+import numpy as np
+import torch
+from torch import nn
+from torch.nn import functional as F
+
+from learned_arithmetic_chain import save
+from learned_trace_planner import MENTIONS, loss
+from neural_contrast_corpus import pairs
+from train_constant_planner import CORE, ConstantFactor, batch, measure, prepare
+
+
+def lift(row):
+    """Translate result slots to the planner with typed constants."""
+    words, positions, trace = row
+    def refs(slots):
+        return tuple(j if j < MENTIONS else j + CORE - MENTIONS for j in slots)
+    return words, positions, [(op, refs(l), refs(r)) for op, l, r in trace]
+
+
+def swapped_scores(output, ops, left, right):
+    """Score each question under its own and its neighbor's labels.
+
+    An operation or operand contributes iff the matching twin needs a
+    different label at that step. Never penalize shared steps or STOP.
+    """
+    if len(ops) % 2:
+        raise ValueError("expected ordered question pairs")
+    neighbor = torch.arange(len(ops),device=ops.device) ^ 1
+    other_ops = ops[neighbor]
+    both = (ops >= 0) & (ops < 4) & (other_ops >= 0) & (other_ops < 4)
+    own, other, n = 0, 0, 0
+    for logits, gold in zip(output, (F.one_hot(ops.clamp_min(0),5).bool(), left, right), strict=True):
+        opposite = gold[neighbor]
+        different = both & (gold != opposite).any(-1)
+        # Ignore shared or even intersecting alternatives; a label is not
+        # a negative if it is already a valid alternative for this question.
+        different = different & ~(gold & opposite).any(-1)
+        own = own + (logits.masked_fill(~gold,-1e4).logsumexp(-1)*different).sum(-1)
+        other = other + (logits.masked_fill(~opposite,-1e4).logsumexp(-1)*different).sum(-1)
+        n = n + different.sum(-1)
+    return own, other, n
+
+
+def contrast(output, ops, left, right):
+    own, other, n = swapped_scores(output,ops,left,right)
+    active = n > 0
+    return (F.softplus(1-(own-other)/n.clamp_min(1))*active).sum()/active.sum().clamp_min(1)
+
+
+@torch.no_grad()
+def diagnose(net, grouped):
+    net.eval()
+    counts={"pairs":len(grouped),"ranked_rows":0,"ranked_both":0,"rows":0}
+    for start in range(0,len(grouped),24):
+        rows=[lift(r) for p in grouped[start:start+24] for r in p]
+        tok,pos,valid,ops,left,right=batch(rows,np.arange(len(rows)))
+        own,other,n=swapped_scores(net(tok,pos,valid,ops.shape[1]),ops,left,right)
+        good=(own>other)&(n>0)
+        counts["ranked_rows"]+=int(good.sum())
+        counts["ranked_both"]+=int((good[::2]&good[1::2]).sum())
+        counts["rows"]+=len(rows)
+    return counts
+
+
+def run(a):
+    torch.set_num_threads(a.threads)
+    torch.set_num_interop_threads(1)
+    torch.manual_seed(a.seed)
+    vocab, constants, data=prepare(a.data)
+    fit=data["enhanced"]["train"]
+    extra, fit_info=pairs(vocab,2800,True,4017,varied=a.varied) if a.paired_every else ([],{})
+    held, held_info=pairs(vocab,480,False,605733)
+    extra=[tuple(lift(row) for row in group) for group in extra]
+    if a.link:
+        from learned_goal_link import GoalLink
+        model=GoalLink(vocab)
+    else:
+        model=ConstantFactor(len(vocab),True)
+    base_sha=sha256(a.base.read_bytes()).hexdigest()
+    with np.load(a.base,allow_pickle=False) as z:
+        first=json.loads(str(z["metadata"]))
+        if z["vocab"].tolist()!=vocab or first["constants"]!=[str(q) for q in constants]:
+            raise ValueError("base label layout differs")
+        old=model.load_state_dict({k:torch.from_numpy(z[k].copy()) for k in z.files
+                                  if k not in ("vocab","metadata")},strict=not a.link)
+        if a.link and (set(old.missing_keys)!={"local_score.weight","local_key.weight",
+                           "query_key.weight","link_scale"} or old.unexpected_keys):
+            raise ValueError("base lacks other parameters than the link")
+    opt=torch.optim.AdamW(model.parameters(),lr=.00045)
+    arch=dict(arm="enhanced",study="goal_swap",weight=a.weight, seed=a.seed,
+              batch=a.batch,version=1,base_sha=base_sha,constants=[str(q) for q in constants],
+              pairing_ratio="1/3 updates", train_pair_seed=4017, held_pair_seed=605733)
+    if a.paired_every!=3:
+        arch["pairing_ratio"]=f"1/{a.paired_every} updates" if a.paired_every else "GSM train only"
+    if a.varied:
+        arch["training_wording"]="varied"
+    if a.link:
+        arch["goal_link"]="question"
+    root=a.out
+    root.mkdir(parents=True,exist_ok=True)
+    resume=root/"resume.pt"
+    step=0
+    history=[]
+    if a.resume:
+        old=torch.load(resume,weights_only=True,map_location="cpu")
+        if old["contract"]!=arch or not 0<old["step"]<a.steps:
+            raise ValueError("mismatched or complete resumed run")
+        model.load_state_dict(old["model"])
+        opt.load_state_dict(old["optimizer"])
+        step,history=old["step"],old["history"]
+    elif resume.exists():
+        raise FileExistsError(resume)
+    wall,cpu=time.perf_counter(),time.process_time()
+    for j in range(step+1,a.steps+1):
+        rng=np.random.default_rng(np.random.SeedSequence([98213,a.seed,j]))
+        use_pairs=bool(a.paired_every and j%a.paired_every==0)
+        if use_pairs:
+            rows=[row for i in rng.integers(0,len(extra),a.batch//2) for row in extra[i]]
+            indices=np.arange(len(rows))
+        else:
+            rows=fit
+            indices=rng.integers(0,len(fit),a.batch)
+        tok,pos,valid,ops,left,right=batch(rows,indices)
+        output=model(tok,pos,valid,ops.shape[1])
+        primary=loss(*output,ops,left,right)
+        rank=contrast(output,ops,left,right) if use_pairs else primary.new_zeros(())
+        total=primary+a.weight*rank
+        opt.zero_grad(set_to_none=True)
+        total.backward()
+        nn.utils.clip_grad_norm_(model.parameters(),1.)
+        opt.step()
+        if j%100==0 or j==a.steps:
+            entry=dict(step=j,trace_loss=float(primary.detach()),rank_loss=float(rank.detach()),paired=use_pairs)
+            history.append(entry)
+            save(resume,dict(model=model.state_dict(),optimizer=opt.state_dict(),step=j,contract=arch,history=history))
+            print(json.dumps(entry),flush=True)
+    elapsed,cycles=time.perf_counter()-wall,time.process_time()-cpu
+    paired=diagnose(model,held)
+    structural=measure(model,data["enhanced"]["held"])
+    weights=root/"weights.npz"
+    np.savez_compressed(weights,**{k:v.detach().numpy() for k,v in model.state_dict().items()},
+                        metadata=np.asarray(json.dumps(arch,sort_keys=True)),vocab=np.asarray(vocab))
+    final=dict(**arch,steps=a.steps,starting_step=step, parameters=sum(t.numel() for t in model.parameters()),
+               train_pairs=dict(fit_info),held_pairs=dict(held_info),held_choice=paired,held_structural=structural,
+               history=history,wall_seconds=elapsed,cpu_seconds=cycles,
+               ram_peak_mib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,
+               weights_sha256=sha256(weights.read_bytes()).hexdigest())
+    (root/"result.json").write_text(json.dumps(final,indent=2)+"\n")
+    return final
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--data",type=Path,required=True)
+    p.add_argument("--base",type=Path,required=True)
+    p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--weight",type=float,choices=(0.,.75),required=True)
+    p.add_argument("--steps",type=int,default=1800)
+    p.add_argument("--seed",type=int,default=37)
+    p.add_argument("--batch",type=int,default=32)
+    p.add_argument("--threads",type=int,default=3)
+    p.add_argument("--resume",action="store_true")
+    p.add_argument("--link",action="store_true")
+    p.add_argument("--paired-every",type=int,choices=(0,3,6),default=3)
+    p.add_argument("--varied",action="store_true")
+    a=p.parse_args()
+    if not 1<=a.steps<=8000 or not 1<=a.threads<=6 or not 8<=a.batch<=96 or a.batch%2 or (not a.paired_every and (a.weight or a.varied)):
+        p.error("invalid local budget, odd paired batch, or ranking without pairs")
+    print(json.dumps(run(a),indent=2))
