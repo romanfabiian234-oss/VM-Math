@@ -1,0 +1,4436 @@
+{
+  "schema": "vm-register-goal-independent-v1",
+  "scope": "only add/sub, writable registers 3..5, signed range \u00b1127",
+  "rows": [
+    {
+      "id": "register-goal-held-01-01-a",
+      "parent": "register-goal-held-01-01",
+      "family": "coupled_counter",
+      "initial": [
+        3,
+        4,
+        2,
+        -5,
+        1,
+        7
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          3,
+          5
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "-",
+          3,
+          3,
+          2
+        ],
+        [
+          "+",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          4,
+          4,
+          1
+        ],
+        [
+          "-",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          3,
+          3,
+          2
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          -11
+        ],
+        [
+          4,
+          -17
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        2,
+        3,
+        0,
+        2,
+        2
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 2642,
+      "witness_read_after_write": 3,
+      "witness_overwrites": 2,
+      "optimal_first_candidates": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "register-goal-held-01-01-b",
+      "parent": "register-goal-held-01-01",
+      "family": "coupled_counter",
+      "initial": [
+        3,
+        4,
+        2,
+        -5,
+        1,
+        7
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          3,
+          5
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "-",
+          3,
+          3,
+          2
+        ],
+        [
+          "+",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          4,
+          4,
+          1
+        ],
+        [
+          "-",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          3,
+          3,
+          2
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        5,
+        1,
+        6,
+        6,
+        6,
+        6
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 2642,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "register-goal-held-01-02-a",
+      "parent": "register-goal-held-01-02",
+      "family": "coupled_counter",
+      "initial": [
+        2,
+        5,
+        3,
+        -8,
+        2,
+        9
+      ],
+      "menu": [
+        [
+          "+",
+          4,
+          4,
+          1
+        ],
+        [
+          "+",
+          5,
+          5,
+          2
+        ],
+        [
+          "+",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          4,
+          5,
+          3
+        ],
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          5,
+          5,
+          2
+        ],
+        [
+          "+",
+          4,
+          5,
+          3
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          0
+        ],
+        [
+          4,
+          -9
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        4,
+        4,
+        5,
+        5,
+        6,
+        5
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 2836,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "register-goal-held-01-02-b",
+      "parent": "register-goal-held-01-02",
+      "family": "coupled_counter",
+      "initial": [
+        2,
+        5,
+        3,
+        -8,
+        2,
+        9
+      ],
+      "menu": [
+        [
+          "+",
+          4,
+          4,
+          1
+        ],
+        [
+          "+",
+          5,
+          5,
+          2
+        ],
+        [
+          "+",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          4,
+          5,
+          3
+        ],
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          5,
+          5,
+          2
+        ],
+        [
+          "+",
+          4,
+          5,
+          3
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          30
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 2836,
+      "witness_read_after_write": 6,
+      "witness_overwrites": 6,
+      "optimal_first_candidates": [
+        1
+      ]
+    },
+    {
+      "id": "register-goal-held-01-03-a",
+      "parent": "register-goal-held-01-03",
+      "family": "coupled_counter",
+      "initial": [
+        3,
+        5,
+        2,
+        6,
+        -2,
+        -4
+      ],
+      "menu": [
+        [
+          "+",
+          3,
+          3,
+          1
+        ],
+        [
+          "-",
+          4,
+          5,
+          3
+        ],
+        [
+          "+",
+          4,
+          5,
+          3
+        ],
+        [
+          "+",
+          5,
+          5,
+          2
+        ],
+        [
+          "-",
+          3,
+          3,
+          1
+        ],
+        [
+          "-",
+          5,
+          5,
+          2
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          8
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 2692,
+      "witness_read_after_write": 6,
+      "witness_overwrites": 5,
+      "optimal_first_candidates": [
+        3
+      ]
+    },
+    {
+      "id": "register-goal-held-01-03-b",
+      "parent": "register-goal-held-01-03",
+      "family": "coupled_counter",
+      "initial": [
+        3,
+        5,
+        2,
+        6,
+        -2,
+        -4
+      ],
+      "menu": [
+        [
+          "+",
+          3,
+          3,
+          1
+        ],
+        [
+          "-",
+          4,
+          5,
+          3
+        ],
+        [
+          "+",
+          4,
+          5,
+          3
+        ],
+        [
+          "+",
+          5,
+          5,
+          2
+        ],
+        [
+          "-",
+          3,
+          3,
+          1
+        ],
+        [
+          "-",
+          5,
+          5,
+          2
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          -12
+        ],
+        [
+          4,
+          -16
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        5,
+        5,
+        5,
+        1,
+        5
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 2692,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        5
+      ]
+    },
+    {
+      "id": "register-goal-held-01-04-a",
+      "parent": "register-goal-held-01-04",
+      "family": "coupled_counter",
+      "initial": [
+        3,
+        2,
+        4,
+        -11,
+        8,
+        3
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          4,
+          2
+        ],
+        [
+          "+",
+          4,
+          4,
+          2
+        ],
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "+",
+          5,
+          4,
+          3
+        ],
+        [
+          "+",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          5,
+          4,
+          3
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          -8
+        ],
+        [
+          5,
+          -15
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 3028,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        0
+      ]
+    },
+    {
+      "id": "register-goal-held-01-04-b",
+      "parent": "register-goal-held-01-04",
+      "family": "coupled_counter",
+      "initial": [
+        3,
+        2,
+        4,
+        -11,
+        8,
+        3
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          4,
+          2
+        ],
+        [
+          "+",
+          4,
+          4,
+          2
+        ],
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "+",
+          5,
+          4,
+          3
+        ],
+        [
+          "+",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          5,
+          4,
+          3
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          28
+        ],
+        [
+          5,
+          13
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 3028,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        1
+      ]
+    },
+    {
+      "id": "register-goal-held-02-01-a",
+      "parent": "register-goal-held-02-01",
+      "family": "scratch_relay",
+      "initial": [
+        2,
+        1,
+        3,
+        2,
+        -8,
+        5
+      ],
+      "menu": [
+        [
+          "+",
+          5,
+          4,
+          2
+        ],
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          4,
+          4,
+          0
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          3,
+          5,
+          1
+        ],
+        [
+          "+",
+          3,
+          5,
+          1
+        ],
+        [
+          "-",
+          5,
+          4,
+          2
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          -21
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        6
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 1096,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        2
+      ]
+    },
+    {
+      "id": "register-goal-held-02-01-b",
+      "parent": "register-goal-held-02-01",
+      "family": "scratch_relay",
+      "initial": [
+        2,
+        1,
+        3,
+        2,
+        -8,
+        5
+      ],
+      "menu": [
+        [
+          "+",
+          5,
+          4,
+          2
+        ],
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          4,
+          4,
+          0
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          3,
+          5,
+          1
+        ],
+        [
+          "+",
+          3,
+          5,
+          1
+        ],
+        [
+          "-",
+          5,
+          4,
+          2
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          -5
+        ],
+        [
+          3,
+          -20
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        6,
+        4,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 1096,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 5,
+      "optimal_first_candidates": [
+        6
+      ]
+    },
+    {
+      "id": "register-goal-held-02-02-a",
+      "parent": "register-goal-held-02-02",
+      "family": "scratch_relay",
+      "initial": [
+        2,
+        4,
+        3,
+        7,
+        -2,
+        -5
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          5,
+          1
+        ],
+        [
+          "-",
+          4,
+          4,
+          2
+        ],
+        [
+          "+",
+          3,
+          3,
+          2
+        ],
+        [
+          "+",
+          5,
+          3,
+          0
+        ],
+        [
+          "-",
+          3,
+          3,
+          2
+        ],
+        [
+          "+",
+          4,
+          5,
+          1
+        ],
+        [
+          "-",
+          5,
+          3,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          -10
+        ],
+        [
+          4,
+          -5
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        1,
+        4,
+        4,
+        4,
+        4,
+        4,
+        6
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 2328,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "register-goal-held-02-02-b",
+      "parent": "register-goal-held-02-02",
+      "family": "scratch_relay",
+      "initial": [
+        2,
+        4,
+        3,
+        7,
+        -2,
+        -5
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          5,
+          1
+        ],
+        [
+          "-",
+          4,
+          4,
+          2
+        ],
+        [
+          "+",
+          3,
+          3,
+          2
+        ],
+        [
+          "+",
+          5,
+          3,
+          0
+        ],
+        [
+          "-",
+          3,
+          3,
+          2
+        ],
+        [
+          "+",
+          4,
+          5,
+          1
+        ],
+        [
+          "-",
+          5,
+          3,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          12
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        6,
+        2,
+        5,
+        1,
+        3
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 2328,
+      "witness_read_after_write": 3,
+      "witness_overwrites": 2,
+      "optimal_first_candidates": [
+        6
+      ]
+    },
+    {
+      "id": "register-goal-held-02-03-a",
+      "parent": "register-goal-held-02-03",
+      "family": "scratch_relay",
+      "initial": [
+        4,
+        2,
+        5,
+        3,
+        9,
+        -6
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          3,
+          2
+        ],
+        [
+          "+",
+          3,
+          5,
+          0
+        ],
+        [
+          "+",
+          4,
+          3,
+          2
+        ],
+        [
+          "-",
+          3,
+          5,
+          0
+        ],
+        [
+          "-",
+          4,
+          4,
+          1
+        ],
+        [
+          "-",
+          5,
+          5,
+          1
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        1,
+        2,
+        6,
+        6,
+        1
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 1945,
+      "witness_read_after_write": 3,
+      "witness_overwrites": 2,
+      "optimal_first_candidates": [
+        1
+      ]
+    },
+    {
+      "id": "register-goal-held-02-03-b",
+      "parent": "register-goal-held-02-03",
+      "family": "scratch_relay",
+      "initial": [
+        4,
+        2,
+        5,
+        3,
+        9,
+        -6
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          3,
+          2
+        ],
+        [
+          "+",
+          3,
+          5,
+          0
+        ],
+        [
+          "+",
+          4,
+          3,
+          2
+        ],
+        [
+          "-",
+          3,
+          5,
+          0
+        ],
+        [
+          "-",
+          4,
+          4,
+          1
+        ],
+        [
+          "-",
+          5,
+          5,
+          1
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        2,
+        4,
+        4,
+        6,
+        6,
+        1
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 1945,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "register-goal-held-02-04-a",
+      "parent": "register-goal-held-02-04",
+      "family": "scratch_relay",
+      "initial": [
+        4,
+        2,
+        3,
+        1,
+        -9,
+        6
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          3,
+          5,
+          1
+        ],
+        [
+          "+",
+          3,
+          5,
+          1
+        ],
+        [
+          "+",
+          5,
+          4,
+          2
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          5,
+          4,
+          2
+        ],
+        [
+          "-",
+          3,
+          3,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          -23
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 1716,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 5,
+      "optimal_first_candidates": [
+        6
+      ]
+    },
+    {
+      "id": "register-goal-held-02-04-b",
+      "parent": "register-goal-held-02-04",
+      "family": "scratch_relay",
+      "initial": [
+        4,
+        2,
+        3,
+        1,
+        -9,
+        6
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          3,
+          5,
+          1
+        ],
+        [
+          "+",
+          3,
+          5,
+          1
+        ],
+        [
+          "+",
+          5,
+          4,
+          2
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          5,
+          4,
+          2
+        ],
+        [
+          "-",
+          3,
+          3,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          -28
+        ],
+        [
+          3,
+          -10
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        2,
+        5
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 1716,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        5
+      ]
+    },
+    {
+      "id": "register-goal-held-03-01-a",
+      "parent": "register-goal-held-03-01",
+      "family": "competing_writes",
+      "initial": [
+        2,
+        4,
+        3,
+        7,
+        -5,
+        0
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          3,
+          4
+        ],
+        [
+          "-",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          4,
+          3,
+          0
+        ],
+        [
+          "+",
+          3,
+          3,
+          1
+        ],
+        [
+          "-",
+          3,
+          3,
+          1
+        ],
+        [
+          "+",
+          4,
+          4,
+          2
+        ],
+        [
+          "-",
+          4,
+          3,
+          0
+        ],
+        [
+          "+",
+          5,
+          3,
+          4
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          -1
+        ],
+        [
+          5,
+          21
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        2,
+        4,
+        5,
+        5,
+        5,
+        7,
+        4
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 5390,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "register-goal-held-03-01-b",
+      "parent": "register-goal-held-03-01",
+      "family": "competing_writes",
+      "initial": [
+        2,
+        4,
+        3,
+        7,
+        -5,
+        0
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          3,
+          4
+        ],
+        [
+          "-",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          4,
+          3,
+          0
+        ],
+        [
+          "+",
+          3,
+          3,
+          1
+        ],
+        [
+          "-",
+          3,
+          3,
+          1
+        ],
+        [
+          "+",
+          4,
+          4,
+          2
+        ],
+        [
+          "-",
+          4,
+          3,
+          0
+        ],
+        [
+          "+",
+          5,
+          3,
+          4
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          -9
+        ],
+        [
+          5,
+          -6
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        4,
+        4,
+        7,
+        4,
+        4
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 5390,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        4
+      ]
+    },
+    {
+      "id": "register-goal-held-03-02-a",
+      "parent": "register-goal-held-03-02",
+      "family": "competing_writes",
+      "initial": [
+        2,
+        5,
+        3,
+        9,
+        -7,
+        2
+      ],
+      "menu": [
+        [
+          "-",
+          3,
+          4,
+          1
+        ],
+        [
+          "-",
+          4,
+          4,
+          0
+        ],
+        [
+          "+",
+          3,
+          3,
+          2
+        ],
+        [
+          "+",
+          5,
+          4,
+          3
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ],
+        [
+          "+",
+          3,
+          4,
+          1
+        ],
+        [
+          "-",
+          5,
+          4,
+          3
+        ],
+        [
+          "-",
+          5,
+          5,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          -15
+        ],
+        [
+          5,
+          -6
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 8143,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        1
+      ]
+    },
+    {
+      "id": "register-goal-held-03-02-b",
+      "parent": "register-goal-held-03-02",
+      "family": "competing_writes",
+      "initial": [
+        2,
+        5,
+        3,
+        9,
+        -7,
+        2
+      ],
+      "menu": [
+        [
+          "-",
+          3,
+          4,
+          1
+        ],
+        [
+          "-",
+          4,
+          4,
+          0
+        ],
+        [
+          "+",
+          3,
+          3,
+          2
+        ],
+        [
+          "+",
+          5,
+          4,
+          3
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ],
+        [
+          "+",
+          3,
+          4,
+          1
+        ],
+        [
+          "-",
+          5,
+          4,
+          3
+        ],
+        [
+          "-",
+          5,
+          5,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          -3
+        ],
+        [
+          5,
+          15
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        3
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 8143,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "register-goal-held-03-03-a",
+      "parent": "register-goal-held-03-03",
+      "family": "competing_writes",
+      "initial": [
+        4,
+        3,
+        2,
+        -8,
+        1,
+        6
+      ],
+      "menu": [
+        [
+          "+",
+          3,
+          5,
+          0
+        ],
+        [
+          "+",
+          3,
+          3,
+          2
+        ],
+        [
+          "-",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          5,
+          5,
+          1
+        ],
+        [
+          "+",
+          4,
+          5,
+          3
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ],
+        [
+          "-",
+          4,
+          5,
+          3
+        ],
+        [
+          "-",
+          3,
+          5,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          21
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        6,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 7493,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        6
+      ]
+    },
+    {
+      "id": "register-goal-held-03-03-b",
+      "parent": "register-goal-held-03-03",
+      "family": "competing_writes",
+      "initial": [
+        4,
+        3,
+        2,
+        -8,
+        1,
+        6
+      ],
+      "menu": [
+        [
+          "+",
+          3,
+          5,
+          0
+        ],
+        [
+          "+",
+          3,
+          3,
+          2
+        ],
+        [
+          "-",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          5,
+          5,
+          1
+        ],
+        [
+          "+",
+          4,
+          5,
+          3
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ],
+        [
+          "-",
+          4,
+          5,
+          3
+        ],
+        [
+          "-",
+          3,
+          5,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          24
+        ],
+        [
+          4,
+          23
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        5,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 7493,
+      "witness_read_after_write": 6,
+      "witness_overwrites": 5,
+      "optimal_first_candidates": [
+        5
+      ]
+    },
+    {
+      "id": "register-goal-held-03-04-a",
+      "parent": "register-goal-held-03-04",
+      "family": "competing_writes",
+      "initial": [
+        3,
+        2,
+        5,
+        4,
+        7,
+        -3
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          5,
+          1
+        ],
+        [
+          "-",
+          3,
+          5,
+          4
+        ],
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          4,
+          5,
+          0
+        ],
+        [
+          "+",
+          4,
+          5,
+          0
+        ],
+        [
+          "+",
+          4,
+          4,
+          2
+        ],
+        [
+          "+",
+          3,
+          5,
+          4
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          5
+        ],
+        [
+          3,
+          18
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        5,
+        5,
+        7,
+        7,
+        6,
+        7,
+        7
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 7144,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        5,
+        7
+      ]
+    },
+    {
+      "id": "register-goal-held-03-04-b",
+      "parent": "register-goal-held-03-04",
+      "family": "competing_writes",
+      "initial": [
+        3,
+        2,
+        5,
+        4,
+        7,
+        -3
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          5,
+          1
+        ],
+        [
+          "-",
+          3,
+          5,
+          4
+        ],
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          4,
+          5,
+          0
+        ],
+        [
+          "+",
+          4,
+          5,
+          0
+        ],
+        [
+          "+",
+          4,
+          4,
+          2
+        ],
+        [
+          "+",
+          3,
+          5,
+          4
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          -9
+        ],
+        [
+          3,
+          -5
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        0,
+        0,
+        0,
+        6,
+        2
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 7144,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "register-goal-held-04-01-a",
+      "parent": "register-goal-held-04-01",
+      "family": "mutual_relay",
+      "initial": [
+        2,
+        3,
+        4,
+        -6,
+        7,
+        1
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          5,
+          3
+        ],
+        [
+          "-",
+          3,
+          5,
+          0
+        ],
+        [
+          "+",
+          5,
+          3,
+          0
+        ],
+        [
+          "+",
+          3,
+          5,
+          2
+        ],
+        [
+          "-",
+          5,
+          3,
+          1
+        ],
+        [
+          "+",
+          4,
+          5,
+          3
+        ],
+        [
+          "+",
+          4,
+          4,
+          2
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -2
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        2,
+        3,
+        4,
+        3,
+        5
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 1183,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 2,
+      "optimal_first_candidates": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "register-goal-held-04-01-b",
+      "parent": "register-goal-held-04-01",
+      "family": "mutual_relay",
+      "initial": [
+        2,
+        3,
+        4,
+        -6,
+        7,
+        1
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          5,
+          3
+        ],
+        [
+          "-",
+          3,
+          5,
+          0
+        ],
+        [
+          "+",
+          5,
+          3,
+          0
+        ],
+        [
+          "+",
+          3,
+          5,
+          2
+        ],
+        [
+          "-",
+          5,
+          3,
+          1
+        ],
+        [
+          "+",
+          4,
+          5,
+          3
+        ],
+        [
+          "+",
+          4,
+          4,
+          2
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          17
+        ],
+        [
+          4,
+          11
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        3,
+        2,
+        3,
+        2,
+        3,
+        6
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 1183,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "register-goal-held-04-02-a",
+      "parent": "register-goal-held-04-02",
+      "family": "mutual_relay",
+      "initial": [
+        3,
+        2,
+        1,
+        -4,
+        -2,
+        9
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          3,
+          0
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "-",
+          3,
+          5,
+          1
+        ],
+        [
+          "+",
+          4,
+          4,
+          2
+        ],
+        [
+          "+",
+          5,
+          3,
+          2
+        ],
+        [
+          "+",
+          3,
+          5,
+          0
+        ],
+        [
+          "-",
+          4,
+          3,
+          5
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          21
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        5,
+        1,
+        2,
+        4,
+        2,
+        4
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 1487,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        5
+      ]
+    },
+    {
+      "id": "register-goal-held-04-02-b",
+      "parent": "register-goal-held-04-02",
+      "family": "mutual_relay",
+      "initial": [
+        3,
+        2,
+        1,
+        -4,
+        -2,
+        9
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          3,
+          0
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "-",
+          3,
+          5,
+          1
+        ],
+        [
+          "+",
+          4,
+          4,
+          2
+        ],
+        [
+          "+",
+          5,
+          3,
+          2
+        ],
+        [
+          "+",
+          3,
+          5,
+          0
+        ],
+        [
+          "-",
+          4,
+          3,
+          5
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          -12
+        ],
+        [
+          4,
+          -24
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        0,
+        2,
+        0,
+        2,
+        1,
+        3,
+        3
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 1487,
+      "witness_read_after_write": 6,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        0
+      ]
+    },
+    {
+      "id": "register-goal-held-04-03-a",
+      "parent": "register-goal-held-04-03",
+      "family": "mutual_relay",
+      "initial": [
+        5,
+        3,
+        2,
+        7,
+        -11,
+        2
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          3,
+          4
+        ],
+        [
+          "+",
+          5,
+          3,
+          4
+        ],
+        [
+          "+",
+          3,
+          4,
+          2
+        ],
+        [
+          "-",
+          4,
+          3,
+          2
+        ],
+        [
+          "+",
+          4,
+          3,
+          1
+        ],
+        [
+          "-",
+          3,
+          4,
+          0
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        4,
+        2,
+        4,
+        5,
+        4,
+        5,
+        4
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 1694,
+      "witness_read_after_write": 6,
+      "witness_overwrites": 5,
+      "optimal_first_candidates": [
+        4
+      ]
+    },
+    {
+      "id": "register-goal-held-04-03-b",
+      "parent": "register-goal-held-04-03",
+      "family": "mutual_relay",
+      "initial": [
+        5,
+        3,
+        2,
+        7,
+        -11,
+        2
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          3,
+          4
+        ],
+        [
+          "+",
+          5,
+          3,
+          4
+        ],
+        [
+          "+",
+          3,
+          4,
+          2
+        ],
+        [
+          "-",
+          4,
+          3,
+          2
+        ],
+        [
+          "+",
+          4,
+          3,
+          1
+        ],
+        [
+          "-",
+          3,
+          4,
+          0
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          -2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        3,
+        5,
+        4,
+        1,
+        3
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 1694,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 2,
+      "optimal_first_candidates": [
+        3
+      ]
+    },
+    {
+      "id": "register-goal-held-04-04-a",
+      "parent": "register-goal-held-04-04",
+      "family": "mutual_relay",
+      "initial": [
+        5,
+        4,
+        2,
+        -5,
+        -1,
+        8
+      ],
+      "menu": [
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "-",
+          4,
+          3,
+          5
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          5,
+          3,
+          1
+        ],
+        [
+          "+",
+          3,
+          5,
+          1
+        ],
+        [
+          "-",
+          3,
+          5,
+          2
+        ],
+        [
+          "+",
+          5,
+          3,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          -9
+        ],
+        [
+          4,
+          19
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 1558,
+      "witness_read_after_write": 3,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "register-goal-held-04-04-b",
+      "parent": "register-goal-held-04-04",
+      "family": "mutual_relay",
+      "initial": [
+        5,
+        4,
+        2,
+        -5,
+        -1,
+        8
+      ],
+      "menu": [
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "-",
+          4,
+          3,
+          5
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          5,
+          3,
+          1
+        ],
+        [
+          "+",
+          3,
+          5,
+          1
+        ],
+        [
+          "-",
+          3,
+          5,
+          2
+        ],
+        [
+          "+",
+          5,
+          3,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          -4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        5,
+        3,
+        5,
+        6,
+        0,
+        3
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 1558,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        5
+      ]
+    },
+    {
+      "id": "register-goal-held-05-01-a",
+      "parent": "register-goal-held-05-01",
+      "family": "write_after_use",
+      "initial": [
+        2,
+        3,
+        4,
+        -5,
+        2,
+        7
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          5,
+          2
+        ],
+        [
+          "-",
+          4,
+          3,
+          1
+        ],
+        [
+          "-",
+          3,
+          5,
+          0
+        ],
+        [
+          "+",
+          5,
+          4,
+          2
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ],
+        [
+          "+",
+          3,
+          5,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          22
+        ],
+        [
+          4,
+          -8
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        1,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 7183,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "register-goal-held-05-01-b",
+      "parent": "register-goal-held-05-01",
+      "family": "write_after_use",
+      "initial": [
+        2,
+        3,
+        4,
+        -5,
+        2,
+        7
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          5,
+          2
+        ],
+        [
+          "-",
+          4,
+          3,
+          1
+        ],
+        [
+          "-",
+          3,
+          5,
+          0
+        ],
+        [
+          "+",
+          5,
+          4,
+          2
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ],
+        [
+          "+",
+          3,
+          5,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          25
+        ],
+        [
+          4,
+          28
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        6,
+        3,
+        4,
+        3,
+        4,
+        5,
+        5
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 7183,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        6
+      ]
+    },
+    {
+      "id": "register-goal-held-05-02-a",
+      "parent": "register-goal-held-05-02",
+      "family": "write_after_use",
+      "initial": [
+        3,
+        5,
+        2,
+        9,
+        -8,
+        1
+      ],
+      "menu": [
+        [
+          "+",
+          4,
+          4,
+          2
+        ],
+        [
+          "-",
+          4,
+          4,
+          1
+        ],
+        [
+          "+",
+          5,
+          3,
+          4
+        ],
+        [
+          "+",
+          4,
+          5,
+          1
+        ],
+        [
+          "+",
+          3,
+          4,
+          0
+        ],
+        [
+          "-",
+          5,
+          3,
+          2
+        ],
+        [
+          "-",
+          3,
+          4,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          -24
+        ],
+        [
+          5,
+          -39
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        1,
+        6,
+        2,
+        1,
+        4,
+        3,
+        2
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 11197,
+      "witness_read_after_write": 6,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "register-goal-held-05-02-b",
+      "parent": "register-goal-held-05-02",
+      "family": "write_after_use",
+      "initial": [
+        3,
+        5,
+        2,
+        9,
+        -8,
+        1
+      ],
+      "menu": [
+        [
+          "+",
+          4,
+          4,
+          2
+        ],
+        [
+          "-",
+          4,
+          4,
+          1
+        ],
+        [
+          "+",
+          5,
+          3,
+          4
+        ],
+        [
+          "+",
+          4,
+          5,
+          1
+        ],
+        [
+          "+",
+          3,
+          4,
+          0
+        ],
+        [
+          "-",
+          5,
+          3,
+          2
+        ],
+        [
+          "-",
+          3,
+          4,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          -2
+        ],
+        [
+          5,
+          -1
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        0,
+        0,
+        0,
+        4,
+        2
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 11197,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 2,
+      "optimal_first_candidates": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "register-goal-held-05-03-a",
+      "parent": "register-goal-held-05-03",
+      "family": "write_after_use",
+      "initial": [
+        1,
+        2,
+        5,
+        -7,
+        3,
+        6
+      ],
+      "menu": [
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "-",
+          3,
+          5,
+          1
+        ],
+        [
+          "-",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          5,
+          4,
+          0
+        ],
+        [
+          "+",
+          3,
+          5,
+          1
+        ],
+        [
+          "+",
+          5,
+          5,
+          2
+        ],
+        [
+          "-",
+          4,
+          3,
+          2
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          -11
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        3,
+        6,
+        4,
+        3,
+        6
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 9566,
+      "witness_read_after_write": 3,
+      "witness_overwrites": 2,
+      "optimal_first_candidates": [
+        3
+      ]
+    },
+    {
+      "id": "register-goal-held-05-03-b",
+      "parent": "register-goal-held-05-03",
+      "family": "write_after_use",
+      "initial": [
+        1,
+        2,
+        5,
+        -7,
+        3,
+        6
+      ],
+      "menu": [
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "-",
+          3,
+          5,
+          1
+        ],
+        [
+          "-",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          5,
+          4,
+          0
+        ],
+        [
+          "+",
+          3,
+          5,
+          1
+        ],
+        [
+          "+",
+          5,
+          5,
+          2
+        ],
+        [
+          "-",
+          4,
+          3,
+          2
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          19
+        ],
+        [
+          4,
+          -2
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        2,
+        0,
+        2,
+        5,
+        5,
+        5
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 9566,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        2
+      ]
+    },
+    {
+      "id": "register-goal-held-05-04-a",
+      "parent": "register-goal-held-05-04",
+      "family": "write_after_use",
+      "initial": [
+        3,
+        2,
+        4,
+        8,
+        -4,
+        -5
+      ],
+      "menu": [
+        [
+          "+",
+          3,
+          5,
+          2
+        ],
+        [
+          "-",
+          3,
+          5,
+          2
+        ],
+        [
+          "-",
+          4,
+          3,
+          0
+        ],
+        [
+          "-",
+          5,
+          5,
+          1
+        ],
+        [
+          "+",
+          5,
+          4,
+          1
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "+",
+          5,
+          5,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          16
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        4,
+        5,
+        4,
+        5,
+        3,
+        3
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 8447,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "register-goal-held-05-04-b",
+      "parent": "register-goal-held-05-04",
+      "family": "write_after_use",
+      "initial": [
+        3,
+        2,
+        4,
+        8,
+        -4,
+        -5
+      ],
+      "menu": [
+        [
+          "+",
+          3,
+          5,
+          2
+        ],
+        [
+          "-",
+          3,
+          5,
+          2
+        ],
+        [
+          "-",
+          4,
+          3,
+          0
+        ],
+        [
+          "-",
+          5,
+          5,
+          1
+        ],
+        [
+          "+",
+          5,
+          4,
+          1
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "+",
+          5,
+          5,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          21
+        ],
+        [
+          4,
+          21
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        2,
+        4,
+        0,
+        6,
+        5,
+        4,
+        3
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 8447,
+      "witness_read_after_write": 6,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        2
+      ]
+    },
+    {
+      "id": "register-goal-held-06-01-a",
+      "parent": "register-goal-held-06-01",
+      "family": "opposite_coupling",
+      "initial": [
+        2,
+        4,
+        3,
+        2,
+        -6,
+        8
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          5,
+          2
+        ],
+        [
+          "+",
+          4,
+          5,
+          1
+        ],
+        [
+          "+",
+          5,
+          5,
+          0
+        ],
+        [
+          "-",
+          3,
+          5,
+          4
+        ],
+        [
+          "+",
+          3,
+          4,
+          5
+        ],
+        [
+          "-",
+          4,
+          4,
+          2
+        ],
+        [
+          "-",
+          5,
+          4,
+          1
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          -2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        4
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 16847,
+      "witness_read_after_write": 6,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        0
+      ]
+    },
+    {
+      "id": "register-goal-held-06-01-b",
+      "parent": "register-goal-held-06-01",
+      "family": "opposite_coupling",
+      "initial": [
+        2,
+        4,
+        3,
+        2,
+        -6,
+        8
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          5,
+          2
+        ],
+        [
+          "+",
+          4,
+          5,
+          1
+        ],
+        [
+          "+",
+          5,
+          5,
+          0
+        ],
+        [
+          "-",
+          3,
+          5,
+          4
+        ],
+        [
+          "+",
+          3,
+          4,
+          5
+        ],
+        [
+          "-",
+          4,
+          4,
+          2
+        ],
+        [
+          "-",
+          5,
+          4,
+          1
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          3,
+          20
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        1,
+        4,
+        2,
+        2,
+        2
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 16847,
+      "witness_read_after_write": 3,
+      "witness_overwrites": 2,
+      "optimal_first_candidates": [
+        1
+      ]
+    },
+    {
+      "id": "register-goal-held-06-02-a",
+      "parent": "register-goal-held-06-02",
+      "family": "opposite_coupling",
+      "initial": [
+        2,
+        5,
+        3,
+        7,
+        1,
+        -8
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          5,
+          5,
+          2
+        ],
+        [
+          "-",
+          4,
+          5,
+          3
+        ],
+        [
+          "+",
+          3,
+          5,
+          1
+        ],
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          5,
+          3,
+          1
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "+",
+          3,
+          3,
+          2
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          -6
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        5,
+        4,
+        7,
+        2,
+        4
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 13492,
+      "witness_read_after_write": 3,
+      "witness_overwrites": 2,
+      "optimal_first_candidates": [
+        5
+      ]
+    },
+    {
+      "id": "register-goal-held-06-02-b",
+      "parent": "register-goal-held-06-02",
+      "family": "opposite_coupling",
+      "initial": [
+        2,
+        5,
+        3,
+        7,
+        1,
+        -8
+      ],
+      "menu": [
+        [
+          "-",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          5,
+          5,
+          2
+        ],
+        [
+          "-",
+          4,
+          5,
+          3
+        ],
+        [
+          "+",
+          3,
+          5,
+          1
+        ],
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          5,
+          3,
+          1
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "+",
+          3,
+          3,
+          2
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          -9
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        0,
+        1,
+        3,
+        0,
+        7,
+        7
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 13492,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "register-goal-held-06-03-a",
+      "parent": "register-goal-held-06-03",
+      "family": "opposite_coupling",
+      "initial": [
+        2,
+        3,
+        5,
+        0,
+        -5,
+        9
+      ],
+      "menu": [
+        [
+          "+",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          3,
+          4,
+          5
+        ],
+        [
+          "-",
+          4,
+          4,
+          2
+        ],
+        [
+          "+",
+          4,
+          5,
+          1
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          5,
+          5,
+          2
+        ],
+        [
+          "-",
+          3,
+          5,
+          4
+        ],
+        [
+          "-",
+          5,
+          4,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          -1
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          3,
+          18
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        0,
+        0,
+        0,
+        4,
+        6,
+        4
+      ],
+      "expected": "reachable",
+      "verified_minimum": 6,
+      "offline_states_through_cap": 17520,
+      "witness_read_after_write": 4,
+      "witness_overwrites": 3,
+      "optimal_first_candidates": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "register-goal-held-06-03-b",
+      "parent": "register-goal-held-06-03",
+      "family": "opposite_coupling",
+      "initial": [
+        2,
+        3,
+        5,
+        0,
+        -5,
+        9
+      ],
+      "menu": [
+        [
+          "+",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          3,
+          4,
+          5
+        ],
+        [
+          "-",
+          4,
+          4,
+          2
+        ],
+        [
+          "+",
+          4,
+          5,
+          1
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          5,
+          5,
+          2
+        ],
+        [
+          "-",
+          3,
+          5,
+          4
+        ],
+        [
+          "-",
+          5,
+          4,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          -2
+        ],
+        [
+          3,
+          -3
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        5,
+        3,
+        6,
+        0,
+        0,
+        5,
+        5
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 17520,
+      "witness_read_after_write": 6,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        5
+      ]
+    },
+    {
+      "id": "register-goal-held-06-04-a",
+      "parent": "register-goal-held-06-04",
+      "family": "opposite_coupling",
+      "initial": [
+        2,
+        4,
+        3,
+        6,
+        3,
+        -7
+      ],
+      "menu": [
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          4,
+          5,
+          3
+        ],
+        [
+          "-",
+          5,
+          3,
+          2
+        ],
+        [
+          "+",
+          3,
+          5,
+          2
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ],
+        [
+          "+",
+          3,
+          3,
+          1
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "-",
+          5,
+          5,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          18
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          17
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        2,
+        5,
+        5,
+        5,
+        7,
+        7,
+        6
+      ],
+      "expected": "reachable",
+      "verified_minimum": 7,
+      "offline_states_through_cap": 5423,
+      "witness_read_after_write": 5,
+      "witness_overwrites": 4,
+      "optimal_first_candidates": [
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "register-goal-held-06-04-b",
+      "parent": "register-goal-held-06-04",
+      "family": "opposite_coupling",
+      "initial": [
+        2,
+        4,
+        3,
+        6,
+        3,
+        -7
+      ],
+      "menu": [
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "-",
+          4,
+          5,
+          3
+        ],
+        [
+          "-",
+          5,
+          3,
+          2
+        ],
+        [
+          "+",
+          3,
+          5,
+          2
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ],
+        [
+          "+",
+          3,
+          3,
+          1
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "-",
+          5,
+          5,
+          0
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          -8
+        ],
+        [
+          5,
+          -3
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "cap": 7,
+      "witness": [
+        3,
+        0,
+        0,
+        1,
+        4
+      ],
+      "expected": "reachable",
+      "verified_minimum": 5,
+      "offline_states_through_cap": 5423,
+      "witness_read_after_write": 3,
+      "witness_overwrites": 2,
+      "optimal_first_candidates": [
+        3
+      ]
+    },
+    {
+      "id": "register-goal-held-null-01-a",
+      "parent": "register-goal-held-null-01",
+      "family": "bounded_controls",
+      "initial": [
+        2,
+        5,
+        3,
+        9,
+        -6,
+        7
+      ],
+      "menu": [
+        [
+          "+",
+          3,
+          4,
+          1
+        ],
+        [
+          "-",
+          3,
+          3,
+          2
+        ],
+        [
+          "+",
+          4,
+          4,
+          0
+        ],
+        [
+          "-",
+          4,
+          3,
+          0
+        ],
+        [
+          "-",
+          4,
+          4,
+          0
+        ],
+        [
+          "+",
+          3,
+          3,
+          2
+        ]
+      ],
+      "goal": [
+        [
+          5,
+          8
+        ]
+      ],
+      "cap": 7,
+      "witness": null,
+      "expected": "none_within_cap",
+      "reason": "untouched_target",
+      "offline_states_through_cap": 889
+    },
+    {
+      "id": "register-goal-held-null-02-a",
+      "parent": "register-goal-held-null-02",
+      "family": "bounded_controls",
+      "initial": [
+        6,
+        4,
+        2,
+        0,
+        8,
+        6
+      ],
+      "menu": [
+        [
+          "-",
+          4,
+          5,
+          0
+        ],
+        [
+          "+",
+          3,
+          3,
+          2
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ],
+        [
+          "+",
+          4,
+          3,
+          5
+        ],
+        [
+          "-",
+          3,
+          3,
+          2
+        ],
+        [
+          "-",
+          3,
+          5,
+          4
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          11
+        ]
+      ],
+      "cap": 7,
+      "witness": null,
+      "expected": "none_within_cap",
+      "reason": "even_invariant",
+      "offline_states_through_cap": 894
+    },
+    {
+      "id": "register-goal-held-null-03-a",
+      "parent": "register-goal-held-null-03",
+      "family": "bounded_controls",
+      "initial": [
+        3,
+        1,
+        5,
+        0,
+        -4,
+        9
+      ],
+      "menu": [
+        [
+          "-",
+          3,
+          3,
+          1
+        ],
+        [
+          "-",
+          4,
+          5,
+          2
+        ],
+        [
+          "+",
+          4,
+          5,
+          2
+        ],
+        [
+          "-",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          5,
+          5,
+          0
+        ],
+        [
+          "+",
+          3,
+          3,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          3,
+          8
+        ]
+      ],
+      "cap": 7,
+      "witness": null,
+      "expected": "none_within_cap",
+      "reason": "cap_insufficient",
+      "offline_states_through_cap": 866
+    },
+    {
+      "id": "register-goal-held-null-04-a",
+      "parent": "register-goal-held-null-04",
+      "family": "bounded_controls",
+      "initial": [
+        3,
+        5,
+        7,
+        -2,
+        -9,
+        4
+      ],
+      "menu": [
+        [
+          "-",
+          3,
+          3,
+          0
+        ],
+        [
+          "+",
+          5,
+          5,
+          1
+        ],
+        [
+          "-",
+          5,
+          3,
+          2
+        ],
+        [
+          "+",
+          3,
+          3,
+          0
+        ],
+        [
+          "+",
+          3,
+          5,
+          2
+        ],
+        [
+          "-",
+          5,
+          5,
+          1
+        ]
+      ],
+      "goal": [
+        [
+          4,
+          -8
+        ]
+      ],
+      "cap": 7,
+      "witness": null,
+      "expected": "none_within_cap",
+      "reason": "untouched_signed_target",
+      "offline_states_through_cap": 1254
+    }
+  ]
+}
