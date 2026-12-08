@@ -1,0 +1,950 @@
+{
+  "rows": [
+    {
+      "id": "unit-mixture-01-a",
+      "parent": "unit-mixture-01",
+      "story": "For its timed downhill leg, a courier bike covered 3.5 miles. The tracker counted 7 minutes between the lane markers. The stationary fitting session afterward also took 7 minutes.",
+      "query": "How many feet per second did the bike average between the markers?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 51,
+          "end": 60,
+          "value": "3.5",
+          "unit": "mile"
+        },
+        {
+          "id": "q1",
+          "start": 82,
+          "end": 91,
+          "value": "7",
+          "unit": "minute"
+        },
+        {
+          "id": "q2",
+          "start": 169,
+          "end": 178,
+          "value": "7",
+          "unit": "minute"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-01-b",
+      "parent": "unit-mixture-01",
+      "story": "For its timed downhill leg, a courier bike covered 3.5 miles. The tracker counted 7 minutes between the lane markers. The stationary fitting session afterward also took 7 minutes.",
+      "query": "In minutes per mile, what was its pace on the downhill leg?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 51,
+          "end": 60,
+          "value": "3.5",
+          "unit": "mile"
+        },
+        {
+          "id": "q1",
+          "start": 82,
+          "end": 91,
+          "value": "7",
+          "unit": "minute"
+        },
+        {
+          "id": "q2",
+          "start": 169,
+          "end": 178,
+          "value": "7",
+          "unit": "minute"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-02-a",
+      "parent": "unit-mixture-02",
+      "story": "A safety dummy stayed on the short conveyor for 18 seconds. The scanner counted 45 cartons in the actual run, whose timer also stopped at 18 seconds.",
+      "query": "How many cartons a second did the scanner average on the live run?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 48,
+          "end": 58,
+          "value": "18",
+          "unit": "second"
+        },
+        {
+          "id": "q1",
+          "start": 80,
+          "end": 90,
+          "value": "45",
+          "unit": "item"
+        },
+        {
+          "id": "q2",
+          "start": 138,
+          "end": 148,
+          "value": "18",
+          "unit": "second"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-02-b",
+      "parent": "unit-mixture-02",
+      "story": "A safety dummy stayed on the short conveyor for 18 seconds. The scanner counted 45 cartons in the actual run, whose timer also stopped at 18 seconds.",
+      "query": "How many seconds did the live run take per carton on average?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 48,
+          "end": 58,
+          "value": "18",
+          "unit": "second"
+        },
+        {
+          "id": "q1",
+          "start": 80,
+          "end": 90,
+          "value": "45",
+          "unit": "item"
+        },
+        {
+          "id": "q2",
+          "start": 138,
+          "end": 148,
+          "value": "18",
+          "unit": "second"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-03-a",
+      "parent": "unit-mixture-03",
+      "story": "An embroidery machine stitched 6 patches a minute for 8 minutes on the repair order. The tally of rejected patches from an unrelated trial was 48 patches. The machine shop had 31 packaged patches before the repair order.",
+      "query": "How many patches did the repair order produce at that speed and running time?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 31,
+          "end": 49,
+          "value": "6",
+          "unit": "item/minute"
+        },
+        {
+          "id": "q1",
+          "start": 54,
+          "end": 63,
+          "value": "8",
+          "unit": "minute"
+        },
+        {
+          "id": "q2",
+          "start": 143,
+          "end": 153,
+          "value": "48",
+          "unit": "item"
+        },
+        {
+          "id": "q3",
+          "start": 176,
+          "end": 195,
+          "value": "31",
+          "unit": "item"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-03-b",
+      "parent": "unit-mixture-03",
+      "story": "An embroidery machine stitched 6 patches a minute for 8 minutes on the repair order. The tally of rejected patches from an unrelated trial was 48 patches. The machine shop had 31 packaged patches before the repair order.",
+      "query": "How many dozen patches would it produce at that speed for the same running time?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 31,
+          "end": 49,
+          "value": "6",
+          "unit": "item/minute"
+        },
+        {
+          "id": "q1",
+          "start": 54,
+          "end": 63,
+          "value": "8",
+          "unit": "minute"
+        },
+        {
+          "id": "q2",
+          "start": 143,
+          "end": 153,
+          "value": "48",
+          "unit": "item"
+        },
+        {
+          "id": "q3",
+          "start": 176,
+          "end": 195,
+          "value": "31",
+          "unit": "item"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-04-a",
+      "parent": "unit-mixture-04",
+      "story": "A narrow reel feeds 15 feet per second. It fed film for 2 minutes before stopping. The meter independently showed 1800 feet went off the reel, which had started with 2500 feet.",
+      "query": "How many feet should the reel have fed, given the speed and running time?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 20,
+          "end": 38,
+          "value": "15",
+          "unit": "foot/second"
+        },
+        {
+          "id": "q1",
+          "start": 56,
+          "end": 65,
+          "value": "2",
+          "unit": "minute"
+        },
+        {
+          "id": "q2",
+          "start": 114,
+          "end": 123,
+          "value": "1800",
+          "unit": "foot"
+        },
+        {
+          "id": "q3",
+          "start": 166,
+          "end": 175,
+          "value": "2500",
+          "unit": "foot"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-04-b",
+      "parent": "unit-mixture-04",
+      "story": "A narrow reel feeds 15 feet per second. It fed film for 2 minutes before stopping. The meter independently showed 1800 feet went off the reel, which had started with 2500 feet.",
+      "query": "Using the separate meter reading, how many feet remained on the reel?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 20,
+          "end": 38,
+          "value": "15",
+          "unit": "foot/second"
+        },
+        {
+          "id": "q1",
+          "start": 56,
+          "end": 65,
+          "value": "2",
+          "unit": "minute"
+        },
+        {
+          "id": "q2",
+          "start": 114,
+          "end": 123,
+          "value": "1800",
+          "unit": "foot"
+        },
+        {
+          "id": "q3",
+          "start": 166,
+          "end": 175,
+          "value": "2500",
+          "unit": "foot"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-05-a",
+      "parent": "unit-mixture-05",
+      "story": "The petty-cash pouch paid 375 cents for labels early in the morning. It held 15 dollars at the check just after the label payment. It then paid 225 cents for ribbon. A separate kiosk collected 225 cents after lunch.",
+      "query": "What did the pouch spend on labels and ribbon combined, in cents?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 26,
+          "end": 35,
+          "value": "375",
+          "unit": "cent"
+        },
+        {
+          "id": "q1",
+          "start": 77,
+          "end": 87,
+          "value": "15",
+          "unit": "dollar"
+        },
+        {
+          "id": "q2",
+          "start": 144,
+          "end": 153,
+          "value": "225",
+          "unit": "cent"
+        },
+        {
+          "id": "q3",
+          "start": 193,
+          "end": 202,
+          "value": "225",
+          "unit": "cent"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-05-b",
+      "parent": "unit-mixture-05",
+      "story": "The petty-cash pouch paid 375 cents for labels early in the morning. It held 15 dollars at the check just after the label payment. It then paid 225 cents for ribbon. A separate kiosk collected 225 cents after lunch.",
+      "query": "How many cents did the pouch hold immediately after paying for the ribbon?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 26,
+          "end": 35,
+          "value": "375",
+          "unit": "cent"
+        },
+        {
+          "id": "q1",
+          "start": 77,
+          "end": 87,
+          "value": "15",
+          "unit": "dollar"
+        },
+        {
+          "id": "q2",
+          "start": 144,
+          "end": 153,
+          "value": "225",
+          "unit": "cent"
+        },
+        {
+          "id": "q3",
+          "start": 193,
+          "end": 202,
+          "value": "225",
+          "unit": "cent"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-06-a",
+      "parent": "unit-mixture-06",
+      "story": "The prize counter opened with 80 tokens. After an early giveaway, the supervisor counted 3 dozen tokens in the drawer. A helper added 9 replacement tokens to that drawer. Another helper carried 9 tokens to a different booth.",
+      "query": "How many tokens did the prize counter have immediately after the helper replenished it?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 30,
+          "end": 39,
+          "value": "80",
+          "unit": "item"
+        },
+        {
+          "id": "q1",
+          "start": 89,
+          "end": 103,
+          "value": "3",
+          "unit": "dozen"
+        },
+        {
+          "id": "q2",
+          "start": 134,
+          "end": 154,
+          "value": "9",
+          "unit": "item"
+        },
+        {
+          "id": "q3",
+          "start": 194,
+          "end": 202,
+          "value": "9",
+          "unit": "item"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-06-b",
+      "parent": "unit-mixture-06",
+      "story": "The prize counter opened with 80 tokens. After an early giveaway, the supervisor counted 3 dozen tokens in the drawer. A helper added 9 replacement tokens to that drawer. Another helper carried 9 tokens to a different booth.",
+      "query": "How many tokens had left the drawer by the count before replenishment?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 30,
+          "end": 39,
+          "value": "80",
+          "unit": "item"
+        },
+        {
+          "id": "q1",
+          "start": 89,
+          "end": 103,
+          "value": "3",
+          "unit": "dozen"
+        },
+        {
+          "id": "q2",
+          "start": 134,
+          "end": 154,
+          "value": "9",
+          "unit": "item"
+        },
+        {
+          "id": "q3",
+          "start": 194,
+          "end": 202,
+          "value": "9",
+          "unit": "item"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-07-a",
+      "parent": "unit-mixture-07",
+      "story": "The original planter edging took 18 feet. The replacement was drawn at 3 times the original length. The crew later measured 54 feet on the finished replacement. A path behind the shed also has 18 feet of edging.",
+      "query": "What was the planned edging length in feet for the replacement?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 33,
+          "end": 40,
+          "value": "18",
+          "unit": "foot"
+        },
+        {
+          "id": "q1",
+          "start": 71,
+          "end": 78,
+          "value": "3",
+          "unit": "ratio"
+        },
+        {
+          "id": "q2",
+          "start": 124,
+          "end": 131,
+          "value": "54",
+          "unit": "foot"
+        },
+        {
+          "id": "q3",
+          "start": 193,
+          "end": 200,
+          "value": "18",
+          "unit": "foot"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-07-b",
+      "parent": "unit-mixture-07",
+      "story": "The original planter edging took 18 feet. The replacement was drawn at 3 times the original length. The crew later measured 54 feet on the finished replacement. A path behind the shed also has 18 feet of edging.",
+      "query": "How many times the original edging length did the measured replacement use?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 33,
+          "end": 40,
+          "value": "18",
+          "unit": "foot"
+        },
+        {
+          "id": "q1",
+          "start": 71,
+          "end": 78,
+          "value": "3",
+          "unit": "ratio"
+        },
+        {
+          "id": "q2",
+          "start": 124,
+          "end": 131,
+          "value": "54",
+          "unit": "foot"
+        },
+        {
+          "id": "q3",
+          "start": 193,
+          "end": 200,
+          "value": "18",
+          "unit": "foot"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-08-a",
+      "parent": "unit-mixture-08",
+      "story": "The full review window is 1.5 hours. The schedule assigned 40 percent of it to scoring. The recorded scoring session lasted 36 minutes; an unrelated equipment check also took 36 minutes.",
+      "query": "How many minutes were allocated to scoring by the schedule?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 26,
+          "end": 35,
+          "value": "1.5",
+          "unit": "hour"
+        },
+        {
+          "id": "q1",
+          "start": 59,
+          "end": 69,
+          "value": "40",
+          "unit": "percent"
+        },
+        {
+          "id": "q2",
+          "start": 124,
+          "end": 134,
+          "value": "36",
+          "unit": "minute"
+        },
+        {
+          "id": "q3",
+          "start": 175,
+          "end": 185,
+          "value": "36",
+          "unit": "minute"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-08-b",
+      "parent": "unit-mixture-08",
+      "story": "The full review window is 1.5 hours. The schedule assigned 40 percent of it to scoring. The recorded scoring session lasted 36 minutes; an unrelated equipment check also took 36 minutes.",
+      "query": "What percent of the full review window did the recorded scoring session use?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 26,
+          "end": 35,
+          "value": "1.5",
+          "unit": "hour"
+        },
+        {
+          "id": "q1",
+          "start": 59,
+          "end": 69,
+          "value": "40",
+          "unit": "percent"
+        },
+        {
+          "id": "q2",
+          "start": 124,
+          "end": 134,
+          "value": "36",
+          "unit": "minute"
+        },
+        {
+          "id": "q3",
+          "start": 175,
+          "end": 185,
+          "value": "36",
+          "unit": "minute"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-09-a",
+      "parent": "unit-mixture-09",
+      "story": "The morning freezer had 4 dozen bars and used 5 bars for samples. The afternoon freezer also had 4 dozen bars, and 5 bars were removed there for delivery.",
+      "query": "How many bars stayed in the freezer used for samples?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 24,
+          "end": 36,
+          "value": "4",
+          "unit": "dozen"
+        },
+        {
+          "id": "q1",
+          "start": 46,
+          "end": 52,
+          "value": "5",
+          "unit": "item"
+        },
+        {
+          "id": "q2",
+          "start": 97,
+          "end": 109,
+          "value": "4",
+          "unit": "dozen"
+        },
+        {
+          "id": "q3",
+          "start": 115,
+          "end": 121,
+          "value": "5",
+          "unit": "item"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-09-b",
+      "parent": "unit-mixture-09",
+      "story": "The morning freezer had 4 dozen bars and used 5 bars for samples. The afternoon freezer also had 4 dozen bars, and 5 bars were removed there for delivery.",
+      "query": "How many bars stayed in the freezer used for delivery?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 24,
+          "end": 36,
+          "value": "4",
+          "unit": "dozen"
+        },
+        {
+          "id": "q1",
+          "start": 46,
+          "end": 52,
+          "value": "5",
+          "unit": "item"
+        },
+        {
+          "id": "q2",
+          "start": 97,
+          "end": 109,
+          "value": "4",
+          "unit": "dozen"
+        },
+        {
+          "id": "q3",
+          "start": 115,
+          "end": 121,
+          "value": "5",
+          "unit": "item"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-10-a",
+      "parent": "unit-mixture-10",
+      "story": "The bell workshop tested the copper rack at 4 bells per second for 45 seconds. The tin rack was tested in a separate room for 45 seconds and also sounded 4 bells per second.",
+      "query": "How many bell sounds were produced by the copper rack during its test?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 44,
+          "end": 62,
+          "value": "4",
+          "unit": "item/second"
+        },
+        {
+          "id": "q1",
+          "start": 67,
+          "end": 77,
+          "value": "45",
+          "unit": "second"
+        },
+        {
+          "id": "q2",
+          "start": 126,
+          "end": 136,
+          "value": "45",
+          "unit": "second"
+        },
+        {
+          "id": "q3",
+          "start": 154,
+          "end": 172,
+          "value": "4",
+          "unit": "item/second"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-10-b",
+      "parent": "unit-mixture-10",
+      "story": "The bell workshop tested the copper rack at 4 bells per second for 45 seconds. The tin rack was tested in a separate room for 45 seconds and also sounded 4 bells per second.",
+      "query": "How many bell sounds were produced by the tin rack during its test?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 44,
+          "end": 62,
+          "value": "4",
+          "unit": "item/second"
+        },
+        {
+          "id": "q1",
+          "start": 67,
+          "end": 77,
+          "value": "45",
+          "unit": "second"
+        },
+        {
+          "id": "q2",
+          "start": 126,
+          "end": 136,
+          "value": "45",
+          "unit": "second"
+        },
+        {
+          "id": "q3",
+          "start": 154,
+          "end": 172,
+          "value": "4",
+          "unit": "item/second"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-11-a",
+      "parent": "unit-mixture-11",
+      "story": "After checkout the bookstore returned 7 dollars to the display fund. Just before that refund the display fund held 9 dollars. An unrelated repair receipt paid out 7 dollars at nearly the same time.",
+      "query": "What was the display fund in cents just after the refund went in?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 38,
+          "end": 47,
+          "value": "7",
+          "unit": "dollar"
+        },
+        {
+          "id": "q1",
+          "start": 115,
+          "end": 124,
+          "value": "9",
+          "unit": "dollar"
+        },
+        {
+          "id": "q2",
+          "start": 163,
+          "end": 172,
+          "value": "7",
+          "unit": "dollar"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-11-b",
+      "parent": "unit-mixture-11",
+      "story": "After checkout the bookstore returned 7 dollars to the display fund. Just before that refund the display fund held 9 dollars. An unrelated repair receipt paid out 7 dollars at nearly the same time.",
+      "query": "Express the display fund balance just after that refund in dollars.",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 38,
+          "end": 47,
+          "value": "7",
+          "unit": "dollar"
+        },
+        {
+          "id": "q1",
+          "start": 115,
+          "end": 124,
+          "value": "9",
+          "unit": "dollar"
+        },
+        {
+          "id": "q2",
+          "start": 163,
+          "end": 172,
+          "value": "7",
+          "unit": "dollar"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-12-a",
+      "parent": "unit-mixture-12",
+      "story": "The active sled descended for 75 seconds over 900 feet. The older sled’s archived run also covered 900 feet and lasted 75 seconds.",
+      "query": "What was the active sled’s speed in feet per second?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 30,
+          "end": 40,
+          "value": "75",
+          "unit": "second"
+        },
+        {
+          "id": "q1",
+          "start": 46,
+          "end": 54,
+          "value": "900",
+          "unit": "foot"
+        },
+        {
+          "id": "q2",
+          "start": 99,
+          "end": 107,
+          "value": "900",
+          "unit": "foot"
+        },
+        {
+          "id": "q3",
+          "start": 119,
+          "end": 129,
+          "value": "75",
+          "unit": "second"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-12-b",
+      "parent": "unit-mixture-12",
+      "story": "The active sled descended for 75 seconds over 900 feet. The older sled’s archived run also covered 900 feet and lasted 75 seconds.",
+      "query": "How many seconds per foot did the archived run take?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 30,
+          "end": 40,
+          "value": "75",
+          "unit": "second"
+        },
+        {
+          "id": "q1",
+          "start": 46,
+          "end": 54,
+          "value": "900",
+          "unit": "foot"
+        },
+        {
+          "id": "q2",
+          "start": 99,
+          "end": 107,
+          "value": "900",
+          "unit": "foot"
+        },
+        {
+          "id": "q3",
+          "start": 119,
+          "end": 129,
+          "value": "75",
+          "unit": "second"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-null-01-a",
+      "parent": "unit-mixture-null-01",
+      "story": "A volunteer recorded 48 enamel buttons on the main line, but its clock printout is missing. An auxiliary line ran 12 minutes.",
+      "query": "How many buttons per second did the main line average?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 21,
+          "end": 38,
+          "value": "48",
+          "unit": "item"
+        },
+        {
+          "id": "q1",
+          "start": 114,
+          "end": 124,
+          "value": "12",
+          "unit": "minute"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-null-02-a",
+      "parent": "unit-mixture-null-02",
+      "story": "The count sheet lists 0 seconds for a trial that marked 19 handles. Another station continued for 38 seconds.",
+      "query": "What speed in handles per second do the first trial’s written count and duration imply?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 22,
+          "end": 31,
+          "value": "0",
+          "unit": "second"
+        },
+        {
+          "id": "q1",
+          "start": 56,
+          "end": 66,
+          "value": "19",
+          "unit": "item"
+        },
+        {
+          "id": "q2",
+          "start": 98,
+          "end": 108,
+          "value": "38",
+          "unit": "second"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-null-03-a",
+      "parent": "unit-mixture-null-03",
+      "story": "The lockbox held 55 dollars just after the payment for clips, but the amount on the clips receipt was torn off. A second lockbox paid 8 dollars for clips.",
+      "query": "How many dollars did the first lockbox hold right before buying the clips?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 17,
+          "end": 27,
+          "value": "55",
+          "unit": "dollar"
+        },
+        {
+          "id": "q1",
+          "start": 134,
+          "end": 143,
+          "value": "8",
+          "unit": "dollar"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-null-04-a",
+      "parent": "unit-mixture-null-04",
+      "story": "The cottage’s old path is 33 feet long. The crew plans a new path but has not decided on a scale factor. A garage path has already been built at 66 feet.",
+      "query": "How many feet long is the cottage’s new path planned to be?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 26,
+          "end": 33,
+          "value": "33",
+          "unit": "foot"
+        },
+        {
+          "id": "q1",
+          "start": 145,
+          "end": 152,
+          "value": "66",
+          "unit": "foot"
+        }
+      ]
+    },
+    {
+      "id": "unit-mixture-null-05-a",
+      "parent": "unit-mixture-null-05",
+      "story": "The signed order lists 14 meters of cable for the red team and 16 spare plugs for the green team. The red team’s plug count was left blank. The workshop bought 30 plugs for an entirely separate project.",
+      "query": "How many plugs did both teams order altogether?",
+      "candidates": [
+        {
+          "id": "q0",
+          "start": 23,
+          "end": 32,
+          "value": "14",
+          "unit": null
+        },
+        {
+          "id": "q1",
+          "start": 63,
+          "end": 77,
+          "value": "16",
+          "unit": "item"
+        },
+        {
+          "id": "q2",
+          "start": 160,
+          "end": 168,
+          "value": "30",
+          "unit": "item"
+        }
+      ]
+    }
+  ]
+}

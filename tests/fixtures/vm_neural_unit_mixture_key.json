@@ -1,0 +1,327 @@
+{
+  "rows": [
+    {
+      "id": "unit-mixture-01-a",
+      "parent": "unit-mixture-01",
+      "family": "reciprocal_rate",
+      "program": {
+        "op": "/",
+        "left_id": "q0",
+        "right_id": "q1",
+        "unit": "foot/second"
+      },
+      "answer": "44"
+    },
+    {
+      "id": "unit-mixture-01-b",
+      "parent": "unit-mixture-01",
+      "family": "reciprocal_rate",
+      "program": {
+        "op": "/",
+        "left_id": "q1",
+        "right_id": "q0",
+        "unit": "minute/mile"
+      },
+      "answer": "2"
+    },
+    {
+      "id": "unit-mixture-02-a",
+      "parent": "unit-mixture-02",
+      "family": "reciprocal_rate",
+      "program": {
+        "op": "/",
+        "left_id": "q1",
+        "right_id": "q2",
+        "unit": "item/second"
+      },
+      "answer": "5/2"
+    },
+    {
+      "id": "unit-mixture-02-b",
+      "parent": "unit-mixture-02",
+      "family": "reciprocal_rate",
+      "program": {
+        "op": "/",
+        "left_id": "q2",
+        "right_id": "q1",
+        "unit": "second/item"
+      },
+      "answer": "2/5"
+    },
+    {
+      "id": "unit-mixture-03-a",
+      "parent": "unit-mixture-03",
+      "family": "product_and_remaining",
+      "program": {
+        "op": "*",
+        "left_id": "q0",
+        "right_id": "q1",
+        "unit": "item"
+      },
+      "answer": "48"
+    },
+    {
+      "id": "unit-mixture-03-b",
+      "parent": "unit-mixture-03",
+      "family": "product_and_remaining",
+      "program": {
+        "op": "*",
+        "left_id": "q0",
+        "right_id": "q1",
+        "unit": "dozen"
+      },
+      "answer": "4"
+    },
+    {
+      "id": "unit-mixture-04-a",
+      "parent": "unit-mixture-04",
+      "family": "product_and_remaining",
+      "program": {
+        "op": "*",
+        "left_id": "q0",
+        "right_id": "q1",
+        "unit": "foot"
+      },
+      "answer": "1800"
+    },
+    {
+      "id": "unit-mixture-04-b",
+      "parent": "unit-mixture-04",
+      "family": "product_and_remaining",
+      "program": {
+        "op": "-",
+        "left_id": "q3",
+        "right_id": "q2",
+        "unit": "foot"
+      },
+      "answer": "700"
+    },
+    {
+      "id": "unit-mixture-05-a",
+      "parent": "unit-mixture-05",
+      "family": "spent_vs_left",
+      "program": {
+        "op": "+",
+        "left_id": "q0",
+        "right_id": "q2",
+        "unit": "cent"
+      },
+      "answer": "600"
+    },
+    {
+      "id": "unit-mixture-05-b",
+      "parent": "unit-mixture-05",
+      "family": "spent_vs_left",
+      "program": {
+        "op": "-",
+        "left_id": "q1",
+        "right_id": "q2",
+        "unit": "cent"
+      },
+      "answer": "1275"
+    },
+    {
+      "id": "unit-mixture-06-a",
+      "parent": "unit-mixture-06",
+      "family": "spent_vs_left",
+      "program": {
+        "op": "+",
+        "left_id": "q1",
+        "right_id": "q2",
+        "unit": "item"
+      },
+      "answer": "45"
+    },
+    {
+      "id": "unit-mixture-06-b",
+      "parent": "unit-mixture-06",
+      "family": "spent_vs_left",
+      "program": {
+        "op": "-",
+        "left_id": "q0",
+        "right_id": "q1",
+        "unit": "item"
+      },
+      "answer": "44"
+    },
+    {
+      "id": "unit-mixture-07-a",
+      "parent": "unit-mixture-07",
+      "family": "scale",
+      "program": {
+        "op": "*",
+        "left_id": "q0",
+        "right_id": "q1",
+        "unit": "foot"
+      },
+      "answer": "54"
+    },
+    {
+      "id": "unit-mixture-07-b",
+      "parent": "unit-mixture-07",
+      "family": "scale",
+      "program": {
+        "op": "/",
+        "left_id": "q2",
+        "right_id": "q0",
+        "unit": "ratio"
+      },
+      "answer": "3"
+    },
+    {
+      "id": "unit-mixture-08-a",
+      "parent": "unit-mixture-08",
+      "family": "scale",
+      "program": {
+        "op": "*",
+        "left_id": "q0",
+        "right_id": "q1",
+        "unit": "minute"
+      },
+      "answer": "36"
+    },
+    {
+      "id": "unit-mixture-08-b",
+      "parent": "unit-mixture-08",
+      "family": "scale",
+      "program": {
+        "op": "/",
+        "left_id": "q2",
+        "right_id": "q0",
+        "unit": "percent"
+      },
+      "answer": "40"
+    },
+    {
+      "id": "unit-mixture-09-a",
+      "parent": "unit-mixture-09",
+      "family": "compatible_decoys",
+      "program": {
+        "op": "-",
+        "left_id": "q0",
+        "right_id": "q1",
+        "unit": "item"
+      },
+      "answer": "43"
+    },
+    {
+      "id": "unit-mixture-09-b",
+      "parent": "unit-mixture-09",
+      "family": "compatible_decoys",
+      "program": {
+        "op": "-",
+        "left_id": "q2",
+        "right_id": "q3",
+        "unit": "item"
+      },
+      "answer": "43"
+    },
+    {
+      "id": "unit-mixture-10-a",
+      "parent": "unit-mixture-10",
+      "family": "compatible_decoys",
+      "program": {
+        "op": "*",
+        "left_id": "q0",
+        "right_id": "q1",
+        "unit": "item"
+      },
+      "answer": "180"
+    },
+    {
+      "id": "unit-mixture-10-b",
+      "parent": "unit-mixture-10",
+      "family": "compatible_decoys",
+      "program": {
+        "op": "*",
+        "left_id": "q2",
+        "right_id": "q3",
+        "unit": "item"
+      },
+      "answer": "180"
+    },
+    {
+      "id": "unit-mixture-11-a",
+      "parent": "unit-mixture-11",
+      "family": "spent_vs_left",
+      "program": {
+        "op": "+",
+        "left_id": "q1",
+        "right_id": "q0",
+        "unit": "cent"
+      },
+      "answer": "1600"
+    },
+    {
+      "id": "unit-mixture-11-b",
+      "parent": "unit-mixture-11",
+      "family": "spent_vs_left",
+      "program": {
+        "op": "+",
+        "left_id": "q1",
+        "right_id": "q0",
+        "unit": "dollar"
+      },
+      "answer": "16"
+    },
+    {
+      "id": "unit-mixture-12-a",
+      "parent": "unit-mixture-12",
+      "family": "compatible_decoys",
+      "program": {
+        "op": "/",
+        "left_id": "q1",
+        "right_id": "q0",
+        "unit": "foot/second"
+      },
+      "answer": "12"
+    },
+    {
+      "id": "unit-mixture-12-b",
+      "parent": "unit-mixture-12",
+      "family": "compatible_decoys",
+      "program": {
+        "op": "/",
+        "left_id": "q3",
+        "right_id": "q2",
+        "unit": "second/foot"
+      },
+      "answer": "1/12"
+    },
+    {
+      "id": "unit-mixture-null-01-a",
+      "parent": "unit-mixture-null-01",
+      "family": "reciprocal_rate",
+      "program": null,
+      "answer": null
+    },
+    {
+      "id": "unit-mixture-null-02-a",
+      "parent": "unit-mixture-null-02",
+      "family": "reciprocal_rate",
+      "program": null,
+      "answer": null
+    },
+    {
+      "id": "unit-mixture-null-03-a",
+      "parent": "unit-mixture-null-03",
+      "family": "spent_vs_left",
+      "program": null,
+      "answer": null
+    },
+    {
+      "id": "unit-mixture-null-04-a",
+      "parent": "unit-mixture-null-04",
+      "family": "scale",
+      "program": null,
+      "answer": null
+    },
+    {
+      "id": "unit-mixture-null-05-a",
+      "parent": "unit-mixture-null-05",
+      "family": "compatible_decoys",
+      "program": null,
+      "answer": null
+    }
+  ]
+}
