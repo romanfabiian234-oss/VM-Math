@@ -2,11 +2,13 @@
 import numpy as np
 
 from discrete_fraction_runtime import compare_lanes, presence
-from discrete_rational_runtime import product_bits
+from discrete_rational_runtime import product_bits,add_bits
+from discrete_gcd_runtime import subtract_lanes
 from expression_eval import Unsupported
+from fused_row_scratch import _wide_product
 
 
-MODES = ("squares", "ratio", "fallback")
+MODES = ("squares", "ratio", "fallback", "wide", "fallback_wide")
 
 
 def _valid(field, value):
@@ -26,6 +28,44 @@ def _out(start, field, *, sign=None, reason=None, method=None, products=0, attem
     return dict(status="ok" if reason is None else "refused", sign=sign, reason=reason,
                 method=method, calls=field.calls-start, comparison_products=products,
                 attempts=[] if attempts is None else attempts)
+
+
+def _cross_order(a,b,field,cap=None):
+    """Compare a² vs b²D with exact learned integer scratch, not stored rationals."""
+    _,_,adder,enable=field.backend
+    max_bits=5*field.width if cap is None else cap
+    count=0
+    peak=1
+
+    def trim(z):
+        active=np.flatnonzero(z[0])
+        return z[:,active[0]:] if len(active) else z[:,-1:]
+
+    def product(factors):
+        nonlocal count,peak
+        work=np.ones((1,1),dtype=np.uint8)
+        for z in factors:
+            q=trim(z[None].astype(np.uint8,copy=False))
+            if q.shape[1]==1 and q[0,0]==1:
+                continue
+            if work.shape[1]==1 and work[0,0]==1:
+                work=q
+                continue
+            if q.shape[1]+work.shape[1]>max_bits:
+                raise Unsupported("radical_order_scratch_overflow")
+            work,c=_wide_product(work,q,adder,enable)
+            count+=1
+            peak=max(peak,work.shape[1])
+            if c.any():
+                raise Unsupported("radical_comparison_product_error")
+            work=trim(work)
+        return work
+
+    l=product((a[1],a[1],b[2],b[2],field.D[2]))
+    r=product((b[1],b[1],a[2],a[2],field.D[1]))
+    width=max(l.shape[1],r.shape[1])
+    l,r=(np.pad(q,((0,0),(width-q.shape[1],0))) for q in (l,r))
+    return compare_lanes(l,r,field.tables)[0],count,peak
 
 
 def sign(field, pair, *, mode="fallback"):
@@ -55,10 +95,20 @@ def sign(field, pair, *, mode="fallback"):
     q=field.rational
     attempts=[]
     products=0
-    for method in (("squares","ratio") if mode=="fallback" else (mode,)):
+    modes={"fallback":("squares","ratio"),"fallback_wide":("squares","ratio","wide")}
+    for method in modes.get(mode,(mode,)):
         prior=field.calls
         prior_products=products
         try:
+            if method=="wide":
+                rel,n,peak=_cross_order(a,b,field)
+                products+=n
+                if rel==1:
+                    raise Unsupported("radical_impossible_cancellation")
+                result=_same_sign(u if rel==2 else v)
+                attempts.append(dict(method=method,status="ok",reason=None,calls=field.calls-prior,
+                                     comparison_products=n,scratch_peak_bits=peak))
+                return _out(start,field,sign=result,method=method,products=products,attempts=attempts)
             if method=="squares":
                 lhs=q(2,a,a)
                 rhs=q(2,q(2,b,b),field.D)
@@ -81,7 +131,7 @@ def sign(field, pair, *, mode="fallback"):
             why=str(err)
             attempts.append(dict(method=method,status="refused",reason=why,calls=field.calls-prior,
                                  comparison_products=products-prior_products))
-            if mode=="fallback" and method=="squares" and why=="overflow":
+            if method!=modes.get(mode,(mode,))[-1] and why=="overflow":
                 continue
             return _out(start,field,reason=why,method=method,products=products,attempts=attempts)
         attempts.append(dict(method=method,status="ok",reason=None,calls=field.calls-prior,
@@ -107,3 +157,54 @@ def compare(field, lhs, rhs, *, mode="fallback"):
     res["difference_calls"]=difference_calls
     res["calls"]=field.calls-start
     return res
+
+
+def compare_rational_bound(field,lhs,bound):
+    """Compare u+v√D to a rational endpoint without a stored wider u-endpoint.
+
+    All exact temporaries are bounded by 7*width+2, and only a sign is
+    returned. No subtraction result above the normal width becomes a stored
+    learned rational number.
+    """
+    start=field.calls
+    products=0
+    try:
+        _valid(field,lhs)
+        field._valid_scalar(bound)
+        u,v=lhs
+        _,_,adder,enable=field.backend
+        left,c1=product_bits(u[1][None],bound[2][None],adder,enable)
+        right,c2=product_bits(bound[1][None],u[2][None],adder,enable)
+        products+=2
+        if c1.any() or c2.any():raise Unsupported("wide_difference_product_error")
+        if u[0]!=bound[0]:
+            magnitude,carry=add_bits(left,right,adder)
+            s=int(u[0])
+        else:
+            order=compare_lanes(left,right,field.tables)[0]
+            if order==1:
+                magnitude=np.zeros_like(left);carry=np.zeros(1,dtype=np.uint8);s=0
+            else:
+                a,b=(left,right) if order==2 else (right,left)
+                magnitude,carry=subtract_lanes(a,b,field.tables.sub)
+                s=int(u[0] if order==2 else 1-u[0])
+        if carry.any():raise Unsupported("wide_difference_add_sub_error")
+        zero_u=not presence(magnitude,field.tables)[0]
+        zero_v=field._zero(v)
+        if zero_u or zero_v:
+            sign0=0 if zero_u and zero_v else _same_sign(v if zero_u else (s,))
+            return _out(start,field,sign=sign0,method="wide_bound_axis",products=products)
+        if s==v[0]:
+            return _out(start,field,sign=_same_sign(v),method="wide_bound_same_sign",products=products)
+        dd,carry=product_bits(u[2][None],bound[2][None],adder,enable)
+        products+=1
+        if carry.any() or not presence(dd,field.tables)[0]:
+            raise Unsupported("wide_difference_invalid_denominator")
+        rel,n,peak=_cross_order((s,magnitude[0],dd[0]),v,field,cap=7*field.width+2)
+        products+=n
+        if rel==1:raise Unsupported("radical_impossible_cancellation")
+        sign0=_same_sign((s,) if rel==2 else v)
+        return _out(start,field,sign=sign0,method="wide_bound_cross",products=products,
+                    attempts=[dict(method="wide_bound_cross",status="ok",scratch_peak_bits=peak)])
+    except Unsupported as e:
+        return _out(start,field,reason=str(e),method="wide_bound",products=products)

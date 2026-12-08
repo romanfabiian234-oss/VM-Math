@@ -42,8 +42,8 @@ def audit(a):
         for w in ((24,30) if j%2==0 else (30,24)):
             field=RadicalField(register(row["d"],w),b,ar,fast=True)
             pair=tuple(register(row[k],w) for k in ("u","v"));z={}
-            modes=("squares","ratio","fallback")
-            for key in modes[j%3:]+modes[:j%3]:
+            modes=("fallback","wide") if a.wide else ("squares","ratio","fallback")
+            for key in modes[j%len(modes):]+modes[:j%len(modes)]:
                 t0=perf_counter();res=sign(field,pair,mode=key);elapsed=perf_counter()-t0
                 good=res["status"]=="ok" and res["sign"]==ref
                 bad=res["status"]=="ok" and not good
@@ -51,8 +51,9 @@ def audit(a):
                 counts[f"{w}/{key}"].update(n=1,exact=int(good),refused=int(res["status"]=="refused"),
                       wall=elapsed,calls=res["calls"],comparison_products=res["comparison_products"])
                 z[key]=dict(result=res,exact=good,seconds=elapsed)
-            counts[f"{w}/comparison"].update(gained=int(z["fallback"]["exact"] and not z["squares"]["exact"]),
-                                            lost=int(z["squares"]["exact"] and not z["fallback"]["exact"]))
+            before,after=("fallback","wide") if a.wide else ("squares","fallback")
+            counts[f"{w}/comparison"].update(gained=int(z[after]["exact"] and not z[before]["exact"]),
+                                            lost=int(z[before]["exact"] and not z[after]["exact"]))
             items.append(dict(id=row["id"],width=w,expected=ref,modes=z))
     out=dict(seed=a.seed,fixture_sha=sha256(src).hexdigest(),results=counts,details=items,cpu_seconds=process_time()-t)
     atom(a.out,out);print(json.dumps(counts))
@@ -60,6 +61,7 @@ def audit(a):
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("--threads",type=int,default=1)
+    p.add_argument("--wide",action="store_true")
     p.add_argument("--seed",type=int,choices=(37,83),default=37);p.add_argument("--stack",type=Path,default=Path("checkpoints"))
     for k in ("fixture","out"):p.add_argument("--"+k,type=Path,required=True)
     audit(p.parse_args())

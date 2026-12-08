@@ -1,0 +1,311 @@
+[
+  {
+    "id": "radical-interval-01",
+    "family": "both_open",
+    "equation": "x-1=18/(x-4)",
+    "lower": "-3",
+    "upper": "9",
+    "lower_closed": false,
+    "upper_closed": false,
+    "status": "two",
+    "answer": [
+      "-2",
+      "7"
+    ]
+  },
+  {
+    "id": "radical-interval-02",
+    "family": "both_closed",
+    "equation": "x+3=30/(x+4)",
+    "lower": "-9",
+    "upper": "2",
+    "lower_closed": true,
+    "upper_closed": true,
+    "status": "two",
+    "answer": [
+      "-9",
+      "2"
+    ]
+  },
+  {
+    "id": "radical-interval-03",
+    "family": "lower_excluded",
+    "equation": "x-2=20/(x-3)",
+    "lower": "-2",
+    "upper": "7",
+    "lower_closed": false,
+    "upper_closed": true,
+    "status": "unique",
+    "answer": [
+      "7"
+    ]
+  },
+  {
+    "id": "radical-interval-04",
+    "family": "upper_excluded",
+    "equation": "x+4=18/(x+7)",
+    "lower": "-10",
+    "upper": "-1",
+    "lower_closed": true,
+    "upper_closed": false,
+    "status": "unique",
+    "answer": [
+      "-10"
+    ]
+  },
+  {
+    "id": "radical-interval-05",
+    "family": "both_excluded",
+    "equation": "x-8=30/(x-9)",
+    "lower": "3",
+    "upper": "14",
+    "lower_closed": false,
+    "upper_closed": false,
+    "status": "none",
+    "answer": []
+  },
+  {
+    "id": "radical-interval-06",
+    "family": "outside",
+    "equation": "x+5=20/(x+6)",
+    "lower": "3",
+    "upper": "11",
+    "lower_closed": true,
+    "upper_closed": true,
+    "status": "none",
+    "answer": []
+  },
+  {
+    "id": "radical-interval-07",
+    "family": "double_closed",
+    "equation": "x-8=(0-4)/(x-4)",
+    "lower": "6",
+    "upper": "6",
+    "lower_closed": true,
+    "upper_closed": true,
+    "status": "unique",
+    "answer": [
+      "6"
+    ]
+  },
+  {
+    "id": "radical-interval-08",
+    "family": "double_excluded",
+    "equation": "x+7=(0-9)/(x+1)",
+    "lower": null,
+    "upper": "-4",
+    "lower_closed": false,
+    "upper_closed": false,
+    "status": "none",
+    "answer": []
+  },
+  {
+    "id": "radical-interval-09",
+    "family": "near_above",
+    "equation": "x+3=2/(x+3)",
+    "lower": "-746639/470832",
+    "upper": "-1",
+    "lower_closed": true,
+    "upper_closed": true,
+    "status": "none",
+    "answer": []
+  },
+  {
+    "id": "radical-interval-10",
+    "family": "near_below",
+    "equation": "x-4=2/(x-4)",
+    "lower": "504293/195025",
+    "upper": "3",
+    "lower_closed": true,
+    "upper_closed": true,
+    "status": "none",
+    "answer": []
+  },
+  {
+    "id": "radical-interval-11",
+    "family": "near_narrow_keep",
+    "equation": "x-8=2/(x-8)",
+    "lower": "1836007/195025",
+    "upper": "4432513/470832",
+    "lower_closed": false,
+    "upper_closed": false,
+    "status": "unique",
+    "answer": [
+      [
+        "8",
+        "1",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "radical-interval-12",
+    "family": "near_narrow_miss",
+    "equation": "x+1=2/(x+1)",
+    "lower": "195025/470832",
+    "upper": "1/2",
+    "lower_closed": true,
+    "upper_closed": true,
+    "status": "none",
+    "answer": []
+  },
+  {
+    "id": "radical-interval-13",
+    "family": "irrational_right",
+    "equation": "x+7=9/(x+10)",
+    "lower": "-7",
+    "upper": null,
+    "lower_closed": true,
+    "upper_closed": false,
+    "status": "unique",
+    "answer": [
+      [
+        "-17/2",
+        "3/2",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "radical-interval-14",
+    "family": "irrational_left",
+    "equation": "x-2=11/(x+3)",
+    "lower": null,
+    "upper": "-3",
+    "lower_closed": false,
+    "upper_closed": false,
+    "status": "unique",
+    "answer": [
+      [
+        "-1/2",
+        "-1/2",
+        69
+      ]
+    ]
+  },
+  {
+    "id": "radical-interval-15",
+    "family": "irrational_both",
+    "equation": "x-12=13/(x-5)",
+    "lower": "3",
+    "upper": "14",
+    "lower_closed": false,
+    "upper_closed": true,
+    "status": "two",
+    "answer": [
+      [
+        "17/2",
+        "-1/2",
+        101
+      ],
+      [
+        "17/2",
+        "1/2",
+        101
+      ]
+    ]
+  },
+  {
+    "id": "radical-interval-16",
+    "family": "irrational_none",
+    "equation": "x+2=11/(x+3)",
+    "lower": "-3",
+    "upper": "-2",
+    "lower_closed": true,
+    "upper_closed": true,
+    "status": "none",
+    "answer": []
+  },
+  {
+    "id": "radical-interval-17",
+    "family": "nested_keep",
+    "equation": "x+6=9/(2+1/(x+6))",
+    "lower": "-7",
+    "upper": "-2",
+    "lower_closed": false,
+    "upper_closed": true,
+    "status": "unique",
+    "answer": [
+      "-2"
+    ]
+  },
+  {
+    "id": "radical-interval-18",
+    "family": "nested_hole_only",
+    "equation": "x-7=7/(2+1/(x-7))",
+    "lower": "6",
+    "upper": "8",
+    "lower_closed": true,
+    "upper_closed": true,
+    "status": "none",
+    "answer": []
+  },
+  {
+    "id": "radical-interval-19",
+    "family": "all_roots_holes",
+    "equation": "x-3=1/(4+1/(x-3))",
+    "lower": "1",
+    "upper": "5",
+    "lower_closed": true,
+    "upper_closed": true,
+    "status": "none",
+    "answer": []
+  },
+  {
+    "id": "radical-interval-20",
+    "family": "negative_discriminant",
+    "equation": "x+8=(0-6)/(x+5)",
+    "lower": null,
+    "upper": null,
+    "lower_closed": false,
+    "upper_closed": false,
+    "status": "none",
+    "answer": []
+  },
+  {
+    "id": "radical-interval-21",
+    "family": "linear_inside",
+    "equation": "5+4/(x-2)=5+6/(x+1)",
+    "lower": "8",
+    "upper": "9",
+    "lower_closed": true,
+    "upper_closed": true,
+    "status": "unique",
+    "answer": [
+      "8"
+    ]
+  },
+  {
+    "id": "radical-interval-22",
+    "family": "linear_exact_open",
+    "equation": "7+3/(x-4)=7+9/(x+2)",
+    "lower": "7",
+    "upper": null,
+    "lower_closed": false,
+    "upper_closed": false,
+    "status": "none",
+    "answer": []
+  },
+  {
+    "id": "radical-interval-23",
+    "family": "reversed_range",
+    "equation": "x+9=6/(x+7)",
+    "lower": "5",
+    "upper": "1",
+    "lower_closed": true,
+    "upper_closed": true,
+    "status": "refused",
+    "answer": []
+  },
+  {
+    "id": "radical-interval-24",
+    "family": "malformed",
+    "equation": "x-2=7/(x+5",
+    "lower": "1",
+    "upper": "7",
+    "lower_closed": true,
+    "upper_closed": true,
+    "status": "refused",
+    "answer": []
+  }
+]
