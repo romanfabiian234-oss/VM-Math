@@ -53,15 +53,14 @@ def tree_depth(tree):
     return 0 if tree[0]=="number" else 1+max(tree_depth(tree[2]),tree_depth(tree[3]))
 
 
-def run(a):
-    wall,cpu=perf_counter(),process_time()
-    _,_,d,ids=prepare(a.gsm,include_source_ids=True)
-    examples=read(a.gsm,"train")
+def catalog(gsm,splits=("train","held")):
+    _,_,d,ids=prepare(gsm,include_source_ids=True)
+    examples=read(gsm,"train")
     train=set(ids["word"]["train"])
     held=set(ids["word"]["held"])
     if train.intersection(held): raise ValueError("source overlap")
-    out={}
-    for split in ("train","held"):
+    out={};items={}
+    for split in splits:
         good={}
         rejected=Counter()
         length=Counter()
@@ -96,11 +95,18 @@ def run(a):
             depths[tree_depth(t)]+=1
             roots[t[1]]+=1
             changed[len(prog)]+=int(t[1]!=prog[0][0])
+        items[split]=[(i,examples[i]["question"],examples[i]["answer"],t) for i,t in good.items()]
         out[split]=dict(all_rows=len(ids["word"][split]),eligible=len(good),exclude=dict(rejected),
                         operations_hist=length,depth_hist=depths,root_operation_hist=roots,
                         root_differs_from_first_by_ops=changed,
                         checked_tree_ids_sha256=sha256(json.dumps(list(good),separators=(",",":")).encode()).hexdigest(),
                         checked_tree_targets_sha256=sha256(json.dumps(good,separators=(",",":")).encode()).hexdigest())
+    return items,out
+
+
+def run(a):
+    wall,cpu=perf_counter(),process_time()
+    _,out=catalog(a.gsm)
     return dict(rows=out,source_train_sha256=sha256((a.gsm/"train.jsonl").read_bytes()).hexdigest(),
                 wall_seconds=perf_counter()-wall,cpu_seconds=process_time()-cpu,
                 peak_rss_mib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)
