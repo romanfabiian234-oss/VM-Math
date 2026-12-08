@@ -1,0 +1,9 @@
+# Certified rational row lifting into the fused integer kernel
+
+An opt-in route uses learned GCD, division and multiplication to form a positive row-common denominator and then integer coefficients. Before any changed row is accepted, learned product equality checks the original coefficient equation `new_num * original_den = old_num * row_lcm` bit for bit for all six coefficients. Nonpositive/over-width denominators or failed reconstruction go to the existing rational path; lifted overflow also falls back because positive scaling preserves solutions but not a bounded execution trace. This is distinct from replacing the symbolic solver or widening the stored output domain.
+
+Matched shadow computes the same lift candidate and receipts but invokes the rational baseline for fractional inputs. Race the same widths and frozen checkpoints; integer controls use the same fused path in both arms. Sealed 96 cases (including 28 large rational cancellations, 18 ordinary rationals, 14 huge denominators, 14 true output overflows, 10 safe fallback cases, 12 integer controls). Require 96/96 complete branch/trace and receipt matches per mode and seed, all 28 fresh cancellation rescues and no false success on known beyond-width output. Report extra arithmetic/latency rather than presuming a general speed win.
+
+## Result
+
+Both arms and seeds matched **96/96** sealed receipts and execution traces. Verified lifting recovered **28/28** rational cancellations that the matched shadow refused, while all **14/14** true beyond-width outcomes stayed refusing. The two modes had identical lift work by design; elapsed apply vs shadow was 11.96 vs 16.71 s and 11.62 vs 16.61 s on this stress panel. The 10 lifted-overflow controls in this primary panel also overflowed along the original path, so this panel alone did not establish that fallback preserves an answer. The separate `neural-lift-fallback` validation addresses that gap.
