@@ -1,0 +1,1084 @@
+{
+  "items": [
+    {
+      "id": "v79-01",
+      "prompt": "A tool desk has 23 spare rollers. It also holds 15 spray nozzles for a different job. A contractor returns 19 rollers and a clerk then sends 11 rollers out for repairs. How many rollers are still in the tool desk?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        42,
+        31
+      ],
+      "answer": 31
+    },
+    {
+      "id": "v79-02",
+      "prompt": "Each produce basket contains 7 pears. A separate table displays 13 oranges. A supplier delivers 8 full produce baskets and drops off 11 extra pears in a bag. How many pears arrive?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        67
+      ],
+      "answer": 67
+    },
+    {
+      "id": "v79-03",
+      "prompt": "A museum ticket costs 8 dollars for a volunteer. A booklet costs 5 dollars and is not included. A regular ticket costs 17 dollars. How many dollars do volunteers save on 9 museum tickets compared with paying regular price?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        81
+      ],
+      "answer": 81
+    },
+    {
+      "id": "v79-04",
+      "prompt": "A sewing room used 18 toggles on school costume coats and 13 on a second costume order. Both jobs used toggles from a single delivery of 57. How many toggles from that delivery are unused?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        31,
+        26
+      ],
+      "answer": 26
+    },
+    {
+      "id": "v79-05",
+      "prompt": "A landlord starts with 52 cabinet keys. The crew loses 17 and a hardware store delivers 9 replacement keys. How many cabinet keys are available now?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        35,
+        44
+      ],
+      "answer": 44
+    },
+    {
+      "id": "v79-06",
+      "prompt": "A warehouse receives a shipment of 96 nose clips. A swim meet takes 7 packets of 8 clips each, all drawn from that shipment. How many delivered clips does the warehouse keep?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        40
+      ],
+      "answer": 40
+    },
+    {
+      "id": "v79-07",
+      "prompt": "Each saw kit uses 6 short guide pins and 5 long guide pins. A training group orders 8 identical kits. How many guide pins are in that order?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        11,
+        88
+      ],
+      "answer": 88
+    },
+    {
+      "id": "v79-08",
+      "prompt": "A model bridge starts with room for 19 lanterns, but a low arch blocks 7 lantern spaces. A museum prepares 9 identical display bridges with the arch. How many lantern spaces can the museum use?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        12,
+        108
+      ],
+      "answer": 108
+    },
+    {
+      "id": "v79-09",
+      "prompt": "An exhibit receives 6 crates with 8 lanterns each and 7 smaller crates with 5 lanterns each. How many lanterns do the crates contain in all?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        48,
+        35,
+        83
+      ],
+      "answer": 83
+    },
+    {
+      "id": "v79-10",
+      "prompt": "A bakery combines 27 rye rolls from the first oven and 19 from the second. It gives 8 rye rolls to a cafe and 11 to a shelter. How many of those rye rolls does the bakery retain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        46,
+        19,
+        27
+      ],
+      "answer": 27
+    },
+    {
+      "id": "v79-11",
+      "prompt": "An audio shop has 48 microphone covers and sends 19 away. A delivery brings 21 more covers and a school donates a further 13. By how many does the number of newly received covers exceed the number left in stock just before those arrivals?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        29,
+        34,
+        5
+      ],
+      "answer": 5
+    },
+    {
+      "id": "v79-12",
+      "prompt": "A set of notebooks uses 8 blue metal rings. The shop also stocks 19 separate paper clips. Each set uses 5 gold rings as well. A class plans to buy 9 sets but cancels 3 of those sets. How many rings will its remaining order contain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        13,
+        6,
+        78
+      ],
+      "answer": 78
+    },
+    {
+      "id": "v79-13",
+      "prompt": "The depot loads 7 trays with vials. A workbench has 15 separate metal lids. Each loaded tray contains 9 vials. A home nurse takes 12 vials and a station nurse takes 17 vials, all drawn from the loaded trays. How many vials from those trays remain?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        63,
+        29,
+        34
+      ],
+      "answer": 34
+    },
+    {
+      "id": "v79-14",
+      "prompt": "A workshop has 41 tape measures and loses 13. A box arrives from a supplier, delivering 7 packets with 6 tape measures in each. How many tape measures does the workshop have after receiving the supplier's box?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        28,
+        42,
+        70
+      ],
+      "answer": 70
+    },
+    {
+      "id": "v79-15",
+      "prompt": "A library has 68 paper sleeves available. A children's program uses 19 and an adult workshop uses 16 from that stock. Later a store donates 8 spare sleeves. How many sleeves remain after the donation?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        35,
+        33,
+        41
+      ],
+      "answer": 41
+    },
+    {
+      "id": "v79-16",
+      "prompt": "A shop used 7 pins on each of 6 field caps. It had originally stocked 79 of the same pins. After the caps were complete, 11 additional pins were spoiled by paint. How many original pins are still usable and have not been put on caps?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        42,
+        37,
+        26
+      ],
+      "answer": 26
+    },
+    {
+      "id": "v79-17",
+      "prompt": "An art club has 17 red pencils in a tray and 13 blue pencils in a second tray. It also opens 6 identical cartons with 8 pencils each. The instructor takes 9 pencils from the combined supply to give away. How many pencils remain for the club?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        30,
+        48,
+        78,
+        69
+      ],
+      "answer": 69
+    },
+    {
+      "id": "v79-18",
+      "prompt": "A coastal workshop takes delivery of 7 cartons of 8 nets apiece. Its storage shed already held 42 nets, but 13 from the shed were lent away before the delivery. A donor arrives later with 6 more nets. How many nets does the workshop have on hand?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        29,
+        85,
+        91
+      ],
+      "answer": 91
+    },
+    {
+      "id": "v79-19",
+      "prompt": "A set crew stocks 19 upright panels and 14 framed panels. It needs 7 identical stage partitions with 6 panels apiece. A nearby theater offers a batch of 17 usable panels and the crew takes only what it needs to meet its requirement. How many panels from the offered batch are not taken?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        33,
+        42,
+        9,
+        8
+      ],
+      "answer": 8
+    },
+    {
+      "id": "v79-20",
+      "prompt": "A music supplier loads 8 full cases. The depot has 21 unrelated microphone clips. The cases hold 7 speaker cords apiece. It sends 12 cords to a studio and 9 to a theater from the loaded stock. Later a driver adds 6 more speaker cords to that remaining stock. How many cords are there now?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        21,
+        35,
+        41
+      ],
+      "answer": 41
+    },
+    {
+      "id": "v79-21",
+      "prompt": "A member's water park ticket costs 9 dollars instead of the regular 15. A party of 7 adults and 6 teens all qualify for that same member ticket. In addition to the tickets, they must pay one group enrollment fee of 13 dollars. What is the net savings compared with their buying regular tickets without the enrollment fee?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        6,
+        13,
+        78,
+        65
+      ],
+      "answer": 65
+    },
+    {
+      "id": "v79-22",
+      "prompt": "A candy maker has a small batch filled into 5 bags of 6 candies and a larger batch packed into 8 bags of 9 candies. A club takes 13 candies out of the large batch only. How many more candies remain in the large batch than are in the small one?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        30,
+        72,
+        42,
+        29
+      ],
+      "answer": 29
+    },
+    {
+      "id": "v79-23",
+      "prompt": "A flower bed has room for 17 pots before an access strip blocks space for 8 pots. There are 5 beds at the entrance and 6 more of that same modified design by the gate. The crew starts with 108 pots and fills all usable spaces in both areas. How many of its pots are not needed?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        11,
+        99,
+        9
+      ],
+      "answer": 9
+    },
+    {
+      "id": "v79-24",
+      "prompt": "Each usable equipment cabinet needs 6 locking clips for the front and 5 for the side. The crew has 13 cabinets, but 7 are damaged and remain unfitted. The crew buys another 9 loose clips as spares in addition to the clips that it fits. How many clips does it use or keep as spares in total?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        11,
+        6,
+        66,
+        75
+      ],
+      "answer": 75
+    }
+  ]
+}

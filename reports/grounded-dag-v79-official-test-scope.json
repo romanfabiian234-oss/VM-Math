@@ -1,0 +1,29 @@
+{
+  "cpu_seconds": 0.164839999,
+  "prompt_sha256": "78afea3212851c391882f212f38ac796a79a71b8ce4384aee80f08b71cc6d940",
+  "raw_test_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "raw_train_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+  "results": {
+    "by_depth": {
+      "2": 47,
+      "3": 17,
+      "4": 8
+    },
+    "eligible": 72,
+    "rejected": {
+      "above_experimental_value_range": 75,
+      "ambiguous_numeric_provenance": 62,
+      "annotation_final_integer_mismatch": 34,
+      "dead_or_disconnected_annotated_steps": 1,
+      "no_division_primary_experiment": 28,
+      "not_two_to_four_complete_annotations": 308,
+      "operand_not_visible_or_prior_result": 174,
+      "unsupported_binary_annotation": 481,
+      "unsupported_raw_number_inventory": 60,
+      "unsupported_raw_numeric_notation": 24
+    }
+  },
+  "scope": "exact physical-source data screen, TEST only; no model or raw rows output and no fit; no synonym-dedup promise",
+  "source_commit": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "target_sha256": "a68b39a97e0343b97c0e9f420364a76d84e346650d8aee0d1f43ef0e1b7c6084"
+}
