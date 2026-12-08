@@ -1,0 +1,241 @@
+{
+  "checkpoints": {
+    "arithmetic": "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+    "division": "bd431d3c983ae755f4ac1d7019c1ea906efc4d8114ab8645881421b905ba3247"
+  },
+  "cpu_seconds": 0.844538333,
+  "input_sha256": "84754f26c2ba3068578cee36f45036f43424a7bc8d6e2bf80a404cd8bf950192",
+  "max_fraction_places": 3,
+  "models_unchanged": true,
+  "operation_label": "offline evaluation; run_digits provides all quotient/remainder digits",
+  "peak_rss_mib": 215.37109375,
+  "results": {
+    "aligned_decimal_operands": {
+      "results": {
+        "decimal-tail": {
+          "correct": 46,
+          "declined": 10,
+          "preserved_strict_predictions": 3,
+          "status": {
+            "aligned_domain": 10,
+            "finished": 46
+          },
+          "wall_seconds": 0.0349824830009311,
+          "wrong_accepted": 0
+        },
+        "integer-tail": {
+          "correct": 4,
+          "declined": 52,
+          "preserved_strict_predictions": 3,
+          "status": {
+            "finished": 4,
+            "fractional_operand": 52
+          },
+          "wall_seconds": 0.01176101400051266,
+          "wrong_accepted": 0
+        },
+        "strict": {
+          "correct": 3,
+          "declined": 53,
+          "preserved_strict_predictions": 3,
+          "status": {
+            "finished": 3,
+            "fractional_operand": 52,
+            "nonzero_neural_remainder": 1
+          },
+          "wall_seconds": 0.012221398999827215,
+          "wrong_accepted": 0
+        }
+      },
+      "rows": 56
+    },
+    "edges": {
+      "results": {
+        "decimal-tail": {
+          "correct": 3,
+          "declined": 5,
+          "preserved_strict_predictions": 2,
+          "status": {
+            "aligned_domain": 2,
+            "finished": 3,
+            "syntax_or_scale": 2,
+            "zero_divisor": 1
+          },
+          "wall_seconds": 0.010764188999019098,
+          "wrong_accepted": 0
+        },
+        "integer-tail": {
+          "correct": 2,
+          "declined": 6,
+          "preserved_strict_predictions": 2,
+          "status": {
+            "aligned_domain": 1,
+            "finished": 2,
+            "fractional_operand": 2,
+            "syntax_or_scale": 2,
+            "zero_divisor": 1
+          },
+          "wall_seconds": 0.013951035001809942,
+          "wrong_accepted": 0
+        },
+        "strict": {
+          "correct": 2,
+          "declined": 6,
+          "preserved_strict_predictions": 2,
+          "status": {
+            "aligned_domain": 1,
+            "finished": 2,
+            "fractional_operand": 2,
+            "syntax_or_scale": 2,
+            "zero_divisor": 1
+          },
+          "wall_seconds": 0.010837178000656422,
+          "wrong_accepted": 0
+        }
+      },
+      "rows": 8
+    },
+    "held_divisors_long": {
+      "results": {
+        "decimal-tail": {
+          "correct": 0,
+          "declined": 60,
+          "preserved_strict_predictions": 0,
+          "status": {
+            "nonzero_neural_remainder": 60
+          },
+          "wall_seconds": 0.04634892100148136,
+          "wrong_accepted": 0
+        },
+        "integer-tail": {
+          "correct": 0,
+          "declined": 60,
+          "preserved_strict_predictions": 0,
+          "status": {
+            "nonzero_neural_remainder": 60
+          },
+          "wall_seconds": 0.0477787800009537,
+          "wrong_accepted": 0
+        },
+        "strict": {
+          "correct": 0,
+          "declined": 60,
+          "preserved_strict_predictions": 0,
+          "status": {
+            "nonzero_neural_remainder": 60
+          },
+          "wall_seconds": 0.036808412998652784,
+          "wrong_accepted": 0
+        }
+      },
+      "rows": 60
+    },
+    "longer_or_repeating": {
+      "results": {
+        "decimal-tail": {
+          "correct": 0,
+          "declined": 80,
+          "preserved_strict_predictions": 0,
+          "status": {
+            "nonzero_neural_remainder": 80
+          },
+          "wall_seconds": 0.07009685400043963,
+          "wrong_accepted": 0
+        },
+        "integer-tail": {
+          "correct": 0,
+          "declined": 80,
+          "preserved_strict_predictions": 0,
+          "status": {
+            "nonzero_neural_remainder": 80
+          },
+          "wall_seconds": 0.06949544899907778,
+          "wrong_accepted": 0
+        },
+        "strict": {
+          "correct": 0,
+          "declined": 80,
+          "preserved_strict_predictions": 0,
+          "status": {
+            "nonzero_neural_remainder": 80
+          },
+          "wall_seconds": 0.05526216399812256,
+          "wrong_accepted": 0
+        }
+      },
+      "rows": 80
+    },
+    "original_in_scope_integer": {
+      "results": {
+        "decimal-tail": {
+          "correct": 80,
+          "declined": 0,
+          "preserved_strict_predictions": 80,
+          "status": {
+            "finished": 80
+          },
+          "wall_seconds": 0.07663776499975938,
+          "wrong_accepted": 0
+        },
+        "integer-tail": {
+          "correct": 80,
+          "declined": 0,
+          "preserved_strict_predictions": 80,
+          "status": {
+            "finished": 80
+          },
+          "wall_seconds": 0.06931920100032585,
+          "wrong_accepted": 0
+        },
+        "strict": {
+          "correct": 80,
+          "declined": 0,
+          "preserved_strict_predictions": 80,
+          "status": {
+            "finished": 80
+          },
+          "wall_seconds": 0.06933044299876201,
+          "wrong_accepted": 0
+        }
+      },
+      "rows": 80
+    },
+    "small_finite_integer": {
+      "results": {
+        "decimal-tail": {
+          "correct": 80,
+          "declined": 0,
+          "preserved_strict_predictions": 13,
+          "status": {
+            "finished": 80
+          },
+          "wall_seconds": 0.07219493800221244,
+          "wrong_accepted": 0
+        },
+        "integer-tail": {
+          "correct": 80,
+          "declined": 0,
+          "preserved_strict_predictions": 13,
+          "status": {
+            "finished": 80
+          },
+          "wall_seconds": 0.07428535199869657,
+          "wrong_accepted": 0
+        },
+        "strict": {
+          "correct": 13,
+          "declined": 67,
+          "preserved_strict_predictions": 13,
+          "status": {
+            "finished": 13,
+            "nonzero_neural_remainder": 67
+          },
+          "wall_seconds": 0.05820212199978414,
+          "wrong_accepted": 0
+        }
+      },
+      "rows": 80
+    }
+  },
+  "wall_seconds": 0.8484474159995443
+}
