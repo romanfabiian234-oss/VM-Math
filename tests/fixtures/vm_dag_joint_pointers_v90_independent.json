@@ -1,0 +1,1108 @@
+{
+  "items": [
+    {
+      "id": "v90-01-a",
+      "pair_id": "v90-01",
+      "prompt": "The shore booth has 23 lemon wafers, while the hill booth has 17. The shore booth also has 14 oat wafers while the hill booth has 19. Staff give away 8 wafers from the shore booth only. How many wafers are left at the shore booth?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        37,
+        29
+      ],
+      "answer": 29
+    },
+    {
+      "id": "v90-01-b",
+      "pair_id": "v90-01",
+      "prompt": "The hill booth has 23 lemon wafers, while the shore booth has 17. The hill booth also has 14 oat wafers while the shore booth has 19. Staff give away 8 wafers from the shore booth only. How many wafers are left at the shore booth?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        36,
+        28
+      ],
+      "answer": 28
+    },
+    {
+      "id": "v90-02-a",
+      "pair_id": "v90-02",
+      "prompt": "The morning order uses cartons of 6 metal clips and the evening order uses cartons of 7. The morning order needs 8 such cartons and the evening order needs 9. The supplier puts 11 additional loose clips with the morning order. How many metal clips does the morning order receive?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        48,
+        59
+      ],
+      "answer": 59
+    },
+    {
+      "id": "v90-02-b",
+      "pair_id": "v90-02",
+      "prompt": "The evening order uses cartons of 6 metal clips and the morning order uses cartons of 7. The evening order needs 8 such cartons and the morning order needs 9. The supplier puts 11 additional loose clips with the morning order. How many metal clips does the morning order receive?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        63,
+        74
+      ],
+      "answer": 74
+    },
+    {
+      "id": "v90-03-a",
+      "pair_id": "v90-03",
+      "prompt": "A discount silver tag costs 8 dollars and a discount copper tag costs 11. A full-price silver tag costs 14 dollars and a full-price copper tag costs 19. A buyer gets 7 silver tags at the discount price instead of the full price. How many dollars does she save?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            0
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        6,
+        42
+      ],
+      "answer": 42
+    },
+    {
+      "id": "v90-03-b",
+      "pair_id": "v90-03",
+      "prompt": "A discount copper tag costs 8 dollars and a discount silver tag costs 11. A full-price copper tag costs 14 dollars and a full-price silver tag costs 19. A buyer gets 7 silver tags at the discount price instead of the full price. How many dollars does she save?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        8,
+        56
+      ],
+      "answer": 56
+    },
+    {
+      "id": "v90-04-a",
+      "pair_id": "v90-04",
+      "prompt": "The east cupboard begins with 46 coffee mugs and the west cupboard with 53. Staff send away 17 mugs from the east cupboard and 19 from the west cupboard. A donor then puts 8 mugs into the east cupboard. How many mugs are in the east cupboard after the donation?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        29,
+        37
+      ],
+      "answer": 37
+    },
+    {
+      "id": "v90-04-b",
+      "pair_id": "v90-04",
+      "prompt": "The west cupboard begins with 46 coffee mugs and the east cupboard with 53. Staff send away 17 mugs from the west cupboard and 19 from the east cupboard. A donor then puts 8 mugs into the east cupboard. How many mugs are in the east cupboard after the donation?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        34,
+        42
+      ],
+      "answer": 42
+    },
+    {
+      "id": "v90-05-a",
+      "pair_id": "v90-05",
+      "prompt": "An archive collects 31 old folders from an office and 26 from a desk. The north branch asks that 8 folders be sent to its library, and the south branch asks that 11 be sent to its library. The north branch also needs 13 folders for its front desk and the south branch needs 16 for its front desk. The archive supplies both requests for the north branch only. How many folders are left?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        57,
+        21,
+        36
+      ],
+      "answer": 36
+    },
+    {
+      "id": "v90-05-b",
+      "pair_id": "v90-05",
+      "prompt": "An archive collects 31 old folders from an office and 26 from a desk. The south branch asks that 8 folders be sent to its library, and the north branch asks that 11 be sent to its library. The south branch also needs 13 folders for its front desk and the north branch needs 16 for its front desk. The archive supplies both requests for the north branch only. How many folders are left?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        57,
+        27,
+        30
+      ],
+      "answer": 30
+    },
+    {
+      "id": "v90-06-a",
+      "pair_id": "v90-06",
+      "prompt": "A circus craft group fills 7 buckets with 6 braided ropes each. The stage storeroom offers a separate stock of 28 ropes and the shop storeroom offers 23. The stage storeroom keeps 9 of its offered ropes for a safety drill while the shop storeroom keeps 11. The group accepts the rest of the stage storeroom offer only. How many ropes does the craft group have, including its filled buckets?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        42,
+        19,
+        61
+      ],
+      "answer": 61
+    },
+    {
+      "id": "v90-06-b",
+      "pair_id": "v90-06",
+      "prompt": "A circus craft group fills 7 buckets with 6 braided ropes each. The shop storeroom offers a separate stock of 28 ropes and the stage storeroom offers 23. The shop storeroom keeps 9 of its offered ropes for a safety drill while the stage storeroom keeps 11. The group accepts the rest of the stage storeroom offer only. How many ropes does the craft group have, including its filled buckets?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        42,
+        12,
+        54
+      ],
+      "answer": 54
+    },
+    {
+      "id": "v90-07-a",
+      "pair_id": "v90-07",
+      "prompt": "A bench has 17 fastener positions before a brace blocks 8. The foundry center requests 4 of the braced benches for a classroom and the print center requests 6. The foundry center also requests 5 benches for a lab, and the print center requests 7 for a lab. How many usable fastener positions are in the two foundry requests together?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        9,
+        81
+      ],
+      "answer": 81
+    },
+    {
+      "id": "v90-07-b",
+      "pair_id": "v90-07",
+      "prompt": "A bench has 17 fastener positions before a brace blocks 8. The print center requests 4 of the braced benches for a classroom and the foundry center requests 6. The print center also requests 5 benches for a lab, and the foundry center requests 7 for a lab. How many usable fastener positions are in the two foundry requests together?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        13,
+        117
+      ],
+      "answer": 117
+    },
+    {
+      "id": "v90-08-a",
+      "pair_id": "v90-08",
+      "prompt": "A club must hang 17 paper fans near one door and 24 near another. The hall cupboard offers boxes holding 6 fans apiece and the porch cupboard offers boxes holding 7. The hall cupboard has 8 full boxes and the porch cupboard has 9. The club takes all the full boxes from the hall cupboard to supply both doors. How many of those fans are left?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        41,
+        48,
+        7
+      ],
+      "answer": 7
+    },
+    {
+      "id": "v90-08-b",
+      "pair_id": "v90-08",
+      "prompt": "A club must hang 17 paper fans near one door and 24 near another. The porch cupboard offers boxes holding 6 fans apiece and the hall cupboard offers boxes holding 7. The porch cupboard has 8 full boxes and the hall cupboard has 9. The club takes all the full boxes from the hall cupboard to supply both doors. How many of those fans are left?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            0
+          ]
+        }
+      ],
+      "trace": [
+        41,
+        63,
+        22
+      ],
+      "answer": 22
+    },
+    {
+      "id": "v90-09-a",
+      "pair_id": "v90-09",
+      "prompt": "The oak storeroom has 29 clipboards in its front cabinet and the pine storeroom has 25. The oak storeroom has 16 more clipboards in its back cabinet and the pine storeroom has 18. The library collects all clipboards from the oak storeroom, lends 7 out, and then receives batches of 9 and 11 from donors. How many clipboards does the library have?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            5
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        45,
+        38,
+        20,
+        58
+      ],
+      "answer": 58
+    },
+    {
+      "id": "v90-09-b",
+      "pair_id": "v90-09",
+      "prompt": "The pine storeroom has 29 clipboards in its front cabinet and the oak storeroom has 25. The pine storeroom has 16 more clipboards in its back cabinet and the oak storeroom has 18. The library collects all clipboards from the oak storeroom, lends 7 out, and then receives batches of 9 and 11 from donors. How many clipboards does the library have?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            5
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        43,
+        36,
+        20,
+        56
+      ],
+      "answer": 56
+    },
+    {
+      "id": "v90-10-a",
+      "pair_id": "v90-10",
+      "prompt": "Each blue case holds 8 rings and each white case holds 6. The blue shipment has 7 cases of its own color, and the white shipment has 9 cases of its own color. A worker selects the blue shipment, removes 11 rings from it, and adds 4 packets of 5 rings each to what is left. How many rings are now in the selected shipment?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            5
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        45,
+        20,
+        65
+      ],
+      "answer": 65
+    },
+    {
+      "id": "v90-10-b",
+      "pair_id": "v90-10",
+      "prompt": "Each white case holds 8 rings and each blue case holds 6. The white shipment has 7 cases of its own color, and the blue shipment has 9 cases of its own color. A worker selects the blue shipment, removes 11 rings from it, and adds 4 packets of 5 rings each to what is left. How many rings are now in the selected shipment?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            5
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        54,
+        43,
+        20,
+        63
+      ],
+      "answer": 63
+    },
+    {
+      "id": "v90-11-a",
+      "pair_id": "v90-11",
+      "prompt": "A dock display rack starts with 22 clamp positions and a tower rack starts with 18. A fixture blocks 9 positions of every dock rack and 7 positions of every tower rack. A venue fits 4 dock racks upstairs and 5 downstairs. It fills every usable position except 6 when the job is finished. How many positions are filled?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        }
+      ],
+      "trace": [
+        13,
+        9,
+        117,
+        111
+      ],
+      "answer": 111
+    },
+    {
+      "id": "v90-11-b",
+      "pair_id": "v90-11",
+      "prompt": "A tower display rack starts with 22 clamp positions and a dock rack starts with 18. A fixture blocks 9 positions of every tower rack and 7 positions of every dock rack. A venue fits 4 dock racks upstairs and 5 downstairs. It fills every usable position except 6 when the job is finished. How many positions are filled?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            2
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        }
+      ],
+      "trace": [
+        11,
+        9,
+        99,
+        93
+      ],
+      "answer": 93
+    },
+    {
+      "id": "v90-12-a",
+      "pair_id": "v90-12",
+      "prompt": "A class packs 5 black tabs and 8 green tabs in every repair kit. It prepares 7 kits. The juniper request calls for 12 of those tabs at one site and the fir request calls for 14. The juniper request calls for 16 more tabs at a second site and the fir request calls for 19 there. Staff fill both sites on the juniper request only. How many tabs remain in the kits?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        13,
+        91,
+        28,
+        63
+      ],
+      "answer": 63
+    },
+    {
+      "id": "v90-12-b",
+      "pair_id": "v90-12",
+      "prompt": "A class packs 5 black tabs and 8 green tabs in every repair kit. It prepares 7 kits. The fir request calls for 12 of those tabs at one site and the juniper request calls for 14. The fir request calls for 16 more tabs at a second site and the juniper request calls for 19 there. Staff fill both sites on the juniper request only. How many tabs remain in the kits?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            6
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        13,
+        91,
+        33,
+        58
+      ],
+      "answer": 58
+    }
+  ]
+}
