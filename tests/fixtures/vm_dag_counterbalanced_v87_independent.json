@@ -1,0 +1,1132 @@
+{
+  "items": [
+    {
+      "id": "v87-01-a",
+      "pair_id": "v87-01",
+      "prompt": "The city guide has 24 folding maps from a rack and 17 more from a desk. The dawn tour requests 8 folding maps and the dusk tour requests 11. Only the dawn tour gets maps, drawn from the combined stock. How many folding maps remain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        41,
+        33
+      ],
+      "answer": 33
+    },
+    {
+      "id": "v87-01-b",
+      "pair_id": "v87-01",
+      "prompt": "The city guide has 24 folding maps from a rack and 17 more from a desk. The dusk tour requests 8 folding maps and the dawn tour requests 11. Only the dawn tour gets maps, drawn from the combined stock. How many folding maps remain?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        41,
+        30
+      ],
+      "answer": 30
+    },
+    {
+      "id": "v87-02-a",
+      "pair_id": "v87-02",
+      "prompt": "A parts truck leaves 6 cases of 7 washers for a repair crew. The harbor depot offers 9 more washers and the quarry depot offers 13. The crew adds only the harbor depot offer to the truck delivery. How many washers are on hand?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        42,
+        51
+      ],
+      "answer": 51
+    },
+    {
+      "id": "v87-02-b",
+      "pair_id": "v87-02",
+      "prompt": "A parts truck leaves 6 cases of 7 washers for a repair crew. The quarry depot offers 9 more washers and the harbor depot offers 13. The crew adds only the harbor depot offer to the truck delivery. How many washers are on hand?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        42,
+        55
+      ],
+      "answer": 55
+    },
+    {
+      "id": "v87-03-a",
+      "pair_id": "v87-03",
+      "prompt": "Each revised display has room for 17 books until a support rail blocks 8 of the spaces. The school project orders 6 of the revised displays and the station project orders 9. How many usable spaces are in the school project's delivered displays?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        54
+      ],
+      "answer": 54
+    },
+    {
+      "id": "v87-03-b",
+      "pair_id": "v87-03",
+      "prompt": "Each revised display has room for 17 books until a support rail blocks 8 of the spaces. The station project orders 6 of the revised displays and the school project orders 9. How many usable spaces are in the school project's delivered displays?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        81
+      ],
+      "answer": 81
+    },
+    {
+      "id": "v87-04-a",
+      "pair_id": "v87-04",
+      "prompt": "A sanctuary has 21 clean feed trays at the gate and 12 behind the house. A rain order has 18 additional trays, of which 7 are set aside for the supplier. A sun order has 25 additional trays and the same set-aside rule. Only the rain order is added to sanctuary stock after the set-aside. How many trays are available?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        33,
+        11,
+        44
+      ],
+      "answer": 44
+    },
+    {
+      "id": "v87-04-b",
+      "pair_id": "v87-04",
+      "prompt": "A sanctuary has 21 clean feed trays at the gate and 12 behind the house. A sun order has 18 additional trays, of which 7 are set aside for the supplier. A rain order has 25 additional trays and the same set-aside rule. Only the rain order is added to sanctuary stock after the set-aside. How many trays are available?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        33,
+        18,
+        51
+      ],
+      "answer": 51
+    },
+    {
+      "id": "v87-05-a",
+      "pair_id": "v87-05",
+      "prompt": "A market opens 7 boxes of 8 jars each. It agrees to give 9 jars to its main charity along with a different transfer: the river office asks for 11 jars and the lake office asks for 13. Each of these requests is separate and the market fills the main charity and the river office requests only. How many jars stay at the market?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        20,
+        36
+      ],
+      "answer": 36
+    },
+    {
+      "id": "v87-05-b",
+      "pair_id": "v87-05",
+      "prompt": "A market opens 7 boxes of 8 jars each. It agrees to give 9 jars to its main charity along with a different transfer: the lake office asks for 11 jars and the river office asks for 13. Each of these requests is separate and the market fills the main charity and the river office requests only. How many jars stay at the market?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        22,
+        34
+      ],
+      "answer": 34
+    },
+    {
+      "id": "v87-06-a",
+      "pair_id": "v87-06",
+      "prompt": "One wall cabinet has 20 storage clips before a baffle blocks 11 spaces. A builder plans to install 4 modified cabinets at a school. The mountain route requires 5 more of them and the coastal route requires 7 more. The builder chooses the mountain route only in addition to the school plan. How many clip spaces will the installation have?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        9,
+        81
+      ],
+      "answer": 81
+    },
+    {
+      "id": "v87-06-b",
+      "pair_id": "v87-06",
+      "prompt": "One wall cabinet has 20 storage clips before a baffle blocks 11 spaces. A builder plans to install 4 modified cabinets at a school. The coastal route requires 5 more of them and the mountain route requires 7 more. The builder chooses the mountain route only in addition to the school plan. How many clip spaces will the installation have?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            2
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        11,
+        99
+      ],
+      "answer": 99
+    },
+    {
+      "id": "v87-07-a",
+      "pair_id": "v87-07",
+      "prompt": "A workshop starts with 24 stained-glass pegs in its front tray and 17 in its back tray. It lends 13 from that combined supply. It can add 9 spares from the basement or 16 spares from the attic. The coordinator adds the basement spares only. How many pegs does the workshop have now?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            3
+          ]
+        }
+      ],
+      "trace": [
+        41,
+        28,
+        37
+      ],
+      "answer": 37
+    },
+    {
+      "id": "v87-07-b",
+      "pair_id": "v87-07",
+      "prompt": "A workshop starts with 24 stained-glass pegs in its front tray and 17 in its back tray. It lends 13 from that combined supply. It can add 9 spares from the attic or 16 spares from the basement. The coordinator adds the basement spares only. How many pegs does the workshop have now?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        }
+      ],
+      "trace": [
+        41,
+        28,
+        44
+      ],
+      "answer": 44
+    },
+    {
+      "id": "v87-08-a",
+      "pair_id": "v87-08",
+      "prompt": "A crew needs 7 tactile dots on each of 8 signs and 9 loose dots for a demonstration. A front shelf holds a batch of 71 dots and a rear shelf holds a batch of 78 dots. The crew takes the full front batch to complete the signs and demonstration. How many dots from that batch are left?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        65,
+        6
+      ],
+      "answer": 6
+    },
+    {
+      "id": "v87-08-b",
+      "pair_id": "v87-08",
+      "prompt": "A crew needs 7 tactile dots on each of 8 signs and 9 loose dots for a demonstration. A rear shelf holds a batch of 71 dots and a front shelf holds a batch of 78 dots. The crew takes the full front batch to complete the signs and demonstration. How many dots from that batch are left?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            4
+          ],
+          "right": [
+            "step",
+            1
+          ]
+        }
+      ],
+      "trace": [
+        56,
+        65,
+        13
+      ],
+      "answer": 13
+    },
+    {
+      "id": "v87-09-a",
+      "pair_id": "v87-09",
+      "prompt": "A gardener has 26 test pots and buys 13 more. Inspectors remove 7 from that stock. Separately each boxed donation contains 6 pots. The clinic donation includes 8 boxes and the depot donation includes 9. The gardener accepts only the clinic donation. How many pots are now available?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        39,
+        32,
+        48,
+        80
+      ],
+      "answer": 80
+    },
+    {
+      "id": "v87-09-b",
+      "pair_id": "v87-09",
+      "prompt": "A gardener has 26 test pots and buys 13 more. Inspectors remove 7 from that stock. Separately each boxed donation contains 6 pots. The depot donation includes 8 boxes and the clinic donation includes 9. The gardener accepts only the clinic donation. How many pots are now available?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        39,
+        32,
+        54,
+        86
+      ],
+      "answer": 86
+    },
+    {
+      "id": "v87-10-a",
+      "pair_id": "v87-10",
+      "prompt": "A classroom packs 6 technology cases with 13 cable clips in each. A maintenance team takes 11 clips from those cases. The librarian requests 8 additional clips. A cedar shelf repair calls for 12 clips and a birch shelf repair calls for 15. Staff use the remaining cases to fill only the librarian request and the cedar repair. How many clips stay in the cases?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        78,
+        67,
+        20,
+        47
+      ],
+      "answer": 47
+    },
+    {
+      "id": "v87-10-b",
+      "pair_id": "v87-10",
+      "prompt": "A classroom packs 6 technology cases with 13 cable clips in each. A maintenance team takes 11 clips from those cases. The librarian requests 8 additional clips. A birch shelf repair calls for 12 clips and a cedar shelf repair calls for 15. Staff use the remaining cases to fill only the librarian request and the cedar repair. How many clips stay in the cases?",
+      "path": [
+        {
+          "op": "mul",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        78,
+        67,
+        23,
+        44
+      ],
+      "answer": 44
+    },
+    {
+      "id": "v87-11-a",
+      "pair_id": "v87-11",
+      "prompt": "A display kit starts with 17 square lights. Testing rejects 8 per kit. A maker adds 3 matching lights to each tested kit. A common program supplies 4 kits to the main hall. The music option includes an extra 5 kits in a side room and the drama option includes an extra 6. The organizers choose only the music option in addition to the main hall. How many lights are sent out in all?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        12,
+        9,
+        108
+      ],
+      "answer": 108
+    },
+    {
+      "id": "v87-11-b",
+      "pair_id": "v87-11",
+      "prompt": "A display kit starts with 17 square lights. Testing rejects 8 per kit. A maker adds 3 matching lights to each tested kit. A common program supplies 4 kits to the main hall. The drama option includes an extra 5 kits in a side room and the music option includes an extra 6. The organizers choose only the music option in addition to the main hall. How many lights are sent out in all?",
+      "path": [
+        {
+          "op": "sub",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        9,
+        12,
+        10,
+        120
+      ],
+      "answer": 120
+    },
+    {
+      "id": "v87-12-a",
+      "pair_id": "v87-12",
+      "prompt": "A tool pouch contains 7 short rods and 5 long rods. A workshop fills 8 pouches. It takes 11 rods from the combined stock for a demonstration, then must also make one delivery. The green request asks for 16 rods and the orange request asks for 13. The green request alone is approved. How many rods stay with the workshop?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            4
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        12,
+        96,
+        27,
+        69
+      ],
+      "answer": 69
+    },
+    {
+      "id": "v87-12-b",
+      "pair_id": "v87-12",
+      "prompt": "A tool pouch contains 7 short rods and 5 long rods. A workshop fills 8 pouches. It takes 11 rods from the combined stock for a demonstration, then must also make one delivery. The orange request asks for 16 rods and the green request asks for 13. The green request alone is approved. How many rods stay with the workshop?",
+      "path": [
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            0
+          ],
+          "right": [
+            "raw",
+            1
+          ]
+        },
+        {
+          "op": "mul",
+          "left": [
+            "step",
+            0
+          ],
+          "right": [
+            "raw",
+            2
+          ]
+        },
+        {
+          "op": "add",
+          "left": [
+            "raw",
+            3
+          ],
+          "right": [
+            "raw",
+            5
+          ]
+        },
+        {
+          "op": "sub",
+          "left": [
+            "step",
+            1
+          ],
+          "right": [
+            "step",
+            2
+          ]
+        }
+      ],
+      "trace": [
+        12,
+        96,
+        24,
+        72
+      ],
+      "answer": 72
+    }
+  ]
+}

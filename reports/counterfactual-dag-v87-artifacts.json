@@ -1,0 +1,487 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-active-37"
+      ],
+      "command": "train_neural_dag_counterfactual_v87.py",
+      "cpu_s": 30.594954927,
+      "job": "counterfactual-dag-v87-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/counterfactual-dag-v87-fit-active-37-step450-optimizer.npz",
+        "sha256": "882510e44d9c02aa523699be3cdc8d7e491deffd2df6ee13e5977b644287b150",
+        "size": 572568
+      },
+      "queue_peak_rss_mib": 295,
+      "queue_wall_s": 32.48409076499229,
+      "receipt": "reports/counterfactual-dag-v87-fit-active-37.json.gz",
+      "receipt_sha256": "2308d55f98333c424aa026908a9962242420a532a10bbb982c1dd6a358970bf3",
+      "weights": {
+        "path": "checkpoints/counterfactual-dag-v87-fit-active-37-step450-weights.npz",
+        "sha256": "bbf8d09d832ebadd8aaaa86a1fb575df62f10302e1d7b2c780d803c7845b7c44",
+        "size": 321849
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_counterbalanced_v87_independent.json",
+        "--fixture-sha",
+        "012d8cc9201a68196c8c5ed533db5020251a7a4e2917cf0d06cf61ea65b73c38",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-fresh-active-37/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 0.343671187,
+      "job": "counterfactual-dag-v87-fresh-active-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 2.2101940249995096,
+      "receipt": "reports/counterfactual-dag-v87-fresh-active-37.json.gz",
+      "receipt_sha256": "f89179ab164aa7618fdfc15494cb4a6a7f564326f003dc0cd9239c2ed4a47296"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_local_pointer_v86_independent.json",
+        "--fixture-sha",
+        "c12faff648dcaad0090304d5fe5bbf787c04372c70696d4b8e141b61b490801b",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-prior-active-37/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 0.4580861949999999,
+      "job": "counterfactual-dag-v87-prior-active-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 2.204077172995312,
+      "receipt": "reports/counterfactual-dag-v87-prior-active-37.json.gz",
+      "receipt_sha256": "ee7e029a139f251fb0c3876f08053093a8d7a1f78dba0890ebb18ed10b00d9a1"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-active-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-official-active-37/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 0.7442196860000001,
+      "job": "counterfactual-dag-v87-official-active-37",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 2.242003029998159,
+      "receipt": "reports/counterfactual-dag-v87-official-active-37.json.gz",
+      "receipt_sha256": "e9f8b32647ed26dc85b9c51b295e266f8f46af7dc779b0daee94d79caaee7281"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "37",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-control-37"
+      ],
+      "command": "train_neural_dag_counterfactual_v87.py",
+      "cpu_s": 32.217686291,
+      "job": "counterfactual-dag-v87-fit-control-37",
+      "optimizer": {
+        "path": "checkpoints/counterfactual-dag-v87-fit-control-37-step450-optimizer.npz",
+        "sha256": "58da5d2aa8afeed1a60493742c7bbce541bfef5106bf79feee041f10c1f2e6c6",
+        "size": 572631
+      },
+      "queue_peak_rss_mib": 295,
+      "queue_wall_s": 14.951934980999795,
+      "receipt": "reports/counterfactual-dag-v87-fit-control-37.json.gz",
+      "receipt_sha256": "95b20a3ebd0abc3fbe7983b75bdcdb16b17646a5cbbf7f17b2df907edbf64b1c",
+      "weights": {
+        "path": "checkpoints/counterfactual-dag-v87-fit-control-37-step450-weights.npz",
+        "sha256": "720f0d48dbee1b05cd8a8b682b5a58c6a3e17b720a222400bfa64c43a4742b9b",
+        "size": 321819
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-control-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_counterbalanced_v87_independent.json",
+        "--fixture-sha",
+        "012d8cc9201a68196c8c5ed533db5020251a7a4e2917cf0d06cf61ea65b73c38",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-fresh-control-37/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 0.26491892400000006,
+      "job": "counterfactual-dag-v87-fresh-control-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.8546173100039596,
+      "receipt": "reports/counterfactual-dag-v87-fresh-control-37.json.gz",
+      "receipt_sha256": "182c8f1ab5c796e1f89753f8ad7f233ac563254021254b230763c5e9cfada354"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-control-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_local_pointer_v86_independent.json",
+        "--fixture-sha",
+        "c12faff648dcaad0090304d5fe5bbf787c04372c70696d4b8e141b61b490801b",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-prior-control-37/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 0.26939149399999995,
+      "job": "counterfactual-dag-v87-prior-control-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.8936144519975642,
+      "receipt": "reports/counterfactual-dag-v87-prior-control-37.json.gz",
+      "receipt_sha256": "5fa557cbc510fedef34c41dd8c70933254fc1b3fe63a49cc1d6042c769aaab4b"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "37",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-control-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-official-control-37/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 1.0973872610000002,
+      "job": "counterfactual-dag-v87-official-control-37",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 3.006491502994322,
+      "receipt": "reports/counterfactual-dag-v87-official-control-37.json.gz",
+      "receipt_sha256": "b3fe594cd7c10b7faf8dc9c665e4a0dfb2cceede4e2f23984f7fb5b01af0f5a7"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v86",
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/local-pointer-v86-fit-active-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_counterbalanced_v87_independent.json",
+        "--fixture-sha",
+        "012d8cc9201a68196c8c5ed533db5020251a7a4e2917cf0d06cf61ea65b73c38",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-fresh-old-local-37/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 0.2659438060000001,
+      "job": "counterfactual-dag-v87-fresh-old-local-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.8623315389995696,
+      "receipt": "reports/counterfactual-dag-v87-fresh-old-local-37.json.gz",
+      "receipt_sha256": "f9a0353c1d27c508a67a89bae152fb6e4d55d1477d4a83be43b243cc7e66a24e"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-active-83"
+      ],
+      "command": "train_neural_dag_counterfactual_v87.py",
+      "cpu_s": 30.562911939,
+      "job": "counterfactual-dag-v87-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/counterfactual-dag-v87-fit-active-83-step450-optimizer.npz",
+        "sha256": "1ba63f63f6c76454e108dada18ae45bbb6c70235c84e2af2641f3c9b89c3b79a",
+        "size": 572440
+      },
+      "queue_peak_rss_mib": 295,
+      "queue_wall_s": 32.492614248010796,
+      "receipt": "reports/counterfactual-dag-v87-fit-active-83.json.gz",
+      "receipt_sha256": "7bbdc6692639b197bcafcba14234c4d47b6b32f11eed72e9933f5e7a4c90bc6f",
+      "weights": {
+        "path": "checkpoints/counterfactual-dag-v87-fit-active-83-step450-weights.npz",
+        "sha256": "141da33b21401b0796f8347e458dd5a58ce991b753b297ed9d3dd67e412ece3c",
+        "size": 321776
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_counterbalanced_v87_independent.json",
+        "--fixture-sha",
+        "012d8cc9201a68196c8c5ed533db5020251a7a4e2917cf0d06cf61ea65b73c38",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-fresh-active-83/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 0.24798888399999997,
+      "job": "counterfactual-dag-v87-fresh-active-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.9167608429997927,
+      "receipt": "reports/counterfactual-dag-v87-fresh-active-83.json.gz",
+      "receipt_sha256": "8cb7a1e571bfd6af6627ab711d89827e45ba8883cf41bc874f59117f80fec7b2"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_local_pointer_v86_independent.json",
+        "--fixture-sha",
+        "c12faff648dcaad0090304d5fe5bbf787c04372c70696d4b8e141b61b490801b",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-prior-active-83/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 0.27289400100000005,
+      "job": "counterfactual-dag-v87-prior-active-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.911457848007558,
+      "receipt": "reports/counterfactual-dag-v87-prior-active-83.json.gz",
+      "receipt_sha256": "060fc109b0ab72e343af487e3d850fb97efabd564f36d7e1af432da1ad27327f"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-active-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-official-active-83/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 1.028893667,
+      "job": "counterfactual-dag-v87-official-active-83",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 2.966793539992068,
+      "receipt": "reports/counterfactual-dag-v87-official-active-83.json.gz",
+      "receipt_sha256": "e8671cd6ca0af1bec33fce97ea0ae09a660617044c8535dd8e5cb347852285ef"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "83",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-control-83"
+      ],
+      "command": "train_neural_dag_counterfactual_v87.py",
+      "cpu_s": 32.957690576,
+      "job": "counterfactual-dag-v87-fit-control-83",
+      "optimizer": {
+        "path": "checkpoints/counterfactual-dag-v87-fit-control-83-step450-optimizer.npz",
+        "sha256": "028a0b3fcb5297de2e9c0c4034bbd6fa035341766a7e5d9c2133cebfb5257770",
+        "size": 571952
+      },
+      "queue_peak_rss_mib": 294,
+      "queue_wall_s": 14.953086861001793,
+      "receipt": "reports/counterfactual-dag-v87-fit-control-83.json.gz",
+      "receipt_sha256": "083389dc05fb41223ce06ce295ef5756e9d72fa96628a98e260a337f7695fad5",
+      "weights": {
+        "path": "checkpoints/counterfactual-dag-v87-fit-control-83-step450-weights.npz",
+        "sha256": "1d288c20ada31f1b34f0cedff4f16517af328ec71a997e2bda839853c5234fd3",
+        "size": 321836
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-control-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_counterbalanced_v87_independent.json",
+        "--fixture-sha",
+        "012d8cc9201a68196c8c5ed533db5020251a7a4e2917cf0d06cf61ea65b73c38",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-fresh-control-83/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 0.24246499999999993,
+      "job": "counterfactual-dag-v87-fresh-control-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 1.9454627789964434,
+      "receipt": "reports/counterfactual-dag-v87-fresh-control-83.json.gz",
+      "receipt_sha256": "8e2f61be25fee31bf25f63d43dbadb72c77e987e2c7f40cb14b35f82756093bb"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-control-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_local_pointer_v86_independent.json",
+        "--fixture-sha",
+        "c12faff648dcaad0090304d5fe5bbf787c04372c70696d4b8e141b61b490801b",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-prior-control-83/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 0.2760650549999999,
+      "job": "counterfactual-dag-v87-prior-control-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.8679162609914783,
+      "receipt": "reports/counterfactual-dag-v87-prior-control-83.json.gz",
+      "receipt_sha256": "b309008be6e8d829146d285f69bd1a9ce55a9dd36ba6dec04f9831aabab14d1e"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "control",
+        "--seed",
+        "83",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/counterfactual-dag-v87-fit-control-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-official-control-83/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 1.0726528839999998,
+      "job": "counterfactual-dag-v87-official-control-83",
+      "queue_peak_rss_mib": 223,
+      "queue_wall_s": 3.099637353006983,
+      "receipt": "reports/counterfactual-dag-v87-official-control-83.json.gz",
+      "receipt_sha256": "a4f572b13c2d73f729d2410728efefc8cdaa21e88552851a57f7676135636ee3"
+    },
+    {
+      "arguments": [
+        "--variant",
+        "v86",
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/local-pointer-v86-fit-active-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_counterbalanced_v87_independent.json",
+        "--fixture-sha",
+        "012d8cc9201a68196c8c5ed533db5020251a7a4e2917cf0d06cf61ea65b73c38",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-fresh-old-local-83/result.json"
+      ],
+      "command": "audit_dag_counterbalanced_v87.py",
+      "cpu_s": 0.2984811190000001,
+      "job": "counterfactual-dag-v87-fresh-old-local-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.859983893999015,
+      "receipt": "reports/counterfactual-dag-v87-fresh-old-local-83.json.gz",
+      "receipt_sha256": "b11cad71b06eff3077a5b77b77bcc45016b63936e8b39781b395e3d6bf5f11a7"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "counterfactual-dag-v87",
+        "--arms",
+        "active",
+        "control",
+        "--out",
+        "../vm-math-neural-state/counterfactual-dag-v87-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.340734756,
+      "job": "counterfactual-dag-v87-checkpoint-verify",
+      "queue_peak_rss_mib": 206,
+      "queue_wall_s": 2.279069354000967,
+      "receipt": "reports/counterfactual-dag-v87-checkpoint-verify.json.gz",
+      "receipt_sha256": "927dac49c31442310a28d29b33f03fb33016c09ae9e24bc3ec88986713712a21"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

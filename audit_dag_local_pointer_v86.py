@@ -16,9 +16,12 @@ def action(x):
     return (op,*sorted((l,r))) if op in ('add','mul') else x
 
 
-def run(a):
+def run(a, model_api=None):
     import torch
-    from train_neural_dag_local_pointer_v86 import load_model,score_row
+    if model_api is None:
+        from train_neural_dag_local_pointer_v86 import load_model, score_row
+    else:
+        load_model, score_row = model_api
     from vm_math_neural_demo import DIGIT,DIGIT_SHA
     from vm_neural_grounded_pipeline import load_executor
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
