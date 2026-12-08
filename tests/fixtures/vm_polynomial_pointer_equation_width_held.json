@@ -1,0 +1,706 @@
+{
+  "rows": [
+    {
+      "id": "poly-equation-width-01-a",
+      "pair": "poly-equation-width-01",
+      "family": "compiler_high_offset",
+      "equation": "(29*29*29*29*29*29)+(x*x+3*x)=(29*29*29*29*29*29)+4*x+1",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "1/2",
+          "-1/2",
+          5
+        ],
+        [
+          "1/2",
+          "1/2",
+          5
+        ]
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "594823322",
+        "widest_subtree_coefficient": "594823322",
+        "raw_difference_coefficients": [
+          "-1",
+          "-1",
+          "1"
+        ],
+        "raw_discriminant": "5",
+        "max_subtree_coefficient_bits": 30,
+        "max_polynomial_operation_bits": 30,
+        "max_side_coefficient_bits": 30,
+        "max_difference_coefficient_bits": 1,
+        "discriminant_numerator_bits": 3,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 3,
+        "discriminant_product_register_bits": 3,
+        "max_side_chars": 29,
+        "max_side_ast_nodes": 19
+      }
+    },
+    {
+      "id": "poly-equation-width-01-b",
+      "pair": "poly-equation-width-01",
+      "family": "compiler_high_offset",
+      "equation": "x*x+3*x=4*x+1",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "1/2",
+          "-1/2",
+          5
+        ],
+        [
+          "1/2",
+          "1/2",
+          5
+        ]
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "4",
+        "widest_subtree_coefficient": "4",
+        "raw_difference_coefficients": [
+          "-1",
+          "-1",
+          "1"
+        ],
+        "raw_discriminant": "5",
+        "max_subtree_coefficient_bits": 3,
+        "max_polynomial_operation_bits": 3,
+        "max_side_coefficient_bits": 3,
+        "max_difference_coefficient_bits": 1,
+        "discriminant_numerator_bits": 3,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 3,
+        "discriminant_product_register_bits": 3,
+        "max_side_chars": 7,
+        "max_side_ast_nodes": 7
+      }
+    },
+    {
+      "id": "poly-equation-width-02-a",
+      "pair": "poly-equation-width-02",
+      "family": "compiler_high_scale",
+      "equation": "(28*28*28*28*28)*((x-4)*(x+2))=(28*28*28*28*28)*(2*x-3)",
+      "status": "two",
+      "answer": [
+        "-1",
+        "5"
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "137682944",
+        "widest_subtree_coefficient": "-137682944",
+        "raw_difference_coefficients": [
+          "-86051840",
+          "-68841472",
+          "17210368"
+        ],
+        "raw_discriminant": "10663083601035264",
+        "max_subtree_coefficient_bits": 28,
+        "max_polynomial_operation_bits": 28,
+        "max_side_coefficient_bits": 28,
+        "max_difference_coefficient_bits": 27,
+        "discriminant_numerator_bits": 54,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 54,
+        "discriminant_product_register_bits": 53,
+        "max_side_chars": 30,
+        "max_side_ast_nodes": 17
+      }
+    },
+    {
+      "id": "poly-equation-width-02-b",
+      "pair": "poly-equation-width-02",
+      "family": "compiler_high_scale",
+      "equation": "(x-4)*(x+2)=2*x-3",
+      "status": "two",
+      "answer": [
+        "-1",
+        "5"
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "8",
+        "widest_subtree_coefficient": "-8",
+        "raw_difference_coefficients": [
+          "-5",
+          "-4",
+          "1"
+        ],
+        "raw_discriminant": "36",
+        "max_subtree_coefficient_bits": 4,
+        "max_polynomial_operation_bits": 4,
+        "max_side_coefficient_bits": 4,
+        "max_difference_coefficient_bits": 3,
+        "discriminant_numerator_bits": 6,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 6,
+        "discriminant_product_register_bits": 5,
+        "max_side_chars": 11,
+        "max_side_ast_nodes": 7
+      }
+    },
+    {
+      "id": "poly-equation-width-03-a",
+      "pair": "poly-equation-width-03",
+      "family": "compiler_large_denominator",
+      "equation": "(x*x+2*x+1)/(27*27*27*27*27*27)=(4*x)/(27*27*27*27*27*27)",
+      "status": "unique",
+      "answer": [
+        "1"
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "387420489",
+        "widest_subtree_coefficient": "387420489",
+        "raw_difference_coefficients": [
+          "1/387420489",
+          "-2/387420489",
+          "1/387420489"
+        ],
+        "raw_discriminant": "0",
+        "max_subtree_coefficient_bits": 29,
+        "max_polynomial_operation_bits": 29,
+        "max_side_coefficient_bits": 29,
+        "max_difference_coefficient_bits": 29,
+        "discriminant_numerator_bits": 0,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 1,
+        "discriminant_product_register_bits": 58,
+        "max_side_chars": 31,
+        "max_side_ast_nodes": 21
+      }
+    },
+    {
+      "id": "poly-equation-width-03-b",
+      "pair": "poly-equation-width-03",
+      "family": "compiler_large_denominator",
+      "equation": "x*x+2*x+1=4*x",
+      "status": "unique",
+      "answer": [
+        "1"
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "4",
+        "widest_subtree_coefficient": "4",
+        "raw_difference_coefficients": [
+          "1",
+          "-2",
+          "1"
+        ],
+        "raw_discriminant": "0",
+        "max_subtree_coefficient_bits": 3,
+        "max_polynomial_operation_bits": 3,
+        "max_side_coefficient_bits": 3,
+        "max_difference_coefficient_bits": 2,
+        "discriminant_numerator_bits": 0,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 1,
+        "discriminant_product_register_bits": 3,
+        "max_side_chars": 9,
+        "max_side_ast_nodes": 9
+      }
+    },
+    {
+      "id": "poly-equation-width-04-a",
+      "pair": "poly-equation-width-04",
+      "family": "compiler_transient_cancel",
+      "equation": "((28*28*28*28*28)*x-(28*28*28*28*28)*x)+((x+3)*(x-2))=x+2",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "0",
+          "-2",
+          2
+        ],
+        [
+          "0",
+          "2",
+          2
+        ]
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "17210368",
+        "widest_subtree_coefficient": "17210368",
+        "raw_difference_coefficients": [
+          "-8",
+          "0",
+          "1"
+        ],
+        "raw_discriminant": "32",
+        "max_subtree_coefficient_bits": 25,
+        "max_polynomial_operation_bits": 25,
+        "max_side_coefficient_bits": 3,
+        "max_difference_coefficient_bits": 4,
+        "discriminant_numerator_bits": 6,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 6,
+        "discriminant_product_register_bits": 6,
+        "max_side_chars": 53,
+        "max_side_ast_nodes": 31
+      }
+    },
+    {
+      "id": "poly-equation-width-04-b",
+      "pair": "poly-equation-width-04",
+      "family": "compiler_transient_cancel",
+      "equation": "(x+3)*(x-2)=x+2",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "0",
+          "-2",
+          2
+        ],
+        [
+          "0",
+          "2",
+          2
+        ]
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "6",
+        "widest_subtree_coefficient": "-6",
+        "raw_difference_coefficients": [
+          "-8",
+          "0",
+          "1"
+        ],
+        "raw_discriminant": "32",
+        "max_subtree_coefficient_bits": 3,
+        "max_polynomial_operation_bits": 3,
+        "max_side_coefficient_bits": 3,
+        "max_difference_coefficient_bits": 4,
+        "discriminant_numerator_bits": 6,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 6,
+        "discriminant_product_register_bits": 6,
+        "max_side_chars": 11,
+        "max_side_ast_nodes": 7
+      }
+    },
+    {
+      "id": "poly-equation-width-05-a",
+      "pair": "poly-equation-width-05",
+      "family": "cross_difference_over24",
+      "equation": "(25*25*25*25*25)*(x*x+1)=(0-(25*25*25*25*25))*(x*x+1)",
+      "status": "none",
+      "answer": [],
+      "width": {
+        "max_abs_subtree_coefficient": "9765625",
+        "widest_subtree_coefficient": "9765625",
+        "raw_difference_coefficients": [
+          "19531250",
+          "0",
+          "19531250"
+        ],
+        "raw_discriminant": "-1525878906250000",
+        "max_subtree_coefficient_bits": 24,
+        "max_polynomial_operation_bits": 24,
+        "max_side_coefficient_bits": 24,
+        "max_difference_coefficient_bits": 25,
+        "discriminant_numerator_bits": 51,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 51,
+        "discriminant_product_register_bits": 51,
+        "max_side_chars": 28,
+        "max_side_ast_nodes": 17
+      }
+    },
+    {
+      "id": "poly-equation-width-05-b",
+      "pair": "poly-equation-width-05",
+      "family": "cross_difference_over24",
+      "equation": "x*x+1=0-(x*x+1)",
+      "status": "none",
+      "answer": [],
+      "width": {
+        "max_abs_subtree_coefficient": "1",
+        "widest_subtree_coefficient": "1",
+        "raw_difference_coefficients": [
+          "2",
+          "0",
+          "2"
+        ],
+        "raw_discriminant": "-16",
+        "max_subtree_coefficient_bits": 1,
+        "max_polynomial_operation_bits": 1,
+        "max_side_coefficient_bits": 1,
+        "max_difference_coefficient_bits": 2,
+        "discriminant_numerator_bits": 5,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 5,
+        "discriminant_product_register_bits": 5,
+        "max_side_chars": 9,
+        "max_side_ast_nodes": 7
+      }
+    },
+    {
+      "id": "poly-equation-width-06-a",
+      "pair": "poly-equation-width-06",
+      "family": "discriminant_positive_scale",
+      "equation": "(29*29*29)*((x-6)*(x+1))=(29*29*29)*(x+6)",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "3",
+          "-1",
+          21
+        ],
+        [
+          "3",
+          "1",
+          21
+        ]
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "146334",
+        "widest_subtree_coefficient": "-146334",
+        "raw_difference_coefficients": [
+          "-292668",
+          "-146334",
+          "24389"
+        ],
+        "raw_discriminant": "49965158964",
+        "max_subtree_coefficient_bits": 18,
+        "max_polynomial_operation_bits": 18,
+        "max_side_coefficient_bits": 18,
+        "max_difference_coefficient_bits": 19,
+        "discriminant_numerator_bits": 36,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 36,
+        "discriminant_product_register_bits": 35,
+        "max_side_chars": 24,
+        "max_side_ast_nodes": 13
+      }
+    },
+    {
+      "id": "poly-equation-width-06-b",
+      "pair": "poly-equation-width-06",
+      "family": "discriminant_positive_scale",
+      "equation": "(x-6)*(x+1)=x+6",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "3",
+          "-1",
+          21
+        ],
+        [
+          "3",
+          "1",
+          21
+        ]
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "6",
+        "widest_subtree_coefficient": "6",
+        "raw_difference_coefficients": [
+          "-12",
+          "-6",
+          "1"
+        ],
+        "raw_discriminant": "84",
+        "max_subtree_coefficient_bits": 3,
+        "max_polynomial_operation_bits": 3,
+        "max_side_coefficient_bits": 3,
+        "max_difference_coefficient_bits": 4,
+        "discriminant_numerator_bits": 7,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 7,
+        "discriminant_product_register_bits": 6,
+        "max_side_chars": 11,
+        "max_side_ast_nodes": 7
+      }
+    },
+    {
+      "id": "poly-equation-width-07-a",
+      "pair": "poly-equation-width-07",
+      "family": "discriminant_products_cancel",
+      "equation": "(23*23*23*23)*((x+3)*(x+3))=(23*23*23*23)*(4*x+8)",
+      "status": "unique",
+      "answer": [
+        "-1"
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "2518569",
+        "widest_subtree_coefficient": "2518569",
+        "raw_difference_coefficients": [
+          "279841",
+          "559682",
+          "279841"
+        ],
+        "raw_discriminant": "0",
+        "max_subtree_coefficient_bits": 22,
+        "max_polynomial_operation_bits": 22,
+        "max_side_coefficient_bits": 22,
+        "max_difference_coefficient_bits": 20,
+        "discriminant_numerator_bits": 0,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 1,
+        "discriminant_product_register_bits": 39,
+        "max_side_chars": 27,
+        "max_side_ast_nodes": 15
+      }
+    },
+    {
+      "id": "poly-equation-width-07-b",
+      "pair": "poly-equation-width-07",
+      "family": "discriminant_products_cancel",
+      "equation": "(x+3)*(x+3)=4*x+8",
+      "status": "unique",
+      "answer": [
+        "-1"
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "9",
+        "widest_subtree_coefficient": "9",
+        "raw_difference_coefficients": [
+          "1",
+          "2",
+          "1"
+        ],
+        "raw_discriminant": "0",
+        "max_subtree_coefficient_bits": 4,
+        "max_polynomial_operation_bits": 4,
+        "max_side_coefficient_bits": 4,
+        "max_difference_coefficient_bits": 2,
+        "discriminant_numerator_bits": 0,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 1,
+        "discriminant_product_register_bits": 3,
+        "max_side_chars": 11,
+        "max_side_ast_nodes": 7
+      }
+    },
+    {
+      "id": "poly-equation-width-08-a",
+      "pair": "poly-equation-width-08",
+      "family": "discriminant_rational_denominator",
+      "equation": "((x+4)*(x-3))/(19*19*19*19)=(2*x+2)/(19*19*19*19)",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "1/2",
+          "-1/2",
+          57
+        ],
+        [
+          "1/2",
+          "1/2",
+          57
+        ]
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "130321",
+        "widest_subtree_coefficient": "130321",
+        "raw_difference_coefficients": [
+          "-14/130321",
+          "-1/130321",
+          "1/130321"
+        ],
+        "raw_discriminant": "3/893871739",
+        "max_subtree_coefficient_bits": 17,
+        "max_polynomial_operation_bits": 17,
+        "max_side_coefficient_bits": 17,
+        "max_difference_coefficient_bits": 17,
+        "discriminant_numerator_bits": 2,
+        "discriminant_denominator_bits": 30,
+        "discriminant_register_bits": 30,
+        "discriminant_product_register_bits": 34,
+        "max_side_chars": 27,
+        "max_side_ast_nodes": 15
+      }
+    },
+    {
+      "id": "poly-equation-width-08-b",
+      "pair": "poly-equation-width-08",
+      "family": "discriminant_rational_denominator",
+      "equation": "(x+4)*(x-3)=2*x+2",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "1/2",
+          "-1/2",
+          57
+        ],
+        [
+          "1/2",
+          "1/2",
+          57
+        ]
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "12",
+        "widest_subtree_coefficient": "-12",
+        "raw_difference_coefficients": [
+          "-14",
+          "-1",
+          "1"
+        ],
+        "raw_discriminant": "57",
+        "max_subtree_coefficient_bits": 4,
+        "max_polynomial_operation_bits": 4,
+        "max_side_coefficient_bits": 4,
+        "max_difference_coefficient_bits": 4,
+        "discriminant_numerator_bits": 6,
+        "discriminant_denominator_bits": 1,
+        "discriminant_register_bits": 6,
+        "discriminant_product_register_bits": 6,
+        "max_side_chars": 11,
+        "max_side_ast_nodes": 7
+      }
+    },
+    {
+      "id": "poly-equation-width-safe-01",
+      "family": "safe_long_tree",
+      "equation": "(x+4)*(x-5)+(3*x+7)/3-(x-1)*(x+2)+(x+3)/(2+4)=(x+5)*(x-4)+(x-8)/7",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "-83/84",
+          "-1/84",
+          49057
+        ],
+        [
+          "-83/84",
+          "1/84",
+          49057
+        ]
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "148/7",
+        "widest_subtree_coefficient": "-148/7",
+        "raw_difference_coefficients": [
+          "251/42",
+          "-83/42",
+          "-1"
+        ],
+        "raw_discriminant": "49057/1764",
+        "max_subtree_coefficient_bits": 8,
+        "max_polynomial_operation_bits": 8,
+        "max_side_coefficient_bits": 8,
+        "max_difference_coefficient_bits": 8,
+        "discriminant_numerator_bits": 16,
+        "discriminant_denominator_bits": 11,
+        "discriminant_register_bits": 16,
+        "discriminant_product_register_bits": 13,
+        "max_side_chars": 45,
+        "max_side_ast_nodes": 31
+      }
+    },
+    {
+      "id": "poly-equation-width-safe-02",
+      "family": "safe_long_tree",
+      "equation": "((x+6)*(x-2))/3+((x-3)*(x+8))/5-(x+7)/2+(x+3)/(2+4)=(x*x+3*x-8)/7",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "-165/82",
+          "-1/82",
+          210741
+        ],
+        [
+          "-165/82",
+          "1/82",
+          210741
+        ]
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "24",
+        "widest_subtree_coefficient": "-123/10",
+        "raw_difference_coefficients": [
+          "-373/35",
+          "11/7",
+          "41/105"
+        ],
+        "raw_discriminant": "70247/3675",
+        "max_subtree_coefficient_bits": 7,
+        "max_polynomial_operation_bits": 7,
+        "max_side_coefficient_bits": 6,
+        "max_difference_coefficient_bits": 9,
+        "discriminant_numerator_bits": 17,
+        "discriminant_denominator_bits": 12,
+        "discriminant_register_bits": 17,
+        "discriminant_product_register_bits": 16,
+        "max_side_chars": 51,
+        "max_side_ast_nodes": 33
+      }
+    },
+    {
+      "id": "poly-equation-width-safe-03",
+      "family": "safe_long_tree",
+      "equation": "(x-6)*(x+2)+(x-3)*(x-7)+(3*x+8)/(2+3)+(x+3)/(2+4)=((x+3)*(x+4))/2",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "251/45",
+          "-2/45",
+          14029
+        ],
+        [
+          "251/45",
+          "2/45",
+          14029
+        ]
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "21",
+        "widest_subtree_coefficient": "-397/30",
+        "raw_difference_coefficients": [
+          "51/10",
+          "-251/15",
+          "3/2"
+        ],
+        "raw_discriminant": "56116/225",
+        "max_subtree_coefficient_bits": 9,
+        "max_polynomial_operation_bits": 9,
+        "max_side_coefficient_bits": 9,
+        "max_difference_coefficient_bits": 8,
+        "discriminant_numerator_bits": 16,
+        "discriminant_denominator_bits": 8,
+        "discriminant_register_bits": 16,
+        "discriminant_product_register_bits": 16,
+        "max_side_chars": 49,
+        "max_side_ast_nodes": 33
+      }
+    },
+    {
+      "id": "poly-equation-width-safe-04",
+      "family": "safe_long_tree",
+      "equation": "(x-8)*(x-2)-(2*x+9)*(x+2)/3+(x+7)/(2+3)+(x+3)/(2+4)=(x*x+3*x+1)/7",
+      "status": "two_irrational",
+      "answer": [
+        [
+          "3023/80",
+          "-1/80",
+          8743489
+        ],
+        [
+          "3023/80",
+          "1/80",
+          8743489
+        ]
+      ],
+      "width": {
+        "max_abs_subtree_coefficient": "18",
+        "widest_subtree_coefficient": "-419/30",
+        "raw_difference_coefficients": [
+          "823/70",
+          "-3023/210",
+          "4/21"
+        ],
+        "raw_discriminant": "8743489/44100",
+        "max_subtree_coefficient_bits": 9,
+        "max_polynomial_operation_bits": 9,
+        "max_side_coefficient_bits": 9,
+        "max_difference_coefficient_bits": 12,
+        "discriminant_numerator_bits": 24,
+        "discriminant_denominator_bits": 16,
+        "discriminant_register_bits": 24,
+        "discriminant_product_register_bits": 24,
+        "max_side_chars": 51,
+        "max_side_ast_nodes": 35
+      }
+    }
+  ]
+}

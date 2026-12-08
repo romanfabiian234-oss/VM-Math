@@ -9,6 +9,8 @@ from certified_learned_syntax import build
 from discrete_fraction_runtime import presence
 from expression_eval import Unsupported
 from learned_radical_field import RadicalField
+from learned_polynomial_pointer_trace import WidthArithmetic, replay_coefficients, select_trace
+from learned_quadratic_primitive import strip_integer_factor
 from learned_unsigned_root import isqrt_bits
 from portable_optimizer import public_model
 from train_polynomial_pointer_compiler import Arithmetic, Compiler, SCHEMA, WIDTH, graph, rollout
@@ -29,9 +31,9 @@ def _same(a,b):
     return a[0]==b[0] and all(np.array_equal(x,y) for x,y in zip(a[1:],b[1:],strict=True))
 
 
-def _register(reg,table):
+def _register(reg,table,width=WIDTH):
     if (not isinstance(reg,(list,tuple)) or len(reg)!=3 or reg[0] not in (0,1)
-            or any(not isinstance(x,np.ndarray) or x.shape!=(WIDTH,) or x.dtype.kind not in "biu"
+            or any(not isinstance(x,np.ndarray) or x.shape!=(width,) or x.dtype.kind not in "biu"
                    or np.any((x!=0)&(x!=1)) for x in reg[1:])):
         raise Unsupported("invalid_compiler_register")
     if not presence(reg[2][None],table)[0] or (reg[0] and not presence(reg[1][None],table)[0]):
@@ -39,7 +41,7 @@ def _register(reg,table):
     return reg
 
 
-def _validate(nodes, compiled, arithmetic, table):
+def _validate(nodes, compiled, arithmetic, table, width=WIDTH):
     """Independently check emitted node, operand and operation provenance."""
     if compiled["status"]!="ok":
         raise Unsupported(compiled.get("reason") or "compiler_refused")
@@ -55,7 +57,7 @@ def _validate(nodes, compiled, arithmetic, table):
         z=step.get("coefficients")
         if not isinstance(z,(tuple,list)) or len(z)!=3:
             raise Unsupported("missing_compiler_coefficient")
-        live[i]=tuple(_register(x,table) for x in z)
+        live[i]=tuple(_register(x,table,width) for x in z)
         result.append((i,op,l,r))
     if len(live)!=len(nodes) or compiled.get("visited_nodes")!=len(nodes):
         raise Unsupported("incomplete_compiler_certificate")
@@ -63,7 +65,7 @@ def _validate(nodes, compiled, arithmetic, table):
     claimed=compiled.get("coefficients")
     if not isinstance(claimed,(tuple,list)) or len(claimed)!=3:
         raise Unsupported("missing_compiler_output")
-    if not all(_same(x,_register(y,table)) for x,y in zip(goal,claimed,strict=True)):
+    if not all(_same(x,_register(y,table,width)) for x,y in zip(goal,claimed,strict=True)):
         raise Unsupported("compiler_output_provenance")
     return tuple(result),goal
 
@@ -77,16 +79,21 @@ def _forward(nodes,actions,candidate,literal,apply):
     return values[len(nodes)-1]
 
 
-def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=None,address_seed=0):
+def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=None,address_seed=0,
+                   trace_only=False,primitive_cross=False):
     """Solve the bounded polynomial envelope; unsupported inputs refuse atomically.
 
     The existing pointer compiler stores 24-bit rational coefficients. This
-    experiment accepts width 24 only. The syntax is explicit binary operations,
+    experiment defaults to width 24. The separate trace replay supports 30.
+    Optional coefficient rescaling checks exact reconstruction before use.
+    The syntax is explicit binary operations,
     one variable x and bounded nonnegative literals; polynomial division
     requires a proven nonzero constant denominator. There is no host solver.
     """
-    if type(width) is not int or width!=WIDTH or type(address_seed) is not int:
-        raise ValueError("expected 24-bit pointer registers and integer address seed")
+    if (type(width) is not int or width not in (24,30) or type(address_seed) is not int
+            or type(trace_only) is not bool or type(primitive_cross) is not bool
+            or width!=WIDTH and not trace_only):
+        raise ValueError("expected bounded width, pointer mode and integer address seed")
     if root_choose is not None and not callable(root_choose):
         raise ValueError("invalid root callback")
     proof=dict(compiler_alu=0,equation_alu=0,forward_alu=0,radical_alu=0,
@@ -94,6 +101,8 @@ def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=N
     out=dict(status="refused",reason=None,value=None,solutions=[],radical_solutions=[],
              coefficients=None,discriminant=None,forward_verified=False,proof=proof)
     mode="syntax"
+    if trace_only:
+        proof["selected_actions"]=0
     try:
         if not isinstance(equation,str) or len(equation)>661 or not equation.isascii() or equation.count("=")!=1:
             raise Unsupported("equation_bound")
@@ -103,15 +112,24 @@ def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=N
         if not any(op<0 and token==31 for nodes in trees for op,_,_,token in nodes):
             raise Unsupported("no_variable")
         mode="compiler"
-        arithmetic=Arithmetic(backend,routes)
+        arithmetic=WidthArithmetic(backend,routes,width) if trace_only else Arithmetic(backend,routes)
         table=backend[0]
         table.validate()
         candidates=[]
         for i,(nodes,text) in enumerate(zip(trees,texts,strict=True)):
             seed=int.from_bytes(sha256(f"{address_seed}:{i}:{text}".encode()).digest()[:8],"little")
-            z=rollout(model,nodes,backend,routes,seed)
+            if trace_only:
+                mode="pointer"
+                plan=select_trace(model,nodes,seed)
+                if plan["status"]!="ok" or plan.get("stop") is not True:
+                    raise Unsupported(plan.get("reason") or "missing_learned_stop")
+                proof["selected_actions"]+=len(plan["actions"])
+                mode="compiler"
+                z=replay_coefficients(nodes,plan["actions"],backend,routes,width=width)
+            else:
+                z=rollout(model,nodes,backend,routes,seed)
             proof["compiler_alu"]+=z.get("alu_calls",0)
-            actions,compiled=_validate(nodes,z,arithmetic,table)
+            actions,compiled=_validate(nodes,z,arithmetic,table,width)
             proof["pointer_actions"]+=len(actions)
             candidates.append((actions,compiled))
 
@@ -141,6 +159,11 @@ def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=N
         if iszero(a):
             raw=(calc(3,calc(1,zero,c),b),)
         else:
+            if primitive_cross:
+                (a,b,c),receipt=strip_integer_factor((a,b,c),backend,lambda op,u,v,_:calc(op,u,v))
+                proof["primitive"]={k:receipt[k] for k in ("status","gcd_calls")}
+                # The original, unscaled coefficients and expression remain
+                # available for independent root certification.
             square=calc(2,b,b)
             four_ac=calc(2,arithmetic.literal(4),calc(2,a,c))
             disc=calc(1,square,four_ac)
@@ -155,8 +178,8 @@ def solve_equation(equation,syntax,model,backend,routes,*,width=24,root_choose=N
             den=calc(2,arithmetic.literal(2),a)
             if probe["perfect"].all():
                 bits=probe["root"]
-                packed=np.pad(bits,((0,0),(WIDTH-bits.shape[1],0)))
-                root=_register((0,packed[0],packed[1]),table)
+                packed=np.pad(bits,((0,0),(width-bits.shape[1],0)))
+                root=_register((0,packed[0],packed[1]),table,width)
                 if iszero(root):
                     raw=(calc(3,minus_b,den),)
                 else:
