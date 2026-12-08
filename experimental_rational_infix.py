@@ -23,11 +23,13 @@ def rational(s,n,d):
     return [(-a if int(s) else a),b] if b else None
 
 
-def demo(eq,seed,stack,*,detailed=False):
+def demo(eq,seed,stack,*,detailed=False,implicit=False):
     names={f"neural-unary-rational-v1-{seed}-step400.npz",
            f"neural-affine-tree-gate-v1-{seed}-step410.npz",
            f"neural-linear-route-v2-{seed}-step400.npz",
            f"neural-four-op-register-v1-{seed}-step380.npz"}
+    adjacent=f"neural-math-adjacency-v1-{seed}-step440.npz"
+    if implicit:names.add(adjacent)
     listed={}
     for line in (stack/"SHA256SUMS").read_text().splitlines():
         ss,v=line.split(maxsplit=1)
@@ -42,7 +44,16 @@ def demo(eq,seed,stack,*,detailed=False):
     if meta["seed"]!=seed:raise ValueError("wrong seed")
     role=SignRole().eval();role.load_state_dict(state)
     p,*m=load_stack(stack,seed)
-    z=solve_signed(eq,p,role.compiled(),*m)
+    if implicit:
+        from learned_math_adjacency import solve_notation
+        from train_math_adjacency import Adjacency
+        w,meta=public_model(stack/adjacent)
+        if meta["seed"]!=seed or meta["input_unary_sha256"]!=listed[unary]:
+            raise ValueError("wrong notation stack")
+        model=Adjacency().eval();model.load_state_dict(w)
+        z=solve_notation(eq,model.compiled(),p,role.compiled(),*m)
+    else:
+        z=solve_signed(eq,p,role.compiled(),*m)
     k=z["status"]
     o=dict(experiment="rational-infix-16",stage=z["stage"],status=STATUS.get(k,k),seed=seed,solution=None)
     run=z["result"]
@@ -61,15 +72,16 @@ def demo(eq,seed,stack,*,detailed=False):
             o["solution"]=rational(g[0],a[0],b[0]) if ss[0]==0 else None
             o["certificate"]={n:rational(rest[0][0,j],rest[1][0,j],rest[2][0,j]) for j,n in enumerate(("A","B"))}
     if detailed:o["programs"]=z["programs"]
+    if "explicit" in z:o["explicit_input"]=z["explicit"]
     return o
 
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("equation")
     p.add_argument("--seed",type=int,choices=(37,83),default=37)
-    p.add_argument("--stack",type=Path,default=ROOT/"checkpoints");p.add_argument("--trace",action="store_true")
+    p.add_argument("--stack",type=Path,default=ROOT/"checkpoints");p.add_argument("--trace",action="store_true");p.add_argument("--implicit",action="store_true")
     a=p.parse_args();torch.set_num_threads(1);torch.set_num_interop_threads(1)
-    try:res=demo(a.equation,a.seed,a.stack,detailed=a.trace)
+    try:res=demo(a.equation,a.seed,a.stack,detailed=a.trace,implicit=a.implicit)
     except (Unsupported,ValueError) as ex:p.error(str(ex))
     print(json.dumps(res,ensure_ascii=False))
     raise SystemExit(0 if res["status"] in ("unique","none","all") else 1)
