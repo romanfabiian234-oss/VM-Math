@@ -43,7 +43,9 @@ def main(a):
     from neural_transfer_story_frames import collate,choose
     from neural_transfer_story import execute_plan
     from neural_transfer_story_local_roles import PER_HEAD_LIMIT
-    if a.version==14:
+    if a.version==15:
+        from train_neural_transfer_story_antisymmetric_v15 import load_model
+    elif a.version==14:
         from train_neural_transfer_story_factorized_v14 import load_model
     else:
         from train_neural_transfer_frames_replay_v11 import load_model
@@ -94,7 +96,7 @@ def main(a):
 if __name__=='__main__':
     p=ArgumentParser(description=__doc__)
     p.add_argument('--seed',type=int,choices=(37,83),required=True)
-    p.add_argument('--version',type=int,choices=(11,14),default=11)
+    p.add_argument('--version',type=int,choices=(11,14,15),default=11)
     p.add_argument('--weights',type=Path,required=True)
     p.add_argument('--executor',type=Path,required=True)
     p.add_argument('--fixture',type=Path,required=True)
