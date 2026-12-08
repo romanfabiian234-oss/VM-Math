@@ -111,8 +111,11 @@ def load_checkpoint(params):
 
 
 @torch.no_grad()
-def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_cache=None):
-    net,vocab,contract=load_checkpoint(params)
+def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_cache=None,
+             offline=True,loaded=None,batch_size=40):
+    if not 1<=batch_size<=96 or core is None and not offline:
+        raise ValueError("invalid neural evaluation conditions")
+    net,vocab,contract=load_checkpoint(params) if loaded is None else loaded
     dictionary={w:i for i,w in enumerate(vocab)}
     lexical=contract.get("lexical_mode")
     if lexical:
@@ -129,7 +132,8 @@ def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_ca
     bank=[]
     if arith_cache is None:
         arith_cache={}
-    outcomes={mode:set() for mode in ("neural","offline_verify")}
+    modes=(("neural",core),("offline_verify",None)) if offline else (("neural",core),)
+    outcomes={mode:set() for mode,_ in modes}
     result={mode:Counter() for mode in outcomes}
     for j,row in enumerate(qset):
         q=row["question"]
@@ -145,18 +149,18 @@ def evaluate(params,qset,core,division,*,pairs=False,with_indices=False,arith_ca
                 result[k]["input_out_of_scope"]+=1
             continue
         bank.append((j,(u,idx,[]),tuple(val for _,val in digits)))
-    for k in range(0,len(bank),40):
-        part=bank[k:k+40]
+    for k in range(0,len(bank),batch_size):
+        part=bank[k:k+batch_size]
         data=[x[1] for x in part]
         tok,pos,used,*_=batch(data,np.arange(len(data)))
         success=[x.argmax(-1).tolist() for x in net(tok,pos,used,LIMIT)]
         programs=[tuple(zip(*trace,strict=True)) for trace in zip(*success,strict=True)]
-        for mode,active in (("neural",core),("offline_verify",None)):
+        for mode,active in modes:
             results=replay_all(programs,[row[2] for row in part],constants,CORE,active,division,cache=arith_cache if active is not None else None)
             for (tag,pred),(i,_,_) in zip(results,part,strict=True):
                 result[mode][tag]+=1
                 try:
-                    gold=Q(separate(qset[i]["answer"])[1])
+                    gold=Q(separate(qset[i]["answer"])[1]) if "answer" in qset[i] else None
                 except (ValueError,ZeroDivisionError):
                     gold=None
                 if tag=="finished" and gold is not None and pred==gold:
