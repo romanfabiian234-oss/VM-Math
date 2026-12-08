@@ -1,0 +1,490 @@
+{
+  "opaque/37": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "mode": "opaque",
+      "steps": 1050,
+      "params": 42056,
+      "vocab": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<n>": 4,
+        ".": 5,
+        ";": 6,
+        "aggregate": 7,
+        "aggregates": 8,
+        "and": 9,
+        "billed": 10,
+        "billing": 11,
+        "catalog": 12,
+        "catalogs": 13,
+        "charge": 14,
+        "charges": 15,
+        "combination": 16,
+        "combinations": 17,
+        "combined": 18,
+        "cost": 19,
+        "costs": 20,
+        "deviation": 21,
+        "deviations": 22,
+        "difference": 23,
+        "differences": 24,
+        "each": 25,
+        "excess": 26,
+        "excesses": 27,
+        "for": 28,
+        "index": 29,
+        "indices": 30,
+        "label": 31,
+        "labels": 32,
+        "notice": 33,
+        "on": 34,
+        "price": 35,
+        "prices": 36,
+        "recorded": 37,
+        "register": 38,
+        "registers": 39,
+        "sheet": 40,
+        "shows": 41,
+        "sum": 42,
+        "sums": 43,
+        "surplus": 44,
+        "surpluses": 45,
+        "the": 46,
+        "total": 47,
+        "totals": 48
+      },
+      "training": "c08ec7ee78c123025d0c8a3a45353b5cad1d50dd1fe0784ed9569c6b4fb33c9b",
+      "held": {
+        "n": 256,
+        "inputs": "08b29909e8f82077ac70b7de7bb8cd77e7ca70a2d55c83b168b205154a90a187",
+        "vocab": "c4625543aa85c6b495e16ce479afc660bdc3bd2200abafb0bf43678b781317c6"
+      }
+    },
+    "history": [
+      {
+        "step": 210,
+        "loss": 0.0027974641416221857
+      },
+      {
+        "step": 420,
+        "loss": 0.001083287876099348
+      },
+      {
+        "step": 630,
+        "loss": 0.0006571043049916625
+      },
+      {
+        "step": 840,
+        "loss": 0.0003519991005305201
+      },
+      {
+        "step": 1050,
+        "loss": 0.0002934388176072389
+      }
+    ],
+    "resumed_from_step": 1050,
+    "results": {
+      "familiar": {
+        "n": 64,
+        "exact": 64,
+        "answer": 64,
+        "statement_exact": 128,
+        "false_accept": 0
+      },
+      "held_form": {
+        "n": 64,
+        "exact": 22,
+        "answer": 28,
+        "statement_exact": 72,
+        "false_accept": 2
+      },
+      "held_stem": {
+        "n": 64,
+        "exact": 32,
+        "answer": 32,
+        "statement_exact": 88,
+        "false_accept": 8
+      },
+      "distractor": {
+        "n": 64,
+        "exact": 54,
+        "answer": 54,
+        "statement_exact": 118,
+        "false_accept": 0
+      }
+    },
+    "wall_seconds": 13.270045446995937,
+    "cpu_seconds": 13.261291274000001,
+    "weights_sha256": "bf5cd88d644ccb682830c84468c93642ae6539c2f41581c00440362205c2d9ed"
+  },
+  "subword/37": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "mode": "subword",
+      "steps": 1050,
+      "params": 42056,
+      "vocab": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<n>": 4,
+        ".": 5,
+        ";": 6,
+        "aggregate": 7,
+        "aggregates": 8,
+        "and": 9,
+        "billed": 10,
+        "billing": 11,
+        "catalog": 12,
+        "catalogs": 13,
+        "charge": 14,
+        "charges": 15,
+        "combination": 16,
+        "combinations": 17,
+        "combined": 18,
+        "cost": 19,
+        "costs": 20,
+        "deviation": 21,
+        "deviations": 22,
+        "difference": 23,
+        "differences": 24,
+        "each": 25,
+        "excess": 26,
+        "excesses": 27,
+        "for": 28,
+        "index": 29,
+        "indices": 30,
+        "label": 31,
+        "labels": 32,
+        "notice": 33,
+        "on": 34,
+        "price": 35,
+        "prices": 36,
+        "recorded": 37,
+        "register": 38,
+        "registers": 39,
+        "sheet": 40,
+        "shows": 41,
+        "sum": 42,
+        "sums": 43,
+        "surplus": 44,
+        "surpluses": 45,
+        "the": 46,
+        "total": 47,
+        "totals": 48
+      },
+      "training": "c08ec7ee78c123025d0c8a3a45353b5cad1d50dd1fe0784ed9569c6b4fb33c9b",
+      "held": {
+        "n": 256,
+        "inputs": "08b29909e8f82077ac70b7de7bb8cd77e7ca70a2d55c83b168b205154a90a187",
+        "vocab": "c4625543aa85c6b495e16ce479afc660bdc3bd2200abafb0bf43678b781317c6"
+      }
+    },
+    "history": [
+      {
+        "step": 210,
+        "loss": 0.0031571134459227324
+      },
+      {
+        "step": 420,
+        "loss": 0.0010547630954533815
+      },
+      {
+        "step": 630,
+        "loss": 0.0005939207039773464
+      },
+      {
+        "step": 840,
+        "loss": 0.00035540753742679954
+      },
+      {
+        "step": 1050,
+        "loss": 0.00026139605324715376
+      }
+    ],
+    "resumed_from_step": 1050,
+    "results": {
+      "familiar": {
+        "n": 64,
+        "exact": 64,
+        "answer": 64,
+        "statement_exact": 128,
+        "false_accept": 0
+      },
+      "held_form": {
+        "n": 64,
+        "exact": 49,
+        "answer": 49,
+        "statement_exact": 113,
+        "false_accept": 0
+      },
+      "held_stem": {
+        "n": 64,
+        "exact": 13,
+        "answer": 13,
+        "statement_exact": 77,
+        "false_accept": 1
+      },
+      "distractor": {
+        "n": 64,
+        "exact": 46,
+        "answer": 50,
+        "statement_exact": 110,
+        "false_accept": 0
+      }
+    },
+    "wall_seconds": 15.513169238998671,
+    "cpu_seconds": 15.458795629,
+    "weights_sha256": "0787c16412fee8f784f4385c72f7e47b42de840029259bd71a22362290cdfd32"
+  },
+  "opaque/83": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "mode": "opaque",
+      "steps": 1050,
+      "params": 42056,
+      "vocab": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<n>": 4,
+        ".": 5,
+        ";": 6,
+        "aggregate": 7,
+        "aggregates": 8,
+        "and": 9,
+        "billed": 10,
+        "billing": 11,
+        "catalog": 12,
+        "catalogs": 13,
+        "charge": 14,
+        "charges": 15,
+        "combination": 16,
+        "combinations": 17,
+        "combined": 18,
+        "cost": 19,
+        "costs": 20,
+        "deviation": 21,
+        "deviations": 22,
+        "difference": 23,
+        "differences": 24,
+        "each": 25,
+        "excess": 26,
+        "excesses": 27,
+        "for": 28,
+        "index": 29,
+        "indices": 30,
+        "label": 31,
+        "labels": 32,
+        "notice": 33,
+        "on": 34,
+        "price": 35,
+        "prices": 36,
+        "recorded": 37,
+        "register": 38,
+        "registers": 39,
+        "sheet": 40,
+        "shows": 41,
+        "sum": 42,
+        "sums": 43,
+        "surplus": 44,
+        "surpluses": 45,
+        "the": 46,
+        "total": 47,
+        "totals": 48
+      },
+      "training": "c08ec7ee78c123025d0c8a3a45353b5cad1d50dd1fe0784ed9569c6b4fb33c9b",
+      "held": {
+        "n": 256,
+        "inputs": "08b29909e8f82077ac70b7de7bb8cd77e7ca70a2d55c83b168b205154a90a187",
+        "vocab": "c4625543aa85c6b495e16ce479afc660bdc3bd2200abafb0bf43678b781317c6"
+      }
+    },
+    "history": [
+      {
+        "step": 210,
+        "loss": 0.004018176347017288
+      },
+      {
+        "step": 420,
+        "loss": 0.0012949977535754442
+      },
+      {
+        "step": 630,
+        "loss": 0.0006100772297941148
+      },
+      {
+        "step": 840,
+        "loss": 0.00040989488479681313
+      },
+      {
+        "step": 1050,
+        "loss": 0.000283612433122471
+      }
+    ],
+    "resumed_from_step": 1050,
+    "results": {
+      "familiar": {
+        "n": 64,
+        "exact": 64,
+        "answer": 64,
+        "statement_exact": 128,
+        "false_accept": 0
+      },
+      "held_form": {
+        "n": 64,
+        "exact": 24,
+        "answer": 28,
+        "statement_exact": 74,
+        "false_accept": 4
+      },
+      "held_stem": {
+        "n": 64,
+        "exact": 0,
+        "answer": 8,
+        "statement_exact": 33,
+        "false_accept": 0
+      },
+      "distractor": {
+        "n": 64,
+        "exact": 59,
+        "answer": 59,
+        "statement_exact": 123,
+        "false_accept": 1
+      }
+    },
+    "wall_seconds": 12.813916600993252,
+    "cpu_seconds": 12.800847399999999,
+    "weights_sha256": "9b1966e4fecb5f42a9c765069e68fb4e5c86ec23dc32a2cb7ffe9bfdb1522bf1"
+  },
+  "subword/83": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "mode": "subword",
+      "steps": 1050,
+      "params": 42056,
+      "vocab": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<n>": 4,
+        ".": 5,
+        ";": 6,
+        "aggregate": 7,
+        "aggregates": 8,
+        "and": 9,
+        "billed": 10,
+        "billing": 11,
+        "catalog": 12,
+        "catalogs": 13,
+        "charge": 14,
+        "charges": 15,
+        "combination": 16,
+        "combinations": 17,
+        "combined": 18,
+        "cost": 19,
+        "costs": 20,
+        "deviation": 21,
+        "deviations": 22,
+        "difference": 23,
+        "differences": 24,
+        "each": 25,
+        "excess": 26,
+        "excesses": 27,
+        "for": 28,
+        "index": 29,
+        "indices": 30,
+        "label": 31,
+        "labels": 32,
+        "notice": 33,
+        "on": 34,
+        "price": 35,
+        "prices": 36,
+        "recorded": 37,
+        "register": 38,
+        "registers": 39,
+        "sheet": 40,
+        "shows": 41,
+        "sum": 42,
+        "sums": 43,
+        "surplus": 44,
+        "surpluses": 45,
+        "the": 46,
+        "total": 47,
+        "totals": 48
+      },
+      "training": "c08ec7ee78c123025d0c8a3a45353b5cad1d50dd1fe0784ed9569c6b4fb33c9b",
+      "held": {
+        "n": 256,
+        "inputs": "08b29909e8f82077ac70b7de7bb8cd77e7ca70a2d55c83b168b205154a90a187",
+        "vocab": "c4625543aa85c6b495e16ce479afc660bdc3bd2200abafb0bf43678b781317c6"
+      }
+    },
+    "history": [
+      {
+        "step": 210,
+        "loss": 0.003167842049151659
+      },
+      {
+        "step": 420,
+        "loss": 0.00120476633310318
+      },
+      {
+        "step": 630,
+        "loss": 0.0005998164997436106
+      },
+      {
+        "step": 840,
+        "loss": 0.00037355348467826843
+      },
+      {
+        "step": 1050,
+        "loss": 0.00029450745205394924
+      }
+    ],
+    "resumed_from_step": 1050,
+    "results": {
+      "familiar": {
+        "n": 64,
+        "exact": 64,
+        "answer": 64,
+        "statement_exact": 128,
+        "false_accept": 0
+      },
+      "held_form": {
+        "n": 64,
+        "exact": 35,
+        "answer": 36,
+        "statement_exact": 95,
+        "false_accept": 0
+      },
+      "held_stem": {
+        "n": 64,
+        "exact": 8,
+        "answer": 8,
+        "statement_exact": 72,
+        "false_accept": 0
+      },
+      "distractor": {
+        "n": 64,
+        "exact": 59,
+        "answer": 59,
+        "statement_exact": 123,
+        "false_accept": 2
+      }
+    },
+    "wall_seconds": 11.096160523004073,
+    "cpu_seconds": 11.095320559,
+    "weights_sha256": "f727959ab8b04e2edf9dad82ad2d4a7df44c15a7763e87a69b34cfed3bd246c6"
+  }
+}

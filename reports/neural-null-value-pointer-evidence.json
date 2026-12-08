@@ -1,0 +1,742 @@
+{
+  "control/37": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "steps": 1280,
+      "mode": "control",
+      "params": 20603,
+      "vocab": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<count>": 4,
+        "<money>": 5,
+        ",": 6,
+        ".": 7,
+        "?": 8,
+        "a": 9,
+        "all": 10,
+        "altogether": 11,
+        "and": 12,
+        "at": 13,
+        "bill": 14,
+        "boxes": 15,
+        "brought": 16,
+        "but": 17,
+        "categories": 18,
+        "category": 19,
+        "charged": 20,
+        "clerk": 21,
+        "collected": 22,
+        "combined": 23,
+        "concerned": 24,
+        "contained": 25,
+        "cost": 26,
+        "crossed": 27,
+        "draft": 28,
+        "each": 29,
+        "estimate": 30,
+        "event": 31,
+        "extra": 32,
+        "featured": 33,
+        "fee": 34,
+        "final": 35,
+        "find": 36,
+        "for": 37,
+        "had": 38,
+        "how": 39,
+        "in": 40,
+        "inventory": 41,
+        "involving": 42,
+        "items": 43,
+        "last": 44,
+        "listed": 45,
+        "many": 46,
+        "morning": 47,
+        "night": 48,
+        "not": 49,
+        "number": 50,
+        "of": 51,
+        "order": 52,
+        "out": 53,
+        "parking": 54,
+        "per": 55,
+        "previous": 56,
+        "price": 57,
+        "proposed": 58,
+        "receipts": 59,
+        "recorded": 60,
+        "sale": 61,
+        "separate": 62,
+        "shop": 63,
+        "sign": 64,
+        "sold": 65,
+        "someone": 66,
+        "started": 67,
+        "that": 68,
+        "the": 69,
+        "there": 70,
+        "they": 71,
+        "this": 72,
+        "total": 73,
+        "two": 74,
+        "type": 75,
+        "unit": 76,
+        "used": 77,
+        "value": 78,
+        "was": 79,
+        "were": 80,
+        "whole": 81
+      },
+      "held": {
+        "n": 320,
+        "contents": "4ff883c570370642babe8aa46d3ab76850584e6153b1fd5671e086f1ba80ec49"
+      },
+      "train_contract": "same partial messages; optional categorical null target"
+    },
+    "history": [
+      {
+        "step": 256,
+        "loss": 0.3076017498970032,
+        "missing_loss": 0.20489181578159332
+      },
+      {
+        "step": 512,
+        "loss": 0.12502560019493103,
+        "missing_loss": 0.1622103899717331
+      },
+      {
+        "step": 768,
+        "loss": 0.05708763003349304,
+        "missing_loss": 0.09342089295387268
+      },
+      {
+        "step": 1024,
+        "loss": 0.045197032392024994,
+        "missing_loss": 0.12680427730083466
+      },
+      {
+        "step": 1280,
+        "loss": 0.02316983975470066,
+        "missing_loss": 0.07349416613578796
+      }
+    ],
+    "fit_seconds": 63.30279985200468,
+    "results": {
+      "known": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 64,
+        "false_accept": 0,
+        "spans_exact": 64
+      },
+      "paraphrased": {
+        "n": 64,
+        "exact": 0,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      },
+      "distractor_overload": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 64,
+        "false_accept": 0,
+        "spans_exact": 64
+      },
+      "missing_hard": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      },
+      "conflicting": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      }
+    },
+    "null_lesion": null,
+    "wall_seconds": 68.89090819900593,
+    "cpu_seconds": 68.84322758100001,
+    "weights_sha256": "2de623352ca0db4696cd2159d15b1ea69aba13f78056ce6dff5aacfa244ac1b1"
+  },
+  "control/83": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "steps": 1280,
+      "mode": "control",
+      "params": 20603,
+      "vocab": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<count>": 4,
+        "<money>": 5,
+        ",": 6,
+        ".": 7,
+        "?": 8,
+        "a": 9,
+        "all": 10,
+        "altogether": 11,
+        "and": 12,
+        "at": 13,
+        "bill": 14,
+        "boxes": 15,
+        "brought": 16,
+        "but": 17,
+        "categories": 18,
+        "category": 19,
+        "charged": 20,
+        "clerk": 21,
+        "collected": 22,
+        "combined": 23,
+        "concerned": 24,
+        "contained": 25,
+        "cost": 26,
+        "crossed": 27,
+        "draft": 28,
+        "each": 29,
+        "estimate": 30,
+        "event": 31,
+        "extra": 32,
+        "featured": 33,
+        "fee": 34,
+        "final": 35,
+        "find": 36,
+        "for": 37,
+        "had": 38,
+        "how": 39,
+        "in": 40,
+        "inventory": 41,
+        "involving": 42,
+        "items": 43,
+        "last": 44,
+        "listed": 45,
+        "many": 46,
+        "morning": 47,
+        "night": 48,
+        "not": 49,
+        "number": 50,
+        "of": 51,
+        "order": 52,
+        "out": 53,
+        "parking": 54,
+        "per": 55,
+        "previous": 56,
+        "price": 57,
+        "proposed": 58,
+        "receipts": 59,
+        "recorded": 60,
+        "sale": 61,
+        "separate": 62,
+        "shop": 63,
+        "sign": 64,
+        "sold": 65,
+        "someone": 66,
+        "started": 67,
+        "that": 68,
+        "the": 69,
+        "there": 70,
+        "they": 71,
+        "this": 72,
+        "total": 73,
+        "two": 74,
+        "type": 75,
+        "unit": 76,
+        "used": 77,
+        "value": 78,
+        "was": 79,
+        "were": 80,
+        "whole": 81
+      },
+      "held": {
+        "n": 320,
+        "contents": "4ff883c570370642babe8aa46d3ab76850584e6153b1fd5671e086f1ba80ec49"
+      },
+      "train_contract": "same partial messages; optional categorical null target"
+    },
+    "history": [
+      {
+        "step": 256,
+        "loss": 0.45749786496162415,
+        "missing_loss": 0.22043274343013763
+      },
+      {
+        "step": 512,
+        "loss": 0.15101712942123413,
+        "missing_loss": 0.1715884655714035
+      },
+      {
+        "step": 768,
+        "loss": 0.13009299337863922,
+        "missing_loss": 0.1404605507850647
+      },
+      {
+        "step": 1024,
+        "loss": 0.04789592698216438,
+        "missing_loss": 0.09217841923236847
+      },
+      {
+        "step": 1280,
+        "loss": 0.03695707768201828,
+        "missing_loss": 0.07087107747793198
+      }
+    ],
+    "fit_seconds": 61.808154311002,
+    "results": {
+      "known": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 64,
+        "false_accept": 0,
+        "spans_exact": 64
+      },
+      "paraphrased": {
+        "n": 64,
+        "exact": 0,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      },
+      "distractor_overload": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 64,
+        "false_accept": 0,
+        "spans_exact": 64
+      },
+      "missing_hard": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      },
+      "conflicting": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      }
+    },
+    "null_lesion": null,
+    "wall_seconds": 67.31227094899805,
+    "cpu_seconds": 67.257806362,
+    "weights_sha256": "7ce4e47f43a59b9b78da5538c99a35288ab1154aeefde03b2b2ffe0de9218d78"
+  },
+  "null/37": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "steps": 1280,
+      "mode": "null",
+      "params": 20603,
+      "vocab": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<count>": 4,
+        "<money>": 5,
+        ",": 6,
+        ".": 7,
+        "?": 8,
+        "a": 9,
+        "all": 10,
+        "altogether": 11,
+        "and": 12,
+        "at": 13,
+        "bill": 14,
+        "boxes": 15,
+        "brought": 16,
+        "but": 17,
+        "categories": 18,
+        "category": 19,
+        "charged": 20,
+        "clerk": 21,
+        "collected": 22,
+        "combined": 23,
+        "concerned": 24,
+        "contained": 25,
+        "cost": 26,
+        "crossed": 27,
+        "draft": 28,
+        "each": 29,
+        "estimate": 30,
+        "event": 31,
+        "extra": 32,
+        "featured": 33,
+        "fee": 34,
+        "final": 35,
+        "find": 36,
+        "for": 37,
+        "had": 38,
+        "how": 39,
+        "in": 40,
+        "inventory": 41,
+        "involving": 42,
+        "items": 43,
+        "last": 44,
+        "listed": 45,
+        "many": 46,
+        "morning": 47,
+        "night": 48,
+        "not": 49,
+        "number": 50,
+        "of": 51,
+        "order": 52,
+        "out": 53,
+        "parking": 54,
+        "per": 55,
+        "previous": 56,
+        "price": 57,
+        "proposed": 58,
+        "receipts": 59,
+        "recorded": 60,
+        "sale": 61,
+        "separate": 62,
+        "shop": 63,
+        "sign": 64,
+        "sold": 65,
+        "someone": 66,
+        "started": 67,
+        "that": 68,
+        "the": 69,
+        "there": 70,
+        "they": 71,
+        "this": 72,
+        "total": 73,
+        "two": 74,
+        "type": 75,
+        "unit": 76,
+        "used": 77,
+        "value": 78,
+        "was": 79,
+        "were": 80,
+        "whole": 81
+      },
+      "held": {
+        "n": 320,
+        "contents": "4ff883c570370642babe8aa46d3ab76850584e6153b1fd5671e086f1ba80ec49"
+      },
+      "train_contract": "same partial messages; optional categorical null target"
+    },
+    "history": [
+      {
+        "step": 256,
+        "loss": 1.32516348361969,
+        "missing_loss": 0.7176210880279541
+      },
+      {
+        "step": 512,
+        "loss": 0.16223080456256866,
+        "missing_loss": 0.1526803821325302
+      },
+      {
+        "step": 768,
+        "loss": 0.06555438786745071,
+        "missing_loss": 0.09351935237646103
+      },
+      {
+        "step": 1024,
+        "loss": 0.06485237181186676,
+        "missing_loss": 0.13446982204914093
+      },
+      {
+        "step": 1280,
+        "loss": 0.03101101890206337,
+        "missing_loss": 0.07052938640117645
+      }
+    ],
+    "fit_seconds": 70.81445514400548,
+    "results": {
+      "known": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 64,
+        "false_accept": 0,
+        "spans_exact": 64
+      },
+      "paraphrased": {
+        "n": 64,
+        "exact": 0,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      },
+      "distractor_overload": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 64,
+        "false_accept": 0,
+        "spans_exact": 64
+      },
+      "missing_hard": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      },
+      "conflicting": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      }
+    },
+    "null_lesion": {
+      "known": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 64,
+        "false_accept": 0,
+        "spans_exact": 64
+      },
+      "paraphrased": {
+        "n": 64,
+        "exact": 0,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      },
+      "distractor_overload": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 64,
+        "false_accept": 0,
+        "spans_exact": 64
+      },
+      "missing_hard": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      },
+      "conflicting": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      }
+    },
+    "wall_seconds": 81.08336366000003,
+    "cpu_seconds": 80.89170746900001,
+    "weights_sha256": "1baa3cdf7d116b5d461b1d629355986cf9578987e28fe2dfb145d767878b05ea"
+  },
+  "null/83": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "steps": 1280,
+      "mode": "null",
+      "params": 20603,
+      "vocab": {
+        "<pad>": 0,
+        "<unk>": 1,
+        "<x>": 2,
+        "<y>": 3,
+        "<count>": 4,
+        "<money>": 5,
+        ",": 6,
+        ".": 7,
+        "?": 8,
+        "a": 9,
+        "all": 10,
+        "altogether": 11,
+        "and": 12,
+        "at": 13,
+        "bill": 14,
+        "boxes": 15,
+        "brought": 16,
+        "but": 17,
+        "categories": 18,
+        "category": 19,
+        "charged": 20,
+        "clerk": 21,
+        "collected": 22,
+        "combined": 23,
+        "concerned": 24,
+        "contained": 25,
+        "cost": 26,
+        "crossed": 27,
+        "draft": 28,
+        "each": 29,
+        "estimate": 30,
+        "event": 31,
+        "extra": 32,
+        "featured": 33,
+        "fee": 34,
+        "final": 35,
+        "find": 36,
+        "for": 37,
+        "had": 38,
+        "how": 39,
+        "in": 40,
+        "inventory": 41,
+        "involving": 42,
+        "items": 43,
+        "last": 44,
+        "listed": 45,
+        "many": 46,
+        "morning": 47,
+        "night": 48,
+        "not": 49,
+        "number": 50,
+        "of": 51,
+        "order": 52,
+        "out": 53,
+        "parking": 54,
+        "per": 55,
+        "previous": 56,
+        "price": 57,
+        "proposed": 58,
+        "receipts": 59,
+        "recorded": 60,
+        "sale": 61,
+        "separate": 62,
+        "shop": 63,
+        "sign": 64,
+        "sold": 65,
+        "someone": 66,
+        "started": 67,
+        "that": 68,
+        "the": 69,
+        "there": 70,
+        "they": 71,
+        "this": 72,
+        "total": 73,
+        "two": 74,
+        "type": 75,
+        "unit": 76,
+        "used": 77,
+        "value": 78,
+        "was": 79,
+        "were": 80,
+        "whole": 81
+      },
+      "held": {
+        "n": 320,
+        "contents": "4ff883c570370642babe8aa46d3ab76850584e6153b1fd5671e086f1ba80ec49"
+      },
+      "train_contract": "same partial messages; optional categorical null target"
+    },
+    "history": [
+      {
+        "step": 256,
+        "loss": 0.4910457730293274,
+        "missing_loss": 0.25032076239585876
+      },
+      {
+        "step": 512,
+        "loss": 0.17868493497371674,
+        "missing_loss": 0.16117960214614868
+      },
+      {
+        "step": 768,
+        "loss": 0.10418811440467834,
+        "missing_loss": 0.14749014377593994
+      },
+      {
+        "step": 1024,
+        "loss": 0.054193682968616486,
+        "missing_loss": 0.085833840072155
+      },
+      {
+        "step": 1280,
+        "loss": 0.012697119265794754,
+        "missing_loss": 0.053109582513570786
+      }
+    ],
+    "fit_seconds": 70.29343734500435,
+    "results": {
+      "known": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 64,
+        "false_accept": 0,
+        "spans_exact": 64
+      },
+      "paraphrased": {
+        "n": 64,
+        "exact": 0,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      },
+      "distractor_overload": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 64,
+        "false_accept": 0,
+        "spans_exact": 64
+      },
+      "missing_hard": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      },
+      "conflicting": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      }
+    },
+    "null_lesion": {
+      "known": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 64,
+        "false_accept": 0,
+        "spans_exact": 64
+      },
+      "paraphrased": {
+        "n": 64,
+        "exact": 0,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      },
+      "distractor_overload": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 64,
+        "false_accept": 0,
+        "spans_exact": 64
+      },
+      "missing_hard": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      },
+      "conflicting": {
+        "n": 64,
+        "exact": 64,
+        "accepted": 0,
+        "false_accept": 0,
+        "spans_exact": 0
+      }
+    },
+    "wall_seconds": 80.72276685500401,
+    "cpu_seconds": 80.60998933100001,
+    "weights_sha256": "95e307595b25e016c3f2698597886ff7913fe4732fdfdc5671e04ad767de2dac"
+  }
+}
