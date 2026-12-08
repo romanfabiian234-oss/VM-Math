@@ -1,0 +1,119 @@
+{
+  "evaluations": [
+    {
+      "questions": 1319,
+      "weights_sha256": "967fae16c5dcf976d301c0dae126137cbe9b22054ec3cf24117954caac51110a",
+      "counters": {
+        "neural": {
+          "input_out_of_scope": 27,
+          "finished": 793,
+          "invalid_or_unsupported": 499,
+          "correct": 10
+        },
+        "offline_verify": {
+          "input_out_of_scope": 27,
+          "finished": 1287,
+          "correct": 16,
+          "invalid_or_unsupported": 5
+        }
+      },
+      "config": {
+        "arm": "literal",
+        "batch": 32,
+        "constants": [
+          "2",
+          "100",
+          "3",
+          "60",
+          "1",
+          "4",
+          "7",
+          "12",
+          "5",
+          "6",
+          "10",
+          "30"
+        ],
+        "seed": 37,
+        "version": 1
+      }
+    },
+    {
+      "questions": 1319,
+      "weights_sha256": "135bcc96b50e6c7e0dc3d043ec2952bcb6ec3978c5fb991de1f6030001d11f89",
+      "counters": {
+        "neural": {
+          "input_out_of_scope": 5,
+          "finished": 747,
+          "invalid_or_unsupported": 567,
+          "correct": 16
+        },
+        "offline_verify": {
+          "input_out_of_scope": 5,
+          "finished": 1308,
+          "invalid_or_unsupported": 6,
+          "correct": 18
+        }
+      },
+      "config": {
+        "arm": "word",
+        "batch": 32,
+        "constants": [
+          "2",
+          "100",
+          "3",
+          "60",
+          "1",
+          "4",
+          "7",
+          "12",
+          "5",
+          "6",
+          "10",
+          "30"
+        ],
+        "seed": 37,
+        "version": 1
+      }
+    },
+    {
+      "questions": 1319,
+      "weights_sha256": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+      "counters": {
+        "neural": {
+          "input_out_of_scope": 5,
+          "finished": 797,
+          "correct": 30,
+          "invalid_or_unsupported": 517
+        },
+        "offline_verify": {
+          "input_out_of_scope": 5,
+          "finished": 1310,
+          "correct": 36,
+          "invalid_or_unsupported": 4
+        }
+      },
+      "config": {
+        "arm": "enhanced",
+        "batch": 32,
+        "constants": [
+          "2",
+          "100",
+          "3",
+          "60",
+          "1",
+          "4",
+          "7",
+          "12",
+          "5",
+          "6",
+          "10",
+          "30"
+        ],
+        "seed": 37,
+        "version": 1
+      }
+    }
+  ],
+  "wall_seconds": 16.568856292999044
+}

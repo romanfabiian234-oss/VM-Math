@@ -1,0 +1,114 @@
+{
+  "evaluations": [
+    {
+      "questions": 360,
+      "weights_sha256": "967fae16c5dcf976d301c0dae126137cbe9b22054ec3cf24117954caac51110a",
+      "counters": {
+        "neural": {
+          "finished": 283,
+          "invalid_or_unsupported": 77,
+          "both_in_pairs": 0
+        },
+        "offline_verify": {
+          "finished": 360,
+          "both_in_pairs": 0
+        }
+      },
+      "config": {
+        "arm": "literal",
+        "batch": 32,
+        "constants": [
+          "2",
+          "100",
+          "3",
+          "60",
+          "1",
+          "4",
+          "7",
+          "12",
+          "5",
+          "6",
+          "10",
+          "30"
+        ],
+        "seed": 37,
+        "version": 1
+      }
+    },
+    {
+      "questions": 360,
+      "weights_sha256": "135bcc96b50e6c7e0dc3d043ec2952bcb6ec3978c5fb991de1f6030001d11f89",
+      "counters": {
+        "neural": {
+          "finished": 287,
+          "invalid_or_unsupported": 73,
+          "correct": 3,
+          "both_in_pairs": 0
+        },
+        "offline_verify": {
+          "finished": 360,
+          "correct": 3,
+          "both_in_pairs": 0
+        }
+      },
+      "config": {
+        "arm": "word",
+        "batch": 32,
+        "constants": [
+          "2",
+          "100",
+          "3",
+          "60",
+          "1",
+          "4",
+          "7",
+          "12",
+          "5",
+          "6",
+          "10",
+          "30"
+        ],
+        "seed": 37,
+        "version": 1
+      }
+    },
+    {
+      "questions": 360,
+      "weights_sha256": "fc62ac46acaacb13da32c04e7e971336e6b6f2a9f4e8bd58f6bd8e3fd89f6387",
+      "counters": {
+        "neural": {
+          "invalid_or_unsupported": 91,
+          "finished": 269,
+          "correct": 8,
+          "both_in_pairs": 0
+        },
+        "offline_verify": {
+          "finished": 360,
+          "correct": 8,
+          "both_in_pairs": 0
+        }
+      },
+      "config": {
+        "arm": "enhanced",
+        "batch": 32,
+        "constants": [
+          "2",
+          "100",
+          "3",
+          "60",
+          "1",
+          "4",
+          "7",
+          "12",
+          "5",
+          "6",
+          "10",
+          "30"
+        ],
+        "seed": 37,
+        "version": 1
+      }
+    }
+  ],
+  "wall_seconds": 2.767109137999796
+}

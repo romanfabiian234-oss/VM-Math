@@ -153,9 +153,21 @@ def run(a):
     net=ConstantFactor(len(v),a.arm=="enhanced")
     opt=torch.optim.AdamW(net.parameters(),lr=.001)
     fit=panels[a.arm]["train"]
+    transfer=[]
+    transfer_audit=None
+    if a.mathqa is not None:
+        if a.arm!="enhanced" or not 100<=a.transfer_steps<=a.steps:
+            raise ValueError("MathQA curriculum requires enhanced mode and a later GSM stage")
+        from neural_mathqa_transfer import corpus
+        transfer,transfer_audit=corpus(a.mathqa,a.data,vocab=v,constants=constants)
+        if not transfer:
+            raise ValueError("no verified source examples")
     root=a.out
     root.mkdir(parents=True,exist_ok=True)
     contract=dict(arm=a.arm,seed=a.seed,batch=a.batch,version=1,constants=[str(x) for x in constants])
+    if transfer_audit:
+        contract["mathqa_sha256"]=transfer_audit["archive_sha256"]
+        contract["mathqa_updates"]=a.transfer_steps
     step=0
     log=[]
     if a.resume:
@@ -170,7 +182,8 @@ def run(a):
     wall,cpu=time.perf_counter(),time.process_time()
     for j in range(step+1,a.steps+1):
         g=np.random.default_rng(np.random.SeedSequence([82237,a.seed,j]))
-        tok,p,m,o,l,r=batch(fit,g.integers(0,len(fit),a.batch))
+        active=transfer if transfer and j<=a.transfer_steps else fit
+        tok,p,m,o,l,r=batch(active,g.integers(0,len(active),a.batch))
         z=loss(*net(tok,p,m,o.shape[1]),o,l,r)
         opt.zero_grad(set_to_none=True)
         z.backward()
@@ -188,7 +201,7 @@ def run(a):
     np.savez_compressed(artifact,**{k:x.detach().numpy() for k,x in net.state_dict().items()},
                         metadata=np.asarray(json.dumps(contract,sort_keys=True)),vocab=np.asarray(v))
     ret=dict(**contract,steps=a.steps,train_rows=len(fit),panels=results,parameters=sum(x.numel() for x in net.parameters()),
-             history=log,wall_seconds=t,cpu_seconds=c,peak_rss_mib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,
+             history=log,transfer_audit=transfer_audit,wall_seconds=t,cpu_seconds=c,peak_rss_mib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,
              weights_sha256=sha256(artifact.read_bytes()).hexdigest())
     (root/"result.json").write_text(json.dumps(ret,indent=2)+"\n")
     return ret
@@ -204,6 +217,8 @@ if __name__=="__main__":
     p.add_argument("--seed",type=int,default=37)
     p.add_argument("--threads",type=int,default=3)
     p.add_argument("--resume",action="store_true")
+    p.add_argument("--mathqa",type=Path)
+    p.add_argument("--transfer-steps",type=int,default=1200)
     a=p.parse_args()
     if not 1<=a.steps<=16000 or not 8<=a.batch<=96 or not 1<=a.threads<=6:
         p.error("invalid local budget")
