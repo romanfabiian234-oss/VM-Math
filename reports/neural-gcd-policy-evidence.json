@@ -1,0 +1,774 @@
+{
+  "neural-gcd-policy-v1-37-final": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "final",
+      "steps": 1000,
+      "params": 7177,
+      "init_sha256": "0df83d3083132dc14040b0f99974a71c21df5e2acaf29e760c6771c77b8e4a0f"
+    },
+    "results": {
+      "10": {
+        "seal": {
+          "input": "838ee00b8da3ef81bd90dcf8343be61b33538769337b08b3a9c471769b77a8ca",
+          "oracle": "5e7fc251d63f715ee80bcb363f399518b6f70564e4c56bd5cdc5b5c2c3c22372"
+        },
+        "one_step_n": 960,
+        "one_step": 960,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          160
+        ],
+        "final_compare": 369,
+        "complete_compare": 0,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 2341,
+        "traces_action_correct": 2304,
+        "complete_oracle_trace": 128,
+        "longest_teacher_trace": 24
+      },
+      "16": {
+        "seal": {
+          "input": "a3847c5a9800687f48f1db5e66f6e0af1855062e82f1543a508c7ab67e48a825",
+          "oracle": "dd1a55df3a693c77f0dbaf862dd91dfe25ae1a3f5fed6eefff445164bc9bccda"
+        },
+        "one_step_n": 960,
+        "one_step": 959,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          159,
+          160
+        ],
+        "final_compare": 378,
+        "complete_compare": 0,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 3937,
+        "traces_action_correct": 3790,
+        "complete_oracle_trace": 67,
+        "longest_teacher_trace": 37
+      },
+      "24": {
+        "seal": {
+          "input": "8bc26f3737e498df4f1ab36d8c7f82f7ba9e1e6429b96eb4cdde2287ee4fcf7f",
+          "oracle": "7e22c557b69c538ae61de50b901920120854621ba9465c4767b4aba5b1958cd4"
+        },
+        "one_step_n": 960,
+        "one_step": 960,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          160
+        ],
+        "final_compare": 375,
+        "complete_compare": 0,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 5907,
+        "traces_action_correct": 5660,
+        "complete_oracle_trace": 55,
+        "longest_teacher_trace": 56
+      },
+      "32": {
+        "seal": {
+          "input": "03f009fa5b5d085ef34d306e44f48a1d858a577eb0976c9b6f3ae831f136246f",
+          "oracle": "4523c2dc66242aa1699649095dc9ab64bda73630971f3e804d4aff621b3989c9"
+        },
+        "one_step_n": 960,
+        "one_step": 959,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          159
+        ],
+        "final_compare": 371,
+        "complete_compare": 0,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 7989,
+        "traces_action_correct": 7657,
+        "complete_oracle_trace": 45,
+        "longest_teacher_trace": 72
+      },
+      "40": {
+        "seal": {
+          "input": "6259053b72240f2d9ef3b07137dc9c2a7dad3d9215c3d0073896300899f6125a",
+          "oracle": "777146b4daf8351b280593761b4e88e4622febfc914a73a05cdde897fa6390c5"
+        },
+        "one_step_n": 960,
+        "one_step": 958,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          158
+        ],
+        "final_compare": 385,
+        "complete_compare": 0,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 10034,
+        "traces_action_correct": 9586,
+        "complete_oracle_trace": 40,
+        "longest_teacher_trace": 91
+      }
+    },
+    "weights_sha256": "2d7bc5933d076eb16e7e49dcc1f912edc8a2cccfd5cd7f3756b83fd62325e7f2",
+    "history": [
+      {
+        "step": 100,
+        "action": 0.5845436453819275,
+        "compare": 1.231394648551941
+      },
+      {
+        "step": 200,
+        "action": 0.5109384655952454,
+        "compare": 1.3764188289642334
+      },
+      {
+        "step": 300,
+        "action": 0.2891184985637665,
+        "compare": 1.4632035493850708
+      },
+      {
+        "step": 400,
+        "action": 0.03936183825135231,
+        "compare": 1.573305606842041
+      },
+      {
+        "step": 500,
+        "action": 0.025072699412703514,
+        "compare": 1.613539457321167
+      },
+      {
+        "step": 600,
+        "action": 0.007459735963493586,
+        "compare": 1.6996546983718872
+      },
+      {
+        "step": 700,
+        "action": 0.0016458694590255618,
+        "compare": 1.6069793701171875
+      },
+      {
+        "step": 800,
+        "action": 0.0008945001754909754,
+        "compare": 1.6375023126602173
+      },
+      {
+        "step": 900,
+        "action": 0.0008126040920615196,
+        "compare": 1.6364996433258057
+      },
+      {
+        "step": 1000,
+        "action": 0.001051711500622332,
+        "compare": 1.6928064823150635
+      }
+    ],
+    "wall_seconds": 4.80742191200261,
+    "cpu_seconds": 9.471377472999999,
+    "checkpoint": {
+      "model": "neural-gcd-policy-v1-37-final-step1000.npz",
+      "optimizer": "neural-gcd-policy-v1-37-final-step1000.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "55c9af9de1731d9a40da31783412807324cb152574f1f290c23ed918a99c6e42"
+    }
+  },
+  "neural-gcd-policy-v1-37-prefix": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "prefix",
+      "steps": 1000,
+      "params": 7177,
+      "init_sha256": "0df83d3083132dc14040b0f99974a71c21df5e2acaf29e760c6771c77b8e4a0f"
+    },
+    "results": {
+      "10": {
+        "seal": {
+          "input": "838ee00b8da3ef81bd90dcf8343be61b33538769337b08b3a9c471769b77a8ca",
+          "oracle": "5e7fc251d63f715ee80bcb363f399518b6f70564e4c56bd5cdc5b5c2c3c22372"
+        },
+        "one_step_n": 960,
+        "one_step": 958,
+        "correct_per_action": [
+          160,
+          158,
+          160,
+          160,
+          160,
+          160
+        ],
+        "final_compare": 960,
+        "complete_compare": 960,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 2341,
+        "traces_action_correct": 2338,
+        "complete_oracle_trace": 153,
+        "longest_teacher_trace": 24
+      },
+      "16": {
+        "seal": {
+          "input": "a3847c5a9800687f48f1db5e66f6e0af1855062e82f1543a508c7ab67e48a825",
+          "oracle": "dd1a55df3a693c77f0dbaf862dd91dfe25ae1a3f5fed6eefff445164bc9bccda"
+        },
+        "one_step_n": 960,
+        "one_step": 960,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          160
+        ],
+        "final_compare": 960,
+        "complete_compare": 959,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 3937,
+        "traces_action_correct": 3895,
+        "complete_oracle_trace": 119,
+        "longest_teacher_trace": 37
+      },
+      "24": {
+        "seal": {
+          "input": "8bc26f3737e498df4f1ab36d8c7f82f7ba9e1e6429b96eb4cdde2287ee4fcf7f",
+          "oracle": "7e22c557b69c538ae61de50b901920120854621ba9465c4767b4aba5b1958cd4"
+        },
+        "one_step_n": 960,
+        "one_step": 960,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          160
+        ],
+        "final_compare": 956,
+        "complete_compare": 946,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 5907,
+        "traces_action_correct": 5863,
+        "complete_oracle_trace": 114,
+        "longest_teacher_trace": 56
+      },
+      "32": {
+        "seal": {
+          "input": "03f009fa5b5d085ef34d306e44f48a1d858a577eb0976c9b6f3ae831f136246f",
+          "oracle": "4523c2dc66242aa1699649095dc9ab64bda73630971f3e804d4aff621b3989c9"
+        },
+        "one_step_n": 960,
+        "one_step": 951,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          154,
+          157
+        ],
+        "final_compare": 929,
+        "complete_compare": 887,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 7989,
+        "traces_action_correct": 7945,
+        "complete_oracle_trace": 113,
+        "longest_teacher_trace": 72
+      },
+      "40": {
+        "seal": {
+          "input": "6259053b72240f2d9ef3b07137dc9c2a7dad3d9215c3d0073896300899f6125a",
+          "oracle": "777146b4daf8351b280593761b4e88e4622febfc914a73a05cdde897fa6390c5"
+        },
+        "one_step_n": 960,
+        "one_step": 899,
+        "correct_per_action": [
+          143,
+          160,
+          160,
+          160,
+          131,
+          145
+        ],
+        "final_compare": 873,
+        "complete_compare": 794,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 10034,
+        "traces_action_correct": 9965,
+        "complete_oracle_trace": 103,
+        "longest_teacher_trace": 91
+      }
+    },
+    "weights_sha256": "df1b4dcf25e08e81becd6ccd5e1aceff798a1b0739adf229398e3308e4892c0d",
+    "history": [
+      {
+        "step": 100,
+        "action": 0.5920938849449158,
+        "compare": 1.0219000577926636
+      },
+      {
+        "step": 200,
+        "action": 0.4097515046596527,
+        "compare": 0.9534774422645569
+      },
+      {
+        "step": 300,
+        "action": 0.17610102891921997,
+        "compare": 0.5531564354896545
+      },
+      {
+        "step": 400,
+        "action": 0.02503124624490738,
+        "compare": 0.25378289818763733
+      },
+      {
+        "step": 500,
+        "action": 0.011616636998951435,
+        "compare": 0.1859261393547058
+      },
+      {
+        "step": 600,
+        "action": 0.006334066390991211,
+        "compare": 0.1307072788476944
+      },
+      {
+        "step": 700,
+        "action": 0.0012374728685244918,
+        "compare": 0.07430899888277054
+      },
+      {
+        "step": 800,
+        "action": 0.0007549665751866996,
+        "compare": 0.04834210127592087
+      },
+      {
+        "step": 900,
+        "action": 0.0015373692149296403,
+        "compare": 0.047989215701818466
+      },
+      {
+        "step": 1000,
+        "action": 0.00041073549073189497,
+        "compare": 0.02802967093884945
+      }
+    ],
+    "wall_seconds": 5.0557514850006555,
+    "cpu_seconds": 9.923533604000001,
+    "checkpoint": {
+      "model": "neural-gcd-policy-v1-37-prefix-step1000.npz",
+      "optimizer": "neural-gcd-policy-v1-37-prefix-step1000.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "75c5d403dcecef25cdfde05453b35eb887ca645ded5ece831ee2bfc405a3a6f5"
+    }
+  },
+  "neural-gcd-policy-v1-83-final": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "final",
+      "steps": 1000,
+      "params": 7177,
+      "init_sha256": "0d42870bc69a80e530560ce3bbb924b4de51941114b6f648e4c12f9d9315efbb"
+    },
+    "results": {
+      "10": {
+        "seal": {
+          "input": "838ee00b8da3ef81bd90dcf8343be61b33538769337b08b3a9c471769b77a8ca",
+          "oracle": "5e7fc251d63f715ee80bcb363f399518b6f70564e4c56bd5cdc5b5c2c3c22372"
+        },
+        "one_step_n": 960,
+        "one_step": 960,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          160
+        ],
+        "final_compare": 446,
+        "complete_compare": 0,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 2341,
+        "traces_action_correct": 2341,
+        "complete_oracle_trace": 156,
+        "longest_teacher_trace": 24
+      },
+      "16": {
+        "seal": {
+          "input": "a3847c5a9800687f48f1db5e66f6e0af1855062e82f1543a508c7ab67e48a825",
+          "oracle": "dd1a55df3a693c77f0dbaf862dd91dfe25ae1a3f5fed6eefff445164bc9bccda"
+        },
+        "one_step_n": 960,
+        "one_step": 960,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          160
+        ],
+        "final_compare": 454,
+        "complete_compare": 0,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 3937,
+        "traces_action_correct": 3932,
+        "complete_oracle_trace": 151,
+        "longest_teacher_trace": 37
+      },
+      "24": {
+        "seal": {
+          "input": "8bc26f3737e498df4f1ab36d8c7f82f7ba9e1e6429b96eb4cdde2287ee4fcf7f",
+          "oracle": "7e22c557b69c538ae61de50b901920120854621ba9465c4767b4aba5b1958cd4"
+        },
+        "one_step_n": 960,
+        "one_step": 960,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          160
+        ],
+        "final_compare": 453,
+        "complete_compare": 0,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 5907,
+        "traces_action_correct": 5896,
+        "complete_oracle_trace": 147,
+        "longest_teacher_trace": 56
+      },
+      "32": {
+        "seal": {
+          "input": "03f009fa5b5d085ef34d306e44f48a1d858a577eb0976c9b6f3ae831f136246f",
+          "oracle": "4523c2dc66242aa1699649095dc9ab64bda73630971f3e804d4aff621b3989c9"
+        },
+        "one_step_n": 960,
+        "one_step": 957,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          157
+        ],
+        "final_compare": 442,
+        "complete_compare": 0,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 7989,
+        "traces_action_correct": 7965,
+        "complete_oracle_trace": 140,
+        "longest_teacher_trace": 72
+      },
+      "40": {
+        "seal": {
+          "input": "6259053b72240f2d9ef3b07137dc9c2a7dad3d9215c3d0073896300899f6125a",
+          "oracle": "777146b4daf8351b280593761b4e88e4622febfc914a73a05cdde897fa6390c5"
+        },
+        "one_step_n": 960,
+        "one_step": 950,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          150
+        ],
+        "final_compare": 454,
+        "complete_compare": 0,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 10034,
+        "traces_action_correct": 9979,
+        "complete_oracle_trace": 118,
+        "longest_teacher_trace": 91
+      }
+    },
+    "weights_sha256": "c3178f6c274838340048fb9036914675c281344924bc4852910c2b6238940a8d",
+    "history": [
+      {
+        "step": 100,
+        "action": 0.6399573683738708,
+        "compare": 1.224307894706726
+      },
+      {
+        "step": 200,
+        "action": 0.5484440922737122,
+        "compare": 1.3300868272781372
+      },
+      {
+        "step": 300,
+        "action": 0.3075200915336609,
+        "compare": 1.5200427770614624
+      },
+      {
+        "step": 400,
+        "action": 0.07985685765743256,
+        "compare": 1.4766626358032227
+      },
+      {
+        "step": 500,
+        "action": 0.05002802610397339,
+        "compare": 1.637232780456543
+      },
+      {
+        "step": 600,
+        "action": 0.006541489157825708,
+        "compare": 1.7698670625686646
+      },
+      {
+        "step": 700,
+        "action": 0.0036905452143400908,
+        "compare": 1.8937374353408813
+      },
+      {
+        "step": 800,
+        "action": 0.005170611198991537,
+        "compare": 1.863425612449646
+      },
+      {
+        "step": 900,
+        "action": 0.0017083907732740045,
+        "compare": 1.897490382194519
+      },
+      {
+        "step": 1000,
+        "action": 0.0005322880460880697,
+        "compare": 1.846449375152588
+      }
+    ],
+    "wall_seconds": 5.366269811995153,
+    "cpu_seconds": 10.495627506,
+    "checkpoint": {
+      "model": "neural-gcd-policy-v1-83-final-step1000.npz",
+      "optimizer": "neural-gcd-policy-v1-83-final-step1000.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "a8407053d9b101598f819fe428c6d8901b5e6a2f32ea3bf3541c678c7aca606b"
+    }
+  },
+  "neural-gcd-policy-v1-83-prefix": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "prefix",
+      "steps": 1000,
+      "params": 7177,
+      "init_sha256": "0d42870bc69a80e530560ce3bbb924b4de51941114b6f648e4c12f9d9315efbb"
+    },
+    "results": {
+      "10": {
+        "seal": {
+          "input": "838ee00b8da3ef81bd90dcf8343be61b33538769337b08b3a9c471769b77a8ca",
+          "oracle": "5e7fc251d63f715ee80bcb363f399518b6f70564e4c56bd5cdc5b5c2c3c22372"
+        },
+        "one_step_n": 960,
+        "one_step": 960,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          160
+        ],
+        "final_compare": 960,
+        "complete_compare": 960,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 2341,
+        "traces_action_correct": 2341,
+        "complete_oracle_trace": 156,
+        "longest_teacher_trace": 24
+      },
+      "16": {
+        "seal": {
+          "input": "a3847c5a9800687f48f1db5e66f6e0af1855062e82f1543a508c7ab67e48a825",
+          "oracle": "dd1a55df3a693c77f0dbaf862dd91dfe25ae1a3f5fed6eefff445164bc9bccda"
+        },
+        "one_step_n": 960,
+        "one_step": 960,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          160
+        ],
+        "final_compare": 960,
+        "complete_compare": 960,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 3937,
+        "traces_action_correct": 3916,
+        "complete_oracle_trace": 135,
+        "longest_teacher_trace": 37
+      },
+      "24": {
+        "seal": {
+          "input": "8bc26f3737e498df4f1ab36d8c7f82f7ba9e1e6429b96eb4cdde2287ee4fcf7f",
+          "oracle": "7e22c557b69c538ae61de50b901920120854621ba9465c4767b4aba5b1958cd4"
+        },
+        "one_step_n": 960,
+        "one_step": 960,
+        "correct_per_action": [
+          160,
+          160,
+          160,
+          160,
+          160,
+          160
+        ],
+        "final_compare": 960,
+        "complete_compare": 960,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 5907,
+        "traces_action_correct": 5816,
+        "complete_oracle_trace": 100,
+        "longest_teacher_trace": 56
+      },
+      "32": {
+        "seal": {
+          "input": "03f009fa5b5d085ef34d306e44f48a1d858a577eb0976c9b6f3ae831f136246f",
+          "oracle": "4523c2dc66242aa1699649095dc9ab64bda73630971f3e804d4aff621b3989c9"
+        },
+        "one_step_n": 960,
+        "one_step": 954,
+        "correct_per_action": [
+          157,
+          160,
+          160,
+          160,
+          157,
+          160
+        ],
+        "final_compare": 946,
+        "complete_compare": 932,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 7989,
+        "traces_action_correct": 7697,
+        "complete_oracle_trace": 39,
+        "longest_teacher_trace": 72
+      },
+      "40": {
+        "seal": {
+          "input": "6259053b72240f2d9ef3b07137dc9c2a7dad3d9215c3d0073896300899f6125a",
+          "oracle": "777146b4daf8351b280593761b4e88e4622febfc914a73a05cdde897fa6390c5"
+        },
+        "one_step_n": 960,
+        "one_step": 915,
+        "correct_per_action": [
+          147,
+          160,
+          160,
+          160,
+          128,
+          160
+        ],
+        "final_compare": 906,
+        "complete_compare": 865,
+        "odd_order_actions_n": 320,
+        "traces_n": 156,
+        "traces_actions": 10034,
+        "traces_action_correct": 9614,
+        "complete_oracle_trace": 24,
+        "longest_teacher_trace": 91
+      }
+    },
+    "weights_sha256": "db3426c2fafc6618178d37d3b100d95b6905f06cd090ba0f7cbbe22806f2af19",
+    "history": [
+      {
+        "step": 100,
+        "action": 0.630171000957489,
+        "compare": 1.0022245645523071
+      },
+      {
+        "step": 200,
+        "action": 0.44813284277915955,
+        "compare": 0.8786181211471558
+      },
+      {
+        "step": 300,
+        "action": 0.3001827895641327,
+        "compare": 0.4825212359428406
+      },
+      {
+        "step": 400,
+        "action": 0.03426254168152809,
+        "compare": 0.33838462829589844
+      },
+      {
+        "step": 500,
+        "action": 0.03224324434995651,
+        "compare": 0.274334579706192
+      },
+      {
+        "step": 600,
+        "action": 0.004364317283034325,
+        "compare": 0.12014219164848328
+      },
+      {
+        "step": 700,
+        "action": 0.0013360758312046528,
+        "compare": 0.09108937531709671
+      },
+      {
+        "step": 800,
+        "action": 0.0009357043891213834,
+        "compare": 0.07759968191385269
+      },
+      {
+        "step": 900,
+        "action": 0.0005806669360026717,
+        "compare": 0.05776720494031906
+      },
+      {
+        "step": 1000,
+        "action": 0.0004746088234242052,
+        "compare": 0.03596177697181702
+      }
+    ],
+    "wall_seconds": 5.411731731997861,
+    "cpu_seconds": 10.596303832,
+    "checkpoint": {
+      "model": "neural-gcd-policy-v1-83-prefix-step1000.npz",
+      "optimizer": "neural-gcd-policy-v1-83-prefix-step1000.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "0573d3c85f1bd6b7d056568e8ea69a97bc9e23dff6eb7a96c8556695bb4cb8f2"
+    }
+  }
+}
