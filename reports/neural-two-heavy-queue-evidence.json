@@ -1,0 +1,264 @@
+{
+  "total_jobs": 12,
+  "peak_simultaneous_heavy": 2,
+  "threads_per_job": [
+    2
+  ],
+  "min_available_mib": 8442,
+  "release_to_new_launch_s": [
+    0.00411,
+    0.003187,
+    0.008917,
+    0.003752,
+    0.004411,
+    0.004305,
+    0.004263,
+    0.00346
+  ],
+  "median_release_to_launch_s": 0.004187,
+  "largest_release_to_launch_s": 0.008917,
+  "start_counts": {
+    "phase1": 9,
+    "phase2": 3,
+    "reopen": 0
+  },
+  "duplicate_guard": "already_running",
+  "regression_tests": 561,
+  "events": {
+    "phase1": [
+      {
+        "event": "start",
+        "time_unix": 1796702117.231844,
+        "job": "paired-transfer-37-ordinary",
+        "threads": 2,
+        "mem_available_mib": 8888,
+        "heavy": 1
+      },
+      {
+        "event": "start",
+        "time_unix": 1796702117.2334688,
+        "job": "paired-transfer-37-replay",
+        "threads": 2,
+        "mem_available_mib": 8888,
+        "heavy": 2
+      },
+      {
+        "event": "queue_appended",
+        "time_unix": 1796702175.8001668,
+        "jobs": 9
+      },
+      {
+        "event": "complete",
+        "time_unix": 1796702241.0420792,
+        "job": "paired-transfer-37-replay",
+        "peak_rss_mib": 416,
+        "threads": 2
+      },
+      {
+        "event": "start",
+        "time_unix": 1796702241.046189,
+        "job": "novel-paired-audit",
+        "threads": 2,
+        "mem_available_mib": 8505,
+        "heavy": 2
+      },
+      {
+        "event": "complete",
+        "time_unix": 1796702247.7092953,
+        "job": "novel-paired-audit",
+        "peak_rss_mib": 243,
+        "threads": 2
+      },
+      {
+        "event": "start",
+        "time_unix": 1796702247.712482,
+        "job": "paired-transfer-83-ordinary",
+        "threads": 2,
+        "mem_available_mib": 8442,
+        "heavy": 2
+      },
+      {
+        "event": "complete",
+        "time_unix": 1796702248.419651,
+        "job": "paired-transfer-37-ordinary",
+        "peak_rss_mib": 419,
+        "threads": 2
+      },
+      {
+        "event": "start",
+        "time_unix": 1796702248.4285681,
+        "job": "paired-transfer-audit-37",
+        "threads": 2,
+        "mem_available_mib": 8640,
+        "heavy": 2
+      },
+      {
+        "event": "complete",
+        "time_unix": 1796702279.990698,
+        "job": "paired-transfer-audit-37",
+        "peak_rss_mib": 268,
+        "threads": 2
+      },
+      {
+        "event": "start",
+        "time_unix": 1796702279.9944506,
+        "job": "paired-transfer-83-replay",
+        "threads": 2,
+        "mem_available_mib": 8447,
+        "heavy": 2
+      },
+      {
+        "event": "complete",
+        "time_unix": 1796702380.3085997,
+        "job": "paired-transfer-83-ordinary",
+        "peak_rss_mib": 418,
+        "threads": 2
+      },
+      {
+        "event": "start",
+        "time_unix": 1796702380.3130105,
+        "job": "paired-expert-gate-37",
+        "threads": 2,
+        "mem_available_mib": 8487,
+        "heavy": 2
+      },
+      {
+        "event": "complete",
+        "time_unix": 1796702408.3787377,
+        "job": "paired-transfer-83-replay",
+        "peak_rss_mib": 416,
+        "threads": 2
+      },
+      {
+        "event": "start",
+        "time_unix": 1796702408.3830428,
+        "job": "paired-transfer-audit-83",
+        "threads": 2,
+        "mem_available_mib": 8533,
+        "heavy": 2
+      },
+      {
+        "event": "complete",
+        "time_unix": 1796702427.6706972,
+        "job": "paired-expert-gate-37",
+        "peak_rss_mib": 363,
+        "threads": 2
+      },
+      {
+        "event": "start",
+        "time_unix": 1796702427.67496,
+        "job": "paired-expert-gate-83",
+        "threads": 2,
+        "mem_available_mib": 8682,
+        "heavy": 2
+      },
+      {
+        "event": "complete",
+        "time_unix": 1796702443.1033723,
+        "job": "paired-transfer-audit-83",
+        "peak_rss_mib": 270,
+        "threads": 2
+      },
+      {
+        "event": "complete",
+        "time_unix": 1796702472.9163177,
+        "job": "paired-expert-gate-83",
+        "peak_rss_mib": 362,
+        "threads": 2
+      },
+      {
+        "event": "leave",
+        "time_unix": 1796702472.9201195,
+        "counts": {
+          "pending": 0,
+          "running": 0,
+          "complete": 9,
+          "failed": 0
+        }
+      }
+    ],
+    "phase2": [
+      {
+        "event": "policy",
+        "time_unix": 1796702501.7829607,
+        "max_heavy": 2,
+        "logical_cpu_budget": 8,
+        "reserve_mib": 1536
+      },
+      {
+        "event": "start",
+        "time_unix": 1796702501.7856731,
+        "job": "novel-transfer-37",
+        "threads": 2,
+        "mem_available_mib": 8880,
+        "heavy": 1
+      },
+      {
+        "event": "start",
+        "time_unix": 1796702501.788292,
+        "job": "novel-transfer-83",
+        "threads": 2,
+        "mem_available_mib": 8880,
+        "heavy": 2
+      },
+      {
+        "event": "complete",
+        "time_unix": 1796702506.7018957,
+        "job": "novel-transfer-83",
+        "peak_rss_mib": 227,
+        "threads": 2
+      },
+      {
+        "event": "start",
+        "time_unix": 1796702506.705356,
+        "job": "paired-aggregate-transfer",
+        "threads": 2,
+        "mem_available_mib": 8536,
+        "heavy": 2
+      },
+      {
+        "event": "complete",
+        "time_unix": 1796702507.0581093,
+        "job": "novel-transfer-37",
+        "peak_rss_mib": 240,
+        "threads": 2
+      },
+      {
+        "event": "complete",
+        "time_unix": 1796702513.022043,
+        "job": "paired-aggregate-transfer",
+        "peak_rss_mib": 317,
+        "threads": 2
+      },
+      {
+        "event": "leave",
+        "time_unix": 1796702513.0259645,
+        "counts": {
+          "pending": 0,
+          "running": 0,
+          "complete": 12,
+          "failed": 0
+        }
+      }
+    ],
+    "reopen": [
+      {
+        "event": "policy",
+        "time_unix": 1796702545.442993,
+        "max_heavy": 2,
+        "logical_cpu_budget": 8,
+        "reserve_mib": 1536
+      },
+      {
+        "event": "leave",
+        "time_unix": 1796702545.4444785,
+        "counts": {
+          "pending": 0,
+          "running": 0,
+          "complete": 12,
+          "failed": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+"""Persistent single-owner CPU queue for local VM-Math experiments.
+
+A declared thread limit is enforced through the child's CLI/environment.
+RSS is observed, not hard-limited by this tool; reserve enough headroom.
+"""
+import argparse
+import fcntl
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import signal
+from statistics import median
+import subprocess
+import sys
+import time
+
+
+def checksum(value):
+    return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(",",":")).encode()).hexdigest()
+
+
+def read(path):
+    return json.loads(path.read_text())
+
+
+def atomic(path,data):
+    tmp=path.with_name(path.name+".tmp")
+    with tmp.open("w") as f:
+        json.dump(data,f,indent=2,sort_keys=True,allow_nan=False)
+        f.write("\n")
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp,path)
+
+
+def lockfile(path):
+    fd=os.open(path,os.O_CREAT|os.O_RDWR,0o600)
+    try:
+        fcntl.flock(fd,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        return fd
+    except BlockingIOError:
+        os.close(fd)
+        return None
+
+
+def available_memory():
+    p=Path("/proc/meminfo").read_text()
+    return int(re.search(r"^MemAvailable:\s+(\d+)",p,re.M)[1])//1024
+
+
+def child_rss(pid):
+    try:
+        stat=(Path("/proc")/str(pid)/"status").read_text()
+        return int(re.search(r"^VmRSS:\s+(\d+)",stat,re.M)[1])//1024
+    except (OSError,TypeError):
+        return 0
+
+
+def plan(ready,active,cpu,ram,cap,reserve):
+    """Return one MRU-free dispatch decision from the current snapshot."""
+    if not 1<=cap<=2:
+        raise ValueError("hard process cap is two")
+    if len(active)>=cap:
+        return None
+    free=cpu-sum(j["threads"] for j in active)
+    left=ram-reserve-sum(max(0,j["ram"]-j.get("rss",0)) for j in active)
+    fair=max(1,cpu//cap)
+    for job in sorted(ready,key=lambda q:(-q.get("priority",0),-q["seconds"],q["id"])):
+        if job["ram"]<=left and free>=1:
+            return job,min(free,fair,job["max_threads"])
+    return None
+
+
+
+def measured_cap(maximum,evidence):
+    """Reconsider 1 vs 2 only from repeated, identical-quality trials."""
+    if maximum==1 or evidence is None:
+        return maximum
+    one=evidence.get("ordinary",evidence).get("trials",[])
+    two=evidence.get("longest_first",evidence).get("trials",[])
+    groups=[[r for r in one if r.get("requested_jobs")==1],
+            [r for r in two if r.get("requested_jobs")==2]]
+    if any(len(g)<2 for g in groups):
+        return maximum
+    def signatures(row):
+        return {k:x["quality_sha256"] for k,x in row["workloads"].items()}
+    expected=signatures(groups[0][0])
+    if not expected or any(signatures(r)!=expected or not r["wall_s"]>0 for g in groups for r in g):
+        return maximum
+    serial,parallel=(median(r["wall_s"] for r in g) for g in groups)
+    # A tie need not spend the extra resident memory on two jobs.
+    return 2 if parallel<=.95*serial else 1
+
+
+def clean_jobs(spec):
+    jobs={}
+    for raw in spec["jobs"]:
+        j=dict(raw)
+        key=j["id"]
+        script=j["script"]
+        if not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,54}",key) or key in jobs:
+            raise ValueError("invalid or duplicate job ID")
+        if not re.fullmatch(r"[a-z0-9_]+\.py",script) or not Path(script).is_file():
+            raise ValueError("queue accepts only a selected local Python file")
+        args=j["args"]
+        if not isinstance(args,list) or not all(isinstance(v,str) for v in args) or any(
+            x=="--threads" or x.startswith("--threads=") for x in args):
+            raise ValueError("thread counts belong to the dispatcher")
+        if not (1<=j["max_threads"]<=4 and 64<=j["ram"]<=16000 and 1<=j["seconds"]<=7200
+                and 20<=j["timeout"]<=10800):
+            raise ValueError("invalid job budget")
+        if not isinstance(j.get("expected"),str) or not j.get("keys"):
+            raise ValueError("a job must have a structured result")
+        j.setdefault("needs",[])
+        j.setdefault("stdout_json",False)
+        jobs[key]=j
+    for j in jobs.values():
+        if j["id"] in j["needs"] or any(x not in jobs for x in j["needs"]):
+            raise ValueError("invalid dependencies")
+    visited=set()
+    def visit(x,trail):
+        if x in trail:
+            raise ValueError("dependency cycle")
+        if x in visited:
+            return
+        for p in jobs[x]["needs"]:
+            visit(p,trail|{x})
+        visited.add(x)
+    for k in jobs:
+        visit(k,set())
+    return jobs
+
+
+def valid(path,keys):
+    try:
+        data=read(path)
+        return isinstance(data,dict) and all(k in data for k in keys)
+    except (OSError,ValueError):
+        return False
+
+
+def run(a):
+    if a.reserve_mib<512:
+        raise ValueError("keep working memory headroom")
+    storage=a.state.absolute()
+    storage.mkdir(parents=True,exist_ok=True)
+    global_dir=Path.cwd()/".vm-compute-locks"
+    global_dir.mkdir(exist_ok=True)
+    owner=lockfile(global_dir/"owner.lock")
+    if owner is None:
+        print(json.dumps(dict(status="already_running")),flush=True)
+        return
+    lease=lockfile(storage/"owner.lock")
+    if lease is None:
+        os.close(owner)
+        print(json.dumps(dict(status="already_running")),flush=True)
+        return
+    try:
+        run_locked(a,storage,global_dir)
+    finally:
+        os.close(lease)
+        os.close(owner)
+
+
+def run_locked(a,storage,global_dir):
+    jobs=clean_jobs(read(a.manifest))
+    current=storage/"queue.json"
+    data=read(current) if current.exists() else {}
+    if not set(data)<=set(jobs):
+        raise ValueError("do not remove queued job history")
+    for key,j in jobs.items():
+        state=data.setdefault(key,dict(spec=checksum(j),status="pending",attempts=0))
+        if state["spec"]!=checksum(j):
+            raise ValueError("do not modify existing job definitions; use a new ID")
+    atomic(current,data)
+    begin=time.monotonic()
+    cap=measured_cap(a.max_heavy,read(a.evidence) if a.evidence else None)
+    cpu=max(1,len(os.sched_getaffinity(0))-1)
+    runners={}
+    blocked_since=None
+    stamp=a.manifest.stat().st_mtime_ns
+
+    def emit(event,**fields):
+        print(json.dumps(dict(event=event,time_unix=time.time(),**fields)),flush=True)
+
+    def finish(key,success,rc=None):
+        j=jobs[key]
+        state=data[key]
+        out=Path(j["expected"])
+        captured=Path(state.get("log","__missing_stdout__"))
+        if success and j["stdout_json"] and valid(captured,j["keys"]):
+            out.parent.mkdir(parents=True,exist_ok=True)
+            atomic(out,read(captured))
+        if success and valid(out,j["keys"]):
+            state.update(status="complete",finished_unix=time.time(),exit=rc)
+            emit("complete",job=key,peak_rss_mib=state.get("peak_rss_mib",0),threads=state.get("threads"))
+        elif rc is None and state["attempts"]<2 and (not out.exists() or j.get("resume_path")):
+            state.update(status="pending",interrupted=True)
+            emit("available_after_interruption",job=key)
+        else:
+            state.update(status="failed",exit=rc,finished_unix=time.time())
+            emit("failed",job=key,exit=rc)
+        atomic(current,data)
+
+    emit("policy",max_heavy=cap,logical_cpu_budget=cpu,reserve_mib=a.reserve_mib)
+    while True:
+        latest=a.manifest.stat().st_mtime_ns
+        if latest!=stamp:
+            amended=clean_jobs(read(a.manifest))
+            if not set(jobs)<=set(amended) or any(checksum(amended[k])!=x["spec"] for k,x in data.items()):
+                raise ValueError("queue already running; only append work with new IDs")
+            for key,j in amended.items():
+                data.setdefault(key,dict(spec=checksum(j),status="pending",attempts=0))
+            jobs=amended
+            stamp=latest
+            atomic(current,data)
+            emit("queue_appended",jobs=len(jobs))
+        active=[]
+        for key,j in jobs.items():
+            state=data[key]
+            if key in runners:
+                p,opened,started=runners[key]
+                rss=child_rss(p.pid)
+                state["peak_rss_mib"]=max(rss,state.get("peak_rss_mib",0))
+                if time.monotonic()-started>j["timeout"] and p.poll() is None:
+                    try:
+                        os.killpg(p.pid,signal.SIGKILL)
+                    except ProcessLookupError:
+                        pass
+                rc=p.poll()
+                if rc is not None:
+                    for f in opened:
+                        f.close()
+                    del runners[key]
+                    state["wall_s"]=time.monotonic()-started
+                    finish(key,rc==0,rc)
+                    continue
+                active.append(dict(threads=state["threads"],ram=j["ram"],rss=rss))
+                continue
+            if state["status"] not in ("pending","running"):
+                continue
+            gate=lockfile(storage/(key+".lock"))
+            if gate is None: # child may outlive a previous coordinator
+                active.append(dict(threads=state.get("threads",j["max_threads"]),ram=j["ram"],
+                                   rss=child_rss(state.get("pid",0))))
+                state["status"]="running"
+                continue
+            os.close(gate)
+            if state["status"]=="running":
+                finish(key,True,rc=None)
+
+        while time.monotonic()-begin<a.start_window_s:
+            ready=[]
+            for k,j in jobs.items():
+                if data[k]["status"]!="pending" or not all(data[q]["status"]=="complete" for q in j["needs"]):
+                    continue
+                observed=[v["wall_s"] for m,v in data.items()
+                          if v["status"]=="complete" and "wall_s" in v
+                          and jobs[m]["script"]==j["script"]
+                          and .8<=jobs[m]["seconds"]/j["seconds"]<=1.25
+                          and .5<=v["wall_s"]/j["seconds"]<=2.]
+                ready.append(dict(j,seconds=median(observed)) if observed else j)
+            m=available_memory()
+            picked=plan(ready,active,cpu,m,cap,a.reserve_mib)
+            if not picked:
+                break
+            j,n=picked
+            key=j["id"]
+            lease=lockfile(storage/(key+".lock"))
+            if lease is None:
+                break
+            slot=next((fd for index in range(2)
+                       if (fd:=lockfile(global_dir/(f"slot-{index}.lock"))) is not None),None)
+            if slot is None:
+                os.close(lease)
+                break
+            state=data[key]
+            state["attempts"]+=1
+            path=storage/f'{key}.{state["attempts"]}.stdout'
+            stderr=storage/f'{key}.{state["attempts"]}.stderr'
+            f,g=path.open("wb"),stderr.open("wb")
+            cmd=[sys.executable,j["script"],*j["args"],"--threads",str(n)]
+            if state.get("interrupted") and j.get("resume_path") and Path(j["resume_path"]).exists():
+                cmd.append("--resume")
+            env={**os.environ,"OMP_NUM_THREADS":str(n),"OPENBLAS_NUM_THREADS":"1",
+                 "MKL_NUM_THREADS":str(n),"NUMEXPR_NUM_THREADS":"1","PYTHONUNBUFFERED":"1"}
+            try:
+                p=subprocess.Popen(cmd,stdout=f,stderr=g,env=env,start_new_session=True,pass_fds=(lease,slot))
+            except Exception:
+                f.close();g.close()
+                raise
+            finally:
+                os.close(slot)
+                os.close(lease)
+            runners[key]=(p,(f,g),time.monotonic())
+            state.update(status="running",pid=p.pid,threads=n,log=str(path),stderr=str(stderr),
+                         started_unix=time.time())
+            active.append(dict(threads=n,ram=j["ram"],rss=0))
+            atomic(current,data)
+            emit("start",job=key,threads=n,mem_available_mib=m,heavy=len(active))
+
+        pending=[k for k,v in data.items() if v["status"]=="pending"]
+        if not active:
+            if not pending or time.monotonic()-begin>=a.start_window_s:
+                break
+            ready=any(all(data[x]["status"]=="complete" for x in jobs[k]["needs"]) for k in pending)
+            blocked_since=blocked_since or time.monotonic()
+            if not ready or time.monotonic()-blocked_since>8:
+                emit("waiting_to_resume",pending=len(pending),reason="dependencies" if not ready else "resource_reserve")
+                break
+        else:
+            blocked_since=None
+        time.sleep(.35)
+    atomic(current,data)
+    emit("leave",counts={k:sum(x["status"]==k for x in data.values())
+                         for k in ("pending","running","complete","failed")})
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("manifest",type=Path)
+    p.add_argument("--state",type=Path,required=True)
+    p.add_argument("--evidence",type=Path)
+    p.add_argument("--max-heavy",type=int,choices=(1,2),default=2)
+    p.add_argument("--start-window-s",type=float,default=600.)
+    p.add_argument("--reserve-mib",type=int,default=1536)
+    run(p.parse_args())

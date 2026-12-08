@@ -91,6 +91,9 @@ def load_checkpoint(params):
         elif "query_reread" in contract:
             from learned_query_rereader import QueryRereader
             net=QueryRereader(vocab,contract["query_reread"])
+        elif "paired_context" in contract:
+            from learned_paired_context import PairedContext
+            net=PairedContext(vocab,contract["paired_context"],contract.get("triplet_width",96))
         elif "triplets" in contract:
             from learned_operation_triplets import OperationTriplets
             net=OperationTriplets(len(vocab),contract["arm"]=="enhanced",contract["triplets"]=="reconciled",
