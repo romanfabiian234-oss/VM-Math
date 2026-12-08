@@ -39,7 +39,7 @@ def score(a,b,c,op,l,r):
 
 
 @torch.no_grad()
-def run(data,weights):
+def run(data,weights,*,oracle_length=False):
     vocab,_,panels=prepare(data)
     rows=panels["enhanced"]["held"]
     result=[]
@@ -49,13 +49,34 @@ def run(data,weights):
             raise ValueError("input contract differs")
         all_counts=Counter()
         candidate_counts=Counter()
+        length_counts=Counter()
+        oracle=Counter()
         by_move=[Counter() for _ in range(4)]
         for part in np.array_split(np.arange(len(rows)),(len(rows)+47)//48):
             x,pos,mask,op,l,r=batch(rows,part)
             is_joint="joint_operands" in cfg
-            output=net(x,pos,mask,op.shape[1],with_joint=True) if is_joint else net(x,pos,mask,op.shape[1])
+            if "stop_hazard" in cfg:
+                output=net(x,pos,mask,op.shape[1],with_joint=True,with_length=True)
+                gold_length=((op>=0)&(op<4)).sum(-1)
+                predicted_length=output[4].argmax(-1)
+                length_counts.update(correct=int((predicted_length==gold_length).sum()),n=len(op),
+                                     absolute_length_error=int((predicted_length-gold_length).abs().sum()))
+            elif is_joint:
+                output=net(x,pos,mask,op.shape[1],with_joint=True)
+            else:
+                output=net(x,pos,mask,op.shape[1])
             a,b,c=(z.argmax(-1) for z in output[:3])
             all_counts.update(score(a,b,c,op,l,r))
+            if is_joint and oracle_length and "triplets" not in cfg:
+                # Diagnostic only: score the hypothetical model with known
+                # plan length while leaving operations and operands unassisted.
+                _,pool,actual=net.encode(x,pos,mask)
+                gold_length=((op>=0)&(op<4)).sum(-1)
+                cols=torch.arange(op.shape[1],device=op.device)
+                bias=torch.where(cols[None,:]==gold_length[:,None],1000.,-1000.)
+                forced=net.rollout(pool,actual,mask,op.shape[1],stop_bias=bias)
+                oa,ob,oc=(z.argmax(-1) for z in forced)
+                oracle.update(score(oa,ob,oc,op,l,r))
             if is_joint:
                 used=(op>=0)&(op<4)
                 cross=output[3][used].flatten(1)
@@ -79,7 +100,8 @@ def run(data,weights):
                          equivalent=int((used&(a==op)&equivalent).sum()))
         result.append(dict(weights_sha256=sha256(p.read_bytes()).hexdigest(),
                            config=cfg,total=all_counts,joint_candidates=(candidate_counts if candidate_counts else None),
-                           by_move=dict(zip(
+                           length_aux=(length_counts if length_counts else None),
+                           forced_gold_length_not_inference=(oracle if oracle else None),by_move=dict(zip(
                                ("add","subtract","multiply","divide"),by_move,strict=True))))
     return dict(panel="GSM8K train, original held plan structures; no gold prefix",results=result)
 
@@ -88,6 +110,8 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("data",type=Path)
     p.add_argument("weights",type=Path,nargs="+")
+    p.add_argument("--oracle-length",action="store_true")
+    p.add_argument("--threads",type=int,choices=(1,2),default=2)
     a=p.parse_args()
-    torch.set_num_threads(2)
-    print(json.dumps(run(a.data,a.weights),indent=2))
+    torch.set_num_threads(a.threads)
+    print(json.dumps(run(a.data,a.weights,oracle_length=a.oracle_length),indent=2))

@@ -177,6 +177,9 @@ def run(a):
     if a.attention:
         from learned_recurrent_attention import AttentiveFactor
         net=AttentiveFactor(len(v),a.arm=="enhanced",a.attention)
+    elif a.triplets:
+        from learned_operation_triplets import OperationTriplets,triplet_loss
+        net=OperationTriplets(len(v),a.arm=="enhanced",fusion=a.triplets=="reconciled")
     elif a.joint:
         from learned_joint_operands import JointFactor,joint_loss
         net=JointFactor(len(v),a.arm=="enhanced")
@@ -216,6 +219,8 @@ def run(a):
         contract["lexical_mode"]=a.lexical
     if a.joint:
         contract["joint_operands"]=a.joint
+    if a.triplets:
+        contract.update(joint_operands="triplet",triplets=a.triplets)
     if input_sha:
         contract["encoder_sha256"]=input_sha
     if transfer_audit:
@@ -237,7 +242,10 @@ def run(a):
         g=np.random.default_rng(np.random.SeedSequence([82237,a.seed,j]))
         active=transfer if transfer and j<=a.transfer_steps else fit
         tok,p,m,o,l,r=batch(active,g.integers(0,len(active),a.batch))
-        if a.joint:
+        if a.triplets:
+            logits,_,_,cube=net(tok,p,m,o.shape[1],with_cube=True)
+            z=triplet_loss(logits,cube,o,l,r)
+        elif a.joint:
             logits,_,_,pairs=net(tok,p,m,o.shape[1],with_joint=True)
             z=joint_loss(logits,pairs,o,l,r,commutative=a.joint=="commute")
         else:
@@ -279,8 +287,11 @@ if __name__=="__main__":
     p.add_argument("--attention",type=int,choices=(1,3))
     p.add_argument("--lexical",choices=("masked","spelled"))
     p.add_argument("--joint",choices=("strict","commute"))
+    p.add_argument("--triplets",choices=("independent","reconciled"))
     p.add_argument("--transfer-steps",type=int,default=1200)
     a=p.parse_args()
     if not 1<=a.steps<=16000 or not 8<=a.batch<=96 or not 1<=a.threads<=6 or (a.attention and a.encoder) or (a.lexical and (a.attention or a.encoder or a.mathqa)) or (a.joint and (a.attention or a.lexical)):
         p.error("invalid local budget or incompatible encoder/data combination")
+    if a.triplets and (a.attention or a.lexical or a.joint or a.encoder or a.mathqa or a.arm!="enhanced"):
+        p.error("operation triplets use the plain enhanced encoder and official GSM training")
     print(json.dumps(run(a),indent=2))

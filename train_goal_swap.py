@@ -10,6 +10,7 @@ import numpy as np
 import torch
 from torch import nn
 from torch.nn import functional as F
+from torch.nn import functional as F
 
 from learned_arithmetic_chain import save
 from learned_trace_planner import MENTIONS, loss
@@ -91,6 +92,10 @@ def run(a):
     if a.link:
         from learned_goal_link import GoalLink
         model=GoalLink(vocab)
+    elif a.stop_hazard:
+        from learned_stop_hazard import StopHazard
+        from learned_joint_operands import joint_loss
+        model=StopHazard(len(vocab),a.stop_hazard=="linked")
     else:
         model=ConstantFactor(len(vocab),True)
     base_sha=sha256(a.base.read_bytes()).hexdigest()
@@ -99,10 +104,13 @@ def run(a):
         if z["vocab"].tolist()!=vocab or first["constants"]!=[str(q) for q in constants]:
             raise ValueError("base label layout differs")
         old=model.load_state_dict({k:torch.from_numpy(z[k].copy()) for k in z.files
-                                  if k not in ("vocab","metadata")},strict=not a.link)
+                                  if k not in ("vocab","metadata")},strict=not (a.link or a.stop_hazard))
         if a.link and (set(old.missing_keys)!={"local_score.weight","local_key.weight",
                            "query_key.weight","link_scale"} or old.unexpected_keys):
             raise ValueError("base lacks other parameters than the link")
+        if a.stop_hazard and (first.get("joint_operands")!="strict" or set(old.missing_keys)!=
+                         {"length.weight","length.bias","strength"} or old.unexpected_keys):
+            raise ValueError("STOP comparison requires the strict joint base and no existing length head")
     opt=torch.optim.AdamW(model.parameters(),lr=.00045)
     arch=dict(arm="enhanced",study="goal_swap",weight=a.weight, seed=a.seed,
               batch=a.batch,version=1,base_sha=base_sha,constants=[str(q) for q in constants],
@@ -113,6 +121,9 @@ def run(a):
         arch["training_wording"]="varied"
     if a.link:
         arch["goal_link"]="question"
+    if a.stop_hazard:
+        arch.update(study="stop_hazard",joint_operands="strict",stop_hazard=a.stop_hazard,
+                    auxiliary_length_weight=.3)
     if numeric:
         arch.update(study="numeric_variant",numeric_source=a.numeric_source,
                     train_pair_seed=numeric["seed"],numeric_fit_pairs=numeric["fit_pairs"])
@@ -145,16 +156,25 @@ def run(a):
             rows=fit
             indices=rng.integers(0,len(fit),a.batch)
         tok,pos,valid,ops,left,right=batch(rows,indices)
-        output=model(tok,pos,valid,ops.shape[1])
-        primary=loss(*output,ops,left,right)
-        rank=contrast(output,ops,left,right) if use_pairs and not numeric else primary.new_zeros(())
-        total=primary+a.weight*rank
+        if a.stop_hazard:
+            action,_,_,joint,dist=model(tok,pos,valid,ops.shape[1],with_joint=True,with_length=True)
+            primary=joint_loss(action,joint,ops,left,right)
+            rank=primary.new_zeros(())
+            aux=F.cross_entropy(dist,((ops>=0)&(ops<4)).sum(-1))
+            total=primary+.3*aux
+        else:
+            output=model(tok,pos,valid,ops.shape[1])
+            primary=loss(*output,ops,left,right)
+            rank=contrast(output,ops,left,right) if use_pairs and not numeric else primary.new_zeros(())
+            total=primary+a.weight*rank
         opt.zero_grad(set_to_none=True)
         total.backward()
         nn.utils.clip_grad_norm_(model.parameters(),1.)
         opt.step()
         if j%100==0 or j==a.steps:
             entry=dict(step=j,trace_loss=float(primary.detach()),rank_loss=float(rank.detach()),paired=use_pairs)
+            if a.stop_hazard:
+                entry.update(length_loss=float(aux.detach()),strength=float(model.strength.detach()))
             history.append(entry)
             save(resume,dict(model=model.state_dict(),optimizer=opt.state_dict(),step=j,contract=arch,history=history))
             print(json.dumps(entry),flush=True)
@@ -187,10 +207,13 @@ if __name__=="__main__":
     p.add_argument("--link",action="store_true")
     p.add_argument("--paired-every",type=int,choices=(0,3,6,9),default=3)
     p.add_argument("--numeric-source",choices=("original","variant"))
+    p.add_argument("--stop-hazard",choices=("auxiliary","linked"))
     p.add_argument("--varied",action="store_true")
     a=p.parse_args()
     if not 1<=a.steps<=8000 or not 1<=a.threads<=6 or not 8<=a.batch<=96 or a.batch%2 or (not a.paired_every and (a.weight or a.varied)):
         p.error("invalid local budget, odd paired batch, or ranking without pairs")
     if a.numeric_source and (a.weight or a.varied or a.link or a.paired_every!=9):
         p.error("numeric comparison locks architecture, every ninth batch, and no ranking")
+    if a.stop_hazard and (a.weight or a.paired_every or a.link or a.varied or a.numeric_source):
+        p.error("stop comparison requires a strict joint base and natural-only shared training")
     print(json.dumps(run(a),indent=2))

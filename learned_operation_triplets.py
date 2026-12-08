@@ -1,0 +1,77 @@
+"""Evaluate pair compatibility under every operation, then reconcile the choice."""
+import torch
+from torch import nn
+from torch.nn import functional as F
+
+from learned_joint_operands import JointFactor
+from learned_trace_planner import choice
+from train_constant_planner import COUNT
+
+
+class OperationTriplets(JointFactor):
+    def __init__(self,v,enabled,fusion):
+        super().__init__(v,enabled)
+        self.fusion=fusion
+        self.reconcile=nn.Parameter(torch.tensor(0.0))
+        self.register_buffer("possible",torch.eye(5)[:4],persistent=False)
+
+    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False):
+        _,pool,actual=self.encode(tok,positions,valid)
+        bank=torch.cat((actual,self.constants.weight[None].expand(len(tok),-1,-1)),1)
+        visible=F.pad(valid,(0,COUNT),value=self.enabled)
+        h=self.initial(pool)
+        op_context=self.op_code(self.possible)[None].expand(len(tok),-1,-1)
+        output=[]
+        cases=[]
+        cubes=[]
+        ids=torch.arange(len(tok),device=tok.device)
+        for j in range(steps):
+            op=self.op(h)
+            combine=torch.cat((h[:,None,:].expand(-1,4,-1),op_context),-1)
+            x=self.before(bank)
+            k=self.key(x)
+            u=torch.einsum("bod,bkd->bok",self.left(combine),k)/9.8
+            v=torch.einsum("bod,bkd->bok",self.right(combine),k)/9.8
+            left=self.left_link(x)[:,None]*self.pair_link(combine).tanh()[:,:,None]
+            right=self.right_link(x)
+            cross=torch.einsum("boid,bjd->boij",left,right)/32**.5
+            available=visible[:,None,:,None]&visible[:,None,None,:]
+            score=(u[:,:,:,None]+v[:,:,None,:]+cross).masked_fill(~available,-1e4)
+            if self.fusion:
+                log_average=score.flatten(2).logsumexp(-1)-2*visible.sum(-1,keepdim=True).clamp_min(1).log()
+                # Center across actions; evidence cannot globally suppress STOP
+                # simply because more operands became visible.
+                evidence=log_average-log_average.mean(-1,keepdim=True)
+                op=torch.cat((op[:,:4]+self.reconcile.tanh()*evidence,op[:,4:]),-1)
+            pick=op[:,:4].argmax(-1)
+            pair=score[ids,pick]
+            p=pair.amax(-1)
+            q=pair[ids,p.argmax(-1)]
+            lv=torch.einsum("bk,bkd->bd",choice(p),bank)
+            rv=torch.einsum("bk,bkd->bd",choice(q),bank)
+            move=self.mix(torch.cat((lv,rv,choice(op)),-1))
+            h=self.update(move,h)
+            bank=torch.cat((bank,move[:,None]),1)
+            visible=F.pad(visible,(0,1),value=True)
+            pad=steps-j
+            output.append((op,F.pad(p,(0,pad),value=-1e4),F.pad(q,(0,pad),value=-1e4)))
+            if with_joint:
+                cases.append(F.pad(pair,(0,pad,0,pad),value=-1e4))
+            if with_cube:
+                cubes.append(F.pad(score,(0,pad,0,pad),value=-1e4))
+        result=tuple(torch.stack(x,1) for x in zip(*output,strict=True))
+        if with_joint:
+            result=(*result,torch.stack(cases,1))
+        if with_cube:
+            result=(*result,torch.stack(cubes,1))
+        return result
+
+
+def triplet_loss(op,cube,gold_op,left,right):
+    from learned_joint_operands import joint_loss
+    # Selection of the labelled operation is only in this supervised
+    # loss. The recurrent trajectory always uses model predictions.
+    s=cube.shape[-1]
+    pick=gold_op.clamp(0,3)[...,None,None,None].expand(-1,-1,1,s,s)
+    conditioned=cube.gather(2,pick).squeeze(2)
+    return joint_loss(op,conditioned,gold_op,left,right)

@@ -1428,5 +1428,180 @@
         }
       }
     ]
+  },
+  "oracle_stop": {
+    "panel": "GSM8K train, original held plan structures; no gold prefix",
+    "results": [
+      {
+        "weights_sha256": "73c2e7953acbd204492d3ed03418ec0ffe8877ccd340681221325bc14f24fd28",
+        "config": {
+          "arm": "enhanced",
+          "batch": 32,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "joint_operands": "strict",
+          "seed": 37,
+          "version": 1
+        },
+        "total": {
+          "tasks": 966,
+          "actions": 3552,
+          "correct_operation": 1361,
+          "correct_both": 721,
+          "equivalent_both": 885,
+          "ordered_actions": 343,
+          "equivalent_actions": 436,
+          "correct_stop_action": 721,
+          "stop_at_correct_position": 353,
+          "stops_early": 368,
+          "whole_ordered": 7,
+          "whole_equivalent": 14
+        },
+        "joint_candidates": {
+          "actions": 3552,
+          "top1": 889,
+          "top5": 2179,
+          "top5_with_operation": 939
+        },
+        "length_aux": null,
+        "forced_gold_length_not_inference": {
+          "tasks": 966,
+          "actions": 3552,
+          "correct_operation": 1614,
+          "correct_both": 721,
+          "equivalent_both": 885,
+          "ordered_actions": 391,
+          "equivalent_actions": 489,
+          "correct_stop_action": 966,
+          "stop_at_correct_position": 966,
+          "stops_early": 0,
+          "whole_ordered": 11,
+          "whole_equivalent": 24
+        },
+        "by_move": {
+          "add": {
+            "actions": 1156,
+            "verb": 476,
+            "ordered": 116,
+            "equivalent": 159
+          },
+          "subtract": {
+            "actions": 538,
+            "verb": 96,
+            "ordered": 28,
+            "equivalent": 28
+          },
+          "multiply": {
+            "actions": 1149,
+            "verb": 631,
+            "ordered": 151,
+            "equivalent": 201
+          },
+          "divide": {
+            "actions": 709,
+            "verb": 158,
+            "ordered": 48,
+            "equivalent": 48
+          }
+        }
+      },
+      {
+        "weights_sha256": "da22e83695e36da4694b4705e472236eeb6e6a3df1f877dcef973f66924ef10d",
+        "config": {
+          "arm": "enhanced",
+          "batch": 32,
+          "constants": [
+            "2",
+            "100",
+            "3",
+            "60",
+            "1",
+            "4",
+            "7",
+            "12",
+            "5",
+            "6",
+            "10",
+            "30"
+          ],
+          "joint_operands": "commute",
+          "seed": 37,
+          "version": 1
+        },
+        "total": {
+          "tasks": 966,
+          "actions": 3552,
+          "correct_operation": 1341,
+          "correct_both": 684,
+          "equivalent_both": 893,
+          "ordered_actions": 308,
+          "equivalent_actions": 430,
+          "correct_stop_action": 725,
+          "stop_at_correct_position": 365,
+          "stops_early": 360,
+          "whole_ordered": 4,
+          "whole_equivalent": 17
+        },
+        "joint_candidates": {
+          "actions": 3552,
+          "top1": 896,
+          "top5": 2202,
+          "top5_with_operation": 915
+        },
+        "length_aux": null,
+        "forced_gold_length_not_inference": {
+          "tasks": 966,
+          "actions": 3552,
+          "correct_operation": 1576,
+          "correct_both": 671,
+          "equivalent_both": 880,
+          "ordered_actions": 345,
+          "equivalent_actions": 477,
+          "correct_stop_action": 966,
+          "stop_at_correct_position": 966,
+          "stops_early": 0,
+          "whole_ordered": 10,
+          "whole_equivalent": 25
+        },
+        "by_move": {
+          "add": {
+            "actions": 1156,
+            "verb": 464,
+            "ordered": 107,
+            "equivalent": 157
+          },
+          "subtract": {
+            "actions": 538,
+            "verb": 89,
+            "ordered": 29,
+            "equivalent": 29
+          },
+          "multiply": {
+            "actions": 1149,
+            "verb": 611,
+            "ordered": 112,
+            "equivalent": 184
+          },
+          "divide": {
+            "actions": 709,
+            "verb": 177,
+            "ordered": 60,
+            "equivalent": 60
+          }
+        }
+      }
+    ]
   }
 }

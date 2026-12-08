@@ -20,13 +20,18 @@ class JointFactor(ConstantFactor):
 
     def forward(self,tok,positions,valid,steps,*,with_joint=False):
         _,pool,actual=self.encode(tok,positions,valid)
-        bank=torch.cat((actual,self.constants.weight[None].expand(len(tok),-1,-1)),1)
+        return self.rollout(pool,actual,valid,steps,with_joint=with_joint)
+
+    def rollout(self,pool,actual,valid,steps,*,with_joint=False,stop_bias=None):
+        bank=torch.cat((actual,self.constants.weight[None].expand(len(pool),-1,-1)),1)
         visible=F.pad(valid,(0,COUNT),value=self.enabled)
         h=self.initial(pool)
         out=[]
         all_joint=[]
         for j in range(steps):
             a=self.op(h)
+            if stop_bias is not None:
+                a=torch.cat((a[:,:4],a[:,4:]+stop_bias[:,j:j+1]),-1)
             o=choice(a)
             h0=torch.cat((h,self.op_code(o)),-1)
             norm=self.before(bank)
@@ -41,7 +46,7 @@ class JointFactor(ConstantFactor):
             # indices are only for output; loss trains the full joint table.
             p=scores.amax(-1)
             i=p.argmax(-1)
-            s=scores[torch.arange(len(tok),device=tok.device),i]
+            s=scores[torch.arange(len(pool),device=pool.device),i]
             lv=torch.einsum("bk,bkd->bd",choice(p),bank)
             rv=torch.einsum("bk,bkd->bd",choice(s),bank)
             move=self.mix(torch.cat((lv,rv,o),-1))
