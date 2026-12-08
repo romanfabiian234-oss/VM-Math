@@ -37,7 +37,9 @@ def replay(plan,nums):
 def run(a):
     import torch
     from neural_gsm8k_two_step_planner import collate,choose
-    if a.version==23:
+    if a.version==24:
+        from train_neural_gsm8k_aux_v24 import load_model
+    elif a.version==23:
         from train_neural_gsm8k_balanced_v23 import load_model
     elif a.version==21:
         from train_neural_gsm8k_operand_v21 import load_model
@@ -78,13 +80,19 @@ def run(a):
             contract=bool(p is not None and (p in allowed if allowed is not None else correct))
             numeric=t==ref
             op_match=bool(p and p[1::2]==gold[1::2])
+            first_exact=bool(p and p[:3]==gold[:3])
+            first_equivalent=bool(p and p[1]==gold[1] and (first_exact or
+                (p[1] in ('+','*') and (p[0],p[2])==(gold[2],gold[0]))))
             if correct and not numeric:raise ValueError('structure canon conflated different expressions')
-            f=dict(rows=1,exact_plan=exact,structure_equivalent=correct,contract_plan=contract,checked_answer=numeric,
+            f=dict(rows=1,exact_plan=exact,structure_equivalent=correct,
+                   exact_first_calculation=first_exact,equivalent_first_calculation=first_equivalent,
+                   contract_plan=contract,checked_answer=numeric,
                    answer_only=numeric and not correct,initial_pointer=bool(p and p[0]==gold[0]),
                    physical_set=bool(p and set(p[::2])==set(gold[::2])),
                    ordered_op_pair=op_match,first_operator=bool(p and p[1]==gold[1]),second_operator=bool(p and p[3]==gold[3]),valid_prediction=bool(p and 0<=s<=127 and 0<=t<=127),
                    allocations=answer['combinations_considered'])
-            for k in ('total','family:'+r['family'],'op_pair:'+''.join(gold[1::2]),'within31' if max(fst,ref)<=31 else 'above31'):
+            for k in ('total','family:'+r['family'],'op_pair:'+''.join(gold[1::2]),
+                      'within31' if max(fst,ref)<=31 else 'above31','cue:'+str(r.get('cue_layout','not_labeled'))):
                 counts[k].update(f)
             parents[r['parent']].append((exact,correct,numeric,contract,op_match))
             details.append(dict(id=r['id'],predicted=p,exact_plan=exact,structure_equivalent=correct,contract_plan=contract,checked_answer=numeric))
@@ -103,7 +111,7 @@ def run(a):
 if __name__=='__main__':
     p=ArgumentParser(description=__doc__)
     p.add_argument('--seed',type=int,choices=(37,83),required=True)
-    p.add_argument('--version',type=int,choices=(19,20,21,23),default=19)
+    p.add_argument('--version',type=int,choices=(19,20,21,23,24),default=19)
     p.add_argument('--weights',type=Path,required=True)
     p.add_argument('--fixture',type=Path,required=True)
     p.add_argument('--fixture-sha',required=True)
