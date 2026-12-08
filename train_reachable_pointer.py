@@ -17,6 +17,19 @@ from neural_trace_corpus import annotation,mentions
 from train_constant_planner import batch,prepare
 
 
+def resume_totals(record):
+    """Counters can be restored exactly from the portable checkpoint history."""
+    h=record["history"]
+    if not h or h[-1]["step"]!=record["step"]:
+        raise ValueError("checkpoint timeline does not end at the saved step")
+    last=[h[-1]["stale_register_targets"],h[-1]["all_register_targets"]]
+    if any(type(x) is not int for x in last) or not 0<=last[0]<=last[1]:
+        raise ValueError("invalid cumulative register totals")
+    if record.get("totals",last)!=last:
+        raise ValueError("native totals disagree with timeline")
+    return last
+
+
 def run(a):
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
     before=perf_counter()
@@ -48,7 +61,7 @@ def run(a):
         r=torch.load(path,weights_only=True,map_location="cpu")
         if r["contract"]!=cfg or not 0<r["step"]<=a.steps: raise ValueError("restarted profile differs")
         opt.load_state_dict(r["optimizer"]);model.load_state_dict(r["model"])
-        first,h,totals=r["step"],r["history"],r["totals"]
+        first,h,totals=r["step"],r["history"],resume_totals(r)
     else:
         if path.exists():raise FileExistsError(path)
         first,h,totals=0,[],[0,0]
