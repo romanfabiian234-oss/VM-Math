@@ -99,7 +99,8 @@ def load_checkpoint(params):
             net=OperationTriplets(len(vocab),contract["arm"]=="enhanced",contract["triplets"]=="reconciled",
                                   d=contract.get("triplet_width",96),support=contract.get("support_route"),
                                   kind_mode=contract.get("operand_kind"),step_reading=contract.get("step_reading"),
-                                  quantity_head=bool(contract.get("typed_quantity_supervision")))
+                                  quantity_head=bool(contract.get("typed_quantity_supervision")),
+                                  rationale_head=bool(contract.get("authentic_rationale_observer")))
         elif "stop_hazard" in contract:
             from learned_stop_hazard import StopHazard
             net=StopHazard(len(vocab),contract["stop_hazard"]=="linked")
