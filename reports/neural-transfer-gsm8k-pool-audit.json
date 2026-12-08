@@ -1,0 +1,57 @@
+{
+  "cpu_seconds": 0.070075993,
+  "limitations": [
+    "Trace arithmetic and numeric token provenance only. Digit mentions are not verified semantic physical roles.",
+    "A reviewer must verify initial stock/event ordering/actor and whether raw text alone supports the target before training.",
+    "Secondary only relaxes raw digit count; the 0\u201331 bound, distinct source values and unique matching mentions still apply.",
+    "Fingerprint is sorted accepted exact texts encoded as compact UTF-8 JSON."
+  ],
+  "results": {
+    "primary_exactly_3_raw_digits": {
+      "accepted": 23,
+      "accepted_text_sha256": "4579842288a288f0fcd057d32e94a0e48be90bc8a0ba584c598a2bd8cf748c3e",
+      "exclusive_rejections_in_gate_order": {
+        "calculation_not_binary_integer_add_or_sub": 1912,
+        "final_marker_not_single_matching_integer": 10,
+        "no_unambiguous_required_prior_result_dependency": 93,
+        "not_exactly_two_marked_calculations": 5298,
+        "quantity_intermediate_or_answer_outside_0_31": 104,
+        "raw_digit_count_outside_gate": 11,
+        "source_literal_not_unique_raw_digit_mention": 1,
+        "source_literals_not_three_distinct_values": 21
+      },
+      "op_signature": {
+        "(-1, -1)": 6,
+        "(-1, 1)": 4,
+        "(1, -1)": 7,
+        "(1, 1)": 6
+      }
+    },
+    "secondary_up_to_2_distractor_digits": {
+      "accepted": 24,
+      "accepted_text_sha256": "a34f5b1d449b03ad12113e8a85e89b32d12e14bc6a2c366ba96ded0f5a958dd1",
+      "exclusive_rejections_in_gate_order": {
+        "calculation_not_binary_integer_add_or_sub": 1912,
+        "final_marker_not_single_matching_integer": 10,
+        "no_unambiguous_required_prior_result_dependency": 93,
+        "not_exactly_two_marked_calculations": 5298,
+        "quantity_intermediate_or_answer_outside_0_31": 104,
+        "raw_candidate_outside_0_31": 1,
+        "raw_digit_count_outside_gate": 8,
+        "source_literal_not_unique_raw_digit_mention": 2,
+        "source_literals_not_three_distinct_values": 21
+      },
+      "op_signature": {
+        "(-1, -1)": 6,
+        "(-1, 1)": 5,
+        "(1, -1)": 7,
+        "(1, 1)": 6
+      }
+    }
+  },
+  "source": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/train.jsonl",
+  "source_license": "https://github.com/openai/grade-school-math/blob/3101c7d5072418e28b9008a6636bde82a006892c/LICENSE",
+  "source_rows": 7473,
+  "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+  "split": "train"
+}
