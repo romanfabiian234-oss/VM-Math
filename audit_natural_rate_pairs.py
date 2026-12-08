@@ -30,7 +30,7 @@ def load(a,b,manifest):
         if sha256(blob).hexdigest()!=pin["sources"][path.name]:
             raise ValueError("natural rate shard differs from preregistered bytes")
         pairs=json.loads(blob)
-        if not isinstance(pairs,list) or len(pairs)!=12:
+        if not isinstance(pairs,list) or len(pairs)!=pin.get("pairs_per_shard",12):
             raise ValueError("unexpected independent panel size")
         for pair in pairs:
             if pair["id"] in seen or len(pair["variants"])!=2:
@@ -58,7 +58,7 @@ def load(a,b,manifest):
             if out[0][-1]!=out[1][-1] or out[0][2]==out[1][2] or out[0][1][1][0]!=out[1][1][1][0]:
                 raise ValueError("non-matched contrast")
             result.append((pair["id"],out))
-    if len(result)<20 or set(pin["excluded"])-seen or len(result)+len(pin["excluded"])!=len(seen):
+    if len(result)<pin.get("minimum_pairs",20) or set(pin["excluded"])-seen or len(result)+len(pin["excluded"])!=len(seen):
         raise ValueError("natural panel is inconsistent after predeclared exclusions")
     return result,pin
 
