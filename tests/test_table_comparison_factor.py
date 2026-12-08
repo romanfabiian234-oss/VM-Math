@@ -44,3 +44,17 @@ class TableComparisonTest(unittest.TestCase):
         self.assertTrue((np.nextafter(a,b)==b).all())
         self.assertTrue(torch.equal(y,~panel[1][4]))
         self.assertTrue(torch.equal(y,panel[3][4]))
+
+    def test_axis_alias_changes_no_gold_or_cells(self):
+        from audit_table_address_alias import make
+        p=dict(make())
+        for size in ("base","wider"):
+            distinct=p[size+":distinct"]
+            for mode in ("left_common_column","right_common_column","unrelated_collision"):
+                other=p[size+":"+mode]
+                for base,changed in zip(distinct,other):
+                    self.assertTrue(torch.equal(base[2],changed[2]))
+                    self.assertTrue(torch.equal(base[4],changed[4]))
+                    self.assertTrue(torch.equal(base[5],changed[5]))
+                    for row in changed[1]:
+                        self.assertEqual(len(torch.unique(row)),len(row))
