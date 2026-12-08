@@ -51,7 +51,7 @@ def run(a):
         raw=a.fixture.read_bytes()
         if sha256(raw).hexdigest()!=a.fixture_sha:raise ValueError('invalid sealed panel')
         pack=json.loads(raw);rows=pack['rows'] if isinstance(pack,dict) else pack
-        scope={'eligible':len(rows),'fixture_sha256':a.fixture_sha,'type':'independent_original'}
+        scope={'eligible':len(rows),'fixture_sha256':a.fixture_sha,'type':'pinned_asdiv_strict_external' if a.aggregate_only else 'independent_original'}
     else:
         from audit_gsm8k_official_test_planners import cohort
         rows,scope=cohort(a.train_source,a.test_source)
@@ -97,7 +97,7 @@ def run(a):
             for k in ('total','contains_multiply' if '*' in gold[1::2] else 'no_multiply'):
                 counts[k].update(payload)
             if neural['status']!='ok':errors[neural['reason']]+=1
-            if a.fixture:details.append(dict(id=r['id'],predicted=plan,neural_answer=answer,
+            if a.fixture and not a.aggregate_only:details.append(dict(id=r['id'],predicted=plan,neural_answer=answer,
                 learned_steps=neural['learned_steps'],math_status=neural['status'],**payload))
     if a.out.exists():raise FileExistsError(a.out)
     a.out.parent.mkdir(parents=True,exist_ok=True)
@@ -120,6 +120,7 @@ if __name__=='__main__':
     p.add_argument('--executor-sha',required=True)
     p.add_argument('--fixture',type=Path)
     p.add_argument('--fixture-sha')
+    p.add_argument('--aggregate-only',action='store_true')
     p.add_argument('--train-source',type=Path)
     p.add_argument('--test-source',type=Path)
     p.add_argument('--out',type=Path,required=True)

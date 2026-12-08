@@ -1,0 +1,87 @@
+{
+  "cpu_seconds": 0.31435906300000005,
+  "exclusive_rejections": {
+    "ambiguous_visible_digit_notation": 2,
+    "formula_operands_not_distinct": 58,
+    "inner_not_simple_binary_integer_operation": 35,
+    "not_two_binary_operations": 896,
+    "numeric_execution_bound": 10,
+    "root_right_nested_subtraction_cannot_be_left_chain": 31,
+    "separate_official_answer_mismatch": 1,
+    "source_literal_not_unique_visible_token": 3,
+    "unsupported_formula_notation": 1060,
+    "unsupported_visible_text_shape": 21
+  },
+  "gsm8k_exclusion_questions": {
+    "test": 1319,
+    "train": 7473
+  },
+  "gsm8k_sha256": {
+    "test": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "train": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+  },
+  "license_scope": "CC BY-NC; offline non-commercial evaluation only, no raw redistribution or training",
+  "limitations": [
+    "Formula structure and digit provenance do not independently validate story semantics.",
+    "Normalized overlap filters discard verbatim lexical matches, with and without digits. They do not rule out paraphrase overlap.",
+    "ASDiv previously used elsewhere in the project; this slice is not claimed globally unseen.",
+    "Up to three additional raw numeric mentions are not proven semantically irrelevant."
+  ],
+  "release": "https://github.com/chaochun/nlu-asdiv-dataset/tree/55790e5270bb91ccfa5053194b25732534696b50",
+  "results": {
+    "exact_three_digits": {
+      "accepted_text_sha256": "995b5218d28999e54aac9847be3f99b4553abf2e6ae2613f0104173b08ddbf29",
+      "op_pairs": {
+        "*+": 18,
+        "*-": 1,
+        "++": 53,
+        "+-": 23,
+        "-*": 13,
+        "-+": 27,
+        "--": 45
+      },
+      "pointer_orders": {
+        "012": 147,
+        "021": 4,
+        "102": 2,
+        "120": 13,
+        "201": 4,
+        "210": 10
+      },
+      "raw_digit_counts": {
+        "3": 180
+      },
+      "rows": 180
+    },
+    "three_to_six_digits": {
+      "accepted_text_sha256": "928f1d28d187843851e791c5a6397f79d497fdbe4f05037768ffe28a0dc54fd6",
+      "op_pairs": {
+        "*+": 19,
+        "*-": 1,
+        "++": 60,
+        "+-": 23,
+        "-*": 13,
+        "-+": 27,
+        "--": 45
+      },
+      "pointer_orders": {
+        "012": 148,
+        "021": 4,
+        "032": 1,
+        "102": 2,
+        "120": 14,
+        "123": 5,
+        "201": 4,
+        "210": 10
+      },
+      "raw_digit_counts": {
+        "3": 180,
+        "4": 8
+      },
+      "rows": 188
+    }
+  },
+  "source": "https://raw.githubusercontent.com/chaochun/nlu-asdiv-dataset/55790e5270bb91ccfa5053194b25732534696b50/dataset/ASDiv.xml",
+  "source_rows": 2305,
+  "source_sha256": "ef8904068482919ac48c8eeaaf6df344b8a308ba66d048c2d4d87eab82dc4929"
+}
