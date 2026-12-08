@@ -37,7 +37,10 @@ def replay(plan,nums):
 def run(a):
     import torch
     from neural_gsm8k_two_step_planner import collate,choose
-    if a.version==24:
+    if a.version==29:
+        from train_neural_gsm8k_value_v29 import load_model
+        from neural_gsm8k_value_grounded_v29 import collate
+    elif a.version==24:
         from train_neural_gsm8k_aux_v24 import load_model
     elif a.version==23:
         from train_neural_gsm8k_balanced_v23 import load_model
@@ -57,7 +60,9 @@ def run(a):
         raise ValueError('unexpected independent cohort')
     model,cfg=load_model(a.weights)
     if cfg['seed']!=a.seed:raise ValueError('wrong matched seed')
-    desired=cfg['model_arm'] if a.form=='matched' else 'scrambled' if cfg['model_arm']=='ordered' else 'ordered'
+    choice=cfg['model_arm']
+    flip={'ordered':'scrambled','scrambled':'ordered','actual':'remapped','remapped':'actual'}
+    desired=choice if a.form=='matched' else flip[choice]
     counts=defaultdict(Counter);parents=defaultdict(list);details=[]
     with torch.inference_mode():
         for r in rows:
@@ -111,7 +116,7 @@ def run(a):
 if __name__=='__main__':
     p=ArgumentParser(description=__doc__)
     p.add_argument('--seed',type=int,choices=(37,83),required=True)
-    p.add_argument('--version',type=int,choices=(19,20,21,23,24),default=19)
+    p.add_argument('--version',type=int,choices=(19,20,21,23,24,29),default=19)
     p.add_argument('--weights',type=Path,required=True)
     p.add_argument('--fixture',type=Path,required=True)
     p.add_argument('--fixture-sha',required=True)
