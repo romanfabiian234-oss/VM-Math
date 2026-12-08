@@ -21,7 +21,9 @@ def first_key(p):
 def run(a):
     import torch
     from neural_mixed_depth_story_v30 import collate,choose_dynamic
-    if a.model_version==46:
+    if a.model_version==49:
+        from train_neural_cross_sentence_attention_v49 import load_model
+    elif a.model_version==46:
         from train_neural_authentic_continuation_aux_v46 import load_model
     else:
         from train_neural_authentic_action_feedback_v45 import load_model
@@ -60,7 +62,8 @@ def run(a):
                        second_source=bool(valid and p[4]==gold[4]),first_and_continuation=first and continuation,
                        equivalent_plan=semantically_equal(p,gold),
                        neural_correct=response['status']=='ok' and response['answer']==answer)
-                for sub in ('total',str(r.get('continuation_change','other'))):
+                group=r.get('continuation_change',r.get('cross_context',r.get('family','other')))
+                for sub in ('total',str(group)):
                     if sub=='total' and sub==r.get('continuation_change'):raise ValueError('scope collides')
                     counts[f'{setting}:{sub}'].update(m)
                 if a.matched:
@@ -93,6 +96,6 @@ if __name__=='__main__':
     for k in ('executor-sha','fixture-sha'):p.add_argument('--'+k,required=True)
     p.add_argument('--seed',type=int,choices=(37,83),required=True)
     p.add_argument('--matched',action='store_true')
-    p.add_argument('--model-version',type=int,choices=(45,46),default=45)
+    p.add_argument('--model-version',type=int,choices=(45,46,49),default=45)
     p.add_argument('--threads',type=int,choices=(1,),default=1)
     run(p.parse_args())
