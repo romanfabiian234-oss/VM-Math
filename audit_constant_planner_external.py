@@ -185,8 +185,10 @@ if __name__=="__main__":
     probes.add_argument("--natural-numeric-pairs",action="store_true")
     p.add_argument("--division",type=Path,default=Path("checkpoints/neural-division-select37.npz"))
     p.add_argument("--spelling-slices",action="store_true")
+    p.add_argument("--threads",type=int,choices=(1,2),default=2)
+    p.add_argument("--paired-deltas",action="store_true")
     args=p.parse_args()
-    torch.set_num_threads(2)
+    torch.set_num_threads(args.threads)
     d=Ranker()
     with np.load(args.division,allow_pickle=False) as z:
         meta=json.loads(str(z["metadata"]))
@@ -210,10 +212,16 @@ if __name__=="__main__":
     t=time.perf_counter()
     cache={}
     result=[]
+    first=None
     for k in args.weights:
         model=evaluate(k,q,f,d,pairs=args.contrast or args.goal_pairs or synthetic or args.natural_numeric_pairs,
-                       with_indices=synthetic or args.spelling_slices or args.natural_numeric_pairs,arith_cache=cache)
+                       with_indices=synthetic or args.spelling_slices or args.natural_numeric_pairs or args.paired_deltas,arith_cache=cache)
         good={m:set(v) for m,v in model.pop("verified_indices",{}).items()}
+        if args.paired_deltas:
+            from neural_paired_metrics import paired_changes
+            if first is None:
+                first=good["neural"]
+            model["paired_against_first"]=paired_changes(first,good["neural"])
         if args.spelling_slices:
             with np.load(k,allow_pickle=False) as z:
                 vocab=set(z["vocab"])

@@ -58,13 +58,17 @@ def audit(a):
         net.load_state_dict({"score.weight":torch.from_numpy(z["score.weight"].copy())})
     start=time.perf_counter()
     models=[]
+    first=None
     cache={}
     for p in a.weights:
         full=evaluate(p,normal,core,net,with_indices=True,arith_cache=cache)
         no=evaluate(p,reduced,core,net,with_indices=True,arith_cache=cache)
         u=set(full.pop("verified_indices")["neural"])
         v=set(no.pop("verified_indices")["neural"])
-        models.append(dict(file=p.name,full=full,no_question=no,matched=dict(
+        if first is None:
+            first=u
+        from neural_paired_metrics import paired_changes
+        models.append(dict(file=p.name,full=full,no_question=no,paired_against_first=paired_changes(first,u),matched=dict(
            n=len(matched),full=len(u&matched),no_question=len(v&matched),
            gained_with_question=len((u-v)&matched),lost_with_question=len((v-u)&matched)),
            identical_body_all_correct=sum(set(g)<=u for g in contrast)))
@@ -78,6 +82,7 @@ if __name__=="__main__":
     p.add_argument("weights",nargs="+",type=Path)
     p.add_argument("--arithmetic",type=Path,default=Path("checkpoints/neural-digit37-pairs.npz"))
     p.add_argument("--division",type=Path,default=Path("checkpoints/neural-division-select37.npz"))
+    p.add_argument("--threads",type=int,choices=(1,2),default=2)
     a=p.parse_args()
-    torch.set_num_threads(2)
+    torch.set_num_threads(a.threads)
     print(json.dumps(audit(a),indent=2))
