@@ -9,7 +9,7 @@ from train_constant_planner import COUNT
 
 
 class OperationTriplets(JointFactor):
-    def __init__(self,v,enabled,fusion,d=96,*,support=None,kind_mode=None,step_reading=None):
+    def __init__(self,v,enabled,fusion,d=96,*,support=None,kind_mode=None,step_reading=None,quantity_head=False):
         if d not in (96,128):
             raise ValueError("unregistered hidden width")
         super().__init__(v,enabled,d=d)
@@ -37,6 +37,9 @@ class OperationTriplets(JointFactor):
             self.step_key=nn.Linear(d,d,bias=False)
             self.step_value=nn.Linear(d,d,bias=False)
             self.step_read_gain=nn.Parameter(torch.tensor(0.))
+        if quantity_head:
+            from learned_quantity_supervision import QuantityHead
+            self.unit_head=QuantityHead(d)
         self.register_buffer("possible",torch.eye(5)[:4],persistent=False)
 
     def planner_context(self,tok,positions,valid):
@@ -48,14 +51,17 @@ class OperationTriplets(JointFactor):
             return pool,actual,support,(self.step_key(states),self.step_value(states),tok.ne(0))
         return pool,actual,support
 
-    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False,with_support=False,first_action=None,anchored=None,with_kind=False):
+    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False,with_support=False,first_action=None,anchored=None,with_kind=False,with_unit_states=False):
         return self.rollout_context(self.planner_context(tok,positions,valid),valid,steps,
                                     with_joint=with_joint,with_cube=with_cube,with_support=with_support,
-                                    first_action=first_action,anchored=anchored,with_kind=with_kind)
+                                    first_action=first_action,anchored=anchored,with_kind=with_kind,
+                                    with_unit_states=with_unit_states)
 
     def rollout_context(self,context,valid,steps,*,with_joint=False,with_cube=False,with_support=False,
                         first_action=None,cached_first=None,anchored=None,first_cube_only=False,with_kind=False,
-                        capture_steps=(),resume=None):
+                        capture_steps=(),resume=None,with_unit_states=False):
+        if with_unit_states and (not hasattr(self,"unit_head") or resume is not None or cached_first is not None):
+            raise ValueError("unit features require the dedicated uncached observer")
         memory=None
         if self.step_reading:
             pool,actual,support,memory=context
@@ -98,6 +104,7 @@ class OperationTriplets(JointFactor):
         cases=[]
         cubes=[]
         kinds=[]
+        units=[]
         ids=torch.arange(len(pool),device=pool.device)
         if first_action is not None:
             forced_op,forced_l,forced_r=first_action.unbind(-1)
@@ -183,6 +190,8 @@ class OperationTriplets(JointFactor):
                 one=F.one_hot(label.clamp(0,4),num_classes=5).to(dtype=h.dtype)
                 action=torch.where(anchor[:,None],one,action)
             h,bank,visible=advance(h,bank,visible,lv,rv,action)
+            if with_unit_states:
+                units.append(bank[:,-1])
             pad=steps-j
             output.append((op,F.pad(p,(0,pad),value=-1e4),F.pad(q,(0,pad),value=-1e4)))
             if with_joint:
@@ -204,6 +213,8 @@ class OperationTriplets(JointFactor):
             result=(*result,support)
         if capture_steps:
             result=(*result,snapshots)
+        if with_unit_states:
+            result=(*result,(actual,torch.stack(units,1)))
         return result
 
 
