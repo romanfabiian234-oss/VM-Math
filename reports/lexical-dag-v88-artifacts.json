@@ -1,0 +1,333 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "exact",
+        "--seed",
+        "37",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-fit-exact-37"
+      ],
+      "command": "train_neural_dag_lexicon_v88.py",
+      "cpu_s": 28.106034249,
+      "job": "lexical-dag-v88-fit-exact-37",
+      "optimizer": {
+        "path": "checkpoints/lexical-dag-v88-fit-exact-37-step450-optimizer.npz",
+        "sha256": "f1dd84e6321f6eaa484f7b3b712bb802109679d4b730fb654f09e7f8b2a7ad34",
+        "size": 636992
+      },
+      "queue_peak_rss_mib": 291,
+      "queue_wall_s": 30.312600891993497,
+      "receipt": "reports/lexical-dag-v88-fit-exact-37.json.gz",
+      "receipt_sha256": "492c6a13d862660aaacd02f9b7e24959ca99e00258184e65e7770d7cc9c5d03c",
+      "weights": {
+        "path": "checkpoints/lexical-dag-v88-fit-exact-37-step450-weights.npz",
+        "sha256": "99f4265b72234d9e51fcc54a9de723dcb4025178e32f98d707f29f7fd13020c4",
+        "size": 331018
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "exact",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/lexical-dag-v88-fit-exact-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_lexicon_v88_independent.json",
+        "--fixture-sha",
+        "f5694cfddba67de6821b0064045df9ef621dedf37ff9558d16186618451f71b6",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-fresh-exact-37/result.json"
+      ],
+      "command": "audit_dag_lexicon_v88.py",
+      "cpu_s": 0.22907956899999982,
+      "job": "lexical-dag-v88-fresh-exact-37",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.9210219399974449,
+      "receipt": "reports/lexical-dag-v88-fresh-exact-37.json.gz",
+      "receipt_sha256": "98b65c416f033dc84a69c5aaea240ad0ac754344f10d0a599e6314f36ee86388"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "exact",
+        "--seed",
+        "37",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/lexical-dag-v88-fit-exact-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-official-exact-37/result.json"
+      ],
+      "command": "audit_dag_lexicon_v88.py",
+      "cpu_s": 0.783365463,
+      "job": "lexical-dag-v88-official-exact-37",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 2.2576980070007266,
+      "receipt": "reports/lexical-dag-v88-official-exact-37.json.gz",
+      "receipt_sha256": "b60a4164d41bacaa8bfec95d0c04be0db4107153a7f4cb68f79264bf5da094cf"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "hash",
+        "--seed",
+        "37",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-fit-hash-37"
+      ],
+      "command": "train_neural_dag_lexicon_v88.py",
+      "cpu_s": 23.58702007,
+      "job": "lexical-dag-v88-fit-hash-37",
+      "optimizer": {
+        "path": "checkpoints/lexical-dag-v88-fit-hash-37-step450-optimizer.npz",
+        "sha256": "cfd5d5f47e4cb5248aa3132661a76dc1cec865d998bd7ded93ee8a68643a2769",
+        "size": 572775
+      },
+      "queue_peak_rss_mib": 291,
+      "queue_wall_s": 25.28112713599694,
+      "receipt": "reports/lexical-dag-v88-fit-hash-37.json.gz",
+      "receipt_sha256": "6185ada4674f688416837df39f83d51295d0f06979b0df13531abf69e00f914d",
+      "weights": {
+        "path": "checkpoints/lexical-dag-v88-fit-hash-37-step450-weights.npz",
+        "sha256": "545df71a547f762debc435aefe69bbf78fec05d36bf10f7516d3381773cf8bc4",
+        "size": 331080
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "hash",
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/lexical-dag-v88-fit-hash-37/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_lexicon_v88_independent.json",
+        "--fixture-sha",
+        "f5694cfddba67de6821b0064045df9ef621dedf37ff9558d16186618451f71b6",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-fresh-hash-37/result.json"
+      ],
+      "command": "audit_dag_lexicon_v88.py",
+      "cpu_s": 0.24403114599999998,
+      "job": "lexical-dag-v88-fresh-hash-37",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.9121392520028166,
+      "receipt": "reports/lexical-dag-v88-fresh-hash-37.json.gz",
+      "receipt_sha256": "84c2ba93151c7b8441c9bfdd45eeaed3fd51fe68fcbc5ebf59b5ee10208083ed"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "hash",
+        "--seed",
+        "37",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/lexical-dag-v88-fit-hash-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-official-hash-37/result.json"
+      ],
+      "command": "audit_dag_lexicon_v88.py",
+      "cpu_s": 0.7332258710000001,
+      "job": "lexical-dag-v88-official-hash-37",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 2.2583869869995397,
+      "receipt": "reports/lexical-dag-v88-official-hash-37.json.gz",
+      "receipt_sha256": "aad648a038dd111b606c6e07766cf07670103cac9d9fb73f8d13284088fb79d4"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "exact",
+        "--seed",
+        "83",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-fit-exact-83"
+      ],
+      "command": "train_neural_dag_lexicon_v88.py",
+      "cpu_s": 28.198854606999998,
+      "job": "lexical-dag-v88-fit-exact-83",
+      "optimizer": {
+        "path": "checkpoints/lexical-dag-v88-fit-exact-83-step450-optimizer.npz",
+        "sha256": "056a05eb9984482659e197ab0e3624da202071576af2b04094f4eba54b120b63",
+        "size": 636914
+      },
+      "queue_peak_rss_mib": 292,
+      "queue_wall_s": 30.319943909998983,
+      "receipt": "reports/lexical-dag-v88-fit-exact-83.json.gz",
+      "receipt_sha256": "345cceeb6543ff7202c286885f1694d795bfa362753aceb96dba71bdfdc29411",
+      "weights": {
+        "path": "checkpoints/lexical-dag-v88-fit-exact-83-step450-weights.npz",
+        "sha256": "723c5cc581bdc5dbc508e7831ebb7b53afbc57aa42340643df9af23184b38388",
+        "size": 330991
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "exact",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/lexical-dag-v88-fit-exact-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_lexicon_v88_independent.json",
+        "--fixture-sha",
+        "f5694cfddba67de6821b0064045df9ef621dedf37ff9558d16186618451f71b6",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-fresh-exact-83/result.json"
+      ],
+      "command": "audit_dag_lexicon_v88.py",
+      "cpu_s": 0.240387597,
+      "job": "lexical-dag-v88-fresh-exact-83",
+      "queue_peak_rss_mib": 212,
+      "queue_wall_s": 1.9073912909952924,
+      "receipt": "reports/lexical-dag-v88-fresh-exact-83.json.gz",
+      "receipt_sha256": "9ef5d712b71fbdc71e77a49fdef4a5c900ea2d969f096dd2f8d503dc7c6dfe9f"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "exact",
+        "--seed",
+        "83",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/lexical-dag-v88-fit-exact-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-official-exact-83/result.json"
+      ],
+      "command": "audit_dag_lexicon_v88.py",
+      "cpu_s": 0.9374491710000001,
+      "job": "lexical-dag-v88-official-exact-83",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 2.6171409280068474,
+      "receipt": "reports/lexical-dag-v88-official-exact-83.json.gz",
+      "receipt_sha256": "3df2ca70075a8815af0e11ec9633c57f8c896e8f47f69b88d15faffe55a62798"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "hash",
+        "--seed",
+        "83",
+        "--steps",
+        "450",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-fit-hash-83"
+      ],
+      "command": "train_neural_dag_lexicon_v88.py",
+      "cpu_s": 23.886991569,
+      "job": "lexical-dag-v88-fit-hash-83",
+      "optimizer": {
+        "path": "checkpoints/lexical-dag-v88-fit-hash-83-step450-optimizer.npz",
+        "sha256": "9a004a89cd58140a1f807db6b6956bc424c8edcaa04417732b3b204d263101d9",
+        "size": 572602
+      },
+      "queue_peak_rss_mib": 292,
+      "queue_wall_s": 25.670106677003787,
+      "receipt": "reports/lexical-dag-v88-fit-hash-83.json.gz",
+      "receipt_sha256": "927086709fb19825589fe350c74972b09d816aef1a93968febf26306bd0c57c4",
+      "weights": {
+        "path": "checkpoints/lexical-dag-v88-fit-hash-83-step450-weights.npz",
+        "sha256": "b69268c30bcd3f5f91aa560faa1cf156c6783f821ff3431e49c07bcec21cf63d",
+        "size": 331046
+      }
+    },
+    {
+      "arguments": [
+        "--arm",
+        "hash",
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/lexical-dag-v88-fit-hash-83/weights.npz",
+        "--fixture",
+        "tests/fixtures/vm_dag_lexicon_v88_independent.json",
+        "--fixture-sha",
+        "f5694cfddba67de6821b0064045df9ef621dedf37ff9558d16186618451f71b6",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-fresh-hash-83/result.json"
+      ],
+      "command": "audit_dag_lexicon_v88.py",
+      "cpu_s": 0.2370108019999999,
+      "job": "lexical-dag-v88-fresh-hash-83",
+      "queue_peak_rss_mib": 213,
+      "queue_wall_s": 1.908828457002528,
+      "receipt": "reports/lexical-dag-v88-fresh-hash-83.json.gz",
+      "receipt_sha256": "22a28ad7494d6ba8a7bc887c0d4ed4259e5c3412e4089b36eb3d8937556ddb13"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "hash",
+        "--seed",
+        "83",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/lexical-dag-v88-fit-hash-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-official-hash-83/result.json"
+      ],
+      "command": "audit_dag_lexicon_v88.py",
+      "cpu_s": 0.749825009,
+      "job": "lexical-dag-v88-official-hash-83",
+      "queue_peak_rss_mib": 222,
+      "queue_wall_s": 2.305248322998523,
+      "receipt": "reports/lexical-dag-v88-official-hash-83.json.gz",
+      "receipt_sha256": "20c19f472b62b867c5e8f85e89431a2b1fe7a470ce88071defd63375e81d466e"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "lexical-dag-v88",
+        "--arms",
+        "exact",
+        "hash",
+        "--out",
+        "../vm-math-neural-state/lexical-dag-v88-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.3357723049999999,
+      "job": "lexical-dag-v88-checkpoint-verify",
+      "queue_peak_rss_mib": 207,
+      "queue_wall_s": 1.9185626380058238,
+      "receipt": "reports/lexical-dag-v88-checkpoint-verify.json.gz",
+      "receipt_sha256": "76e89502c7406f7a3acad63c123b267dbe773a71c9ea9ef313927256ad7435ca"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}

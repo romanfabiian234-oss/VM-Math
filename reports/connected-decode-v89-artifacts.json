@@ -1,0 +1,84 @@
+{
+  "entries": [
+    {
+      "job": "connected-decode-v89-fresh-37",
+      "report": "reports/connected-decode-v89-fresh-37.json.gz",
+      "sha256": "25e47aee052f319cef9883758dce05cafdb402d9d778113702d0bb9d125f86ca",
+      "cpu_s": 0.47757983300000006,
+      "queue_wall_s": 2.3206749620003393,
+      "queue_peak_rss_mib": 214,
+      "args": [
+        "--seed",
+        "37",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/grounded-dag-v79-fit-neutral-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/connected-decode-v89-fresh-37/result.json",
+        "--fixture",
+        "tests/fixtures/vm_dag_lexicon_v88_independent.json",
+        "--fixture-sha",
+        "f5694cfddba67de6821b0064045df9ef621dedf37ff9558d16186618451f71b6"
+      ]
+    },
+    {
+      "job": "connected-decode-v89-official-37",
+      "report": "reports/connected-decode-v89-official-37.json.gz",
+      "sha256": "c00a6a948ff7310f8df8cd696e72fabc6c9f2f8f8bfb50315be080b9d7e11027",
+      "cpu_s": 1.3382043460000002,
+      "queue_wall_s": 3.0131929100025445,
+      "queue_peak_rss_mib": 222,
+      "args": [
+        "--seed",
+        "37",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/grounded-dag-v79-fit-neutral-37/weights.npz",
+        "--out",
+        "../vm-math-neural-state/connected-decode-v89-official-37/result.json"
+      ]
+    },
+    {
+      "job": "connected-decode-v89-fresh-83",
+      "report": "reports/connected-decode-v89-fresh-83.json.gz",
+      "sha256": "2821ce7b47117ee0d1645fe01b017d69f06bf2bfd3d8f7cc241851c883ff37c9",
+      "cpu_s": 0.38814352099999994,
+      "queue_wall_s": 2.2945485189993633,
+      "queue_peak_rss_mib": 214,
+      "args": [
+        "--seed",
+        "83",
+        "--cohort",
+        "fresh",
+        "--weights",
+        "../vm-math-neural-state/grounded-dag-v79-fit-neutral-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/connected-decode-v89-fresh-83/result.json",
+        "--fixture",
+        "tests/fixtures/vm_dag_lexicon_v88_independent.json",
+        "--fixture-sha",
+        "f5694cfddba67de6821b0064045df9ef621dedf37ff9558d16186618451f71b6"
+      ]
+    },
+    {
+      "job": "connected-decode-v89-official-83",
+      "report": "reports/connected-decode-v89-official-83.json.gz",
+      "sha256": "8114af5b60628b53acd0a999b4b37228c3a1b599889af87b0bdaced467d88e4a",
+      "cpu_s": 1.218339071,
+      "queue_wall_s": 2.9558345080004074,
+      "queue_peak_rss_mib": 223,
+      "args": [
+        "--seed",
+        "83",
+        "--cohort",
+        "official",
+        "--weights",
+        "../vm-math-neural-state/grounded-dag-v79-fit-neutral-83/weights.npz",
+        "--out",
+        "../vm-math-neural-state/connected-decode-v89-official-83/result.json"
+      ]
+    }
+  ]
+}
