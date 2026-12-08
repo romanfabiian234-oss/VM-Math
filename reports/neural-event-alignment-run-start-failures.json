@@ -1,0 +1,80 @@
+{
+  "attempts": [
+    {
+      "job": "neural-event-alignment-v1-pooled-37",
+      "status": "failed",
+      "exit": 1,
+      "wall_seconds": 2.838974653997866,
+      "error": "NameError: name 'sha256' is not defined",
+      "completed_updates": 0
+    },
+    {
+      "job": "neural-event-alignment-v1-pooled-37-v2",
+      "status": "failed",
+      "exit": 1,
+      "wall_seconds": 2.8339724140023463,
+      "error": "NameError: name 'nn' is not defined. Did you mean: 'np'?",
+      "completed_updates": 0
+    },
+    {
+      "job": "neural-event-alignment-v1-pooled-83",
+      "status": "failed",
+      "exit": 1,
+      "wall_seconds": 3.194849810002779,
+      "error": "NameError: name 'sha256' is not defined",
+      "completed_updates": 0
+    },
+    {
+      "job": "neural-event-alignment-v1-pooled-83-v2",
+      "status": "failed",
+      "exit": 1,
+      "wall_seconds": 3.1957499260024633,
+      "error": "NameError: name 'nn' is not defined. Did you mean: 'np'?",
+      "completed_updates": 0
+    },
+    {
+      "job": "neural-event-alignment-v1-aligned-37",
+      "status": "failed",
+      "exit": 1,
+      "wall_seconds": 3.5606239900007495,
+      "error": "NameError: name 'sha256' is not defined",
+      "completed_updates": 0
+    },
+    {
+      "job": "neural-event-alignment-v1-aligned-37-v2",
+      "status": "failed",
+      "exit": 1,
+      "wall_seconds": 3.1886545160014066,
+      "error": "NameError: name 'nn' is not defined. Did you mean: 'np'?",
+      "completed_updates": 0
+    },
+    {
+      "job": "neural-event-alignment-v1-aligned-83",
+      "status": "failed",
+      "exit": 1,
+      "wall_seconds": 3.5617564779968234,
+      "error": "NameError: name 'sha256' is not defined",
+      "completed_updates": 0
+    },
+    {
+      "job": "neural-event-alignment-v1-aligned-83-v2",
+      "status": "failed",
+      "exit": 1,
+      "wall_seconds": 3.1874534689995926,
+      "error": "NameError: name 'nn' is not defined. Did you mean: 'np'?",
+      "completed_updates": 0
+    }
+  ],
+  "repair": "added explicit dependency imports, checked symbol resolution, ran end-to-end CLI on synthetic smoke before admission",
+  "smoke": {
+    "steps": 1,
+    "checkpoint_readback": {
+      "optimizer_exact": true,
+      "public_exact": true,
+      "step": 1,
+      "weights_exact": true
+    },
+    "cpu_seconds": 0.06621361799999992,
+    "not_quality_evidence": true
+  }
+}
