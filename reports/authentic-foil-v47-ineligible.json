@@ -1,0 +1,72 @@
+{
+  "config": {
+    "arm": "active",
+    "code_sha256": "16b5b1e8412f40124b18a4a8586699b0a49a6a119cbbb98ba3eee5e5c76295c3",
+    "parents": 216,
+    "resume_requested": false,
+    "seed": 37,
+    "steps": 650,
+    "threads": 1
+  },
+  "gates": {
+    "allowed_visible_counts": [
+      4,
+      5
+    ],
+    "deficits": {
+      "per_second_operator": {
+        "*": 8,
+        "+": 5,
+        "-": 8
+      },
+      "rows": 45
+    },
+    "minimum_per_second_operator": 8,
+    "minimum_rows": 48,
+    "passed": false
+  },
+  "intended_recipe": {
+    "added_depth_pointer_weight": 0.25,
+    "added_operator_weight": 0.0,
+    "additional_examples_per_update": 8,
+    "backbone": "linked V45",
+    "base_objective": "identical V46",
+    "class_draws": "3/3/2 rotating",
+    "same_rows_and_losses_except_aux_gradient": true
+  },
+  "model_initialized": false,
+  "optimizer_steps": 0,
+  "results": {
+    "by_second_operator": {
+      "*": 0,
+      "+": 3,
+      "-": 0
+    },
+    "by_visible_count": {
+      "4": 3,
+      "5": 0
+    },
+    "cohort_sha256": "a2740173b95b930c86560451ae6cc5135e8cd15a84e3d3214e3401c378d68bf6",
+    "eligible_rows": 3,
+    "overlap": {
+      "V41_first_pair_train": {
+        "id_match_sha256": "8e1be81f2b2993eed3be79e4cf8126dbbd8312796827d568d7c1157b290ee17c",
+        "id_matches": 3,
+        "identical_text_matches": 3,
+        "text_match_ids_sha256": "8e1be81f2b2993eed3be79e4cf8126dbbd8312796827d568d7c1157b290ee17c"
+      },
+      "V46_second_step_train": {
+        "id_match_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "id_matches": 0,
+        "identical_text_matches": 0,
+        "text_match_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    }
+  },
+  "schema": "vm-neural-authentic-foil-aux-v47",
+  "snapshots_written": 0,
+  "source_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+  "source_split": "official TRAIN only",
+  "status": "blocked_insufficient_original_train_foils",
+  "weights_written": false
+}

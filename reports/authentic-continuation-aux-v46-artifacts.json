@@ -1,0 +1,401 @@
+{
+  "entries": [
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-fit-active-37"
+      ],
+      "command": "train_neural_authentic_continuation_aux_v46.py",
+      "cpu_s": 72.69818586000001,
+      "intermediate_step300": {
+        "path": "checkpoints/authentic-continuation-aux-v46-fit-active-37-step300-weights.npz",
+        "sha256": "f7663c5000f293b182c3c0555760cbfd82aa67bf780c417720a619902a1e8ea5",
+        "size": 314762
+      },
+      "job": "authentic-continuation-aux-v46-fit-active-37",
+      "optimizer": {
+        "path": "checkpoints/authentic-continuation-aux-v46-fit-active-37-step650-optimizer.npz",
+        "sha256": "80b353ad10eb875a77e526db9601c4ec19eb01bdf3fc3ebc42798013d22784ab",
+        "size": 601942
+      },
+      "queue_peak_rss_mib": 311,
+      "queue_wall_s": 75.21354323600826,
+      "receipt": "reports/authentic-continuation-aux-v46-fit-active-37.json.gz",
+      "receipt_sha256": "33e60fb5008b1967e38e4955b105d70a502bd02b068db07a70ca10f77eed5789",
+      "weights": {
+        "path": "checkpoints/authentic-continuation-aux-v46-fit-active-37-step650-weights.npz",
+        "sha256": "ff4ff08ec056e9d04fd451639dc070ae67e3274f39cd765006863da7db15a36b",
+        "size": 314791
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_continuation_aux_v46_independent.json",
+        "--fixture-sha",
+        "b40775fe0d8e5553245dad16d41749a80234a691e41d0a0bfcd9be321c0adb21",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-audit-blind-active-37/result.json",
+        "--matched",
+        "--model-version",
+        "46"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.7101307800000001,
+      "job": "authentic-continuation-aux-v46-audit-blind-active-37",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.928340611004387,
+      "receipt": "reports/authentic-continuation-aux-v46-audit-blind-active-37.json.gz",
+      "receipt_sha256": "1a707b5858b0f28db54acd142c5d7c013a001004f5dff1e7158f3ba94ae684c4"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-fit-active-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_action_feedback_v45_independent.json",
+        "--fixture-sha",
+        "cf0338a3a1841f1cb1a30a42bda846cfc5692569b29a9de0510bbdd4fd031f0a",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-audit-prior-active-37/result.json",
+        "--matched",
+        "--model-version",
+        "46"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.595509397,
+      "job": "authentic-continuation-aux-v46-audit-prior-active-37",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.207300433990895,
+      "receipt": "reports/authentic-continuation-aux-v46-audit-prior-active-37.json.gz",
+      "receipt_sha256": "933ef789134e1a00e44d3a5d9c9423e7d1fdad310960e4845f7c7bd17ee29ebe"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "active",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-fit-active-83"
+      ],
+      "command": "train_neural_authentic_continuation_aux_v46.py",
+      "cpu_s": 72.011775123,
+      "intermediate_step300": {
+        "path": "checkpoints/authentic-continuation-aux-v46-fit-active-83-step300-weights.npz",
+        "sha256": "d3bde7e9a56d62e99ffd24330a1db5ad9f0ee3248e3b84a02cd04ee7026e81df",
+        "size": 314728
+      },
+      "job": "authentic-continuation-aux-v46-fit-active-83",
+      "optimizer": {
+        "path": "checkpoints/authentic-continuation-aux-v46-fit-active-83-step650-optimizer.npz",
+        "sha256": "c977e93cb237b1939eef8a801581a67bc52434693de3844b2b2fe895ce08e649",
+        "size": 601508
+      },
+      "queue_peak_rss_mib": 310,
+      "queue_wall_s": 74.44972910400247,
+      "receipt": "reports/authentic-continuation-aux-v46-fit-active-83.json.gz",
+      "receipt_sha256": "3c333996854ab20c19b81a2e0f4ddbf3fe449d9b3a0971b677055635d60875ae",
+      "weights": {
+        "path": "checkpoints/authentic-continuation-aux-v46-fit-active-83-step650-weights.npz",
+        "sha256": "3b0604a2da8f691e20a3a8ae2595a02cc6e130698e21920c5aacfb30693323d4",
+        "size": 314736
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_continuation_aux_v46_independent.json",
+        "--fixture-sha",
+        "b40775fe0d8e5553245dad16d41749a80234a691e41d0a0bfcd9be321c0adb21",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-audit-blind-active-83/result.json",
+        "--matched",
+        "--model-version",
+        "46"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.713859413,
+      "job": "authentic-continuation-aux-v46-audit-blind-active-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.9210395669942955,
+      "receipt": "reports/authentic-continuation-aux-v46-audit-blind-active-83.json.gz",
+      "receipt_sha256": "c7a2ece6de9e828aeeabd373f1e5b98da8ba04e2c3825dd957c00802335dcfb4"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-fit-active-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_action_feedback_v45_independent.json",
+        "--fixture-sha",
+        "cf0338a3a1841f1cb1a30a42bda846cfc5692569b29a9de0510bbdd4fd031f0a",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-audit-prior-active-83/result.json",
+        "--matched",
+        "--model-version",
+        "46"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.7312818909999999,
+      "job": "authentic-continuation-aux-v46-audit-prior-active-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.585025698004756,
+      "receipt": "reports/authentic-continuation-aux-v46-audit-prior-active-83.json.gz",
+      "receipt_sha256": "58e76bb4eef7d5fa7ea3a78c8d167b4c58d886e756c700d517b60ecba852ed7c"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "37",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-fit-detached-37"
+      ],
+      "command": "train_neural_authentic_continuation_aux_v46.py",
+      "cpu_s": 72.70448398399999,
+      "intermediate_step300": {
+        "path": "checkpoints/authentic-continuation-aux-v46-fit-detached-37-step300-weights.npz",
+        "sha256": "f9cb8433c9fce34a6f25ad616c9df7a7583ee390893cb3f77532e0bb0c3411b7",
+        "size": 314733
+      },
+      "job": "authentic-continuation-aux-v46-fit-detached-37",
+      "optimizer": {
+        "path": "checkpoints/authentic-continuation-aux-v46-fit-detached-37-step650-optimizer.npz",
+        "sha256": "4919cac10edf078217cfdf5a8696e2b445f6af4a69d1c61ac1380cb7edfcde8d",
+        "size": 596583
+      },
+      "queue_peak_rss_mib": 312,
+      "queue_wall_s": 74.8892047489935,
+      "receipt": "reports/authentic-continuation-aux-v46-fit-detached-37.json.gz",
+      "receipt_sha256": "d1d1d66012cc500f47d2866519901507a23d771beff2fa12f704f2ed6ee0bd64",
+      "weights": {
+        "path": "checkpoints/authentic-continuation-aux-v46-fit-detached-37-step650-weights.npz",
+        "sha256": "dd4d27ad443d502fdb3a60f48e075633711ad2966efa6df8c30fb4937bedf03a",
+        "size": 314811
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_continuation_aux_v46_independent.json",
+        "--fixture-sha",
+        "b40775fe0d8e5553245dad16d41749a80234a691e41d0a0bfcd9be321c0adb21",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-audit-blind-detached-37/result.json",
+        "--matched",
+        "--model-version",
+        "46"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.7893828,
+      "job": "authentic-continuation-aux-v46-audit-blind-detached-37",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.5282814809906995,
+      "receipt": "reports/authentic-continuation-aux-v46-audit-blind-detached-37.json.gz",
+      "receipt_sha256": "f0c429b8d402fa0e5fd13d36e85548899290792e36b46b26d7869fd82a8bb179"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "37",
+        "--weights",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-fit-detached-37/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit37-pairs.npz",
+        "--executor-sha",
+        "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+        "--fixture",
+        "tests/fixtures/vm_authentic_action_feedback_v45_independent.json",
+        "--fixture-sha",
+        "cf0338a3a1841f1cb1a30a42bda846cfc5692569b29a9de0510bbdd4fd031f0a",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-audit-prior-detached-37/result.json",
+        "--matched",
+        "--model-version",
+        "46"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.6843177839999999,
+      "job": "authentic-continuation-aux-v46-audit-prior-detached-37",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.5068903770006727,
+      "receipt": "reports/authentic-continuation-aux-v46-audit-prior-detached-37.json.gz",
+      "receipt_sha256": "01e582fe69b1aa641800c19d563b6758053e7be805db298d189cac58ba9af5ca"
+    },
+    {
+      "arguments": [
+        "--arm",
+        "detached",
+        "--seed",
+        "83",
+        "--source",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--parents",
+        "216",
+        "--steps",
+        "650",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-fit-detached-83"
+      ],
+      "command": "train_neural_authentic_continuation_aux_v46.py",
+      "cpu_s": 71.70097104599999,
+      "intermediate_step300": {
+        "path": "checkpoints/authentic-continuation-aux-v46-fit-detached-83-step300-weights.npz",
+        "sha256": "3a93df9235a383af6fb5342d05fa8045ddbe110cc50fe76b7c6a89907911556a",
+        "size": 314711
+      },
+      "job": "authentic-continuation-aux-v46-fit-detached-83",
+      "optimizer": {
+        "path": "checkpoints/authentic-continuation-aux-v46-fit-detached-83-step650-optimizer.npz",
+        "sha256": "43925ab2b434c9484f1c57587bbe5b3567aa6439bdeb7c70c56c4b0bfb3e52e0",
+        "size": 596771
+      },
+      "queue_peak_rss_mib": 311,
+      "queue_wall_s": 74.09789463499328,
+      "receipt": "reports/authentic-continuation-aux-v46-fit-detached-83.json.gz",
+      "receipt_sha256": "74973e5ff0127f483a04f4c1902dc0c4c7d49d7a8340e4b6e03a2fa84ca2dffd",
+      "weights": {
+        "path": "checkpoints/authentic-continuation-aux-v46-fit-detached-83-step650-weights.npz",
+        "sha256": "5113b3d42042fec92f128bd75a54de9d51bc0e365d3091f5e59eaebbccba82ce",
+        "size": 314761
+      }
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_continuation_aux_v46_independent.json",
+        "--fixture-sha",
+        "b40775fe0d8e5553245dad16d41749a80234a691e41d0a0bfcd9be321c0adb21",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-audit-blind-detached-83/result.json",
+        "--matched",
+        "--model-version",
+        "46"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.6549565389999998,
+      "job": "authentic-continuation-aux-v46-audit-blind-detached-83",
+      "queue_peak_rss_mib": 215,
+      "queue_wall_s": 2.5600707749981666,
+      "receipt": "reports/authentic-continuation-aux-v46-audit-blind-detached-83.json.gz",
+      "receipt_sha256": "076abee65a1be2aadd9deaffdaf7453d741566408965495a86514c38a0bd977a"
+    },
+    {
+      "arguments": [
+        "--seed",
+        "83",
+        "--weights",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-fit-detached-83/weights.npz",
+        "--executor",
+        "checkpoints/neural-digit83-pairs.npz",
+        "--executor-sha",
+        "3fff11e5ce532d0eef8cbb8cb6189431c00b833234e032de9ec28e476a393d56",
+        "--fixture",
+        "tests/fixtures/vm_authentic_action_feedback_v45_independent.json",
+        "--fixture-sha",
+        "cf0338a3a1841f1cb1a30a42bda846cfc5692569b29a9de0510bbdd4fd031f0a",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-audit-prior-detached-83/result.json",
+        "--matched",
+        "--model-version",
+        "46"
+      ],
+      "command": "audit_authentic_action_feedback_v45.py",
+      "cpu_s": 0.717671709,
+      "job": "authentic-continuation-aux-v46-audit-prior-detached-83",
+      "queue_peak_rss_mib": 214,
+      "queue_wall_s": 2.536157643000479,
+      "receipt": "reports/authentic-continuation-aux-v46-audit-prior-detached-83.json.gz",
+      "receipt_sha256": "a24fefd55ac6af864ff55b288e9dbaf32862504658ef6a73e95fd02e6e3dedd5"
+    },
+    {
+      "arguments": [
+        "--root",
+        "../vm-math-neural-state",
+        "--name",
+        "authentic-continuation-aux-v46",
+        "--arms",
+        "active",
+        "detached",
+        "--out",
+        "../vm-math-neural-state/authentic-continuation-aux-v46-checkpoint-verify/result.json"
+      ],
+      "command": "verify_neural_event_edge_checkpoints.py",
+      "cpu_s": 0.38218653699999994,
+      "job": "authentic-continuation-aux-v46-checkpoint-verify",
+      "queue_peak_rss_mib": 209,
+      "queue_wall_s": 2.5978631610050797,
+      "receipt": "reports/authentic-continuation-aux-v46-checkpoint-verify.json.gz",
+      "receipt_sha256": "e2f38702408548858984706e5faf3abc7c08f27a115e21945208d4d5f273e025"
+    }
+  ],
+  "scope": "VM-Math, original data only"
+}
