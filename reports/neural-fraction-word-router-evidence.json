@@ -1,0 +1,478 @@
+{
+  "neural-fraction-word-router-v1-37-context": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "context",
+      "steps": 850,
+      "params": 20549,
+      "vocab_sha256": "ca21efd90abbff9cb168acf417c5fea2c16d6ada625144ce205468acdc022d0e",
+      "init_sha256": "119fe4260494b398fb3423b7cc432e50cf70567dfa414d66f704a0d5f0a50c80"
+    },
+    "results": {
+      "familiar": {
+        "n": 768,
+        "full": 768,
+        "kind": 768,
+        "subtraction_n": 256,
+        "subtraction_ordered": 256,
+        "reject_n": 256,
+        "reject_correct": 256,
+        "both_twins": null,
+        "seal": {
+          "n": 768,
+          "input": "5a57dc52e41cb14f7b9d19abd87248d1b1a28ede60548d4fdffa86d636a06e4a",
+          "labels": "e5a6c8853b61ea81b6746f7bf062baf46d258010eb87020297fc38a68b438858"
+        }
+      },
+      "new_grammar": {
+        "n": 768,
+        "full": 176,
+        "kind": 301,
+        "subtraction_n": 256,
+        "subtraction_ordered": 131,
+        "reject_n": 256,
+        "reject_correct": 45,
+        "both_twins": null,
+        "seal": {
+          "n": 768,
+          "input": "b9874fe2810bffcff7197a2783813307db67c296aa429126b7f02b9b066ab1a5",
+          "labels": "3d42b31592da765e9f880d8e89b48d7170d6a82497ba7222c30e5ef51344f4fc"
+        }
+      },
+      "reversed_twins": {
+        "n": 384,
+        "full": 169,
+        "kind": 384,
+        "subtraction_n": 384,
+        "subtraction_ordered": 169,
+        "reject_n": 0,
+        "reject_correct": 0,
+        "both_twins": 0,
+        "seal": {
+          "n": 384,
+          "input": "f4d01b7140ce3050ec4a2093d4f879b6a196a7e9058699fc03bd09721225f114",
+          "labels": "a14b7e1f4d56c0bf481eed76912c8a9d3095a63fc53c04ec65a5708bf8811210"
+        }
+      }
+    },
+    "weights_sha256": "cacb6c768ad719b53558f408bf3c4b30945ff658c92eb6e24704fb22094ab9da",
+    "history": [
+      {
+        "step": 85,
+        "kind": 0.024518288671970367,
+        "roles": 0.2833424210548401
+      },
+      {
+        "step": 170,
+        "kind": 0.004783775191754103,
+        "roles": 0.17757579684257507
+      },
+      {
+        "step": 255,
+        "kind": 0.0021098603028804064,
+        "roles": 0.007192816585302353
+      },
+      {
+        "step": 340,
+        "kind": 0.0011687653604894876,
+        "roles": 0.0029337829910218716
+      },
+      {
+        "step": 425,
+        "kind": 0.0008362832595594227,
+        "roles": 0.0008781751967035234
+      },
+      {
+        "step": 510,
+        "kind": 0.0006687187706120312,
+        "roles": 0.0007577447686344385
+      },
+      {
+        "step": 595,
+        "kind": 0.0005147613119333982,
+        "roles": 0.000501383503433317
+      },
+      {
+        "step": 680,
+        "kind": 0.0003634259628597647,
+        "roles": 0.0004312060191296041
+      },
+      {
+        "step": 765,
+        "kind": 0.0003353809006512165,
+        "roles": 0.00016930687706917524
+      },
+      {
+        "step": 850,
+        "kind": 0.00025968693080358207,
+        "roles": 0.00022551993606612086
+      }
+    ],
+    "wall_seconds": 17.239514377994055,
+    "cpu_seconds": 34.393384896,
+    "checkpoint": {
+      "model": "neural-fraction-word-router-v1-37-context-step850.npz",
+      "optimizer": "neural-fraction-word-router-v1-37-context-step850.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "100318e4d102bc9c6c47e0fcb7df808e380bb4a40b55080a2c3179f2ff89f52b"
+    }
+  },
+  "neural-fraction-word-router-v1-37-global": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "arm": "global",
+      "steps": 850,
+      "params": 20549,
+      "vocab_sha256": "ca21efd90abbff9cb168acf417c5fea2c16d6ada625144ce205468acdc022d0e",
+      "init_sha256": "119fe4260494b398fb3423b7cc432e50cf70567dfa414d66f704a0d5f0a50c80"
+    },
+    "results": {
+      "familiar": {
+        "n": 768,
+        "full": 669,
+        "kind": 768,
+        "subtraction_n": 256,
+        "subtraction_ordered": 157,
+        "reject_n": 256,
+        "reject_correct": 256,
+        "both_twins": null,
+        "seal": {
+          "n": 768,
+          "input": "5a57dc52e41cb14f7b9d19abd87248d1b1a28ede60548d4fdffa86d636a06e4a",
+          "labels": "e5a6c8853b61ea81b6746f7bf062baf46d258010eb87020297fc38a68b438858"
+        }
+      },
+      "new_grammar": {
+        "n": 768,
+        "full": 149,
+        "kind": 281,
+        "subtraction_n": 256,
+        "subtraction_ordered": 124,
+        "reject_n": 256,
+        "reject_correct": 25,
+        "both_twins": null,
+        "seal": {
+          "n": 768,
+          "input": "b9874fe2810bffcff7197a2783813307db67c296aa429126b7f02b9b066ab1a5",
+          "labels": "3d42b31592da765e9f880d8e89b48d7170d6a82497ba7222c30e5ef51344f4fc"
+        }
+      },
+      "reversed_twins": {
+        "n": 384,
+        "full": 192,
+        "kind": 384,
+        "subtraction_n": 384,
+        "subtraction_ordered": 192,
+        "reject_n": 0,
+        "reject_correct": 0,
+        "both_twins": 0,
+        "seal": {
+          "n": 384,
+          "input": "f4d01b7140ce3050ec4a2093d4f879b6a196a7e9058699fc03bd09721225f114",
+          "labels": "a14b7e1f4d56c0bf481eed76912c8a9d3095a63fc53c04ec65a5708bf8811210"
+        }
+      }
+    },
+    "weights_sha256": "bf7b8498155edb8b89b71acc57dfa3c497ebb16f670c2e3b16c162457e03d28e",
+    "history": [
+      {
+        "step": 85,
+        "kind": 0.04332948103547096,
+        "roles": 0.30541354417800903
+      },
+      {
+        "step": 170,
+        "kind": 0.0036157090216875076,
+        "roles": 0.32346516847610474
+      },
+      {
+        "step": 255,
+        "kind": 0.001924886368215084,
+        "roles": 0.2673038840293884
+      },
+      {
+        "step": 340,
+        "kind": 0.0010529294377192855,
+        "roles": 0.2965754270553589
+      },
+      {
+        "step": 425,
+        "kind": 0.0008581755682826042,
+        "roles": 0.23906747996807098
+      },
+      {
+        "step": 510,
+        "kind": 0.11779665946960449,
+        "roles": 0.27917855978012085
+      },
+      {
+        "step": 595,
+        "kind": 0.016853900626301765,
+        "roles": 0.31417086720466614
+      },
+      {
+        "step": 680,
+        "kind": 0.0005358133348636329,
+        "roles": 0.23782822489738464
+      },
+      {
+        "step": 765,
+        "kind": 0.0003694886981975287,
+        "roles": 0.2522549033164978
+      },
+      {
+        "step": 850,
+        "kind": 0.00036633596755564213,
+        "roles": 0.247248575091362
+      }
+    ],
+    "wall_seconds": 16.104505148003227,
+    "cpu_seconds": 32.092933615,
+    "checkpoint": {
+      "model": "neural-fraction-word-router-v1-37-global-step850.npz",
+      "optimizer": "neural-fraction-word-router-v1-37-global-step850.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "cae0fe4fdf6eda0c4a0e4a6c18afe25bc69a39d315b2fe2704ae28cc2869dce8"
+    }
+  },
+  "neural-fraction-word-router-v1-83-context": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "context",
+      "steps": 850,
+      "params": 20549,
+      "vocab_sha256": "ca21efd90abbff9cb168acf417c5fea2c16d6ada625144ce205468acdc022d0e",
+      "init_sha256": "c90cdfbd388ba36eefe1a4fc59aa8504792f1726965ff35683a76dbb478b697e"
+    },
+    "results": {
+      "familiar": {
+        "n": 768,
+        "full": 768,
+        "kind": 768,
+        "subtraction_n": 256,
+        "subtraction_ordered": 256,
+        "reject_n": 256,
+        "reject_correct": 256,
+        "both_twins": null,
+        "seal": {
+          "n": 768,
+          "input": "5a57dc52e41cb14f7b9d19abd87248d1b1a28ede60548d4fdffa86d636a06e4a",
+          "labels": "e5a6c8853b61ea81b6746f7bf062baf46d258010eb87020297fc38a68b438858"
+        }
+      },
+      "new_grammar": {
+        "n": 768,
+        "full": 121,
+        "kind": 256,
+        "subtraction_n": 256,
+        "subtraction_ordered": 121,
+        "reject_n": 256,
+        "reject_correct": 0,
+        "both_twins": null,
+        "seal": {
+          "n": 768,
+          "input": "b9874fe2810bffcff7197a2783813307db67c296aa429126b7f02b9b066ab1a5",
+          "labels": "3d42b31592da765e9f880d8e89b48d7170d6a82497ba7222c30e5ef51344f4fc"
+        }
+      },
+      "reversed_twins": {
+        "n": 384,
+        "full": 192,
+        "kind": 384,
+        "subtraction_n": 384,
+        "subtraction_ordered": 192,
+        "reject_n": 0,
+        "reject_correct": 0,
+        "both_twins": 0,
+        "seal": {
+          "n": 384,
+          "input": "f4d01b7140ce3050ec4a2093d4f879b6a196a7e9058699fc03bd09721225f114",
+          "labels": "a14b7e1f4d56c0bf481eed76912c8a9d3095a63fc53c04ec65a5708bf8811210"
+        }
+      }
+    },
+    "weights_sha256": "b0acdb70f71444bdbecd33b6f4f2fece67ead1fee1d63e4d1d88fadda09ddf91",
+    "history": [
+      {
+        "step": 85,
+        "kind": 0.4088094234466553,
+        "roles": 0.260730117559433
+      },
+      {
+        "step": 170,
+        "kind": 0.0043878513388335705,
+        "roles": 0.19539609551429749
+      },
+      {
+        "step": 255,
+        "kind": 0.002019304083660245,
+        "roles": 0.006190897431224585
+      },
+      {
+        "step": 340,
+        "kind": 0.0011936313239857554,
+        "roles": 0.0019474923610687256
+      },
+      {
+        "step": 425,
+        "kind": 0.0007134571787901223,
+        "roles": 0.0009807125898078084
+      },
+      {
+        "step": 510,
+        "kind": 0.0005377692868933082,
+        "roles": 0.0005832464667037129
+      },
+      {
+        "step": 595,
+        "kind": 0.00046042632311582565,
+        "roles": 0.0006041880697011948
+      },
+      {
+        "step": 680,
+        "kind": 0.00039526226464658976,
+        "roles": 0.0002945096348412335
+      },
+      {
+        "step": 765,
+        "kind": 0.00027496792608872056,
+        "roles": 0.0001477328478358686
+      },
+      {
+        "step": 850,
+        "kind": 0.00021787242440041155,
+        "roles": 0.00019821416935883462
+      }
+    ],
+    "wall_seconds": 17.292151859001024,
+    "cpu_seconds": 34.411355803000006,
+    "checkpoint": {
+      "model": "neural-fraction-word-router-v1-83-context-step850.npz",
+      "optimizer": "neural-fraction-word-router-v1-83-context-step850.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "40f14645de8267342013a956ae37322a50421b74a439f9d6f0fad5b86cc52fa0"
+    }
+  },
+  "neural-fraction-word-router-v1-83-global": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "arm": "global",
+      "steps": 850,
+      "params": 20549,
+      "vocab_sha256": "ca21efd90abbff9cb168acf417c5fea2c16d6ada625144ce205468acdc022d0e",
+      "init_sha256": "c90cdfbd388ba36eefe1a4fc59aa8504792f1726965ff35683a76dbb478b697e"
+    },
+    "results": {
+      "familiar": {
+        "n": 768,
+        "full": 669,
+        "kind": 768,
+        "subtraction_n": 256,
+        "subtraction_ordered": 157,
+        "reject_n": 256,
+        "reject_correct": 256,
+        "both_twins": null,
+        "seal": {
+          "n": 768,
+          "input": "5a57dc52e41cb14f7b9d19abd87248d1b1a28ede60548d4fdffa86d636a06e4a",
+          "labels": "e5a6c8853b61ea81b6746f7bf062baf46d258010eb87020297fc38a68b438858"
+        }
+      },
+      "new_grammar": {
+        "n": 768,
+        "full": 124,
+        "kind": 256,
+        "subtraction_n": 256,
+        "subtraction_ordered": 124,
+        "reject_n": 256,
+        "reject_correct": 0,
+        "both_twins": null,
+        "seal": {
+          "n": 768,
+          "input": "b9874fe2810bffcff7197a2783813307db67c296aa429126b7f02b9b066ab1a5",
+          "labels": "3d42b31592da765e9f880d8e89b48d7170d6a82497ba7222c30e5ef51344f4fc"
+        }
+      },
+      "reversed_twins": {
+        "n": 384,
+        "full": 192,
+        "kind": 384,
+        "subtraction_n": 384,
+        "subtraction_ordered": 192,
+        "reject_n": 0,
+        "reject_correct": 0,
+        "both_twins": 0,
+        "seal": {
+          "n": 384,
+          "input": "f4d01b7140ce3050ec4a2093d4f879b6a196a7e9058699fc03bd09721225f114",
+          "labels": "a14b7e1f4d56c0bf481eed76912c8a9d3095a63fc53c04ec65a5708bf8811210"
+        }
+      }
+    },
+    "weights_sha256": "8b79777a9a7764cc0b1c8a95fd0c1eba81d51b9e968cceb6af34db5e1c4c4aef",
+    "history": [
+      {
+        "step": 85,
+        "kind": 0.3611867427825928,
+        "roles": 0.2593388259410858
+      },
+      {
+        "step": 170,
+        "kind": 0.003961529117077589,
+        "roles": 0.2949984073638916
+      },
+      {
+        "step": 255,
+        "kind": 0.0018724828260019422,
+        "roles": 0.27305281162261963
+      },
+      {
+        "step": 340,
+        "kind": 0.0010521527146920562,
+        "roles": 0.30039963126182556
+      },
+      {
+        "step": 425,
+        "kind": 0.0006949584931135178,
+        "roles": 0.3129015266895294
+      },
+      {
+        "step": 510,
+        "kind": 0.0005260059260763228,
+        "roles": 0.3428785800933838
+      },
+      {
+        "step": 595,
+        "kind": 0.00041343923658132553,
+        "roles": 0.3366748094558716
+      },
+      {
+        "step": 680,
+        "kind": 0.00038092091563157737,
+        "roles": 0.28076937794685364
+      },
+      {
+        "step": 765,
+        "kind": 0.0003259993391111493,
+        "roles": 0.2356211096048355
+      },
+      {
+        "step": 850,
+        "kind": 0.0002278181491419673,
+        "roles": 0.3004373610019684
+      }
+    ],
+    "wall_seconds": 17.057806129996607,
+    "cpu_seconds": 33.998146177,
+    "checkpoint": {
+      "model": "neural-fraction-word-router-v1-83-global-step850.npz",
+      "optimizer": "neural-fraction-word-router-v1-83-global-step850.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "0a4a2299dd1d12533ccd6fcab99668dd06ac339d069c3742f87af68343736372"
+    }
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "input_sha256": "09d6a2ea36a072a90294223c855bd906b2e66e5c57d28a9adfc00b68cca659a1",
+  "label_sha256": "d8f8b1aef0e552bcd060890abf640bf91ae6460d210d5e240d0192a9034a8859",
+  "source_groups": 4,
+  "answers": {
+    "37-context": {
+      "n": 8,
+      "full": 2,
+      "valid_correct": 2,
+      "rejections_correct": 0,
+      "cases": [
+        {
+          "id": "C01",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "25/24",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C02",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "25/24",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "subtract",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C03",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-31/2",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C04",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "69/8",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-L11"
+        },
+        {
+          "id": "C05",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "1/6",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C06",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-11/10",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C07",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "51/8",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C08",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-5/12",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G5-U6-L12"
+        }
+      ]
+    },
+    "37-global": {
+      "n": 8,
+      "full": 0,
+      "valid_correct": 0,
+      "rejections_correct": 0,
+      "cases": [
+        {
+          "id": "C01",
+          "operation": "subtract",
+          "roles": [
+            1,
+            1
+          ],
+          "result": null,
+          "status": "same_operand",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C02",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-25/24",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C03",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-31/2",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C04",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-69/8",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-L11"
+        },
+        {
+          "id": "C05",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-1/6",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C06",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-11/10",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C07",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "51/8",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C08",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-5/12",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G5-U6-L12"
+        }
+      ]
+    },
+    "83-context": {
+      "n": 8,
+      "full": 3,
+      "valid_correct": 3,
+      "rejections_correct": 0,
+      "cases": [
+        {
+          "id": "C01",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "25/24",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C02",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "25/24",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "subtract",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C03",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "31/2",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C04",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "69/8",
+          "status": "ok",
+          "correct": true,
+          "correct_roles": true,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-L11"
+        },
+        {
+          "id": "C05",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "1/6",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C06",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-11/10",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C07",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "51/8",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C08",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-5/12",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G5-U6-L12"
+        }
+      ]
+    },
+    "83-global": {
+      "n": 8,
+      "full": 0,
+      "valid_correct": 0,
+      "rejections_correct": 0,
+      "cases": [
+        {
+          "id": "C01",
+          "operation": "subtract",
+          "roles": [
+            0,
+            1
+          ],
+          "result": "25/24",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C02",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-25/24",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G5-U6-Practice-B5"
+        },
+        {
+          "id": "C03",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-31/2",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C04",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-69/8",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "subtract",
+          "source_group": "G4-U3-L11"
+        },
+        {
+          "id": "C05",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-1/6",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C06",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-11/10",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "add",
+          "source_group": "G5-U6-L12"
+        },
+        {
+          "id": "C07",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "51/8",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G4-U3-Practice"
+        },
+        {
+          "id": "C08",
+          "operation": "subtract",
+          "roles": [
+            1,
+            0
+          ],
+          "result": "-5/12",
+          "status": "ok",
+          "correct": false,
+          "correct_roles": false,
+          "gold_op": "reject",
+          "source_group": "G5-U6-L12"
+        }
+      ]
+    }
+  }
+}

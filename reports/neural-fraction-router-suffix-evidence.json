@@ -1,0 +1,867 @@
+{
+  "scaffold_fixture": "Explain or show your reasoning.",
+  "no_refit": true,
+  "outcomes": {
+    "37-context": {
+      "synthetic": {
+        "new_instances": {
+          "bare": {
+            "n": 768,
+            "full": 768,
+            "kind": 768,
+            "subtraction_n": 256,
+            "subtraction_ordered": 256,
+            "reject_n": 256,
+            "reject_correct": 256,
+            "both_twins": null,
+            "unknown": 90,
+            "total_tokens": 17589,
+            "op_predicted": [
+              256,
+              256,
+              256
+            ],
+            "seal": {
+              "n": 768,
+              "input": "9d6dae393a51985ae3a94c1a708c0721d8d0f0975a3777bcb59c260aaf9ba520",
+              "labels": "a5f539c38253f422c2c4a322305f8c2907866fcea7833d97a9d4d2f523c4cc18"
+            }
+          },
+          "scaffold": {
+            "n": 768,
+            "full": 366,
+            "kind": 484,
+            "subtraction_n": 256,
+            "subtraction_ordered": 138,
+            "reject_n": 256,
+            "reject_correct": 228,
+            "both_twins": null,
+            "unknown": 3930,
+            "total_tokens": 22197,
+            "op_predicted": [
+              0,
+              529,
+              239
+            ],
+            "seal": {
+              "n": 768,
+              "input": "e587dfd500505ad3ce3636faf1037665a42d98390cdf7b73272d49132c05c0da",
+              "labels": "a5f539c38253f422c2c4a322305f8c2907866fcea7833d97a9d4d2f523c4cc18"
+            }
+          }
+        },
+        "unfamiliar_form": {
+          "bare": {
+            "n": 768,
+            "full": 165,
+            "kind": 304,
+            "subtraction_n": 256,
+            "subtraction_ordered": 117,
+            "reject_n": 256,
+            "reject_correct": 48,
+            "both_twins": null,
+            "unknown": 9889,
+            "total_tokens": 26032,
+            "op_predicted": [
+              0,
+              668,
+              100
+            ],
+            "seal": {
+              "n": 768,
+              "input": "89bbc76dac5043848eaffa168942956b8d6e64e121279ef9cab24bed3bf5d408",
+              "labels": "9e9a993f22deebddda2e6b87c8ab2b09d807c10eb44f1c49f3f133db3a2f77a4"
+            }
+          },
+          "scaffold": {
+            "n": 768,
+            "full": 133,
+            "kind": 256,
+            "subtraction_n": 256,
+            "subtraction_ordered": 133,
+            "reject_n": 256,
+            "reject_correct": 0,
+            "both_twins": null,
+            "unknown": 13729,
+            "total_tokens": 30640,
+            "op_predicted": [
+              0,
+              768,
+              0
+            ],
+            "seal": {
+              "n": 768,
+              "input": "a3fc50f8c66cc9d079af0e56e6bc749b61fb2b2e97ec885c53246ff1a86bc872",
+              "labels": "9e9a993f22deebddda2e6b87c8ab2b09d807c10eb44f1c49f3f133db3a2f77a4"
+            }
+          }
+        }
+      },
+      "author_diagnostic": {
+        "n": 8,
+        "full": 3,
+        "valid_correct": 3,
+        "rejections_correct": 0,
+        "cases": [
+          {
+            "id": "C01",
+            "operation": "add",
+            "roles": [
+              0,
+              1
+            ],
+            "result": "199/24",
+            "status": "ok",
+            "correct": true,
+            "correct_roles": true,
+            "gold_op": "add",
+            "source_group": "G5-U6-Practice-B5"
+          },
+          {
+            "id": "C02",
+            "operation": "subtract",
+            "roles": [
+              0,
+              1
+            ],
+            "result": "25/24",
+            "status": "ok",
+            "correct": true,
+            "correct_roles": true,
+            "gold_op": "subtract",
+            "source_group": "G5-U6-Practice-B5"
+          },
+          {
+            "id": "C03",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-31/2",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "subtract",
+            "source_group": "G4-U3-Practice"
+          },
+          {
+            "id": "C04",
+            "operation": "subtract",
+            "roles": [
+              0,
+              1
+            ],
+            "result": "69/8",
+            "status": "ok",
+            "correct": true,
+            "correct_roles": true,
+            "gold_op": "subtract",
+            "source_group": "G4-U3-L11"
+          },
+          {
+            "id": "C05",
+            "operation": "subtract",
+            "roles": [
+              0,
+              1
+            ],
+            "result": "1/6",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "add",
+            "source_group": "G5-U6-L12"
+          },
+          {
+            "id": "C06",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-11/10",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "add",
+            "source_group": "G5-U6-L12"
+          },
+          {
+            "id": "C07",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "51/8",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "reject",
+            "source_group": "G4-U3-Practice"
+          },
+          {
+            "id": "C08",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-5/12",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "reject",
+            "source_group": "G5-U6-L12"
+          }
+        ]
+      }
+    },
+    "37-global": {
+      "synthetic": {
+        "new_instances": {
+          "bare": {
+            "n": 768,
+            "full": 651,
+            "kind": 768,
+            "subtraction_n": 256,
+            "subtraction_ordered": 139,
+            "reject_n": 256,
+            "reject_correct": 256,
+            "both_twins": null,
+            "unknown": 90,
+            "total_tokens": 17589,
+            "op_predicted": [
+              256,
+              256,
+              256
+            ],
+            "seal": {
+              "n": 768,
+              "input": "9d6dae393a51985ae3a94c1a708c0721d8d0f0975a3777bcb59c260aaf9ba520",
+              "labels": "a5f539c38253f422c2c4a322305f8c2907866fcea7833d97a9d4d2f523c4cc18"
+            }
+          },
+          "scaffold": {
+            "n": 768,
+            "full": 96,
+            "kind": 256,
+            "subtraction_n": 256,
+            "subtraction_ordered": 96,
+            "reject_n": 256,
+            "reject_correct": 0,
+            "both_twins": null,
+            "unknown": 3930,
+            "total_tokens": 22197,
+            "op_predicted": [
+              0,
+              768,
+              0
+            ],
+            "seal": {
+              "n": 768,
+              "input": "e587dfd500505ad3ce3636faf1037665a42d98390cdf7b73272d49132c05c0da",
+              "labels": "a5f539c38253f422c2c4a322305f8c2907866fcea7833d97a9d4d2f523c4cc18"
+            }
+          }
+        },
+        "unfamiliar_form": {
+          "bare": {
+            "n": 768,
+            "full": 162,
+            "kind": 287,
+            "subtraction_n": 256,
+            "subtraction_ordered": 131,
+            "reject_n": 256,
+            "reject_correct": 31,
+            "both_twins": null,
+            "unknown": 9889,
+            "total_tokens": 26032,
+            "op_predicted": [
+              0,
+              685,
+              83
+            ],
+            "seal": {
+              "n": 768,
+              "input": "89bbc76dac5043848eaffa168942956b8d6e64e121279ef9cab24bed3bf5d408",
+              "labels": "9e9a993f22deebddda2e6b87c8ab2b09d807c10eb44f1c49f3f133db3a2f77a4"
+            }
+          },
+          "scaffold": {
+            "n": 768,
+            "full": 110,
+            "kind": 256,
+            "subtraction_n": 256,
+            "subtraction_ordered": 110,
+            "reject_n": 256,
+            "reject_correct": 0,
+            "both_twins": null,
+            "unknown": 13729,
+            "total_tokens": 30640,
+            "op_predicted": [
+              0,
+              768,
+              0
+            ],
+            "seal": {
+              "n": 768,
+              "input": "a3fc50f8c66cc9d079af0e56e6bc749b61fb2b2e97ec885c53246ff1a86bc872",
+              "labels": "9e9a993f22deebddda2e6b87c8ab2b09d807c10eb44f1c49f3f133db3a2f77a4"
+            }
+          }
+        }
+      },
+      "author_diagnostic": {
+        "n": 8,
+        "full": 1,
+        "valid_correct": 1,
+        "rejections_correct": 0,
+        "cases": [
+          {
+            "id": "C01",
+            "operation": "add",
+            "roles": [
+              0,
+              1
+            ],
+            "result": "199/24",
+            "status": "ok",
+            "correct": true,
+            "correct_roles": true,
+            "gold_op": "add",
+            "source_group": "G5-U6-Practice-B5"
+          },
+          {
+            "id": "C02",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-25/24",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "subtract",
+            "source_group": "G5-U6-Practice-B5"
+          },
+          {
+            "id": "C03",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-31/2",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "subtract",
+            "source_group": "G4-U3-Practice"
+          },
+          {
+            "id": "C04",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-69/8",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "subtract",
+            "source_group": "G4-U3-L11"
+          },
+          {
+            "id": "C05",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-1/6",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "add",
+            "source_group": "G5-U6-L12"
+          },
+          {
+            "id": "C06",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-11/10",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "add",
+            "source_group": "G5-U6-L12"
+          },
+          {
+            "id": "C07",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "51/8",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "reject",
+            "source_group": "G4-U3-Practice"
+          },
+          {
+            "id": "C08",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-5/12",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "reject",
+            "source_group": "G5-U6-L12"
+          }
+        ]
+      }
+    },
+    "83-context": {
+      "synthetic": {
+        "new_instances": {
+          "bare": {
+            "n": 768,
+            "full": 768,
+            "kind": 768,
+            "subtraction_n": 256,
+            "subtraction_ordered": 256,
+            "reject_n": 256,
+            "reject_correct": 256,
+            "both_twins": null,
+            "unknown": 90,
+            "total_tokens": 17589,
+            "op_predicted": [
+              256,
+              256,
+              256
+            ],
+            "seal": {
+              "n": 768,
+              "input": "9d6dae393a51985ae3a94c1a708c0721d8d0f0975a3777bcb59c260aaf9ba520",
+              "labels": "a5f539c38253f422c2c4a322305f8c2907866fcea7833d97a9d4d2f523c4cc18"
+            }
+          },
+          "scaffold": {
+            "n": 768,
+            "full": 256,
+            "kind": 256,
+            "subtraction_n": 256,
+            "subtraction_ordered": 256,
+            "reject_n": 256,
+            "reject_correct": 0,
+            "both_twins": null,
+            "unknown": 3930,
+            "total_tokens": 22197,
+            "op_predicted": [
+              0,
+              768,
+              0
+            ],
+            "seal": {
+              "n": 768,
+              "input": "e587dfd500505ad3ce3636faf1037665a42d98390cdf7b73272d49132c05c0da",
+              "labels": "a5f539c38253f422c2c4a322305f8c2907866fcea7833d97a9d4d2f523c4cc18"
+            }
+          }
+        },
+        "unfamiliar_form": {
+          "bare": {
+            "n": 768,
+            "full": 132,
+            "kind": 256,
+            "subtraction_n": 256,
+            "subtraction_ordered": 132,
+            "reject_n": 256,
+            "reject_correct": 0,
+            "both_twins": null,
+            "unknown": 9889,
+            "total_tokens": 26032,
+            "op_predicted": [
+              0,
+              768,
+              0
+            ],
+            "seal": {
+              "n": 768,
+              "input": "89bbc76dac5043848eaffa168942956b8d6e64e121279ef9cab24bed3bf5d408",
+              "labels": "9e9a993f22deebddda2e6b87c8ab2b09d807c10eb44f1c49f3f133db3a2f77a4"
+            }
+          },
+          "scaffold": {
+            "n": 768,
+            "full": 132,
+            "kind": 256,
+            "subtraction_n": 256,
+            "subtraction_ordered": 132,
+            "reject_n": 256,
+            "reject_correct": 0,
+            "both_twins": null,
+            "unknown": 13729,
+            "total_tokens": 30640,
+            "op_predicted": [
+              0,
+              768,
+              0
+            ],
+            "seal": {
+              "n": 768,
+              "input": "a3fc50f8c66cc9d079af0e56e6bc749b61fb2b2e97ec885c53246ff1a86bc872",
+              "labels": "9e9a993f22deebddda2e6b87c8ab2b09d807c10eb44f1c49f3f133db3a2f77a4"
+            }
+          }
+        }
+      },
+      "author_diagnostic": {
+        "n": 8,
+        "full": 4,
+        "valid_correct": 4,
+        "rejections_correct": 0,
+        "cases": [
+          {
+            "id": "C01",
+            "operation": "add",
+            "roles": [
+              0,
+              1
+            ],
+            "result": "199/24",
+            "status": "ok",
+            "correct": true,
+            "correct_roles": true,
+            "gold_op": "add",
+            "source_group": "G5-U6-Practice-B5"
+          },
+          {
+            "id": "C02",
+            "operation": "subtract",
+            "roles": [
+              0,
+              1
+            ],
+            "result": "25/24",
+            "status": "ok",
+            "correct": true,
+            "correct_roles": true,
+            "gold_op": "subtract",
+            "source_group": "G5-U6-Practice-B5"
+          },
+          {
+            "id": "C03",
+            "operation": "subtract",
+            "roles": [
+              0,
+              1
+            ],
+            "result": "31/2",
+            "status": "ok",
+            "correct": true,
+            "correct_roles": true,
+            "gold_op": "subtract",
+            "source_group": "G4-U3-Practice"
+          },
+          {
+            "id": "C04",
+            "operation": "subtract",
+            "roles": [
+              0,
+              1
+            ],
+            "result": "69/8",
+            "status": "ok",
+            "correct": true,
+            "correct_roles": true,
+            "gold_op": "subtract",
+            "source_group": "G4-U3-L11"
+          },
+          {
+            "id": "C05",
+            "operation": "subtract",
+            "roles": [
+              0,
+              1
+            ],
+            "result": "1/6",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "add",
+            "source_group": "G5-U6-L12"
+          },
+          {
+            "id": "C06",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-11/10",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "add",
+            "source_group": "G5-U6-L12"
+          },
+          {
+            "id": "C07",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "51/8",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "reject",
+            "source_group": "G4-U3-Practice"
+          },
+          {
+            "id": "C08",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-5/12",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "reject",
+            "source_group": "G5-U6-L12"
+          }
+        ]
+      }
+    },
+    "83-global": {
+      "synthetic": {
+        "new_instances": {
+          "bare": {
+            "n": 768,
+            "full": 651,
+            "kind": 768,
+            "subtraction_n": 256,
+            "subtraction_ordered": 139,
+            "reject_n": 256,
+            "reject_correct": 256,
+            "both_twins": null,
+            "unknown": 90,
+            "total_tokens": 17589,
+            "op_predicted": [
+              256,
+              256,
+              256
+            ],
+            "seal": {
+              "n": 768,
+              "input": "9d6dae393a51985ae3a94c1a708c0721d8d0f0975a3777bcb59c260aaf9ba520",
+              "labels": "a5f539c38253f422c2c4a322305f8c2907866fcea7833d97a9d4d2f523c4cc18"
+            }
+          },
+          "scaffold": {
+            "n": 768,
+            "full": 139,
+            "kind": 256,
+            "subtraction_n": 256,
+            "subtraction_ordered": 139,
+            "reject_n": 256,
+            "reject_correct": 0,
+            "both_twins": null,
+            "unknown": 3930,
+            "total_tokens": 22197,
+            "op_predicted": [
+              0,
+              768,
+              0
+            ],
+            "seal": {
+              "n": 768,
+              "input": "e587dfd500505ad3ce3636faf1037665a42d98390cdf7b73272d49132c05c0da",
+              "labels": "a5f539c38253f422c2c4a322305f8c2907866fcea7833d97a9d4d2f523c4cc18"
+            }
+          }
+        },
+        "unfamiliar_form": {
+          "bare": {
+            "n": 768,
+            "full": 131,
+            "kind": 256,
+            "subtraction_n": 256,
+            "subtraction_ordered": 131,
+            "reject_n": 256,
+            "reject_correct": 0,
+            "both_twins": null,
+            "unknown": 9889,
+            "total_tokens": 26032,
+            "op_predicted": [
+              0,
+              768,
+              0
+            ],
+            "seal": {
+              "n": 768,
+              "input": "89bbc76dac5043848eaffa168942956b8d6e64e121279ef9cab24bed3bf5d408",
+              "labels": "9e9a993f22deebddda2e6b87c8ab2b09d807c10eb44f1c49f3f133db3a2f77a4"
+            }
+          },
+          "scaffold": {
+            "n": 768,
+            "full": 110,
+            "kind": 256,
+            "subtraction_n": 256,
+            "subtraction_ordered": 110,
+            "reject_n": 256,
+            "reject_correct": 0,
+            "both_twins": null,
+            "unknown": 13729,
+            "total_tokens": 30640,
+            "op_predicted": [
+              0,
+              768,
+              0
+            ],
+            "seal": {
+              "n": 768,
+              "input": "a3fc50f8c66cc9d079af0e56e6bc749b61fb2b2e97ec885c53246ff1a86bc872",
+              "labels": "9e9a993f22deebddda2e6b87c8ab2b09d807c10eb44f1c49f3f133db3a2f77a4"
+            }
+          }
+        }
+      },
+      "author_diagnostic": {
+        "n": 8,
+        "full": 0,
+        "valid_correct": 0,
+        "rejections_correct": 0,
+        "cases": [
+          {
+            "id": "C01",
+            "operation": "reject",
+            "roles": null,
+            "result": null,
+            "status": "rejected",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "add",
+            "source_group": "G5-U6-Practice-B5"
+          },
+          {
+            "id": "C02",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-25/24",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "subtract",
+            "source_group": "G5-U6-Practice-B5"
+          },
+          {
+            "id": "C03",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-31/2",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "subtract",
+            "source_group": "G4-U3-Practice"
+          },
+          {
+            "id": "C04",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-69/8",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "subtract",
+            "source_group": "G4-U3-L11"
+          },
+          {
+            "id": "C05",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-1/6",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "add",
+            "source_group": "G5-U6-L12"
+          },
+          {
+            "id": "C06",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-11/10",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "add",
+            "source_group": "G5-U6-L12"
+          },
+          {
+            "id": "C07",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "51/8",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "reject",
+            "source_group": "G4-U3-Practice"
+          },
+          {
+            "id": "C08",
+            "operation": "subtract",
+            "roles": [
+              1,
+              0
+            ],
+            "result": "-5/12",
+            "status": "ok",
+            "correct": false,
+            "correct_roles": false,
+            "gold_op": "reject",
+            "source_group": "G5-U6-L12"
+          }
+        ]
+      }
+    }
+  }
+}
