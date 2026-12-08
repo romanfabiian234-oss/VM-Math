@@ -36,7 +36,7 @@ def run(a):
             cur=data["full"]; p={}
             for arm,d0 in data.items():
                 t=d0["results"]["total"]
-                if t["positive"]!=48 or t["rows"]!=52 or len(d0["parents"])!=24:raise ValueError("sealed goal case counts changed")
+                if t["positive"]!=a.expected_positive or t["rows"]!=a.expected_rows or len(d0["parents"])!=a.expected_pairs:raise ValueError("sealed goal case counts changed")
                 p[arm]=dict(rows=t["rows"],exact=t["exact_positive"],pairs=d0["complete_pairs"],expansions=t["expansions"],
                     score_calls=t["scores"],refused=t["refused"],s=t["wall_seconds"],false_accept=t["false_accept"])
             deltas={}
@@ -61,6 +61,9 @@ if __name__=="__main__":
     p.add_argument("--root",required=True,type=Path)
     p.add_argument("--prefix",default=P)
     p.add_argument("--fit-prefix")
+    p.add_argument("--expected-positive",type=int,default=48)
+    p.add_argument("--expected-rows",type=int,default=52)
+    p.add_argument("--expected-pairs",type=int,default=24)
     p.add_argument("--out",required=True,type=Path)
     p.add_argument("--threads",type=int,choices=(1,),default=1)
     run(p.parse_args())

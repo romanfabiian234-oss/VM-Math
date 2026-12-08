@@ -25,6 +25,8 @@ D=20
 CTX=2*D+4
 BATCH=32
 STOP_WEIGHT=.25
+DEEP_POOL_PARENTS=128
+DEEP_STRATUM_QUOTA=8
 
 
 def _state(values):
@@ -246,6 +248,79 @@ def _public_key(row):
     return _sha(_json([row["initial"],row["menu"],sorted(row["goal"])]))
 
 
+
+def _admit_deep_pool(pool,seed):
+    """First eight fully in-bound sibling DAGs per family×depth (no relabeling)."""
+    from vm_register_goal_training import FAMILIES
+
+    grouped={}
+    ids=set()
+    prefix=f"register-goal-dev-{seed}-"
+    for row in pool:
+        if not row["parent"].startswith(prefix) or row["id"] in ids:
+            raise ValueError("unexpected deep candidate ID")
+        ids.add(row["id"])
+        grouped.setdefault(row["parent"],[]).append(row)
+    if len(grouped)!=DEEP_POOL_PARENTS:
+        raise ValueError("incomplete deterministic deep admission pool")
+    strata={(family,depth):dict(pool=0,admitted=0,outside_bound=0,eligible_reserve=0)
+            for family in FAMILIES for depth in (4,5)}
+    picked=[]
+    entered=[]
+    excluded=[]
+    admitted_peaks=[]
+    for parent,(a,*peers) in grouped.items():
+        if len(peers)!=1:
+            raise ValueError("deep candidate lost a sibling")
+        b=peers[0]
+        key=(a["family"],a["cap"])
+        if (key not in strata or key!=(b["family"],b["cap"]) or a["initial"]!=b["initial"]
+                or a["menu"]!=b["menu"] or a["goal"]==b["goal"]):
+            raise ValueError("malformed deep candidate pair")
+        info=strata[key]
+        info["pool"]+=1
+        peak=0
+        bad=set()
+
+        def visit(values,kind,length):
+            nonlocal peak
+            if not isinstance(values,(list,tuple)) or len(values)!=length or any(not _integer(v) for v in values):
+                raise ValueError("malformed deep candidate tape")
+            high=max(abs(v) for v in values)
+            peak=max(peak,high)
+            if high>VALUE_CAP:
+                bad.add(kind)
+
+        for row in (a,b):
+            visit(row["initial"],"initial",REGS)
+            visit([v for _,v in row["goal"]],"setpoint",len(row["goal"]))
+            if not row.get("teaching"):
+                raise ValueError("missing deep candidate teacher DAG")
+            for state in row["teaching"]:
+                visit(state["state"],"teacher_state",REGS)
+                for nxt in state["next_states"]:
+                    visit(nxt,"teacher_successor",REGS)
+        if bad:
+            info["outside_bound"]+=1
+            excluded.append(dict(parent=parent,family=key[0],depth=key[1],peak_abs=peak,kinds=sorted(bad)))
+        elif info["admitted"]==DEEP_STRATUM_QUOTA:
+            info["eligible_reserve"]+=1
+        else:
+            info["admitted"]+=1
+            picked.extend((a,b))
+            entered.append(parent)
+            admitted_peaks.append(peak)
+    if len(strata)!=8 or any(z["admitted"]!=DEEP_STRATUM_QUOTA for z in strata.values()):
+        raise ValueError("deep candidate pool lacked a full in-bound stratum")
+    return picked,dict(pool_parents=len(grouped),value_cap=VALUE_CAP,
+                       outside_bound_parents=len(excluded),
+                       eligible_reserve_parents=sum(z["eligible_reserve"] for z in strata.values()),
+                       admitted_parents=len(entered),admitted_max_abs=max(admitted_peaks),
+                       strata={f"{family}:{depth}":z for (family,depth),z in strata.items()},
+                       admitted_parent_ids=entered,excluded=excluded,
+                       pool_fingerprint_sha256=_sha(_json([_public_key(r) for r in pool])))
+
+
 def _curriculum(a):
     if a.curriculum=="short":
         raw,teacher=_raw_teacher(a.seed,a.parents)
@@ -255,7 +330,8 @@ def _curriculum(a):
     from vm_register_goal_training import development_rows
     short,shallow=_raw_teacher(a.seed,64)
     deep_seed=9000+a.seed
-    long=development_rows(deep_seed,parents=64)
+    pool=development_rows(deep_seed,parents=DEEP_POOL_PARENTS)
+    long,admission=_admit_deep_pool(pool,deep_seed)
     deep=_verify_deep_teacher(long,deep_seed,64)
     if ({r["parent"] for r in short}&{r["parent"] for r in long}
             or {_public_key(r) for r in short}&{_public_key(r) for r in long}
@@ -265,11 +341,12 @@ def _curriculum(a):
     for kind,raw,teach in (("short",short,shallow),("deep",long,deep)):
         terminal=sum(x["actions"]==(len(x["menu"]),) for x in teach)
         cohorts[kind]=dict(seed=a.seed if kind=="short" else deep_seed,parents=64,rows=len(raw),
-                           shortest_depth_rows=dict(sorted(Counter(x["cap"] for x in raw).items())),
+                           shortest_depth_rows={str(k):v for k,v in sorted(Counter(x["cap"] for x in raw).items())},
                            teacher_states=len(teach),terminal_states=terminal,
                            nonterminal_states=len(teach)-terminal,
                            subgoal_multi_action=sum(len(x["actions"])>1 for x in teach),
                            public_fingerprint_sha256=_sha(_json(sorted(_public_key(r) for r in raw))))
+    cohorts["deep"]["admission"]=admission
     return short+long,shallow+deep,cohorts
 
 
