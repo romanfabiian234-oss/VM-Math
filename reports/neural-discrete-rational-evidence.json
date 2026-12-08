@@ -1,0 +1,236 @@
+{
+  "neural-rational-algebra-v1-37": {
+    "config": {
+      "version": 1,
+      "seed": 37,
+      "steps": 360,
+      "new_params": 214,
+      "gcd_weights_sha256": "ffa5338d19fa16b5b1c8380b0d576c7278bc72c643d922d25ec774192b402dac",
+      "division_gate_sha256": "4428764de0e3de64c002063c508479115b6760154438bd03bd41dcdee0e5d7e1"
+    },
+    "local": [
+      {
+        "n": 8,
+        "batch_correct": 8,
+        "singleton_correct": 8
+      },
+      {
+        "n": 4,
+        "batch_correct": 4,
+        "singleton_correct": 4
+      }
+    ],
+    "results": {
+      "2": {
+        "n": 512,
+        "input_sha256": "f0ba45fb15e8baa4d4669a167c827d9f08ff28c3b18130489bf74f5821514334",
+        "reference_sha256": "09ec6356f576f677882269ae369dbb9b9893318ac1659574b8b9fe39811ae057",
+        "exact": 512,
+        "negative": 60,
+        "zero": 33,
+        "expected_invalid": 224,
+        "exact_invalid": 224,
+        "incorrect_internal": 0,
+        "left_products": 512,
+        "right_products": 512,
+        "denom_products": 512,
+        "unreduced_magnitude": 512,
+        "wall_with_trace_s": 0.004826263997529168
+      },
+      "8": {
+        "n": 964,
+        "input_sha256": "966c26f49a1f6afed9343edf75af217d847dcca67da1fb344cdfd50ed7dae474",
+        "reference_sha256": "6e99674e69eafcb414060b570fc8cae86a9fef7db1b2384c04e1011fea92993c",
+        "exact": 964,
+        "negative": 237,
+        "zero": 180,
+        "expected_invalid": 3,
+        "exact_invalid": 3,
+        "incorrect_internal": 0,
+        "left_products": 964,
+        "right_products": 964,
+        "denom_products": 964,
+        "unreduced_magnitude": 964,
+        "wall_with_trace_s": 0.05174878599791555
+      },
+      "16": {
+        "n": 964,
+        "input_sha256": "c6111d8baae3a04203c4fd448cd174071c9d9988bb87f9fe83e8abbc8b107c59",
+        "reference_sha256": "db760da91ee1765f5fcb76c14f03f183d2633f4f52187984fddb3ef4eda155ad",
+        "exact": 964,
+        "negative": 234,
+        "zero": 180,
+        "expected_invalid": 2,
+        "exact_invalid": 2,
+        "incorrect_internal": 0,
+        "left_products": 964,
+        "right_products": 964,
+        "denom_products": 964,
+        "unreduced_magnitude": 964,
+        "wall_with_trace_s": 0.17181488899950637
+      },
+      "30": {
+        "n": 964,
+        "input_sha256": "4e79bf9ec09a24259116eb6ab6a5fb7410bc68ddac4de451a4cf11885b058e7b",
+        "reference_sha256": "ea617c35b67980a73cc5116343b5228773e6e573ce8e4cc7184031e1ae36c885",
+        "exact": 964,
+        "negative": 243,
+        "zero": 180,
+        "expected_invalid": 2,
+        "exact_invalid": 2,
+        "incorrect_internal": 0,
+        "left_products": 964,
+        "right_products": 964,
+        "denom_products": 964,
+        "unreduced_magnitude": 964,
+        "wall_with_trace_s": 0.5995201410041773
+      }
+    },
+    "fit_wall_seconds": 0.3407975419977447,
+    "wall_seconds": 1.2979437119938666,
+    "cpu_seconds": 1.646453412,
+    "weights_sha256": "8e2238a31fd33787bb36f9c8bf79fb990f2d0158c7344e7ac28772e6aa7138d4",
+    "history": [
+      {
+        "step": 90,
+        "loss": 0.01397279929369688
+      },
+      {
+        "step": 180,
+        "loss": 0.00420492934063077
+      },
+      {
+        "step": 270,
+        "loss": 0.0022996175102889538
+      },
+      {
+        "step": 360,
+        "loss": 0.0015341169200837612
+      }
+    ],
+    "checkpoint": {
+      "model": "neural-rational-algebra-v1-37-step360.npz",
+      "optimizer": "neural-rational-algebra-v1-37-step360.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "eb107d57ede42faaa9bc8095f102844c4f61c12a9ee50cc2147b0813aa7a0566",
+      "weight_bytes": 3017
+    }
+  },
+  "neural-rational-algebra-v1-83": {
+    "config": {
+      "version": 1,
+      "seed": 83,
+      "steps": 360,
+      "new_params": 214,
+      "gcd_weights_sha256": "0c7cd38b66f2aa096fa32b49cb475ca81df664c3b727c11cef934ba9c612e3ed",
+      "division_gate_sha256": "c7b30624a71496788e19abab830fc585af8644d9e74e2d86d301603b6aba1b6f"
+    },
+    "local": [
+      {
+        "n": 8,
+        "batch_correct": 8,
+        "singleton_correct": 8
+      },
+      {
+        "n": 4,
+        "batch_correct": 4,
+        "singleton_correct": 4
+      }
+    ],
+    "results": {
+      "2": {
+        "n": 512,
+        "input_sha256": "f0ba45fb15e8baa4d4669a167c827d9f08ff28c3b18130489bf74f5821514334",
+        "reference_sha256": "09ec6356f576f677882269ae369dbb9b9893318ac1659574b8b9fe39811ae057",
+        "exact": 512,
+        "negative": 60,
+        "zero": 33,
+        "expected_invalid": 224,
+        "exact_invalid": 224,
+        "incorrect_internal": 0,
+        "left_products": 512,
+        "right_products": 512,
+        "denom_products": 512,
+        "unreduced_magnitude": 512,
+        "wall_with_trace_s": 0.003742599001270719
+      },
+      "8": {
+        "n": 964,
+        "input_sha256": "966c26f49a1f6afed9343edf75af217d847dcca67da1fb344cdfd50ed7dae474",
+        "reference_sha256": "6e99674e69eafcb414060b570fc8cae86a9fef7db1b2384c04e1011fea92993c",
+        "exact": 964,
+        "negative": 237,
+        "zero": 180,
+        "expected_invalid": 3,
+        "exact_invalid": 3,
+        "incorrect_internal": 0,
+        "left_products": 964,
+        "right_products": 964,
+        "denom_products": 964,
+        "unreduced_magnitude": 964,
+        "wall_with_trace_s": 0.042345631001808215
+      },
+      "16": {
+        "n": 964,
+        "input_sha256": "c6111d8baae3a04203c4fd448cd174071c9d9988bb87f9fe83e8abbc8b107c59",
+        "reference_sha256": "db760da91ee1765f5fcb76c14f03f183d2633f4f52187984fddb3ef4eda155ad",
+        "exact": 964,
+        "negative": 234,
+        "zero": 180,
+        "expected_invalid": 2,
+        "exact_invalid": 2,
+        "incorrect_internal": 0,
+        "left_products": 964,
+        "right_products": 964,
+        "denom_products": 964,
+        "unreduced_magnitude": 964,
+        "wall_with_trace_s": 0.15008832500461722
+      },
+      "30": {
+        "n": 964,
+        "input_sha256": "4e79bf9ec09a24259116eb6ab6a5fb7410bc68ddac4de451a4cf11885b058e7b",
+        "reference_sha256": "ea617c35b67980a73cc5116343b5228773e6e573ce8e4cc7184031e1ae36c885",
+        "exact": 964,
+        "negative": 243,
+        "zero": 180,
+        "expected_invalid": 2,
+        "exact_invalid": 2,
+        "incorrect_internal": 0,
+        "left_products": 964,
+        "right_products": 964,
+        "denom_products": 964,
+        "unreduced_magnitude": 964,
+        "wall_with_trace_s": 0.5548403170032543
+      }
+    },
+    "fit_wall_seconds": 0.3227045879975776,
+    "wall_seconds": 1.1910565500002122,
+    "cpu_seconds": 1.523318648,
+    "weights_sha256": "8f964b1355d2f839c729f02abb2ef9ad112da649c07b8cdee4c6de076bfd151a",
+    "history": [
+      {
+        "step": 90,
+        "loss": 0.01227373257279396
+      },
+      {
+        "step": 180,
+        "loss": 0.0034709074534475803
+      },
+      {
+        "step": 270,
+        "loss": 0.0018595545552670956
+      },
+      {
+        "step": 360,
+        "loss": 0.0012252908200025558
+      }
+    ],
+    "checkpoint": {
+      "model": "neural-rational-algebra-v1-83-step360.npz",
+      "optimizer": "neural-rational-algebra-v1-83-step360.adam.npz",
+      "restored_exactly": true,
+      "optimizer_sha256": "2a5eb2a74d8d7fd53e9f8e1e502c631a2ec459db289375bb3c87ce5fecf734ab",
+      "weight_bytes": 3020
+    }
+  }
+}
