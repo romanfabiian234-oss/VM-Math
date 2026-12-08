@@ -1,0 +1,82 @@
+{
+  "accepted_text_sha256": "4c78114620708fcb4e3bccf7d73c18969c3f66b2398f0cb4a12090317ee4bf4f",
+  "cpu_seconds": 0.309668934,
+  "exact_body_alternate_goal": {
+    "body_groups": 94,
+    "different_goal_and_answer_ids": [],
+    "different_goal_and_answer_pairs": 0,
+    "different_goal_pairs": 0,
+    "repeated_body_groups": 0
+  },
+  "exclusive_rejections": {
+    "integer_execution_outside_0_127": 60,
+    "not_two_simple_binary_operations": 618,
+    "official_answer_disagrees": 1,
+    "operand_values_not_three_distinct": 18,
+    "right_nested_subtraction_not_left_chain": 38,
+    "unsupported_equation_notation": 171
+  },
+  "gsm8k_filter_split": "TRAIN only",
+  "gsm8k_train_question_count": 7473,
+  "gsm8k_train_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+  "license": "https://github.com/arkilpatel/SVAMP/blob/78e727689e1c1bebfc4be39c446898e8e10b0518/LICENSE",
+  "limits": [
+    "Exact .0 author equation metadata becomes integer; visible decimal prose remains excluded.",
+    "Annotation and pointer provenance only; no independent semantic solve claimed.",
+    "Exact normalized/masked dedup against pinned GSM8K TRAIN does not detect broader paraphrase.",
+    "No upstream raw text output, fitting or model scoring."
+  ],
+  "normalized_body_alternate_goal": {
+    "body_groups": 94,
+    "different_goal_and_answer_ids": [],
+    "different_goal_and_answer_pairs": 0,
+    "different_goal_pairs": 0,
+    "repeated_body_groups": 0
+  },
+  "normalized_overlaps_removed": {
+    "GSM8K_TRAIN_digit_masked_overlap": 0,
+    "GSM8K_TRAIN_exact_normalized_overlap": 0,
+    "SVAMP_exact_normalized_duplicate": 0
+  },
+  "ordered_operations": {
+    "*+": 2,
+    "*-": 4,
+    "+*": 3,
+    "++": 21,
+    "+-": 31,
+    "-*": 3,
+    "-+": 9,
+    "--": 21
+  },
+  "pointer_orders": {
+    "012": 57,
+    "021": 12,
+    "031": 1,
+    "032": 1,
+    "102": 1,
+    "120": 10,
+    "123": 1,
+    "130": 1,
+    "132": 1,
+    "201": 3,
+    "210": 6
+  },
+  "raw_numeric_count": {
+    "3": 89,
+    "4": 5
+  },
+  "rows": 94,
+  "source": "https://raw.githubusercontent.com/arkilpatel/SVAMP/78e727689e1c1bebfc4be39c446898e8e10b0518/SVAMP.json",
+  "source_commit": "78e727689e1c1bebfc4be39c446898e8e10b0518",
+  "source_rows": 1000,
+  "source_sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+  "split": "author challenge EVAL ONLY, never fit",
+  "target_sha256": "41c17836e37340d9098823950d0d331a93161f8717f4b186d1c99134e9d7eb51",
+  "token_count": {
+    "max": 57,
+    "median": 35.0,
+    "min": 24
+  },
+  "with_extra_digits": 5,
+  "without_extra_digits": 89
+}

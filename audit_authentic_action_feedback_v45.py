@@ -22,6 +22,7 @@ def run(a):
     import torch
     from neural_mixed_depth_story_v30 import collate,choose_dynamic
     if a.model_version==49:
+        from neural_cross_sentence_attention_v49 import collate
         from train_neural_cross_sentence_attention_v49 import load_model
     elif a.model_version==46:
         from train_neural_authentic_continuation_aux_v46 import load_model
