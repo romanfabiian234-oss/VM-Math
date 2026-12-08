@@ -24,7 +24,7 @@ COUNT=12
 CORE=MENTIONS+COUNT
 
 
-def prepare(path,lexical=None):
+def prepare(path,lexical=None,*,include_source_ids=False):
     raw=read(path,"train")
     v,d=vocabulary(raw)
     if lexical:
@@ -75,11 +75,13 @@ def prepare(path,lexical=None):
     # A question with a changed structural annotation is never allowed to
     # migrate from the common held set into either fit arm.
     held={i for name in ("literal","enhanced") for i,k in labels[name].items() if k=="held"}
+    ids={}
     output={}
     for name,m in modes.items():
-        output[name]={"train":[row for i,row in m.items() if i not in held and labels[name][i]!="held"],
-                      "held":[row for i,row in m.items() if i in held]}
-    return v,values,output
+        ids[name]={"train":[i for i in m if i not in held and labels[name][i]!="held"],
+                   "held":[i for i in m if i in held]}
+        output[name]={partition:[m[i] for i in keys] for partition,keys in ids[name].items()}
+    return (v,values,output,ids) if include_source_ids else (v,values,output)
 
 
 def batch(rows,ids):

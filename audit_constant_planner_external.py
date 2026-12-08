@@ -176,6 +176,7 @@ if __name__=="__main__":
     probes.add_argument("--goal-pairs",action="store_true")
     probes.add_argument("--goal-swap-holdout",action="store_true")
     probes.add_argument("--goal-swap-fresh",action="store_true")
+    probes.add_argument("--natural-numeric-pairs",action="store_true")
     p.add_argument("--division",type=Path,default=Path("checkpoints/neural-division-select37.npz"))
     p.add_argument("--spelling-slices",action="store_true")
     args=p.parse_args()
@@ -187,7 +188,11 @@ if __name__=="__main__":
             raise ValueError("wrong arithmetic model")
         d.load_state_dict({"score.weight":torch.from_numpy(z["score.weight"].copy())})
     synthetic=args.goal_swap_holdout or args.goal_swap_fresh
-    if synthetic:
+    if args.natural_numeric_pairs:
+        from neural_numeric_variants import corpus
+        _,_,_,natural=corpus(args.data,keep_records=True)
+        q=natural["structure"]
+    elif synthetic:
         from learned_gsm_baseline import vocabulary
         from neural_contrast_corpus import pairs
         q=[]
@@ -200,8 +205,8 @@ if __name__=="__main__":
     cache={}
     result=[]
     for k in args.weights:
-        model=evaluate(k,q,f,d,pairs=args.contrast or args.goal_pairs or synthetic,
-                       with_indices=synthetic or args.spelling_slices,arith_cache=cache)
+        model=evaluate(k,q,f,d,pairs=args.contrast or args.goal_pairs or synthetic or args.natural_numeric_pairs,
+                       with_indices=synthetic or args.spelling_slices or args.natural_numeric_pairs,arith_cache=cache)
         good={m:set(v) for m,v in model.pop("verified_indices",{}).items()}
         if args.spelling_slices:
             with np.load(k,allow_pickle=False) as z:
@@ -213,6 +218,10 @@ if __name__=="__main__":
                 "unknown_word":dict(rows=len(changed),**{m:len(v&changed) for m,v in good.items()}),
                 "all_known":dict(rows=len(q)-len(changed),**{m:len(v-changed) for m,v in good.items()}),
             }
+        if args.natural_numeric_pairs:
+            model["numeric_pair_slices"]={m:dict(original=sum(i%2==0 for i in v),
+                                                  variant=sum(i%2==1 for i in v))
+                                           for m,v in good.items()}
         if synthetic:
             eligible={j for j in range(0,len(q),2)
                       if all(Q(separate(q[i]["answer"])[1])>=0 for i in (j,j+1))}

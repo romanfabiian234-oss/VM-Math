@@ -76,9 +76,18 @@ def run(a):
     torch.manual_seed(a.seed)
     vocab, constants, data=prepare(a.data)
     fit=data["enhanced"]["train"]
-    extra, fit_info=pairs(vocab,2800,True,4017,varied=a.varied) if a.paired_every else ([],{})
+    numeric=None
+    if a.numeric_source:
+        from neural_numeric_variants import corpus
+        nv,panels,numeric,_=corpus(a.data)
+        if nv!=vocab or len(panels["train"])<200:
+            raise ValueError("different vocabulary or insufficient reviewed numeric pairs")
+        extra=panels["train"]
+        fit_info={"sources":len(extra)}
+    else:
+        extra,fit_info=pairs(vocab,2800,True,4017,varied=a.varied) if a.paired_every else ([],{})
+        extra=[tuple(lift(row) for row in group) for group in extra]
     held, held_info=pairs(vocab,480,False,605733)
-    extra=[tuple(lift(row) for row in group) for group in extra]
     if a.link:
         from learned_goal_link import GoalLink
         model=GoalLink(vocab)
@@ -104,6 +113,9 @@ def run(a):
         arch["training_wording"]="varied"
     if a.link:
         arch["goal_link"]="question"
+    if numeric:
+        arch.update(study="numeric_variant",numeric_source=a.numeric_source,
+                    train_pair_seed=numeric["seed"],numeric_fit_pairs=numeric["fit_pairs"])
     root=a.out
     root.mkdir(parents=True,exist_ok=True)
     resume=root/"resume.pt"
@@ -123,7 +135,11 @@ def run(a):
         rng=np.random.default_rng(np.random.SeedSequence([98213,a.seed,j]))
         use_pairs=bool(a.paired_every and j%a.paired_every==0)
         if use_pairs:
-            rows=[row for i in rng.integers(0,len(extra),a.batch//2) for row in extra[i]]
+            if numeric:
+                slot=int(a.numeric_source=="variant")
+                rows=[extra[i][slot] for i in rng.integers(0,len(extra),a.batch)]
+            else:
+                rows=[row for i in rng.integers(0,len(extra),a.batch//2) for row in extra[i]]
             indices=np.arange(len(rows))
         else:
             rows=fit
@@ -131,7 +147,7 @@ def run(a):
         tok,pos,valid,ops,left,right=batch(rows,indices)
         output=model(tok,pos,valid,ops.shape[1])
         primary=loss(*output,ops,left,right)
-        rank=contrast(output,ops,left,right) if use_pairs else primary.new_zeros(())
+        rank=contrast(output,ops,left,right) if use_pairs and not numeric else primary.new_zeros(())
         total=primary+a.weight*rank
         opt.zero_grad(set_to_none=True)
         total.backward()
@@ -150,7 +166,7 @@ def run(a):
                         metadata=np.asarray(json.dumps(arch,sort_keys=True)),vocab=np.asarray(vocab))
     final=dict(**arch,steps=a.steps,starting_step=step, parameters=sum(t.numel() for t in model.parameters()),
                train_pairs=dict(fit_info),held_pairs=dict(held_info),held_choice=paired,held_structural=structural,
-               history=history,wall_seconds=elapsed,cpu_seconds=cycles,
+               history=history,numeric_audit=numeric,wall_seconds=elapsed,cpu_seconds=cycles,
                ram_peak_mib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,
                weights_sha256=sha256(weights.read_bytes()).hexdigest())
     (root/"result.json").write_text(json.dumps(final,indent=2)+"\n")
@@ -169,9 +185,12 @@ if __name__=="__main__":
     p.add_argument("--threads",type=int,default=3)
     p.add_argument("--resume",action="store_true")
     p.add_argument("--link",action="store_true")
-    p.add_argument("--paired-every",type=int,choices=(0,3,6),default=3)
+    p.add_argument("--paired-every",type=int,choices=(0,3,6,9),default=3)
+    p.add_argument("--numeric-source",choices=("original","variant"))
     p.add_argument("--varied",action="store_true")
     a=p.parse_args()
     if not 1<=a.steps<=8000 or not 1<=a.threads<=6 or not 8<=a.batch<=96 or a.batch%2 or (not a.paired_every and (a.weight or a.varied)):
         p.error("invalid local budget, odd paired batch, or ranking without pairs")
+    if a.numeric_source and (a.weight or a.varied or a.link or a.paired_every!=9):
+        p.error("numeric comparison locks architecture, every ninth batch, and no ranking")
     print(json.dumps(run(a),indent=2))
