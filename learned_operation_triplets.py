@@ -4,12 +4,12 @@ from torch import nn
 from torch.nn import functional as F
 
 from learned_joint_operands import JointFactor
-from learned_trace_planner import choice
+from learned_trace_planner import MENTIONS,choice
 from train_constant_planner import COUNT
 
 
 class OperationTriplets(JointFactor):
-    def __init__(self,v,enabled,fusion,d=96,*,support=None):
+    def __init__(self,v,enabled,fusion,d=96,*,support=None,kind_mode=None):
         if d not in (96,128):
             raise ValueError("unregistered hidden width")
         super().__init__(v,enabled,d=d)
@@ -22,6 +22,13 @@ class OperationTriplets(JointFactor):
         if support:
             self.support_head=nn.Sequential(nn.Linear(2*d,48),nn.GELU(),nn.Linear(48,1))
             self.support_gain=nn.Parameter(torch.tensor(0.))
+        if kind_mode not in (None,"aux","linked"):
+            raise ValueError("unregistered operand kind route")
+        self.kind_mode=kind_mode
+        if kind_mode:
+            self.kind_head=nn.Linear(d+24,9)
+            nn.init.zeros_(self.kind_head.weight)
+            nn.init.zeros_(self.kind_head.bias)
         self.register_buffer("possible",torch.eye(5)[:4],persistent=False)
 
     def planner_context(self,tok,positions,valid):
@@ -31,13 +38,13 @@ class OperationTriplets(JointFactor):
             support=self.support_head(torch.cat((actual,pool[:,None].expand_as(actual)),-1)).squeeze(-1)
         return pool,actual,support
 
-    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False,with_support=False,first_action=None,anchored=None):
+    def forward(self,tok,positions,valid,steps,*,with_joint=False,with_cube=False,with_support=False,first_action=None,anchored=None,with_kind=False):
         return self.rollout_context(self.planner_context(tok,positions,valid),valid,steps,
                                     with_joint=with_joint,with_cube=with_cube,with_support=with_support,
-                                    first_action=first_action,anchored=anchored)
+                                    first_action=first_action,anchored=anchored,with_kind=with_kind)
 
     def rollout_context(self,context,valid,steps,*,with_joint=False,with_cube=False,with_support=False,
-                        first_action=None,cached_first=None,anchored=None,first_cube_only=False):
+                        first_action=None,cached_first=None,anchored=None,first_cube_only=False,with_kind=False):
         pool,actual,support=context
         if first_action is not None and (self.training or first_action.shape!=(len(pool),3)
                                          or first_action.dtype!=torch.long):
@@ -46,7 +53,7 @@ class OperationTriplets(JointFactor):
             raise ValueError("first-only score cache is an inference cube")
         if anchored is not None and (not self.training or first_action is not None or cached_first is not None):
             raise ValueError("checked prefixes may only be used in training")
-        if cached_first is not None and (first_action is None or with_joint or with_cube):
+        if cached_first is not None and (first_action is None or with_joint or with_cube or with_kind):
             raise ValueError("cached first scores require a forced-only continuation")
         bank=torch.cat((actual,self.constants.weight[None].expand(len(pool),-1,-1)),1)
         visible=F.pad(valid,(0,COUNT),value=self.enabled)
@@ -59,6 +66,7 @@ class OperationTriplets(JointFactor):
         output=[]
         cases=[]
         cubes=[]
+        kinds=[]
         ids=torch.arange(len(pool),device=pool.device)
         if first_action is not None:
             forced_op,forced_l,forced_r=first_action.unbind(-1)
@@ -93,6 +101,16 @@ class OperationTriplets(JointFactor):
                 evidence=2*self.support_gain.tanh().clamp_min(0)*F.logsigmoid(support).clamp_min(-6.)
                 evidence=F.pad(evidence,(0,COUNT+j))
                 score=(score+evidence[:,None,:,None]+evidence[:,None,None,:]).masked_fill(~available,-1e4)
+            if self.kind_mode:
+                kl=self.kind_head(combine)
+                if with_kind:
+                    kinds.append(kl)
+                if self.kind_mode=="linked":
+                    slot=torch.arange(bank.shape[1],device=bank.device)
+                    tag=(slot>=MENTIONS).long()+(slot>=MENTIONS+COUNT).long()
+                    group=3*tag[:,None]+tag[None,:]
+                    strength=(kl-kl.amax(-1,keepdim=True))[:,:,group]
+                    score=(score+.35*strength).masked_fill(~available,-1e4)
             if self.fusion:
                 log_average=score.flatten(2).logsumexp(-1)-2*visible.sum(-1,keepdim=True).clamp_min(1).log()
                 # Center across actions; evidence cannot globally suppress STOP
@@ -136,6 +154,10 @@ class OperationTriplets(JointFactor):
             result=(*result,torch.stack(cases,1))
         if with_cube:
             result=(*result,torch.stack(cubes,1))
+        if with_kind:
+            if not kinds:
+                raise ValueError("no operand kind predictions")
+            result=(*result,torch.stack(kinds,1))
         if with_support:
             if support is None:
                 raise ValueError("no support head")

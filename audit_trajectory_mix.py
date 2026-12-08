@@ -15,20 +15,34 @@ from audit_neural_plan_execution import arithmetic
 from audit_question_sensitivity import source
 from learned_division_selector import Ranker
 from learned_gsm_baseline import read
-from learned_trace_planner import LIMIT
+from learned_trace_planner import LIMIT,MENTIONS
 from neural_first_branch import pack,same_reference
 from neural_paired_metrics import paired_changes
-from train_constant_planner import batch,prepare
+from train_constant_planner import CORE,batch,prepare
 
 
 @torch.no_grad()
 def held_traces(model,held,reference):
     net,words,cfg=model
     total=dict(full_program=0,first_action=0,second_action=0,op_first=0,eligible_second=0)
+    have_kinds=bool(cfg.get("operand_kind"))
+    if have_kinds:
+        total.update(kind_both=0,kind_rows=0)
     for i in range(0,len(held),48):
         part=held[i:i+48]
-        tok,pos,vis,*_=batch(part,np.arange(len(part)))
-        plans=pack(*net(tok,pos,vis,LIMIT))
+        tok,pos,vis,op,l,r=batch(part,np.arange(len(part)))
+        out=net(tok,pos,vis,LIMIT,with_kind=have_kinds)
+        plans=pack(*out[:3])
+        if have_kinds:
+            real=(op>=0)&(op<4)
+            t=op[real]
+            z=out[3][:,:op.shape[1]][real][torch.arange(len(t)),t].argmax(-1)
+            def classes(y):
+                k=y[real]
+                return torch.stack((k[:,:MENTIONS].any(1),k[:,MENTIONS:CORE].any(1),k[:,CORE:].any(1)),1)
+            ids=torch.arange(len(t))
+            total["kind_both"]+=int((classes(l)[ids,z//3]&classes(r)[ids,z%3]).sum())
+            total["kind_rows"]+=len(t)
         for z,r in zip(plans,reference[i:i+48],strict=True):
             total["full_program"]+=int(same_reference(z,r))
             total["op_first"]+=int(z[0][0]==r[0][0])
@@ -62,7 +76,7 @@ def run(a):
         obj=load_checkpoint(path)
         assert obj[1]==v
         cfg=obj[2]
-        key=f'{cfg["seed"]}_{cfg.get("trajectory","base")}'
+        key=f'{cfg["seed"]}_{cfg.get(a.family,"base")}'
         if key in paths:
             raise ValueError("duplicate arm")
         paths[key]=(path,obj)
@@ -81,7 +95,8 @@ def run(a):
             scores[key][name]=item
         changes[name]={}
         for seed in (37,83):
-            b,p=f"{seed}_predicted",f"{seed}_prefix"
+            c0,c1=("predicted","prefix") if a.family=="trajectory" else ("aux","linked")
+            b,p=f"{seed}_{c0}",f"{seed}_{c1}"
             changes[name][str(seed)]=paired_changes(correct[b],correct[p])
     return dict(results=scores,changes=changes,held_ids_sha256=sha256(json.dumps(
                 ids["enhanced"]["held"],separators=(",",":")).encode()).hexdigest(),
@@ -93,6 +108,7 @@ if __name__=="__main__":
     p.add_argument("--gsm",type=Path,required=True)
     p.add_argument("--svamp",type=Path,required=True)
     p.add_argument("--asdiv",type=Path,required=True)
+    p.add_argument("--family",choices=("trajectory","operand_kind"),default="trajectory")
     p.add_argument("--threads",type=int,choices=(1,2,3),default=2)
     p.add_argument("--arithmetic",type=Path,default=Path("checkpoints/neural-digit37-pairs.npz"))
     p.add_argument("--division",type=Path,default=Path("checkpoints/neural-division-select37.npz"))
