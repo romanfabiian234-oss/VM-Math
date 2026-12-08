@@ -66,8 +66,9 @@ class Register(nn.Module):
             self.register_buffer("circular_code",F.pad(code,(0,width-code.shape[1])),persistent=False)
 
     def forward(self,start,code,argument,arm):
-        if arm not in TAGS or code.ndim!=2 or code.shape!=argument.shape or start.shape!=(code.shape[0],):
+        if arm not in (*TAGS,"hard-indexed") or code.ndim!=2 or code.shape!=argument.shape or start.shape!=(code.shape[0],):
             raise ValueError("invalid typed instruction batch")
+        if arm=="hard-indexed" and self.training:raise ValueError("indexed hard route is inference-only")
         if self.uses_step_ring:
             return self.stepwise_ring(start,code,argument,arm)
         matrix=self.state.weight+self.circular_code if self.ring_enabled else self.state.weight
@@ -77,10 +78,13 @@ class Register(nn.Module):
         ans=[]
         for j in range(code.shape[1]):
             z=self.out(self.mix(torch.cat((h,cached_op[:,j],cached_arg[:,j]),-1)))
-            p=z.softmax(-1)
-            chosen=F.one_hot(p.argmax(-1),num_classes=self.modulus).to(p)
-            q=p+(chosen-p).detach() if arm=="hard" else p
-            h=q@matrix
+            if arm=="hard-indexed":
+                h=F.embedding(z.argmax(-1),matrix)
+            else:
+                p=z.softmax(-1)
+                chosen=F.one_hot(p.argmax(-1),num_classes=self.modulus).to(p)
+                q=p+(chosen-p).detach() if arm=="hard" else p
+                h=q@matrix
             ans.append(z)
         return torch.stack(ans,1)
 
@@ -98,11 +102,16 @@ class Register(nn.Module):
             hs=h+unary*mask
             ks=ka[:,j]+aux[:,j]*mask
             z=self.out(self.mix(torch.cat((hs,oh[:,j],ks),-1)))
-            prob=z.softmax(-1)
-            hard=F.one_hot(prob.argmax(-1),num_classes=self.modulus).to(prob)
-            q=prob+(hard-prob).detach() if arm=="hard" else prob
-            h=q@self.state.weight
-            unary=q@self.circular_code
+            if arm=="hard-indexed":
+                chosen=z.argmax(-1)
+                h=self.state(chosen)
+                unary=F.embedding(chosen,self.circular_code)
+            else:
+                prob=z.softmax(-1)
+                hard=F.one_hot(prob.argmax(-1),num_classes=self.modulus).to(prob)
+                q=prob+(hard-prob).detach() if arm=="hard" else prob
+                h=q@self.state.weight
+                unary=q@self.circular_code
             outputs.append(z)
         return torch.stack(outputs,1)
 

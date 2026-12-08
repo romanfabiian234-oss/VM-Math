@@ -66,7 +66,7 @@ class OperationTriplets(JointFactor):
 
     def rollout_context(self,context,valid,steps,*,with_joint=False,with_cube=False,with_support=False,
                         first_action=None,cached_first=None,anchored=None,first_cube_only=False,with_kind=False,
-                        capture_steps=(),resume=None,with_unit_states=False,with_action_states=False,first_pointer_bias=None):
+                        capture_steps=(),resume=None,with_unit_states=False,with_action_states=False,first_pointer_bias=None,first_operator_bias=None):
         if with_action_states and (not hasattr(self,"rationale_head") or anchored is not None
                                    or resume is not None or first_action is not None or cached_first is not None):
             raise ValueError("rationale observer requires an unforced training rollout")
@@ -111,6 +111,9 @@ class OperationTriplets(JointFactor):
         if first_pointer_bias is not None and (cached_first is not None or resume is not None or
                 first_pointer_bias.shape!=(len(pool),valid.shape[1],2)):
             raise ValueError("first pointer bias needs an uncached [batch, mentions, left/right] tensor")
+        if first_operator_bias is not None and (cached_first is not None or resume is not None or
+                first_operator_bias.shape!=(len(pool),4)):
+            raise ValueError("first operator bias expects an uncached [batch, four moves] tensor")
         snapshots={}
         op_context=self.op_code(self.possible)[None].expand(len(pool),-1,-1)
         output=[]
@@ -184,6 +187,8 @@ class OperationTriplets(JointFactor):
                 # simply because more operands became visible.
                 evidence=log_average-log_average.mean(-1,keepdim=True)
                 op=torch.cat((op[:,:4]+self.reconcile.tanh()*evidence,op[:,4:]),-1)
+            if j==0 and first_operator_bias is not None:
+                op=torch.cat((op[:,:4]+first_operator_bias,op[:,4:]),-1)
             pick=op[:,:4].argmax(-1)
             pair=score[ids,pick]
             p=pair.amax(-1)

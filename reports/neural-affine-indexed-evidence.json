@@ -1,0 +1,324 @@
+{
+  "indexed31:37": {
+    "cpu_seconds": 11.903784509000001,
+    "inputs_sha256": "cdad0a23d39b26f297f27097d9406380519af4b0d85108d1780444db9323ecf1",
+    "results": {
+      "fp32": {
+        "exact_full_paths": {
+          "hard": 128,
+          "indexed": 128
+        },
+        "median_seconds": {
+          "hard": 0.13431943900650367,
+          "hard-indexed": 0.10810660400602501
+        },
+        "path_step_differences": 0,
+        "primitive_by_batch": [
+          {
+            "arm": "hard",
+            "batch": 1,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard",
+            "batch": 17,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard",
+            "batch": 128,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard-indexed",
+            "batch": 1,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard-indexed",
+            "batch": 17,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard-indexed",
+            "batch": 128,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          }
+        ],
+        "speed_ratio": 1.2424720972552035,
+        "timings": {
+          "hard": [
+            0.13732331999926828,
+            0.13431943900650367,
+            0.14289813800132833,
+            0.1918938570015598,
+            0.11810878299729666,
+            0.11273018400243018,
+            0.13210617000004277
+          ],
+          "hard-indexed": [
+            0.10810660400602501,
+            0.10539147599774878,
+            0.1494281659979606,
+            0.1341054759977851,
+            0.09228796499519376,
+            0.11189677299989853,
+            0.08959406500071054
+          ]
+        }
+      },
+      "int8": {
+        "exact_full_paths": {
+          "hard": 128,
+          "indexed": 128
+        },
+        "median_seconds": {
+          "hard": 0.15652364600100555,
+          "hard-indexed": 0.13293247500405414
+        },
+        "path_step_differences": 0,
+        "primitive_by_batch": [
+          {
+            "arm": "hard",
+            "batch": 1,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard",
+            "batch": 17,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard",
+            "batch": 128,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard-indexed",
+            "batch": 1,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard-indexed",
+            "batch": 17,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard-indexed",
+            "batch": 128,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          }
+        ],
+        "speed_ratio": 1.1774673268983513,
+        "timings": {
+          "hard": [
+            0.1303448609978659,
+            0.10723736500222003,
+            0.15706017000047723,
+            0.1595852600003127,
+            0.1579253579984652,
+            0.14787525399879087,
+            0.15652364600100555
+          ],
+          "hard-indexed": [
+            0.10755971500475425,
+            0.09122184800071409,
+            0.12135863099683775,
+            0.13293247500405414,
+            0.14104326099914033,
+            0.13853838200157043,
+            0.16881364100117935
+          ]
+        }
+      }
+    },
+    "seed": 37,
+    "threads": 2,
+    "wall_seconds": 6.79458230099408
+  },
+  "indexed31:83": {
+    "cpu_seconds": 12.176067147,
+    "inputs_sha256": "cdad0a23d39b26f297f27097d9406380519af4b0d85108d1780444db9323ecf1",
+    "results": {
+      "fp32": {
+        "exact_full_paths": {
+          "hard": 128,
+          "indexed": 128
+        },
+        "median_seconds": {
+          "hard": 0.14280830399366096,
+          "hard-indexed": 0.12668814600328915
+        },
+        "path_step_differences": 0,
+        "primitive_by_batch": [
+          {
+            "arm": "hard",
+            "batch": 1,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard",
+            "batch": 17,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard",
+            "batch": 128,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard-indexed",
+            "batch": 1,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard-indexed",
+            "batch": 17,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard-indexed",
+            "batch": 128,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          }
+        ],
+        "speed_ratio": 1.1272428281486833,
+        "timings": {
+          "hard": [
+            0.132607678999193,
+            0.11317805100406986,
+            0.14280830399366096,
+            0.17048463899845956,
+            0.17474898899672553,
+            0.207331482997688,
+            0.13232896599947708
+          ],
+          "hard-indexed": [
+            0.1060736419967725,
+            0.0868450310008484,
+            0.15409349300171016,
+            0.1403422680014046,
+            0.12668814600328915,
+            0.12720750100561418,
+            0.11047027899621753
+          ]
+        }
+      },
+      "int8": {
+        "exact_full_paths": {
+          "hard": 128,
+          "indexed": 128
+        },
+        "median_seconds": {
+          "hard": 0.13805968400265556,
+          "hard-indexed": 0.1275736550014699
+        },
+        "path_step_differences": 0,
+        "primitive_by_batch": [
+          {
+            "arm": "hard",
+            "batch": 1,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard",
+            "batch": 17,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard",
+            "batch": 128,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard-indexed",
+            "batch": 1,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard-indexed",
+            "batch": 17,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          },
+          {
+            "arm": "hard-indexed",
+            "batch": 128,
+            "correct": 3782,
+            "differences": 0,
+            "sha256": "488fde69747cc7b7d21481b3de7901af634825a1c272dcea2865e0f9075c2ea9"
+          }
+        ],
+        "speed_ratio": 1.0821958812817964,
+        "timings": {
+          "hard": [
+            0.1336479000019608,
+            0.21149508300004527,
+            0.13805968400265556,
+            0.1038886980022653,
+            0.13328121800441295,
+            0.16464647599786986,
+            0.16586219600139884
+          ],
+          "hard-indexed": [
+            0.10111762100132182,
+            0.13048378899839008,
+            0.10904423500323901,
+            0.09875347200431861,
+            0.1416292430003523,
+            0.12891048600431532,
+            0.1275736550014699
+          ]
+        }
+      }
+    },
+    "seed": 83,
+    "threads": 2,
+    "wall_seconds": 6.943358560994966
+  }
+}
