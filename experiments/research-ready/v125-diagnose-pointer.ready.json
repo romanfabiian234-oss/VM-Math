@@ -1,0 +1,35 @@
+{
+  "hypothesis": "Holding the operations and inputs fixed separates position ordering from missing source evidence.",
+  "id": "v125-diagnose-pointer",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm120-tat/train.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v125-frozen-pointer-diagnostic.json",
+        "--prefix",
+        "v124-plan-f0"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v125-frozen-pointer-diagnostic.json",
+      "id": "v125-frozen-pointer-diagnostic",
+      "keys": [
+        "minimum_repairable",
+        "results"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v124-plan-f0-37",
+        "v124-plan-f0-83"
+      ],
+      "priority": 90,
+      "ram": 700,
+      "script": "audit_tat_plan_gap_v125.py",
+      "seconds": 10,
+      "timeout": 75
+    }
+  ],
+  "ready_unix": 1796785967.2699807
+}

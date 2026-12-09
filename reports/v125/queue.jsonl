@@ -1,0 +1,13 @@
+{"event": "policy", "time_unix": 1796785967.340986, "max_heavy": 2, "logical_cpu_budget": 8, "reserve_mib": 1536, "disk_reserve_mib": 192}
+{"event": "start", "time_unix": 1796785967.3491921, "job": "v125-frozen-pointer-diagnostic", "threads": 1, "mem_available_mib": 8103, "heavy": 1, "observed_idle_s": 149.72956585884094}
+{"event": "complete", "time_unix": 1796785969.8209004, "job": "v125-frozen-pointer-diagnostic", "peak_rss_mib": 234, "threads": 1}
+{"event": "series_admitted", "time_unix": 1796785969.8323815, "series": "v126-from-diagnosis", "evidence": [{"value": 79, "passed": true, "receipt": "af94f079e80f80a3af87cedf0c6f1daa86f24f229977c8588a72c25ea943fe4d"}], "added": ["v126-conditional-f0-37", "v126-conditional-f0-83"]}
+{"event": "start", "time_unix": 1796785969.8358467, "job": "v126-conditional-f0-37", "threads": 1, "mem_available_mib": 8030, "heavy": 1, "observed_idle_s": 0.014704704284667969}
+{"event": "start", "time_unix": 1796785969.8384018, "job": "v126-conditional-f0-83", "threads": 1, "mem_available_mib": 8030, "heavy": 2}
+{"event": "complete", "time_unix": 1796785974.047404, "job": "v126-conditional-f0-37", "peak_rss_mib": 316, "threads": 1}
+{"event": "complete", "time_unix": 1796785974.4004629, "job": "v126-conditional-f0-83", "peak_rss_mib": 316, "threads": 1}
+{"event": "series_admitted", "time_unix": 1796785974.4065177, "series": "v127-analyze-regression", "evidence": [{"value": -1, "passed": false, "receipt": "da14b5985540637e73838aaf4b2aab1cc7ccbbed8030f60782e2042b7b365634"}, {"value": 4, "passed": true, "receipt": "0d7edefd753c0becee80979c1ba6c1576d4570d64a0fc1707608a1b95f96bd0b"}], "added": ["v127-no-gain-diagnostic"]}
+{"event": "start", "time_unix": 1796785974.4091623, "job": "v127-no-gain-diagnostic", "threads": 1, "mem_available_mib": 7957, "heavy": 1, "observed_idle_s": 0.00723719596862793}
+{"event": "complete", "time_unix": 1796785976.1646924, "job": "v127-no-gain-diagnostic", "peak_rss_mib": 242, "threads": 1}
+{"event": "waiting_to_resume", "time_unix": 1796785976.1680117, "pending": 0, "reason": "research_frontier_exhausted"}
+{"event": "leave", "time_unix": 1796785976.170127, "counts": {"pending": 0, "running": 0, "complete": 41, "failed": 2, "skipped": 1}}

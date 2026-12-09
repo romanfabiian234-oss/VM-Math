@@ -18,6 +18,8 @@ import subprocess
 import sys
 import time
 
+from research_inbox import packets,ready_files
+
 
 def checksum(value):
     return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(",",":")).encode()).hexdigest()
@@ -238,16 +240,31 @@ def run_locked(a,storage,global_dir):
         raise ValueError('keep checkpoint disk headroom')
     free=available_disk_mib(storage)
     if free<disk_reserve:
-        print(json.dumps(dict(event='waiting_to_resume',reason='disk_reserve',
+        now=time.time()
+        idle=storage/"last-idle.json"
+        previous=read(idle) if idle.exists() else {}
+        record=dict(reason="disk_reserve",since=previous.get("since",now),observed_unix=now)
+        # A failed metadata write on a truly full disk must not admit work.
+        try:
+            atomic(idle,record)
+        except OSError:
+            pass
+        print(json.dumps(dict(event='waiting_to_resume',reason='disk_reserve',time_unix=now,
                               free_mib=free,disk_reserve_mib=disk_reserve)),flush=True)
         return
-    stamp=manifest_signature(a.manifest)
+    inbox=getattr(a,"inbox",None)
+    def generation():
+        return (manifest_signature(a.manifest),
+                tuple((p.name,manifest_signature(p)) for p in ready_files(inbox)))
+    stamp=generation()
     frontier=getattr(a,"frontier",None)
     registry_file=storage/"frontier.json"
     registry=read(registry_file) if registry_file.exists() else []
     def combined(base, decisions):
-        return clean_jobs({"jobs":read(base)["jobs"]+[j for d in decisions for j in d["jobs"]]})
+        staged=[j for p in packets(inbox) for j in p["jobs"]]
+        return clean_jobs({"jobs":read(base)["jobs"]+staged+[j for d in decisions for j in d["jobs"]]})
     jobs=combined(a.manifest,registry)
+    origins={j["id"]:(p["id"],p.get("ready_unix")) for p in packets(inbox) for j in p["jobs"]}
     policy=deadline_policy(storage)
     current=storage/"queue.json"
     data=read(current) if current.exists() else {}
@@ -263,11 +280,20 @@ def run_locked(a,storage,global_dir):
     cpu=max(1,len(os.sched_getaffinity(0))-1)
     runners={}
     blocked_since=None
+    last_stop=storage/"last-idle.json"
+    state_clock=read(last_stop) if last_stop.exists() else {}
+    last_observed_finish=max((v.get("finished_unix") or 0 for v in data.values()),default=0)
 
     def emit(event,**fields):
-        print(json.dumps(dict(event=event,time_unix=time.time(),**fields)),flush=True)
+        moment=time.time()
+        if event=="waiting_to_resume":
+            atomic(last_stop,dict(reason=fields.get("reason"),since=last_observed_finish or moment,
+                                  observed_unix=moment))
+        print(json.dumps(dict(event=event,time_unix=moment,**fields)),flush=True)
 
     def finish(key,success,rc=None):
+        nonlocal last_observed_finish
+        last_observed_finish=time.time()
         j=jobs[key]
         state=data[key]
         out=Path(j["expected"])
@@ -321,7 +347,7 @@ def run_locked(a,storage,global_dir):
     emit("policy",max_heavy=cap,logical_cpu_budget=cpu,reserve_mib=a.reserve_mib,disk_reserve_mib=disk_reserve)
     while True:
         try:
-            latest=manifest_signature(a.manifest)
+            latest=generation()
         except OSError:
             latest=None
         if latest!=stamp:
@@ -340,6 +366,7 @@ def run_locked(a,storage,global_dir):
                 for key,j in amended.items():
                     data.setdefault(key,dict(spec=checksum(j),status="pending",attempts=0))
                 jobs=amended
+                origins={j["id"]:(p["id"],p.get("ready_unix")) for p in packets(inbox) for j in p["jobs"]}
                 atomic(current,data)
                 emit("queue_appended",jobs=len(jobs))
         active=[]
@@ -448,7 +475,19 @@ def run_locked(a,storage,global_dir):
                          started_unix=time.time())
             active.append(dict(threads=n,ram=j["ram"],rss=0))
             atomic(current,data)
-            emit("start",job=key,threads=n,mem_available_mib=m,heavy=len(active))
+            extra={}
+            if key in origins:
+                proposal,ready=origins[key]
+                extra["ready_proposal"]=proposal
+                if type(ready) in (int,float):
+                    extra["ready_to_start_s"]=max(0.,state["started_unix"]-ready)
+            if len(active)==1 and last_observed_finish:
+                extra["observed_idle_s"]=max(0.,state["started_unix"]-last_observed_finish)
+                if state_clock:
+                    extra["previous_stop_reason"]=state_clock.pop("reason",None)
+                    state_clock.clear()
+                    last_stop.unlink(missing_ok=True)
+            emit("start",job=key,threads=n,mem_available_mib=m,heavy=len(active),**extra)
 
         pending=[k for k,v in data.items() if v["status"]=="pending"]
         if not active:
@@ -488,6 +527,7 @@ if __name__=="__main__":
     p.add_argument("--state",type=Path,required=True)
     p.add_argument("--evidence",type=Path)
     p.add_argument("--frontier",type=Path)
+    p.add_argument("--inbox",type=Path)
     p.add_argument("--max-heavy",type=int,choices=(1,2),default=2)
     p.add_argument("--start-window-s",type=float,default=600.)
     p.add_argument("--reserve-mib",type=int,default=1536)

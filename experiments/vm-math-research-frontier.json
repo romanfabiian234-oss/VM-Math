@@ -336,6 +336,336 @@
           "resume_path": "../vm-math-neural-state/autonomy-v111/v124-plan-f1-83/resume.pt"
         }
       ]
+    },
+    {
+      "id": "v126-from-diagnosis",
+      "lane": "grounded-plan",
+      "priority": 20,
+      "hypothesis": "Train a conditional pointer head if frozen evidence implicates operand selection.",
+      "after": [
+        "v125-frozen-pointer-diagnostic"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v125-frozen-pointer-diagnostic",
+            "minimum_repairable"
+          ],
+          "minimum": 10
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v126-conditional-f0-37",
+          "script": "train_tat_conditional_v126.py",
+          "args": [
+            "--train",
+            "/tmp/vm120-tat/train.json",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v126-conditional-f0-37",
+            "--seed",
+            "37",
+            "--fold",
+            "0"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v126-conditional-f0-37/result.json",
+          "keys": [
+            "results",
+            "held",
+            "weights_sha256"
+          ],
+          "needs": [
+            "v125-frozen-pointer-diagnostic"
+          ],
+          "max_threads": 1,
+          "ram": 700,
+          "seconds": 18,
+          "timeout": 120,
+          "priority": 92,
+          "resume_path": "../vm-math-neural-state/autonomy-v111/v126-conditional-f0-37/resume.pt"
+        },
+        {
+          "id": "v126-conditional-f0-83",
+          "script": "train_tat_conditional_v126.py",
+          "args": [
+            "--train",
+            "/tmp/vm120-tat/train.json",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v126-conditional-f0-83",
+            "--seed",
+            "83",
+            "--fold",
+            "0"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v126-conditional-f0-83/result.json",
+          "keys": [
+            "results",
+            "held",
+            "weights_sha256"
+          ],
+          "needs": [
+            "v125-frozen-pointer-diagnostic"
+          ],
+          "max_threads": 1,
+          "ram": 700,
+          "seconds": 18,
+          "timeout": 120,
+          "priority": 92,
+          "resume_path": "../vm-math-neural-state/autonomy-v111/v126-conditional-f0-83/resume.pt"
+        }
+      ]
+    },
+    {
+      "id": "v127-transfer-plan",
+      "lane": "grounded-plan",
+      "priority": 15,
+      "hypothesis": "Train fresh conditional models on a second predefined group.",
+      "after": [
+        "v126-conditional-f0-37",
+        "v126-conditional-f0-83",
+        "v124-plan-f0-37",
+        "v124-plan-f0-83"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v126-conditional-f0-37",
+            "results.learned.answer"
+          ],
+          "right": [
+            "v124-plan-f0-37",
+            "results.learned.answer"
+          ],
+          "minimum": 3
+        },
+        {
+          "left": [
+            "v126-conditional-f0-83",
+            "results.learned.answer"
+          ],
+          "right": [
+            "v124-plan-f0-83",
+            "results.learned.answer"
+          ],
+          "minimum": 3
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v126-conditional-f1-37",
+          "script": "train_tat_conditional_v126.py",
+          "args": [
+            "--train",
+            "/tmp/vm120-tat/train.json",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v126-conditional-f1-37",
+            "--seed",
+            "37",
+            "--fold",
+            "1"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v126-conditional-f1-37/result.json",
+          "keys": [
+            "results",
+            "held",
+            "weights_sha256"
+          ],
+          "needs": [
+            "v126-conditional-f0-37",
+            "v126-conditional-f0-83",
+            "v124-plan-f0-37",
+            "v124-plan-f0-83"
+          ],
+          "max_threads": 1,
+          "ram": 700,
+          "seconds": 18,
+          "timeout": 120,
+          "priority": 92,
+          "resume_path": "../vm-math-neural-state/autonomy-v111/v126-conditional-f1-37/resume.pt"
+        },
+        {
+          "id": "v126-conditional-f1-83",
+          "script": "train_tat_conditional_v126.py",
+          "args": [
+            "--train",
+            "/tmp/vm120-tat/train.json",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v126-conditional-f1-83",
+            "--seed",
+            "83",
+            "--fold",
+            "1"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v126-conditional-f1-83/result.json",
+          "keys": [
+            "results",
+            "held",
+            "weights_sha256"
+          ],
+          "needs": [
+            "v126-conditional-f0-37",
+            "v126-conditional-f0-83",
+            "v124-plan-f0-37",
+            "v124-plan-f0-83"
+          ],
+          "max_threads": 1,
+          "ram": 700,
+          "seconds": 18,
+          "timeout": 120,
+          "priority": 92,
+          "resume_path": "../vm-math-neural-state/autonomy-v111/v126-conditional-f1-83/resume.pt"
+        }
+      ]
+    },
+    {
+      "id": "v127-analyze-regression",
+      "lane": "grounded-plan",
+      "priority": 15,
+      "hypothesis": "Explain the failed conditional model with frozen operand and order diagnostics.",
+      "after": [
+        "v126-conditional-f0-37",
+        "v126-conditional-f0-83",
+        "v124-plan-f0-37",
+        "v124-plan-f0-83"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v126-conditional-f0-37",
+            "results.learned.answer"
+          ],
+          "right": [
+            "v124-plan-f0-37",
+            "results.learned.answer"
+          ],
+          "minimum": 3
+        },
+        {
+          "left": [
+            "v126-conditional-f0-83",
+            "results.learned.answer"
+          ],
+          "right": [
+            "v124-plan-f0-83",
+            "results.learned.answer"
+          ],
+          "minimum": 3
+        }
+      ],
+      "accept_pass": false,
+      "jobs": [
+        {
+          "id": "v127-no-gain-diagnostic",
+          "script": "audit_tat_plan_gap_v125.py",
+          "args": [
+            "--source",
+            "/tmp/vm120-tat/train.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v127-no-gain-diagnostic.json",
+            "--prefix",
+            "v126-conditional-f0"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v127-no-gain-diagnostic.json",
+          "keys": [
+            "minimum_repairable",
+            "results"
+          ],
+          "needs": [
+            "v126-conditional-f0-37",
+            "v126-conditional-f0-83",
+            "v124-plan-f0-37",
+            "v124-plan-f0-83"
+          ],
+          "ram": 700,
+          "max_threads": 1,
+          "seconds": 10,
+          "timeout": 75,
+          "priority": 90
+        }
+      ]
+    },
+    {
+      "id": "v128-multiset-from-diagnosis",
+      "lane": "grounded-plan",
+      "priority": 20,
+      "hypothesis": "Jointly predict the operand multiset: wrong multiplicity dominates permutation-only mistakes.",
+      "after": [
+        "v127-no-gain-diagnostic"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v127-no-gain-diagnostic",
+            "minimum_repairable"
+          ],
+          "minimum": 60
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v128-multiset-f0-37",
+          "script": "train_tat_multiset_v128.py",
+          "args": [
+            "--train",
+            "/tmp/vm120-tat/train.json",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v128-multiset-f0-37",
+            "--seed",
+            "37",
+            "--fold",
+            "0"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v128-multiset-f0-37/result.json",
+          "keys": [
+            "results",
+            "held",
+            "weights_sha256"
+          ],
+          "needs": [
+            "v127-no-gain-diagnostic"
+          ],
+          "max_threads": 1,
+          "ram": 700,
+          "seconds": 18,
+          "timeout": 120,
+          "priority": 92,
+          "resume_path": "../vm-math-neural-state/autonomy-v111/v128-multiset-f0-37/resume.pt"
+        },
+        {
+          "id": "v128-multiset-f0-83",
+          "script": "train_tat_multiset_v128.py",
+          "args": [
+            "--train",
+            "/tmp/vm120-tat/train.json",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v128-multiset-f0-83",
+            "--seed",
+            "83",
+            "--fold",
+            "0"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v128-multiset-f0-83/result.json",
+          "keys": [
+            "results",
+            "held",
+            "weights_sha256"
+          ],
+          "needs": [
+            "v127-no-gain-diagnostic"
+          ],
+          "max_threads": 1,
+          "ram": 700,
+          "seconds": 18,
+          "timeout": 120,
+          "priority": 92,
+          "resume_path": "../vm-math-neural-state/autonomy-v111/v128-multiset-f0-83/resume.pt"
+        }
+      ]
     }
   ]
 }
