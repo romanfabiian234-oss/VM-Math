@@ -1,0 +1,33 @@
+{
+  "hypothesis": "Check authenticated chart questions for independent physical ordered subtraction candidates.",
+  "id": "v197-chartqa-independent-direction-check",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-chartqa-index.zip",
+        "--training-source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v197-chartqa-direction-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v197-chartqa-direction-scope.json",
+      "id": "v197-chartqa-direction-scope",
+      "keys": [
+        "admitted",
+        "eligible",
+        "rejected"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v196-relative-token-held"
+      ],
+      "priority": 95,
+      "ram": 380,
+      "script": "audit_chartqa_direction_v197.py",
+      "seconds": 9,
+      "timeout": 85
+    }
+  ],
+  "ready_unix": 1796799956.2850535
+}
