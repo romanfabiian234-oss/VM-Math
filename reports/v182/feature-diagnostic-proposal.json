@@ -1,0 +1,32 @@
+{
+  "id": "v187-tabmwp-frozen-question-mechanisms",
+  "hypothesis": "Separate explicit lexical overlap signal from the learned question embedding after frozen evaluation.",
+  "jobs": [
+    {
+      "id": "v187-tabmwp-question-feature-diagnostic",
+      "script": "audit_tabmwp_subtraction_v187.py",
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v187-tabmwp-question-feature-diagnostic.json",
+        "--admission",
+        "../vm-math-neural-state/autonomy-v111/v184-tabmwp-subtract-admission.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v187-tabmwp-question-feature-diagnostic.json",
+      "keys": [
+        "out",
+        "n",
+        "scope"
+      ],
+      "needs": [
+        "v186-subtract-held"
+      ],
+      "ram": 690,
+      "max_threads": 1,
+      "seconds": 9,
+      "timeout": 90,
+      "priority": 96
+    }
+  ]
+}

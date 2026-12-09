@@ -1,0 +1,58 @@
+{
+  "fit_eligible": false,
+  "gates": {
+    "dev": [
+      48,
+      6
+    ],
+    "train": [
+      180,
+      20
+    ]
+  },
+  "result": {
+    "dev": {
+      "candidate_tables": 249,
+      "eligible": false,
+      "ops": {
+        "+": 109,
+        "-": 140
+      },
+      "rejected": {
+        "ambiguous_physical_operands": 164,
+        "nonfree": 786,
+        "train_question_pattern_overlap": 3103,
+        "train_table_overlap": 171,
+        "trivial_inventory": 408,
+        "unsupported_candidate_values": 553,
+        "unverified_single_equation": 2252
+      },
+      "seal": "bdd0541ec9bcfd9908a80f9c7422fd1411285cc37b2a9bc6f2631b51f83cfb4e"
+    },
+    "train": {
+      "candidate_tables": 1130,
+      "eligible": false,
+      "ops": {
+        "*": 1,
+        "+": 414,
+        "-": 715
+      },
+      "rejected": {
+        "ambiguous_physical_operands": 787,
+        "nonfree": 5744,
+        "one_per_table": 1,
+        "trivial_inventory": 1326,
+        "unsupported_candidate_values": 1639,
+        "unverified_single_equation": 12431,
+        "verification_mismatch": 1
+      },
+      "seal": "9da068fcacba2915f17a5fe7bde6634be5a427a37c090ae827adf17e1db9b4a7"
+    }
+  },
+  "scope": "Single grounded integer operation. DEV table and digit-masked full-question pattern disjoint; not a same-context or multi-step test.",
+  "source_commit": "5a1a52214521590b075f545b76a4f5ce666345e3",
+  "source_sha256": {
+    "dev": "e20fa61be57f66fb574c7fe97e8ef958d8589bfe10371947d7214ac3bf51e904",
+    "train": "63e57d9a212740f080d4e08657d7aeda3d9f95b26c74a1bdfd9c576846d9b828"
+  }
+}

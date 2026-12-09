@@ -1,0 +1,39 @@
+{
+  "fit_eligible": true,
+  "gate": [
+    200,
+    48
+  ],
+  "source_commit": "5a1a52214521590b075f545b76a4f5ce666345e3",
+  "test": {
+    "kept": 128,
+    "rejected": {
+      "ambiguous_physical_operands": 154,
+      "nonfree": 804,
+      "not_subtraction": 100,
+      "prior_question_pattern": 3187,
+      "prior_table": 171,
+      "trivial_inventory": 459,
+      "unsupported_candidate_values": 516,
+      "unverified_single_equation": 2167
+    },
+    "seal": "930ab1dd29f0cbe4793605de422046793e69d0cc57f576d3095f99f03fe6072c",
+    "total": 7686
+  },
+  "test_source_sha256": "c47607dad36477725087cb4e5317fe1e89a69dfed404eca430673bda36fda45c",
+  "train": {
+    "kept": 715,
+    "rejected": {
+      "ambiguous_physical_operands": 787,
+      "duplicate_table": 1,
+      "nonfree": 5744,
+      "not_subtraction": 415,
+      "trivial_inventory": 1326,
+      "unsupported_candidate_values": 1639,
+      "unverified_single_equation": 12431,
+      "verification_mismatch": 1
+    },
+    "seal": "3f8aad7b5463eceb691cad570d276ee1679a7ecc09dfff51c70b76716f8c2095",
+    "total": 23059
+  }
+}

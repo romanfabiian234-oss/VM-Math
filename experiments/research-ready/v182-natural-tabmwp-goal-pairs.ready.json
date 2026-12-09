@@ -1,0 +1,31 @@
+{
+  "hypothesis": "Independently sourced grade-level tables may contain physically grounded same-context changed goals.",
+  "id": "v182-natural-tabmwp-goal-pairs",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v182-tabmwp-goal-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v182-tabmwp-goal-scope.json",
+      "id": "v182-tabmwp-goal-scope",
+      "keys": [
+        "counts",
+        "fit_eligible",
+        "source_commit"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v181-gsmplus-goal-scope"
+      ],
+      "priority": 96,
+      "ram": 400,
+      "script": "audit_tabmwp_goal_scope_v182.py",
+      "seconds": 12,
+      "timeout": 90
+    }
+  ],
+  "ready_unix": 1796797925.26134
+}

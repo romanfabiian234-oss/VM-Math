@@ -1,0 +1,30 @@
+{
+  "id": "v184-tabmwp-ordered-test-admission",
+  "hypothesis": "Diagnostic only: question-sensitive ordered operands on untouched TEST with operation fixed.",
+  "jobs": [
+    {
+      "id": "v184-tabmwp-subtract-admission",
+      "script": "tabmwp_subtraction_v184.py",
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v184-tabmwp-subtract-admission.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v184-tabmwp-subtract-admission.json",
+      "keys": [
+        "fit_eligible",
+        "test",
+        "train"
+      ],
+      "needs": [
+        "v183-tabmwp-operand-scope"
+      ],
+      "ram": 520,
+      "max_threads": 1,
+      "seconds": 10,
+      "timeout": 90,
+      "priority": 96
+    }
+  ]
+}

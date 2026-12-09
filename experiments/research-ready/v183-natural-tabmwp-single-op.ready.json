@@ -1,0 +1,31 @@
+{
+  "hypothesis": "A distinct physically attributable one-step operation task can isolate goal grounding on new real tables.",
+  "id": "v183-natural-tabmwp-single-op",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v183-tabmwp-operand-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v183-tabmwp-operand-scope.json",
+      "id": "v183-tabmwp-operand-scope",
+      "keys": [
+        "result",
+        "fit_eligible",
+        "source_commit"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v182-tabmwp-goal-scope"
+      ],
+      "priority": 96,
+      "ram": 400,
+      "script": "audit_tabmwp_operand_scope_v183.py",
+      "seconds": 12,
+      "timeout": 90
+    }
+  ],
+  "ready_unix": 1796797949.6467385
+}

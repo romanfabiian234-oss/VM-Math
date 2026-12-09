@@ -1,0 +1,108 @@
+{
+  "advance": true,
+  "diagnostic": {
+    "question-307": {
+      "masked_test": {
+        "answer": 13,
+        "answer_collisions": 0,
+        "left": 32,
+        "ordered_pair": 13,
+        "reversed_pair": 3,
+        "right": 50
+      },
+      "train": {
+        "answer": 579,
+        "answer_collisions": 0,
+        "left": 616,
+        "ordered_pair": 579,
+        "reversed_pair": 6,
+        "right": 649
+      }
+    },
+    "question-509": {
+      "masked_test": {
+        "answer": 14,
+        "answer_collisions": 1,
+        "left": 36,
+        "ordered_pair": 13,
+        "reversed_pair": 2,
+        "right": 56
+      },
+      "train": {
+        "answer": 604,
+        "answer_collisions": 0,
+        "left": 630,
+        "ordered_pair": 604,
+        "reversed_pair": 3,
+        "right": 664
+      }
+    },
+    "table-307": {
+      "train": {
+        "answer": 510,
+        "answer_collisions": 2,
+        "left": 561,
+        "ordered_pair": 508,
+        "reversed_pair": 2,
+        "right": 613
+      }
+    },
+    "table-509": {
+      "train": {
+        "answer": 529,
+        "answer_collisions": 1,
+        "left": 575,
+        "ordered_pair": 528,
+        "reversed_pair": 3,
+        "right": 621
+      }
+    }
+  },
+  "gains": {
+    "307": {
+      "answer": 29,
+      "ordered_pair": 29
+    },
+    "509": {
+      "answer": 34,
+      "ordered_pair": 34
+    }
+  },
+  "metrics": {
+    "question-307": {
+      "answer": 46,
+      "answer_collisions": 0,
+      "left": 61,
+      "ordered_pair": 46,
+      "reversed_pair": 21,
+      "right": 71
+    },
+    "question-509": {
+      "answer": 55,
+      "answer_collisions": 0,
+      "left": 64,
+      "ordered_pair": 55,
+      "reversed_pair": 18,
+      "right": 81
+    },
+    "table-307": {
+      "answer": 17,
+      "answer_collisions": 0,
+      "left": 37,
+      "ordered_pair": 17,
+      "reversed_pair": 1,
+      "right": 47
+    },
+    "table-509": {
+      "answer": 21,
+      "answer_collisions": 0,
+      "left": 41,
+      "ordered_pair": 21,
+      "reversed_pair": 1,
+      "right": 58
+    }
+  },
+  "scope": "Subtraction fixed, deterministic execution. TEST excludes exact prior tables and digit-masked prior questions. In-fit and masked diagnostics do not count as independent transfer.",
+  "test_rows": 128,
+  "train_rows": 715
+}

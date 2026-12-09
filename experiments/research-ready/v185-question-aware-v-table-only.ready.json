@@ -1,0 +1,166 @@
+{
+  "hypothesis": "Test whether real question text improves ordered subtraction operands on strictly disjoint TEST tables.",
+  "id": "v185-question-aware-v-table-only",
+  "jobs": [
+    {
+      "args": [
+        "--mode",
+        "fit",
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--admission",
+        "../vm-math-neural-state/autonomy-v111/v184-tabmwp-subtract-admission.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v185-subtract-question-307/result.json",
+        "--arm",
+        "question",
+        "--seed",
+        "307"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v185-subtract-question-307/result.json",
+      "id": "v185-subtract-question-307",
+      "keys": [
+        "cfg",
+        "weights_sha",
+        "checkpoint_sha"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v184-tabmwp-subtract-admission"
+      ],
+      "priority": 96,
+      "ram": 690,
+      "script": "train_tabmwp_subtraction_v185.py",
+      "seconds": 25,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--mode",
+        "fit",
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--admission",
+        "../vm-math-neural-state/autonomy-v111/v184-tabmwp-subtract-admission.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v185-subtract-question-509/result.json",
+        "--arm",
+        "question",
+        "--seed",
+        "509"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v185-subtract-question-509/result.json",
+      "id": "v185-subtract-question-509",
+      "keys": [
+        "cfg",
+        "weights_sha",
+        "checkpoint_sha"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v184-tabmwp-subtract-admission"
+      ],
+      "priority": 96,
+      "ram": 690,
+      "script": "train_tabmwp_subtraction_v185.py",
+      "seconds": 25,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--mode",
+        "fit",
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--admission",
+        "../vm-math-neural-state/autonomy-v111/v184-tabmwp-subtract-admission.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v185-subtract-table-307/result.json",
+        "--arm",
+        "table",
+        "--seed",
+        "307"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v185-subtract-table-307/result.json",
+      "id": "v185-subtract-table-307",
+      "keys": [
+        "cfg",
+        "weights_sha",
+        "checkpoint_sha"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v184-tabmwp-subtract-admission"
+      ],
+      "priority": 96,
+      "ram": 690,
+      "script": "train_tabmwp_subtraction_v185.py",
+      "seconds": 25,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--mode",
+        "fit",
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--admission",
+        "../vm-math-neural-state/autonomy-v111/v184-tabmwp-subtract-admission.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v185-subtract-table-509/result.json",
+        "--arm",
+        "table",
+        "--seed",
+        "509"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v185-subtract-table-509/result.json",
+      "id": "v185-subtract-table-509",
+      "keys": [
+        "cfg",
+        "weights_sha",
+        "checkpoint_sha"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v184-tabmwp-subtract-admission"
+      ],
+      "priority": 96,
+      "ram": 690,
+      "script": "train_tabmwp_subtraction_v185.py",
+      "seconds": 25,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--mode",
+        "eval",
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--admission",
+        "../vm-math-neural-state/autonomy-v111/v184-tabmwp-subtract-admission.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v186-subtract-held.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v186-subtract-held.json",
+      "id": "v186-subtract-held",
+      "keys": [
+        "metrics",
+        "advance",
+        "test_rows"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v185-subtract-question-307",
+        "v185-subtract-question-509",
+        "v185-subtract-table-307",
+        "v185-subtract-table-509"
+      ],
+      "priority": 96,
+      "ram": 690,
+      "script": "train_tabmwp_subtraction_v185.py",
+      "seconds": 25,
+      "timeout": 120
+    }
+  ],
+  "ready_unix": 1796798007.7953835
+}

@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "dev": {
+      "one_pair_per_table_seal": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "qualified_pair_groups": 0,
+      "rejected": {
+        "exact_train_question_overlap": 2171,
+        "exact_train_table_overlap": 171,
+        "nonunique_or_unattributed_operands": 1210,
+        "not_free_text": 913,
+        "not_two_to_six_ops": 654,
+        "orphan_annotated_steps": 3,
+        "unsupported_answer": 250,
+        "unsupported_equation_count": 1665,
+        "unsupported_equation_syntax": 522
+      },
+      "rows": 7686,
+      "strict_pairs": 0,
+      "tables_with_multiple_rows": 16,
+      "unique_tables": 7546,
+      "verified_questions": 127
+    },
+    "train": {
+      "one_pair_per_table_seal": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "qualified_pair_groups": 0,
+      "rejected": {
+        "nonunique_or_unattributed_operands": 4692,
+        "not_free_text": 5744,
+        "not_two_to_six_ops": 2455,
+        "orphan_annotated_steps": 6,
+        "unsupported_answer": 1014,
+        "unsupported_equation_count": 6672,
+        "unsupported_equation_syntax": 2051
+      },
+      "rows": 23059,
+      "strict_pairs": 0,
+      "tables_with_multiple_rows": 49,
+      "unique_tables": 22620,
+      "verified_questions": 425
+    }
+  },
+  "fit_eligible": false,
+  "minimum_dev_tables": 24,
+  "minimum_train_tables": 80,
+  "scope": "Exact table/question disjoint DEV, exact rational arithmetic and unique cell provenance. No model, no outside semantic review or raw text output.",
+  "source_commit": "5a1a52214521590b075f545b76a4f5ce666345e3",
+  "source_sha256": {
+    "dev": "e20fa61be57f66fb574c7fe97e8ef958d8589bfe10371947d7214ac3bf51e904",
+    "train": "63e57d9a212740f080d4e08657d7aeda3d9f95b26c74a1bdfd9c576846d9b828"
+  }
+}
