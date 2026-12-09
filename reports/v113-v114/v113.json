@@ -1,0 +1,146 @@
+{
+  "admission": "insufficient_numeric_pilot",
+  "cpu_seconds": 0.155123398,
+  "criteria": {
+    "train_candidates": 120,
+    "train_nonyear": 40,
+    "validation_candidates": 30
+  },
+  "result": {
+    "train": {
+      "candidate_sha256": "6236988ca7bc34eab7ba1357cce0559402b0300bb482bd70f72e44fc30d80e7c",
+      "details": {
+        "coverage_within_13": 10,
+        "eligible_two_slots": 44,
+        "lexical_strict_complete": 0,
+        "lexical_two_support": 2,
+        "year_shaped": 49,
+        "zero_lexical_support": 8
+      },
+      "distinct_support_titles": 108,
+      "max_sentences": 73,
+      "max_tokens": 1408,
+      "outcomes": {
+        "ambiguous_or_unsupported_answer_pointer": 31,
+        "candidate": 54,
+        "cross_split_support_title": 13,
+        "nonnumeric_answer": 902
+      },
+      "rows": 1000
+    },
+    "validation": {
+      "candidate_sha256": "56d12b2dadc81f53f22078a7c724ad158863b3ee3355bc124a93d44f1f654ed6",
+      "details": {
+        "coverage_within_13": 3,
+        "eligible_two_slots": 14,
+        "lexical_strict_complete": 1,
+        "lexical_two_support": 2,
+        "year_shaped": 16,
+        "zero_lexical_support": 2
+      },
+      "distinct_support_titles": 38,
+      "max_sentences": 72,
+      "max_tokens": 1417,
+      "outcomes": {
+        "ambiguous_or_unsupported_answer_pointer": 10,
+        "candidate": 19,
+        "invalid_or_not_two_documents": 1,
+        "nonnumeric_answer": 470
+      },
+      "rows": 500
+    }
+  },
+  "source_pages": [
+    {
+      "offset": 0,
+      "rows": 100,
+      "sha256": "bc683ed0158533d25cb02579dffbcbc9a56b7f48a8c711670e45990aa7d41968",
+      "split": "train"
+    },
+    {
+      "offset": 100,
+      "rows": 100,
+      "sha256": "7b74ecc885b3be3e271faedf06b4a45721a3667e23507ec386374fdf3c78838f",
+      "split": "train"
+    },
+    {
+      "offset": 1000,
+      "rows": 100,
+      "sha256": "7f77f2192d211fe21ae2b282bd83de663f6278c37b550d1d2c69180f2212f37e",
+      "split": "train"
+    },
+    {
+      "offset": 6000,
+      "rows": 100,
+      "sha256": "81fa86eb84b53cdf65a10d8e6037aa7ed278a5b74bfe1bb3987be4a7cf7ed06b",
+      "split": "train"
+    },
+    {
+      "offset": 17000,
+      "rows": 100,
+      "sha256": "5a87b4707701e043ce4831c4a49ad93aa14ee3e6cb502fc30c1cca675e5f1b8a",
+      "split": "train"
+    },
+    {
+      "offset": 34000,
+      "rows": 100,
+      "sha256": "08b5f1313972186699d0e3d219b9539c12ee504e9034e3eca30c4555fab9c7f2",
+      "split": "train"
+    },
+    {
+      "offset": 51000,
+      "rows": 100,
+      "sha256": "19b06256f5f8e376ab261d7b51bc88dea89dc9da5a6bd86162c972dee418a3f5",
+      "split": "train"
+    },
+    {
+      "offset": 68000,
+      "rows": 100,
+      "sha256": "47d206164f7f8e356f11823b134b28ca5a57c82c322c05f3b5b1a8f91f876e68",
+      "split": "train"
+    },
+    {
+      "offset": 84000,
+      "rows": 100,
+      "sha256": "561124303257a60324b21eaeaa3c73f3aa141e5af4be244dfdc62028ef84a754",
+      "split": "train"
+    },
+    {
+      "offset": 90000,
+      "rows": 100,
+      "sha256": "e5d3932a188754ee7eb56caec1d3dc76f34fafa81285dc3e628ef80aaa69241a",
+      "split": "train"
+    },
+    {
+      "offset": 0,
+      "rows": 100,
+      "sha256": "d2d4806c1337dc8e60958ac06647c630716479695bac029336f0e8ae3ba2234b",
+      "split": "validation"
+    },
+    {
+      "offset": 1200,
+      "rows": 100,
+      "sha256": "2873db7f403246c41f45e5a9ca82dfb0e1a69927bf7513411943f855da9bdfc6",
+      "split": "validation"
+    },
+    {
+      "offset": 3100,
+      "rows": 100,
+      "sha256": "32da020bd7e23adc0e1cbfaaf22e9ce7f97880f6f386cb4d58086c79fe3c40fc",
+      "split": "validation"
+    },
+    {
+      "offset": 5000,
+      "rows": 100,
+      "sha256": "6cb3fdd33fa20bbd7ed72b1e9259c3204fbb08f61f2a7d6a7a0de818aeb2e644",
+      "split": "validation"
+    },
+    {
+      "offset": 7000,
+      "rows": 100,
+      "sha256": "c38ccb3cc66d18d62e346e2067d5cabcc1c08db3be4ba5de7b9b4e32123981b5",
+      "split": "validation"
+    }
+  ],
+  "source_scope": "deterministic service page sample, not entire dataset; cross-split title filter uses sampled validation titles only"
+}

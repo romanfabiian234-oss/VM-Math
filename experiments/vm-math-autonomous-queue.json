@@ -346,6 +346,208 @@
       "script": "audit_context_sequence_v112.py",
       "seconds": 6,
       "timeout": 45
+    },
+    {
+      "args": [
+        "--input",
+        "/tmp/vm113-hotpot",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v113/result.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v113/result.json",
+      "id": "v113-hotpot-numeric-source",
+      "keys": [
+        "result",
+        "criteria",
+        "admission",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "needs": [],
+      "priority": 36,
+      "ram": 280,
+      "script": "audit_hotpot_numeric_v113.py",
+      "seconds": 4,
+      "timeout": 35
+    },
+    {
+      "args": [
+        "--input",
+        "/tmp/vm113-hotpot",
+        "--seed",
+        "37",
+        "--arm",
+        "bridge",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v114-37-bridge"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v114-37-bridge/result.json",
+      "id": "v114-fit-37-bridge",
+      "keys": [
+        "contract",
+        "held_exact_pair",
+        "weights_sha256",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v113-hotpot-numeric-source"
+      ],
+      "priority": 35,
+      "ram": 540,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v114-37-bridge/resume.pt",
+      "script": "train_hotpot_support_pair_v114.py",
+      "seconds": 10,
+      "timeout": 60
+    },
+    {
+      "args": [
+        "--input",
+        "/tmp/vm113-hotpot",
+        "--seed",
+        "37",
+        "--arm",
+        "no-bridge",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v114-37-no-bridge"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v114-37-no-bridge/result.json",
+      "id": "v114-fit-37-no-bridge",
+      "keys": [
+        "contract",
+        "held_exact_pair",
+        "weights_sha256",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v113-hotpot-numeric-source"
+      ],
+      "priority": 35,
+      "ram": 540,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v114-37-no-bridge/resume.pt",
+      "script": "train_hotpot_support_pair_v114.py",
+      "seconds": 10,
+      "timeout": 60
+    },
+    {
+      "args": [
+        "--input",
+        "/tmp/vm113-hotpot",
+        "--seed",
+        "83",
+        "--arm",
+        "bridge",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v114-83-bridge"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v114-83-bridge/result.json",
+      "id": "v114-fit-83-bridge",
+      "keys": [
+        "contract",
+        "held_exact_pair",
+        "weights_sha256",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v113-hotpot-numeric-source"
+      ],
+      "priority": 35,
+      "ram": 540,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v114-83-bridge/resume.pt",
+      "script": "train_hotpot_support_pair_v114.py",
+      "seconds": 10,
+      "timeout": 60
+    },
+    {
+      "args": [
+        "--input",
+        "/tmp/vm113-hotpot",
+        "--seed",
+        "83",
+        "--arm",
+        "no-bridge",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v114-83-no-bridge"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v114-83-no-bridge/result.json",
+      "id": "v114-fit-83-no-bridge",
+      "keys": [
+        "contract",
+        "held_exact_pair",
+        "weights_sha256",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v113-hotpot-numeric-source"
+      ],
+      "priority": 35,
+      "ram": 540,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v114-83-no-bridge/resume.pt",
+      "script": "train_hotpot_support_pair_v114.py",
+      "seconds": 10,
+      "timeout": 60
+    },
+    {
+      "args": [
+        "--prior",
+        "/tmp/vm113-hotpot",
+        "--fresh",
+        "/tmp/vm115-hotpot",
+        "--queue",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v115/result.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v115/result.json",
+      "id": "v115-fresh-support-replication",
+      "keys": [
+        "results",
+        "fresh_pages",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v114-fit-37-bridge",
+        "v114-fit-37-no-bridge",
+        "v114-fit-83-bridge",
+        "v114-fit-83-no-bridge"
+      ],
+      "priority": 33,
+      "ram": 420,
+      "script": "audit_hotpot_fresh_support_v115.py",
+      "seconds": 4,
+      "timeout": 40
+    },
+    {
+      "args": [
+        "--prior",
+        "/tmp/vm113-hotpot",
+        "--fresh",
+        "/tmp/vm115-hotpot",
+        "--queue",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v116/result.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v116/result.json",
+      "id": "v116-frozen-shortlist-headroom",
+      "keys": [
+        "results",
+        "scope",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v115-fresh-support-replication"
+      ],
+      "priority": 33,
+      "ram": 440,
+      "script": "audit_hotpot_shortlist_headroom_v116.py",
+      "seconds": 6,
+      "timeout": 40
     }
   ]
 }
