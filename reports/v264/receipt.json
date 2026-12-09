@@ -1,0 +1,41 @@
+{
+  "fit_admitted": false,
+  "scope": "author formal descriptions and multiple choice key alignment only; no visual model or theorem replay",
+  "sha256": {
+    "logic_forms.zip": "264cd7316056d7ee57171b57397e3555c97e40d648a4e901db7baec59423665d",
+    "train.zip": "e12ee4d2ad85117a4d4279ce46917ac5f2a3aaa2266d4413118b6087a151a95b",
+    "val.zip": "67b1b0a9b424cb5e6634d20a6494a554c529156a6cfd0492c636e047e13f314a"
+  },
+  "splits": {
+    "train": {
+      "counts": {
+        "angle_query": 249,
+        "chapters_with_strict_pairs": 4,
+        "direct_diagram_conflicts_or_scaled": 2,
+        "explicit_named_scalar_query": 544,
+        "length_query": 295,
+        "other_named_numeric_values_in_diagram": 224,
+        "rows": 2101,
+        "same_diagram_distinct_named_query_groups": 9,
+        "same_diagram_distinct_pairs": 20,
+        "unrecognized_source_root": 1382
+      },
+      "seal": "6aae914b0577d9e2855fa2c5ae47e6468bf2609753d7ba91c4478588cde8381c"
+    },
+    "val": {
+      "counts": {
+        "angle_query": 35,
+        "chapters_with_strict_pairs": 0,
+        "explicit_named_scalar_query": 76,
+        "length_query": 41,
+        "other_named_numeric_values_in_diagram": 32,
+        "rows": 300,
+        "unrecognized_source_root": 197
+      },
+      "seal": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "val_book_chapter_reuse": 103,
+  "val_exact_diagram_reuse": 87,
+  "val_exact_question_reuse": 161
+}

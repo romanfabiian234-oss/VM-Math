@@ -1,0 +1,29 @@
+{
+  "id": "v265-geometry-chapter-reconciliation",
+  "hypothesis": "Unparsed source formatting can conceal overlap and paired query groups; normalize the textbook/chapter pattern only.",
+  "jobs": [
+    {
+      "id": "v265-geometry-chapter-reconciliation",
+      "script": "audit_geometry_source_root_v265.py",
+      "args": [
+        "--source",
+        "/tmp/vm264-geometry",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v265-geometry-chapter-reconciliation.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v265-geometry-chapter-reconciliation.json",
+      "keys": [
+        "splits",
+        "val_book_chapter_reuse",
+        "val_exact_diagram_reuse",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 220,
+      "max_threads": 1,
+      "seconds": 15,
+      "timeout": 65,
+      "priority": 100
+    }
+  ]
+}

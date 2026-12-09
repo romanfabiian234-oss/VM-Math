@@ -1,0 +1,29 @@
+{
+  "id": "v264-geometry-author-goal-scope",
+  "hypothesis": "An identical geometry diagram may support genuinely different author-labeled numeric target queries while allowing exact entity checking.",
+  "jobs": [
+    {
+      "id": "v264-geometry-author-goal-scope",
+      "script": "audit_geometry_requested_target_v264.py",
+      "args": [
+        "--source",
+        "/tmp/vm264-geometry",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v264-geometry-author-goal-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v264-geometry-author-goal-scope.json",
+      "keys": [
+        "splits",
+        "val_book_chapter_reuse",
+        "val_exact_diagram_reuse",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 220,
+      "max_threads": 1,
+      "seconds": 15,
+      "timeout": 65,
+      "priority": 100
+    }
+  ]
+}

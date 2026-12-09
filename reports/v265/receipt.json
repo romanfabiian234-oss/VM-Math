@@ -1,0 +1,94 @@
+{
+  "fit_admitted": false,
+  "scope": "author formal descriptions and multiple choice key alignment only; no visual model or theorem replay",
+  "sha256": {
+    "logic_forms.zip": "264cd7316056d7ee57171b57397e3555c97e40d648a4e901db7baec59423665d",
+    "train.zip": "e12ee4d2ad85117a4d4279ce46917ac5f2a3aaa2266d4413118b6087a151a95b",
+    "val.zip": "67b1b0a9b424cb5e6634d20a6494a554c529156a6cfd0492c636e047e13f314a"
+  },
+  "splits": {
+    "train": {
+      "all_rows_per_chapter": {
+        "book1-chapter10": 229,
+        "book1-chapter11": 199,
+        "book1-chapter3": 70,
+        "book1-chapter4": 118,
+        "book1-chapter5": 77,
+        "book1-chapter6": 198,
+        "book1-chapter7": 125,
+        "book1-chapter8": 226,
+        "book1-chapter9": 8,
+        "book2-chapter10": 196,
+        "book2-chapter11": 113,
+        "book2-chapter3": 75,
+        "book2-chapter4": 79,
+        "book2-chapter5": 30,
+        "book2-chapter6": 111,
+        "book2-chapter7": 129,
+        "book2-chapter8": 117,
+        "book3-chapter10": 1
+      },
+      "counts": {
+        "angle_query": 249,
+        "chapters_with_strict_pairs": 9,
+        "direct_diagram_conflicts_or_scaled": 2,
+        "explicit_named_scalar_query": 544,
+        "length_query": 295,
+        "other_named_numeric_values_in_diagram": 224,
+        "rows": 2101,
+        "same_diagram_distinct_named_query_groups": 19,
+        "same_diagram_distinct_pairs": 32
+      },
+      "seal": "f8a69546f408ebf4e589cb79e3d8d291b2dfc2de6ef2378e65ae5e9b171a1014",
+      "strict_diagram_groups_per_chapter": {
+        "book1-chapter4": 1,
+        "book1-chapter5": 3,
+        "book1-chapter6": 1,
+        "book1-chapter7": 3,
+        "book2-chapter10": 2,
+        "book2-chapter11": 1,
+        "book2-chapter4": 2,
+        "book2-chapter6": 2,
+        "book2-chapter8": 4
+      }
+    },
+    "val": {
+      "all_rows_per_chapter": {
+        "book1-chapter10": 33,
+        "book1-chapter11": 22,
+        "book1-chapter3": 16,
+        "book1-chapter4": 19,
+        "book1-chapter5": 10,
+        "book1-chapter6": 17,
+        "book1-chapter7": 17,
+        "book1-chapter8": 36,
+        "book1-chapter9": 2,
+        "book2-chapter10": 31,
+        "book2-chapter11": 14,
+        "book2-chapter3": 7,
+        "book2-chapter4": 15,
+        "book2-chapter5": 4,
+        "book2-chapter6": 17,
+        "book2-chapter7": 24,
+        "book2-chapter8": 16
+      },
+      "counts": {
+        "angle_query": 35,
+        "chapters_with_strict_pairs": 1,
+        "explicit_named_scalar_query": 76,
+        "length_query": 41,
+        "other_named_numeric_values_in_diagram": 32,
+        "rows": 300,
+        "same_diagram_distinct_named_query_groups": 1,
+        "same_diagram_distinct_pairs": 1
+      },
+      "seal": "24313fb2f8b59b273a74e4e0fd67acba4c6ab2bcb0415ef6effe08e09522110e",
+      "strict_diagram_groups_per_chapter": {
+        "book2-chapter4": 1
+      }
+    }
+  },
+  "val_book_chapter_reuse": 300,
+  "val_exact_diagram_reuse": 87,
+  "val_exact_question_reuse": 161
+}
