@@ -1,0 +1,131 @@
+{
+  "hypothesis": "Separate sensitivity to added distractors and question rephrasing from already poor unperturbed plan accuracy on matched unseen variants.",
+  "id": "v176-eval-frozen-gsmplus",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-gsmplus-full-3474129.jsonl",
+        "--mini",
+        "/tmp/vm-gsmplus-mini-3474129.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v176-gsmplus-neutral-37.json",
+        "--arm",
+        "neutral",
+        "--seed",
+        "37",
+        "--weight-sha",
+        "fb9628f06667f7dff373b5125f1067ee32ff076f6439db5df103f9ac35b9ae12"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v176-gsmplus-neutral-37.json",
+      "id": "v176-gsmplus-neutral-37",
+      "keys": [
+        "eligible",
+        "counts"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v175-gsmplus-full-excluding-mini"
+      ],
+      "priority": 96,
+      "ram": 700,
+      "script": "audit_gsmplus_frozen_v176.py",
+      "seconds": 55,
+      "timeout": 150
+    },
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-gsmplus-full-3474129.jsonl",
+        "--mini",
+        "/tmp/vm-gsmplus-mini-3474129.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v176-gsmplus-neutral-83.json",
+        "--arm",
+        "neutral",
+        "--seed",
+        "83",
+        "--weight-sha",
+        "f3741eabbe9343c1fa19a079e34a2365a3ebbebeddfd5bec6af0c6e47fa2aa91"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v176-gsmplus-neutral-83.json",
+      "id": "v176-gsmplus-neutral-83",
+      "keys": [
+        "eligible",
+        "counts"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v175-gsmplus-full-excluding-mini"
+      ],
+      "priority": 96,
+      "ram": 700,
+      "script": "audit_gsmplus_frozen_v176.py",
+      "seconds": 55,
+      "timeout": 150
+    },
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-gsmplus-full-3474129.jsonl",
+        "--mini",
+        "/tmp/vm-gsmplus-mini-3474129.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v176-gsmplus-conditioned-37.json",
+        "--arm",
+        "conditioned",
+        "--seed",
+        "37",
+        "--weight-sha",
+        "54ed2027fddd2428799afc19584e02ba8c1b371a6b875f272c1cbdb07a3317ed"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v176-gsmplus-conditioned-37.json",
+      "id": "v176-gsmplus-conditioned-37",
+      "keys": [
+        "eligible",
+        "counts"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v175-gsmplus-full-excluding-mini"
+      ],
+      "priority": 96,
+      "ram": 700,
+      "script": "audit_gsmplus_frozen_v176.py",
+      "seconds": 55,
+      "timeout": 150
+    },
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-gsmplus-full-3474129.jsonl",
+        "--mini",
+        "/tmp/vm-gsmplus-mini-3474129.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v176-gsmplus-conditioned-83.json",
+        "--arm",
+        "conditioned",
+        "--seed",
+        "83",
+        "--weight-sha",
+        "323c2ed6b09747e4041622b13785c2175c7e10305336c1a3aef38c8dd3362b10"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v176-gsmplus-conditioned-83.json",
+      "id": "v176-gsmplus-conditioned-83",
+      "keys": [
+        "eligible",
+        "counts"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v175-gsmplus-full-excluding-mini"
+      ],
+      "priority": 96,
+      "ram": 700,
+      "script": "audit_gsmplus_frozen_v176.py",
+      "seconds": 55,
+      "timeout": 150
+    }
+  ],
+  "ready_unix": 1796796192.8162038
+}

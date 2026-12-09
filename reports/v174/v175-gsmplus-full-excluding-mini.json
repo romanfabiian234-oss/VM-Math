@@ -1,0 +1,66 @@
+{
+  "critical_thinking": {
+    "authors_marked_no_answer": 1019,
+    "cases_with_marked_calculations": 0,
+    "rows": 1019
+  },
+  "deduplication": "Every mini seed excluded across all perturbation families; not source-independent.",
+  "evaluate_eligible": true,
+  "excluded_mini_seed_count": 300,
+  "family_results": {
+    "distraction insertion": {
+      "cap_127_seal": "29944415100ac7182f45135bc22a63c3474063286e6eea855cf54145c451a70c",
+      "depth_cap_127": {
+        "2": 33,
+        "3": 13,
+        "4": 5
+      },
+      "eligible_cap_127": 51,
+      "eligible_without_range_cap": 95,
+      "rejected": {
+        "altered_ambiguous_numeric_provenance": 20,
+        "altered_unsupported_raw_numeric_notation": 5,
+        "changed_or_noninteger_answer": 4,
+        "no_distinct_unused_added_number": 16,
+        "seed_ambiguous_numeric_provenance": 50,
+        "seed_annotation_final_integer_mismatch": 20,
+        "seed_dead_or_disconnected_annotated_steps": 1,
+        "seed_not_two_to_four_complete_annotations": 223,
+        "seed_operand_not_visible_or_prior_result": 138,
+        "seed_unsupported_binary_annotation": 378,
+        "seed_unsupported_raw_number_inventory": 50,
+        "seed_unsupported_raw_numeric_notation": 19
+      }
+    },
+    "problem understanding": {
+      "cap_127_seal": "71083e36591e5913c12d7a865194333022514c23ab04173b8d7af420940f7196",
+      "depth_cap_127": {
+        "2": 44,
+        "3": 15,
+        "4": 5
+      },
+      "eligible_cap_127": 64,
+      "eligible_without_range_cap": 109,
+      "rejected": {
+        "altered_operand_not_visible_or_prior_result": 24,
+        "altered_unsupported_raw_number_inventory": 3,
+        "changed_or_noninteger_answer": 4,
+        "seed_ambiguous_numeric_provenance": 50,
+        "seed_annotation_final_integer_mismatch": 20,
+        "seed_dead_or_disconnected_annotated_steps": 1,
+        "seed_not_two_to_four_complete_annotations": 223,
+        "seed_operand_not_visible_or_prior_result": 138,
+        "seed_unsupported_binary_annotation": 378,
+        "seed_unsupported_raw_number_inventory": 50,
+        "seed_unsupported_raw_numeric_notation": 19
+      }
+    }
+  },
+  "fit_allowed": false,
+  "minimum_unique_pairs_per_family": 24,
+  "next_action": "frozen evaluation may be designed",
+  "rows": 8152,
+  "scope": "Official GSM8K TEST seeds perturbed by GSM-Plus; not an independent corpus nor independent semantic review. No held raw text exported.",
+  "source_commit": "3474129ec12fcd3e8ac08cb037aca1928efca98c1",
+  "source_sha256": "885c279bfa9cde767ea23f79fd462d566fa0dbf6af9f2dcf30c75aa94f3d4041"
+}

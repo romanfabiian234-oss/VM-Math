@@ -1,0 +1,2 @@
+# V175 follow-on · retain gate, exclude all mini seeds
+Apply the exact V174 gate to the authors' full 10,552-row release after excluding every mini seed from all perturbation categories. The source is larger, not independent. Eligibility alone cannot establish model capability. If both families have 24 cap-127 pairs, admit only frozen model evaluation on this cohort, keeping all seeds out of training. Otherwise stop scoring, record the bottleneck, and seek an independent natural candidate paired dataset or independently check references before another scratch fit.

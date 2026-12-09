@@ -1,0 +1,33 @@
+{
+  "hypothesis": "Check whether the larger release reaches the same physical-provenance gate on disjoint seeds.",
+  "id": "v175-qualify-nonmini-gsmplus",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-gsmplus-full-3474129.jsonl",
+        "--mini",
+        "/tmp/vm-gsmplus-mini-3474129.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v175-gsmplus-full-excluding-mini.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v175-gsmplus-full-excluding-mini.json",
+      "id": "v175-gsmplus-full-excluding-mini",
+      "keys": [
+        "family_results",
+        "evaluate_eligible",
+        "excluded_mini_seed_count"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v174-gsmplus-scope"
+      ],
+      "priority": 96,
+      "ram": 320,
+      "script": "audit_gsmplus_scope_v175.py",
+      "seconds": 7,
+      "timeout": 60
+    }
+  ],
+  "ready_unix": 1796796162.3138983
+}

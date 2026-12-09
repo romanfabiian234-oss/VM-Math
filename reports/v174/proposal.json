@@ -1,0 +1,30 @@
+{
+  "id": "v174-qualify-gsmplus-contrasts",
+  "hypothesis": "Quantify physically grounded answer-preserving reasoning contrasts under strict source checks.",
+  "jobs": [
+    {
+      "id": "v174-gsmplus-scope",
+      "script": "audit_gsmplus_scope_v174.py",
+      "args": [
+        "--source",
+        "/tmp/vm-gsmplus-mini-3474129.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v174-gsmplus-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v174-gsmplus-scope.json",
+      "keys": [
+        "family_results",
+        "evaluate_eligible",
+        "critical_thinking"
+      ],
+      "needs": [
+        "v173-grounding-infit-v-held"
+      ],
+      "ram": 256,
+      "max_threads": 1,
+      "seconds": 6,
+      "timeout": 60,
+      "priority": 96
+    }
+  ]
+}
