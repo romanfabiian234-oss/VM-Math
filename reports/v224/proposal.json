@@ -1,0 +1,132 @@
+{
+  "id": "v224-role-query-bottleneck-matched",
+  "hypothesis": "Forcing predicted role selection through learned query attention can improve perspective under fresh wording.",
+  "jobs": [
+    {
+      "id": "v224-role-bottleneck-seal",
+      "script": "train_role_binding_bottleneck_v224.py",
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v224-role-bottleneck-seal.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v224-role-bottleneck-seal.json",
+      "keys": [
+        "admitted",
+        "groups",
+        "seals"
+      ],
+      "needs": [
+        "v223-framenet-quantity-transfer"
+      ],
+      "ram": 435,
+      "max_threads": 1,
+      "seconds": 3,
+      "timeout": 130,
+      "priority": 95
+    },
+    {
+      "id": "v224-role-bottleneck-direct-37",
+      "script": "train_role_binding_bottleneck_v224.py",
+      "args": [
+        "--seed",
+        "37",
+        "--arm",
+        "direct",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v224-role-bottleneck-direct-37.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v224-role-bottleneck-direct-37.json",
+      "keys": [
+        "metrics",
+        "initialization_sha256",
+        "weight_sha256"
+      ],
+      "needs": [
+        "v224-role-bottleneck-seal"
+      ],
+      "ram": 435,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 130,
+      "priority": 95
+    },
+    {
+      "id": "v224-role-bottleneck-bottleneck-37",
+      "script": "train_role_binding_bottleneck_v224.py",
+      "args": [
+        "--seed",
+        "37",
+        "--arm",
+        "bottleneck",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v224-role-bottleneck-bottleneck-37.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v224-role-bottleneck-bottleneck-37.json",
+      "keys": [
+        "metrics",
+        "initialization_sha256",
+        "weight_sha256"
+      ],
+      "needs": [
+        "v224-role-bottleneck-seal"
+      ],
+      "ram": 435,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 130,
+      "priority": 95
+    },
+    {
+      "id": "v224-role-bottleneck-direct-83",
+      "script": "train_role_binding_bottleneck_v224.py",
+      "args": [
+        "--seed",
+        "83",
+        "--arm",
+        "direct",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v224-role-bottleneck-direct-83.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v224-role-bottleneck-direct-83.json",
+      "keys": [
+        "metrics",
+        "initialization_sha256",
+        "weight_sha256"
+      ],
+      "needs": [
+        "v224-role-bottleneck-seal"
+      ],
+      "ram": 435,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 130,
+      "priority": 95
+    },
+    {
+      "id": "v224-role-bottleneck-bottleneck-83",
+      "script": "train_role_binding_bottleneck_v224.py",
+      "args": [
+        "--seed",
+        "83",
+        "--arm",
+        "bottleneck",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v224-role-bottleneck-bottleneck-83.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v224-role-bottleneck-bottleneck-83.json",
+      "keys": [
+        "metrics",
+        "initialization_sha256",
+        "weight_sha256"
+      ],
+      "needs": [
+        "v224-role-bottleneck-seal"
+      ],
+      "ram": 435,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 130,
+      "priority": 95
+    }
+  ]
+}

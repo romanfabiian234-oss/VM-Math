@@ -1,0 +1,131 @@
+{
+  "id": "v222-transfer-role-layer",
+  "hypothesis": "Training-only entity role supervision improves operator sign after new event wording without supplying roles at inference.",
+  "jobs": [
+    {
+      "id": "v222-transfer-seal",
+      "script": "train_single_transfer_semantics_v222.py",
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v222-transfer-seal.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v222-transfer-seal.json",
+      "keys": [
+        "admitted",
+        "seals"
+      ],
+      "needs": [
+        "v221-dmath-atomic-operator"
+      ],
+      "ram": 425,
+      "max_threads": 1,
+      "seconds": 5,
+      "timeout": 130,
+      "priority": 95
+    },
+    {
+      "id": "v222-transfer-base-37",
+      "script": "train_single_transfer_semantics_v222.py",
+      "args": [
+        "--seed",
+        "37",
+        "--arm",
+        "base",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v222-transfer-base-37.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v222-transfer-base-37.json",
+      "keys": [
+        "metrics",
+        "initialization_sha256",
+        "weight_sha256"
+      ],
+      "needs": [
+        "v222-transfer-seal"
+      ],
+      "ram": 425,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 130,
+      "priority": 95
+    },
+    {
+      "id": "v222-transfer-role-37",
+      "script": "train_single_transfer_semantics_v222.py",
+      "args": [
+        "--seed",
+        "37",
+        "--arm",
+        "role",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v222-transfer-role-37.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v222-transfer-role-37.json",
+      "keys": [
+        "metrics",
+        "initialization_sha256",
+        "weight_sha256"
+      ],
+      "needs": [
+        "v222-transfer-seal"
+      ],
+      "ram": 425,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 130,
+      "priority": 95
+    },
+    {
+      "id": "v222-transfer-base-83",
+      "script": "train_single_transfer_semantics_v222.py",
+      "args": [
+        "--seed",
+        "83",
+        "--arm",
+        "base",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v222-transfer-base-83.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v222-transfer-base-83.json",
+      "keys": [
+        "metrics",
+        "initialization_sha256",
+        "weight_sha256"
+      ],
+      "needs": [
+        "v222-transfer-seal"
+      ],
+      "ram": 425,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 130,
+      "priority": 95
+    },
+    {
+      "id": "v222-transfer-role-83",
+      "script": "train_single_transfer_semantics_v222.py",
+      "args": [
+        "--seed",
+        "83",
+        "--arm",
+        "role",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v222-transfer-role-83.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v222-transfer-role-83.json",
+      "keys": [
+        "metrics",
+        "initialization_sha256",
+        "weight_sha256"
+      ],
+      "needs": [
+        "v222-transfer-seal"
+      ],
+      "ram": 425,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 130,
+      "priority": 95
+    }
+  ]
+}

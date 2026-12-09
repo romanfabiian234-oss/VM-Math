@@ -1,0 +1,30 @@
+{
+  "id": "v225-framenet-participant-role-scope",
+  "hypothesis": "Human verb role spans sufficiently cover a distinct lexical role-only diagnostic independent from arithmetic.",
+  "jobs": [
+    {
+      "id": "v225-framenet-participant-roles",
+      "script": "audit_framenet_participant_roles_v225.py",
+      "args": [
+        "--source",
+        "/tmp/vm-fn17-550b662.zip",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v225-framenet-participant-roles.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v225-framenet-participant-roles.json",
+      "keys": [
+        "admitted",
+        "groups",
+        "lexical_units"
+      ],
+      "needs": [
+        "v223-framenet-quantity-transfer"
+      ],
+      "ram": 180,
+      "max_threads": 1,
+      "seconds": 5,
+      "timeout": 75,
+      "priority": 93
+    }
+  ]
+}
