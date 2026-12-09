@@ -1,0 +1,5 @@
+# V340: source-authored nested-domain qualification
+
+Examined only three paired pure-polynomial examples from the pinned [PVS rational interval examples](https://github.com/nasa/pvslib/blob/57763e379b807f275f8ef337464afce145d7affc/interval_arith/examples/interval_examples4Q.pvs). The three larger-domain existential claims all have exact rational witnesses under the parsed polynomial expressions. **Zero** of the three comparisons are exact logical complements of their smaller-domain siblings: one keeps the comparison direction, and two share an equality boundary rather than excluding it. None of the small-domain claims was certified by the direct interval cap. Thus zero matched proof/countermodel pairs, no invalidity claim about the source, and no fit.
+
+Next worthwhile diagnostic: for the weakly reversed examples, demand a strictly violating rational witness beyond the equality boundary, verify PVS operator semantics, and attempt a more exact polynomial bound on the small box (a rational Bernstein certificate). The same-direction sibling still fails the pair gate. A sensitivity diagnosis would remain within one credited group, not a new training benchmark.

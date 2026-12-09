@@ -1,0 +1,32 @@
+{
+  "id": "v340-pvs-matched-domain-witness-pairs",
+  "hypothesis": "Authored matched nested domains expose real proof-vs-countermodel boundaries for exact rational polynomials.",
+  "jobs": [
+    {
+      "id": "v340-pvs-matched-domain-witness-pairs",
+      "script": "audit_pvs_paired_polynomial_domains_v340.py",
+      "args": [
+        "--source",
+        "/tmp/vm338-pvs/interval_examples4Q.pvs",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v340-pvs-matched-domain-witness-pairs.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v340-pvs-matched-domain-witness-pairs.json",
+      "keys": [
+        "source_pairs",
+        "exact_opposite_pairs",
+        "paired_verified",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v339-pvs-centered-actual-cpu-vs-cells"
+      ],
+      "ram": 350,
+      "max_threads": 1,
+      "seconds": 45,
+      "timeout": 170,
+      "priority": 100
+    }
+  ]
+}
