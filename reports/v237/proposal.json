@@ -1,0 +1,28 @@
+{
+  "id": "v237-scone-independent-scope",
+  "hypothesis": "Verified independent ScoNe contrast source supports joint scope sensitivity with modifier invariance.",
+  "jobs": [
+    {
+      "id": "v237-scone-scope",
+      "script": "audit_scone_scope_groups_v237.py",
+      "args": [
+        "--root",
+        "/tmp/vm237-scone",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v237-scone-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v237-scone-scope.json",
+      "keys": [
+        "admitted",
+        "splits",
+        "revision"
+      ],
+      "needs": [],
+      "ram": 65,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 30,
+      "priority": 100
+    }
+  ]
+}
