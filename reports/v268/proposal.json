@@ -1,0 +1,28 @@
+{
+  "id": "v268-formalgeo-matched-schedule",
+  "hypothesis": "Candidate theorem type and simple point overlap can be held fixed while the authored prerequisite relation changes.",
+  "jobs": [
+    {
+      "id": "v268-formalgeo-matched-schedule",
+      "script": "audit_formalgeo_matched_schedule_v268.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v268-formalgeo-matched-schedule.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v268-formalgeo-matched-schedule.json",
+      "keys": [
+        "counts",
+        "seals",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 220,
+      "max_threads": 1,
+      "seconds": 15,
+      "timeout": 80,
+      "priority": 100
+    }
+  ]
+}

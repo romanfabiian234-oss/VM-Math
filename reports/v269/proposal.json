@@ -1,0 +1,33 @@
+{
+  "id": "v269-formalgeo-reserved-book-hold",
+  "hypothesis": "A separate, previously unused proof-graph cohort from Geometry3K source chapters can reach adequate volume without consuming its test or the V268 validation diagnostic.",
+  "jobs": [
+    {
+      "id": "v269-formalgeo-reserved-book-hold",
+      "script": "audit_formalgeo_reserved_book_hold_v269.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo",
+        "--geom-train",
+        "/tmp/vm264-geometry/train.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v269-formalgeo-reserved-book-hold.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v269-formalgeo-reserved-book-hold.json",
+      "keys": [
+        "ge3_quarantined_roots",
+        "ge3_chapters",
+        "geoqa_fit_roots",
+        "ge3_seal",
+        "minimum_volume_only",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 220,
+      "max_threads": 1,
+      "seconds": 15,
+      "timeout": 80,
+      "priority": 100
+    }
+  ]
+}

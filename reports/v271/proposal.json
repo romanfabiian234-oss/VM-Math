@@ -1,0 +1,31 @@
+{
+  "id": "v271-formalgeo-simple-baselines",
+  "hypothesis": "An alignment rule or a linear classifier may explain the neural result on the matched annotated prerequisite task.",
+  "jobs": [
+    {
+      "id": "v271-formalgeo-simple-baselines",
+      "script": "audit_formalgeo_prereq_baselines_v271.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo",
+        "--geom-train",
+        "/tmp/vm264-geometry/train.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v271-formalgeo-simple-baselines.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v271-formalgeo-simple-baselines.json",
+      "keys": [
+        "methods",
+        "held_pairs",
+        "input_hashes",
+        "scope"
+      ],
+      "needs": [],
+      "ram": 560,
+      "max_threads": 1,
+      "seconds": 15,
+      "timeout": 80,
+      "priority": 100
+    }
+  ]
+}

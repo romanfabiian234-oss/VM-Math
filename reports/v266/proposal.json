@@ -1,0 +1,28 @@
+{
+  "id": "v266-formalgeo-proof-source",
+  "hypothesis": "Author proof DAGs may expose multiple valid orders with independently authored facts.",
+  "jobs": [
+    {
+      "id": "v266-formalgeo-proof-source",
+      "script": "audit_formalgeo_proof_source_v266.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v266-formalgeo-proof-source.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v266-formalgeo-proof-source.json",
+      "keys": [
+        "sources",
+        "original_geometry_test_excluded",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 220,
+      "max_threads": 1,
+      "seconds": 15,
+      "timeout": 80,
+      "priority": 100
+    }
+  ]
+}

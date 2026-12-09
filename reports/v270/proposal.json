@@ -1,0 +1,134 @@
+{
+  "id": "v270-formalgeo-theorem-binding",
+  "hypothesis": "Argument role alignment resolves human-annotated theorem dependencies after matching theorem identity and shared point counts.",
+  "jobs": [
+    {
+      "id": "v270-binding-37",
+      "script": "train_formalgeo_prereq_binding_v270.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo",
+        "--geom-train",
+        "/tmp/vm264-geometry/train.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v270-binding-37.json",
+        "--weights",
+        "../vm-math-neural-state/recovery-v226/v270-binding-37.pt",
+        "--mode",
+        "binding",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v270-binding-37.json",
+      "keys": [
+        "mode",
+        "seed",
+        "held_pairs",
+        "held_all_pairs_correct",
+        "weights_sha"
+      ],
+      "needs": [],
+      "ram": 720,
+      "max_threads": 1,
+      "seconds": 18,
+      "timeout": 100,
+      "priority": 100
+    },
+    {
+      "id": "v270-pooled-37",
+      "script": "train_formalgeo_prereq_binding_v270.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo",
+        "--geom-train",
+        "/tmp/vm264-geometry/train.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v270-pooled-37.json",
+        "--weights",
+        "../vm-math-neural-state/recovery-v226/v270-pooled-37.pt",
+        "--mode",
+        "pooled",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v270-pooled-37.json",
+      "keys": [
+        "mode",
+        "seed",
+        "held_pairs",
+        "held_all_pairs_correct",
+        "weights_sha"
+      ],
+      "needs": [],
+      "ram": 720,
+      "max_threads": 1,
+      "seconds": 18,
+      "timeout": 100,
+      "priority": 100
+    },
+    {
+      "id": "v270-binding-83",
+      "script": "train_formalgeo_prereq_binding_v270.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo",
+        "--geom-train",
+        "/tmp/vm264-geometry/train.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v270-binding-83.json",
+        "--weights",
+        "../vm-math-neural-state/recovery-v226/v270-binding-83.pt",
+        "--mode",
+        "binding",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v270-binding-83.json",
+      "keys": [
+        "mode",
+        "seed",
+        "held_pairs",
+        "held_all_pairs_correct",
+        "weights_sha"
+      ],
+      "needs": [],
+      "ram": 720,
+      "max_threads": 1,
+      "seconds": 18,
+      "timeout": 100,
+      "priority": 100
+    },
+    {
+      "id": "v270-pooled-83",
+      "script": "train_formalgeo_prereq_binding_v270.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo",
+        "--geom-train",
+        "/tmp/vm264-geometry/train.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v270-pooled-83.json",
+        "--weights",
+        "../vm-math-neural-state/recovery-v226/v270-pooled-83.pt",
+        "--mode",
+        "pooled",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v270-pooled-83.json",
+      "keys": [
+        "mode",
+        "seed",
+        "held_pairs",
+        "held_all_pairs_correct",
+        "weights_sha"
+      ],
+      "needs": [],
+      "ram": 720,
+      "max_threads": 1,
+      "seconds": 18,
+      "timeout": 100,
+      "priority": 100
+    }
+  ]
+}

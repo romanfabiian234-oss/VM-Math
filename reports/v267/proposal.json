@@ -1,0 +1,29 @@
+{
+  "id": "v267-formalgeo-triangle-angle-certificate",
+  "hypothesis": "A narrow theorem plus two certified angle measurements sometimes yields an exact held numeric answer.",
+  "jobs": [
+    {
+      "id": "v267-formalgeo-triangle-angle-certificate",
+      "script": "audit_formalgeo_angle_program_v267.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v267-formalgeo-triangle-angle-certificate.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v267-formalgeo-triangle-angle-certificate.json",
+      "keys": [
+        "sources",
+        "distinct_operands",
+        "seals",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 220,
+      "max_threads": 1,
+      "seconds": 15,
+      "timeout": 80,
+      "priority": 100
+    }
+  ]
+}
