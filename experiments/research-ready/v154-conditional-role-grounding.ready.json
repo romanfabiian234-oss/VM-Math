@@ -1,0 +1,127 @@
+{
+  "hypothesis": "Raw local context yields more exact observation/threshold bindings than position and count.",
+  "id": "v154-conditional-role-grounding",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v154-roles-position-37/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "position",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v154-roles-position-37/result.json",
+      "id": "v154-roles-position-37",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v153-conditional-error-decomposition-true"
+      ],
+      "priority": 92,
+      "ram": 650,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v154-roles-position-37/resume.pt",
+      "script": "conditional_roles_v154.py",
+      "seconds": 10,
+      "timeout": 80
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v154-roles-position-83/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "position",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v154-roles-position-83/result.json",
+      "id": "v154-roles-position-83",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v153-conditional-error-decomposition-true"
+      ],
+      "priority": 92,
+      "ram": 650,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v154-roles-position-83/resume.pt",
+      "script": "conditional_roles_v154.py",
+      "seconds": 10,
+      "timeout": 80
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v154-roles-local-37/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "local",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v154-roles-local-37/result.json",
+      "id": "v154-roles-local-37",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v153-conditional-error-decomposition-true"
+      ],
+      "priority": 92,
+      "ram": 650,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v154-roles-local-37/resume.pt",
+      "script": "conditional_roles_v154.py",
+      "seconds": 10,
+      "timeout": 80
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v154-roles-local-83/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "local",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v154-roles-local-83/result.json",
+      "id": "v154-roles-local-83",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v153-conditional-error-decomposition-true"
+      ],
+      "priority": 92,
+      "ram": 650,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v154-roles-local-83/resume.pt",
+      "script": "conditional_roles_v154.py",
+      "seconds": 10,
+      "timeout": 80
+    }
+  ],
+  "ready_unix": 1796794309.8132942
+}

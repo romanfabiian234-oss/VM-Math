@@ -1753,6 +1753,172 @@
           "priority": 91
         }
       ]
+    },
+    {
+      "id": "v155-held-raw-bindings",
+      "lane": "conditional-language",
+      "priority": 20,
+      "hypothesis": "Measure previously frozen authored language and range shift.",
+      "after": [
+        "v154-roles-position-37",
+        "v154-roles-position-83",
+        "v154-roles-local-37",
+        "v154-roles-local-83"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v154-roles-position-37",
+            "fit_rows"
+          ],
+          "minimum": 1000
+        },
+        {
+          "left": [
+            "v154-roles-position-83",
+            "fit_rows"
+          ],
+          "minimum": 1000
+        },
+        {
+          "left": [
+            "v154-roles-local-37",
+            "fit_rows"
+          ],
+          "minimum": 1000
+        },
+        {
+          "left": [
+            "v154-roles-local-83",
+            "fit_rows"
+          ],
+          "minimum": 1000
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v155-roles-held",
+          "script": "conditional_roles_v154.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v155-roles-held.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "eval"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v155-roles-held.json",
+          "keys": [
+            "rows",
+            "minimum_gain",
+            "results"
+          ],
+          "needs": [
+            "v154-roles-position-37",
+            "v154-roles-position-83",
+            "v154-roles-local-37",
+            "v154-roles-local-83"
+          ],
+          "ram": 650,
+          "max_threads": 1,
+          "seconds": 10,
+          "timeout": 80,
+          "priority": 92
+        }
+      ]
+    },
+    {
+      "id": "v156-raw-role-diagnostic-true",
+      "lane": "conditional-language",
+      "priority": 20,
+      "hypothesis": "Disentangle missing/conflicting conditions from present-role assignment.",
+      "after": [
+        "v155-roles-held"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v155-roles-held",
+            "minimum_gain"
+          ],
+          "minimum": 24
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v156-raw-role-diagnostic-true",
+          "script": "conditional_roles_v154.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v156-raw-role-diagnostic-true.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "diag"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v156-raw-role-diagnostic-true.json",
+          "keys": [
+            "summary",
+            "scope"
+          ],
+          "needs": [
+            "v155-roles-held"
+          ],
+          "ram": 650,
+          "max_threads": 1,
+          "seconds": 10,
+          "timeout": 80,
+          "priority": 92
+        }
+      ]
+    },
+    {
+      "id": "v156-raw-role-diagnostic-false",
+      "lane": "conditional-language",
+      "priority": 20,
+      "hypothesis": "Disentangle missing/conflicting conditions from present-role assignment.",
+      "after": [
+        "v155-roles-held"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v155-roles-held",
+            "minimum_gain"
+          ],
+          "minimum": 24
+        }
+      ],
+      "accept_pass": false,
+      "jobs": [
+        {
+          "id": "v156-raw-role-diagnostic-false",
+          "script": "conditional_roles_v154.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v156-raw-role-diagnostic-false.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "diag"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v156-raw-role-diagnostic-false.json",
+          "keys": [
+            "summary",
+            "scope"
+          ],
+          "needs": [
+            "v155-roles-held"
+          ],
+          "ram": 650,
+          "max_threads": 1,
+          "seconds": 10,
+          "timeout": 80,
+          "priority": 92
+        }
+      ]
     }
   ]
 }

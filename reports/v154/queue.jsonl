@@ -1,0 +1,17 @@
+{"event": "policy", "time_unix": 1796794309.8898866, "max_heavy": 2, "logical_cpu_budget": 8, "reserve_mib": 1536, "disk_reserve_mib": 192}
+{"event": "start", "time_unix": 1796794309.8951306, "job": "v154-roles-local-37", "threads": 1, "mem_available_mib": 7682, "heavy": 1, "ready_proposal": "v154-conditional-role-grounding", "ready_to_start_s": 0.07989883422851562, "observed_idle_s": 1786.101149559021, "previous_stop_reason": "research_frontier_exhausted"}
+{"event": "start", "time_unix": 1796794309.898543, "job": "v154-roles-local-83", "threads": 1, "mem_available_mib": 7681, "heavy": 2, "ready_proposal": "v154-conditional-role-grounding", "ready_to_start_s": 0.08269429206848145}
+{"event": "complete", "time_unix": 1796794314.1134436, "job": "v154-roles-local-37", "peak_rss_mib": 281, "threads": 1}
+{"event": "complete", "time_unix": 1796794314.1159272, "job": "v154-roles-local-83", "peak_rss_mib": 282, "threads": 1}
+{"event": "start", "time_unix": 1796794314.1206167, "job": "v154-roles-position-37", "threads": 1, "mem_available_mib": 7531, "heavy": 1, "ready_proposal": "v154-conditional-role-grounding", "ready_to_start_s": 4.305694818496704, "observed_idle_s": 0.0031054019927978516}
+{"event": "start", "time_unix": 1796794314.1228385, "job": "v154-roles-position-83", "threads": 1, "mem_available_mib": 7531, "heavy": 2, "ready_proposal": "v154-conditional-role-grounding", "ready_to_start_s": 4.3079986572265625}
+{"event": "complete", "time_unix": 1796794317.6344578, "job": "v154-roles-position-83", "peak_rss_mib": 283, "threads": 1}
+{"event": "complete", "time_unix": 1796794317.990548, "job": "v154-roles-position-37", "peak_rss_mib": 279, "threads": 1}
+{"event": "series_admitted", "time_unix": 1796794317.9995472, "series": "v155-held-raw-bindings", "evidence": [{"value": 1000, "passed": true, "receipt": "ea8818fb978afbd3bfde61789f2acd21095e4f3c71cd43d5379365a393b465a5"}, {"value": 1000, "passed": true, "receipt": "1c4982f6043182285f2d87379199e11f08301b950bbf17a7db8dd735de537e00"}, {"value": 1000, "passed": true, "receipt": "60095dafee792c7140941cc3fff15cab72c0a24337dfddc61d29b19f106ef8ec"}, {"value": 1000, "passed": true, "receipt": "907aef24d22898548ec450547c023729d094a8c138dbcf1b88bbfe9619b717e5"}], "added": ["v155-roles-held"]}
+{"event": "start", "time_unix": 1796794318.002004, "job": "v155-roles-held", "threads": 1, "mem_available_mib": 7472, "heavy": 1, "observed_idle_s": 0.00989532470703125}
+{"event": "complete", "time_unix": 1796794320.114875, "job": "v155-roles-held", "peak_rss_mib": 213, "threads": 1}
+{"event": "series_admitted", "time_unix": 1796794320.1245718, "series": "v156-raw-role-diagnostic-false", "evidence": [{"value": -16, "passed": false, "receipt": "b3f8ebb3885fce91830529fff12e5c16f63d74cb127bcbd7a1a5c3dae5fb73e1"}], "added": ["v156-raw-role-diagnostic-false"]}
+{"event": "start", "time_unix": 1796794320.1275709, "job": "v156-raw-role-diagnostic-false", "threads": 1, "mem_available_mib": 7516, "heavy": 1, "observed_idle_s": 0.010788440704345703}
+{"event": "complete", "time_unix": 1796794322.2381737, "job": "v156-raw-role-diagnostic-false", "peak_rss_mib": 202, "threads": 1}
+{"event": "waiting_to_resume", "time_unix": 1796794322.2421718, "pending": 0, "frontier_counts": {"already_admitted": 22, "threshold_not_met": 8}, "reason": "research_frontier_exhausted"}
+{"event": "leave", "time_unix": 1796794322.244726, "counts": {"pending": 0, "running": 0, "complete": 89, "failed": 4, "skipped": 1}}
