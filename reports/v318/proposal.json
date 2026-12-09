@@ -1,0 +1,30 @@
+{
+  "id": "v318-metamath-exact-quadratic-squares",
+  "hypothesis": "Exact reconstructed quadratic squares cover genuine signed cross terms beyond the coefficient test.",
+  "jobs": [
+    {
+      "id": "v318-metamath-exact-quadratic-squares",
+      "script": "audit_metamath_quadratic_v318.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v318-metamath-exact-quadratic-squares.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v318-metamath-exact-quadratic-squares.json",
+      "keys": [
+        "counts",
+        "splits",
+        "held_distinct_excluding_fit",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1100,
+      "max_threads": 1,
+      "seconds": 45,
+      "timeout": 165,
+      "priority": 100
+    }
+  ]
+}

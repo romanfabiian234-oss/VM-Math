@@ -1,0 +1,30 @@
+{
+  "id": "v323-compfiles-explicit-intermediate-clauses",
+  "hypothesis": "Independently authored intermediate mathematical statements offer exact checkable obligations even when full theorem parsers stop.",
+  "jobs": [
+    {
+      "id": "v323-compfiles-explicit-intermediate-clauses",
+      "script": "audit_compfiles_local_obligations_v323.py",
+      "args": [
+        "--source",
+        "/tmp/vm321-compfiles/compfiles.tar.gz",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v323-compfiles-explicit-intermediate-clauses.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v323-compfiles-explicit-intermediate-clauses.json",
+      "keys": [
+        "counts",
+        "sources",
+        "certified_authored_problem_roots",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1000,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 155,
+      "priority": 100
+    }
+  ]
+}

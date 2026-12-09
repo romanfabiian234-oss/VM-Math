@@ -1,0 +1,29 @@
+{
+  "id": "v319-metamath-affine-constructive-countermodels",
+  "hypothesis": "Independent rational back-substitution produces actual counterexamples when explicit formal premises are removed.",
+  "jobs": [
+    {
+      "id": "v319-metamath-affine-constructive-countermodels",
+      "script": "audit_metamath_affine_witness_v319.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v319-metamath-affine-constructive-countermodels.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v319-metamath-affine-constructive-countermodels.json",
+      "keys": [
+        "splits",
+        "held_distinct_excluding_fit",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1100,
+      "max_threads": 1,
+      "seconds": 40,
+      "timeout": 165,
+      "priority": 100
+    }
+  ]
+}

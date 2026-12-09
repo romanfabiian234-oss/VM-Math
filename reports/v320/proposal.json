@@ -1,0 +1,29 @@
+{
+  "id": "v320-metamath-affine-countermodels-corrected",
+  "hypothesis": "Reapply frozen V319 gate with exact fractional endpoint arithmetic for univariate bounds.",
+  "jobs": [
+    {
+      "id": "v320-metamath-affine-countermodels-corrected",
+      "script": "audit_metamath_affine_witness_v319.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v320-metamath-affine-countermodels-corrected.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v320-metamath-affine-countermodels-corrected.json",
+      "keys": [
+        "splits",
+        "held_distinct_excluding_fit",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1100,
+      "max_threads": 1,
+      "seconds": 40,
+      "timeout": 165,
+      "priority": 100
+    }
+  ]
+}

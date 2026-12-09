@@ -1,0 +1,29 @@
+{
+  "id": "v322-compfiles-exact-scalar-transfer",
+  "hypothesis": "Exact replay math mechanism transfers to independently authored real scalar inequalities in competition formalizations.",
+  "jobs": [
+    {
+      "id": "v322-compfiles-exact-scalar-transfer",
+      "script": "audit_compfiles_exact_v322.py",
+      "args": [
+        "--source",
+        "/tmp/vm321-compfiles/compfiles.tar.gz",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v322-compfiles-exact-scalar-transfer.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v322-compfiles-exact-scalar-transfer.json",
+      "keys": [
+        "counts",
+        "sources",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1000,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 155,
+      "priority": 100
+    }
+  ]
+}

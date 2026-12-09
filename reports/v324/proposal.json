@@ -1,0 +1,30 @@
+{
+  "id": "v324-metamath-rational-sign-safe",
+  "hypothesis": "Explicit nonzero signs can safely admit additional authored rational inequality certificates.",
+  "jobs": [
+    {
+      "id": "v324-metamath-rational-sign-safe",
+      "script": "audit_metamath_rational_inequality_v324.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v324-metamath-rational-sign-safe.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v324-metamath-rational-sign-safe.json",
+      "keys": [
+        "counts",
+        "splits",
+        "held_new_shapes",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1100,
+      "max_threads": 1,
+      "seconds": 40,
+      "timeout": 160,
+      "priority": 100
+    }
+  ]
+}

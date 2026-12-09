@@ -1,0 +1,30 @@
+{
+  "id": "v315-metamath-ordered-gap-polynomial",
+  "hypothesis": "Verified polynomial gap substitution makes explicit order constraints usable beyond coefficient signs.",
+  "jobs": [
+    {
+      "id": "v315-metamath-ordered-gap-polynomial",
+      "script": "audit_metamath_order_gap_v315.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v315-metamath-ordered-gap-polynomial.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v315-metamath-ordered-gap-polynomial.json",
+      "keys": [
+        "totals",
+        "splits",
+        "held_new_templates",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1100,
+      "max_threads": 1,
+      "seconds": 45,
+      "timeout": 165,
+      "priority": 100
+    }
+  ]
+}

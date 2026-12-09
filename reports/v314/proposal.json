@@ -1,0 +1,30 @@
+{
+  "id": "v314-metamath-inequality-sign-certificate",
+  "hypothesis": "Ordered-domain hypotheses plus exact normalized polynomial sign distinguish proof from abstention on authored inequalities.",
+  "jobs": [
+    {
+      "id": "v314-metamath-inequality-sign-certificate",
+      "script": "audit_metamath_sign_v314.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v314-metamath-inequality-sign-certificate.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v314-metamath-inequality-sign-certificate.json",
+      "keys": [
+        "counts",
+        "splits",
+        "held_distinct_excluding_fit",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1100,
+      "max_threads": 1,
+      "seconds": 45,
+      "timeout": 165,
+      "priority": 100
+    }
+  ]
+}

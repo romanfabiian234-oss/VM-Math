@@ -1,0 +1,30 @@
+{
+  "id": "v317-metamath-affine-rational-certificates-corrected",
+  "hypothesis": "Same frozen V316 affine gate after correcting loop-local index shadowing.",
+  "jobs": [
+    {
+      "id": "v317-metamath-affine-rational-certificates-corrected",
+      "script": "audit_metamath_affine_cone_v316.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v317-metamath-affine-rational-certificates-corrected.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v317-metamath-affine-rational-certificates-corrected.json",
+      "keys": [
+        "counts",
+        "splits",
+        "held_new_templates",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1150,
+      "max_threads": 1,
+      "seconds": 50,
+      "timeout": 170,
+      "priority": 100
+    }
+  ]
+}
