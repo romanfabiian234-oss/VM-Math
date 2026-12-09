@@ -1,0 +1,5 @@
+# Recovery ledger continuity
+
+The V226 runner continues only if its actual deadline and local journal both exist. It exits 3 before looking at any proposal if either is missing. A tracked set of proposals is not evidence of pending work. Do not create a fake prior ledger, re-enable the historical V111 inbox, or merely reconstruct a deadline beside old tracked packets. If the workspace disappears again, verify the published branch and actual process state, restore verified artifacts losslessly, and initialize an empty, separately named ledger and inbox containing only new eligible jobs. A local missing ledger remains unverified historical runtime, even if all aggregate reports and weights are recoverable.
+
+Tested recovery runner: shell syntax pass, live real-ledger readback 15 complete with zero live or pending work, isolated missing-ledger submit exits 3 and does not admit a packet. The deadline remains 2026-12-09 23:00 UTC with 90 seconds reserved for reporting and at most two heavy jobs.
