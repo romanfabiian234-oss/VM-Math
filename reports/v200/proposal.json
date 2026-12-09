@@ -1,0 +1,40 @@
+{
+  "id": "v200-cogcomp-frozen-syntax",
+  "hypothesis": "Test frozen synthetic syntax encoders on an independent naturally authored singleton diagnostic.",
+  "jobs": [
+    {
+      "id": "v200-cogcomp-frozen-syntax",
+      "script": "eval_cogcomp_syntax_transfer_v200.py",
+      "args": [
+        "--source",
+        "/tmp/vm-cogcomp-9c8b585-questions.json",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--svamp",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--root",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v200-cogcomp-frozen-syntax.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v200-cogcomp-frozen-syntax.json",
+      "keys": [
+        "scope_passed",
+        "measured",
+        "supported"
+      ],
+      "needs": [
+        "v199-cogcomp-subtraction-scope"
+      ],
+      "ram": 450,
+      "max_threads": 1,
+      "seconds": 10,
+      "timeout": 120,
+      "priority": 95
+    }
+  ]
+}
