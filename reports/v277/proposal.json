@@ -1,0 +1,60 @@
+{
+  "id": "v277-v278-strict-geometry-residual",
+  "hypothesis": "Stronger measure-only physical bounds may prune spurious certificates; audit remaining source proof families without using them for solving.",
+  "jobs": [
+    {
+      "id": "v277-formalgeo-strict-audit",
+      "script": "audit_formalgeo_strict_geometry_v277.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo/formalgeo7k_v1.tar.gz",
+        "--task",
+        "audit",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v277-formalgeo-strict-audit.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v277-formalgeo-strict-audit.json",
+      "keys": [
+        "task",
+        "counts",
+        "top_missing_rules",
+        "successful_held_roots",
+        "fit_admitted",
+        "input_sha256"
+      ],
+      "needs": [],
+      "ram": 560,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 120,
+      "priority": 100
+    },
+    {
+      "id": "v278-formalgeo-strict-deficit",
+      "script": "audit_formalgeo_strict_geometry_v277.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo/formalgeo7k_v1.tar.gz",
+        "--task",
+        "deficit",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v278-formalgeo-strict-deficit.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v278-formalgeo-strict-deficit.json",
+      "keys": [
+        "task",
+        "counts",
+        "top_missing_rules",
+        "successful_held_roots",
+        "fit_admitted",
+        "input_sha256"
+      ],
+      "needs": [],
+      "ram": 560,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 120,
+      "priority": 100
+    }
+  ]
+}

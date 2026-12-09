@@ -1,0 +1,108 @@
+{
+  "counts": {
+    "GeoQA": {
+      "connected certificate": 39,
+      "correct exact key": 39,
+      "invalid value": 2,
+      "one-rule shortcut": 17,
+      "other target": 1761,
+      "source rows": 3947,
+      "underdetermined": 2128
+    },
+    "GeoQA-angle": {
+      "connected certificate": 1,
+      "correct exact key": 1,
+      "one-rule shortcut": 1,
+      "other target": 8,
+      "source rows": 186,
+      "underdetermined": 176
+    },
+    "ge3-train": {
+      "bounded skip": 2,
+      "conflict": 2,
+      "connected certificate": 40,
+      "correct exact key": 40,
+      "one-rule shortcut": 44,
+      "other target": 1570,
+      "source rows": 2014,
+      "stated facts only": 2,
+      "underdetermined": 354
+    },
+    "ge3-validation": {
+      "bounded skip": 1,
+      "connected certificate": 7,
+      "correct exact key": 7,
+      "one-rule shortcut": 8,
+      "other target": 213,
+      "source rows": 280,
+      "underdetermined": 51
+    }
+  },
+  "fit_admitted": false,
+  "held_seal": "2728866c141ee4a822bff3fb80fb46ab430f5935630dbff71e900cbc00896923",
+  "input_sha256": "c2e60b69aa01bfd8ecebd55f0a09a05177f2a083d572e5e2e96ff683db09ba15",
+  "minimum_volume_only": false,
+  "mode": "angle",
+  "scope": "author formal facts only; no theorem IDs, proof order, answer, raw language or pixels during proof",
+  "templates": {
+    "GeoQA": {
+      "linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle + vertical-angle + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle + vertical-angle + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle + vertical-angle + vertical-angle + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + perpendicular + perpendicular + polygon-angle-sum": 1,
+      "linear-pair + linear-pair + linear-pair + perpendicular + polygon-angle-sum + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + perpendicular + polygon-angle-sum + vertical-angle + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + polygon-angle-sum": 1,
+      "linear-pair + linear-pair + linear-pair + polygon-angle-sum + polygon-angle-sum": 2,
+      "linear-pair + linear-pair + linear-pair + polygon-angle-sum + polygon-angle-sum + polygon-angle-sum": 1,
+      "linear-pair + linear-pair + linear-pair + polygon-angle-sum + polygon-angle-sum + polygon-angle-sum + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle": 2,
+      "linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle + vertical-angle + vertical-angle + vertical-angle": 1,
+      "linear-pair + linear-pair + perpendicular + perpendicular + polygon-angle-sum + vertical-angle": 1,
+      "linear-pair + linear-pair + polygon-angle-sum": 3,
+      "linear-pair + linear-pair + polygon-angle-sum + polygon-angle-sum + polygon-angle-sum + vertical-angle + vertical-angle": 1,
+      "linear-pair + linear-pair + polygon-angle-sum + vertical-angle": 1,
+      "linear-pair + polygon-angle-sum": 13,
+      "linear-pair + polygon-angle-sum + vertical-angle": 1,
+      "perpendicular + polygon-angle-sum": 2,
+      "polygon-angle-sum + vertical-angle": 1
+    },
+    "GeoQA-angle": {
+      "linear-pair + polygon-angle-sum": 1
+    },
+    "ge3-train": {
+      "linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle + vertical-angle + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + linear-pair + linear-pair + polygon-angle-sum + polygon-angle-sum + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + linear-pair + polygon-angle-sum + polygon-angle-sum": 1,
+      "linear-pair + linear-pair + linear-pair + polygon-angle-sum": 1,
+      "linear-pair + linear-pair + linear-pair + polygon-angle-sum + polygon-angle-sum + vertical-angle + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle": 2,
+      "linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + vertical-angle": 1,
+      "linear-pair + linear-pair + perpendicular + polygon-angle-sum": 1,
+      "linear-pair + linear-pair + perpendicular + polygon-angle-sum + polygon-angle-sum + vertical-angle": 1,
+      "linear-pair + linear-pair + polygon-angle-sum": 1,
+      "linear-pair + perpendicular + polygon-angle-sum": 2,
+      "linear-pair + perpendicular + vertical-angle": 1,
+      "linear-pair + polygon-angle-sum": 7,
+      "linear-pair + polygon-angle-sum + polygon-angle-sum": 1,
+      "linear-pair + polygon-angle-sum + polygon-angle-sum + vertical-angle": 3,
+      "linear-pair + polygon-angle-sum + vertical-angle": 1,
+      "perpendicular + polygon-angle-sum": 8,
+      "polygon-angle-sum + polygon-angle-sum + vertical-angle": 2,
+      "polygon-angle-sum + vertical-angle": 2
+    },
+    "ge3-validation": {
+      "linear-pair + linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle + vertical-angle": 1,
+      "linear-pair + linear-pair + linear-pair + polygon-angle-sum + vertical-angle": 1,
+      "linear-pair + polygon-angle-sum": 2,
+      "linear-pair + polygon-angle-sum + vertical-angle": 1,
+      "perpendicular + polygon-angle-sum": 2
+    }
+  },
+  "verified_fit_roots": 39,
+  "verified_held_roots_exact_input_dedup": 7
+}

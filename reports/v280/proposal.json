@@ -1,0 +1,30 @@
+{
+  "id": "v280-authored-alpha-rewrite-scope",
+  "hypothesis": "Two teaching authors have a common explicit rewrite fragment after alpha-renamed statements and self-contained typed-goal filters.",
+  "jobs": [
+    {
+      "id": "v280-authored-alpha-rewrite-scope",
+      "script": "audit_authored_rewrite_slice_v280.py",
+      "args": [
+        "--source",
+        "/tmp/vm279-lean",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v280-authored-alpha-rewrite-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v280-authored-alpha-rewrite-scope.json",
+      "keys": [
+        "mil",
+        "imperial",
+        "input_sha256",
+        "kernel_executed",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 560,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 120,
+      "priority": 100
+    }
+  ]
+}

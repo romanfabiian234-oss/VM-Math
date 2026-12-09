@@ -1,0 +1,60 @@
+{
+  "id": "v273-v274-connected-exact-geometry",
+  "hypothesis": "Two separately anchored small rule registries can yield numeric multi-rule certificates from supplied facts without gold proof IDs, if independent source volume passes.",
+  "jobs": [
+    {
+      "id": "v273-formalgeo-connected-angle",
+      "script": "audit_formalgeo_connected_v273.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo/formalgeo7k_v1.tar.gz",
+        "--mode",
+        "angle",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v273-formalgeo-connected-angle.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v273-formalgeo-connected-angle.json",
+      "keys": [
+        "mode",
+        "counts",
+        "templates",
+        "verified_held_roots_exact_input_dedup",
+        "fit_admitted",
+        "input_sha256"
+      ],
+      "needs": [],
+      "ram": 560,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 120,
+      "priority": 100
+    },
+    {
+      "id": "v274-formalgeo-connected-length",
+      "script": "audit_formalgeo_connected_v273.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo/formalgeo7k_v1.tar.gz",
+        "--mode",
+        "length",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v274-formalgeo-connected-length.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v274-formalgeo-connected-length.json",
+      "keys": [
+        "mode",
+        "counts",
+        "templates",
+        "verified_held_roots_exact_input_dedup",
+        "fit_admitted",
+        "input_sha256"
+      ],
+      "needs": [],
+      "ram": 560,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 120,
+      "priority": 100
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "v275-v276-geometry-affine-binding",
+  "hypothesis": "Disjoint variable-target geometry binds exact author affine expressions to geometry; quantify whether multi-rule certificates replicate by source.",
+  "jobs": [
+    {
+      "id": "v275-formalgeo-affine-angle",
+      "script": "audit_formalgeo_affine_binding_v275.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo/formalgeo7k_v1.tar.gz",
+        "--mode",
+        "angle",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v275-formalgeo-affine-angle.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v275-formalgeo-affine-angle.json",
+      "keys": [
+        "mode",
+        "counts",
+        "templates",
+        "held_roots",
+        "fit_admitted",
+        "input_sha256"
+      ],
+      "needs": [],
+      "ram": 560,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 120,
+      "priority": 100
+    },
+    {
+      "id": "v276-formalgeo-affine-length",
+      "script": "audit_formalgeo_affine_binding_v275.py",
+      "args": [
+        "--source",
+        "/tmp/vm266-formalgeo/formalgeo7k_v1.tar.gz",
+        "--mode",
+        "length",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v276-formalgeo-affine-length.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v276-formalgeo-affine-length.json",
+      "keys": [
+        "mode",
+        "counts",
+        "templates",
+        "held_roots",
+        "fit_admitted",
+        "input_sha256"
+      ],
+      "needs": [],
+      "ram": 560,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 120,
+      "priority": 100
+    }
+  ]
+}

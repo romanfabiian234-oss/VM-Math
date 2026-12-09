@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "GeoQA": {
+      "mixed unit target": 2,
+      "no affine binding": 4,
+      "other target": 3941
+    },
+    "GeoQA-angle": {
+      "other target": 186
+    },
+    "ge3-train": {
+      "connected certificate": 17,
+      "correct exact key": 17,
+      "mixed unit target": 530,
+      "no affine binding": 32,
+      "one-rule shortcut": 23,
+      "other target": 1234,
+      "stated facts only": 2,
+      "underdetermined": 176
+    },
+    "ge3-validation": {
+      "connected certificate": 2,
+      "correct exact key": 2,
+      "mixed unit target": 72,
+      "no affine binding": 3,
+      "one-rule shortcut": 4,
+      "other target": 178,
+      "underdetermined": 21
+    }
+  },
+  "fit_admitted": false,
+  "fit_roots": 0,
+  "held_roots": 2,
+  "held_seal": "2563e7969d80e88b185c334285272c05d2d9ed09572aec29d5482c7e4272a73b",
+  "input_sha256": "c2e60b69aa01bfd8ecebd55f0a09a05177f2a083d572e5e2e96ff683db09ba15",
+  "mode": "angle",
+  "raw_volume_only": false,
+  "scope": "given affine measure bindings and geometry; no author theorem steps, answers or raw pictures used to solve",
+  "templates": {
+    "ge3-train": {
+      "linear-pair + linear-pair + linear-pair + linear-pair + polygon-angle-sum": 1,
+      "linear-pair + linear-pair + polygon-angle-sum": 3,
+      "linear-pair + linear-pair + polygon-angle-sum + polygon-angle-sum": 1,
+      "linear-pair + perpendicular + vertical-angle": 1,
+      "linear-pair + polygon-angle-sum": 5,
+      "perpendicular + perpendicular + polygon-angle-sum + polygon-angle-sum": 1,
+      "perpendicular + polygon-angle-sum": 3,
+      "polygon-angle-sum + polygon-angle-sum": 2
+    },
+    "ge3-validation": {
+      "linear-pair + linear-pair + linear-pair + linear-pair + polygon-angle-sum": 1,
+      "linear-pair + perpendicular + vertical-angle + vertical-angle": 1
+    }
+  }
+}
