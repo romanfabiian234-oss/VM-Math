@@ -1,0 +1,38 @@
+{
+  "id": "v205-cogcomp-full-plan-scope",
+  "hypothesis": "Multi-step author annotations support full-plan evaluation separate from one-step diagnosis.",
+  "jobs": [
+    {
+      "id": "v205-cogcomp-full-plan-scope",
+      "script": "screen_cogcomp_full_plan_v205.py",
+      "args": [
+        "--source",
+        "/tmp/vm-cogcomp-9c8b585-questions.json",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--svamp",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v205-cogcomp-full-plan.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v205-cogcomp-full-plan.json",
+      "keys": [
+        "admitted",
+        "groups",
+        "families"
+      ],
+      "needs": [
+        "v204-svamp-natural-role-transfer"
+      ],
+      "ram": 125,
+      "max_threads": 1,
+      "seconds": 3,
+      "timeout": 25,
+      "priority": 95
+    }
+  ]
+}

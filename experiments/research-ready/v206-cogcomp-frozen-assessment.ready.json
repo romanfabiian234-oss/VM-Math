@@ -1,0 +1,167 @@
+{
+  "hypothesis": "Estimate complete raw-text plan and neural execution transfer with frozen V79.",
+  "id": "v206-cogcomp-frozen-assessment",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-cogcomp-9c8b585-questions.json",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--svamp",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--arm",
+        "neutral",
+        "--seed",
+        "37",
+        "--scope",
+        "../vm-math-neural-state/autonomy-v111/v206-cogcomp-model-scope.json",
+        "--root",
+        "../vm-math-neural-state",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v206-cogcomp-frozen-neutral-37.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v206-cogcomp-frozen-neutral-37.json",
+      "id": "v206-cogcomp-frozen-neutral-37",
+      "keys": [
+        "metrics",
+        "scope",
+        "weight_sha"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v206-cogcomp-model-scope"
+      ],
+      "priority": 95,
+      "ram": 450,
+      "script": "eval_cogcomp_full_plan_v206.py",
+      "seconds": 15,
+      "timeout": 150
+    },
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-cogcomp-9c8b585-questions.json",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--svamp",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--arm",
+        "conditioned",
+        "--seed",
+        "37",
+        "--scope",
+        "../vm-math-neural-state/autonomy-v111/v206-cogcomp-model-scope.json",
+        "--root",
+        "../vm-math-neural-state",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v206-cogcomp-frozen-conditioned-37.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v206-cogcomp-frozen-conditioned-37.json",
+      "id": "v206-cogcomp-frozen-conditioned-37",
+      "keys": [
+        "metrics",
+        "scope",
+        "weight_sha"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v206-cogcomp-model-scope"
+      ],
+      "priority": 95,
+      "ram": 450,
+      "script": "eval_cogcomp_full_plan_v206.py",
+      "seconds": 15,
+      "timeout": 150
+    },
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-cogcomp-9c8b585-questions.json",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--svamp",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--arm",
+        "neutral",
+        "--seed",
+        "83",
+        "--scope",
+        "../vm-math-neural-state/autonomy-v111/v206-cogcomp-model-scope.json",
+        "--root",
+        "../vm-math-neural-state",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v206-cogcomp-frozen-neutral-83.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v206-cogcomp-frozen-neutral-83.json",
+      "id": "v206-cogcomp-frozen-neutral-83",
+      "keys": [
+        "metrics",
+        "scope",
+        "weight_sha"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v206-cogcomp-model-scope"
+      ],
+      "priority": 95,
+      "ram": 450,
+      "script": "eval_cogcomp_full_plan_v206.py",
+      "seconds": 15,
+      "timeout": 150
+    },
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-cogcomp-9c8b585-questions.json",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--svamp",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--arm",
+        "conditioned",
+        "--seed",
+        "83",
+        "--scope",
+        "../vm-math-neural-state/autonomy-v111/v206-cogcomp-model-scope.json",
+        "--root",
+        "../vm-math-neural-state",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v206-cogcomp-frozen-conditioned-83.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v206-cogcomp-frozen-conditioned-83.json",
+      "id": "v206-cogcomp-frozen-conditioned-83",
+      "keys": [
+        "metrics",
+        "scope",
+        "weight_sha"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v206-cogcomp-model-scope"
+      ],
+      "priority": 95,
+      "ram": 450,
+      "script": "eval_cogcomp_full_plan_v206.py",
+      "seconds": 15,
+      "timeout": 150
+    }
+  ],
+  "ready_unix": 1796801849.8834827
+}
