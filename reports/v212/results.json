@@ -1,0 +1,70 @@
+{
+  "admitted": true,
+  "reference_sha256": {
+    "asdiv": "ef8904068482919ac48c8eeaaf6df344b8a308ba66d048c2d4d87eab82dc4929",
+    "gsm_test": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "gsm_train": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "svamp": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e"
+  },
+  "source_sha256": {
+    "test": "2e177f353de07ff3937b0eab2b5cf49d8675b806195622a2505e8aebc992a394",
+    "train": "8c18e591d4e81072107887c1297dcc5971757e548b7d79069e28f01ac85703d8"
+  },
+  "splits": {
+    "test": {
+      "categories": {
+        "Arithmetic calculation": 21,
+        "Comparison": 1,
+        "Correspondence": 24,
+        "Geometry": 1
+      },
+      "families": {
+        "*+": 5,
+        "*-": 6,
+        "++": 6,
+        "+-": 6,
+        "-*": 3,
+        "-+": 13,
+        "--": 8
+      },
+      "rejections": {
+        "answer_outside_domain": 43,
+        "intermediate_outside_domain": 2,
+        "not_exact_lexical_mapping_or_domain": 4,
+        "not_exact_simple_rpn": 1924,
+        "not_three_unique_physical_numerals": 56,
+        "train_near_duplicate": 3
+      },
+      "rows": 47,
+      "seal": "ff229c63389ee4e7a44569de2ebc9561e0f3c4f287a047158cbc3b2818b6e9ee"
+    },
+    "train": {
+      "categories": {
+        "Arithmetic calculation": 105,
+        "Comparison": 2,
+        "Correspondence": 121,
+        "Possibility": 2
+      },
+      "families": {
+        "**": 2,
+        "*+": 24,
+        "*-": 24,
+        "+*": 8,
+        "++": 25,
+        "+-": 78,
+        "-*": 10,
+        "-+": 37,
+        "--": 22
+      },
+      "rejections": {
+        "answer_outside_domain": 226,
+        "intermediate_outside_domain": 7,
+        "not_exact_lexical_mapping_or_domain": 13,
+        "not_exact_simple_rpn": 7188,
+        "not_three_unique_physical_numerals": 279
+      },
+      "rows": 230,
+      "seal": "44ede72a41e3110758ca2b097d818f3024814b7de088102a825c22c7f9038db1"
+    }
+  }
+}

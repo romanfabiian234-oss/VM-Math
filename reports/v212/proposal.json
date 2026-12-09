@@ -1,0 +1,43 @@
+{
+  "id": "v212-dmath-closed-plan-scope",
+  "hypothesis": "Author DMath physically aligns a new full-plan evaluation with sufficient operator families.",
+  "jobs": [
+    {
+      "id": "v212-dmath-closed-plans",
+      "script": "audit_dmath_closed_plans_v212.py",
+      "args": [
+        "--train",
+        "/tmp/vm-dmath-149a740-train.json",
+        "--test",
+        "/tmp/vm-dmath-149a740-test.json",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--svamp",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v212-dmath-closed-plans.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v212-dmath-closed-plans.json",
+      "keys": [
+        "admitted",
+        "splits",
+        "source_sha256"
+      ],
+      "needs": [
+        "v211-natural-rate-structured-37",
+        "v211-natural-rate-structured-83",
+        "v211-natural-rate-pseudo-37",
+        "v211-natural-rate-pseudo-83"
+      ],
+      "ram": 450,
+      "max_threads": 1,
+      "seconds": 7,
+      "timeout": 110,
+      "priority": 95
+    }
+  ]
+}

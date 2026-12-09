@@ -1,0 +1,1125 @@
+{
+  "gate": false,
+  "predicted-37": {
+    "archive": "predicted-37.pt.gz",
+    "arm": "predicted",
+    "digit_sha": "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+    "init_sha": "8f241f01b5c7daf192c50aaff46e89eb37559e5915824a79ee5b82c6b7a673f3",
+    "metrics": {
+      "test": {
+        "*+": {
+          "exact_neural_answer": 3,
+          "exact_ordered_plan": 3,
+          "exact_tree": 3,
+          "first_action": 3,
+          "operators": 4,
+          "oracle_digitnet": 5,
+          "rows": 5
+        },
+        "*-": {
+          "exact_neural_answer": 3,
+          "exact_ordered_plan": 3,
+          "exact_tree": 3,
+          "first_action": 3,
+          "operators": 4,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "++": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 3,
+          "operators": 2,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "+-": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 2,
+          "operators": 4,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "-*": {
+          "exact_neural_answer": 1,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 1,
+          "operators": 1,
+          "oracle_digitnet": 3,
+          "rows": 3
+        },
+        "-+": {
+          "exact_neural_answer": 6,
+          "exact_ordered_plan": 6,
+          "exact_tree": 6,
+          "first_action": 7,
+          "operators": 7,
+          "oracle_digitnet": 13,
+          "rows": 13
+        },
+        "--": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 3,
+          "operators": 2,
+          "oracle_digitnet": 8,
+          "rows": 8
+        },
+        "all": {
+          "exact_neural_answer": 19,
+          "exact_ordered_plan": 17,
+          "exact_tree": 17,
+          "first_action": 22,
+          "operators": 24,
+          "oracle_digitnet": 47,
+          "rows": 47
+        }
+      },
+      "train": {
+        "**": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 2,
+          "operators": 2,
+          "oracle_digitnet": 2,
+          "rows": 2
+        },
+        "*+": {
+          "exact_neural_answer": 24,
+          "exact_ordered_plan": 24,
+          "exact_tree": 24,
+          "first_action": 24,
+          "operators": 24,
+          "oracle_digitnet": 24,
+          "rows": 24
+        },
+        "*-": {
+          "exact_neural_answer": 24,
+          "exact_ordered_plan": 24,
+          "exact_tree": 24,
+          "first_action": 24,
+          "operators": 24,
+          "oracle_digitnet": 24,
+          "rows": 24
+        },
+        "+*": {
+          "exact_neural_answer": 8,
+          "exact_ordered_plan": 8,
+          "exact_tree": 8,
+          "first_action": 8,
+          "operators": 8,
+          "oracle_digitnet": 8,
+          "rows": 8
+        },
+        "++": {
+          "exact_neural_answer": 25,
+          "exact_ordered_plan": 25,
+          "exact_tree": 25,
+          "first_action": 25,
+          "operators": 25,
+          "oracle_digitnet": 25,
+          "rows": 25
+        },
+        "+-": {
+          "exact_neural_answer": 78,
+          "exact_ordered_plan": 78,
+          "exact_tree": 78,
+          "first_action": 78,
+          "operators": 78,
+          "oracle_digitnet": 78,
+          "rows": 78
+        },
+        "-*": {
+          "exact_neural_answer": 10,
+          "exact_ordered_plan": 10,
+          "exact_tree": 10,
+          "first_action": 10,
+          "operators": 10,
+          "oracle_digitnet": 10,
+          "rows": 10
+        },
+        "-+": {
+          "exact_neural_answer": 37,
+          "exact_ordered_plan": 37,
+          "exact_tree": 37,
+          "first_action": 37,
+          "operators": 37,
+          "oracle_digitnet": 37,
+          "rows": 37
+        },
+        "--": {
+          "exact_neural_answer": 22,
+          "exact_ordered_plan": 22,
+          "exact_tree": 22,
+          "first_action": 22,
+          "operators": 22,
+          "oracle_digitnet": 22,
+          "rows": 22
+        },
+        "all": {
+          "exact_neural_answer": 230,
+          "exact_ordered_plan": 230,
+          "exact_tree": 230,
+          "first_action": 230,
+          "operators": 230,
+          "oracle_digitnet": 230,
+          "rows": 230
+        }
+      }
+    },
+    "parameters": 48236,
+    "rate_counts": {
+      "test_any_score_ge_half": 2,
+      "train_any_score_ge_half": 13
+    },
+    "rate_sha": "820acf1b8083477e546a2617d1b22279de6e5accb012bd2bee4752fa8b238f31",
+    "seed": 37,
+    "source": {
+      "test": "ff229c63389ee4e7a44569de2ebc9561e0f3c4f287a047158cbc3b2818b6e9ee",
+      "train": "44ede72a41e3110758ca2b097d818f3024814b7de088102a825c22c7f9038db1"
+    },
+    "updates": 300,
+    "weight_sha": "3a471ead1c5f328c1bbf18270f6286017f34c122a2ceee5a59b200e1d01de262"
+  },
+  "predicted-83": {
+    "archive": "predicted-83.pt.gz",
+    "arm": "predicted",
+    "digit_sha": "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+    "init_sha": "04f72db43f71fbc600df0da3383b3df7adbb76b97b6967f2c9f837e29a7a1ed2",
+    "metrics": {
+      "test": {
+        "*+": {
+          "exact_neural_answer": 4,
+          "exact_ordered_plan": 4,
+          "exact_tree": 4,
+          "first_action": 4,
+          "operators": 4,
+          "oracle_digitnet": 5,
+          "rows": 5
+        },
+        "*-": {
+          "exact_neural_answer": 4,
+          "exact_ordered_plan": 4,
+          "exact_tree": 4,
+          "first_action": 4,
+          "operators": 4,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "++": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 3,
+          "operators": 2,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "+-": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 3,
+          "operators": 5,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "-*": {
+          "exact_neural_answer": 1,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 1,
+          "operators": 1,
+          "oracle_digitnet": 3,
+          "rows": 3
+        },
+        "-+": {
+          "exact_neural_answer": 7,
+          "exact_ordered_plan": 7,
+          "exact_tree": 7,
+          "first_action": 8,
+          "operators": 7,
+          "oracle_digitnet": 13,
+          "rows": 13
+        },
+        "--": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 3,
+          "operators": 2,
+          "oracle_digitnet": 8,
+          "rows": 8
+        },
+        "all": {
+          "exact_neural_answer": 22,
+          "exact_ordered_plan": 21,
+          "exact_tree": 21,
+          "first_action": 26,
+          "operators": 25,
+          "oracle_digitnet": 47,
+          "rows": 47
+        }
+      },
+      "train": {
+        "**": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 2,
+          "operators": 2,
+          "oracle_digitnet": 2,
+          "rows": 2
+        },
+        "*+": {
+          "exact_neural_answer": 24,
+          "exact_ordered_plan": 24,
+          "exact_tree": 24,
+          "first_action": 24,
+          "operators": 24,
+          "oracle_digitnet": 24,
+          "rows": 24
+        },
+        "*-": {
+          "exact_neural_answer": 24,
+          "exact_ordered_plan": 24,
+          "exact_tree": 24,
+          "first_action": 24,
+          "operators": 24,
+          "oracle_digitnet": 24,
+          "rows": 24
+        },
+        "+*": {
+          "exact_neural_answer": 8,
+          "exact_ordered_plan": 8,
+          "exact_tree": 8,
+          "first_action": 8,
+          "operators": 8,
+          "oracle_digitnet": 8,
+          "rows": 8
+        },
+        "++": {
+          "exact_neural_answer": 25,
+          "exact_ordered_plan": 25,
+          "exact_tree": 25,
+          "first_action": 25,
+          "operators": 25,
+          "oracle_digitnet": 25,
+          "rows": 25
+        },
+        "+-": {
+          "exact_neural_answer": 78,
+          "exact_ordered_plan": 78,
+          "exact_tree": 78,
+          "first_action": 78,
+          "operators": 78,
+          "oracle_digitnet": 78,
+          "rows": 78
+        },
+        "-*": {
+          "exact_neural_answer": 10,
+          "exact_ordered_plan": 10,
+          "exact_tree": 10,
+          "first_action": 10,
+          "operators": 10,
+          "oracle_digitnet": 10,
+          "rows": 10
+        },
+        "-+": {
+          "exact_neural_answer": 37,
+          "exact_ordered_plan": 37,
+          "exact_tree": 37,
+          "first_action": 37,
+          "operators": 37,
+          "oracle_digitnet": 37,
+          "rows": 37
+        },
+        "--": {
+          "exact_neural_answer": 22,
+          "exact_ordered_plan": 22,
+          "exact_tree": 22,
+          "first_action": 22,
+          "operators": 22,
+          "oracle_digitnet": 22,
+          "rows": 22
+        },
+        "all": {
+          "exact_neural_answer": 230,
+          "exact_ordered_plan": 230,
+          "exact_tree": 230,
+          "first_action": 230,
+          "operators": 230,
+          "oracle_digitnet": 230,
+          "rows": 230
+        }
+      }
+    },
+    "parameters": 48236,
+    "rate_counts": {
+      "test_any_score_ge_half": 4,
+      "train_any_score_ge_half": 38
+    },
+    "rate_sha": "10fdf5ea4c3e182d4294db8e3b0a02fc1ee1c265f6d6ebf12df61cd829262362",
+    "seed": 83,
+    "source": {
+      "test": "ff229c63389ee4e7a44569de2ebc9561e0f3c4f287a047158cbc3b2818b6e9ee",
+      "train": "44ede72a41e3110758ca2b097d818f3024814b7de088102a825c22c7f9038db1"
+    },
+    "updates": 300,
+    "weight_sha": "0082f417c1424642458b7b1bbd53bb12fb0c4bf421e21c49812d197a1a045518"
+  },
+  "rotated-37": {
+    "archive": "rotated-37.pt.gz",
+    "arm": "rotated",
+    "digit_sha": "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+    "init_sha": "8f241f01b5c7daf192c50aaff46e89eb37559e5915824a79ee5b82c6b7a673f3",
+    "metrics": {
+      "test": {
+        "*+": {
+          "exact_neural_answer": 3,
+          "exact_ordered_plan": 3,
+          "exact_tree": 3,
+          "first_action": 3,
+          "operators": 4,
+          "oracle_digitnet": 5,
+          "rows": 5
+        },
+        "*-": {
+          "exact_neural_answer": 3,
+          "exact_ordered_plan": 3,
+          "exact_tree": 3,
+          "first_action": 3,
+          "operators": 4,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "++": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 4,
+          "operators": 2,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "+-": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 2,
+          "operators": 4,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "-*": {
+          "exact_neural_answer": 1,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 1,
+          "operators": 1,
+          "oracle_digitnet": 3,
+          "rows": 3
+        },
+        "-+": {
+          "exact_neural_answer": 6,
+          "exact_ordered_plan": 6,
+          "exact_tree": 6,
+          "first_action": 7,
+          "operators": 7,
+          "oracle_digitnet": 13,
+          "rows": 13
+        },
+        "--": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 3,
+          "operators": 2,
+          "oracle_digitnet": 8,
+          "rows": 8
+        },
+        "all": {
+          "exact_neural_answer": 19,
+          "exact_ordered_plan": 17,
+          "exact_tree": 17,
+          "first_action": 23,
+          "operators": 24,
+          "oracle_digitnet": 47,
+          "rows": 47
+        }
+      },
+      "train": {
+        "**": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 2,
+          "operators": 2,
+          "oracle_digitnet": 2,
+          "rows": 2
+        },
+        "*+": {
+          "exact_neural_answer": 24,
+          "exact_ordered_plan": 24,
+          "exact_tree": 24,
+          "first_action": 24,
+          "operators": 24,
+          "oracle_digitnet": 24,
+          "rows": 24
+        },
+        "*-": {
+          "exact_neural_answer": 24,
+          "exact_ordered_plan": 24,
+          "exact_tree": 24,
+          "first_action": 24,
+          "operators": 24,
+          "oracle_digitnet": 24,
+          "rows": 24
+        },
+        "+*": {
+          "exact_neural_answer": 8,
+          "exact_ordered_plan": 8,
+          "exact_tree": 8,
+          "first_action": 8,
+          "operators": 8,
+          "oracle_digitnet": 8,
+          "rows": 8
+        },
+        "++": {
+          "exact_neural_answer": 25,
+          "exact_ordered_plan": 25,
+          "exact_tree": 25,
+          "first_action": 25,
+          "operators": 25,
+          "oracle_digitnet": 25,
+          "rows": 25
+        },
+        "+-": {
+          "exact_neural_answer": 78,
+          "exact_ordered_plan": 78,
+          "exact_tree": 78,
+          "first_action": 78,
+          "operators": 78,
+          "oracle_digitnet": 78,
+          "rows": 78
+        },
+        "-*": {
+          "exact_neural_answer": 10,
+          "exact_ordered_plan": 10,
+          "exact_tree": 10,
+          "first_action": 10,
+          "operators": 10,
+          "oracle_digitnet": 10,
+          "rows": 10
+        },
+        "-+": {
+          "exact_neural_answer": 37,
+          "exact_ordered_plan": 37,
+          "exact_tree": 37,
+          "first_action": 37,
+          "operators": 37,
+          "oracle_digitnet": 37,
+          "rows": 37
+        },
+        "--": {
+          "exact_neural_answer": 22,
+          "exact_ordered_plan": 22,
+          "exact_tree": 22,
+          "first_action": 22,
+          "operators": 22,
+          "oracle_digitnet": 22,
+          "rows": 22
+        },
+        "all": {
+          "exact_neural_answer": 230,
+          "exact_ordered_plan": 230,
+          "exact_tree": 230,
+          "first_action": 230,
+          "operators": 230,
+          "oracle_digitnet": 230,
+          "rows": 230
+        }
+      }
+    },
+    "parameters": 48236,
+    "rate_counts": {
+      "test_any_score_ge_half": 2,
+      "train_any_score_ge_half": 13
+    },
+    "rate_sha": "820acf1b8083477e546a2617d1b22279de6e5accb012bd2bee4752fa8b238f31",
+    "seed": 37,
+    "source": {
+      "test": "ff229c63389ee4e7a44569de2ebc9561e0f3c4f287a047158cbc3b2818b6e9ee",
+      "train": "44ede72a41e3110758ca2b097d818f3024814b7de088102a825c22c7f9038db1"
+    },
+    "updates": 300,
+    "weight_sha": "8c5cef6b66fd54f1b1430abd2f51a657846ce881686f20994a429c9ab983cf02"
+  },
+  "rotated-83": {
+    "archive": "rotated-83.pt.gz",
+    "arm": "rotated",
+    "digit_sha": "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+    "init_sha": "04f72db43f71fbc600df0da3383b3df7adbb76b97b6967f2c9f837e29a7a1ed2",
+    "metrics": {
+      "test": {
+        "*+": {
+          "exact_neural_answer": 4,
+          "exact_ordered_plan": 4,
+          "exact_tree": 4,
+          "first_action": 4,
+          "operators": 4,
+          "oracle_digitnet": 5,
+          "rows": 5
+        },
+        "*-": {
+          "exact_neural_answer": 4,
+          "exact_ordered_plan": 4,
+          "exact_tree": 4,
+          "first_action": 4,
+          "operators": 4,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "++": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 3,
+          "operators": 2,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "+-": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 3,
+          "operators": 5,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "-*": {
+          "exact_neural_answer": 1,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 1,
+          "operators": 1,
+          "oracle_digitnet": 3,
+          "rows": 3
+        },
+        "-+": {
+          "exact_neural_answer": 7,
+          "exact_ordered_plan": 7,
+          "exact_tree": 7,
+          "first_action": 8,
+          "operators": 7,
+          "oracle_digitnet": 13,
+          "rows": 13
+        },
+        "--": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 3,
+          "operators": 2,
+          "oracle_digitnet": 8,
+          "rows": 8
+        },
+        "all": {
+          "exact_neural_answer": 22,
+          "exact_ordered_plan": 21,
+          "exact_tree": 21,
+          "first_action": 26,
+          "operators": 25,
+          "oracle_digitnet": 47,
+          "rows": 47
+        }
+      },
+      "train": {
+        "**": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 2,
+          "operators": 2,
+          "oracle_digitnet": 2,
+          "rows": 2
+        },
+        "*+": {
+          "exact_neural_answer": 24,
+          "exact_ordered_plan": 24,
+          "exact_tree": 24,
+          "first_action": 24,
+          "operators": 24,
+          "oracle_digitnet": 24,
+          "rows": 24
+        },
+        "*-": {
+          "exact_neural_answer": 24,
+          "exact_ordered_plan": 24,
+          "exact_tree": 24,
+          "first_action": 24,
+          "operators": 24,
+          "oracle_digitnet": 24,
+          "rows": 24
+        },
+        "+*": {
+          "exact_neural_answer": 8,
+          "exact_ordered_plan": 8,
+          "exact_tree": 8,
+          "first_action": 8,
+          "operators": 8,
+          "oracle_digitnet": 8,
+          "rows": 8
+        },
+        "++": {
+          "exact_neural_answer": 25,
+          "exact_ordered_plan": 25,
+          "exact_tree": 25,
+          "first_action": 25,
+          "operators": 25,
+          "oracle_digitnet": 25,
+          "rows": 25
+        },
+        "+-": {
+          "exact_neural_answer": 78,
+          "exact_ordered_plan": 78,
+          "exact_tree": 78,
+          "first_action": 78,
+          "operators": 78,
+          "oracle_digitnet": 78,
+          "rows": 78
+        },
+        "-*": {
+          "exact_neural_answer": 10,
+          "exact_ordered_plan": 10,
+          "exact_tree": 10,
+          "first_action": 10,
+          "operators": 10,
+          "oracle_digitnet": 10,
+          "rows": 10
+        },
+        "-+": {
+          "exact_neural_answer": 37,
+          "exact_ordered_plan": 37,
+          "exact_tree": 37,
+          "first_action": 37,
+          "operators": 37,
+          "oracle_digitnet": 37,
+          "rows": 37
+        },
+        "--": {
+          "exact_neural_answer": 22,
+          "exact_ordered_plan": 22,
+          "exact_tree": 22,
+          "first_action": 22,
+          "operators": 22,
+          "oracle_digitnet": 22,
+          "rows": 22
+        },
+        "all": {
+          "exact_neural_answer": 230,
+          "exact_ordered_plan": 230,
+          "exact_tree": 230,
+          "first_action": 230,
+          "operators": 230,
+          "oracle_digitnet": 230,
+          "rows": 230
+        }
+      }
+    },
+    "parameters": 48236,
+    "rate_counts": {
+      "test_any_score_ge_half": 4,
+      "train_any_score_ge_half": 38
+    },
+    "rate_sha": "10fdf5ea4c3e182d4294db8e3b0a02fc1ee1c265f6d6ebf12df61cd829262362",
+    "seed": 83,
+    "source": {
+      "test": "ff229c63389ee4e7a44569de2ebc9561e0f3c4f287a047158cbc3b2818b6e9ee",
+      "train": "44ede72a41e3110758ca2b097d818f3024814b7de088102a825c22c7f9038db1"
+    },
+    "updates": 300,
+    "weight_sha": "f53ddf1fa45833e7fcd0098203d4d9223fa1051592454d5a849ccd7d1bfbb645"
+  },
+  "zero-37": {
+    "archive": "zero-37.pt.gz",
+    "arm": "zero",
+    "digit_sha": "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+    "init_sha": "8f241f01b5c7daf192c50aaff46e89eb37559e5915824a79ee5b82c6b7a673f3",
+    "metrics": {
+      "test": {
+        "*+": {
+          "exact_neural_answer": 3,
+          "exact_ordered_plan": 3,
+          "exact_tree": 3,
+          "first_action": 3,
+          "operators": 4,
+          "oracle_digitnet": 5,
+          "rows": 5
+        },
+        "*-": {
+          "exact_neural_answer": 3,
+          "exact_ordered_plan": 3,
+          "exact_tree": 3,
+          "first_action": 3,
+          "operators": 4,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "++": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 3,
+          "operators": 2,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "+-": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 2,
+          "operators": 4,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "-*": {
+          "exact_neural_answer": 1,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 1,
+          "operators": 1,
+          "oracle_digitnet": 3,
+          "rows": 3
+        },
+        "-+": {
+          "exact_neural_answer": 6,
+          "exact_ordered_plan": 6,
+          "exact_tree": 6,
+          "first_action": 7,
+          "operators": 8,
+          "oracle_digitnet": 13,
+          "rows": 13
+        },
+        "--": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 3,
+          "operators": 2,
+          "oracle_digitnet": 8,
+          "rows": 8
+        },
+        "all": {
+          "exact_neural_answer": 19,
+          "exact_ordered_plan": 17,
+          "exact_tree": 17,
+          "first_action": 22,
+          "operators": 25,
+          "oracle_digitnet": 47,
+          "rows": 47
+        }
+      },
+      "train": {
+        "**": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 2,
+          "operators": 2,
+          "oracle_digitnet": 2,
+          "rows": 2
+        },
+        "*+": {
+          "exact_neural_answer": 24,
+          "exact_ordered_plan": 24,
+          "exact_tree": 24,
+          "first_action": 24,
+          "operators": 24,
+          "oracle_digitnet": 24,
+          "rows": 24
+        },
+        "*-": {
+          "exact_neural_answer": 24,
+          "exact_ordered_plan": 24,
+          "exact_tree": 24,
+          "first_action": 24,
+          "operators": 24,
+          "oracle_digitnet": 24,
+          "rows": 24
+        },
+        "+*": {
+          "exact_neural_answer": 8,
+          "exact_ordered_plan": 8,
+          "exact_tree": 8,
+          "first_action": 8,
+          "operators": 8,
+          "oracle_digitnet": 8,
+          "rows": 8
+        },
+        "++": {
+          "exact_neural_answer": 25,
+          "exact_ordered_plan": 25,
+          "exact_tree": 25,
+          "first_action": 25,
+          "operators": 25,
+          "oracle_digitnet": 25,
+          "rows": 25
+        },
+        "+-": {
+          "exact_neural_answer": 78,
+          "exact_ordered_plan": 78,
+          "exact_tree": 78,
+          "first_action": 78,
+          "operators": 78,
+          "oracle_digitnet": 78,
+          "rows": 78
+        },
+        "-*": {
+          "exact_neural_answer": 10,
+          "exact_ordered_plan": 10,
+          "exact_tree": 10,
+          "first_action": 10,
+          "operators": 10,
+          "oracle_digitnet": 10,
+          "rows": 10
+        },
+        "-+": {
+          "exact_neural_answer": 37,
+          "exact_ordered_plan": 37,
+          "exact_tree": 37,
+          "first_action": 37,
+          "operators": 37,
+          "oracle_digitnet": 37,
+          "rows": 37
+        },
+        "--": {
+          "exact_neural_answer": 22,
+          "exact_ordered_plan": 22,
+          "exact_tree": 22,
+          "first_action": 22,
+          "operators": 22,
+          "oracle_digitnet": 22,
+          "rows": 22
+        },
+        "all": {
+          "exact_neural_answer": 230,
+          "exact_ordered_plan": 230,
+          "exact_tree": 230,
+          "first_action": 230,
+          "operators": 230,
+          "oracle_digitnet": 230,
+          "rows": 230
+        }
+      }
+    },
+    "parameters": 48236,
+    "rate_counts": {
+      "test_any_score_ge_half": 2,
+      "train_any_score_ge_half": 13
+    },
+    "rate_sha": "820acf1b8083477e546a2617d1b22279de6e5accb012bd2bee4752fa8b238f31",
+    "seed": 37,
+    "source": {
+      "test": "ff229c63389ee4e7a44569de2ebc9561e0f3c4f287a047158cbc3b2818b6e9ee",
+      "train": "44ede72a41e3110758ca2b097d818f3024814b7de088102a825c22c7f9038db1"
+    },
+    "updates": 300,
+    "weight_sha": "86a998afc589283b19f198fd56b7cba1be69d19f3b2f6b45ab6c029733da68ab"
+  },
+  "zero-83": {
+    "archive": "zero-83.pt.gz",
+    "arm": "zero",
+    "digit_sha": "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+    "init_sha": "04f72db43f71fbc600df0da3383b3df7adbb76b97b6967f2c9f837e29a7a1ed2",
+    "metrics": {
+      "test": {
+        "*+": {
+          "exact_neural_answer": 4,
+          "exact_ordered_plan": 4,
+          "exact_tree": 4,
+          "first_action": 4,
+          "operators": 4,
+          "oracle_digitnet": 5,
+          "rows": 5
+        },
+        "*-": {
+          "exact_neural_answer": 4,
+          "exact_ordered_plan": 4,
+          "exact_tree": 4,
+          "first_action": 4,
+          "operators": 4,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "++": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 3,
+          "operators": 2,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "+-": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 3,
+          "operators": 5,
+          "oracle_digitnet": 6,
+          "rows": 6
+        },
+        "-*": {
+          "exact_neural_answer": 1,
+          "exact_ordered_plan": 1,
+          "exact_tree": 1,
+          "first_action": 1,
+          "operators": 1,
+          "oracle_digitnet": 3,
+          "rows": 3
+        },
+        "-+": {
+          "exact_neural_answer": 7,
+          "exact_ordered_plan": 7,
+          "exact_tree": 7,
+          "first_action": 8,
+          "operators": 7,
+          "oracle_digitnet": 13,
+          "rows": 13
+        },
+        "--": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 3,
+          "operators": 2,
+          "oracle_digitnet": 8,
+          "rows": 8
+        },
+        "all": {
+          "exact_neural_answer": 22,
+          "exact_ordered_plan": 21,
+          "exact_tree": 21,
+          "first_action": 26,
+          "operators": 25,
+          "oracle_digitnet": 47,
+          "rows": 47
+        }
+      },
+      "train": {
+        "**": {
+          "exact_neural_answer": 2,
+          "exact_ordered_plan": 2,
+          "exact_tree": 2,
+          "first_action": 2,
+          "operators": 2,
+          "oracle_digitnet": 2,
+          "rows": 2
+        },
+        "*+": {
+          "exact_neural_answer": 24,
+          "exact_ordered_plan": 24,
+          "exact_tree": 24,
+          "first_action": 24,
+          "operators": 24,
+          "oracle_digitnet": 24,
+          "rows": 24
+        },
+        "*-": {
+          "exact_neural_answer": 24,
+          "exact_ordered_plan": 24,
+          "exact_tree": 24,
+          "first_action": 24,
+          "operators": 24,
+          "oracle_digitnet": 24,
+          "rows": 24
+        },
+        "+*": {
+          "exact_neural_answer": 8,
+          "exact_ordered_plan": 8,
+          "exact_tree": 8,
+          "first_action": 8,
+          "operators": 8,
+          "oracle_digitnet": 8,
+          "rows": 8
+        },
+        "++": {
+          "exact_neural_answer": 25,
+          "exact_ordered_plan": 25,
+          "exact_tree": 25,
+          "first_action": 25,
+          "operators": 25,
+          "oracle_digitnet": 25,
+          "rows": 25
+        },
+        "+-": {
+          "exact_neural_answer": 78,
+          "exact_ordered_plan": 78,
+          "exact_tree": 78,
+          "first_action": 78,
+          "operators": 78,
+          "oracle_digitnet": 78,
+          "rows": 78
+        },
+        "-*": {
+          "exact_neural_answer": 10,
+          "exact_ordered_plan": 10,
+          "exact_tree": 10,
+          "first_action": 10,
+          "operators": 10,
+          "oracle_digitnet": 10,
+          "rows": 10
+        },
+        "-+": {
+          "exact_neural_answer": 37,
+          "exact_ordered_plan": 37,
+          "exact_tree": 37,
+          "first_action": 37,
+          "operators": 37,
+          "oracle_digitnet": 37,
+          "rows": 37
+        },
+        "--": {
+          "exact_neural_answer": 22,
+          "exact_ordered_plan": 22,
+          "exact_tree": 22,
+          "first_action": 22,
+          "operators": 22,
+          "oracle_digitnet": 22,
+          "rows": 22
+        },
+        "all": {
+          "exact_neural_answer": 230,
+          "exact_ordered_plan": 230,
+          "exact_tree": 230,
+          "first_action": 230,
+          "operators": 230,
+          "oracle_digitnet": 230,
+          "rows": 230
+        }
+      }
+    },
+    "parameters": 48236,
+    "rate_counts": {
+      "test_any_score_ge_half": 4,
+      "train_any_score_ge_half": 38
+    },
+    "rate_sha": "10fdf5ea4c3e182d4294db8e3b0a02fc1ee1c265f6d6ebf12df61cd829262362",
+    "seed": 83,
+    "source": {
+      "test": "ff229c63389ee4e7a44569de2ebc9561e0f3c4f287a047158cbc3b2818b6e9ee",
+      "train": "44ede72a41e3110758ca2b097d818f3024814b7de088102a825c22c7f9038db1"
+    },
+    "updates": 300,
+    "weight_sha": "d146afac1a7258e6a0814da3f850af2201c4ee3330cfebf8a9c2b610ac0ba144"
+  }
+}

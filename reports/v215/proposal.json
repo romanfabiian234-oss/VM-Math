@@ -1,0 +1,40 @@
+{
+  "id": "v215-dmath-unused-inputs-scope",
+  "hypothesis": "Fresh full-plan real unused quantity tests possible outside V212.",
+  "jobs": [
+    {
+      "id": "v215-dmath-unused-inputs",
+      "script": "audit_dmath_unused_inputs_v215.py",
+      "args": [
+        "--train",
+        "/tmp/vm-dmath-149a740-train.json",
+        "--test",
+        "/tmp/vm-dmath-149a740-test.json",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--svamp",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v215-dmath-unused-inputs.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v215-dmath-unused-inputs.json",
+      "keys": [
+        "admitted",
+        "splits",
+        "source_sha256"
+      ],
+      "needs": [
+        "v214-dmath-query-contrast"
+      ],
+      "ram": 450,
+      "max_threads": 1,
+      "seconds": 7,
+      "timeout": 110,
+      "priority": 95
+    }
+  ]
+}

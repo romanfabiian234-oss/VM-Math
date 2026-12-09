@@ -1,0 +1,40 @@
+{
+  "id": "v214-dmath-natural-query-contrast",
+  "hypothesis": "Natural fixed facts and changing goals are represented in sufficient authenticated DMath pairs.",
+  "jobs": [
+    {
+      "id": "v214-dmath-query-contrast",
+      "script": "audit_dmath_query_contrast_v214.py",
+      "args": [
+        "--train",
+        "/tmp/vm-dmath-149a740-train.json",
+        "--test",
+        "/tmp/vm-dmath-149a740-test.json",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--svamp",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v214-dmath-query-contrast.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v214-dmath-query-contrast.json",
+      "keys": [
+        "admitted",
+        "contrast_groups",
+        "families"
+      ],
+      "needs": [
+        "v212-dmath-closed-plans"
+      ],
+      "ram": 450,
+      "max_threads": 1,
+      "seconds": 7,
+      "timeout": 110,
+      "priority": 95
+    }
+  ]
+}
