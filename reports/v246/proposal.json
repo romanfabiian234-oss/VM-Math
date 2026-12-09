@@ -1,0 +1,151 @@
+{
+  "id": "v246-v247-nl4opt-bound-context",
+  "hypothesis": "Human cue span training improves exact opposed bound directions in the same raw document.",
+  "jobs": [
+    {
+      "id": "v246-nl4opt-scope",
+      "script": "audit_nl4opt_bound_scope_v246.py",
+      "args": [
+        "--root",
+        "/tmp/vm246-nl4opt",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v246-nl4opt-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v246-nl4opt-scope.json",
+      "keys": [
+        "admitted",
+        "splits"
+      ],
+      "needs": [],
+      "ram": 80,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 35,
+      "priority": 100
+    },
+    {
+      "id": "v247-nl4opt-direct-47",
+      "script": "train_nl4opt_bound_pointer_v247.py",
+      "args": [
+        "--root",
+        "/tmp/vm246-nl4opt",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v246-nl4opt-scope.json",
+        "--arm",
+        "direct",
+        "--seed",
+        "47",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v247-nl4opt-direct-47.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v247-nl4opt-direct-47.json",
+      "keys": [
+        "metrics",
+        "mixed",
+        "weight_sha",
+        "seals"
+      ],
+      "needs": [
+        "v246-nl4opt-scope"
+      ],
+      "ram": 470,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 140,
+      "priority": 100
+    },
+    {
+      "id": "v247-nl4opt-span-47",
+      "script": "train_nl4opt_bound_pointer_v247.py",
+      "args": [
+        "--root",
+        "/tmp/vm246-nl4opt",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v246-nl4opt-scope.json",
+        "--arm",
+        "span",
+        "--seed",
+        "47",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v247-nl4opt-span-47.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v247-nl4opt-span-47.json",
+      "keys": [
+        "metrics",
+        "mixed",
+        "weight_sha",
+        "seals"
+      ],
+      "needs": [
+        "v246-nl4opt-scope"
+      ],
+      "ram": 470,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 140,
+      "priority": 100
+    },
+    {
+      "id": "v247-nl4opt-direct-83",
+      "script": "train_nl4opt_bound_pointer_v247.py",
+      "args": [
+        "--root",
+        "/tmp/vm246-nl4opt",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v246-nl4opt-scope.json",
+        "--arm",
+        "direct",
+        "--seed",
+        "83",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v247-nl4opt-direct-83.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v247-nl4opt-direct-83.json",
+      "keys": [
+        "metrics",
+        "mixed",
+        "weight_sha",
+        "seals"
+      ],
+      "needs": [
+        "v246-nl4opt-scope"
+      ],
+      "ram": 470,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 140,
+      "priority": 100
+    },
+    {
+      "id": "v247-nl4opt-span-83",
+      "script": "train_nl4opt_bound_pointer_v247.py",
+      "args": [
+        "--root",
+        "/tmp/vm246-nl4opt",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v246-nl4opt-scope.json",
+        "--arm",
+        "span",
+        "--seed",
+        "83",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v247-nl4opt-span-83.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v247-nl4opt-span-83.json",
+      "keys": [
+        "metrics",
+        "mixed",
+        "weight_sha",
+        "seals"
+      ],
+      "needs": [
+        "v246-nl4opt-scope"
+      ],
+      "ram": 470,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 140,
+      "priority": 100
+    }
+  ]
+}

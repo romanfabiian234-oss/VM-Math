@@ -1,0 +1,32 @@
+{
+  "id": "v245-frozen-stock-wording",
+  "hypothesis": "Changing syntax with unchanged vocabulary breaks held stock answers more than peripheral word substitution.",
+  "jobs": [
+    {
+      "id": "v245-stock-wording",
+      "script": "eval_stock_wording_factorial_v245.py",
+      "args": [
+        "--models",
+        "reports/v244",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v245-stock-wording.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v245-stock-wording.json",
+      "keys": [
+        "metrics",
+        "group_sha"
+      ],
+      "needs": [
+        "v244-stock-answer-29",
+        "v244-stock-tags-29",
+        "v244-stock-answer-61",
+        "v244-stock-tags-61"
+      ],
+      "ram": 460,
+      "max_threads": 1,
+      "seconds": 10,
+      "timeout": 50,
+      "priority": 100
+    }
+  ]
+}
