@@ -1,0 +1,29 @@
+{
+  "id": "v299-metamath-gold-route-type-oracle",
+  "hypothesis": "Known-author route reveals where typed witnesses break versus goal-blind vocabulary choice.",
+  "jobs": [
+    {
+      "id": "v299-metamath-gold-route-type-oracle",
+      "script": "audit_metamath_type_oracle_v299.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v299-metamath-gold-route-type-oracle.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v299-metamath-gold-route-type-oracle.json",
+      "keys": [
+        "coverage",
+        "results",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1050,
+      "max_threads": 1,
+      "seconds": 55,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}

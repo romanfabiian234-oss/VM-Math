@@ -1,0 +1,29 @@
+{
+  "id": "v300-metamath-structural-rule-viability",
+  "hypothesis": "Apply fixed necessary structural filters to previously visible goals/premises before exact search, to improve actual proof completion over lexical-only retrieval.",
+  "jobs": [
+    {
+      "id": "v300-metamath-structural-rule-viability",
+      "script": "audit_metamath_structural_v300.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v300-metamath-structural-rule-viability.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v300-metamath-structural-rule-viability.json",
+      "keys": [
+        "coverage",
+        "results",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1150,
+      "max_threads": 1,
+      "seconds": 60,
+      "timeout": 160,
+      "priority": 100
+    }
+  ]
+}

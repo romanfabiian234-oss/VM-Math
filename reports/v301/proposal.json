@@ -1,0 +1,33 @@
+{
+  "id": "v301-metamath-verified-allocation-panel",
+  "hypothesis": "Structural proof candidate generator yields independently grouped exact success/failure contrast data for budgeted search allocation.",
+  "jobs": [
+    {
+      "id": "v301-metamath-verified-allocation-panel",
+      "script": "audit_metamath_allocation_panel_v301.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v301-metamath-verified-allocation-panel.json",
+        "--panel",
+        "../vm-math-neural-state/recovery-v226/v301-metamath-verified-allocation-panel.private.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v301-metamath-verified-allocation-panel.json",
+      "keys": [
+        "coverage",
+        "results",
+        "source_sha256",
+        "fit_admitted",
+        "panel_seal",
+        "volume_only"
+      ],
+      "needs": [],
+      "ram": 1150,
+      "max_threads": 1,
+      "seconds": 70,
+      "timeout": 180,
+      "priority": 100
+    }
+  ]
+}

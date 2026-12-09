@@ -1,0 +1,29 @@
+{
+  "id": "v297-metamath-chronological-rule-vocabulary",
+  "hypothesis": "Broad but chronologically scoped rule retrieval relieves the two-action proof coverage bottleneck.",
+  "jobs": [
+    {
+      "id": "v297-metamath-chronological-rule-vocabulary",
+      "script": "audit_metamath_registry_v297.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v297-metamath-chronological-rule-vocabulary.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v297-metamath-chronological-rule-vocabulary.json",
+      "keys": [
+        "coverage",
+        "results",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1050,
+      "max_threads": 1,
+      "seconds": 50,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}

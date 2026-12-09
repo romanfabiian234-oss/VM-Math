@@ -1,0 +1,93 @@
+{
+  "coverage": {
+    "arithmetic-token": {
+      "checked roots": 155
+    },
+    "other": {
+      "checked roots": 155
+    },
+    "propositional-token": {
+      "checked roots": 68,
+      "typing pool cap": 8
+    }
+  },
+  "fit_admitted": false,
+  "results": {
+    "arithmetic-token/fit": {
+      "direct": 1,
+      "forward budgets": 0,
+      "goal-overlap solved": 1,
+      "goal_conclusion_budget": 0,
+      "has inferred obligation": 5,
+      "obligations": 14,
+      "roots": 43,
+      "shortest-first solved": 1,
+      "verified multiple intermediate options": 0,
+      "verified two-action solution": 1
+    },
+    "arithmetic-token/hold": {
+      "direct": 0,
+      "forward budgets": 0,
+      "goal-overlap solved": 2,
+      "goal_conclusion_budget": 0,
+      "has inferred obligation": 9,
+      "obligations": 21,
+      "roots": 65,
+      "shortest-first solved": 1,
+      "verified multiple intermediate options": 0,
+      "verified two-action solution": 2
+    },
+    "other/fit": {
+      "direct": 1,
+      "forward budgets": 1,
+      "goal-overlap solved": 8,
+      "goal_conclusion_budget": 0,
+      "has inferred obligation": 19,
+      "obligations": 35,
+      "roots": 50,
+      "shortest-first solved": 8,
+      "verified multiple intermediate options": 1,
+      "verified two-action solution": 8
+    },
+    "other/hold": {
+      "cross family duplicates removed": 1,
+      "direct": 1,
+      "forward budgets": 0,
+      "goal-overlap solved": 3,
+      "goal_conclusion_budget": 0,
+      "has inferred obligation": 10,
+      "obligations": 17,
+      "roots": 37,
+      "shortest-first solved": 3,
+      "verified multiple intermediate options": 0,
+      "verified two-action solution": 3
+    },
+    "propositional-token/fit": {
+      "direct": 0,
+      "forward budgets": 1,
+      "goal-overlap solved": 3,
+      "goal_conclusion_budget": 1,
+      "has inferred obligation": 7,
+      "obligations": 15,
+      "roots": 9,
+      "shortest-first solved": 3,
+      "verified multiple intermediate options": 1,
+      "verified two-action solution": 3
+    },
+    "propositional-token/hold": {
+      "cross family duplicates removed": 1,
+      "direct": 0,
+      "forward budgets": 0,
+      "goal-overlap solved": 0,
+      "goal_conclusion_budget": 2,
+      "has inferred obligation": 6,
+      "obligations": 57,
+      "roots": 7,
+      "shortest-first solved": 0,
+      "verified multiple intermediate options": 0,
+      "verified two-action solution": 0
+    }
+  },
+  "scope": "two-action exact target verification, chronology and past inputs only, without conditioning on gold labels",
+  "source_sha256": "97b87a3a544c93a80ff179e01aac1525a3e774d1e7c83d3da61e03c487d5a1a4"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "v298-metamath-goal-first-obligation-search",
+  "hypothesis": "Goal-first exact derivation of missing obligations identifies valid alternative solutions without gold rule retrieval.",
+  "jobs": [
+    {
+      "id": "v298-metamath-goal-first-obligation-search",
+      "script": "audit_metamath_backward_v298.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v298-metamath-goal-first-obligation-search.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v298-metamath-goal-first-obligation-search.json",
+      "keys": [
+        "coverage",
+        "results",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1100,
+      "max_threads": 1,
+      "seconds": 60,
+      "timeout": 150,
+      "priority": 100
+    }
+  ]
+}

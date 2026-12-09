@@ -1,0 +1,29 @@
+{
+  "id": "v296-metamath-hidden-two-action-proof",
+  "hypothesis": "Goal-only bounded verified proof search can recover some nontrivial two-action segments without gold rule IDs.",
+  "jobs": [
+    {
+      "id": "v296-metamath-hidden-two-action-proof",
+      "script": "audit_metamath_segment_search_v296.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v296-metamath-hidden-two-action-proof.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v296-metamath-hidden-two-action-proof.json",
+      "keys": [
+        "coverage",
+        "search",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 980,
+      "max_threads": 1,
+      "seconds": 40,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}

@@ -114,6 +114,7 @@ def verify(proof,target,m,active,hmap,ass,variables,dv,*,watch=None,swap=None,tr
         if len(parents)!=1:raise ProofError('trace stack divergence')
         tail=parents[0]
         if tail>=0:
+            report['final trace index']=tail
             depth=[]
             for i,(rule,expr,es) in enumerate(trace):
                 assert all(j<i and (j<0 or trace[j][1]==a) for j,a in es)
@@ -131,7 +132,7 @@ def family(s,known):
     if s[0]=='|-' and set(s)&{'+','+e','x.','/','NN','ZZ','RR','^'}:return 'arithmetic-token'
     if s[0]=='|-' and set(s)<={'|-','(',')','->','<->','/\\','\\/','-.','T.','F.'}|known:return 'propositional-token'
     return 'other'
-def read(p,*,intervene=False,flow=False):
+def read(p,*,intervene=False,flow=False,inspector=None):
     if p.stat().st_size!=SIZE:raise ValueError('author size check')
     h=sha1(usedforsecurity=False);h.update(('blob '+str(SIZE)+'\0').encode())
     with p.open('rb') as f:
@@ -168,6 +169,8 @@ def read(p,*,intervene=False,flow=False):
         ds=tuple(sorted((a,b) for a,b in dv if a in mand and b in mand))
         if proof is not None:
             kind=family(goal,known);d=counts[kind];d['theorems']+=1
+            if inspector is not None:
+                inspector(label,kind,proof,goal,m,active,hmap,ass,vs,dv)
             if d['attempted']<(90 if intervene or flow else 64) and int(sha256(label.encode()).hexdigest()[:4],16)%64==(2 if flow else int(intervene)):
                 d['attempted']+=1
                 watch=[]

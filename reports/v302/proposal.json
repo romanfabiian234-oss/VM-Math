@@ -1,0 +1,134 @@
+{
+  "id": "v302-metamath-matched-proof-allocation",
+  "hypothesis": "True token order improves verified proof retrieval within a fixed candidate attempt budget above lexical and scramble-capacity baselines.",
+  "jobs": [
+    {
+      "id": "v302-metamath-ordered-83",
+      "script": "train_metamath_allocation_v302.py",
+      "args": [
+        "--panel",
+        "../vm-math-neural-state/recovery-v226/v301-metamath-verified-allocation-panel.private.json",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v301-metamath-verified-allocation-panel.json",
+        "--mode",
+        "ordered",
+        "--seed",
+        "83",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v302-metamath-ordered-83.json",
+        "--weights",
+        "../vm-math-neural-state/recovery-v226/v302-metamath-ordered-83.pt"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v302-metamath-ordered-83.json",
+      "keys": [
+        "panel_seal",
+        "scores",
+        "params",
+        "initial_sha",
+        "weights_sha"
+      ],
+      "needs": [],
+      "ram": 730,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 95,
+      "priority": 100
+    },
+    {
+      "id": "v302-metamath-ordered-137",
+      "script": "train_metamath_allocation_v302.py",
+      "args": [
+        "--panel",
+        "../vm-math-neural-state/recovery-v226/v301-metamath-verified-allocation-panel.private.json",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v301-metamath-verified-allocation-panel.json",
+        "--mode",
+        "ordered",
+        "--seed",
+        "137",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v302-metamath-ordered-137.json",
+        "--weights",
+        "../vm-math-neural-state/recovery-v226/v302-metamath-ordered-137.pt"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v302-metamath-ordered-137.json",
+      "keys": [
+        "panel_seal",
+        "scores",
+        "params",
+        "initial_sha",
+        "weights_sha"
+      ],
+      "needs": [],
+      "ram": 730,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 95,
+      "priority": 100
+    },
+    {
+      "id": "v302-metamath-shuffled-83",
+      "script": "train_metamath_allocation_v302.py",
+      "args": [
+        "--panel",
+        "../vm-math-neural-state/recovery-v226/v301-metamath-verified-allocation-panel.private.json",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v301-metamath-verified-allocation-panel.json",
+        "--mode",
+        "shuffled",
+        "--seed",
+        "83",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v302-metamath-shuffled-83.json",
+        "--weights",
+        "../vm-math-neural-state/recovery-v226/v302-metamath-shuffled-83.pt"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v302-metamath-shuffled-83.json",
+      "keys": [
+        "panel_seal",
+        "scores",
+        "params",
+        "initial_sha",
+        "weights_sha"
+      ],
+      "needs": [],
+      "ram": 730,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 95,
+      "priority": 100
+    },
+    {
+      "id": "v302-metamath-shuffled-137",
+      "script": "train_metamath_allocation_v302.py",
+      "args": [
+        "--panel",
+        "../vm-math-neural-state/recovery-v226/v301-metamath-verified-allocation-panel.private.json",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v301-metamath-verified-allocation-panel.json",
+        "--mode",
+        "shuffled",
+        "--seed",
+        "137",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v302-metamath-shuffled-137.json",
+        "--weights",
+        "../vm-math-neural-state/recovery-v226/v302-metamath-shuffled-137.pt"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v302-metamath-shuffled-137.json",
+      "keys": [
+        "panel_seal",
+        "scores",
+        "params",
+        "initial_sha",
+        "weights_sha"
+      ],
+      "needs": [],
+      "ram": 730,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 95,
+      "priority": 100
+    }
+  ]
+}
