@@ -1,0 +1,31 @@
+{
+  "id": "v294-metamath-essential-premise-intervention",
+  "hypothesis": "Matched last-stage essential premise swaps in independently sampled valid proofs trigger exact checker rejection, not lexical disagreement.",
+  "jobs": [
+    {
+      "id": "v294-metamath-essential-premise-intervention",
+      "script": "audit_metamath_replay_v293.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--intervene",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v294-metamath-essential-premise-intervention.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v294-metamath-essential-premise-intervention.json",
+      "keys": [
+        "totals",
+        "coverage",
+        "source_sha256",
+        "fit_admitted",
+        "intervention"
+      ],
+      "needs": [],
+      "ram": 1024,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}

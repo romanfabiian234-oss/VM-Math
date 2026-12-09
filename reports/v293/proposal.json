@@ -1,0 +1,29 @@
+{
+  "id": "v293-metamath-compressed-proof-replay",
+  "hypothesis": "An independently implemented exact replay of author proofs can support genuinely verified math transitions.",
+  "jobs": [
+    {
+      "id": "v293-metamath-compressed-proof-replay",
+      "script": "audit_metamath_replay_v293.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v293-metamath-compressed-proof-replay.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v293-metamath-compressed-proof-replay.json",
+      "keys": [
+        "totals",
+        "coverage",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1024,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}

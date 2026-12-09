@@ -1,0 +1,32 @@
+{
+  "id": "v288-leandojo-first-order-obligation",
+  "hypothesis": "The chronology-filtered human-observed proof obligations admit a strict common substitution in sufficient independent roots.",
+  "jobs": [
+    {
+      "id": "v288-leandojo-first-order-obligation",
+      "script": "audit_leandojo_substitution_v288.py",
+      "args": [
+        "--old",
+        "/tmp/vm281-dojo/v10.tar.gz",
+        "--new",
+        "/tmp/vm281-dojo/v2025.tar.gz",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v288-leandojo-first-order-obligation.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v288-leandojo-first-order-obligation.json",
+      "keys": [
+        "counts",
+        "validated_roots",
+        "strict_seal",
+        "archive_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 650,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}

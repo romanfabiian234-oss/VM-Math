@@ -1,0 +1,30 @@
+{
+  "id": "v290-naturalproofs-local-anchor-pairs-corrected",
+  "hypothesis": "Masked local citation matching is feasible across two independent author genres without choosing between one used and one fabricated citation. Correct archive-path/proof-row variable shadowing; same frozen selection.",
+  "jobs": [
+    {
+      "id": "v290-naturalproofs-local-anchor-pairs-corrected",
+      "script": "audit_naturalproofs_anchors_v289.py",
+      "args": [
+        "--source",
+        "/tmp/vm289-natural",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v290-naturalproofs-local-anchor-pairs-corrected.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v290-naturalproofs-local-anchor-pairs-corrected.json",
+      "keys": [
+        "coverage",
+        "fit",
+        "held",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1450,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 150,
+      "priority": 100
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "coverage": {
+    "proofwiki.json": {
+      "train example": 9902,
+      "two eligible distinct theorem anchors": 276
+    },
+    "stacks.json": {
+      "train example": 8996,
+      "two eligible distinct theorem anchors": 1882
+    }
+  },
+  "fit": {
+    "baseline": {
+      "both_local_1_correct": 40,
+      "both_local_1_ties": 10,
+      "both_local_2_correct": 23,
+      "both_local_2_ties": 62,
+      "individual_1_correct": 158,
+      "individual_1_ties": 17,
+      "individual_2_correct": 102,
+      "individual_2_ties": 108,
+      "joint_assignment_1_correct": 93,
+      "joint_assignment_1_ties": 7,
+      "joint_assignment_2_correct": 68,
+      "joint_assignment_2_ties": 38
+    },
+    "categories": 91,
+    "roots": 130,
+    "seal": "d68332281e5d7c47aae52f5888b047edc9d9593a1ef4ee4b5470211624e994af"
+  },
+  "fit_admitted": false,
+  "held": {
+    "baseline": {
+      "both_local_1_correct": 713,
+      "both_local_1_ties": 18,
+      "both_local_2_correct": 550,
+      "both_local_2_ties": 286,
+      "individual_1_correct": 1905,
+      "individual_1_ties": 22,
+      "individual_2_correct": 1660,
+      "individual_2_ties": 392,
+      "joint_assignment_1_correct": 1098,
+      "joint_assignment_1_ties": 6,
+      "joint_assignment_2_correct": 1044,
+      "joint_assignment_2_ties": 65
+    },
+    "categories": 91,
+    "roots": 1230,
+    "seal": "c325dc2008c18111257bd158bca2e55ab2ea1eeecb0aa2894cade573c364a9e7"
+  },
+  "root_overlap_after_text_math_mask": 0,
+  "scope": "cross-author reference pairing from local prose with both references cited; train IDs only; no proof validity inference",
+  "source_sha256": {
+    "proofwiki.json": "5ecbad2ad0078aa679d48d219148a96bca2c9bc2a3c04d8476b7eb725602f5a5",
+    "stacks.json": "1456abe59fae09df75f8c7fa1f316159282fa7788f7eaf4c7d9ce7e6c949bb0d"
+  }
+}

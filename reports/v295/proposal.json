@@ -1,0 +1,31 @@
+{
+  "id": "v295-metamath-verified-essential-dataflow",
+  "hypothesis": "Verified dataflow recovers genuine multi-action obligations without gold next-state imitation.",
+  "jobs": [
+    {
+      "id": "v295-metamath-verified-essential-dataflow",
+      "script": "audit_metamath_replay_v293.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--flow",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v295-metamath-verified-essential-dataflow.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v295-metamath-verified-essential-dataflow.json",
+      "keys": [
+        "totals",
+        "coverage",
+        "source_sha256",
+        "flow",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1024,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "v291-v292-naturalproofs-formula-and-mask",
+  "hypothesis": "Exact premise/conclusion substitution is a stricter mathematical criterion than title-free lexical matching and can be qualified across authors.",
+  "jobs": [
+    {
+      "id": "v291-naturalproofs-formula-obligation",
+      "script": "audit_naturalproofs_formula_v291.py",
+      "args": [
+        "--source",
+        "/tmp/vm289-natural",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v291-naturalproofs-formula-obligation.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v291-naturalproofs-formula-obligation.json",
+      "keys": [
+        "sources",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1450,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 145,
+      "priority": 100
+    },
+    {
+      "id": "v292-naturalproofs-mask-baselines",
+      "script": "audit_naturalproofs_mask_baselines_v292.py",
+      "args": [
+        "--source",
+        "/tmp/vm289-natural",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v292-naturalproofs-mask-baselines.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v292-naturalproofs-mask-baselines.json",
+      "keys": [
+        "fit",
+        "held",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1450,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}
