@@ -1,0 +1,9 @@
+# Exact counterexamples to omitted premises (V359)
+
+Nine [ProofNet-Verified author audit records](https://github.com/marcusm117/ProofNet-Verified/tree/57c4e00534b242138713909050dcaf2162e34c4b/error_taxonomy/proofnet/per_file), each by pinned blob, were read as descriptions of an abstract mathematical claim. No archived proof, executable source, official theorem payload or training material was opened. The checks below do not replay Lean or fully prove the repaired statements.
+
+The result checks nine witnesses admitted by the weakened premise and excluded by the repair: exponent zero in two different claims, an unbounded index family of lines, an empty metric space, a decreasing function with a jump, a nonabelian group of order six, the trivial group, a non-surjective homomorphism whose normal source subgroup has a nonnormal image, and a generator already in the designated normal subgroup.
+
+The finite group cases were checked by exact permutation tables or exact subgroup enumeration. The infinite-family and piecewise-function witnesses use algebraic proofs with rational sanity checks, rather than deriving global statements from samples. Lines of every rational slope plus the vertical line cover the rational plane: for x≠0 use slope y/x and otherwise use the vertical line; each line has a vector outside it. For the decreasing jump, the rational choice c=−1/2 has neither branch inverse in that branch, while the one-direction intermediate-value assumption holds vacuously and each level set is empty or a singleton. An empty complete metric space satisfies universally quantified conditions vacuously but has no point in the intersection.
+
+These audit-derived witnesses are one held diagnostic source. Do not treat two published versions of their mathematical roots as independent, or use these benchmark cases for fit.

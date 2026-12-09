@@ -1,0 +1,9 @@
+# Author errata and formalization conventions (V359–V361)
+
+This transfer check compared [Terence Tao’s older author errata](https://terrytao.wordpress.com/books/analysis-i/analysis-i-older-errata/) with his [pinned companion source](https://github.com/teorth/analysis/tree/554b68e71ada4b4af7d48e860179a67400fc4ec7/Analysis). Parsed static signatures and matched stable identifiers, without executing Lean or adopting proof-completion status as evidence.
+
+Five scopes were checked. Three corrections remove exact counterexamples: zero exponent, an empty member of a set family, and a one-point closed interval with no accumulation point. The finite family diagnostic exhausts all 256 families of subsets of a three-element universe; a maximal pairwise disjoint subfamily meets every member exactly when none is empty. The necessity follows because no set intersects ∅, and the corrected general result follows by the maximality argument with unions of inclusion-chains. Finite enumeration is not the proof of that general result.
+
+Two more corrections depend on definitions: the intersection of an empty indexed family is the whole space under the companion’s universal-membership convention, hence remains closed; and a total real function admits evaluation at x₀ outside a restricted domain while a book function defined only on that restriction does not. A correction can be necessary for one statement’s conventions without carrying over unchanged to another encoding.
+
+This batch includes [V359’s nine reconstructed audit witnesses](../v359/results.md) and [V360’s six author statements across four families](../v360/results.md). These numbers cannot be pooled as an independent and nontrivial split: some guards recur across sources, several rows share a single witness, and the benchmark audit is diagnostic only. No language model was fit or evaluated on these rows, no weights added, and no basis to claim a model improvement.

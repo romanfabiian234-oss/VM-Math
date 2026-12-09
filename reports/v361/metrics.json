@@ -1,0 +1,40 @@
+{
+  "advertised_conditions_not_universal": 2,
+  "cases": [
+    {
+      "id": "4.3.10(b)",
+      "scope": "necessary",
+      "witness": "zero exponent breaks one implication"
+    },
+    {
+      "id": "8.5.20",
+      "scope": "necessary",
+      "witness": "an empty member can never intersect anything"
+    },
+    {
+      "id": "9.1.21",
+      "scope": "necessary",
+      "witness": "singleton interval has no accumulation point"
+    },
+    {
+      "id": "9.1.8",
+      "scope": "convention-dependent",
+      "witness": "empty indexed intersection is whole space"
+    },
+    {
+      "id": "10.1.7",
+      "scope": "domain-dependent",
+      "witness": "partial function cannot evaluate outside domain; total function can"
+    }
+  ],
+  "checked_finite_families": 256,
+  "errata_sha256": "075d3f8b11df1f9d39fcfdc73a42407eea8e023a8de6439ac5ce62a7369135d0",
+  "fit_admitted": false,
+  "source_git_blobs": {
+    "Section_10_1.lean": "881cd5b85f385b216ce553fece3d06f6ccb79f7e",
+    "Section_4_3.lean": "05940fc394ffc56d8c4f8975c4718830aa410775",
+    "Section_8_5.lean": "f66d91fe4ffe29d82d63529ab51cc20895feaeae",
+    "Section_9_1.lean": "689472a87d6434bd179d6080903742b58133b9b4"
+  },
+  "verified_scopes": 5
+}
