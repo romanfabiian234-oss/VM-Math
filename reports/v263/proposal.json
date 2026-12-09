@@ -1,0 +1,28 @@
+{
+  "id": "v263-publisher-answer-key-gate",
+  "hypothesis": "First edition publisher links may furnish authentic study roots and keyed exercises, but worked traces must not be assumed.",
+  "jobs": [
+    {
+      "id": "v263-publisher-answer-key",
+      "script": "audit_openstax_answer_key_v263.py",
+      "args": [
+        "--source",
+        "/tmp/vm263-openstax",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v263-publisher-answer-key.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v263-publisher-answer-key.json",
+      "keys": [
+        "section_counts",
+        "source_sha",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 180,
+      "max_threads": 1,
+      "seconds": 12,
+      "timeout": 55,
+      "priority": 100
+    }
+  ]
+}

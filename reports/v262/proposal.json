@@ -1,0 +1,30 @@
+{
+  "id": "v262-oatutor-authored-labels-gate",
+  "hypothesis": "Tutoring pathways may bind named answers to independently checkable equation systems.",
+  "jobs": [
+    {
+      "id": "v262-oatutor-authored-labels",
+      "script": "audit_oatutor_source_equations_v262.py",
+      "args": [
+        "--repo",
+        "/tmp/vm262-oatutor/source",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v262-oatutor-authored-labels.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v262-oatutor-authored-labels.json",
+      "keys": [
+        "source",
+        "blob_manifest",
+        "family_counts",
+        "exact_labeled",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 180,
+      "max_threads": 1,
+      "seconds": 12,
+      "timeout": 55,
+      "priority": 100
+    }
+  ]
+}
