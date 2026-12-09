@@ -1,0 +1,102 @@
+{
+  "id": "v244-signed-stock-contributions",
+  "hypothesis": "Training-only contribution tags help preserve signed exact stock changes and distinguish unknown from zero on changed wording.",
+  "jobs": [
+    {
+      "id": "v244-stock-answer-29",
+      "script": "train_stock_contribution_v244.py",
+      "args": [
+        "--arm",
+        "answer",
+        "--seed",
+        "29",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v244-stock-answer-29.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v244-stock-answer-29.json",
+      "keys": [
+        "metrics",
+        "weights_sha256",
+        "seals"
+      ],
+      "needs": [],
+      "ram": 495,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 150,
+      "priority": 99
+    },
+    {
+      "id": "v244-stock-tags-29",
+      "script": "train_stock_contribution_v244.py",
+      "args": [
+        "--arm",
+        "tags",
+        "--seed",
+        "29",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v244-stock-tags-29.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v244-stock-tags-29.json",
+      "keys": [
+        "metrics",
+        "weights_sha256",
+        "seals"
+      ],
+      "needs": [],
+      "ram": 495,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 150,
+      "priority": 99
+    },
+    {
+      "id": "v244-stock-answer-61",
+      "script": "train_stock_contribution_v244.py",
+      "args": [
+        "--arm",
+        "answer",
+        "--seed",
+        "61",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v244-stock-answer-61.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v244-stock-answer-61.json",
+      "keys": [
+        "metrics",
+        "weights_sha256",
+        "seals"
+      ],
+      "needs": [],
+      "ram": 495,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 150,
+      "priority": 99
+    },
+    {
+      "id": "v244-stock-tags-61",
+      "script": "train_stock_contribution_v244.py",
+      "args": [
+        "--arm",
+        "tags",
+        "--seed",
+        "61",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v244-stock-tags-61.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v244-stock-tags-61.json",
+      "keys": [
+        "metrics",
+        "weights_sha256",
+        "seals"
+      ],
+      "needs": [],
+      "ram": 495,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 150,
+      "priority": 99
+    }
+  ]
+}

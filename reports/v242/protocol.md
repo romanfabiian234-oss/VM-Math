@@ -1,0 +1,2 @@
+# V242: verify variant labels against actual changed arguments, rather than infer from M1/M2/M3
+V241 returned zero because its M1 candidates changed more than one slot. This separate audit counts actual changed-slot cardinality for all categories and uses exactly the same V241 gates for each audited category; no relaxation or post-hoc training. If a category qualifies, reserve it for matched original→one-value outcome diagnostics and training remains explicitly prohibited on all these roots.

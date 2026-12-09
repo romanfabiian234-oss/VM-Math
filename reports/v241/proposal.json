@@ -1,0 +1,28 @@
+{
+  "id": "v241-author-numeric-interventions",
+  "hypothesis": "Author MultiArith provides exact same-language single-slot perturbation groups, not negation edits.",
+  "jobs": [
+    {
+      "id": "v241-amwp-counterfactual-scope",
+      "script": "audit_amwp_numeric_intervention_v241.py",
+      "args": [
+        "--root",
+        "/tmp/vm241-amwp",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v241-amwp-counterfactual-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v241-amwp-counterfactual-scope.json",
+      "keys": [
+        "admitted",
+        "counts",
+        "groups_sha"
+      ],
+      "needs": [],
+      "ram": 80,
+      "max_threads": 1,
+      "seconds": 7,
+      "timeout": 45,
+      "priority": 100
+    }
+  ]
+}

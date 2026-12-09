@@ -1,0 +1,30 @@
+{
+  "id": "v242-amwp-direct-slot-audit",
+  "hypothesis": "Actual single-value edits may exist outside what the variant name implies.",
+  "jobs": [
+    {
+      "id": "v242-amwp-field-audit",
+      "script": "audit_amwp_field_names_v242.py",
+      "args": [
+        "--root",
+        "/tmp/vm241-amwp",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v242-amwp-field-audit.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v242-amwp-field-audit.json",
+      "keys": [
+        "admitted",
+        "strict_category_seals",
+        "raw_changed_slot_counts"
+      ],
+      "needs": [
+        "v241-amwp-counterfactual-scope"
+      ],
+      "ram": 105,
+      "max_threads": 1,
+      "seconds": 8,
+      "timeout": 45,
+      "priority": 100
+    }
+  ]
+}

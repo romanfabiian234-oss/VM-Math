@@ -1,0 +1,32 @@
+{
+  "id": "v243-quantitative-diagnostic-oracle",
+  "hypothesis": "An original answer plus one labeled anchor may linearly predict variants without language understanding.",
+  "jobs": [
+    {
+      "id": "v243-amwp-anchor-oracle",
+      "script": "audit_amwp_anchor_oracle_v243.py",
+      "args": [
+        "--root",
+        "/tmp/vm241-amwp",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v242-amwp-field-audit.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v243-amwp-anchor-oracle.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v243-amwp-anchor-oracle.json",
+      "keys": [
+        "counts",
+        "seal",
+        "two_sided_roots"
+      ],
+      "needs": [
+        "v242-amwp-field-audit"
+      ],
+      "ram": 95,
+      "max_threads": 1,
+      "seconds": 6,
+      "timeout": 40,
+      "priority": 100
+    }
+  ]
+}
