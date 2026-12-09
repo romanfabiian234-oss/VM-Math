@@ -1,0 +1,30 @@
+{
+  "id": "v253-kushman-two-equation-literal-scope",
+  "hypothesis": "Exact two independent released annotations permit a held physically aligned two-variable full-answer pilot.",
+  "jobs": [
+    {
+      "id": "v253-kushman-literal-scope",
+      "script": "audit_kushman_literal_system_v253.py",
+      "args": [
+        "--source",
+        "/tmp/vm253-kush/draw.zip",
+        "--mit",
+        "/tmp/vm253-kush/questions.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v253-kushman-literal-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v253-kushman-literal-scope.json",
+      "keys": [
+        "admitted",
+        "counts",
+        "seal"
+      ],
+      "needs": [],
+      "ram": 95,
+      "max_threads": 1,
+      "seconds": 6,
+      "timeout": 40,
+      "priority": 100
+    }
+  ]
+}

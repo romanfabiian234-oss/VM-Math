@@ -1,0 +1,30 @@
+{
+  "id": "v257-two-releases-gold-provenance",
+  "hypothesis": "Some gold disagreements reflect different requested output arity rather than contradictory numbers.",
+  "jobs": [
+    {
+      "id": "v257-kushman-gold-provenance",
+      "script": "audit_kushman_gold_provenance_v257.py",
+      "args": [
+        "--source",
+        "/tmp/vm253-kush/draw.zip",
+        "--mit",
+        "/tmp/vm253-kush/questions.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v257-kushman-gold-provenance.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v257-kushman-gold-provenance.json",
+      "keys": [
+        "counts",
+        "original_sha",
+        "aligned_archive_sha"
+      ],
+      "needs": [],
+      "ram": 75,
+      "max_threads": 1,
+      "seconds": 5,
+      "timeout": 35,
+      "priority": 100
+    }
+  ]
+}

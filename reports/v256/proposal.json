@@ -1,0 +1,70 @@
+{
+  "id": "v256-kushman-local-loss-axis-corrected",
+  "hypothesis": "Recover two failed control fits only: cross entropy class is physical numeric candidate, not semantic role.",
+  "jobs": [
+    {
+      "id": "v256-kushman-local-53",
+      "script": "train_kushman_system_roles_v254.py",
+      "args": [
+        "--source",
+        "/tmp/vm253-kush/draw.zip",
+        "--mit",
+        "/tmp/vm253-kush/questions.json",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v253-kushman-literal-scope.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v256-kushman-local-53.json",
+        "--seed",
+        "53",
+        "--arm",
+        "local"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v256-kushman-local-53.json",
+      "keys": [
+        "metrics",
+        "weight_sha",
+        "held_seal"
+      ],
+      "needs": [
+        "v253-kushman-literal-scope"
+      ],
+      "ram": 470,
+      "max_threads": 1,
+      "seconds": 15,
+      "timeout": 120,
+      "priority": 100
+    },
+    {
+      "id": "v256-kushman-local-97",
+      "script": "train_kushman_system_roles_v254.py",
+      "args": [
+        "--source",
+        "/tmp/vm253-kush/draw.zip",
+        "--mit",
+        "/tmp/vm253-kush/questions.json",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v253-kushman-literal-scope.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v256-kushman-local-97.json",
+        "--seed",
+        "97",
+        "--arm",
+        "local"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v256-kushman-local-97.json",
+      "keys": [
+        "metrics",
+        "weight_sha",
+        "held_seal"
+      ],
+      "needs": [
+        "v253-kushman-literal-scope"
+      ],
+      "ram": 470,
+      "max_threads": 1,
+      "seconds": 15,
+      "timeout": 120,
+      "priority": 100
+    }
+  ]
+}
