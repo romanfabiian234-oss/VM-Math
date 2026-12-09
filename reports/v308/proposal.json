@@ -1,0 +1,31 @@
+{
+  "id": "v308-metamath-target-first-binding-ablation",
+  "hypothesis": "Known exact target and support-first constraint order help independent high-arity proof search with fixed budget.",
+  "jobs": [
+    {
+      "id": "v308-metamath-target-first-binding-ablation",
+      "script": "audit_metamath_high_arity_v307.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--factor",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v308-metamath-target-first-binding-ablation.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v308-metamath-target-first-binding-ablation.json",
+      "keys": [
+        "coverage",
+        "results",
+        "source_sha256",
+        "comparison",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1250,
+      "max_threads": 1,
+      "seconds": 90,
+      "timeout": 190,
+      "priority": 100
+    }
+  ]
+}

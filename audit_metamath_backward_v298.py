@@ -1,6 +1,7 @@
 """Bounded goal-targeted search, with exact verification of both applications."""
 import argparse
 from collections import Counter,defaultdict
+from itertools import combinations
 from hashlib import sha256
 from pathlib import Path
 from audit_metamath_replay_v293 import read,verify,subst,ProofError,pair
@@ -18,16 +19,20 @@ def edge(name,ass,hmap,parts,d,vs,dv):
     out=subst(t,d)
     verify((*seq,name),out,(),set(seq),{**known,**{n:hmap[n] for n in hs}},{name:ass[name]},vs,dv)
     return out
-def obligations(g,facts,typed,options,hmap,ass,vs,dv):
+def obligations(g,facts,typed,options,hmap,ass,vs,dv,*,miss_limit=1,arity=3,order_support=False,free_terms=0,telemetry=None):
     index=defaultdict(list)
     for typ,t in sorted(typed):
         if t:index[typ,t[0]].append(t)
-    fs=sorted(facts);out={}; direct=0; truncated=0
+    fs=sorted(facts); fk={f:set(f) for f in fs};out={}; direct=0; truncated=0
+    focus=set(g)|set().union(*(set(f) for f in facts))
+    bytype=defaultdict(list)
+    if free_terms:
+        for t,v in sorted(typed,key=lambda a:(-len(set(a[1])&focus),len(a[1]),a[1])):bytype[t].append(v)
     for name in options:
         target,hs,ds=ass[name]; calls=0
         vt={hmap[x][1][1]:hmap[x][1][0] for x in hs if hmap[x][0]=='$f'}
         ps=tuple(hmap[x][1] for x in hs if hmap[x][0]=='$e')
-        if not 1<=len(ps)<=3 or len(target)>92:continue
+        if not 1<=len(ps)<=arity or len(target)>92:continue
         def walk(a,b,d,i=0,j=0):
             nonlocal calls
             calls+=1
@@ -45,27 +50,40 @@ def obligations(g,facts,typed,options,hmap,ass,vs,dv):
             else:
                 for v in index.get((vt[x],b[j]),()):
                     if b[j:j+len(v)]==v:yield from walk(a,b,{**d,x:v},i+1,j+len(v))
+        if order_support:
+            possible=[tuple(f for f in fs if len(f)>=len(p) and set(p).difference(vt)<=fk[f]) for p in ps]
+            order=sorted(range(len(ps)),key=lambda j:(len(possible[j]),-len(ps[j]),j))
+        else:
+            possible=[fs for q in ps];order=list(range(len(ps)))
         def others(d,skip,k=0):
             if k==len(ps):
                 if set(d)==set(vt):yield d
+                elif free_terms and skip:
+                    absent=tuple(set(vt)-set(d))
+                    if len(absent)==1:
+                        q=absent[0]
+                        for v in bytype[vt[q]][:free_terms]:
+                            if telemetry is not None:telemetry['tried past free binding']+=1
+                            yield {**d,q:v}
                 return
-            if k==skip:yield from others(d,skip,k+1);return
-            for f in fs:
-                for e in walk(ps[k],f,d):yield from others(e,skip,k+1)
+            j=order[k]
+            if j in skip:yield from others(d,skip,k+1);return
+            for f in possible[j]:
+                for e in walk(ps[j],f,d):yield from others(e,skip,k+1)
         try:
             for d in walk(target,g,{}):
-                for s in range(-1,len(ps)):
+                for s in (frozenset(q) for k in range(miss_limit+1) for q in combinations(range(len(ps)),k)):
                     for e in others(d,s):
                         p=tuple(subst(t,e) for t in ps)
                         if any(len(t)>92 for t in p):continue
-                        missing=[q for q in p if q not in facts]
-                        if len(missing)>1 or (missing and (s<0 or p[s]!=missing[0])):continue
+                        missing=tuple(sorted(set(q for q in p if q not in facts)))
+                        if len(missing)>miss_limit or any(j not in s and q not in facts for j,q in enumerate(p)):continue
                         if g in missing:continue
                         try:assert edge(name,ass,hmap,p,e,vs,dv)==g
                         except ProofError:continue
                         if not missing: direct+=1
                         else:
-                            out.setdefault(missing[0],(name,p,e))
+                            out.setdefault(missing[0] if miss_limit==1 else missing,(name,p,e))
                             if len(out)>=24:return out,direct,truncated
         except TimeoutError:truncated+=1
     return out,direct,truncated

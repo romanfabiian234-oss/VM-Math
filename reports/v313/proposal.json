@@ -1,0 +1,30 @@
+{
+  "id": "v313-metamath-conditional-polynomial-proof",
+  "hypothesis": "Explicit author real/complex conditional polynomial identities offer verified compositional mathematics beyond closed constants.",
+  "jobs": [
+    {
+      "id": "v313-metamath-conditional-polynomial-proof",
+      "script": "audit_metamath_polynomial_v313.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v313-metamath-conditional-polynomial-proof.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v313-metamath-conditional-polynomial-proof.json",
+      "keys": [
+        "totals",
+        "splits",
+        "held_new_nested_shapes",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1100,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 160,
+      "priority": 100
+    }
+  ]
+}

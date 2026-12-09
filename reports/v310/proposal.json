@@ -1,0 +1,29 @@
+{
+  "id": "v310-metamath-forward-backward-bridge",
+  "hypothesis": "A separately proved forward result can bridge obligations missed by backward-only expansion within matched caps.",
+  "jobs": [
+    {
+      "id": "v310-metamath-forward-backward-bridge",
+      "script": "audit_metamath_bidirectional_v310.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v310-metamath-forward-backward-bridge.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v310-metamath-forward-backward-bridge.json",
+      "keys": [
+        "coverage",
+        "results",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1300,
+      "max_threads": 1,
+      "seconds": 95,
+      "timeout": 195,
+      "priority": 100
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "coverage": {
+    "arithmetic-token": {
+      "attempted": 160,
+      "replay budget": 3,
+      "typing cap": 2
+    },
+    "other": {
+      "attempted": 160
+    },
+    "propositional-token": {
+      "attempted": 81,
+      "typing cap": 12
+    }
+  },
+  "fit_admitted": false,
+  "results": {
+    "arithmetic-token/early": {
+      "all three authentic tuples with prior types": 53,
+      "all three bounded matcher sols oracle": 27,
+      "author tuple checked exactly": 168,
+      "cut branch": 16,
+      "cut chain": 40,
+      "legal uncapped matcher miss": 1,
+      "oversized action": 2,
+      "prior type missing": 3,
+      "roots": 56,
+      "unsupported essential arity": 34
+    },
+    "arithmetic-token/late": {
+      "all three authentic tuples with prior types": 59,
+      "all three bounded matcher sols oracle": 34,
+      "author tuple checked exactly": 183,
+      "cut branch": 15,
+      "cut chain": 46,
+      "prior type missing": 2,
+      "roots": 61,
+      "unsupported essential arity": 43
+    },
+    "other/early": {
+      "all three authentic tuples with prior types": 40,
+      "all three bounded matcher sols oracle": 21,
+      "author tuple checked exactly": 123,
+      "cut branch": 9,
+      "cut chain": 32,
+      "prior type missing": 1,
+      "roots": 41,
+      "unsupported essential arity": 21
+    },
+    "other/late": {
+      "all three authentic tuples with prior types": 43,
+      "all three bounded matcher sols oracle": 27,
+      "author tuple checked exactly": 129,
+      "cut branch": 10,
+      "cut chain": 33,
+      "roots": 43,
+      "unsupported essential arity": 20
+    },
+    "propositional-token/early": {
+      "all three authentic tuples with prior types": 4,
+      "all three bounded matcher sols oracle": 2,
+      "author tuple checked exactly": 12,
+      "cut branch": 1,
+      "cut chain": 3,
+      "roots": 4,
+      "unsupported essential arity": 2
+    },
+    "propositional-token/late": {
+      "all three authentic tuples with prior types": 6,
+      "all three bounded matcher sols oracle": 3,
+      "author tuple checked exactly": 18,
+      "cut branch": 2,
+      "cut chain": 4,
+      "roots": 6,
+      "unsupported essential arity": 3
+    }
+  },
+  "scope": "exact source-clause and substitution oracle, checks data scope rather than autonomous solves",
+  "source_sha256": "97b87a3a544c93a80ff179e01aac1525a3e774d1e7c83d3da61e03c487d5a1a4"
+}

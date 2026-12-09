@@ -1,0 +1,29 @@
+{
+  "id": "v304-metamath-three-action-exact",
+  "hypothesis": "Exact target-directed one/two unresolved obligations can recover longer proofs under matched work caps.",
+  "jobs": [
+    {
+      "id": "v304-metamath-three-action-exact",
+      "script": "audit_metamath_three_action_v304.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v304-metamath-three-action-exact.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v304-metamath-three-action-exact.json",
+      "keys": [
+        "coverage",
+        "results",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1200,
+      "max_threads": 1,
+      "seconds": 80,
+      "timeout": 190,
+      "priority": 100
+    }
+  ]
+}

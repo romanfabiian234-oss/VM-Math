@@ -1,0 +1,29 @@
+{
+  "id": "v307-metamath-high-arity-three-action",
+  "hypothesis": "Removing a proven artificial essential-arity cap yields more exact proofs under matched work and goal-first checks.",
+  "jobs": [
+    {
+      "id": "v307-metamath-high-arity-three-action",
+      "script": "audit_metamath_high_arity_v307.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v307-metamath-high-arity-three-action.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v307-metamath-high-arity-three-action.json",
+      "keys": [
+        "coverage",
+        "results",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1250,
+      "max_threads": 1,
+      "seconds": 90,
+      "timeout": 190,
+      "priority": 100
+    }
+  ]
+}

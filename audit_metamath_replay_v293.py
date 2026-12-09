@@ -51,7 +51,7 @@ def subst(s,d):
     return tuple(q for x in s for q in d.get(x,(x,)))
 def pair(x,y):
     return (x,y) if x<y else (y,x)
-def verify(proof,target,m,active,hmap,ass,variables,dv,*,watch=None,swap=None,trace=None):
+def verify(proof,target,m,active,hmap,ass,variables,dv,*,watch=None,swap=None,trace=None,typed_flow=None):
     stack=[];saved=[];report=Counter();parents=[];remember=[]
     for label in compression(proof,m):
         report['operations']+=1
@@ -104,6 +104,8 @@ def verify(proof,target,m,active,hmap,ass,variables,dv,*,watch=None,swap=None,tr
             if trace is not None:
                 es=tuple((ps[i],args[i]) for i,h in enumerate(labels) if hmap[h][0]=='$e')
                 trace.append((label,stack[-1],es));parents.append(len(trace)-1)
+                if typed_flow is not None:
+                    typed_flow.append(tuple((hmap[h][0],hmap[h][1],a) for h,a in zip(labels,args)))
             if len(stack[-1])>16000:raise ProofError('expression budget')
             report['apply']+=1
             report['essentials']+=sum(hmap[x][0]=='$e' for x in labels)
@@ -171,7 +173,7 @@ def read(p,*,intervene=False,flow=False,inspector=None):
             kind=family(goal,known);d=counts[kind];d['theorems']+=1
             if inspector is not None:
                 inspector(label,kind,proof,goal,m,active,hmap,ass,vs,dv)
-            if d['attempted']<(90 if intervene or flow else 64) and int(sha256(label.encode()).hexdigest()[:4],16)%64==(2 if flow else int(intervene)):
+            if inspector is None and d['attempted']<(90 if intervene or flow else 64) and int(sha256(label.encode()).hexdigest()[:4],16)%64==(2 if flow else int(intervene)):
                 d['attempted']+=1
                 watch=[]
                 try:r=verify(proof,goal,m,set(active),hmap,ass,vs,dv,watch=watch if intervene else None,trace=[] if flow else None)

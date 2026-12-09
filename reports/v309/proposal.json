@@ -1,0 +1,29 @@
+{
+  "id": "v309-metamath-witnessed-open-binding",
+  "hypothesis": "Bounded earlier type witnesses can fill an intermediate open parameter and recover otherwise unavailable exact obligations.",
+  "jobs": [
+    {
+      "id": "v309-metamath-witnessed-open-binding",
+      "script": "audit_metamath_open_binding_v309.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v309-metamath-witnessed-open-binding.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v309-metamath-witnessed-open-binding.json",
+      "keys": [
+        "coverage",
+        "results",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1250,
+      "max_threads": 1,
+      "seconds": 85,
+      "timeout": 190,
+      "priority": 100
+    }
+  ]
+}

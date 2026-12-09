@@ -8,7 +8,7 @@ from experiment_queue import atomic
 REG=('ax-mp','mpd','syl','syl5','syl6','biimpi','biimpri','sylbi','sylbir','syl2anc','eqtri','eqcomi','eqtrd','eqcomd')
 def H(x):return sha256(repr(x).encode()).hexdigest()
 class Budget(Exception):pass
-def action_sets(facts,typed,registry,hmap,ass,vs,dv,goal):
+def action_sets(facts,typed,registry,hmap,ass,vs,dv,goal,*,arity=3,target_first=False):
     level=0;edges={}
     def step():
         nonlocal level
@@ -17,7 +17,7 @@ def action_sets(facts,typed,registry,hmap,ass,vs,dv,goal):
     type_index=defaultdict(list)
     for typ,s in sorted(typed):
         if s:type_index[typ,s[0]].append(s)
-    fixes=sorted(facts)
+    fixes=sorted(facts); fact_tokens={f:set(f) for f in fixes}
     def match(p,t,vt,d,i=0,k=0):
         step()
         if i==len(p):
@@ -64,15 +64,33 @@ def action_sets(facts,typed,registry,hmap,ass,vs,dv,goal):
             if t[0]!='|-':continue
             vt={hmap[n][1][1]:hmap[n][1][0] for n in hs if hmap[n][0]=='$f'}
             ps=[hmap[n][1] for n in hs if hmap[n][0]=='$e']
-            if not 0<len(ps)<=3:continue
-            for d,rs in solve_inputs(ps,vt,{},()):
-                for z in fill(vt,d,(t,goal)):
-                    if set(z)!=set(vt):continue
-                    q=subst(t,z)
-                    if q in facts or len(q)>92:continue
-                    try:certificate(name,q,hs,z,rs)
-                    except ProofError:continue
-                    edges.setdefault(q,(name,rs))
+            if not 0<len(ps)<=arity:continue
+            if target_first:
+                pc=[tuple(f for f in fixes if len(f)>=len(p) and set(p).difference(vt)<=fact_tokens[f]) for p in ps]
+                ix=tuple(sorted(range(len(ps)),key=lambda i:(len(pc[i]),-len(ps[i]),i)))
+                def assigned(k,d,rr):
+                    if k==len(ix):
+                        if set(d)==set(vt):yield d,tuple(rr[i] for i in range(len(ps)))
+                        return
+                    i=ix[k]
+                    for f in pc[i]:
+                        for b in match(ps[i],f,vt,d):
+                            yield from assigned(k+1,b,{**rr,i:f})
+                for d in match(t,goal,vt,{}):
+                    for z,rs in assigned(0,d,{}):
+                        if goal in facts:continue
+                        try:certificate(name,goal,hs,z,rs)
+                        except ProofError:continue
+                        return {goal:(name,rs)},False
+            else:
+                for d,rs in solve_inputs(ps,vt,{},()):
+                    for z in fill(vt,d,(t,goal)):
+                        if set(z)!=set(vt):continue
+                        q=subst(t,z)
+                        if q in facts or len(q)>92:continue
+                        try:certificate(name,q,hs,z,rs)
+                        except ProofError:continue
+                        edges.setdefault(q,(name,rs))
     except Budget:capped=True
     return edges,capped
 def choose(n,goal,trace,final,active,hmap,ass,vs,dv):

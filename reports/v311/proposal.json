@@ -1,0 +1,30 @@
+{
+  "id": "v311-metamath-past-rule-frequency",
+  "hypothesis": "Prior real proof practice improves candidate rule ordering while exact steps remain machine checked.",
+  "jobs": [
+    {
+      "id": "v311-metamath-past-rule-frequency",
+      "script": "audit_metamath_rule_prior_v311.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v311-metamath-past-rule-frequency.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v311-metamath-past-rule-frequency.json",
+      "keys": [
+        "coverage",
+        "results",
+        "prior_steps",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1300,
+      "max_threads": 1,
+      "seconds": 95,
+      "timeout": 195,
+      "priority": 100
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "v312-metamath-closed-numeric-proofs",
+  "hypothesis": "Small author arithmetic theorem fragment supports exact independent arithmetic and real intermediate expression evidence.",
+  "jobs": [
+    {
+      "id": "v312-metamath-closed-numeric-proofs",
+      "script": "audit_metamath_numeric_v312.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v312-metamath-closed-numeric-proofs.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v312-metamath-closed-numeric-proofs.json",
+      "keys": [
+        "classes",
+        "counts",
+        "held_nested_templates_excluding_fit",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1100,
+      "max_threads": 1,
+      "seconds": 40,
+      "timeout": 155,
+      "priority": 100
+    }
+  ]
+}

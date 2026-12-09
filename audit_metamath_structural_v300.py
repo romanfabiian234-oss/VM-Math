@@ -29,26 +29,28 @@ def compatible(sig,s,ss):
             j+=1
     return True
 class Structural:
-    def __init__(self):
-        self.records=[];self.prev=0
+    def __init__(self,arity=3):
+        self.records=[];self.prev=0;self.arity=arity
     def extend(self,ass,hmap):
         kn=list(ass)
         for i,n in enumerate(kn[self.prev:],self.prev):
             g,hs,_=ass[n]
             if g[0]!='|-':continue
             p=tuple(hmap[k][1] for k in hs if hmap[k][0]=='$e')
-            if not 1<=len(p)<=3 or max(map(len,[g,*p]))>92:continue
+            if not 1<=len(p)<=self.arity or max(map(len,[g,*p]))>92:continue
             vs={hmap[h][1][1] for h in hs if hmap[h][0]=='$f'}
             sig=compile(g,vs);es=tuple(compile(q,vs) for q in p)
             self.records.append((n,sig,es,i))
         self.prev=len(kn)
     def top(self,g,facts,vs):
+        return self.rank(g,facts,vs)
+    def rank(self,g,facts,vs,missing=1):
         tg=set(g); facts=tuple((p,set(p)) for p in sorted(facts))
         rank=[]
         for n,sg,ps,i in self.records:
             if not compatible(sg,g,tg):continue
             count=sum(any(compatible(s,p,w) for p,w in facts) for s in ps)
-            if count+1<len(ps):continue
+            if count+missing<len(ps):continue
             # Prefer actually activatable essentials, then more exact target structure.
             rank.append((len(ps)-count,-len(sg[3]),-len(sg[1]),-len(sg[2]),abs(len(sg[0])-len(g)),i,n))
         rank.sort()

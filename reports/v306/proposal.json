@@ -1,0 +1,29 @@
+{
+  "id": "v306-metamath-authentic-floating-attribution",
+  "hypothesis": "Authentic floating assignments distinguish local past-type gaps from deterministic matcher vocabulary losses.",
+  "jobs": [
+    {
+      "id": "v306-metamath-authentic-floating-attribution",
+      "script": "audit_metamath_three_witness_v306.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v306-metamath-authentic-floating-attribution.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v306-metamath-authentic-floating-attribution.json",
+      "keys": [
+        "coverage",
+        "results",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1050,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 150,
+      "priority": 100
+    }
+  ]
+}

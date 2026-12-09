@@ -1,0 +1,29 @@
+{
+  "id": "v305-metamath-three-action-type-oracle",
+  "hypothesis": "Revealed three-stage replay estimates how much failure comes from missing types versus discovering actions.",
+  "jobs": [
+    {
+      "id": "v305-metamath-three-action-type-oracle",
+      "script": "audit_metamath_three_oracle_v305.py",
+      "args": [
+        "--source",
+        "/tmp/vm293-metamath/set.mm",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v305-metamath-three-action-type-oracle.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v305-metamath-three-action-type-oracle.json",
+      "keys": [
+        "coverage",
+        "results",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 1030,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}
