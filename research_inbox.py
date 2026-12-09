@@ -15,6 +15,13 @@ def verify(obj, name):
         raise ValueError('invalid ready experiment')
     return obj
 
+def validate_job_budget(job):
+    bounds=dict(max_threads=(1,4),ram=(64,16000),seconds=(1,7200),timeout=(20,10800))
+    for field,(lo,hi) in bounds.items():
+        value=job.get(field)
+        if type(value) is not int or not lo<=value<=hi:
+            raise ValueError(f"invalid job budget: {field} requires an integer in [{lo},{hi}]")
+
 def ready_files(inbox):
     if inbox is None:
         return []
@@ -29,6 +36,7 @@ def publish(source,inbox):
     for job in obj['jobs']:
         if not isinstance(job, dict):
             raise ValueError('invalid ready job')
+        validate_job_budget(job)
         args = job.get('args', [])
         if not isinstance(args, list) or not all(isinstance(x, str) for x in args):
             raise ValueError('invalid ready job arguments')

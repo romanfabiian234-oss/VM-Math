@@ -1,0 +1,53 @@
+{
+  "admitted": false,
+  "counts": {
+    "test": {
+      "asserted": 645,
+      "conflicting_span": 0,
+      "denied": 23,
+      "documents": 30,
+      "duplicate_normalized": 1,
+      "modal_negated": 2,
+      "modal_not_negated": 107,
+      "non_contiguous_or_invalid": 168,
+      "paired_denied": 7,
+      "paired_modal_not_negated": 30,
+      "sentences": 727
+    },
+    "train": {
+      "asserted": 3391,
+      "conflicting_span": 5,
+      "denied": 78,
+      "documents": 228,
+      "duplicate_normalized": 7,
+      "modal_negated": 19,
+      "modal_not_negated": 396,
+      "non_contiguous_or_invalid": 650,
+      "paired_denied": 36,
+      "paired_modal_not_negated": 120,
+      "sentences": 5475
+    },
+    "validation": {
+      "asserted": 462,
+      "conflicting_span": 2,
+      "denied": 13,
+      "documents": 30,
+      "modal_not_negated": 79,
+      "non_contiguous_or_invalid": 60,
+      "paired_denied": 5,
+      "paired_modal_not_negated": 20,
+      "sentences": 681
+    }
+  },
+  "document_overlap": {
+    "train__test": 0,
+    "train__validation": 0,
+    "validation__test": 0
+  },
+  "revision": "6a9e8f9fc11ba7db3d8dffe3e5df9e7b062e6441",
+  "seals": {
+    "test": "e7f74a49fd7ce130e9206a0e066eecea30f8e1f0279306fc7eec0ed47509a554",
+    "train": "a7cb9074782e37d57677afc5005e62bd0e62fd58f7eb24286bf62dd859d5d8e4",
+    "validation": "8f50999dbb0cd45024560a47190390872469445300e7108f05ed788599d994e5"
+  }
+}

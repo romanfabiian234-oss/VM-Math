@@ -19,7 +19,7 @@ import subprocess
 import sys
 import time
 
-from research_inbox import packets,ready_files
+from research_inbox import packets,ready_files,validate_job_budget
 
 
 def checksum(value):
@@ -163,9 +163,7 @@ def clean_jobs(spec):
         if not isinstance(args,list) or not all(isinstance(v,str) for v in args) or any(
             x=="--threads" or x.startswith("--threads=") for x in args):
             raise ValueError("thread counts belong to the dispatcher")
-        if not (1<=j["max_threads"]<=4 and 64<=j["ram"]<=16000 and 1<=j["seconds"]<=7200
-                and 20<=j["timeout"]<=10800):
-            raise ValueError("invalid job budget")
+        validate_job_budget(j)
         if not isinstance(j.get("expected"),str) or not j.get("keys"):
             raise ValueError("a job must have a structured result")
         j.setdefault("needs",[])

@@ -1,0 +1,28 @@
+{
+  "id": "v233-sentivent-separated-polarity-corrected",
+  "hypothesis": "Human economic-event annotations contain author-marked mixed-polarity hard sentences and do not collapse modal negation into asserted denial.",
+  "jobs": [
+    {
+      "id": "v233-sentivent-scope",
+      "script": "audit_sentivent_event_polarity_v233.py",
+      "args": [
+        "--root",
+        "/tmp/vm233-sentivent",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v233-sentivent-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v233-sentivent-scope.json",
+      "keys": [
+        "admitted",
+        "counts",
+        "seals"
+      ],
+      "needs": [],
+      "ram": 65,
+      "max_threads": 1,
+      "seconds": 5,
+      "timeout": 35,
+      "priority": 95
+    }
+  ]
+}
