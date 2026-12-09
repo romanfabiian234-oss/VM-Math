@@ -1,8 +1,6 @@
 {
   "jobs": [
     {
-      "id": "v111-context-screen",
-      "script": "audit_vm_context_corpus_v111.py",
       "args": [
         "--phase",
         "screen",
@@ -12,6 +10,7 @@
         "../vm-math-neural-state/autonomy-v111/screen.json"
       ],
       "expected": "../vm-math-neural-state/autonomy-v111/screen.json",
+      "id": "v111-context-screen",
       "keys": [
         "schema",
         "phase",
@@ -21,14 +20,13 @@
         "cpu_seconds"
       ],
       "max_threads": 1,
+      "priority": 30,
       "ram": 192,
+      "script": "audit_vm_context_corpus_v111.py",
       "seconds": 2,
-      "timeout": 30,
-      "priority": 30
+      "timeout": 30
     },
     {
-      "id": "v111-context-review",
-      "script": "audit_vm_context_corpus_v111.py",
       "args": [
         "--phase",
         "review",
@@ -40,6 +38,7 @@
         "../vm-math-neural-state/autonomy-v111/screen.json"
       ],
       "expected": "../vm-math-neural-state/autonomy-v111/review.json",
+      "id": "v111-context-review",
       "keys": [
         "schema",
         "phase",
@@ -50,22 +49,21 @@
         "upstream_sha256"
       ],
       "max_threads": 1,
-      "ram": 192,
-      "seconds": 2,
-      "timeout": 30,
-      "priority": 30,
       "needs": [
         "v111-context-screen"
       ],
+      "priority": 30,
+      "ram": 192,
+      "script": "audit_vm_context_corpus_v111.py",
+      "seconds": 2,
+      "timeout": 30,
       "when": {
-        "job": "v111-context-screen",
+        "equals": "review",
         "field": "admission",
-        "equals": "review"
+        "job": "v111-context-screen"
       }
     },
     {
-      "id": "v111-context-reject",
-      "script": "audit_vm_context_corpus_v111.py",
       "args": [
         "--phase",
         "reject",
@@ -77,6 +75,7 @@
         "../vm-math-neural-state/autonomy-v111/screen.json"
       ],
       "expected": "../vm-math-neural-state/autonomy-v111/reject.json",
+      "id": "v111-context-reject",
       "keys": [
         "schema",
         "phase",
@@ -87,18 +86,119 @@
         "upstream_sha256"
       ],
       "max_threads": 1,
-      "ram": 192,
-      "seconds": 2,
-      "timeout": 30,
-      "priority": 30,
       "needs": [
         "v111-context-screen"
       ],
+      "priority": 30,
+      "ram": 192,
+      "script": "audit_vm_context_corpus_v111.py",
+      "seconds": 2,
+      "timeout": 30,
       "when": {
-        "job": "v111-context-screen",
+        "equals": "reject",
         "field": "admission",
-        "equals": "reject"
+        "job": "v111-context-screen"
       }
+    },
+    {
+      "args": [
+        "--seed",
+        "37",
+        "--arm",
+        "ordered",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v112-37-ordered"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v112-37-ordered/fit.json",
+      "id": "v112-fit-37-ordered",
+      "keys": [
+        "config",
+        "weights_sha256",
+        "checkpoint_sha256",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "priority": 35,
+      "ram": 580,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v112-37-ordered/resume.pt",
+      "script": "neural_context_sequence_v112.py",
+      "seconds": 45,
+      "timeout": 220
+    },
+    {
+      "args": [
+        "--seed",
+        "37",
+        "--arm",
+        "scrambled",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v112-37-scrambled"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v112-37-scrambled/fit.json",
+      "id": "v112-fit-37-scrambled",
+      "keys": [
+        "config",
+        "weights_sha256",
+        "checkpoint_sha256",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "priority": 35,
+      "ram": 580,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v112-37-scrambled/resume.pt",
+      "script": "neural_context_sequence_v112.py",
+      "seconds": 45,
+      "timeout": 220
+    },
+    {
+      "args": [
+        "--seed",
+        "83",
+        "--arm",
+        "ordered",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v112-83-ordered"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v112-83-ordered/fit.json",
+      "id": "v112-fit-83-ordered",
+      "keys": [
+        "config",
+        "weights_sha256",
+        "checkpoint_sha256",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "priority": 35,
+      "ram": 580,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v112-83-ordered/resume.pt",
+      "script": "neural_context_sequence_v112.py",
+      "seconds": 45,
+      "timeout": 220
+    },
+    {
+      "args": [
+        "--seed",
+        "83",
+        "--arm",
+        "scrambled",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v112-83-scrambled"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v112-83-scrambled/fit.json",
+      "id": "v112-fit-83-scrambled",
+      "keys": [
+        "config",
+        "weights_sha256",
+        "checkpoint_sha256",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "priority": 35,
+      "ram": 580,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v112-83-scrambled/resume.pt",
+      "script": "neural_context_sequence_v112.py",
+      "seconds": 45,
+      "timeout": 220
     }
   ]
 }
