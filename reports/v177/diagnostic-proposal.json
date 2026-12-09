@@ -1,0 +1,31 @@
+{
+  "id": "v180-fit-v-transfer-diagnosis",
+  "hypothesis": "Separate weak learning of numeric distractors from weak transfer using frozen in-sample source and operation scores.",
+  "jobs": [
+    {
+      "id": "v180-grounding-infit",
+      "script": "audit_distractor_fit_v180.py",
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v180-grounding-infit.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v180-grounding-infit.json",
+      "keys": [
+        "rows",
+        "out",
+        "scope"
+      ],
+      "needs": [
+        "v179-gsmplus-changed-37",
+        "v179-gsmplus-changed-83",
+        "v179-gsmplus-control-37",
+        "v179-gsmplus-control-83"
+      ],
+      "ram": 700,
+      "max_threads": 1,
+      "seconds": 24,
+      "timeout": 120,
+      "priority": 96
+    }
+  ]
+}

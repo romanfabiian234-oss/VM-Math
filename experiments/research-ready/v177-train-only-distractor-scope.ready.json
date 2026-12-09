@@ -1,0 +1,32 @@
+{
+  "hypothesis": "Matched irrelevant numeric mentions can create reliable physical-binding supervision from authentic TRAIN, with exact plan invariance verified.",
+  "id": "v177-train-only-distractor-scope",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v177-distractor-train-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v177-distractor-train-scope.json",
+      "id": "v177-distractor-train-scope",
+      "keys": [
+        "fit_ready",
+        "eligible_rows",
+        "seal"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v176-gsmplus-neutral-37",
+        "v176-gsmplus-neutral-83",
+        "v176-gsmplus-conditioned-37",
+        "v176-gsmplus-conditioned-83"
+      ],
+      "priority": 96,
+      "ram": 300,
+      "script": "audit_distractor_training_v177.py",
+      "seconds": 8,
+      "timeout": 60
+    }
+  ],
+  "ready_unix": 1796796259.6683753
+}

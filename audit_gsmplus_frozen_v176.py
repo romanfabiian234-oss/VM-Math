@@ -9,6 +9,9 @@ from audit_gsmplus_scope_v175 import FULL_SHA
 from audit_grounded_dag_v79 import connected, execute_neural, exact_reference, plan, tree
 from experiment_queue import atomic, read as receipt
 
+def h_model(path):
+    return sha256(path.read_bytes()).hexdigest()
+
 def main(a):
     import torch
     from train_neural_grounded_dag_v79 import load_model, score_row
@@ -25,6 +28,13 @@ def main(a):
     if min(counts.values())<MINIMUM:
         atomic(a.out,dict(eligible=False,counts=counts));return
     root=Path('../vm-math-neural-state')/f'grounded-dag-v79-fit-{a.arm}-{a.seed}'
+    if getattr(a,'fit_receipt',None):
+        root=a.fit_receipt.parent
+        result=receipt(a.fit_receipt)
+        if result['config']['variant']!=a.variant or result['config']['seed']!=a.seed:
+            raise ValueError('V178 fit contract mismatch')
+        assert h_model(root/'weights.npz')==result['weights_sha']
+        a.weight_sha=result['weights_sha']
     w=root/'weights.npz'
     check=sha256(w.read_bytes()).hexdigest()
     if a.weight_sha!=check: raise ValueError('frozen weight digest mismatch')
@@ -53,11 +63,11 @@ def main(a):
                 c['same_nonempty_prediction']+=scores[0][2] is not None and scores[0][2]==scores[1][2]
             out[family]=dict(c)
     atomic(a.out,dict(eligible=True,counts=counts,out=out,arm=a.arm,seed=a.seed,
-                      weight_sha=check,executor_sha=DIGIT_SHA,source_commit=scope['source_commit']))
+                      weight_sha=check,executor_sha=DIGIT_SHA,source_commit=scope['source_commit'],variant=getattr(a,'variant',None)))
 
 if __name__=='__main__':
     p=ArgumentParser()
     p.add_argument('--source',type=Path,required=True);p.add_argument('--mini',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
     p.add_argument('--threads',type=int,required=True,choices=(1,));p.add_argument('--arm',required=True,choices=('neutral','conditioned'))
-    p.add_argument('--seed',type=int,required=True,choices=(37,83));p.add_argument('--weight-sha',required=True)
+    p.add_argument('--seed',type=int,required=True,choices=(37,83));p.add_argument('--weight-sha');p.add_argument('--fit-receipt',type=Path);p.add_argument('--variant',choices=('control','changed'))
     main(p.parse_args())
