@@ -1104,6 +1104,172 @@
           "priority": 85
         }
       ]
+    },
+    {
+      "id": "v143-format-eval",
+      "lane": "grounded-format",
+      "priority": 21,
+      "after": [
+        "v142-format-bag-37",
+        "v142-format-bag-83",
+        "v142-format-local-37",
+        "v142-format-local-83"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v142-format-bag-37",
+            "fit"
+          ],
+          "minimum": 100
+        },
+        {
+          "left": [
+            "v142-format-bag-83",
+            "fit"
+          ],
+          "minimum": 100
+        },
+        {
+          "left": [
+            "v142-format-local-37",
+            "fit"
+          ],
+          "minimum": 100
+        },
+        {
+          "left": [
+            "v142-format-local-83",
+            "fit"
+          ],
+          "minimum": 100
+        }
+      ],
+      "accept_pass": true,
+      "hypothesis": "Compare paired held format choices after all training.",
+      "jobs": [
+        {
+          "id": "v143-format-held",
+          "script": "train_format_clause_v142.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v143-format-held.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "eval"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v143-format-held.json",
+          "keys": [
+            "results",
+            "minimum_margin",
+            "pairs"
+          ],
+          "needs": [
+            "v142-format-bag-37",
+            "v142-format-bag-83",
+            "v142-format-local-37",
+            "v142-format-local-83"
+          ],
+          "max_threads": 1,
+          "ram": 640,
+          "seconds": 8,
+          "timeout": 65,
+          "priority": 90
+        }
+      ]
+    },
+    {
+      "id": "v144-format-diagnosis-true",
+      "lane": "grounded-format",
+      "after": [
+        "v143-format-held"
+      ],
+      "priority": 20,
+      "checks": [
+        {
+          "left": [
+            "v143-format-held",
+            "minimum_margin"
+          ],
+          "minimum": 10
+        }
+      ],
+      "accept_pass": true,
+      "hypothesis": "Locate distractor-heavy cases whose errors could prevent integrating unit interpretation.",
+      "jobs": [
+        {
+          "id": "v144-format-buckets-true",
+          "script": "train_format_clause_v142.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v144-format-buckets-true.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "diag"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v144-format-buckets-true.json",
+          "keys": [
+            "fractions",
+            "scope"
+          ],
+          "needs": [
+            "v143-format-held"
+          ],
+          "max_threads": 1,
+          "ram": 640,
+          "seconds": 8,
+          "timeout": 65,
+          "priority": 90
+        }
+      ]
+    },
+    {
+      "id": "v144-format-diagnosis-false",
+      "lane": "grounded-format",
+      "after": [
+        "v143-format-held"
+      ],
+      "priority": 20,
+      "checks": [
+        {
+          "left": [
+            "v143-format-held",
+            "minimum_margin"
+          ],
+          "minimum": 10
+        }
+      ],
+      "accept_pass": false,
+      "hypothesis": "Locate distractor-heavy cases whose errors could prevent integrating unit interpretation.",
+      "jobs": [
+        {
+          "id": "v144-format-buckets-false",
+          "script": "train_format_clause_v142.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v144-format-buckets-false.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "diag"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v144-format-buckets-false.json",
+          "keys": [
+            "fractions",
+            "scope"
+          ],
+          "needs": [
+            "v143-format-held"
+          ],
+          "max_threads": 1,
+          "ram": 640,
+          "seconds": 8,
+          "timeout": 65,
+          "priority": 90
+        }
+      ]
     }
   ]
 }

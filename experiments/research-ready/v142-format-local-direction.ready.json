@@ -1,0 +1,127 @@
+{
+  "hypothesis": "Ordered language around a format mention may keep negated formats from the output.",
+  "id": "v142-format-local-direction",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v142-format-bag-37/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "bag",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v142-format-bag-37/result.json",
+      "id": "v142-format-bag-37",
+      "keys": [
+        "fit",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v140-selected-scale-stress-random"
+      ],
+      "priority": 90,
+      "ram": 640,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v142-format-bag-37/resume.pt",
+      "script": "train_format_clause_v142.py",
+      "seconds": 8,
+      "timeout": 65
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v142-format-bag-83/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "bag",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v142-format-bag-83/result.json",
+      "id": "v142-format-bag-83",
+      "keys": [
+        "fit",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v140-selected-scale-stress-random"
+      ],
+      "priority": 90,
+      "ram": 640,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v142-format-bag-83/resume.pt",
+      "script": "train_format_clause_v142.py",
+      "seconds": 8,
+      "timeout": 65
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v142-format-local-37/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "local",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v142-format-local-37/result.json",
+      "id": "v142-format-local-37",
+      "keys": [
+        "fit",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v140-selected-scale-stress-random"
+      ],
+      "priority": 90,
+      "ram": 640,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v142-format-local-37/resume.pt",
+      "script": "train_format_clause_v142.py",
+      "seconds": 8,
+      "timeout": 65
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v142-format-local-83/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "local",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v142-format-local-83/result.json",
+      "id": "v142-format-local-83",
+      "keys": [
+        "fit",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v140-selected-scale-stress-random"
+      ],
+      "priority": 90,
+      "ram": 640,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v142-format-local-83/resume.pt",
+      "script": "train_format_clause_v142.py",
+      "seconds": 8,
+      "timeout": 65
+    }
+  ],
+  "ready_unix": 1796788908.6110265
+}
