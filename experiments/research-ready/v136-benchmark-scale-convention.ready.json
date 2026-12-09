@@ -1,0 +1,32 @@
+{
+  "hypothesis": "Separate what the question names from what the benchmark encodes as a number.",
+  "id": "v136-benchmark-scale-convention",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm120-tat",
+        "--finqa",
+        "../vm-math-neural-state/FinQA-0f16e28-dev.json.verified.gz",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v136-benchmark-scale-convention.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v136-benchmark-scale-convention.json",
+      "id": "v136-benchmark-scale-convention",
+      "keys": [
+        "counts",
+        "scope"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v135-held-scale"
+      ],
+      "priority": 85,
+      "ram": 650,
+      "script": "audit_scale_convention_v136.py",
+      "seconds": 5,
+      "timeout": 32
+    }
+  ],
+  "ready_unix": 1796787317.901748
+}

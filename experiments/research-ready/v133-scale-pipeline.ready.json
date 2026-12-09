@@ -1,0 +1,37 @@
+{
+  "hypothesis": "Train a scale head without the previous percent-dominant two-op selection.",
+  "id": "v133-scale-pipeline",
+  "jobs": [
+    {
+      "args": [
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--source",
+        "/tmp/vm120-tat",
+        "--finqa",
+        "../vm-math-neural-state/FinQA-0f16e28-dev.json.verified.gz",
+        "--mode",
+        "scope",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v133-scale-source-scope/result.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v133-scale-source-scope/result.json",
+      "id": "v133-scale-source-scope",
+      "keys": [
+        "pass_scope",
+        "train",
+        "held"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v132-oracle-direct-scale"
+      ],
+      "priority": 95,
+      "ram": 680,
+      "script": "scale_specialist_v133.py",
+      "seconds": 15,
+      "timeout": 90
+    }
+  ],
+  "ready_unix": 1796787283.7588499
+}

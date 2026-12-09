@@ -1,0 +1,53 @@
+{
+  "cpu_seconds": 1.0277319930000002,
+  "held": {
+    "direct": 281,
+    "percent": 124
+  },
+  "mode": "evaluate",
+  "pass_scope": 1,
+  "results": {
+    "fit-balanced": {
+      "finqa_dev": {
+        "balanced_accuracy": 0.19230769574642181,
+        "direct": 40,
+        "percent": 0,
+        "total_direct": 104,
+        "total_percent": 0
+      },
+      "tat": {
+        "balanced_accuracy": 0.9539805948734283,
+        "direct": 271,
+        "percent": 117,
+        "total_direct": 281,
+        "total_percent": 124
+      }
+    },
+    "fit-ordinary": {
+      "finqa_dev": {
+        "balanced_accuracy": 0.20192307233810425,
+        "direct": 42,
+        "percent": 0,
+        "total_direct": 104,
+        "total_percent": 0
+      },
+      "tat": {
+        "balanced_accuracy": 0.9476954340934753,
+        "direct": 272,
+        "percent": 115,
+        "total_direct": 281,
+        "total_percent": 124
+      }
+    }
+  },
+  "scope": "FinQA DEV direct only, no FinQA TEST or full solver score",
+  "source_hash": {
+    "dev": "8da095a819af6db3c14877c6df2d4d29960e41d1a63dd1fa853507bd2a616af5",
+    "train": "2df6e722cdbaaa37efcbfb280f5c9a15be29a6ec18f618ef936fe63cc6d07c69"
+  },
+  "test_rows": 104,
+  "train": {
+    "direct": 2092,
+    "percent": 1168
+  }
+}

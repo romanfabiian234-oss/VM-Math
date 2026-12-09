@@ -718,6 +718,149 @@
           "priority": 94
         }
       ]
+    },
+    {
+      "id": "v134-scale-pair",
+      "lane": "answer-scale",
+      "priority": 20,
+      "after": [
+        "v133-scale-scope-repaired"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v133-scale-scope-repaired",
+            "pass_scope"
+          ],
+          "minimum": 1
+        }
+      ],
+      "accept_pass": true,
+      "hypothesis": "Compare unchanged optimisation to class-balanced scale loss.",
+      "jobs": [
+        {
+          "id": "v134-scale-fit-ordinary",
+          "script": "scale_specialist_v133.py",
+          "args": [
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--source",
+            "/tmp/vm120-tat",
+            "--finqa",
+            "../vm-math-neural-state/FinQA-0f16e28-dev.json.verified.gz",
+            "--mode",
+            "fit-ordinary",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v134-scale-fit-ordinary/result.json"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v134-scale-fit-ordinary/result.json",
+          "keys": [
+            "pass_scope",
+            "metrics",
+            "weights_sha256"
+          ],
+          "needs": [
+            "v133-scale-scope-repaired"
+          ],
+          "ram": 680,
+          "max_threads": 1,
+          "seconds": 15,
+          "timeout": 90,
+          "priority": 95,
+          "resume_path": "../vm-math-neural-state/autonomy-v111/v134-scale-fit-ordinary/resume.pt"
+        },
+        {
+          "id": "v134-scale-fit-balanced",
+          "script": "scale_specialist_v133.py",
+          "args": [
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--source",
+            "/tmp/vm120-tat",
+            "--finqa",
+            "../vm-math-neural-state/FinQA-0f16e28-dev.json.verified.gz",
+            "--mode",
+            "fit-balanced",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v134-scale-fit-balanced/result.json"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v134-scale-fit-balanced/result.json",
+          "keys": [
+            "pass_scope",
+            "metrics",
+            "weights_sha256"
+          ],
+          "needs": [
+            "v133-scale-scope-repaired"
+          ],
+          "ram": 680,
+          "max_threads": 1,
+          "seconds": 15,
+          "timeout": 90,
+          "priority": 95,
+          "resume_path": "../vm-math-neural-state/autonomy-v111/v134-scale-fit-balanced/resume.pt"
+        }
+      ]
+    },
+    {
+      "id": "v135-held-scale-diagnostic",
+      "lane": "answer-scale",
+      "priority": 20,
+      "after": [
+        "v134-scale-fit-ordinary",
+        "v134-scale-fit-balanced"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v134-scale-fit-ordinary",
+            "pass_scope"
+          ],
+          "minimum": 1
+        },
+        {
+          "left": [
+            "v134-scale-fit-balanced",
+            "pass_scope"
+          ],
+          "minimum": 1
+        }
+      ],
+      "accept_pass": true,
+      "hypothesis": "Quantify calibration on a source-separated and class-aware diagnostic.",
+      "jobs": [
+        {
+          "id": "v135-held-scale",
+          "script": "scale_specialist_v133.py",
+          "args": [
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--source",
+            "/tmp/vm120-tat",
+            "--finqa",
+            "../vm-math-neural-state/FinQA-0f16e28-dev.json.verified.gz",
+            "--mode",
+            "evaluate",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v135-held-scale/result.json"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v135-held-scale/result.json",
+          "keys": [
+            "results",
+            "test_rows",
+            "scope"
+          ],
+          "needs": [
+            "v134-scale-fit-ordinary",
+            "v134-scale-fit-balanced"
+          ],
+          "ram": 680,
+          "max_threads": 1,
+          "seconds": 15,
+          "timeout": 90,
+          "priority": 95
+        }
+      ]
     }
   ]
 }

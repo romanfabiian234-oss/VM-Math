@@ -1,0 +1,13 @@
+{"event": "policy", "time_unix": 1796787293.7460191, "max_heavy": 2, "logical_cpu_budget": 8, "reserve_mib": 1536, "disk_reserve_mib": 192}
+{"event": "start", "time_unix": 1796787293.750134, "job": "v133-scale-scope-repaired", "threads": 1, "mem_available_mib": 8101, "heavy": 1, "ready_proposal": "v133-scale-pipeline-repaired", "ready_to_start_s": 0.0642852783203125, "observed_idle_s": 7.084386348724365, "previous_stop_reason": "research_frontier_exhausted"}
+{"event": "complete", "time_unix": 1796787296.2148206, "job": "v133-scale-scope-repaired", "peak_rss_mib": 229, "threads": 1}
+{"event": "series_admitted", "time_unix": 1796787296.2226806, "series": "v134-scale-pair", "evidence": [{"value": 1, "passed": true, "receipt": "4f1863c1cf278cc85ce1282c97d8992a0c79ce1fb8443d8903489faa3ca19409"}], "added": ["v134-scale-fit-ordinary", "v134-scale-fit-balanced"]}
+{"event": "start", "time_unix": 1796787296.2259448, "job": "v134-scale-fit-balanced", "threads": 1, "mem_available_mib": 8040, "heavy": 1, "observed_idle_s": 0.010019302368164062}
+{"event": "start", "time_unix": 1796787296.228218, "job": "v134-scale-fit-ordinary", "threads": 1, "mem_available_mib": 8040, "heavy": 2}
+{"event": "complete", "time_unix": 1796787300.809855, "job": "v134-scale-fit-ordinary", "peak_rss_mib": 293, "threads": 1}
+{"event": "complete", "time_unix": 1796787300.8150656, "job": "v134-scale-fit-balanced", "peak_rss_mib": 293, "threads": 1}
+{"event": "series_admitted", "time_unix": 1796787300.825711, "series": "v135-held-scale-diagnostic", "evidence": [{"value": 1, "passed": true, "receipt": "949f7fb69d486bb7f26e3daf021d7ec1c3fb75b66eecccc6f9cdbf1dbd3916fe"}, {"value": 1, "passed": true, "receipt": "3d3bbc1edbcdd5c455fcdbf2e22bd78b07d41e1d2a80bed2a862a80d4a70a3ce"}], "added": ["v135-held-scale"]}
+{"event": "start", "time_unix": 1796787300.8305392, "job": "v135-held-scale", "threads": 1, "mem_available_mib": 7879, "heavy": 1, "observed_idle_s": 0.013284921646118164}
+{"event": "complete", "time_unix": 1796787303.6426744, "job": "v135-held-scale", "peak_rss_mib": 276, "threads": 1}
+{"event": "waiting_to_resume", "time_unix": 1796787303.6466494, "pending": 0, "reason": "research_frontier_exhausted"}
+{"event": "leave", "time_unix": 1796787303.649632, "counts": {"pending": 0, "running": 0, "complete": 54, "failed": 3, "skipped": 1}}
