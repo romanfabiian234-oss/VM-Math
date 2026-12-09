@@ -1587,6 +1587,172 @@
           "priority": 88
         }
       ]
+    },
+    {
+      "id": "v152-condition-check",
+      "hypothesis": "Freeze all model weights before testing on numeric and wording shifts.",
+      "lane": "conditional-language",
+      "priority": 20,
+      "after": [
+        "v151-condition-clipped-37",
+        "v151-condition-clipped-83",
+        "v151-condition-difference-37",
+        "v151-condition-difference-83"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v151-condition-clipped-37",
+            "fit_rows"
+          ],
+          "minimum": 200
+        },
+        {
+          "left": [
+            "v151-condition-clipped-83",
+            "fit_rows"
+          ],
+          "minimum": 200
+        },
+        {
+          "left": [
+            "v151-condition-difference-37",
+            "fit_rows"
+          ],
+          "minimum": 200
+        },
+        {
+          "left": [
+            "v151-condition-difference-83",
+            "fit_rows"
+          ],
+          "minimum": 200
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v152-conditions-held",
+          "script": "train_conditional_branch_v151.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v152-conditions-held.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "eval"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v152-conditions-held.json",
+          "keys": [
+            "results",
+            "minimum_gain",
+            "rows"
+          ],
+          "needs": [
+            "v151-condition-clipped-37",
+            "v151-condition-clipped-83",
+            "v151-condition-difference-37",
+            "v151-condition-difference-83"
+          ],
+          "ram": 650,
+          "max_threads": 1,
+          "seconds": 10,
+          "timeout": 80,
+          "priority": 91
+        }
+      ]
+    },
+    {
+      "id": "v153-conditional-error-decomposition-true",
+      "hypothesis": "Compare equality, missing conditions and unnecessary abstentions to find the next bottleneck.",
+      "lane": "conditional-language",
+      "priority": 20,
+      "after": [
+        "v152-conditions-held"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v152-conditions-held",
+            "minimum_gain"
+          ],
+          "minimum": 12
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v153-conditional-error-decomposition-true",
+          "script": "train_conditional_branch_v151.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v153-conditional-error-decomposition-true.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "diag"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v153-conditional-error-decomposition-true.json",
+          "keys": [
+            "summary",
+            "scope"
+          ],
+          "needs": [
+            "v152-conditions-held"
+          ],
+          "ram": 650,
+          "max_threads": 1,
+          "seconds": 10,
+          "timeout": 80,
+          "priority": 91
+        }
+      ]
+    },
+    {
+      "id": "v153-conditional-error-decomposition-false",
+      "hypothesis": "Compare equality, missing conditions and unnecessary abstentions to find the next bottleneck.",
+      "lane": "conditional-language",
+      "priority": 20,
+      "after": [
+        "v152-conditions-held"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v152-conditions-held",
+            "minimum_gain"
+          ],
+          "minimum": 12
+        }
+      ],
+      "accept_pass": false,
+      "jobs": [
+        {
+          "id": "v153-conditional-error-decomposition-false",
+          "script": "train_conditional_branch_v151.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v153-conditional-error-decomposition-false.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "diag"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v153-conditional-error-decomposition-false.json",
+          "keys": [
+            "summary",
+            "scope"
+          ],
+          "needs": [
+            "v152-conditions-held"
+          ],
+          "ram": 650,
+          "max_threads": 1,
+          "seconds": 10,
+          "timeout": 80,
+          "priority": 91
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,127 @@
+{
+  "hypothesis": "Learn activation and uncertainty of a conditional unit choice.",
+  "id": "v151-conditional-execution",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v151-condition-clipped-37/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "clipped",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v151-condition-clipped-37/result.json",
+      "id": "v151-condition-clipped-37",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v150-speech-scope-errors-true"
+      ],
+      "priority": 91,
+      "ram": 650,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v151-condition-clipped-37/resume.pt",
+      "script": "train_conditional_branch_v151.py",
+      "seconds": 10,
+      "timeout": 80
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v151-condition-clipped-83/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "clipped",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v151-condition-clipped-83/result.json",
+      "id": "v151-condition-clipped-83",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v150-speech-scope-errors-true"
+      ],
+      "priority": 91,
+      "ram": 650,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v151-condition-clipped-83/resume.pt",
+      "script": "train_conditional_branch_v151.py",
+      "seconds": 10,
+      "timeout": 80
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v151-condition-difference-37/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "difference",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v151-condition-difference-37/result.json",
+      "id": "v151-condition-difference-37",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v150-speech-scope-errors-true"
+      ],
+      "priority": 91,
+      "ram": 650,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v151-condition-difference-37/resume.pt",
+      "script": "train_conditional_branch_v151.py",
+      "seconds": 10,
+      "timeout": 80
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v151-condition-difference-83/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "difference",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v151-condition-difference-83/result.json",
+      "id": "v151-condition-difference-83",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v150-speech-scope-errors-true"
+      ],
+      "priority": 91,
+      "ram": 650,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v151-condition-difference-83/resume.pt",
+      "script": "train_conditional_branch_v151.py",
+      "seconds": 10,
+      "timeout": 80
+    }
+  ],
+  "ready_unix": 1796792512.0394146
+}
