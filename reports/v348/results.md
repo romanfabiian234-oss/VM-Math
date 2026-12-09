@@ -1,0 +1,9 @@
+# Log substitution vs endpoint-aware mesh (V348)
+
+Pinned [Boost.Math source](https://github.com/boostorg/math/blob/5e088ffe2ed0e237b9069e3a7352865283d8f196/test/tanh_sinh_quadrature_test.cpp), same verified blob as V347. Seven non-polynomial CRC log-moment targets, including the separately written x² log³(1/x) example, are one structural and attribution family. Three polynomial controls were excluded. No fitted or held split.
+
+Both policies certify midpoint error using second-derivative enclosures and add the same analytic tail below x=2^-16. Direct integration uses sixteen dyadic x shells. The second policy transforms x=exp(-t), includes the Jacobian, and works on a uniform grid in normalized t through t=16 log(2). The tail is enclosed by the positive integration-by-parts polynomial in 16 log(2) times (2^-16)^(m+1). Both policies use 512 cells maximum and the same absolute 1e-4 tolerance. Every intermediate certificate was also checked to contain the exact rational source target.
+
+Direct geometry verified **6/7**, substitution **7/7**. The difference is the unweighted squared log; its enclosure width at 512 cells was 1.74e-4 direct (not fully inside the symmetric tolerance band) vs 5.15e-5 transformed. Among the six shared successes, substitution took more cells once and tied five times. The corresponding search CPU totals were 0.46 s direct and 6.28 s transformed for those shared rows; these single in-run timings are diagnostic, not a repeated performance benchmark. A direct-first fallback would have preserved the extra certificate without running the more expensive policy on the six direct successes, but this is a retrospective observation, not validation of a learned selector.
+
+Do not replace the direct default or fit a selector from this family. No weights or change to the main model.

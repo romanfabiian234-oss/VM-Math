@@ -1,0 +1,7 @@
+# Exact ordered piecewise integration (V351)
+
+Pinned [SymPy 1.14 test source](https://github.com/sympy/sympy/blob/16fa855354eb7bcabd3fe10993841e03b1382692/sympy/functions/elementary/tests/test_piecewise.py), blob `7d0728095578b49480a1334857a1c237012d2534`. Static AST only, no import or execution of the external file. Corrected the V350 source-function allowlist without changing integrator or ablation.
+
+The verifier partitions the real interval at every rational guard breakpoint, including nested guard boundaries. Within each open segment, all admitted predicates are constant, so one interior point identifies the entire segment's first applicable polynomial branch. The segment integral is then exact rational arithmetic. Point values at a finite number of junctions are irrelevant; a gap of positive length is reported, not silently filled. Orientation reverses the integral sign; unbounded tails qualify only if their polynomials are identically zero.
+
+First applicable branch verified **12/12** source assertions vs **2/12** for last applicable branch using the same partitions, polynomials and exact arithmetic. One row is a genuine positive-length gap, another is orientation reversal, and another has zero tails at infinity. The 12 rows come from three related test functions in one file with repeated branch patterns; this is not 12 independent families, evidence for training, or a general scope claim about other SymPy forms.
