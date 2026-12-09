@@ -1,0 +1,42 @@
+{
+  "hypothesis": "An independent author corpus supports physically aligned natural derivations and template-disjoint affine experiments.",
+  "id": "v207-draw-affine-author-scope",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-draw-author-0.7.zip",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--svamp",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v207-draw-affine-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v207-draw-affine-scope.json",
+      "id": "v207-draw-affine-scope",
+      "keys": [
+        "admitted",
+        "counts",
+        "fresh_dev_templates"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v206-cogcomp-frozen-neutral-37",
+        "v206-cogcomp-frozen-neutral-83",
+        "v206-cogcomp-frozen-conditioned-37",
+        "v206-cogcomp-frozen-conditioned-83"
+      ],
+      "priority": 95,
+      "ram": 150,
+      "script": "audit_draw_affine_scope_v207.py",
+      "seconds": 3,
+      "timeout": 25
+    }
+  ],
+  "ready_unix": 1796803349.9131002
+}

@@ -1,0 +1,38 @@
+{
+  "id": "v208-draw-dolphin-coefficient-scope",
+  "hypothesis": "Independently sourced natural author alignments support a used-versus-unused coefficient set test.",
+  "jobs": [
+    {
+      "id": "v208-draw-coefficient-scope",
+      "script": "audit_draw_coefficient_scope_v208.py",
+      "args": [
+        "--source",
+        "/tmp/vm-draw-author-0.7.zip",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--svamp",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v208-draw-coefficient-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v208-draw-coefficient-scope.json",
+      "keys": [
+        "admitted",
+        "fit",
+        "held"
+      ],
+      "needs": [
+        "v207-draw-affine-scope"
+      ],
+      "ram": 150,
+      "max_threads": 1,
+      "seconds": 3,
+      "timeout": 25,
+      "priority": 95
+    }
+  ]
+}

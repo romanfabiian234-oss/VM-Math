@@ -1,0 +1,35 @@
+{
+  "hypothesis": "Explicit Math-DB event roles need official-split and template-level provenance before training.",
+  "id": "v209-mathdb-annotation-lineage",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-mathdb-26013fc.xlsx",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v209-mathdb-provenance.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v209-mathdb-provenance.json",
+      "id": "v209-mathdb-provenance",
+      "keys": [
+        "roots_by_split",
+        "training_admitted",
+        "unique_span_template_counts"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v208-draw-coefficient-scope"
+      ],
+      "priority": 95,
+      "ram": 250,
+      "script": "audit_mathdb_provenance_v209.py",
+      "seconds": 12,
+      "timeout": 100
+    }
+  ],
+  "ready_unix": 1796803436.0916986
+}
