@@ -1,0 +1,32 @@
+{
+  "id": "v258-named-output-projection",
+  "hypothesis": "Exact equation-and-answer alignment sometimes disambiguates the requested quantity when the two annotations report different output arity.",
+  "jobs": [
+    {
+      "id": "v258-kushman-gold-provenance",
+      "script": "audit_algebra_output_projection_v258.py",
+      "args": [
+        "--source",
+        "/tmp/vm253-kush/draw.zip",
+        "--mit",
+        "/tmp/vm253-kush/questions.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v258-kushman-gold-provenance.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v258-kushman-gold-provenance.json",
+      "keys": [
+        "fold_counts",
+        "seal",
+        "independent_held",
+        "fit_admitted",
+        "source_checksums"
+      ],
+      "needs": [],
+      "ram": 75,
+      "max_threads": 1,
+      "seconds": 5,
+      "timeout": 35,
+      "priority": 100
+    }
+  ]
+}

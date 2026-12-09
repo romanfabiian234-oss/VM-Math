@@ -1,0 +1,38 @@
+{
+  "id": "v259-multimwp-external-provenance",
+  "hypothesis": "A separately maintained corpus may still recycle previously seen Algebra.com or Dolphin roots and lack per-row gold scope.",
+  "jobs": [
+    {
+      "id": "v259-author-text-overlap",
+      "script": "audit_multimwp_external_overlap_v259.py",
+      "args": [
+        "--source",
+        "/tmp/vm253-kush/draw.zip",
+        "--mit",
+        "/tmp/vm253-kush/questions.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v259-kushman-gold-provenance.json",
+        "--candidate",
+        "/tmp/vm259-multimwp/Algebraic-English.txt",
+        "--license",
+        "/tmp/vm259-multimwp/LICENSE"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v259-kushman-gold-provenance.json",
+      "keys": [
+        "rows",
+        "unique",
+        "union_exact",
+        "union_masked_inclusive",
+        "hits",
+        "admitted",
+        "candidate_sha"
+      ],
+      "needs": [],
+      "ram": 75,
+      "max_threads": 1,
+      "seconds": 5,
+      "timeout": 35,
+      "priority": 100
+    }
+  ]
+}
