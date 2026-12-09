@@ -1,0 +1,37 @@
+{
+  "hypothesis": "Natural scratch role supervision yields cross-corpus ordered subtraction gains.",
+  "id": "v204-svamp-natural-role-transfer",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--root",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v204-svamp-natural-role-transfer.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v204-svamp-natural-role-transfer.json",
+      "id": "v204-svamp-natural-role-transfer",
+      "keys": [
+        "supported",
+        "scope",
+        "observed"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v203-svamp-role-transfer-scope"
+      ],
+      "priority": 95,
+      "ram": 450,
+      "script": "eval_svamp_role_transfer_v204.py",
+      "seconds": 8,
+      "timeout": 85
+    }
+  ],
+  "ready_unix": 1796801750.7858849
+}

@@ -1,0 +1,33 @@
+{
+  "hypothesis": "Natural supervision may cover both source orientations reliably without using CogComp.",
+  "id": "v201-natural-role-training-scope",
+  "jobs": [
+    {
+      "args": [
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v201-role-training-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v201-role-training-scope.json",
+      "id": "v201-role-training-scope",
+      "keys": [
+        "admitted",
+        "counts",
+        "split"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v200-cogcomp-frozen-syntax"
+      ],
+      "priority": 95,
+      "ram": 125,
+      "script": "screen_natural_role_training_v201.py",
+      "seconds": 3,
+      "timeout": 25
+    }
+  ],
+  "ready_unix": 1796801668.0387104
+}

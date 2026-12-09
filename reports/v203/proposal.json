@@ -1,0 +1,37 @@
+{
+  "id": "v203-svamp-natural-role-transfer-scope",
+  "hypothesis": "SVAMP contains disjoint authored direct subtraction tasks in both physical mention directions.",
+  "jobs": [
+    {
+      "id": "v203-svamp-role-transfer-scope",
+      "script": "screen_svamp_role_transfer_v203.py",
+      "args": [
+        "--source",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v203-svamp-role-transfer-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v203-svamp-role-transfer-scope.json",
+      "keys": [
+        "admitted",
+        "eligible",
+        "directions"
+      ],
+      "needs": [
+        "v202-natural-role-native-37",
+        "v202-natural-role-native-83",
+        "v202-natural-role-scrubbed-37",
+        "v202-natural-role-scrubbed-83"
+      ],
+      "ram": 180,
+      "max_threads": 1,
+      "seconds": 8,
+      "timeout": 60,
+      "priority": 95
+    }
+  ]
+}

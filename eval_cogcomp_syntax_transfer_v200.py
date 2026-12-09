@@ -16,7 +16,7 @@ def tokens(q):
     assert all(tv.count(m)==1 for m in MARKERS)
     return tv
 
-def evaluate(rows,root):
+def evaluate(rows,root,checkpoint_prefix="v198-signed-syntax"):
     import torch
     from torch import nn
     torch.set_num_threads(1)
@@ -36,7 +36,7 @@ def evaluate(rows,root):
     for seed in (37,83):
         for arm in ("native","scrubbed"):
             key=f"{arm}-{seed}"
-            checkpoint=root/f"v198-signed-syntax-{key}.pt"
+            checkpoint=root/f"{checkpoint_prefix}-{key}.pt"
             expected=json.loads(checkpoint.with_suffix(".json").read_text())["weight_sha256"]
             assert sha256(checkpoint.read_bytes()).hexdigest()==expected
             weight=torch.load(checkpoint,weights_only=True,map_location="cpu")
