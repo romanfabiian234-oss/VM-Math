@@ -1485,6 +1485,108 @@
           "priority": 88
         }
       ]
+    },
+    {
+      "id": "v150-speech-scope-errors-true",
+      "lane": "scope-correction",
+      "after": [
+        "v149-frozen-format-speech-scope"
+      ],
+      "priority": 19,
+      "accept_pass": true,
+      "hypothesis": "Count silent refusals and erroneous selections to choose the next architecture.",
+      "checks": [
+        {
+          "left": [
+            "v149-frozen-format-speech-scope",
+            "min_scope_gain"
+          ],
+          "minimum": 4
+        },
+        {
+          "left": [
+            "v149-frozen-format-speech-scope",
+            "min_active_quote_delta"
+          ],
+          "minimum": 0
+        }
+      ],
+      "jobs": [
+        {
+          "id": "v150-speech-scope-errors-true",
+          "script": "summarize_scope_errors_v150.py",
+          "args": [
+            "--input",
+            "../vm-math-neural-state/autonomy-v111/v149-frozen-format-speech-scope.json",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v150-speech-scope-errors-true.json"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v150-speech-scope-errors-true.json",
+          "keys": [
+            "errors",
+            "scope"
+          ],
+          "needs": [
+            "v149-frozen-format-speech-scope"
+          ],
+          "max_threads": 1,
+          "ram": 100,
+          "seconds": 2,
+          "timeout": 30,
+          "priority": 88
+        }
+      ]
+    },
+    {
+      "id": "v150-speech-scope-errors-false",
+      "lane": "scope-correction",
+      "after": [
+        "v149-frozen-format-speech-scope"
+      ],
+      "priority": 19,
+      "accept_pass": false,
+      "hypothesis": "Count silent refusals and erroneous selections to choose the next architecture.",
+      "checks": [
+        {
+          "left": [
+            "v149-frozen-format-speech-scope",
+            "min_scope_gain"
+          ],
+          "minimum": 4
+        },
+        {
+          "left": [
+            "v149-frozen-format-speech-scope",
+            "min_active_quote_delta"
+          ],
+          "minimum": 0
+        }
+      ],
+      "jobs": [
+        {
+          "id": "v150-speech-scope-errors-false",
+          "script": "summarize_scope_errors_v150.py",
+          "args": [
+            "--input",
+            "../vm-math-neural-state/autonomy-v111/v149-frozen-format-speech-scope.json",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v150-speech-scope-errors-false.json"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v150-speech-scope-errors-false.json",
+          "keys": [
+            "errors",
+            "scope"
+          ],
+          "needs": [
+            "v149-frozen-format-speech-scope"
+          ],
+          "max_threads": 1,
+          "ram": 100,
+          "seconds": 2,
+          "timeout": 30,
+          "priority": 88
+        }
+      ]
     }
   ]
 }
