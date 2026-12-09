@@ -1,0 +1,30 @@
+{
+  "id": "v281-leandojo-author-trace-scope",
+  "hypothesis": "Human-authored multi-step transitions exported by LeanDojo have enough usable theorem/file-disjoint roots after proof-state continuity checks.",
+  "jobs": [
+    {
+      "id": "v281-leandojo-author-trace-scope",
+      "script": "audit_leandojo_exports_v281.py",
+      "args": [
+        "--source",
+        "/tmp/vm281-dojo/v10.tar.gz",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v281-leandojo-author-trace-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v281-leandojo-author-trace-scope.json",
+      "keys": [
+        "splits",
+        "source_commits",
+        "disjoint_closed_validation_files",
+        "input_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 560,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}

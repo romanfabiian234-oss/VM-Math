@@ -1,0 +1,29 @@
+{
+  "id": "v286-leandojo-fixed-conclusion-baseline",
+  "hypothesis": "Rule-based theorem conclusion matching explains any apparent ordered-benefit headroom.",
+  "jobs": [
+    {
+      "id": "v286-leandojo-fixed-conclusion-baseline",
+      "script": "audit_leandojo_conclusion_baseline_v286.py",
+      "args": [
+        "--source",
+        "/tmp/vm281-dojo/v10.tar.gz",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v286-leandojo-fixed-conclusion-baseline.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v286-leandojo-fixed-conclusion-baseline.json",
+      "keys": [
+        "scores",
+        "scope",
+        "input_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 690,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 145,
+      "priority": 80
+    }
+  ]
+}

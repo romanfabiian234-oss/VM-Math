@@ -1,0 +1,30 @@
+{
+  "id": "v284-leandojo-import-premise-reference",
+  "hypothesis": "Goal plus nameless recalled declarations distinguish imported author premise under subject and citation novelty.",
+  "jobs": [
+    {
+      "id": "v284-leandojo-import-premise-reference",
+      "script": "audit_leandojo_premise_provenance_v284.py",
+      "args": [
+        "--source",
+        "/tmp/vm281-dojo/v10.tar.gz",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v284-leandojo-import-premise-reference.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v284-leandojo-import-premise-reference.json",
+      "keys": [
+        "coverage",
+        "scores",
+        "fit_recorded_unique_premise_ids",
+        "input_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 840,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}

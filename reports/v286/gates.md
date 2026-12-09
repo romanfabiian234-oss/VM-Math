@@ -1,0 +1,2 @@
+# V286 fixed syntax baseline
+A theorem conclusion is often closer to the current goal than its whole declaration. Prespecify deterministic extraction at the first outer colon, compare fixed goal token/bigram similarities with fallback to full lexical match when either conclusion cannot be extracted. No architecture selection or fitting on known hold. Report strict wins and ties separately. Use the V285 force-matched pairs and don't claim tactic validity or independent source check.

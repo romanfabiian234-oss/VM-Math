@@ -1,0 +1,126 @@
+{
+  "id": "v285-leandojo-matched-scratch-premise-order",
+  "hypothesis": "Ordered formula windows improve held author reference retrieval above same-capacity scrambled windows and lexical Jaccard on fixed candidate pairs.",
+  "jobs": [
+    {
+      "id": "v285-leandojo-true-73",
+      "script": "train_leandojo_premise_order_v285.py",
+      "args": [
+        "--source",
+        "/tmp/vm281-dojo/v10.tar.gz",
+        "--mode",
+        "true",
+        "--seed",
+        "73",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v285-leandojo-true-73.json",
+        "--weights",
+        "../vm-math-neural-state/recovery-v226/v285-leandojo-true-73.pt"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v285-leandojo-true-73.json",
+      "keys": [
+        "fit_seal",
+        "held_seal",
+        "stats",
+        "parameters",
+        "weights_sha"
+      ],
+      "needs": [],
+      "ram": 950,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 145,
+      "priority": 100
+    },
+    {
+      "id": "v285-leandojo-true-181",
+      "script": "train_leandojo_premise_order_v285.py",
+      "args": [
+        "--source",
+        "/tmp/vm281-dojo/v10.tar.gz",
+        "--mode",
+        "true",
+        "--seed",
+        "181",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v285-leandojo-true-181.json",
+        "--weights",
+        "../vm-math-neural-state/recovery-v226/v285-leandojo-true-181.pt"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v285-leandojo-true-181.json",
+      "keys": [
+        "fit_seal",
+        "held_seal",
+        "stats",
+        "parameters",
+        "weights_sha"
+      ],
+      "needs": [],
+      "ram": 950,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 145,
+      "priority": 100
+    },
+    {
+      "id": "v285-leandojo-shuffled-73",
+      "script": "train_leandojo_premise_order_v285.py",
+      "args": [
+        "--source",
+        "/tmp/vm281-dojo/v10.tar.gz",
+        "--mode",
+        "shuffled",
+        "--seed",
+        "73",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v285-leandojo-shuffled-73.json",
+        "--weights",
+        "../vm-math-neural-state/recovery-v226/v285-leandojo-shuffled-73.pt"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v285-leandojo-shuffled-73.json",
+      "keys": [
+        "fit_seal",
+        "held_seal",
+        "stats",
+        "parameters",
+        "weights_sha"
+      ],
+      "needs": [],
+      "ram": 950,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 145,
+      "priority": 100
+    },
+    {
+      "id": "v285-leandojo-shuffled-181",
+      "script": "train_leandojo_premise_order_v285.py",
+      "args": [
+        "--source",
+        "/tmp/vm281-dojo/v10.tar.gz",
+        "--mode",
+        "shuffled",
+        "--seed",
+        "181",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v285-leandojo-shuffled-181.json",
+        "--weights",
+        "../vm-math-neural-state/recovery-v226/v285-leandojo-shuffled-181.pt"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v285-leandojo-shuffled-181.json",
+      "keys": [
+        "fit_seal",
+        "held_seal",
+        "stats",
+        "parameters",
+        "weights_sha"
+      ],
+      "needs": [],
+      "ram": 950,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}

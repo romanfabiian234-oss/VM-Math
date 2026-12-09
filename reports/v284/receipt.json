@@ -1,0 +1,90 @@
+{
+  "corpus_files": 5674,
+  "coverage": {
+    "Combinatorics": {
+      "author exact apply with intermediate": 5,
+      "author imported declaration known": 3
+    },
+    "MeasureTheory": {
+      "author exact apply with intermediate": 51,
+      "author imported declaration known": 38
+    },
+    "NumberTheory": {
+      "author exact apply with intermediate": 18,
+      "author imported declaration known": 12
+    },
+    "fit": {
+      "author exact apply with intermediate": 514,
+      "author imported declaration known": 331
+    }
+  },
+  "fit_admitted": false,
+  "fit_recorded_unique_premise_ids": 53896,
+  "input_sha256": "19b9a31968229d5bae4b959be9351d92740643d16a58c7f58f6d82795b8a98a4",
+  "scope": "TRAIN-only subject holdout reference-pair diagnostic; imports not proof applicability",
+  "scores": {
+    "Combinatorics/all": {
+      "files": 2,
+      "roots": 3,
+      "rows": 3,
+      "shorter_declaration_correct": 0,
+      "shorter_declaration_tied": 0,
+      "statement_token_jaccard_correct": 3,
+      "statement_token_jaccard_tied": 0
+    },
+    "Combinatorics/novel_gold": {
+      "files": 2,
+      "roots": 3,
+      "rows": 3,
+      "shorter_declaration_correct": 0,
+      "shorter_declaration_tied": 0,
+      "statement_token_jaccard_correct": 3,
+      "statement_token_jaccard_tied": 0
+    },
+    "MeasureTheory/all": {
+      "files": 22,
+      "roots": 37,
+      "rows": 37,
+      "shorter_declaration_correct": 17,
+      "shorter_declaration_tied": 0,
+      "statement_token_jaccard_correct": 24,
+      "statement_token_jaccard_tied": 2
+    },
+    "MeasureTheory/novel_gold": {
+      "files": 10,
+      "roots": 11,
+      "rows": 11,
+      "shorter_declaration_correct": 4,
+      "shorter_declaration_tied": 0,
+      "statement_token_jaccard_correct": 5,
+      "statement_token_jaccard_tied": 1
+    },
+    "NumberTheory/all": {
+      "files": 9,
+      "roots": 11,
+      "rows": 11,
+      "shorter_declaration_correct": 7,
+      "shorter_declaration_tied": 0,
+      "statement_token_jaccard_correct": 5,
+      "statement_token_jaccard_tied": 2
+    },
+    "NumberTheory/novel_gold": {
+      "files": 3,
+      "roots": 3,
+      "rows": 3,
+      "shorter_declaration_correct": 2,
+      "shorter_declaration_tied": 0,
+      "statement_token_jaccard_correct": 1,
+      "statement_token_jaccard_tied": 0
+    },
+    "fit/all": {
+      "files": 223,
+      "roots": 318,
+      "rows": 318,
+      "shorter_declaration_correct": 126,
+      "shorter_declaration_tied": 22,
+      "statement_token_jaccard_correct": 203,
+      "statement_token_jaccard_tied": 19
+    }
+  }
+}

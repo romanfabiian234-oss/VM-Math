@@ -1,0 +1,30 @@
+{
+  "id": "v282-leandojo-local-propositional-binding",
+  "hypothesis": "Matched local premise-to-goal chains survive author trace continuity and exact state/file novelty.",
+  "jobs": [
+    {
+      "id": "v282-leandojo-local-propositional-binding",
+      "script": "audit_leandojo_local_binding_v282.py",
+      "args": [
+        "--source",
+        "/tmp/vm281-dojo/v10.tar.gz",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v282-leandojo-local-propositional-binding.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v282-leandojo-local-propositional-binding.json",
+      "keys": [
+        "counts",
+        "fit_candidate_roots",
+        "held_disjoint_candidate_roots",
+        "input_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 560,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}

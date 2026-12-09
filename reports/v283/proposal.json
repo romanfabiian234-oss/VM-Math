@@ -1,0 +1,30 @@
+{
+  "id": "v283-leandojo-observed-order-matching",
+  "hypothesis": "Reference next-state choices after matched rewrite families survive subject holdout and stress token order rather than counts.",
+  "jobs": [
+    {
+      "id": "v283-leandojo-observed-order-matching",
+      "script": "audit_leandojo_order_contrast_v283.py",
+      "args": [
+        "--source",
+        "/tmp/vm281-dojo/v10.tar.gz",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v283-leandojo-observed-order-matching.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v283-leandojo-observed-order-matching.json",
+      "keys": [
+        "counts",
+        "stats",
+        "held_subjects",
+        "input_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 560,
+      "max_threads": 1,
+      "seconds": 30,
+      "timeout": 145,
+      "priority": 100
+    }
+  ]
+}
