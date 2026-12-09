@@ -1,0 +1,2 @@
+# Correct grammar, same sealed numerical gate
+V332 used unverified conventional operator precedence. Treat all V332 output as a diagnostic, not source certificates. V333 uses the observed upstream HOL Light parser: prefix application tighter than infix; precedence +16 right, -18 left, *20 right, /22 left, pow24 left. Pin jrh13/hol-light a4e3638841f84c246c7fd58f092f1f2734a0514d. Preserve polynomial, box, budget, and exact positivity criterion. Require three additional certified boxes over natural intervals before expanding. No model fit.

@@ -1,0 +1,32 @@
+{
+  "id": "v335-fpbench-exact-polynomial-preflight-corrected",
+  "hypothesis": "Correct the flawed synthetic strict-width preflight without changing benchmark admission or metrics.",
+  "jobs": [
+    {
+      "id": "v335-fpbench-exact-polynomial-preflight-corrected",
+      "script": "audit_fpbench_exact_polynomial_range_v335.py",
+      "args": [
+        "--source",
+        "/tmp/vm334-fpbench",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v335-fpbench-exact-polynomial-preflight-corrected.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v335-fpbench-exact-polynomial-preflight-corrected.json",
+      "keys": [
+        "counts",
+        "files",
+        "source_commit",
+        "next_gate",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v333-flyspeck-bernstein-hol-syntax-corrected"
+      ],
+      "ram": 450,
+      "max_threads": 1,
+      "seconds": 50,
+      "timeout": 150,
+      "priority": 100
+    }
+  ]
+}

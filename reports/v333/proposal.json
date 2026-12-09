@@ -1,0 +1,32 @@
+{
+  "id": "v333-flyspeck-bernstein-hol-syntax-corrected",
+  "hypothesis": "A verified upstream operator grammar preserves exact source binding for independent nonlinear box verification.",
+  "jobs": [
+    {
+      "id": "v333-flyspeck-bernstein-hol-syntax-corrected",
+      "script": "audit_flyspeck_bernstein_hol_syntax_v333.py",
+      "args": [
+        "--source",
+        "/tmp/vm332-flyspeck/formal_ineqs/examples_poly.hl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v333-flyspeck-bernstein-hol-syntax-corrected.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v333-flyspeck-bernstein-hol-syntax-corrected.json",
+      "keys": [
+        "counts",
+        "git_blob",
+        "source_sha256",
+        "anonymous_results",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v332-flyspeck-exact-bernstein-box-scope"
+      ],
+      "ram": 450,
+      "max_threads": 1,
+      "seconds": 55,
+      "timeout": 170,
+      "priority": 100
+    }
+  ]
+}
