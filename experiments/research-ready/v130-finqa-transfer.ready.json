@@ -1,0 +1,41 @@
+{
+  "hypothesis": "Check if the joint operand result transfers to a different released corpus.",
+  "id": "v130-finqa-transfer",
+  "jobs": [
+    {
+      "args": [
+        "--tat",
+        "/tmp/vm120-tat/train.json",
+        "--finqa",
+        "../vm-math-neural-state/FinQA-0f16e28-test.json.verified.gz",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v130-finqa-table-transfer-scope.json",
+        "--mode",
+        "scope"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v130-finqa-table-transfer-scope.json",
+      "id": "v130-finqa-table-transfer-scope",
+      "keys": [
+        "full_eligible",
+        "table_groups",
+        "pass_data",
+        "mode"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v129-capacity-joint-37",
+        "v129-capacity-joint-83",
+        "v129-capacity-widened-37",
+        "v129-capacity-widened-83"
+      ],
+      "priority": 94,
+      "ram": 780,
+      "script": "audit_finqa_transfer_v130.py",
+      "seconds": 15,
+      "timeout": 80
+    }
+  ],
+  "ready_unix": 1796787070.512007
+}

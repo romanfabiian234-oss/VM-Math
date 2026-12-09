@@ -1,0 +1,34 @@
+{
+  "hypothesis": "Measure contribution of scale-head collapse without retraining or altering the transfer claim.",
+  "id": "v132-direct-scale-counterfactual",
+  "jobs": [
+    {
+      "args": [
+        "--tat",
+        "/tmp/vm120-tat/train.json",
+        "--finqa",
+        "../vm-math-neural-state/FinQA-0f16e28-test.json.verified.gz",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v132-oracle-direct-scale.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v132-oracle-direct-scale.json",
+      "id": "v132-oracle-direct-scale",
+      "keys": [
+        "held",
+        "results"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v131-finqa-table-transfer"
+      ],
+      "priority": 94,
+      "ram": 780,
+      "script": "audit_finqa_scale_v132.py",
+      "seconds": 15,
+      "timeout": 80
+    }
+  ],
+  "ready_unix": 1796787091.814435
+}

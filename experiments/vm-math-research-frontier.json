@@ -666,6 +666,58 @@
           "resume_path": "../vm-math-neural-state/autonomy-v111/v128-multiset-f0-83/resume.pt"
         }
       ]
+    },
+    {
+      "id": "v131-frozen-transfer-admission",
+      "lane": "external-frozen-transfer",
+      "priority": 20,
+      "after": [
+        "v130-finqa-table-transfer-scope"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v130-finqa-table-transfer-scope",
+            "pass_data"
+          ],
+          "minimum": 1
+        }
+      ],
+      "accept_pass": true,
+      "hypothesis": "Only score when external native table corpus sufficient.",
+      "jobs": [
+        {
+          "id": "v131-finqa-table-transfer",
+          "script": "audit_finqa_transfer_v130.py",
+          "args": [
+            "--tat",
+            "/tmp/vm120-tat/train.json",
+            "--finqa",
+            "../vm-math-neural-state/FinQA-0f16e28-test.json.verified.gz",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v131-finqa-table-transfer.json",
+            "--mode",
+            "frozen"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v131-finqa-table-transfer.json",
+          "keys": [
+            "full_eligible",
+            "table_groups",
+            "pass_data",
+            "mode"
+          ],
+          "needs": [
+            "v130-finqa-table-transfer-scope"
+          ],
+          "max_threads": 1,
+          "ram": 780,
+          "seconds": 15,
+          "timeout": 80,
+          "priority": 94
+        }
+      ]
     }
   ]
 }
