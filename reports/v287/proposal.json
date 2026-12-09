@@ -1,0 +1,32 @@
+{
+  "id": "v287-leandojo-chronological-obligations",
+  "hypothesis": "Newer exported theorem obligations have enough new files and unseen cited objects after conservative old source exclusion.",
+  "jobs": [
+    {
+      "id": "v287-leandojo-chronological-obligations",
+      "script": "audit_leandojo_chronology_v287.py",
+      "args": [
+        "--old",
+        "/tmp/vm281-dojo/v10.tar.gz",
+        "--new",
+        "/tmp/vm281-dojo/v2025.tar.gz",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v287-leandojo-chronological-obligations.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v287-leandojo-chronological-obligations.json",
+      "keys": [
+        "counts",
+        "commits",
+        "strict_roots",
+        "archive_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 690,
+      "max_threads": 1,
+      "seconds": 45,
+      "timeout": 150,
+      "priority": 100
+    }
+  ]
+}
