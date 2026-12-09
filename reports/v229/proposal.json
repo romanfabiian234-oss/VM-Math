@@ -1,0 +1,33 @@
+{
+  "id": "v229-commitment-tristate-audit",
+  "hypothesis": "Author-annotated graded factuality provides independent tri-state evidence after exact proposition anchoring.",
+  "jobs": [
+    {
+      "id": "v229-commitment-tristate",
+      "script": "audit_commitment_tristate_v229.py",
+      "args": [
+        "--source",
+        "/tmp/vm-cb-items-14ea91f.csv",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v229-commitment-tristate.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v229-commitment-tristate.json",
+      "keys": [
+        "admitted",
+        "scoped",
+        "consensus"
+      ],
+      "needs": [
+        "v228-uds-factuality-ordered-37",
+        "v228-uds-factuality-ordered-83",
+        "v228-uds-factuality-sorted-37",
+        "v228-uds-factuality-sorted-83"
+      ],
+      "ram": 110,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 40,
+      "priority": 95
+    }
+  ]
+}

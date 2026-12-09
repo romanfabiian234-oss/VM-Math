@@ -1,0 +1,54 @@
+{
+  "alignment": {
+    "dev_lemma_match": 5278,
+    "dev_lemma_mismatch": 8,
+    "test_lemma_match": 5093,
+    "test_lemma_mismatch": 6,
+    "train_lemma_match": 44291,
+    "train_lemma_mismatch": 24
+  },
+  "broad_admitted": true,
+  "source_sha256": {
+    "archive": "69513077b9d0beeefb8e8e191ead492bfd658282d10c267d26f95f034a11f92a",
+    "dev": "679dcc500e4a8a5cf13853928d5185580d087d4266a96069a1ee89c6116cfa27",
+    "test": "369f2b77ce7f625251aeedd7e362e1aa503f14b956fa5ece9cb1b51036394919",
+    "train": "4199e447ec4902a26b3b1550375e359a3f9908fcb0bebe02ae2bc37997a9d3ab"
+  },
+  "splits": {
+    "dev": {
+      "counts": {
+        "negative": 183,
+        "numeric_transfer_negative": 1,
+        "numeric_transfer_positive": 2,
+        "positive": 780,
+        "transfer_negative": 8,
+        "transfer_positive": 21
+      },
+      "seal": "36f86d05dfbb3b708dc2c79bfd6af26d388237a4931f67ab44b56b777b4a793c"
+    },
+    "test": {
+      "counts": {
+        "negative": 142,
+        "numeric_transfer_negative": 1,
+        "numeric_transfer_positive": 5,
+        "positive": 792,
+        "prior_masked_context": 6,
+        "transfer_negative": 13,
+        "transfer_positive": 23
+      },
+      "seal": "521ff0074f2e034c0d5d2792fae2cc1e7643ded4f41bdb25f96ba1c1d0b4b221"
+    },
+    "train": {
+      "counts": {
+        "negative": 1713,
+        "numeric_transfer_negative": 14,
+        "numeric_transfer_positive": 62,
+        "positive": 6971,
+        "transfer_negative": 79,
+        "transfer_positive": 217
+      },
+      "seal": "12b318040ce1cf4bd0d558015a4bd57a24c0d70c52613e0f7c77733256230f89"
+    }
+  },
+  "transfer_admitted": false
+}

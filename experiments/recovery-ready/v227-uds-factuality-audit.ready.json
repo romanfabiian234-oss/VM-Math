@@ -1,0 +1,35 @@
+{
+  "hypothesis": "High-confidence human event factuality is available without paying for FactBank or inferring absent labels.",
+  "id": "v227-uds-factuality-audit",
+  "jobs": [
+    {
+      "args": [
+        "--archive",
+        "/tmp/vm-uds-factuality-author.tar.gz",
+        "--train",
+        "/tmp/vm-uds-ewt-r12-train.conllu",
+        "--dev",
+        "/tmp/vm-uds-ewt-r12-dev.conllu",
+        "--test",
+        "/tmp/vm-uds-ewt-r12-test.conllu",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v227-uds-factuality-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v227-uds-factuality-scope.json",
+      "id": "v227-uds-factuality-scope",
+      "keys": [
+        "broad_admitted",
+        "transfer_admitted",
+        "splits"
+      ],
+      "max_threads": 1,
+      "needs": [],
+      "priority": 95,
+      "ram": 550,
+      "script": "audit_uds_factuality_v227.py",
+      "seconds": 7,
+      "timeout": 75
+    }
+  ],
+  "ready_unix": 1796810683.7911375
+}
