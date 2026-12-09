@@ -1,0 +1,32 @@
+{
+  "id": "v327-smt-scheduling-exact-branch-propagation",
+  "hypothesis": "Many disjunctions can be resolved without enumerating guards if proven exact difference-bound exclusions force one arm.",
+  "jobs": [
+    {
+      "id": "v327-smt-scheduling-exact-branch-propagation",
+      "script": "audit_smt_binary_propagation_v327.py",
+      "args": [
+        "--source",
+        "/tmp/vm325-smt/QF_RDL.tar.zst",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v327-smt-scheduling-exact-branch-propagation.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v327-smt-scheduling-exact-branch-propagation.json",
+      "keys": [
+        "counts",
+        "rounds",
+        "source_sha256",
+        "coarse_size_shapes",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v326-smt-bounded-guard-feasibility"
+      ],
+      "ram": 450,
+      "max_threads": 1,
+      "seconds": 65,
+      "timeout": 200,
+      "priority": 100
+    }
+  ]
+}

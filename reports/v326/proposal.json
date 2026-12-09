@@ -1,0 +1,32 @@
+{
+  "id": "v326-smt-bounded-guard-feasibility",
+  "hypothesis": "Attributable nonconjunctive instances could form a feasible exact Boolean-arithmetic scope.",
+  "jobs": [
+    {
+      "id": "v326-smt-bounded-guard-feasibility",
+      "script": "audit_smt_rdl_guards_v326.py",
+      "args": [
+        "--source",
+        "/tmp/vm325-smt/QF_RDL.tar.zst",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v326-smt-bounded-guard-feasibility.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v326-smt-bounded-guard-feasibility.json",
+      "keys": [
+        "counts",
+        "families",
+        "source_sha256",
+        "guard_fit_scope",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v325-smt-real-difference-conjunction"
+      ],
+      "ram": 320,
+      "max_threads": 1,
+      "seconds": 35,
+      "timeout": 150,
+      "priority": 100
+    }
+  ]
+}

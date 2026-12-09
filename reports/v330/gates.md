@@ -1,0 +1,2 @@
+# Preregistered correction
+Keep the V329 closed-conjunction semantic requirements. Recognize legal question-mark and restricted quoted binders, mapped to neutral unique names with a free-name collision check. Same adjacent quantifiers are a single block; mixed polarity or shadowing still refused. Track exact matches and multiclause volume; require at least 25 multiclause results across two source families to justify training data investigation. Do not relax scope after seeing author labels.

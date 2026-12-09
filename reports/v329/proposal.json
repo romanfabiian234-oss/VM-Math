@@ -1,0 +1,32 @@
+{
+  "id": "v329-smt-exact-closed-single-quantifier",
+  "hypothesis": "Closed one-block quantifier verification may unlock new multi-clause arithmetic proofs from an independent source.",
+  "jobs": [
+    {
+      "id": "v329-smt-exact-closed-single-quantifier",
+      "script": "audit_smt_single_quantifier_v329.py",
+      "args": [
+        "--source",
+        "/tmp/vm325-smt/LRA.tar.zst",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v329-smt-exact-closed-single-quantifier.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v329-smt-exact-closed-single-quantifier.json",
+      "keys": [
+        "counts",
+        "family_counts",
+        "source_sha256",
+        "multiclause_size_profiles",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v328-smt-exact-affine-conjunction-scope-lra"
+      ],
+      "ram": 410,
+      "max_threads": 1,
+      "seconds": 60,
+      "timeout": 170,
+      "priority": 100
+    }
+  ]
+}

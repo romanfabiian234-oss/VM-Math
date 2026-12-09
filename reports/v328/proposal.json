@@ -1,0 +1,58 @@
+{
+  "id": "v328-smt-exact-affine-conjunction-scope",
+  "hypothesis": "Independent authored small affine conjunctions expose richer exact certificate supports outside RDL.",
+  "jobs": [
+    {
+      "id": "v328-smt-exact-affine-conjunction-scope-lra",
+      "script": "audit_smt_affine_conjunction_v328.py",
+      "args": [
+        "--source",
+        "/tmp/vm325-smt/LRA.tar.zst",
+        "--logic",
+        "LRA",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v328-smt-exact-affine-conjunction-scope-lra.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v328-smt-exact-affine-conjunction-scope-lra.json",
+      "keys": [
+        "counts",
+        "logic",
+        "source_sha256",
+        "family_counts",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 410,
+      "max_threads": 1,
+      "seconds": 55,
+      "timeout": 170,
+      "priority": 100
+    },
+    {
+      "id": "v328-smt-exact-affine-conjunction-scope-qf-lra",
+      "script": "audit_smt_affine_conjunction_v328.py",
+      "args": [
+        "--source",
+        "/tmp/vm325-smt/QF_LRA.tar.zst",
+        "--logic",
+        "QF_LRA",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v328-smt-exact-affine-conjunction-scope-qf-lra.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v328-smt-exact-affine-conjunction-scope-qf-lra.json",
+      "keys": [
+        "counts",
+        "logic",
+        "source_sha256",
+        "family_counts",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 410,
+      "max_threads": 1,
+      "seconds": 55,
+      "timeout": 170,
+      "priority": 100
+    }
+  ]
+}

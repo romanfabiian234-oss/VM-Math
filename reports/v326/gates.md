@@ -1,0 +1,2 @@
+# Frozen coverage gate
+Admit candidates to a follow-up solver feasibility check only if at most eight Boolean guards, twelve branch operations, one hundred real variables and 1500 nodes. Require ten or more of each author status across at least two attributed families for aggregate solver follow-up; labels do not prove anything and no fit is authorized. If fails, continue to new bounded affine geometry in QF_LRA. Source bytes remain local.

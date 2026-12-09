@@ -1,0 +1,32 @@
+{
+  "id": "v331-smt-unseen-affine-archive-families",
+  "hypothesis": "Independent families later in the verified compressed archive may avoid the strong first-family sampling bias.",
+  "jobs": [
+    {
+      "id": "v331-smt-unseen-affine-archive-families",
+      "script": "audit_smt_qf_lra_archive_tail_v331.py",
+      "args": [
+        "--source",
+        "/tmp/vm325-smt/QF_LRA.tar.zst",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v331-smt-unseen-affine-archive-families.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v331-smt-unseen-affine-archive-families.json",
+      "keys": [
+        "counts",
+        "families",
+        "source_sha256",
+        "distinct_proof_size_profiles",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v328-smt-exact-affine-conjunction-scope-qf-lra"
+      ],
+      "ram": 410,
+      "max_threads": 1,
+      "seconds": 75,
+      "timeout": 190,
+      "priority": 100
+    }
+  ]
+}

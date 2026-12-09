@@ -1,0 +1,2 @@
+# Frozen comparison
+Same attributed scheduling roots, 0, 1, or 3 rounds of provable unit propagation. Hold full branch execution out. Check candidate implications via closed negative cycles, and any complete SAT answer against every original assertion. Require 10 additional correctly certified roots beyond the exact unconstrained witness and at least two source size profiles even to consider a ranking follow-up. One family is not enough for fit.

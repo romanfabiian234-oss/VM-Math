@@ -1,0 +1,2 @@
+# Frozen archive-tail sample
+V328 traversed 1 GiB and saw just three QF_LRA families. Do not recycle them. Traverse at most 12 GiB declared payload or 150000 entries, seek no archive extraction, and inspect up to 80 eligible files per unseen family/1800 total. Retain exactly the V328 syntax and solver caps. Require at least 25 verified nontrivial roots, two families and both labels before any follow-on diagnostic. Sample remains archive-order, not representative.

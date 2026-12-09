@@ -1,0 +1,30 @@
+{
+  "id": "v325-smt-real-difference-conjunction",
+  "hypothesis": "An external attributed formal conjunction corpus supports exact and independently replayed rational witnesses or cycles.",
+  "jobs": [
+    {
+      "id": "v325-smt-real-difference-conjunction",
+      "script": "audit_smt_rdl_v325.py",
+      "args": [
+        "--source",
+        "/tmp/vm325-smt/QF_RDL.tar.zst",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v325-smt-real-difference-conjunction.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v325-smt-real-difference-conjunction.json",
+      "keys": [
+        "counts",
+        "families",
+        "self_checks",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 320,
+      "max_threads": 1,
+      "seconds": 40,
+      "timeout": 150,
+      "priority": 100
+    }
+  ]
+}

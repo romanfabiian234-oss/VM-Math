@@ -1,0 +1,32 @@
+{
+  "id": "v330-smt-closed-quantifier-alpha-renaming",
+  "hypothesis": "Correct binder alpha renaming recovers intended closed quantifier coverage without broadening to alternating polarity or free scopes.",
+  "jobs": [
+    {
+      "id": "v330-smt-closed-quantifier-alpha-renaming",
+      "script": "audit_smt_alpha_quantifier_v330.py",
+      "args": [
+        "--source",
+        "/tmp/vm325-smt/LRA.tar.zst",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v330-smt-closed-quantifier-alpha-renaming.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v330-smt-closed-quantifier-alpha-renaming.json",
+      "keys": [
+        "counts",
+        "family_counts",
+        "source_sha256",
+        "multiclause_size_profiles",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v329-smt-exact-closed-single-quantifier"
+      ],
+      "ram": 410,
+      "max_threads": 1,
+      "seconds": 60,
+      "timeout": 170,
+      "priority": 100
+    }
+  ]
+}
