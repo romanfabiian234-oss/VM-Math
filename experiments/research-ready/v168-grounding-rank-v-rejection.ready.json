@@ -1,0 +1,33 @@
+{
+  "hypothesis": "Decompose V165 regression into ranking and rejection before retraining.",
+  "id": "v168-grounding-rank-v-rejection",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v168-grounding-rejection.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "eval"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v168-grounding-rejection.json",
+      "id": "v168-grounding-rejection",
+      "keys": [
+        "results",
+        "minimum_unique_gain",
+        "rows"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v167-raw-errors-false"
+      ],
+      "priority": 93,
+      "ram": 650,
+      "script": "probe_grounding_abstention_v168.py",
+      "seconds": 15,
+      "timeout": 90
+    }
+  ],
+  "ready_unix": 1796795805.1450691
+}
