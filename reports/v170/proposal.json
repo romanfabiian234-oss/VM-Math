@@ -1,0 +1,173 @@
+{
+  "id": "v170-factorized-grounding",
+  "hypothesis": "Separate current evidence cardinality learning from pointer ranking, under matched parameter and training budgets.",
+  "jobs": [
+    {
+      "id": "v170-joint-37",
+      "script": "train_distinct_grounding_v170.py",
+      "args": [
+        "--mode",
+        "fit",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v170-joint-37/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--arm",
+        "joint",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v170-joint-37/result.json",
+      "keys": [
+        "weights_sha256",
+        "parameters",
+        "rows"
+      ],
+      "needs": [],
+      "ram": 700,
+      "max_threads": 1,
+      "seconds": 16,
+      "timeout": 105,
+      "priority": 94
+    },
+    {
+      "id": "v170-joint-83",
+      "script": "train_distinct_grounding_v170.py",
+      "args": [
+        "--mode",
+        "fit",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v170-joint-83/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--arm",
+        "joint",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v170-joint-83/result.json",
+      "keys": [
+        "weights_sha256",
+        "parameters",
+        "rows"
+      ],
+      "needs": [],
+      "ram": 700,
+      "max_threads": 1,
+      "seconds": 16,
+      "timeout": 105,
+      "priority": 94
+    },
+    {
+      "id": "v170-factor-37",
+      "script": "train_distinct_grounding_v170.py",
+      "args": [
+        "--mode",
+        "fit",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v170-factor-37/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--arm",
+        "factor",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v170-factor-37/result.json",
+      "keys": [
+        "weights_sha256",
+        "parameters",
+        "rows"
+      ],
+      "needs": [],
+      "ram": 700,
+      "max_threads": 1,
+      "seconds": 16,
+      "timeout": 105,
+      "priority": 94
+    },
+    {
+      "id": "v170-factor-83",
+      "script": "train_distinct_grounding_v170.py",
+      "args": [
+        "--mode",
+        "fit",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v170-factor-83/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--arm",
+        "factor",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v170-factor-83/result.json",
+      "keys": [
+        "weights_sha256",
+        "parameters",
+        "rows"
+      ],
+      "needs": [],
+      "ram": 700,
+      "max_threads": 1,
+      "seconds": 16,
+      "timeout": 105,
+      "priority": 94
+    },
+    {
+      "id": "v171-grounding-held",
+      "script": "train_distinct_grounding_v170.py",
+      "args": [
+        "--mode",
+        "eval",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v171-grounding-held.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v171-grounding-held.json",
+      "keys": [
+        "out",
+        "advance",
+        "held_sha256"
+      ],
+      "needs": [
+        "v170-joint-37",
+        "v170-joint-83",
+        "v170-factor-37",
+        "v170-factor-83"
+      ],
+      "ram": 700,
+      "max_threads": 1,
+      "seconds": 16,
+      "timeout": 105,
+      "priority": 94
+    },
+    {
+      "id": "v172-grounding-components",
+      "script": "train_distinct_grounding_v170.py",
+      "args": [
+        "--mode",
+        "diag",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v172-grounding-components.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v172-grounding-components.json",
+      "keys": [
+        "verdict",
+        "per_arm",
+        "no_additional_fit"
+      ],
+      "needs": [
+        "v171-grounding-held"
+      ],
+      "ram": 700,
+      "max_threads": 1,
+      "seconds": 16,
+      "timeout": 105,
+      "priority": 94
+    }
+  ]
+}

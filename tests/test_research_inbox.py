@@ -55,3 +55,12 @@ def test_ready_is_seen_during_live_job_and_records_idle_after_drain(tmp_path):
     assert 0<=starts[-1]['observed_idle_s']<2
     assert read(state/'last-idle.json')['reason']=='queue_drained'
     assert subprocess.run(command,cwd=tmp_path,check=True,capture_output=True).stdout.count(b'"event": "start"')==0
+
+@pytest.mark.parametrize('args', [['--threads','1'],['--threads=1']])
+def test_reject_dispatcher_owned_threads_before_durable_publication(tmp_path,args):
+    inbox=tmp_path/'ready'
+    src=tmp_path/'proposal'
+    atomic(src,dict(id='bad',hypothesis='diagnostic',jobs=[dict(id='worker',args=args)]))
+    with pytest.raises(ValueError, match='thread counts belong to the dispatcher'):
+        publish(src,inbox)
+    assert packets(inbox)==[]

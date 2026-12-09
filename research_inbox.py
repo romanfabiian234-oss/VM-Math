@@ -26,6 +26,14 @@ def packets(inbox):
 def publish(source,inbox):
     obj=json.loads(source.read_text())
     obj=verify(obj,obj.get('id','') if isinstance(obj,dict) else '')
+    for job in obj['jobs']:
+        if not isinstance(job, dict):
+            raise ValueError('invalid ready job')
+        args = job.get('args', [])
+        if not isinstance(args, list) or not all(isinstance(x, str) for x in args):
+            raise ValueError('invalid ready job arguments')
+        if any(x == '--threads' or x.startswith('--threads=') for x in args):
+            raise ValueError('thread counts belong to the dispatcher')
     inbox.mkdir(parents=True,exist_ok=True)
     if "ready_unix" in obj:
         raise ValueError("ready_unix is assigned by the publisher")

@@ -1,0 +1,128 @@
+{
+  "exact_text_overlap": 0,
+  "report": {
+    "held": {
+      "ood_lexical": {
+        "family_0_oov": 312,
+        "family_0_tokens": 576,
+        "family_1_oov": 360,
+        "family_1_tokens": 720,
+        "family_2_oov": 384,
+        "family_2_tokens": 612,
+        "family_3_oov": 300,
+        "family_3_tokens": 540,
+        "family_4_oov": 528,
+        "family_4_tokens": 720
+      },
+      "results": {
+        "factor-37": {
+          "cardinality": 84,
+          "family_0_rank": 12,
+          "family_1_rank": 24,
+          "family_2_rank": 12,
+          "family_3_rank": 0,
+          "family_4_rank": 0,
+          "pointer": 120,
+          "rank_given_unique": 48
+        },
+        "factor-83": {
+          "cardinality": 60,
+          "family_0_rank": 12,
+          "family_1_rank": 12,
+          "family_2_rank": 0,
+          "family_3_rank": 0,
+          "family_4_rank": 12,
+          "pointer": 72,
+          "rank_given_unique": 36
+        },
+        "joint-37": {
+          "cardinality": 72,
+          "family_0_rank": 12,
+          "family_1_rank": 12,
+          "family_2_rank": 12,
+          "family_3_rank": 12,
+          "family_4_rank": 0,
+          "pointer": 84,
+          "rank_given_unique": 48
+        },
+        "joint-83": {
+          "cardinality": 60,
+          "family_0_rank": 0,
+          "family_1_rank": 0,
+          "family_2_rank": 0,
+          "family_3_rank": 0,
+          "family_4_rank": 0,
+          "pointer": 120,
+          "rank_given_unique": 0
+        }
+      },
+      "rows": 240,
+      "unique_rows": 120
+    },
+    "train": {
+      "ood_lexical": {
+        "family_0_oov": 0,
+        "family_0_tokens": 324,
+        "family_1_oov": 0,
+        "family_1_tokens": 360,
+        "family_2_oov": 0,
+        "family_2_tokens": 612,
+        "family_3_oov": 0,
+        "family_3_tokens": 468,
+        "family_4_oov": 0,
+        "family_4_tokens": 522,
+        "family_5_oov": 0,
+        "family_5_tokens": 432
+      },
+      "results": {
+        "factor-37": {
+          "cardinality": 432,
+          "family_0_rank": 36,
+          "family_1_rank": 36,
+          "family_2_rank": 36,
+          "family_3_rank": 36,
+          "family_4_rank": 36,
+          "family_5_rank": 36,
+          "pointer": 432,
+          "rank_given_unique": 216
+        },
+        "factor-83": {
+          "cardinality": 432,
+          "family_0_rank": 36,
+          "family_1_rank": 36,
+          "family_2_rank": 36,
+          "family_3_rank": 36,
+          "family_4_rank": 36,
+          "family_5_rank": 36,
+          "pointer": 432,
+          "rank_given_unique": 216
+        },
+        "joint-37": {
+          "cardinality": 432,
+          "family_0_rank": 36,
+          "family_1_rank": 36,
+          "family_2_rank": 36,
+          "family_3_rank": 36,
+          "family_4_rank": 36,
+          "family_5_rank": 36,
+          "pointer": 432,
+          "rank_given_unique": 216
+        },
+        "joint-83": {
+          "cardinality": 432,
+          "family_0_rank": 36,
+          "family_1_rank": 36,
+          "family_2_rank": 36,
+          "family_3_rank": 36,
+          "family_4_rank": 36,
+          "family_5_rank": 36,
+          "pointer": 432,
+          "rank_given_unique": 216
+        }
+      },
+      "rows": 432,
+      "unique_rows": 216
+    }
+  },
+  "scope": "In-sample controls vs frozen authored holdout; cannot attribute errors to OOV causally."
+}

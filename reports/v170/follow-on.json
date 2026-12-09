@@ -1,0 +1,30 @@
+{
+  "id": "v173-distinguish-fit-from-transfer",
+  "hypothesis": "Check whether the failed placement and cardinality models fit their training wording, separating underfitting from out-of-family failure without extra fitting.",
+  "jobs": [
+    {
+      "id": "v173-grounding-infit-v-held",
+      "script": "probe_distinct_grounding_v173.py",
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v173-grounding-infit-v-held.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v173-grounding-infit-v-held.json",
+      "keys": [
+        "report",
+        "exact_text_overlap",
+        "scope"
+      ],
+      "needs": [
+        "v172-grounding-components"
+      ],
+      "ram": 650,
+      "max_threads": 1,
+      "seconds": 12,
+      "timeout": 90,
+      "priority": 94
+    }
+  ]
+}
