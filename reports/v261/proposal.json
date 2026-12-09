@@ -1,0 +1,29 @@
+{
+  "id": "v261-hitab-authored-cell-plan-gate",
+  "hypothesis": "Professional statistical tables may supply same-operation, question-selected, distinct answer plans across genuinely separate document groups.",
+  "jobs": [
+    {
+      "id": "v261-hitab-author-formula-replay",
+      "script": "audit_hitab_answer_scope_v261.py",
+      "args": [
+        "--source",
+        "/tmp/vm261-hitab",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v261-hitab-author-formula-replay.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v261-hitab-author-formula-replay.json",
+      "keys": [
+        "counts",
+        "source_sha",
+        "fit_admitted",
+        "official_test_opened"
+      ],
+      "needs": [],
+      "ram": 620,
+      "max_threads": 1,
+      "seconds": 15,
+      "timeout": 100,
+      "priority": 100
+    }
+  ]
+}

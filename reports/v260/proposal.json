@@ -1,0 +1,32 @@
+{
+  "id": "v260-convfinqa-independent-projection-gate",
+  "hypothesis": "Separately phrased conversational branches may still reuse prior filing roots, precluding independent evaluation.",
+  "jobs": [
+    {
+      "id": "v260-convfinqa-source-separation",
+      "script": "audit_convfinqa_scope_v260.py",
+      "args": [
+        "--archive",
+        "/tmp/vm260-convfinqa/data.zip",
+        "--refs",
+        "/tmp/vm260-convfinqa",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v260-convfinqa-source-separation.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v260-convfinqa-source-separation.json",
+      "keys": [
+        "archive_sha",
+        "finqa_sha",
+        "tat_sha",
+        "result",
+        "fit_admitted"
+      ],
+      "needs": [],
+      "ram": 560,
+      "max_threads": 1,
+      "seconds": 15,
+      "timeout": 100,
+      "priority": 100
+    }
+  ]
+}

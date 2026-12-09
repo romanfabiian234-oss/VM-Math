@@ -1,0 +1,56 @@
+{
+  "archive_sha": "d764271fae60d81b62e6d58dfc481807ebc8cfbcd633811241723c4a2101072a",
+  "finqa_sha": {
+    "dev": "a847fb7e0d61a3125a1e2909852df6b89f1ee64d2c5ff1bf689e332214deee51",
+    "test": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc",
+    "train": "49f237eb9779b569473b26b08048867d04635a7cc39ad6a7a5664c55bb428db6"
+  },
+  "fit_admitted": false,
+  "result": {
+    "dev": {
+      "counts": {
+        "exact_overlap_tat": 1,
+        "filing_overlap_conv_train": 357,
+        "filing_overlap_fin_dev": 421,
+        "filing_overlap_fin_test": 189,
+        "filing_overlap_fin_train": 391,
+        "page_overlap_fin_dev": 421,
+        "question_overlap_fin_dev": 421,
+        "question_overlap_fin_test": 2,
+        "question_overlap_fin_train": 10,
+        "same_op_different_exact_branch_outputs": 1,
+        "source": 421,
+        "strict_unexcluded_branch_filings": 0,
+        "table_overlap_fin_dev": 421,
+        "table_overlap_fin_train": 8,
+        "two_authored_question_branches": 121
+      },
+      "seal": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "train": {
+      "counts": {
+        "exact_overlap_tat": 9,
+        "filing_overlap_fin_dev": 1193,
+        "filing_overlap_fin_test": 1410,
+        "filing_overlap_fin_train": 3037,
+        "page_overlap_fin_train": 3037,
+        "question_overlap_fin_dev": 18,
+        "question_overlap_fin_test": 8,
+        "question_overlap_fin_train": 3037,
+        "same_op_different_exact_branch_outputs": 15,
+        "source": 3037,
+        "strict_unexcluded_branch_filings": 0,
+        "table_overlap_fin_dev": 6,
+        "table_overlap_fin_test": 7,
+        "table_overlap_fin_train": 3037,
+        "two_authored_question_branches": 887
+      },
+      "seal": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "skipped_fin_ids": 0,
+  "tat_sha": {
+    "dev": "8da095a819af6db3c14877c6df2d4d29960e41d1a63dd1fa853507bd2a616af5",
+    "train": "2df6e722cdbaaa37efcbfb280f5c9a15be29a6ec18f618ef936fe63cc6d07c69"
+  }
+}
