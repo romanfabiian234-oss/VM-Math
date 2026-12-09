@@ -2131,6 +2131,187 @@
           "priority": 92
         }
       ]
+    },
+    {
+      "id": "v163-pointer-held",
+      "lane": "conditional-language",
+      "priority": 20,
+      "hypothesis": "Measure pointer and status independently on a frozen composed holdout.",
+      "after": [
+        "v162-pointer-span-37",
+        "v162-pointer-span-83",
+        "v162-pointer-plain-37",
+        "v162-pointer-plain-83"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v162-pointer-span-37",
+            "fit_rows"
+          ],
+          "minimum": 1296
+        },
+        {
+          "left": [
+            "v162-pointer-span-83",
+            "fit_rows"
+          ],
+          "minimum": 1296
+        },
+        {
+          "left": [
+            "v162-pointer-plain-37",
+            "fit_rows"
+          ],
+          "minimum": 1296
+        },
+        {
+          "left": [
+            "v162-pointer-plain-83",
+            "fit_rows"
+          ],
+          "minimum": 1296
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v163-pointer-held",
+          "script": "train_clause_pointer_v162.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v163-pointer-held.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "eval"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v163-pointer-held.json",
+          "keys": [
+            "rows",
+            "result",
+            "minimum_gain",
+            "no_new_wrong_decisions"
+          ],
+          "needs": [
+            "v162-pointer-span-37",
+            "v162-pointer-span-83",
+            "v162-pointer-plain-37",
+            "v162-pointer-plain-83"
+          ],
+          "ram": 800,
+          "max_threads": 1,
+          "seconds": 20,
+          "timeout": 120,
+          "priority": 92
+        }
+      ]
+    },
+    {
+      "id": "v164-span-errors-true",
+      "lane": "conditional-language",
+      "priority": 20,
+      "hypothesis": "Attribute failures to evidence targeting or status interpretation.",
+      "after": [
+        "v163-pointer-held"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v163-pointer-held",
+            "minimum_gain"
+          ],
+          "minimum": 8
+        },
+        {
+          "left": [
+            "v163-pointer-held",
+            "no_new_wrong_decisions"
+          ],
+          "minimum": 1
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v164-span-errors-true",
+          "script": "train_clause_pointer_v162.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v164-span-errors-true.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "diag"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v164-span-errors-true.json",
+          "keys": [
+            "summary",
+            "scope"
+          ],
+          "needs": [
+            "v163-pointer-held"
+          ],
+          "ram": 800,
+          "max_threads": 1,
+          "seconds": 20,
+          "timeout": 120,
+          "priority": 92
+        }
+      ]
+    },
+    {
+      "id": "v164-span-errors-false",
+      "lane": "conditional-language",
+      "priority": 20,
+      "hypothesis": "Attribute failures to evidence targeting or status interpretation.",
+      "after": [
+        "v163-pointer-held"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v163-pointer-held",
+            "minimum_gain"
+          ],
+          "minimum": 8
+        },
+        {
+          "left": [
+            "v163-pointer-held",
+            "no_new_wrong_decisions"
+          ],
+          "minimum": 1
+        }
+      ],
+      "accept_pass": false,
+      "jobs": [
+        {
+          "id": "v164-span-errors-false",
+          "script": "train_clause_pointer_v162.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v164-span-errors-false.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "diag"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v164-span-errors-false.json",
+          "keys": [
+            "summary",
+            "scope"
+          ],
+          "needs": [
+            "v163-pointer-held"
+          ],
+          "ram": 800,
+          "max_threads": 1,
+          "seconds": 20,
+          "timeout": 120,
+          "priority": 92
+        }
+      ]
     }
   ]
 }

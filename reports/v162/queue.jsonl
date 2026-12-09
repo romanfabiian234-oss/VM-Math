@@ -1,0 +1,17 @@
+{"event": "policy", "time_unix": 1796795348.1436634, "max_heavy": 2, "logical_cpu_budget": 8, "reserve_mib": 1536, "disk_reserve_mib": 192}
+{"event": "start", "time_unix": 1796795348.148881, "job": "v162-pointer-plain-37", "threads": 1, "mem_available_mib": 7670, "heavy": 1, "ready_proposal": "v162-supervised-status-span", "ready_to_start_s": 0.090728759765625, "observed_idle_s": 89.49446249008179, "previous_stop_reason": "research_frontier_exhausted"}
+{"event": "start", "time_unix": 1796795348.151991, "job": "v162-pointer-plain-83", "threads": 1, "mem_available_mib": 7670, "heavy": 2, "ready_proposal": "v162-supervised-status-span", "ready_to_start_s": 0.09363961219787598}
+{"event": "complete", "time_unix": 1796795353.4214044, "job": "v162-pointer-plain-37", "peak_rss_mib": 282, "threads": 1}
+{"event": "complete", "time_unix": 1796795353.4244113, "job": "v162-pointer-plain-83", "peak_rss_mib": 282, "threads": 1}
+{"event": "start", "time_unix": 1796795353.431382, "job": "v162-pointer-span-37", "threads": 1, "mem_available_mib": 7544, "heavy": 1, "ready_proposal": "v162-supervised-status-span", "ready_to_start_s": 5.373404026031494, "observed_idle_s": 0.004969596862792969}
+{"event": "start", "time_unix": 1796795353.4349577, "job": "v162-pointer-span-83", "threads": 1, "mem_available_mib": 7544, "heavy": 2, "ready_proposal": "v162-supervised-status-span", "ready_to_start_s": 5.376282691955566}
+{"event": "complete", "time_unix": 1796795358.3618212, "job": "v162-pointer-span-37", "peak_rss_mib": 282, "threads": 1}
+{"event": "complete", "time_unix": 1796795358.3659022, "job": "v162-pointer-span-83", "peak_rss_mib": 282, "threads": 1}
+{"event": "series_admitted", "time_unix": 1796795358.3789465, "series": "v163-pointer-held", "evidence": [{"value": 1296, "passed": true, "receipt": "2b7b30de10cfb871feb40151d3c351a325bd16c5b80f1cedff2391f7ac1ddc02"}, {"value": 1296, "passed": true, "receipt": "b51681bb0a9ef58bf97b255e48726d8cb097c44b6d67234eb2240effa540a15a"}, {"value": 1296, "passed": true, "receipt": "8bd3a123405c469fe10d5970ce7ebbe07a002c806ed641a184fd3f364c03d67f"}, {"value": 1296, "passed": true, "receipt": "873e03344ab679b326f83733a1c1c8deada45a6f6a59d33ddf9eb93187a8a2e7"}], "added": ["v163-pointer-held"]}
+{"event": "start", "time_unix": 1796795358.38308, "job": "v163-pointer-held", "threads": 1, "mem_available_mib": 7472, "heavy": 1, "observed_idle_s": 0.015447854995727539}
+{"event": "complete", "time_unix": 1796795360.8471365, "job": "v163-pointer-held", "peak_rss_mib": 212, "threads": 1}
+{"event": "series_admitted", "time_unix": 1796795360.8580277, "series": "v164-span-errors-false", "evidence": [{"value": 0, "passed": false, "receipt": "ed782cc694e856cd24c14069b8925048382904ad35fe7508ed7ca9877e1d04d6"}, {"value": 1, "passed": true, "receipt": "ed782cc694e856cd24c14069b8925048382904ad35fe7508ed7ca9877e1d04d6"}], "added": ["v164-span-errors-false"]}
+{"event": "start", "time_unix": 1796795360.8611155, "job": "v164-span-errors-false", "threads": 1, "mem_available_mib": 7564, "heavy": 1, "observed_idle_s": 0.012017011642456055}
+{"event": "complete", "time_unix": 1796795362.9758437, "job": "v164-span-errors-false", "peak_rss_mib": 200, "threads": 1}
+{"event": "waiting_to_resume", "time_unix": 1796795362.9855924, "pending": 0, "frontier_counts": {"already_admitted": 27, "threshold_not_met": 10}, "reason": "research_frontier_exhausted"}
+{"event": "leave", "time_unix": 1796795362.9890428, "counts": {"pending": 0, "running": 0, "complete": 103, "failed": 4, "skipped": 1}}

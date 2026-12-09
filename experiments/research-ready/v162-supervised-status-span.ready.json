@@ -1,0 +1,127 @@
+{
+  "hypothesis": "A supervised current-status attention target improves held compositional transfer.",
+  "id": "v162-supervised-status-span",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v162-pointer-span-37/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "span",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v162-pointer-span-37/result.json",
+      "id": "v162-pointer-span-37",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v161-clause-gap-true"
+      ],
+      "priority": 92,
+      "ram": 800,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v162-pointer-span-37/resume.pt",
+      "script": "train_clause_pointer_v162.py",
+      "seconds": 20,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v162-pointer-span-83/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "span",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v162-pointer-span-83/result.json",
+      "id": "v162-pointer-span-83",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v161-clause-gap-true"
+      ],
+      "priority": 92,
+      "ram": 800,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v162-pointer-span-83/resume.pt",
+      "script": "train_clause_pointer_v162.py",
+      "seconds": 20,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v162-pointer-plain-37/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "plain",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v162-pointer-plain-37/result.json",
+      "id": "v162-pointer-plain-37",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v161-clause-gap-true"
+      ],
+      "priority": 92,
+      "ram": 800,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v162-pointer-plain-37/resume.pt",
+      "script": "train_clause_pointer_v162.py",
+      "seconds": 20,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v162-pointer-plain-83/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "plain",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v162-pointer-plain-83/result.json",
+      "id": "v162-pointer-plain-83",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v161-clause-gap-true"
+      ],
+      "priority": 92,
+      "ram": 800,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v162-pointer-plain-83/resume.pt",
+      "script": "train_clause_pointer_v162.py",
+      "seconds": 20,
+      "timeout": 120
+    }
+  ],
+  "ready_unix": 1796795348.0559359
+}
