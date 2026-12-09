@@ -1,0 +1,66 @@
+{
+  "cpu_seconds": 0.902405106,
+  "hybrid_multistep_dev": 0,
+  "hybrid_multistep_train": 0,
+  "new_review_worthwhile": false,
+  "results": {
+    "dev": {
+      "contexts": 278,
+      "counts": {
+        "all": 1668,
+        "arithmetic": 718,
+        "eligible": 154,
+        "eligible_table_1op": 94,
+        "eligible_table_2op": 53,
+        "eligible_table_3op": 1,
+        "eligible_text_1op": 4,
+        "eligible_text_2op": 2,
+        "reject_ambiguous_operand": 44,
+        "reject_answer_replay_mismatch": 2,
+        "reject_expression_outside_grammar": 7,
+        "reject_implicit_or_missing_operand": 320,
+        "reject_not_actually_hybrid": 58,
+        "reject_not_distinct_roles_1_to_4_ops": 13,
+        "reject_text_outside_annotated_support": 2,
+        "reject_too_deep": 1,
+        "reject_unsafe_grammar": 66,
+        "train_overlap": 50,
+        "within_split_duplicate": 1
+      },
+      "eligible_contexts": 92
+    },
+    "train": {
+      "contexts": 2201,
+      "counts": {
+        "all": 13215,
+        "arithmetic": 5543,
+        "eligible": 1373,
+        "eligible_table-text_1op": 31,
+        "eligible_table_1op": 787,
+        "eligible_table_2op": 482,
+        "eligible_table_3op": 14,
+        "eligible_table_4op": 4,
+        "eligible_text_1op": 28,
+        "eligible_text_2op": 26,
+        "eligible_text_3op": 1,
+        "reject_ambiguous_operand": 388,
+        "reject_answer_replay_mismatch": 26,
+        "reject_bad_numeric_literal": 10,
+        "reject_expression_outside_grammar": 50,
+        "reject_implicit_or_missing_operand": 2481,
+        "reject_not_actually_hybrid": 535,
+        "reject_not_distinct_roles_1_to_4_ops": 101,
+        "reject_text_outside_annotated_support": 14,
+        "reject_too_deep": 10,
+        "reject_unsafe_grammar": 551,
+        "within_split_duplicate": 4
+      },
+      "eligible_contexts": 864
+    }
+  },
+  "scope": "exact formula and unique visible numeric literals, not reviewed semantics or fit",
+  "source_sha256": {
+    "dev": "8da095a819af6db3c14877c6df2d4d29960e41d1a63dd1fa853507bd2a616af5",
+    "train": "2df6e722cdbaaa37efcbfb280f5c9a15be29a6ec18f618ef936fe63cc6d07c69"
+  }
+}

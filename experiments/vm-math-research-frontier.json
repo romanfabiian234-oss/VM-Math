@@ -147,6 +147,96 @@
           "priority": 90
         }
       ]
+    },
+    {
+      "id": "v122-tat-frozen-blind",
+      "lane": "structured-math",
+      "priority": 10,
+      "hypothesis": "Replicate identified cell binding gain on held official test without tuning.",
+      "after": [
+        "v121-typed-37",
+        "v121-typed-83",
+        "v121-untyped-37",
+        "v121-untyped-83"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v121-typed-37",
+            "learned.exact"
+          ],
+          "right": [
+            "v121-untyped-37",
+            "learned.exact"
+          ],
+          "minimum": 3
+        },
+        {
+          "left": [
+            "v121-typed-37",
+            "learned.exact"
+          ],
+          "right": [
+            "v121-typed-37",
+            "lexical.exact"
+          ],
+          "minimum": 0
+        },
+        {
+          "left": [
+            "v121-typed-83",
+            "learned.exact"
+          ],
+          "right": [
+            "v121-untyped-83",
+            "learned.exact"
+          ],
+          "minimum": 3
+        },
+        {
+          "left": [
+            "v121-typed-83",
+            "learned.exact"
+          ],
+          "right": [
+            "v121-typed-83",
+            "lexical.exact"
+          ],
+          "minimum": 0
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v122-tat-frozen-blind",
+          "script": "audit_tat_frozen_cells_v122.py",
+          "args": [
+            "--data",
+            "/tmp/vm120-tat",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v122.json"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v122.json",
+          "keys": [
+            "held",
+            "pass_gate",
+            "test_sha256"
+          ],
+          "needs": [
+            "v121-typed-37",
+            "v121-typed-83",
+            "v121-untyped-37",
+            "v121-untyped-83"
+          ],
+          "ram": 640,
+          "max_threads": 1,
+          "seconds": 8,
+          "timeout": 45,
+          "priority": 90
+        }
+      ]
     }
   ]
 }

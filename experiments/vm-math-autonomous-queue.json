@@ -676,6 +676,253 @@
       "timeout": 100,
       "priority": 90,
       "resume_path": "../vm-math-neural-state/autonomy-v111/v117-k16-s83/resume.pt"
+    },
+    {
+      "id": "v119-cues-37",
+      "script": "probe_gsm_evidence_v119.py",
+      "args": [
+        "--seed",
+        "37",
+        "--arm",
+        "cues",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v119-cues-37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v119-cues-37/result.json",
+      "keys": [
+        "train",
+        "held",
+        "fit"
+      ],
+      "needs": [],
+      "max_threads": 1,
+      "ram": 640,
+      "seconds": 10,
+      "timeout": 60,
+      "priority": 90,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v119-cues-37/resume.pt"
+    },
+    {
+      "id": "v119-cues-83",
+      "script": "probe_gsm_evidence_v119.py",
+      "args": [
+        "--seed",
+        "83",
+        "--arm",
+        "cues",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v119-cues-83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v119-cues-83/result.json",
+      "keys": [
+        "train",
+        "held",
+        "fit"
+      ],
+      "needs": [],
+      "max_threads": 1,
+      "ram": 640,
+      "seconds": 10,
+      "timeout": 60,
+      "priority": 90,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v119-cues-83/resume.pt"
+    },
+    {
+      "id": "v119-control-37",
+      "script": "probe_gsm_evidence_v119.py",
+      "args": [
+        "--seed",
+        "37",
+        "--arm",
+        "control",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v119-control-37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v119-control-37/result.json",
+      "keys": [
+        "train",
+        "held",
+        "fit"
+      ],
+      "needs": [],
+      "max_threads": 1,
+      "ram": 640,
+      "seconds": 10,
+      "timeout": 60,
+      "priority": 90,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v119-control-37/resume.pt"
+    },
+    {
+      "id": "v119-control-83",
+      "script": "probe_gsm_evidence_v119.py",
+      "args": [
+        "--seed",
+        "83",
+        "--arm",
+        "control",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v119-control-83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v119-control-83/result.json",
+      "keys": [
+        "train",
+        "held",
+        "fit"
+      ],
+      "needs": [],
+      "max_threads": 1,
+      "ram": 640,
+      "seconds": 10,
+      "timeout": 60,
+      "priority": 90,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v119-control-83/resume.pt"
+    },
+    {
+      "id": "v120-tat-hybrid-source",
+      "script": "audit_tat_evidence_v120.py",
+      "args": [
+        "--data",
+        "/tmp/vm120-tat",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v120.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v120.json",
+      "keys": [
+        "results",
+        "hybrid_multistep_train",
+        "hybrid_multistep_dev",
+        "new_review_worthwhile"
+      ],
+      "needs": [],
+      "ram": 256,
+      "max_threads": 1,
+      "seconds": 5,
+      "timeout": 30,
+      "priority": 89
+    },
+    {
+      "id": "v121-typed-37",
+      "script": "probe_tat_cells_v121.py",
+      "args": [
+        "--data",
+        "/tmp/vm120-tat",
+        "--seed",
+        "37",
+        "--arm",
+        "typed",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v121-typed-37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v121-typed-37/result.json",
+      "keys": [
+        "fitted",
+        "train",
+        "held",
+        "learned",
+        "lexical"
+      ],
+      "needs": [
+        "v120-tat-hybrid-source"
+      ],
+      "ram": 740,
+      "max_threads": 1,
+      "seconds": 12,
+      "timeout": 75,
+      "priority": 89,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v121-typed-37/resume.pt"
+    },
+    {
+      "id": "v121-typed-83",
+      "script": "probe_tat_cells_v121.py",
+      "args": [
+        "--data",
+        "/tmp/vm120-tat",
+        "--seed",
+        "83",
+        "--arm",
+        "typed",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v121-typed-83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v121-typed-83/result.json",
+      "keys": [
+        "fitted",
+        "train",
+        "held",
+        "learned",
+        "lexical"
+      ],
+      "needs": [
+        "v120-tat-hybrid-source"
+      ],
+      "ram": 740,
+      "max_threads": 1,
+      "seconds": 12,
+      "timeout": 75,
+      "priority": 89,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v121-typed-83/resume.pt"
+    },
+    {
+      "id": "v121-untyped-37",
+      "script": "probe_tat_cells_v121.py",
+      "args": [
+        "--data",
+        "/tmp/vm120-tat",
+        "--seed",
+        "37",
+        "--arm",
+        "untyped",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v121-untyped-37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v121-untyped-37/result.json",
+      "keys": [
+        "fitted",
+        "train",
+        "held",
+        "learned",
+        "lexical"
+      ],
+      "needs": [
+        "v120-tat-hybrid-source"
+      ],
+      "ram": 740,
+      "max_threads": 1,
+      "seconds": 12,
+      "timeout": 75,
+      "priority": 89,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v121-untyped-37/resume.pt"
+    },
+    {
+      "id": "v121-untyped-83",
+      "script": "probe_tat_cells_v121.py",
+      "args": [
+        "--data",
+        "/tmp/vm120-tat",
+        "--seed",
+        "83",
+        "--arm",
+        "untyped",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v121-untyped-83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v121-untyped-83/result.json",
+      "keys": [
+        "fitted",
+        "train",
+        "held",
+        "learned",
+        "lexical"
+      ],
+      "needs": [
+        "v120-tat-hybrid-source"
+      ],
+      "ram": 740,
+      "max_threads": 1,
+      "seconds": 12,
+      "timeout": 75,
+      "priority": 89,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v121-untyped-83/resume.pt"
     }
   ]
 }
