@@ -1,0 +1,13 @@
+# V336–V339: exact elementary-function interval proofs
+
+**Result:** centered residual bounds help carry proof through cancellation. They reduced the number of checked cells in a second formal source, but actual measured CPU time improved only slightly in a tiny diagnostic. No weights, fit, or main-branch changes.
+
+- **V336:** In the pinned [Flyspeck real-function examples](https://github.com/flyspeck/flyspeck/blob/32948714cdf06d700af2c993c9a92b7b551d7af5/formal_ineqs/examples_other.hl), exact rational residual bounds certified two introductory claims and one of three from the later, attribution-uncertain/MetiTarski diagnostic section. One later formula was out of grammar and one remained unresolved.
+- **V337:** Two arctangent approximation groups in the pinned [Flyspeck examples](https://github.com/flyspeck/flyspeck/blob/32948714cdf06d700af2c993c9a92b7b551d7af5/formal_ineqs/examples.hl). With identical per-component caps, direct intervals certified 0/6; midpoint value plus a rigorous interval derivative certified 6/6. Each group has two directed bounds and a closely related absolute-value bound; six claims are not six independent problems.
+- **V338:** The seven mathematics examples credited to Behzad Akbarpour in [NASA's pinned PVS interval examples](https://github.com/nasa/pvslib/blob/57763e379b807f275f8ef337464afce145d7affc/interval_arith/examples/interval_examples.pvs) both verified 7/7. Centered bounds used 51 checked cells vs 129 direct. The neighboring overlapping arctangent example and non-mathematical applications were excluded.
+- **V339:** In nine paired cold-cache, alternating-order, single-thread runs on the same seven obligations, both methods stayed 7/7. Median process CPU time was 8.81 ms centered vs 9.32 ms direct (about 5.5% lower), despite 60.5% fewer cells. Median expensive elementary cache misses were 39 vs 56. This narrow cost result is not a general speed claim or a fresh test.
+
+Proof evidence consists of rational Taylor/small-argument remainder bounds, checked derivative enclosures where used, strict positivity or nonstrict comparison as appropriate, and rechecked dyadic coverage. No external theorem prover, raw theorem republication, or imported checkpoint was used.
+
+## Next gate
+Qualify a separately authored elementary inequality or exact-real benchmark rather than learning to split these 13 related targets. Test safe method selection on a disjoint source with both centered wins and direct wins, fixed budgets, and CPU and fully verified claim count as co-primary outcomes. If no adequate real volume, use exact rational derivative sign/pole certificates on a fresh mathematical theory or explicitly report the corpus gap. No learned model fit on this diagnostic.

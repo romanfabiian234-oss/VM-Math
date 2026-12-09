@@ -1,0 +1,2 @@
+# Matched cancellation test
+Two attributed arctangent-approximation groups in one pinned file, three logically related target inequalities per group. Independently bound atan with exact alternating remainders after an addition identity. Compare plain exact interval calculation against the same interval plus a sound centered mean-value enclosure, each at most 255 cells/target component. Positive certificate requires replay of full interval coverage and exact comparisons. Targets within one group are not independent. No fit on this diagnostic.

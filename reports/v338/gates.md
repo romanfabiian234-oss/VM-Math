@@ -1,0 +1,2 @@
+# Held source-family transfer
+Seven specifically credited pure mathematics inequalities in pinned NASA PVS library interval_examples.pvs, one new authored group. Exclude the neighboring overlapping atan approximation, other imported benchmark cases and unrelated applications. Compare the same 63-cell limit, direct vs centered interval. Exact rational epsilons, strictly positive log arguments, derivatives and complete coverage replay. No copied source statements, fit, or full PVS proof-system replay.

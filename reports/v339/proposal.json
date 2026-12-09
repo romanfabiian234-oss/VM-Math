@@ -1,0 +1,31 @@
+{
+  "id": "v339-pvs-centered-actual-cpu-vs-cells",
+  "hypothesis": "A smaller exact proof tree need not reduce actual verified CPU time.",
+  "jobs": [
+    {
+      "id": "v339-pvs-centered-actual-cpu-vs-cells",
+      "script": "audit_pvs_interval_cost_v339.py",
+      "args": [
+        "--source",
+        "/tmp/vm338-pvs/interval_examples.pvs",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v339-pvs-centered-actual-cpu-vs-cells.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v339-pvs-centered-actual-cpu-vs-cells.json",
+      "keys": [
+        "medians",
+        "paired_repetitions",
+        "centered_cpu_ratio",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v338-pvs-independent-log-exp-interval-transfer"
+      ],
+      "ram": 350,
+      "max_threads": 1,
+      "seconds": 45,
+      "timeout": 170,
+      "priority": 100
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "v336-flyspeck-elementary-remainder-certificates",
+  "hypothesis": "Independent exact elementary remainder arithmetic can check original interval claims without external solvers.",
+  "jobs": [
+    {
+      "id": "v336-flyspeck-elementary-remainder-certificates",
+      "script": "audit_flyspeck_elementary_box_v336.py",
+      "args": [
+        "--source",
+        "/tmp/vm332-flyspeck/formal_ineqs/examples_other.hl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v336-flyspeck-elementary-remainder-certificates.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v336-flyspeck-elementary-remainder-certificates.json",
+      "keys": [
+        "counts",
+        "source_sha256",
+        "self_checks",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v335-fpbench-exact-polynomial-preflight-corrected"
+      ],
+      "ram": 350,
+      "max_threads": 1,
+      "seconds": 45,
+      "timeout": 155,
+      "priority": 100
+    }
+  ]
+}

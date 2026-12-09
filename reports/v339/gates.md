@@ -1,0 +1,2 @@
+# Frozen cost comparison, not new held data
+V338 showed 51 vs 129 cells. Does that imply lower actual compute? Nine paired repetitions on the same seven solved source obligations; alternate arm order, discard inherited elemental caches before each arm, include all certificate checks in single-thread CPU timing. Both arms must verify all seven on every pass. Compare paired median times and exact work counts, not seconds inferred from leaf totals. No model fit.

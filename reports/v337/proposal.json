@@ -1,0 +1,31 @@
+{
+  "id": "v337-flyspeck-atan-centered-remainder",
+  "hypothesis": "Centered derivative intervals reduce cancellation error in independently stated arctangent approximations.",
+  "jobs": [
+    {
+      "id": "v337-flyspeck-atan-centered-remainder",
+      "script": "audit_flyspeck_atan_centered_v337.py",
+      "args": [
+        "--source",
+        "/tmp/vm332-flyspeck/formal_ineqs/examples.hl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v337-flyspeck-atan-centered-remainder.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v337-flyspeck-atan-centered-remainder.json",
+      "keys": [
+        "counts",
+        "git_blob",
+        "self_checks",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v336-flyspeck-elementary-remainder-certificates"
+      ],
+      "ram": 350,
+      "max_threads": 1,
+      "seconds": 45,
+      "timeout": 170,
+      "priority": 100
+    }
+  ]
+}
