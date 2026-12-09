@@ -1,0 +1,1 @@
+V341 exited before writing a receipt because the second proposed weak reverse had the same direction in the source. Corrected V342 admits only the actual weak reverse. This also corrects the count in the V340 report.

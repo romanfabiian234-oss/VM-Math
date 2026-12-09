@@ -1,0 +1,29 @@
+{
+  "id": "v344-rocq-exact-midpoint-second-remainder",
+  "hypothesis": "An independently enclosed second derivative can reduce grinding in integration while preserving exact checkable tolerance.",
+  "jobs": [
+    {
+      "id": "v344-rocq-exact-midpoint-second-remainder",
+      "script": "audit_rocq_interval_quadrature_remainder_v344.py",
+      "args": [
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v344-rocq-exact-midpoint-second-remainder.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v344-rocq-exact-midpoint-second-remainder.json",
+      "keys": [
+        "first_passing_box_counts",
+        "median_cpu_ms",
+        "exact_both",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v343-rocq-interval-documented-integral-root"
+      ],
+      "ram": 370,
+      "max_threads": 1,
+      "seconds": 60,
+      "timeout": 190,
+      "priority": 100
+    }
+  ]
+}

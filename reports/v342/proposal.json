@@ -1,0 +1,31 @@
+{
+  "id": "v342-pvs-corrected-weak-reversal-scope",
+  "hypothesis": "Exactly one actual weak reverse in the authored group may admit bounded exact certificate and a strict rational witness.",
+  "jobs": [
+    {
+      "id": "v342-pvs-corrected-weak-reversal-scope",
+      "script": "audit_pvs_weak_reversal_bernstein_v342.py",
+      "args": [
+        "--source",
+        "/tmp/vm338-pvs/interval_examples4Q.pvs",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v342-pvs-corrected-weak-reversal-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v342-pvs-corrected-weak-reversal-scope.json",
+      "keys": [
+        "verified_pairs",
+        "anonymous_results",
+        "source_sha256",
+        "fit_admitted"
+      ],
+      "needs": [
+        "v340-pvs-matched-domain-witness-pairs"
+      ],
+      "ram": 370,
+      "max_threads": 1,
+      "seconds": 70,
+      "timeout": 180,
+      "priority": 100
+    }
+  ]
+}

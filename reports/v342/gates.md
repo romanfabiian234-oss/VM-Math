@@ -1,0 +1,1 @@
+V341 failed before producing a receipt: source inspection confirmed only Crespo2 is weakly reversed. Crespo1 and Crespo3 retain the comparison direction. V342 corrects only that source filter; exact Bernstein and strict witness gates and budgets stay unchanged.

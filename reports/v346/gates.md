@@ -1,0 +1,2 @@
+# Improper integral transfer
+Two source-stated Gaussian integrals from the same immutable QuadGK test file, distinct integrands but same analytical family and not two independent domains. Exact finite range midpoint intervals and explicit analytic omitted Gaussian-moment tail bounds, with original analytic reference and fixed tolerance 1/1000 defined by this audit. No source execution or original numerical library tolerance claim.

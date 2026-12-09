@@ -1,0 +1,2 @@
+# Matched calculus proof-cost diagnostic
+The same established V343 integral, not a fresh held test. Compare original exact rectangle enclosures to exact dyadic-outward midpoint quadrature using analytic second-derivative intervals. Each method must independently pass the original tolerance. Record first passing grid of 4..1024 dyadic boxes and CPU median across seven balanced-order cold-cache repetitions. No claim about mathematical reasoning, proof-assistant code replay or model training.
