@@ -5,6 +5,7 @@ RSS is observed, not hard-limited by this tool; reserve enough headroom.
 """
 import argparse
 from datetime import datetime
+from collections import Counter
 import fcntl
 import hashlib
 import json
@@ -280,6 +281,7 @@ def run_locked(a,storage,global_dir):
     cpu=max(1,len(os.sched_getaffinity(0))-1)
     runners={}
     blocked_since=None
+    frontier_status={}
     last_stop=storage/"last-idle.json"
     state_clock=read(last_stop) if last_stop.exists() else {}
     last_observed_finish=max((v.get("finished_unix") or 0 for v in data.values()),default=0)
@@ -288,7 +290,8 @@ def run_locked(a,storage,global_dir):
         moment=time.time()
         if event=="waiting_to_resume":
             atomic(last_stop,dict(reason=fields.get("reason"),since=last_observed_finish or moment,
-                                  observed_unix=moment))
+                                  observed_unix=moment,remaining=fields.get("pending"),
+                                  frontier_counts=fields.get("frontier_counts")))
         print(json.dumps(dict(event=event,time_unix=moment,**fields)),flush=True)
 
     def finish(key,success,rc=None):
@@ -333,7 +336,9 @@ def run_locked(a,storage,global_dir):
                 if state["status"]!="pending":
                     continue
                 statuses=[data[k]["status"] for k in j["needs"]]
-                if "skipped" in statuses:
+                if "failed" in statuses:
+                    reason="upstream_failed"
+                elif "skipped" in statuses:
                     reason="upstream_branch_skipped"
                 elif all(x=="complete" for x in statuses) and outcome(j) is False:
                     reason="outcome_not_selected"
@@ -407,7 +412,8 @@ def run_locked(a,storage,global_dir):
         if frontier and time.monotonic()-begin<a.start_window_s:
             from research_frontier import admit
             try:
-                added=admit(read(frontier),registry,data,jobs,read,checksum)
+                frontier_status={}
+                added=admit(read(frontier),registry,data,jobs,read,checksum,dispositions=frontier_status)
                 if added:
                     proposed=combined(a.manifest,registry+added)
                     if any(k not in proposed or checksum(proposed[k])!=v["spec"] for k,v in data.items()):
@@ -492,8 +498,10 @@ def run_locked(a,storage,global_dir):
         pending=[k for k,v in data.items() if v["status"]=="pending"]
         if not active:
             if not pending or time.monotonic()-begin>=a.start_window_s:
-                emit("waiting_to_resume",pending=len(pending),
+                counts=Counter(frontier_status.values())
+                emit("waiting_to_resume",pending=len(pending),frontier_counts=dict(counts),
                      reason=("session_window" if time.monotonic()-begin>=a.start_window_s
+                             else "planning_receipt_unavailable" if counts["receipt_unavailable"]
                              else "research_frontier_exhausted" if frontier else "queue_drained"))
                 break
             free=available_disk_mib(storage)

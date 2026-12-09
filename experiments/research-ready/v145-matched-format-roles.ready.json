@@ -1,0 +1,127 @@
+{
+  "hypothesis": "Test mention-level supervision before multiplying formatted answers.",
+  "id": "v145-matched-format-roles",
+  "jobs": [
+    {
+      "args": [
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v145-role-global-37/result.json",
+        "--mode",
+        "fit",
+        "--arm",
+        "global",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v145-role-global-37/result.json",
+      "id": "v145-role-global-37",
+      "keys": [
+        "examples",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v143-format-held"
+      ],
+      "priority": 91,
+      "ram": 620,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v145-role-global-37/resume.pt",
+      "script": "train_format_role_v145.py",
+      "seconds": 10,
+      "timeout": 75
+    },
+    {
+      "args": [
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v145-role-global-83/result.json",
+        "--mode",
+        "fit",
+        "--arm",
+        "global",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v145-role-global-83/result.json",
+      "id": "v145-role-global-83",
+      "keys": [
+        "examples",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v143-format-held"
+      ],
+      "priority": 91,
+      "ram": 620,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v145-role-global-83/resume.pt",
+      "script": "train_format_role_v145.py",
+      "seconds": 10,
+      "timeout": 75
+    },
+    {
+      "args": [
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v145-role-mention-37/result.json",
+        "--mode",
+        "fit",
+        "--arm",
+        "mention",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v145-role-mention-37/result.json",
+      "id": "v145-role-mention-37",
+      "keys": [
+        "examples",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v143-format-held"
+      ],
+      "priority": 91,
+      "ram": 620,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v145-role-mention-37/resume.pt",
+      "script": "train_format_role_v145.py",
+      "seconds": 10,
+      "timeout": 75
+    },
+    {
+      "args": [
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v145-role-mention-83/result.json",
+        "--mode",
+        "fit",
+        "--arm",
+        "mention",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v145-role-mention-83/result.json",
+      "id": "v145-role-mention-83",
+      "keys": [
+        "examples",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v143-format-held"
+      ],
+      "priority": 91,
+      "ram": 620,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v145-role-mention-83/resume.pt",
+      "script": "train_format_role_v145.py",
+      "seconds": 10,
+      "timeout": 75
+    }
+  ],
+  "ready_unix": 1796789741.6131804
+}

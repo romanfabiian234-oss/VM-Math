@@ -1270,6 +1270,221 @@
           "priority": 90
         }
       ]
+    },
+    {
+      "id": "v146-role-held-evaluate",
+      "lane": "grounded-role",
+      "priority": 20,
+      "hypothesis": "Read held roles only after the four weights freeze.",
+      "after": [
+        "v145-role-global-37",
+        "v145-role-global-83",
+        "v145-role-mention-37",
+        "v145-role-mention-83"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v145-role-global-37",
+            "examples"
+          ],
+          "minimum": 100
+        },
+        {
+          "left": [
+            "v145-role-global-83",
+            "examples"
+          ],
+          "minimum": 100
+        },
+        {
+          "left": [
+            "v145-role-mention-37",
+            "examples"
+          ],
+          "minimum": 100
+        },
+        {
+          "left": [
+            "v145-role-mention-83",
+            "examples"
+          ],
+          "minimum": 100
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v146-role-held",
+          "script": "train_format_role_v145.py",
+          "args": [
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v146-role-held.json",
+            "--mode",
+            "eval"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v146-role-held.json",
+          "keys": [
+            "results",
+            "pairs",
+            "minimum_gain"
+          ],
+          "needs": [
+            "v145-role-global-37",
+            "v145-role-global-83",
+            "v145-role-mention-37",
+            "v145-role-mention-83"
+          ],
+          "ram": 620,
+          "max_threads": 1,
+          "seconds": 10,
+          "timeout": 75,
+          "priority": 91
+        }
+      ]
+    },
+    {
+      "id": "v147-role-diagnosis-true",
+      "lane": "grounded-role",
+      "priority": 20,
+      "hypothesis": "Quantify remaining role attribution failures before trying raw text.",
+      "after": [
+        "v146-role-held"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v146-role-held",
+            "minimum_gain"
+          ],
+          "minimum": 10
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v147-role-errors-true",
+          "script": "train_format_role_v145.py",
+          "args": [
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v147-role-errors-true.json",
+            "--mode",
+            "diag"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v147-role-errors-true.json",
+          "keys": [
+            "results",
+            "scope"
+          ],
+          "needs": [
+            "v146-role-held"
+          ],
+          "ram": 620,
+          "max_threads": 1,
+          "seconds": 10,
+          "timeout": 75,
+          "priority": 91
+        }
+      ]
+    },
+    {
+      "id": "v147-role-diagnosis-false",
+      "lane": "grounded-role",
+      "priority": 20,
+      "hypothesis": "Quantify remaining role attribution failures before trying raw text.",
+      "after": [
+        "v146-role-held"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v146-role-held",
+            "minimum_gain"
+          ],
+          "minimum": 10
+        }
+      ],
+      "accept_pass": false,
+      "jobs": [
+        {
+          "id": "v147-role-errors-false",
+          "script": "train_format_role_v145.py",
+          "args": [
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v147-role-errors-false.json",
+            "--mode",
+            "diag"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v147-role-errors-false.json",
+          "keys": [
+            "results",
+            "scope"
+          ],
+          "needs": [
+            "v146-role-held"
+          ],
+          "ram": 620,
+          "max_threads": 1,
+          "seconds": 10,
+          "timeout": 75,
+          "priority": 91
+        }
+      ]
+    },
+    {
+      "id": "v148-recover-test-coverage-with-held-raw-stress",
+      "lane": "grounded-role",
+      "priority": 18,
+      "after": [
+        "v146-role-held"
+      ],
+      "terminal_failure": {
+        "job": "v139-optuna-held-comparison",
+        "exit": 1
+      },
+      "checks": [
+        {
+          "left": [
+            "v146-role-held",
+            "minimum_gain"
+          ],
+          "minimum": 10
+        }
+      ],
+      "accept_pass": true,
+      "hypothesis": "Recover from the observed missing mixed-class natural holdout using a new, clearly scoped raw instruction stress diagnostic, not a natural benchmark replacement.",
+      "jobs": [
+        {
+          "id": "v148-frozen-raw-role",
+          "script": "audit_raw_format_roles_v148.py",
+          "args": [
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v148-frozen-raw-role.json"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v148-frozen-raw-role.json",
+          "keys": [
+            "results",
+            "pairs",
+            "scope"
+          ],
+          "needs": [
+            "v146-role-held"
+          ],
+          "max_threads": 1,
+          "ram": 570,
+          "seconds": 7,
+          "timeout": 47,
+          "priority": 88
+        }
+      ]
     }
   ]
 }

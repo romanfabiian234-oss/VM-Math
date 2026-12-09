@@ -1,0 +1,6 @@
+{"event": "policy", "time_unix": 1796789773.635063, "max_heavy": 2, "logical_cpu_budget": 8, "reserve_mib": 1536, "disk_reserve_mib": 192}
+{"event": "series_admitted", "time_unix": 1796789773.644982, "series": "v148-recover-test-coverage-with-held-raw-stress", "evidence": [{"kind": "terminal_failure", "job": "v139-optuna-held-comparison", "exit": 1, "passed": true}, {"value": 24, "passed": true, "receipt": "406313e72dea68ebf7ca269e8d0443e6fbca4cae4d6576a5c39b66069d6cbf64"}], "added": ["v148-frozen-raw-role"]}
+{"event": "start", "time_unix": 1796789773.647764, "job": "v148-frozen-raw-role", "threads": 1, "mem_available_mib": 7987, "heavy": 1, "observed_idle_s": 21.73016047477722, "previous_stop_reason": "disk_reserve"}
+{"event": "complete", "time_unix": 1796789775.7638686, "job": "v148-frozen-raw-role", "peak_rss_mib": 208, "threads": 1}
+{"event": "waiting_to_resume", "time_unix": 1796789775.7698684, "pending": 0, "frontier_counts": {"already_admitted": 17, "threshold_not_met": 5}, "reason": "research_frontier_exhausted"}
+{"event": "leave", "time_unix": 1796789775.7727067, "counts": {"pending": 0, "running": 0, "complete": 75, "failed": 4, "skipped": 1}}
