@@ -1919,6 +1919,52 @@
           "priority": 92
         }
       ]
+    },
+    {
+      "id": "v158-provenance-gap",
+      "lane": "conditional-language",
+      "priority": 20,
+      "hypothesis": "Localize explicit-vs-unsupported gaps without changing held cases.",
+      "after": [
+        "v157-provenance-held"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v157-provenance-held",
+            "gap"
+          ],
+          "minimum": 24
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v158-provenance-gap",
+          "script": "conditional_provenance_v157.py",
+          "args": [
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v158-provenance-gap.json",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111",
+            "--mode",
+            "diag"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v158-provenance-gap.json",
+          "keys": [
+            "explicit",
+            "unsupported"
+          ],
+          "needs": [
+            "v157-provenance-held"
+          ],
+          "ram": 650,
+          "max_threads": 1,
+          "seconds": 10,
+          "timeout": 80,
+          "priority": 92
+        }
+      ]
     }
   ]
 }
