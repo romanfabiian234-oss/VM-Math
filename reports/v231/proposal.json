@@ -1,0 +1,147 @@
+{
+  "id": "v231-v232-cd-true-event-scope",
+  "hypothesis": "Human-negated verb selection benefits from conditioning on the shared known cue compared with a matched global readout and nearest verb.",
+  "jobs": [
+    {
+      "id": "v231-cd-scope",
+      "script": "audit_cd_negated_event_v231.py",
+      "args": [
+        "--root",
+        "/tmp/vm231-cdsco",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v231-cd-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v231-cd-scope.json",
+      "keys": [
+        "admitted",
+        "splits"
+      ],
+      "needs": [],
+      "ram": 65,
+      "max_threads": 1,
+      "seconds": 2,
+      "timeout": 30,
+      "priority": 95
+    },
+    {
+      "id": "v232-cd-cue-73",
+      "script": "train_cd_event_pointer_v232.py",
+      "args": [
+        "--root",
+        "/tmp/vm231-cdsco",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v231-cd-scope.json",
+        "--seed",
+        "73",
+        "--arm",
+        "cue",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v232-cd-cue-73.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v232-cd-cue-73.json",
+      "keys": [
+        "stats",
+        "weight_sha256",
+        "seals"
+      ],
+      "needs": [
+        "v231-cd-scope"
+      ],
+      "ram": 520,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 150,
+      "priority": 95
+    },
+    {
+      "id": "v232-cd-pool-73",
+      "script": "train_cd_event_pointer_v232.py",
+      "args": [
+        "--root",
+        "/tmp/vm231-cdsco",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v231-cd-scope.json",
+        "--seed",
+        "73",
+        "--arm",
+        "pool",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v232-cd-pool-73.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v232-cd-pool-73.json",
+      "keys": [
+        "stats",
+        "weight_sha256",
+        "seals"
+      ],
+      "needs": [
+        "v231-cd-scope"
+      ],
+      "ram": 520,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 150,
+      "priority": 95
+    },
+    {
+      "id": "v232-cd-cue-97",
+      "script": "train_cd_event_pointer_v232.py",
+      "args": [
+        "--root",
+        "/tmp/vm231-cdsco",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v231-cd-scope.json",
+        "--seed",
+        "97",
+        "--arm",
+        "cue",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v232-cd-cue-97.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v232-cd-cue-97.json",
+      "keys": [
+        "stats",
+        "weight_sha256",
+        "seals"
+      ],
+      "needs": [
+        "v231-cd-scope"
+      ],
+      "ram": 520,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 150,
+      "priority": 95
+    },
+    {
+      "id": "v232-cd-pool-97",
+      "script": "train_cd_event_pointer_v232.py",
+      "args": [
+        "--root",
+        "/tmp/vm231-cdsco",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v231-cd-scope.json",
+        "--seed",
+        "97",
+        "--arm",
+        "pool",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v232-cd-pool-97.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v232-cd-pool-97.json",
+      "keys": [
+        "stats",
+        "weight_sha256",
+        "seals"
+      ],
+      "needs": [
+        "v231-cd-scope"
+      ],
+      "ram": 520,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 150,
+      "priority": 95
+    }
+  ]
+}
