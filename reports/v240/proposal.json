@@ -1,0 +1,30 @@
+{
+  "id": "v240-drop-human-quantitative-negation",
+  "hypothesis": "Author arithmetic contrast set has exact source-aligned numeric questions changing solely by a negation cue.",
+  "jobs": [
+    {
+      "id": "v240-drop-contrast",
+      "script": "audit_drop_human_negation_v240.py",
+      "args": [
+        "--contrast",
+        "/tmp/vm240-drop/contrasts.json",
+        "--drop",
+        "/tmp/vm240-drop/original.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v240-drop-contrast.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v240-drop-contrast.json",
+      "keys": [
+        "counts",
+        "admitted",
+        "seal"
+      ],
+      "needs": [],
+      "ram": 85,
+      "max_threads": 1,
+      "seconds": 6,
+      "timeout": 40,
+      "priority": 96
+    }
+  ]
+}

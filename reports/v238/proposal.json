@@ -1,0 +1,147 @@
+{
+  "id": "v238-v239-scone-pair-relation",
+  "hypothesis": "Training-only relation loss helps singleton inference generalize across negation scope and lexical held-out groups.",
+  "jobs": [
+    {
+      "id": "v238-scone-six-official",
+      "script": "audit_scone_official_six_v238.py",
+      "args": [
+        "--root",
+        "/tmp/vm237-scone",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v238-scone-six-official.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v238-scone-six-official.json",
+      "keys": [
+        "admitted",
+        "splits"
+      ],
+      "needs": [],
+      "ram": 80,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 35,
+      "priority": 100
+    },
+    {
+      "id": "v239-scone-independent-43",
+      "script": "train_scone_relation_v239.py",
+      "args": [
+        "--root",
+        "/tmp/vm237-scone",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v238-scone-six-official.json",
+        "--arm",
+        "independent",
+        "--seed",
+        "43",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v239-scone-independent-43.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v239-scone-independent-43.json",
+      "keys": [
+        "metrics",
+        "weight_sha256",
+        "seals"
+      ],
+      "needs": [
+        "v238-scone-six-official"
+      ],
+      "ram": 550,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 150,
+      "priority": 100
+    },
+    {
+      "id": "v239-scone-relation-43",
+      "script": "train_scone_relation_v239.py",
+      "args": [
+        "--root",
+        "/tmp/vm237-scone",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v238-scone-six-official.json",
+        "--arm",
+        "relation",
+        "--seed",
+        "43",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v239-scone-relation-43.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v239-scone-relation-43.json",
+      "keys": [
+        "metrics",
+        "weight_sha256",
+        "seals"
+      ],
+      "needs": [
+        "v238-scone-six-official"
+      ],
+      "ram": 550,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 150,
+      "priority": 100
+    },
+    {
+      "id": "v239-scone-independent-79",
+      "script": "train_scone_relation_v239.py",
+      "args": [
+        "--root",
+        "/tmp/vm237-scone",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v238-scone-six-official.json",
+        "--arm",
+        "independent",
+        "--seed",
+        "79",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v239-scone-independent-79.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v239-scone-independent-79.json",
+      "keys": [
+        "metrics",
+        "weight_sha256",
+        "seals"
+      ],
+      "needs": [
+        "v238-scone-six-official"
+      ],
+      "ram": 550,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 150,
+      "priority": 100
+    },
+    {
+      "id": "v239-scone-relation-79",
+      "script": "train_scone_relation_v239.py",
+      "args": [
+        "--root",
+        "/tmp/vm237-scone",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v238-scone-six-official.json",
+        "--arm",
+        "relation",
+        "--seed",
+        "79",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v239-scone-relation-79.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v239-scone-relation-79.json",
+      "keys": [
+        "metrics",
+        "weight_sha256",
+        "seals"
+      ],
+      "needs": [
+        "v238-scone-six-official"
+      ],
+      "ram": 550,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 150,
+      "priority": 100
+    }
+  ]
+}
