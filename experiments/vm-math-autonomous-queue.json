@@ -199,6 +199,153 @@
       "script": "neural_context_sequence_v112.py",
       "seconds": 45,
       "timeout": 220
+    },
+    {
+      "args": [
+        "--seed",
+        "37",
+        "--arm",
+        "ordered",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v112-37-ordered",
+        "--panel",
+        "../vm-math-neural-state/v112-blind/fixture.json",
+        "--seal",
+        "37bebdc89019dc6054a666f9a48d962829e69f3d2e20a6570fc0a3e8001587e8"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v112-37-ordered/blind.json",
+      "id": "v112-blind-37-ordered",
+      "keys": [
+        "config",
+        "metrics",
+        "fixture_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v112-fit-37-ordered"
+      ],
+      "priority": 34,
+      "ram": 480,
+      "script": "neural_context_sequence_v112.py",
+      "seconds": 4,
+      "timeout": 45
+    },
+    {
+      "args": [
+        "--seed",
+        "37",
+        "--arm",
+        "scrambled",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v112-37-scrambled",
+        "--panel",
+        "../vm-math-neural-state/v112-blind/fixture.json",
+        "--seal",
+        "37bebdc89019dc6054a666f9a48d962829e69f3d2e20a6570fc0a3e8001587e8"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v112-37-scrambled/blind.json",
+      "id": "v112-blind-37-scrambled",
+      "keys": [
+        "config",
+        "metrics",
+        "fixture_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v112-fit-37-scrambled"
+      ],
+      "priority": 34,
+      "ram": 480,
+      "script": "neural_context_sequence_v112.py",
+      "seconds": 4,
+      "timeout": 45
+    },
+    {
+      "args": [
+        "--seed",
+        "83",
+        "--arm",
+        "ordered",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v112-83-ordered",
+        "--panel",
+        "../vm-math-neural-state/v112-blind/fixture.json",
+        "--seal",
+        "37bebdc89019dc6054a666f9a48d962829e69f3d2e20a6570fc0a3e8001587e8"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v112-83-ordered/blind.json",
+      "id": "v112-blind-83-ordered",
+      "keys": [
+        "config",
+        "metrics",
+        "fixture_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v112-fit-83-ordered"
+      ],
+      "priority": 34,
+      "ram": 480,
+      "script": "neural_context_sequence_v112.py",
+      "seconds": 4,
+      "timeout": 45
+    },
+    {
+      "args": [
+        "--seed",
+        "83",
+        "--arm",
+        "scrambled",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v112-83-scrambled",
+        "--panel",
+        "../vm-math-neural-state/v112-blind/fixture.json",
+        "--seal",
+        "37bebdc89019dc6054a666f9a48d962829e69f3d2e20a6570fc0a3e8001587e8"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v112-83-scrambled/blind.json",
+      "id": "v112-blind-83-scrambled",
+      "keys": [
+        "config",
+        "metrics",
+        "fixture_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v112-fit-83-scrambled"
+      ],
+      "priority": 34,
+      "ram": 480,
+      "script": "neural_context_sequence_v112.py",
+      "seconds": 4,
+      "timeout": 45
+    },
+    {
+      "args": [
+        "--queue",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v112-diagnostic"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v112-diagnostic/result.json",
+      "id": "v112-synthetic-diagnostic",
+      "keys": [
+        "metrics",
+        "fixture_sha256",
+        "scope"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v112-blind-37-ordered",
+        "v112-blind-37-scrambled",
+        "v112-blind-83-ordered",
+        "v112-blind-83-scrambled"
+      ],
+      "priority": 33,
+      "ram": 520,
+      "script": "audit_context_sequence_v112.py",
+      "seconds": 6,
+      "timeout": 45
     }
   ]
 }
