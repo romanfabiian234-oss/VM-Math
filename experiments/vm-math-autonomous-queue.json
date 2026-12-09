@@ -923,6 +923,126 @@
       "timeout": 75,
       "priority": 89,
       "resume_path": "../vm-math-neural-state/autonomy-v111/v121-untyped-83/resume.pt"
+    },
+    {
+      "id": "v123-plan-f0-37",
+      "script": "train_tat_plan_v123.py",
+      "args": [
+        "--train",
+        "/tmp/vm120-tat/train.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v123-plan-f0-37",
+        "--fold",
+        "0",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v123-plan-f0-37/result.json",
+      "keys": [
+        "fit",
+        "held",
+        "results",
+        "weights_sha256"
+      ],
+      "needs": [
+        "v120-tat-hybrid-source"
+      ],
+      "max_threads": 1,
+      "ram": 700,
+      "seconds": 40,
+      "timeout": 120,
+      "priority": 95,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v123-plan-f0-37/resume.pt"
+    },
+    {
+      "id": "v123-plan-f0-83",
+      "script": "train_tat_plan_v123.py",
+      "args": [
+        "--train",
+        "/tmp/vm120-tat/train.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v123-plan-f0-83",
+        "--fold",
+        "0",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v123-plan-f0-83/result.json",
+      "keys": [
+        "fit",
+        "held",
+        "results",
+        "weights_sha256"
+      ],
+      "needs": [
+        "v120-tat-hybrid-source"
+      ],
+      "max_threads": 1,
+      "ram": 700,
+      "seconds": 40,
+      "timeout": 120,
+      "priority": 95,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v123-plan-f0-83/resume.pt"
+    },
+    {
+      "id": "v124-plan-f0-37",
+      "script": "train_tat_plan_v124.py",
+      "args": [
+        "--train",
+        "/tmp/vm120-tat/train.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v124-plan-f0-37",
+        "--fold",
+        "0",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v124-plan-f0-37/result.json",
+      "keys": [
+        "fit",
+        "held",
+        "results",
+        "weights_sha256"
+      ],
+      "needs": [
+        "v120-tat-hybrid-source"
+      ],
+      "max_threads": 1,
+      "ram": 700,
+      "seconds": 40,
+      "timeout": 120,
+      "priority": 95,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v124-plan-f0-37/resume.pt"
+    },
+    {
+      "id": "v124-plan-f0-83",
+      "script": "train_tat_plan_v124.py",
+      "args": [
+        "--train",
+        "/tmp/vm120-tat/train.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v124-plan-f0-83",
+        "--fold",
+        "0",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v124-plan-f0-83/result.json",
+      "keys": [
+        "fit",
+        "held",
+        "results",
+        "weights_sha256"
+      ],
+      "needs": [
+        "v120-tat-hybrid-source"
+      ],
+      "max_threads": 1,
+      "ram": 700,
+      "seconds": 40,
+      "timeout": 120,
+      "priority": 95,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v124-plan-f0-83/resume.pt"
     }
   ]
 }

@@ -237,6 +237,105 @@
           "priority": 90
         }
       ]
+    },
+    {
+      "id": "v124-confirm-fold1",
+      "lane": "structured-math",
+      "priority": 15,
+      "after": [
+        "v124-plan-f0-37",
+        "v124-plan-f0-83"
+      ],
+      "accept_pass": true,
+      "hypothesis": "Replicate full-answer gain on another fixed table fold with fresh weights.",
+      "checks": [
+        {
+          "left": [
+            "v124-plan-f0-37",
+            "results.learned.answer"
+          ],
+          "right": [
+            "v124-plan-f0-37",
+            "results.lexical.answer"
+          ],
+          "minimum": 3
+        },
+        {
+          "left": [
+            "v124-plan-f0-83",
+            "results.learned.answer"
+          ],
+          "right": [
+            "v124-plan-f0-83",
+            "results.lexical.answer"
+          ],
+          "minimum": 3
+        }
+      ],
+      "jobs": [
+        {
+          "id": "v124-plan-f1-37",
+          "script": "train_tat_plan_v124.py",
+          "args": [
+            "--train",
+            "/tmp/vm120-tat/train.json",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v124-plan-f1-37",
+            "--fold",
+            "1",
+            "--seed",
+            "37"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v124-plan-f1-37/result.json",
+          "keys": [
+            "fit",
+            "held",
+            "results",
+            "weights_sha256"
+          ],
+          "needs": [
+            "v124-plan-f0-37",
+            "v124-plan-f0-83"
+          ],
+          "max_threads": 1,
+          "ram": 700,
+          "seconds": 40,
+          "timeout": 120,
+          "priority": 95,
+          "resume_path": "../vm-math-neural-state/autonomy-v111/v124-plan-f1-37/resume.pt"
+        },
+        {
+          "id": "v124-plan-f1-83",
+          "script": "train_tat_plan_v124.py",
+          "args": [
+            "--train",
+            "/tmp/vm120-tat/train.json",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v124-plan-f1-83",
+            "--fold",
+            "1",
+            "--seed",
+            "83"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v124-plan-f1-83/result.json",
+          "keys": [
+            "fit",
+            "held",
+            "results",
+            "weights_sha256"
+          ],
+          "needs": [
+            "v124-plan-f0-37",
+            "v124-plan-f0-83"
+          ],
+          "max_threads": 1,
+          "ram": 700,
+          "seconds": 40,
+          "timeout": 120,
+          "priority": 95,
+          "resume_path": "../vm-math-neural-state/autonomy-v111/v124-plan-f1-83/resume.pt"
+        }
+      ]
     }
   ]
 }
