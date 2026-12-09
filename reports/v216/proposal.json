@@ -1,0 +1,40 @@
+{
+  "id": "v216-dmath-three-action-scope",
+  "hypothesis": "A new DMath depth-three holdout supports comparing true branches and chains.",
+  "jobs": [
+    {
+      "id": "v216-dmath-three-action",
+      "script": "audit_dmath_three_action_v216.py",
+      "args": [
+        "--train",
+        "/tmp/vm-dmath-149a740-train.json",
+        "--test",
+        "/tmp/vm-dmath-149a740-test.json",
+        "--gsm-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--gsm-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--asdiv",
+        "/tmp/vm-asdiv-pinned-55790.xml",
+        "--svamp",
+        "/tmp/vm-svamp-official-78e727.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v216-dmath-three-action.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v216-dmath-three-action.json",
+      "keys": [
+        "admitted",
+        "splits",
+        "source_sha256"
+      ],
+      "needs": [
+        "v215-dmath-unused-inputs"
+      ],
+      "ram": 450,
+      "max_threads": 1,
+      "seconds": 7,
+      "timeout": 110,
+      "priority": 95
+    }
+  ]
+}
