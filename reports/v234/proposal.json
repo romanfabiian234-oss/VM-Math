@@ -1,0 +1,33 @@
+{
+  "id": "v234-frozen-tie-scope-arithmetic",
+  "hypothesis": "Trained scope selection survives distance-matched transfer and supports two literal arithmetic counts.",
+  "jobs": [
+    {
+      "id": "v234-tied-scope",
+      "script": "eval_cd_arithmetic_denotation_v234.py",
+      "args": [
+        "--weights",
+        "reports/v232",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v234-tied-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v234-tied-scope.json",
+      "keys": [
+        "groups",
+        "gate",
+        "metrics"
+      ],
+      "needs": [
+        "v232-cd-cue-73",
+        "v232-cd-cue-97",
+        "v232-cd-pool-73",
+        "v232-cd-pool-97"
+      ],
+      "ram": 450,
+      "max_threads": 1,
+      "seconds": 8,
+      "timeout": 40,
+      "priority": 95
+    }
+  ]
+}

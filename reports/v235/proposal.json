@@ -1,0 +1,147 @@
+{
+  "id": "v235-v236-condaqa-human-alternatives",
+  "hypothesis": "Passage ordering helps answer both answers to independently authored QA under human negation scope switches, beating token-only matched capacity.",
+  "jobs": [
+    {
+      "id": "v235-condaqa-reversal",
+      "script": "audit_condaqa_reversal_v235.py",
+      "args": [
+        "--root",
+        "/tmp/vm235-condaqa",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v235-condaqa-reversal.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v235-condaqa-reversal.json",
+      "keys": [
+        "admitted",
+        "summary"
+      ],
+      "needs": [],
+      "ram": 180,
+      "max_threads": 1,
+      "seconds": 5,
+      "timeout": 40,
+      "priority": 100
+    },
+    {
+      "id": "v236-condaqa-ordered-53",
+      "script": "train_condaqa_context_v236.py",
+      "args": [
+        "--root",
+        "/tmp/vm235-condaqa",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v235-condaqa-reversal.json",
+        "--arm",
+        "ordered",
+        "--seed",
+        "53",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v236-condaqa-ordered-53.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v236-condaqa-ordered-53.json",
+      "keys": [
+        "test",
+        "weight_sha256",
+        "seals"
+      ],
+      "needs": [
+        "v235-condaqa-reversal"
+      ],
+      "ram": 490,
+      "max_threads": 1,
+      "seconds": 26,
+      "timeout": 180,
+      "priority": 100
+    },
+    {
+      "id": "v236-condaqa-bag-53",
+      "script": "train_condaqa_context_v236.py",
+      "args": [
+        "--root",
+        "/tmp/vm235-condaqa",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v235-condaqa-reversal.json",
+        "--arm",
+        "bag",
+        "--seed",
+        "53",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v236-condaqa-bag-53.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v236-condaqa-bag-53.json",
+      "keys": [
+        "test",
+        "weight_sha256",
+        "seals"
+      ],
+      "needs": [
+        "v235-condaqa-reversal"
+      ],
+      "ram": 490,
+      "max_threads": 1,
+      "seconds": 26,
+      "timeout": 180,
+      "priority": 100
+    },
+    {
+      "id": "v236-condaqa-ordered-97",
+      "script": "train_condaqa_context_v236.py",
+      "args": [
+        "--root",
+        "/tmp/vm235-condaqa",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v235-condaqa-reversal.json",
+        "--arm",
+        "ordered",
+        "--seed",
+        "97",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v236-condaqa-ordered-97.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v236-condaqa-ordered-97.json",
+      "keys": [
+        "test",
+        "weight_sha256",
+        "seals"
+      ],
+      "needs": [
+        "v235-condaqa-reversal"
+      ],
+      "ram": 490,
+      "max_threads": 1,
+      "seconds": 26,
+      "timeout": 180,
+      "priority": 100
+    },
+    {
+      "id": "v236-condaqa-bag-97",
+      "script": "train_condaqa_context_v236.py",
+      "args": [
+        "--root",
+        "/tmp/vm235-condaqa",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v235-condaqa-reversal.json",
+        "--arm",
+        "bag",
+        "--seed",
+        "97",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v236-condaqa-bag-97.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v236-condaqa-bag-97.json",
+      "keys": [
+        "test",
+        "weight_sha256",
+        "seals"
+      ],
+      "needs": [
+        "v235-condaqa-reversal"
+      ],
+      "ram": 490,
+      "max_threads": 1,
+      "seconds": 26,
+      "timeout": 180,
+      "priority": 100
+    }
+  ]
+}
