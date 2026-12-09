@@ -1,0 +1,30 @@
+{
+  "id": "v189-train-only-direction-signal",
+  "hypothesis": "Audit natural direction supervision, explicitly separating ordered roles from gold unordered cell selection.",
+  "jobs": [
+    {
+      "id": "v189-tabmwp-orientation-coverage",
+      "script": "audit_tabmwp_orientation_scope_v189.py",
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v189-tabmwp-orientation-coverage.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v189-tabmwp-orientation-coverage.json",
+      "keys": [
+        "counts",
+        "admission",
+        "cue_counts"
+      ],
+      "needs": [
+        "v188-multihiertt-ordered-screen"
+      ],
+      "ram": 350,
+      "max_threads": 1,
+      "seconds": 8,
+      "timeout": 70,
+      "priority": 96
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "v188-independent-multihiertt-admission",
+  "hypothesis": "Qualify a fully visible source-independent directional subtraction panel without oracle table selection.",
+  "jobs": [
+    {
+      "id": "v188-multihiertt-ordered-screen",
+      "script": "audit_multihiertt_ordered_v188.py",
+      "args": [
+        "--source",
+        "/tmp/vm-multihiertt-f18473d-dev.json",
+        "--training-source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v188-multihiertt-ordered-screen.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v188-multihiertt-ordered-screen.json",
+      "keys": [
+        "eligible",
+        "admit",
+        "reasons"
+      ],
+      "needs": [
+        "v187-tabmwp-question-feature-diagnostic"
+      ],
+      "ram": 520,
+      "max_threads": 1,
+      "seconds": 10,
+      "timeout": 90,
+      "priority": 96
+    }
+  ]
+}
