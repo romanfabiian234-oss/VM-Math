@@ -1,0 +1,93 @@
+{
+  "cases": [
+    {
+      "certificate": "x\u22600 before simplifying",
+      "id": "removable_zero_disallowed",
+      "ordinary_real_roots": 0,
+      "package_regression_region_count": 1,
+      "scope": "x+0/x on [-1,1]"
+    },
+    {
+      "certificate": "exclude \u00b11; x=-1 is numerator zero only after dropping domain",
+      "id": "double_reciprocal",
+      "ordinary_real_roots": 0,
+      "package_regression_region_count": 2,
+      "scope": "1/((1/(1+x))*(1-x)) on [-10,10]"
+    },
+    {
+      "certificate": "multiplicities [3,1,4,3]; repeated does not mean multiple distinct roots per box",
+      "id": "factorized_multiplicity",
+      "ordinary_real_roots": 4,
+      "package_regression_region_count": 4,
+      "scope": "product on [-5,5]"
+    },
+    {
+      "certificate": "root at 0, curvature is everywhere positive",
+      "id": "strict_convex_tangent",
+      "ordinary_real_roots": 1,
+      "package_regression_region_count": null,
+      "scope": "exp(x)-x-1 on [-5,5]"
+    },
+    {
+      "certificate": "positive-domain slice",
+      "id": "partial_log_domain",
+      "ordinary_real_roots": 1,
+      "package_regression_region_count": 1,
+      "scope": "log on [-100,2]"
+    },
+    {
+      "certificate": "no real points in domain",
+      "id": "empty_log_domain",
+      "ordinary_real_roots": 0,
+      "package_regression_region_count": 0,
+      "scope": "log on [-100,-1]"
+    },
+    {
+      "certificate": "roots \u00b1sqrt(8), not commented \u00b16",
+      "id": "sqrt_symmetric",
+      "ordinary_real_roots": 2,
+      "package_regression_region_count": 2,
+      "scope": "sqrt(x\u00b2-4)-2 on [-20,20]"
+    },
+    {
+      "certificate": "positive root only",
+      "id": "sqrt_positive",
+      "ordinary_real_roots": 1,
+      "package_regression_region_count": 1,
+      "scope": "sqrt(x\u00b2-4)-2 on [0,20]"
+    },
+    {
+      "certificate": "no admissible x\u00b2\u22654",
+      "id": "sqrt_empty_domain",
+      "ordinary_real_roots": 0,
+      "package_regression_region_count": 0,
+      "scope": "sqrt(x\u00b2-4)-2 on [-1,1]"
+    },
+    {
+      "certificate": "x=1 satisfies exact expression, x=0 undefined",
+      "id": "rational_hole_and_true_root",
+      "ordinary_real_roots": 1,
+      "package_regression_region_count": 2,
+      "scope": "x\u00b2/x-1 on [-2,2]"
+    },
+    {
+      "certificate": "1/x>0 for each finite x",
+      "id": "limit_not_a_point",
+      "ordinary_real_roots": 0,
+      "package_regression_region_count": null,
+      "scope": "1/x on [1,+\u221e)"
+    },
+    {
+      "certificate": "x=0 in first branch; x\u22651 gives x\u00b2\u22651",
+      "id": "branch_error_not_root",
+      "ordinary_real_roots": 1,
+      "package_regression_region_count": 2,
+      "scope": "x if x<1 else x\u00b2, on [-10,10]"
+    }
+  ],
+  "comment_conflicts": 1,
+  "exact_diagnostics": 12,
+  "fit_admitted": false,
+  "git_blob": "c0b9c931ce5346731d7728989a8033adcd0fa40a",
+  "known_region_count_disagrees": 4
+}
