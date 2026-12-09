@@ -1,0 +1,33 @@
+{
+  "hypothesis": "Use a frozen known-set oracle solely to attribute direction failure versus candidate recovery.",
+  "id": "v193-orientation-frozen-oracle",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v193-tabmwp-orientation-bound.json",
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--admission",
+        "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v193-tabmwp-orientation-bound.json",
+      "id": "v193-tabmwp-orientation-bound",
+      "keys": [
+        "results",
+        "follow_on",
+        "rows"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v192-tabmwp-reversal-eval"
+      ],
+      "priority": 95,
+      "ram": 600,
+      "script": "audit_tabmwp_reversal_v193.py",
+      "seconds": 14,
+      "timeout": 90
+    }
+  ],
+  "ready_unix": 1796799760.9969404
+}

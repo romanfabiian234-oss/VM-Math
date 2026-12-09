@@ -1,0 +1,165 @@
+{
+  "id": "v191-order-role-factorization",
+  "hypothesis": "Test disentangled pair selection and direction vs matched ordered pointers on controlled reversals and natural held tables.",
+  "jobs": [
+    {
+      "id": "v191-direct-307",
+      "script": "train_tabmwp_reversal_v191.py",
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--admission",
+        "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json",
+        "--mode",
+        "fit",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v191-direct-307/result.json",
+        "--arm",
+        "direct",
+        "--seed",
+        "307"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v191-direct-307/result.json",
+      "keys": [
+        "cfg",
+        "weights_sha",
+        "checkpoint_sha"
+      ],
+      "needs": [
+        "v190-tabmwp-signed-scope"
+      ],
+      "ram": 800,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 125,
+      "priority": 95
+    },
+    {
+      "id": "v191-direct-509",
+      "script": "train_tabmwp_reversal_v191.py",
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--admission",
+        "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json",
+        "--mode",
+        "fit",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v191-direct-509/result.json",
+        "--arm",
+        "direct",
+        "--seed",
+        "509"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v191-direct-509/result.json",
+      "keys": [
+        "cfg",
+        "weights_sha",
+        "checkpoint_sha"
+      ],
+      "needs": [
+        "v190-tabmwp-signed-scope"
+      ],
+      "ram": 800,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 125,
+      "priority": 95
+    },
+    {
+      "id": "v191-factor-307",
+      "script": "train_tabmwp_reversal_v191.py",
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--admission",
+        "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json",
+        "--mode",
+        "fit",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v191-factor-307/result.json",
+        "--arm",
+        "factor",
+        "--seed",
+        "307"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v191-factor-307/result.json",
+      "keys": [
+        "cfg",
+        "weights_sha",
+        "checkpoint_sha"
+      ],
+      "needs": [
+        "v190-tabmwp-signed-scope"
+      ],
+      "ram": 800,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 125,
+      "priority": 95
+    },
+    {
+      "id": "v191-factor-509",
+      "script": "train_tabmwp_reversal_v191.py",
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--admission",
+        "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json",
+        "--mode",
+        "fit",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v191-factor-509/result.json",
+        "--arm",
+        "factor",
+        "--seed",
+        "509"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v191-factor-509/result.json",
+      "keys": [
+        "cfg",
+        "weights_sha",
+        "checkpoint_sha"
+      ],
+      "needs": [
+        "v190-tabmwp-signed-scope"
+      ],
+      "ram": 800,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 125,
+      "priority": 95
+    },
+    {
+      "id": "v192-tabmwp-reversal-eval",
+      "script": "train_tabmwp_reversal_v191.py",
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--admission",
+        "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json",
+        "--mode",
+        "eval",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v192-tabmwp-reversal-eval.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v192-tabmwp-reversal-eval.json",
+      "keys": [
+        "results",
+        "advance",
+        "group_deltas"
+      ],
+      "needs": [
+        "v191-direct-307",
+        "v191-direct-509",
+        "v191-factor-307",
+        "v191-factor-509"
+      ],
+      "ram": 800,
+      "max_threads": 1,
+      "seconds": 25,
+      "timeout": 125,
+      "priority": 95
+    }
+  ]
+}

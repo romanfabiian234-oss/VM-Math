@@ -1,0 +1,176 @@
+{
+  "hypothesis": "Test whether preserving local before-after words improves direction on different authored families.",
+  "id": "v195-matched-relative-token-sides",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--train-seal",
+        "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json",
+        "--dev-seal",
+        "../vm-math-neural-state/autonomy-v111/v194-tabmwp-relative-token-scope.json",
+        "--mode",
+        "fit",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v195-bag-307/result.json",
+        "--arm",
+        "bag",
+        "--seed",
+        "307"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v195-bag-307/result.json",
+      "id": "v195-bag-307",
+      "keys": [
+        "cfg",
+        "weights_sha",
+        "checkpoint_sha"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v194-tabmwp-relative-token-scope"
+      ],
+      "priority": 95,
+      "ram": 810,
+      "script": "train_tabmwp_prepost_v195.py",
+      "seconds": 28,
+      "timeout": 145
+    },
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--train-seal",
+        "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json",
+        "--dev-seal",
+        "../vm-math-neural-state/autonomy-v111/v194-tabmwp-relative-token-scope.json",
+        "--mode",
+        "fit",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v195-bag-509/result.json",
+        "--arm",
+        "bag",
+        "--seed",
+        "509"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v195-bag-509/result.json",
+      "id": "v195-bag-509",
+      "keys": [
+        "cfg",
+        "weights_sha",
+        "checkpoint_sha"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v194-tabmwp-relative-token-scope"
+      ],
+      "priority": 95,
+      "ram": 810,
+      "script": "train_tabmwp_prepost_v195.py",
+      "seconds": 28,
+      "timeout": 145
+    },
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--train-seal",
+        "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json",
+        "--dev-seal",
+        "../vm-math-neural-state/autonomy-v111/v194-tabmwp-relative-token-scope.json",
+        "--mode",
+        "fit",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v195-split-307/result.json",
+        "--arm",
+        "split",
+        "--seed",
+        "307"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v195-split-307/result.json",
+      "id": "v195-split-307",
+      "keys": [
+        "cfg",
+        "weights_sha",
+        "checkpoint_sha"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v194-tabmwp-relative-token-scope"
+      ],
+      "priority": 95,
+      "ram": 810,
+      "script": "train_tabmwp_prepost_v195.py",
+      "seconds": 28,
+      "timeout": 145
+    },
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--train-seal",
+        "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json",
+        "--dev-seal",
+        "../vm-math-neural-state/autonomy-v111/v194-tabmwp-relative-token-scope.json",
+        "--mode",
+        "fit",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v195-split-509/result.json",
+        "--arm",
+        "split",
+        "--seed",
+        "509"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v195-split-509/result.json",
+      "id": "v195-split-509",
+      "keys": [
+        "cfg",
+        "weights_sha",
+        "checkpoint_sha"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v194-tabmwp-relative-token-scope"
+      ],
+      "priority": 95,
+      "ram": 810,
+      "script": "train_tabmwp_prepost_v195.py",
+      "seconds": 28,
+      "timeout": 145
+    },
+    {
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--train-seal",
+        "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json",
+        "--dev-seal",
+        "../vm-math-neural-state/autonomy-v111/v194-tabmwp-relative-token-scope.json",
+        "--mode",
+        "eval",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v196-relative-token-held.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v196-relative-token-held.json",
+      "id": "v196-relative-token-held",
+      "keys": [
+        "results",
+        "advance",
+        "group_deltas"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v195-bag-307",
+        "v195-bag-509",
+        "v195-split-307",
+        "v195-split-509"
+      ],
+      "priority": 95,
+      "ram": 810,
+      "script": "train_tabmwp_prepost_v195.py",
+      "seconds": 28,
+      "timeout": 145
+    }
+  ],
+  "ready_unix": 1796799821.3734272
+}

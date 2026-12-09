@@ -1,0 +1,30 @@
+{
+  "id": "v190-qualified-signed-role-contrasts",
+  "hypothesis": "Isolate orientation changes without changing either the table or the order of entity names.",
+  "jobs": [
+    {
+      "id": "v190-tabmwp-signed-scope",
+      "script": "tabmwp_reversal_v190.py",
+      "args": [
+        "--source",
+        "/tmp/vm-tabmwp-5a1a522",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v190-tabmwp-signed-scope.json",
+      "keys": [
+        "result",
+        "admitted",
+        "gate"
+      ],
+      "needs": [
+        "v189-tabmwp-orientation-coverage"
+      ],
+      "ram": 450,
+      "max_threads": 1,
+      "seconds": 10,
+      "timeout": 85,
+      "priority": 96
+    }
+  ]
+}
