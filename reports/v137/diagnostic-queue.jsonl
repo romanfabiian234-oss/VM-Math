@@ -1,0 +1,8 @@
+{"event": "policy", "time_unix": 1796788090.160482, "max_heavy": 2, "logical_cpu_budget": 8, "reserve_mib": 1536, "disk_reserve_mib": 192}
+{"event": "start", "time_unix": 1796788090.1648366, "job": "v139-optuna-secondary-diagnostic", "threads": 1, "mem_available_mib": 8003, "heavy": 1, "ready_proposal": "v139-secondary-scale-audit", "ready_to_start_s": 0.06076407432556152, "observed_idle_s": 24.787293434143066, "previous_stop_reason": "research_frontier_exhausted"}
+{"event": "complete", "time_unix": 1796788092.981844, "job": "v139-optuna-secondary-diagnostic", "peak_rss_mib": 233, "threads": 1}
+{"event": "series_admitted", "time_unix": 1796788092.993907, "series": "v140-scale-stress-false", "evidence": [{"value": 0, "passed": false, "receipt": "2db9706a4bfe8bc0d2ac316c1f792b30f06845c968b3ee42e7a690c2bcb813ae"}], "added": ["v140-selected-scale-stress-random"]}
+{"event": "start", "time_unix": 1796788092.9972425, "job": "v140-selected-scale-stress-random", "threads": 1, "mem_available_mib": 7915, "heavy": 1, "observed_idle_s": 0.013296127319335938}
+{"event": "complete", "time_unix": 1796788094.7615461, "job": "v140-selected-scale-stress-random", "peak_rss_mib": 211, "threads": 1}
+{"event": "waiting_to_resume", "time_unix": 1796788094.7664163, "pending": 0, "reason": "research_frontier_exhausted"}
+{"event": "leave", "time_unix": 1796788094.772541, "counts": {"pending": 0, "running": 0, "complete": 61, "failed": 4, "skipped": 1}}

@@ -1,0 +1,15 @@
+{"event": "policy", "time_unix": 1796788052.6840746, "max_heavy": 2, "logical_cpu_budget": 8, "reserve_mib": 1536, "disk_reserve_mib": 192}
+{"event": "start", "time_unix": 1796788052.6882968, "job": "v137-random-wave1", "threads": 1, "mem_available_mib": 8063, "heavy": 1, "ready_proposal": "v137-optuna-capability-pilot", "ready_to_start_s": 0.09745216369628906, "observed_idle_s": 731.9101798534393, "previous_stop_reason": "research_frontier_exhausted"}
+{"event": "start", "time_unix": 1796788052.6904817, "job": "v137-tpe-wave1", "threads": 1, "mem_available_mib": 8063, "heavy": 2, "ready_proposal": "v137-optuna-capability-pilot", "ready_to_start_s": 0.09972405433654785}
+{"event": "complete", "time_unix": 1796788057.6051362, "job": "v137-random-wave1", "peak_rss_mib": 282, "threads": 1}
+{"event": "complete", "time_unix": 1796788058.313718, "job": "v137-tpe-wave1", "peak_rss_mib": 320, "threads": 1}
+{"event": "series_admitted", "time_unix": 1796788058.3228922, "series": "v138-restore-search", "evidence": [{"value": 6, "passed": true, "receipt": "7143bb07e03891a13dc0ade933c4af324aa7eba5d114af15699a1621b05fdadb"}, {"value": 6, "passed": true, "receipt": "930b04afb7d376fc0138d99a4b5be5b07c5869c420c5b12e183e47a869623b2d"}], "added": ["v137-random-wave2", "v137-tpe-wave2"]}
+{"event": "start", "time_unix": 1796788058.3255315, "job": "v137-random-wave2", "threads": 1, "mem_available_mib": 7854, "heavy": 1, "observed_idle_s": 0.010177373886108398}
+{"event": "start", "time_unix": 1796788058.3277137, "job": "v137-tpe-wave2", "threads": 1, "mem_available_mib": 7854, "heavy": 2}
+{"event": "complete", "time_unix": 1796788062.1934164, "job": "v137-random-wave2", "peak_rss_mib": 283, "threads": 1}
+{"event": "complete", "time_unix": 1796788062.8983383, "job": "v137-tpe-wave2", "peak_rss_mib": 322, "threads": 1}
+{"event": "series_admitted", "time_unix": 1796788062.9077647, "series": "v139-open-held", "evidence": [{"value": 12, "passed": true, "receipt": "8ed5e37f714d2cf90e37415ed8a1a86a8ed6de30bcce88b6509d993976ded7ed"}, {"value": 12, "passed": true, "receipt": "005294d9d03e4bcaf204535b638a3a98ed4cb04bbba4e937be92f9894300b8f2"}], "added": ["v139-optuna-held-comparison"]}
+{"event": "start", "time_unix": 1796788062.9108007, "job": "v139-optuna-held-comparison", "threads": 1, "mem_available_mib": 7791, "heavy": 1, "observed_idle_s": 0.010326385498046875}
+{"event": "failed", "time_unix": 1796788065.37578, "job": "v139-optuna-held-comparison", "exit": 1}
+{"event": "waiting_to_resume", "time_unix": 1796788065.3805947, "pending": 0, "reason": "research_frontier_exhausted"}
+{"event": "leave", "time_unix": 1796788065.383137, "counts": {"pending": 0, "running": 0, "complete": 59, "failed": 4, "skipped": 1}}

@@ -1,0 +1,33 @@
+{
+  "hypothesis": "Record failed independent-cohort counts and compare two frozen winners without relaxing promotion criteria.",
+  "id": "v139-secondary-scale-audit",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm120-tat",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v137-comparison/result.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v137-comparison/result.json",
+      "id": "v139-optuna-secondary-diagnostic",
+      "keys": [
+        "results",
+        "choose_tpe"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v137-random-wave2",
+        "v137-tpe-wave2"
+      ],
+      "priority": 91,
+      "ram": 500,
+      "script": "audit_optuna_fallback_v139.py",
+      "seconds": 9,
+      "timeout": 45
+    }
+  ],
+  "ready_unix": 1796788090.1023052
+}

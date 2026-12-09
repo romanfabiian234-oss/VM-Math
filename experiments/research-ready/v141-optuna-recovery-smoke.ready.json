@@ -1,0 +1,33 @@
+{
+  "hypothesis": "Confirm a killed stage actually resumes a neural update checkpoint, not only a completed trial count.",
+  "id": "v141-optuna-recovery-smoke",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm120-tat",
+        "--dep",
+        "/tmp/vm137-optuna",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v141-optuna-kill-recover.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v141-optuna-kill-recover.json",
+      "id": "v141-optuna-kill-recover",
+      "keys": [
+        "killed_return",
+        "resumed_step",
+        "completed_study_trials"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v140-selected-scale-stress-random"
+      ],
+      "priority": 65,
+      "ram": 800,
+      "script": "test_optuna_process_recovery_v141.py",
+      "seconds": 20,
+      "timeout": 110
+    }
+  ],
+  "ready_unix": 1796788108.2016354
+}

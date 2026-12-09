@@ -1,0 +1,71 @@
+{
+  "hypothesis": "Compare search algorithms before adding tuning complexity to VM-Math.",
+  "id": "v137-optuna-capability-pilot",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "/tmp/vm120-tat",
+        "--arm",
+        "random",
+        "--dep",
+        "/tmp/vm137-optuna",
+        "--limit",
+        "6",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v137-optuna-random/wave1.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v137-optuna-random/wave1.json",
+      "id": "v137-random-wave1",
+      "keys": [
+        "complete_trials",
+        "restored_trials",
+        "best",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v136-benchmark-scale-convention"
+      ],
+      "priority": 95,
+      "ram": 850,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v137-optuna-random/resume.json",
+      "script": "optuna_scale_study_v137.py",
+      "seconds": 30,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--source",
+        "/tmp/vm120-tat",
+        "--arm",
+        "tpe",
+        "--dep",
+        "/tmp/vm137-optuna",
+        "--limit",
+        "6",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v137-optuna-tpe/wave1.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v137-optuna-tpe/wave1.json",
+      "id": "v137-tpe-wave1",
+      "keys": [
+        "complete_trials",
+        "restored_trials",
+        "best",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v136-benchmark-scale-convention"
+      ],
+      "priority": 95,
+      "ram": 850,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v137-optuna-tpe/resume.json",
+      "script": "optuna_scale_study_v137.py",
+      "seconds": 30,
+      "timeout": 120
+    }
+  ],
+  "ready_unix": 1796788052.5892062
+}

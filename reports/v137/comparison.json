@@ -1,0 +1,93 @@
+{
+  "choose_tpe": 0,
+  "held_rows": 405,
+  "results": {
+    "random": {
+      "best": {
+        "params": {
+          "decay": 0.0,
+          "percent_weight": 1.0,
+          "rate": 0.003,
+          "width": 12
+        },
+        "restored_at_step": 0,
+        "score": {
+          "balanced_accuracy": 0.9698082506656647,
+          "direct": 384,
+          "percent": 198,
+          "total_direct": 387,
+          "total_percent": 209
+        },
+        "slot": 7,
+        "steps": 115,
+        "trial_wall_s": 0.055123516998719424,
+        "weights_sha256": "5779b034997f8fdeb019be23fdb26e192e655df4b4195eebf732697a44ae4bd6"
+      },
+      "cpu_seconds": 3.929015461,
+      "dev": {
+        "balanced_accuracy": 0.9597921967506409,
+        "direct": 272,
+        "percent": 118,
+        "total_direct": 281,
+        "total_percent": 124
+      },
+      "optuna_completed": null,
+      "process_wall_seconds": 4.128834160990664,
+      "restored": 6,
+      "trials": 12,
+      "tuning": {
+        "balanced_accuracy": 0.9698082506656647,
+        "direct": 384,
+        "percent": 198,
+        "total_direct": 387,
+        "total_percent": 209
+      }
+    },
+    "tpe": {
+      "best": {
+        "params": {
+          "decay": 0.0,
+          "percent_weight": 1.0,
+          "rate": 0.003,
+          "width": 12
+        },
+        "restored_at_step": 0,
+        "score": {
+          "balanced_accuracy": 0.9698082506656647,
+          "direct": 384,
+          "percent": 198,
+          "total_direct": 387,
+          "total_percent": 209
+        },
+        "slot": 7,
+        "steps": 115,
+        "trial_wall_s": 0.056533627008320764,
+        "weights_sha256": "5779b034997f8fdeb019be23fdb26e192e655df4b4195eebf732697a44ae4bd6"
+      },
+      "cpu_seconds": 4.826175394,
+      "dev": {
+        "balanced_accuracy": 0.9597921967506409,
+        "direct": 272,
+        "percent": 118,
+        "total_direct": 281,
+        "total_percent": 124
+      },
+      "optuna_completed": 12,
+      "process_wall_seconds": 5.1090711150172865,
+      "restored": 6,
+      "trials": 12,
+      "tuning": {
+        "balanced_accuracy": 0.9698082506656647,
+        "direct": 384,
+        "percent": 198,
+        "total_direct": 387,
+        "total_percent": 209
+      }
+    }
+  },
+  "scope": "secondary original DEV was used in prior research but not fit/search for these weights; no alteration of failed strict held gate",
+  "strict_test_eligible": {
+    "0": 376,
+    "1": 0
+  }
+}
