@@ -1,0 +1,51 @@
+{
+  "id": "v249-v250-author-math-reference-sources",
+  "hypothesis": "Author benchmarks contain independent explicit math contrast supervision or sufficient label-grounded changes.",
+  "jobs": [
+    {
+      "id": "v249-mamo-reference-scope",
+      "script": "audit_mamo_reference_scope_v249.py",
+      "args": [
+        "--root",
+        "/tmp/vm249-mamo",
+        "--nl",
+        "/tmp/vm246-nl4opt",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v249-mamo-reference-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v249-mamo-reference-scope.json",
+      "keys": [
+        "admitted",
+        "splits"
+      ],
+      "needs": [],
+      "ram": 100,
+      "max_threads": 1,
+      "seconds": 6,
+      "timeout": 45,
+      "priority": 100
+    },
+    {
+      "id": "v250-equate-quantity-scope",
+      "script": "audit_equate_single_flip_v250.py",
+      "args": [
+        "--root",
+        "/tmp/vm250-equate",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v250-equate-quantity-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v250-equate-quantity-scope.json",
+      "keys": [
+        "natural_admitted",
+        "synthetic_admitted",
+        "splits"
+      ],
+      "needs": [],
+      "ram": 100,
+      "max_threads": 1,
+      "seconds": 6,
+      "timeout": 45,
+      "priority": 100
+    }
+  ]
+}

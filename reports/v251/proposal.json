@@ -1,0 +1,158 @@
+{
+  "id": "v251-v252-equate-integral-plans",
+  "hypothesis": "A scratch neural operator selector transfers across numeric formatting and authored arithmetic wording with exact answer and confusion metrics.",
+  "jobs": [
+    {
+      "id": "v251-equate-integral-scope",
+      "script": "audit_equate_integral_arithmetic_v251.py",
+      "args": [
+        "--root",
+        "/tmp/vm250-equate",
+        "--overlap",
+        "/tmp/vm241-amwp",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v251-equate-integral-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v251-equate-integral-scope.json",
+      "keys": [
+        "counts",
+        "admitted",
+        "seal"
+      ],
+      "needs": [],
+      "ram": 80,
+      "max_threads": 1,
+      "seconds": 5,
+      "timeout": 90,
+      "priority": 100
+    },
+    {
+      "id": "v252-equate-ordered-57",
+      "script": "train_equate_plan_v252.py",
+      "args": [
+        "--root",
+        "/tmp/vm250-equate",
+        "--overlap",
+        "/tmp/vm241-amwp",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v251-equate-integral-scope.json",
+        "--arm",
+        "ordered",
+        "--seed",
+        "57",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v252-equate-ordered-57.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v252-equate-ordered-57.json",
+      "keys": [
+        "metrics",
+        "weight_sha",
+        "held_seal"
+      ],
+      "needs": [
+        "v251-equate-integral-scope"
+      ],
+      "ram": 460,
+      "max_threads": 1,
+      "seconds": 14,
+      "timeout": 90,
+      "priority": 100
+    },
+    {
+      "id": "v252-equate-sorted-57",
+      "script": "train_equate_plan_v252.py",
+      "args": [
+        "--root",
+        "/tmp/vm250-equate",
+        "--overlap",
+        "/tmp/vm241-amwp",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v251-equate-integral-scope.json",
+        "--arm",
+        "sorted",
+        "--seed",
+        "57",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v252-equate-sorted-57.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v252-equate-sorted-57.json",
+      "keys": [
+        "metrics",
+        "weight_sha",
+        "held_seal"
+      ],
+      "needs": [
+        "v251-equate-integral-scope"
+      ],
+      "ram": 460,
+      "max_threads": 1,
+      "seconds": 14,
+      "timeout": 90,
+      "priority": 100
+    },
+    {
+      "id": "v252-equate-ordered-89",
+      "script": "train_equate_plan_v252.py",
+      "args": [
+        "--root",
+        "/tmp/vm250-equate",
+        "--overlap",
+        "/tmp/vm241-amwp",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v251-equate-integral-scope.json",
+        "--arm",
+        "ordered",
+        "--seed",
+        "89",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v252-equate-ordered-89.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v252-equate-ordered-89.json",
+      "keys": [
+        "metrics",
+        "weight_sha",
+        "held_seal"
+      ],
+      "needs": [
+        "v251-equate-integral-scope"
+      ],
+      "ram": 460,
+      "max_threads": 1,
+      "seconds": 14,
+      "timeout": 90,
+      "priority": 100
+    },
+    {
+      "id": "v252-equate-sorted-89",
+      "script": "train_equate_plan_v252.py",
+      "args": [
+        "--root",
+        "/tmp/vm250-equate",
+        "--overlap",
+        "/tmp/vm241-amwp",
+        "--scope",
+        "../vm-math-neural-state/recovery-v226/v251-equate-integral-scope.json",
+        "--arm",
+        "sorted",
+        "--seed",
+        "89",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v252-equate-sorted-89.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v252-equate-sorted-89.json",
+      "keys": [
+        "metrics",
+        "weight_sha",
+        "held_seal"
+      ],
+      "needs": [
+        "v251-equate-integral-scope"
+      ],
+      "ram": 460,
+      "max_threads": 1,
+      "seconds": 14,
+      "timeout": 90,
+      "priority": 100
+    }
+  ]
+}
