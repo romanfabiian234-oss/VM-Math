@@ -1,0 +1,56 @@
+[
+  {
+    "evidence": [
+      {
+        "passed": true,
+        "receipt": "af2bc5493a28f837d02c0923533554974af89b504e356f1e1273ef8304b6929d",
+        "value": 18
+      },
+      {
+        "passed": true,
+        "receipt": "9f1299efc8ebe29d831d195fe585237816822c4cd8b1b5c07e96d4976c60e910",
+        "value": 14
+      }
+    ],
+    "hypothesis": "The K16 gain of at least five exact support pairs per seed transfers to new context.",
+    "jobs": [
+      {
+        "args": [
+          "--mode",
+          "replicate",
+          "--prior",
+          "/tmp/vm113-hotpot",
+          "--dev",
+          "/tmp/vm115-hotpot",
+          "--out",
+          "../vm-math-neural-state/autonomy-v111/v118-replicate",
+          "--fresh",
+          "/tmp/vm118-hotpot",
+          "--state",
+          "../vm-math-neural-state/autonomy-v111"
+        ],
+        "expected": "../vm-math-neural-state/autonomy-v111/v118-replicate/result.json",
+        "id": "v118-replicate",
+        "keys": [
+          "results",
+          "mode",
+          "source"
+        ],
+        "max_threads": 1,
+        "needs": [
+          "v117-k8-s37",
+          "v117-k8-s83",
+          "v117-k16-s37",
+          "v117-k16-s83"
+        ],
+        "priority": 90,
+        "ram": 640,
+        "script": "probe_support_frontier.py",
+        "seconds": 15,
+        "timeout": 100
+      }
+    ],
+    "lane": "natural-evidence",
+    "series": "v118-replicate"
+  }
+]

@@ -16,5 +16,5 @@ if ! flock -n 9; then
 fi
 # Use a directory outside the repository to keep private telemetry off GitHub.
 suffix="$(date -u +%Y%m%dT%H%M%SZ)-$$"
-"$python" experiment_queue.py experiments/vm-math-autonomous-queue.json --state "$state" --max-heavy 2 \
+"$python" experiment_queue.py experiments/vm-math-autonomous-queue.json --state "$state" --frontier experiments/vm-math-research-frontier.json --max-heavy 2 \
   --start-window-s 600 --reserve-mib 1536 --disk-reserve-mib 192 | tee "$state/events-$suffix.jsonl"

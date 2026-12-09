@@ -548,6 +548,134 @@
       "script": "audit_hotpot_shortlist_headroom_v116.py",
       "seconds": 6,
       "timeout": 40
+    },
+    {
+      "id": "v117-k8-s37",
+      "script": "probe_support_frontier.py",
+      "args": [
+        "--mode",
+        "fit",
+        "--prior",
+        "/tmp/vm113-hotpot",
+        "--dev",
+        "/tmp/vm115-hotpot",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v117-k8-s37",
+        "--k",
+        "8",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v117-k8-s37/result.json",
+      "keys": [
+        "exact",
+        "total",
+        "oracle",
+        "weights_sha256"
+      ],
+      "needs": [],
+      "max_threads": 1,
+      "ram": 640,
+      "seconds": 15,
+      "timeout": 100,
+      "priority": 90,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v117-k8-s37/resume.pt"
+    },
+    {
+      "id": "v117-k8-s83",
+      "script": "probe_support_frontier.py",
+      "args": [
+        "--mode",
+        "fit",
+        "--prior",
+        "/tmp/vm113-hotpot",
+        "--dev",
+        "/tmp/vm115-hotpot",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v117-k8-s83",
+        "--k",
+        "8",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v117-k8-s83/result.json",
+      "keys": [
+        "exact",
+        "total",
+        "oracle",
+        "weights_sha256"
+      ],
+      "needs": [],
+      "max_threads": 1,
+      "ram": 640,
+      "seconds": 15,
+      "timeout": 100,
+      "priority": 90,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v117-k8-s83/resume.pt"
+    },
+    {
+      "id": "v117-k16-s37",
+      "script": "probe_support_frontier.py",
+      "args": [
+        "--mode",
+        "fit",
+        "--prior",
+        "/tmp/vm113-hotpot",
+        "--dev",
+        "/tmp/vm115-hotpot",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v117-k16-s37",
+        "--k",
+        "16",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v117-k16-s37/result.json",
+      "keys": [
+        "exact",
+        "total",
+        "oracle",
+        "weights_sha256"
+      ],
+      "needs": [],
+      "max_threads": 1,
+      "ram": 640,
+      "seconds": 15,
+      "timeout": 100,
+      "priority": 90,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v117-k16-s37/resume.pt"
+    },
+    {
+      "id": "v117-k16-s83",
+      "script": "probe_support_frontier.py",
+      "args": [
+        "--mode",
+        "fit",
+        "--prior",
+        "/tmp/vm113-hotpot",
+        "--dev",
+        "/tmp/vm115-hotpot",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v117-k16-s83",
+        "--k",
+        "16",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v117-k16-s83/result.json",
+      "keys": [
+        "exact",
+        "total",
+        "oracle",
+        "weights_sha256"
+      ],
+      "needs": [],
+      "max_threads": 1,
+      "ram": 640,
+      "seconds": 15,
+      "timeout": 100,
+      "priority": 90,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v117-k16-s83/resume.pt"
     }
   ]
 }

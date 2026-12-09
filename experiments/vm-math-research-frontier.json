@@ -1,0 +1,152 @@
+{
+  "series": [
+    {
+      "id": "v118-replicate",
+      "lane": "natural-evidence",
+      "priority": 10,
+      "hypothesis": "The K16 gain of at least five exact support pairs per seed transfers to new context.",
+      "after": [
+        "v117-k8-s37",
+        "v117-k8-s83",
+        "v117-k16-s37",
+        "v117-k16-s83"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v117-k16-s37",
+            "exact"
+          ],
+          "right": [
+            "v117-k8-s37",
+            "exact"
+          ],
+          "minimum": 5
+        },
+        {
+          "left": [
+            "v117-k16-s83",
+            "exact"
+          ],
+          "right": [
+            "v117-k8-s83",
+            "exact"
+          ],
+          "minimum": 5
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v118-replicate",
+          "script": "probe_support_frontier.py",
+          "args": [
+            "--mode",
+            "replicate",
+            "--prior",
+            "/tmp/vm113-hotpot",
+            "--dev",
+            "/tmp/vm115-hotpot",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v118-replicate",
+            "--fresh",
+            "/tmp/vm118-hotpot",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v118-replicate/result.json",
+          "keys": [
+            "results",
+            "mode",
+            "source"
+          ],
+          "needs": [
+            "v117-k8-s37",
+            "v117-k8-s83",
+            "v117-k16-s37",
+            "v117-k16-s83"
+          ],
+          "max_threads": 1,
+          "ram": 640,
+          "seconds": 15,
+          "timeout": 100,
+          "priority": 90
+        }
+      ]
+    },
+    {
+      "id": "v118-diagnose",
+      "lane": "natural-evidence",
+      "priority": 9,
+      "hypothesis": "Reachable support may grow despite a ranking bottleneck; measure oracle vs frozen ranking before further training.",
+      "after": [
+        "v117-k8-s37",
+        "v117-k8-s83",
+        "v117-k16-s37",
+        "v117-k16-s83"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v117-k16-s37",
+            "exact"
+          ],
+          "right": [
+            "v117-k8-s37",
+            "exact"
+          ],
+          "minimum": 5
+        },
+        {
+          "left": [
+            "v117-k16-s83",
+            "exact"
+          ],
+          "right": [
+            "v117-k8-s83",
+            "exact"
+          ],
+          "minimum": 5
+        }
+      ],
+      "accept_pass": false,
+      "jobs": [
+        {
+          "id": "v118-diagnose",
+          "script": "probe_support_frontier.py",
+          "args": [
+            "--mode",
+            "diagnose",
+            "--prior",
+            "/tmp/vm113-hotpot",
+            "--dev",
+            "/tmp/vm115-hotpot",
+            "--out",
+            "../vm-math-neural-state/autonomy-v111/v118-diagnose",
+            "--fresh",
+            "/tmp/vm118-hotpot",
+            "--state",
+            "../vm-math-neural-state/autonomy-v111"
+          ],
+          "expected": "../vm-math-neural-state/autonomy-v111/v118-diagnose/result.json",
+          "keys": [
+            "results",
+            "mode",
+            "source"
+          ],
+          "needs": [
+            "v117-k8-s37",
+            "v117-k8-s83",
+            "v117-k16-s37",
+            "v117-k16-s83"
+          ],
+          "max_threads": 1,
+          "ram": 640,
+          "seconds": 15,
+          "timeout": 100,
+          "priority": 90
+        }
+      ]
+    }
+  ]
+}

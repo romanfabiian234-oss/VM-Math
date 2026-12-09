@@ -242,7 +242,12 @@ def run_locked(a,storage,global_dir):
                               free_mib=free,disk_reserve_mib=disk_reserve)),flush=True)
         return
     stamp=manifest_signature(a.manifest)
-    jobs=clean_jobs(read(a.manifest))
+    frontier=getattr(a,"frontier",None)
+    registry_file=storage/"frontier.json"
+    registry=read(registry_file) if registry_file.exists() else []
+    def combined(base, decisions):
+        return clean_jobs({"jobs":read(base)["jobs"]+[j for d in decisions for j in d["jobs"]]})
+    jobs=combined(a.manifest,registry)
     policy=deadline_policy(storage)
     current=storage/"queue.json"
     data=read(current) if current.exists() else {}
@@ -324,7 +329,7 @@ def run_locked(a,storage,global_dir):
             try:
                 if latest is None:
                     raise ValueError("manifest is unavailable")
-                amended=clean_jobs(read(a.manifest))
+                amended=combined(a.manifest,registry)
                 if not set(jobs)<=set(amended) or any(checksum(amended[k])!=x["spec"] for k,x in data.items()):
                     raise ValueError("queue already running; only append work with new IDs")
             except (OSError, ValueError, KeyError, TypeError) as exc:
@@ -372,6 +377,26 @@ def run_locked(a,storage,global_dir):
                 finish(key,True,rc=None)
 
         prune()
+        if frontier and time.monotonic()-begin<a.start_window_s:
+            from research_frontier import admit
+            try:
+                added=admit(read(frontier),registry,data,jobs,read,checksum)
+                if added:
+                    proposed=combined(a.manifest,registry+added)
+                    if any(k not in proposed or checksum(proposed[k])!=v["spec"] for k,v in data.items()):
+                        raise ValueError("existing queue changed while planning")
+                    atomic(registry_file,registry+added)
+                    registry+=added
+                    for k,j in proposed.items():
+                        data.setdefault(k,dict(spec=checksum(j),status="pending",attempts=0))
+                    jobs=proposed
+                    atomic(current,data)
+                    for d in added:
+                        emit("series_admitted",series=d["series"],evidence=d["evidence"],
+                             added=[j["id"] for j in d["jobs"]])
+            except (OSError,ValueError,KeyError,TypeError) as exc:
+                emit("planning_blocked",reason=type(exc).__name__)
+                frontier=None  # do not flood the journal or interrupt active jobs
         while time.monotonic()-begin<a.start_window_s:
             if available_disk_mib(storage)<disk_reserve:
                 break
@@ -428,6 +453,9 @@ def run_locked(a,storage,global_dir):
         pending=[k for k,v in data.items() if v["status"]=="pending"]
         if not active:
             if not pending or time.monotonic()-begin>=a.start_window_s:
+                emit("waiting_to_resume",pending=len(pending),
+                     reason=("session_window" if time.monotonic()-begin>=a.start_window_s
+                             else "research_frontier_exhausted" if frontier else "queue_drained"))
                 break
             free=available_disk_mib(storage)
             if free<disk_reserve:
@@ -459,6 +487,7 @@ if __name__=="__main__":
     p.add_argument("manifest",type=Path,nargs="?")
     p.add_argument("--state",type=Path,required=True)
     p.add_argument("--evidence",type=Path)
+    p.add_argument("--frontier",type=Path)
     p.add_argument("--max-heavy",type=int,choices=(1,2),default=2)
     p.add_argument("--start-window-s",type=float,default=600.)
     p.add_argument("--reserve-mib",type=int,default=1536)
