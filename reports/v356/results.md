@@ -1,0 +1,5 @@
+# Exact cluster jump can cost more than bisection (V356)
+
+Four paper-defined Mignotte cases from [Faster Verified Real Root Isolation with Descartes’ Rule of Signs, ITP 2026 §5.3](https://drops.dagstuhl.de/storage/00lipics/lipics-vol382-itp2026/html/LIPIcs.ITP.2026.32/LIPIcs.ITP.2026.32.html#S5.SS3). Not a reproduction of the paper's Isabelle implementation or Newton method. The exact total on each fixture is independently derivable using Descartes sign variations and disjoint rational sign-change witnesses: one negative and three positive real roots. The four examples are one family.
+
+Compared with sparse-radius bisection, the coefficient-recognized tight jump checks signs and exact Sturm counts before using seed brackets. Both arms verified all 4, same precision and cap, with all extra seeds charged. Splits fell 89→56, 72→50, 83→52, and 299→132. Nonetheless CPU medians over five alternating repeats worsened from 1.43→5.34, 1.96→14.20, 2.02→44.50, and 3.11→10.30 ms. Starting with extremely precise rational witnesses increased denominator sizes, putting exact arithmetic on the critical path. Fewer splits alone are not a performance win.
