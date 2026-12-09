@@ -1,0 +1,241 @@
+{
+  "admission": {
+    "admitted": true,
+    "splits": {
+      "fit": {
+        "groups": 440,
+        "operator_matrix": {
+          "1": 201,
+          "2": 86,
+          "3": 165,
+          "5": 164,
+          "6": 122,
+          "7": 142
+        },
+        "seal": "b58846467b542bee2c6279e0e699cc005872f27d2991982534f1b7f79fc37322"
+      },
+      "known": {
+        "groups": 90,
+        "operator_matrix": {
+          "1": 31,
+          "2": 10,
+          "3": 45,
+          "5": 32,
+          "6": 31,
+          "7": 31
+        },
+        "seal": "b1094573f3d1d0f45aaa29cf139fd44d3a4d50b8201eb6240a689d9a28636505"
+      },
+      "unseen": {
+        "groups": 100,
+        "operator_matrix": {
+          "0": 145,
+          "4": 51,
+          "8": 4
+        },
+        "seal": "02b8a009791f04aa402e265258f031a4d8e7c477168a311cdd27fcb568f8840a"
+      }
+    }
+  },
+  "factor-37": {
+    "archive": "factor-37.pt.gz",
+    "arm": "factor",
+    "digit_sha": "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+    "init": "9a393efa1dd953353512f8e415cf08853168d189c8a7aee770be3ddab0298bdf",
+    "parameters": 26210,
+    "results": {
+      "fit": {
+        "edge_recall_top2": 284,
+        "exact_answer": 716,
+        "exact_plan": 716,
+        "first_action": 774,
+        "groups": 440,
+        "oracle_answer": 880,
+        "paired_answer": 303,
+        "paired_plan": 303,
+        "questions": 880
+      },
+      "known": {
+        "edge_recall_top2": 58,
+        "exact_answer": 137,
+        "exact_plan": 137,
+        "first_action": 155,
+        "groups": 90,
+        "oracle_answer": 180,
+        "paired_answer": 54,
+        "paired_plan": 54,
+        "questions": 180
+      },
+      "unseen": {
+        "edge_recall_top2": 6,
+        "exact_answer": 37,
+        "exact_plan": 37,
+        "first_action": 132,
+        "groups": 100,
+        "oracle_answer": 200,
+        "paired_answer": 1,
+        "paired_plan": 1,
+        "questions": 200
+      }
+    },
+    "scope": {
+      "fit": "b58846467b542bee2c6279e0e699cc005872f27d2991982534f1b7f79fc37322",
+      "known": "b1094573f3d1d0f45aaa29cf139fd44d3a4d50b8201eb6240a689d9a28636505",
+      "unseen": "02b8a009791f04aa402e265258f031a4d8e7c477168a311cdd27fcb568f8840a"
+    },
+    "seed": 37,
+    "updates": 280,
+    "weight_sha": "45036ec9645c59728f64f3b90f6cdbed814cfd6e5fe9c991e18f491096bcaf13"
+  },
+  "factor-83": {
+    "archive": "factor-83.pt.gz",
+    "arm": "factor",
+    "digit_sha": "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+    "init": "ee74d14864b4fbcbfd315599770fe0a28144ece0edfdcbadf9c4aa99f8c070f0",
+    "parameters": 26210,
+    "results": {
+      "fit": {
+        "edge_recall_top2": 0,
+        "exact_answer": 628,
+        "exact_plan": 628,
+        "first_action": 688,
+        "groups": 440,
+        "oracle_answer": 880,
+        "paired_answer": 253,
+        "paired_plan": 253,
+        "questions": 880
+      },
+      "known": {
+        "edge_recall_top2": 0,
+        "exact_answer": 114,
+        "exact_plan": 114,
+        "first_action": 130,
+        "groups": 90,
+        "oracle_answer": 180,
+        "paired_answer": 42,
+        "paired_plan": 42,
+        "questions": 180
+      },
+      "unseen": {
+        "edge_recall_top2": 0,
+        "exact_answer": 7,
+        "exact_plan": 6,
+        "first_action": 66,
+        "groups": 100,
+        "oracle_answer": 200,
+        "paired_answer": 0,
+        "paired_plan": 0,
+        "questions": 200
+      }
+    },
+    "scope": {
+      "fit": "b58846467b542bee2c6279e0e699cc005872f27d2991982534f1b7f79fc37322",
+      "known": "b1094573f3d1d0f45aaa29cf139fd44d3a4d50b8201eb6240a689d9a28636505",
+      "unseen": "02b8a009791f04aa402e265258f031a4d8e7c477168a311cdd27fcb568f8840a"
+    },
+    "seed": 83,
+    "updates": 280,
+    "weight_sha": "ee3c08ac17e0318e0f33cf964b1a16d54fd493bb7ea40fb2ae125b4c0b9debf1"
+  },
+  "followup_gate_passed": false,
+  "joint-37": {
+    "archive": "joint-37.pt.gz",
+    "arm": "joint",
+    "digit_sha": "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+    "init": "9a393efa1dd953353512f8e415cf08853168d189c8a7aee770be3ddab0298bdf",
+    "parameters": 26210,
+    "results": {
+      "fit": {
+        "edge_recall_top2": 384,
+        "exact_answer": 307,
+        "exact_plan": 307,
+        "first_action": 459,
+        "groups": 440,
+        "oracle_answer": 880,
+        "paired_answer": 30,
+        "paired_plan": 30,
+        "questions": 880
+      },
+      "known": {
+        "edge_recall_top2": 68,
+        "exact_answer": 46,
+        "exact_plan": 46,
+        "first_action": 92,
+        "groups": 90,
+        "oracle_answer": 180,
+        "paired_answer": 3,
+        "paired_plan": 3,
+        "questions": 180
+      },
+      "unseen": {
+        "edge_recall_top2": 96,
+        "exact_answer": 0,
+        "exact_plan": 0,
+        "first_action": 98,
+        "groups": 100,
+        "oracle_answer": 200,
+        "paired_answer": 0,
+        "paired_plan": 0,
+        "questions": 200
+      }
+    },
+    "scope": {
+      "fit": "b58846467b542bee2c6279e0e699cc005872f27d2991982534f1b7f79fc37322",
+      "known": "b1094573f3d1d0f45aaa29cf139fd44d3a4d50b8201eb6240a689d9a28636505",
+      "unseen": "02b8a009791f04aa402e265258f031a4d8e7c477168a311cdd27fcb568f8840a"
+    },
+    "seed": 37,
+    "updates": 280,
+    "weight_sha": "79aac5a583049014ddb9c9ed38f0d6f5c10b7a0ec623b2728859e78e2f1eca2d"
+  },
+  "joint-83": {
+    "archive": "joint-83.pt.gz",
+    "arm": "joint",
+    "digit_sha": "4d018d7639cae1b816f6f8aea5864d917469443b85cd887727d12668cad6734b",
+    "init": "ee74d14864b4fbcbfd315599770fe0a28144ece0edfdcbadf9c4aa99f8c070f0",
+    "parameters": 26210,
+    "results": {
+      "fit": {
+        "edge_recall_top2": 0,
+        "exact_answer": 496,
+        "exact_plan": 496,
+        "first_action": 571,
+        "groups": 440,
+        "oracle_answer": 880,
+        "paired_answer": 130,
+        "paired_plan": 130,
+        "questions": 880
+      },
+      "known": {
+        "edge_recall_top2": 0,
+        "exact_answer": 96,
+        "exact_plan": 96,
+        "first_action": 118,
+        "groups": 90,
+        "oracle_answer": 180,
+        "paired_answer": 25,
+        "paired_plan": 25,
+        "questions": 180
+      },
+      "unseen": {
+        "edge_recall_top2": 0,
+        "exact_answer": 0,
+        "exact_plan": 0,
+        "first_action": 64,
+        "groups": 100,
+        "oracle_answer": 200,
+        "paired_answer": 0,
+        "paired_plan": 0,
+        "questions": 200
+      }
+    },
+    "scope": {
+      "fit": "b58846467b542bee2c6279e0e699cc005872f27d2991982534f1b7f79fc37322",
+      "known": "b1094573f3d1d0f45aaa29cf139fd44d3a4d50b8201eb6240a689d9a28636505",
+      "unseen": "02b8a009791f04aa402e265258f031a4d8e7c477168a311cdd27fcb568f8840a"
+    },
+    "seed": 83,
+    "updates": 280,
+    "weight_sha": "56ef5512cc917834a8d74bb24eefc44daafd1a799fc5e2b753b01797ebbfa6ce"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "v220-gsm8k-socratic-alignment-scope",
+  "hypothesis": "Author-verified generated subgoal diagnostics can distinguish goal selection without claiming independent naturally authored pairs.",
+  "jobs": [
+    {
+      "id": "v220-gsm8k-socratic-scope",
+      "script": "audit_gsm8k_socratic_pairs_v220.py",
+      "args": [
+        "--raw-train",
+        "/tmp/vm-gsm8k-official-train-3101c7d.jsonl",
+        "--raw-test",
+        "/tmp/vm-gsm8k-official-test-3101c7d.jsonl",
+        "--socratic-train",
+        "/tmp/vm-gsm8k-3101c7d-socratic-train.jsonl",
+        "--socratic-test",
+        "/tmp/vm-gsm8k-3101c7d-socratic-test.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v220-gsm8k-socratic-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v220-gsm8k-socratic-scope.json",
+      "keys": [
+        "diagnostic_admitted",
+        "natural_promotion_admitted",
+        "scope"
+      ],
+      "needs": [
+        "v219-operator-recombine-joint-37",
+        "v219-operator-recombine-joint-83",
+        "v219-operator-recombine-factor-37",
+        "v219-operator-recombine-factor-83"
+      ],
+      "ram": 130,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 60,
+      "priority": 95
+    }
+  ]
+}

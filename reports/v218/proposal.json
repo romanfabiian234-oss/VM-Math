@@ -1,0 +1,118 @@
+{
+  "id": "v218-causal-wording-diagnostic",
+  "hypothesis": "A wording cross can localize synthetic goal-switch failure independently of the auxiliary implementation.",
+  "jobs": [
+    {
+      "id": "v218-two-entity-wording-base-37",
+      "script": "eval_two_entity_wording_v218.py",
+      "args": [
+        "--arm",
+        "base",
+        "--seed",
+        "37",
+        "--root",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v218-two-entity-wording-base-37.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v218-two-entity-wording-base-37.json",
+      "keys": [
+        "scope",
+        "results",
+        "weight_sha"
+      ],
+      "needs": [
+        "v217-two-entity-base-37"
+      ],
+      "ram": 430,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 120,
+      "priority": 92
+    },
+    {
+      "id": "v218-two-entity-wording-base-83",
+      "script": "eval_two_entity_wording_v218.py",
+      "args": [
+        "--arm",
+        "base",
+        "--seed",
+        "83",
+        "--root",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v218-two-entity-wording-base-83.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v218-two-entity-wording-base-83.json",
+      "keys": [
+        "scope",
+        "results",
+        "weight_sha"
+      ],
+      "needs": [
+        "v217-two-entity-base-83"
+      ],
+      "ram": 430,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 120,
+      "priority": 92
+    },
+    {
+      "id": "v218-two-entity-wording-edges-37",
+      "script": "eval_two_entity_wording_v218.py",
+      "args": [
+        "--arm",
+        "edges",
+        "--seed",
+        "37",
+        "--root",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v218-two-entity-wording-edges-37.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v218-two-entity-wording-edges-37.json",
+      "keys": [
+        "scope",
+        "results",
+        "weight_sha"
+      ],
+      "needs": [
+        "v217-two-entity-edges-37"
+      ],
+      "ram": 430,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 120,
+      "priority": 92
+    },
+    {
+      "id": "v218-two-entity-wording-edges-83",
+      "script": "eval_two_entity_wording_v218.py",
+      "args": [
+        "--arm",
+        "edges",
+        "--seed",
+        "83",
+        "--root",
+        "../vm-math-neural-state/autonomy-v111",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v218-two-entity-wording-edges-83.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v218-two-entity-wording-edges-83.json",
+      "keys": [
+        "scope",
+        "results",
+        "weight_sha"
+      ],
+      "needs": [
+        "v217-two-entity-edges-83"
+      ],
+      "ram": 430,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 120,
+      "priority": 92
+    }
+  ]
+}

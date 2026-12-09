@@ -1,0 +1,54 @@
+{
+  "diagnostic_admitted": false,
+  "natural_promotion_admitted": false,
+  "pins": {
+    "test": [
+      "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+      "c96673362fa7a699f4836a9b6474a067448f95fe58064727501ee63ba4c3fdb6"
+    ],
+    "train": [
+      "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+      "153d86551187cfd64ef7afb59bfd0ef75cea3ae9388e7ad31e43920b6dd77872"
+    ]
+  },
+  "scope": {
+    "test": {
+      "families": {
+        "**": 1,
+        "*-": 2,
+        "+*": 1,
+        "+-": 2,
+        "-+": 1
+      },
+      "groups": 7,
+      "rejections": {
+        "not_separated_clean_distinct_subgoal": 96,
+        "not_three_distinct_context_values": 17,
+        "not_two_distinct_annotated_steps": 995,
+        "not_unique_grounded_chain": 4,
+        "underlying_author_steps_not_exact": 200
+      },
+      "seal": "272ece4e60f0518666cc7dde033e0a15f702bbe43c6a2fcae6a17795886795ee"
+    },
+    "train": {
+      "families": {
+        "**": 1,
+        "*+": 4,
+        "*-": 2,
+        "+*": 3,
+        "++": 1,
+        "+-": 7,
+        "--": 3
+      },
+      "groups": 21,
+      "rejections": {
+        "not_separated_clean_distinct_subgoal": 584,
+        "not_three_distinct_context_values": 104,
+        "not_two_distinct_annotated_steps": 5531,
+        "not_unique_grounded_chain": 17,
+        "underlying_author_steps_not_exact": 1216
+      },
+      "seal": "f6377789ebea736380c62e384e61099a77de796dd310eb1430e7158e86276cff"
+    }
+  }
+}
