@@ -1,0 +1,127 @@
+{
+  "hypothesis": "Ordered clause modeling transfers better than an equal sorted control.",
+  "id": "v159-clause-status",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v159-clause-ordered-37/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "ordered",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v159-clause-ordered-37/result.json",
+      "id": "v159-clause-ordered-37",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v158-provenance-gap"
+      ],
+      "priority": 92,
+      "ram": 750,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v159-clause-ordered-37/resume.pt",
+      "script": "train_clause_scope_v159.py",
+      "seconds": 20,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v159-clause-ordered-83/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "ordered",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v159-clause-ordered-83/result.json",
+      "id": "v159-clause-ordered-83",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v158-provenance-gap"
+      ],
+      "priority": 92,
+      "ram": 750,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v159-clause-ordered-83/resume.pt",
+      "script": "train_clause_scope_v159.py",
+      "seconds": 20,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v159-clause-bag-37/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "bag",
+        "--seed",
+        "37"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v159-clause-bag-37/result.json",
+      "id": "v159-clause-bag-37",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v158-provenance-gap"
+      ],
+      "priority": 92,
+      "ram": 750,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v159-clause-bag-37/resume.pt",
+      "script": "train_clause_scope_v159.py",
+      "seconds": 20,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v159-clause-bag-83/result.json",
+        "--state",
+        "../vm-math-neural-state/autonomy-v111",
+        "--mode",
+        "fit",
+        "--arm",
+        "bag",
+        "--seed",
+        "83"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v159-clause-bag-83/result.json",
+      "id": "v159-clause-bag-83",
+      "keys": [
+        "fit_rows",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v158-provenance-gap"
+      ],
+      "priority": 92,
+      "ram": 750,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v159-clause-bag-83/resume.pt",
+      "script": "train_clause_scope_v159.py",
+      "seconds": 20,
+      "timeout": 120
+    }
+  ],
+  "ready_unix": 1796795243.379022
+}
