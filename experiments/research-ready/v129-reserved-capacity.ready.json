@@ -1,0 +1,127 @@
+{
+  "hypothesis": "Check whether learned joint selection beats an equal-capacity control on reserved tables.",
+  "id": "v129-reserved-capacity",
+  "jobs": [
+    {
+      "args": [
+        "--train",
+        "/tmp/vm120-tat/train.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v129-capacity-joint-37",
+        "--seed",
+        "37",
+        "--arm",
+        "joint"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v129-capacity-joint-37/result.json",
+      "id": "v129-capacity-joint-37",
+      "keys": [
+        "results",
+        "fit",
+        "held",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v128-multiset-f0-37"
+      ],
+      "priority": 97,
+      "ram": 700,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v129-capacity-joint-37/resume.pt",
+      "script": "train_tat_capacity_v129.py",
+      "seconds": 30,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--train",
+        "/tmp/vm120-tat/train.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v129-capacity-joint-83",
+        "--seed",
+        "83",
+        "--arm",
+        "joint"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v129-capacity-joint-83/result.json",
+      "id": "v129-capacity-joint-83",
+      "keys": [
+        "results",
+        "fit",
+        "held",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v128-multiset-f0-83"
+      ],
+      "priority": 97,
+      "ram": 700,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v129-capacity-joint-83/resume.pt",
+      "script": "train_tat_capacity_v129.py",
+      "seconds": 30,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--train",
+        "/tmp/vm120-tat/train.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v129-capacity-widened-37",
+        "--seed",
+        "37",
+        "--arm",
+        "widened"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v129-capacity-widened-37/result.json",
+      "id": "v129-capacity-widened-37",
+      "keys": [
+        "results",
+        "fit",
+        "held",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v128-multiset-f0-37"
+      ],
+      "priority": 97,
+      "ram": 700,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v129-capacity-widened-37/resume.pt",
+      "script": "train_tat_capacity_v129.py",
+      "seconds": 30,
+      "timeout": 120
+    },
+    {
+      "args": [
+        "--train",
+        "/tmp/vm120-tat/train.json",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/v129-capacity-widened-83",
+        "--seed",
+        "83",
+        "--arm",
+        "widened"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/v129-capacity-widened-83/result.json",
+      "id": "v129-capacity-widened-83",
+      "keys": [
+        "results",
+        "fit",
+        "held",
+        "weights_sha256"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v128-multiset-f0-83"
+      ],
+      "priority": 97,
+      "ram": 700,
+      "resume_path": "../vm-math-neural-state/autonomy-v111/v129-capacity-widened-83/resume.pt",
+      "script": "train_tat_capacity_v129.py",
+      "seconds": 30,
+      "timeout": 120
+    }
+  ],
+  "ready_unix": 1796786320.6060421
+}
