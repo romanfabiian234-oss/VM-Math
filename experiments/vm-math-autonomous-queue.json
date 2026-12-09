@@ -1,0 +1,104 @@
+{
+  "jobs": [
+    {
+      "id": "v111-context-screen",
+      "script": "audit_vm_context_corpus_v111.py",
+      "args": [
+        "--phase",
+        "screen",
+        "--input",
+        "../vm-math-neural-state/gsm8k-3101c7d/train.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/screen.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/screen.json",
+      "keys": [
+        "schema",
+        "phase",
+        "source_sha256",
+        "admission",
+        "candidate_fingerprint",
+        "cpu_seconds"
+      ],
+      "max_threads": 1,
+      "ram": 192,
+      "seconds": 2,
+      "timeout": 30,
+      "priority": 30
+    },
+    {
+      "id": "v111-context-review",
+      "script": "audit_vm_context_corpus_v111.py",
+      "args": [
+        "--phase",
+        "review",
+        "--input",
+        "../vm-math-neural-state/gsm8k-3101c7d/train.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/review.json",
+        "--upstream",
+        "../vm-math-neural-state/autonomy-v111/screen.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/review.json",
+      "keys": [
+        "schema",
+        "phase",
+        "source_sha256",
+        "admission",
+        "candidate_fingerprint",
+        "cpu_seconds",
+        "upstream_sha256"
+      ],
+      "max_threads": 1,
+      "ram": 192,
+      "seconds": 2,
+      "timeout": 30,
+      "priority": 30,
+      "needs": [
+        "v111-context-screen"
+      ],
+      "when": {
+        "job": "v111-context-screen",
+        "field": "admission",
+        "equals": "review"
+      }
+    },
+    {
+      "id": "v111-context-reject",
+      "script": "audit_vm_context_corpus_v111.py",
+      "args": [
+        "--phase",
+        "reject",
+        "--input",
+        "../vm-math-neural-state/gsm8k-3101c7d/train.jsonl",
+        "--out",
+        "../vm-math-neural-state/autonomy-v111/reject.json",
+        "--upstream",
+        "../vm-math-neural-state/autonomy-v111/screen.json"
+      ],
+      "expected": "../vm-math-neural-state/autonomy-v111/reject.json",
+      "keys": [
+        "schema",
+        "phase",
+        "source_sha256",
+        "admission",
+        "candidate_fingerprint",
+        "cpu_seconds",
+        "upstream_sha256"
+      ],
+      "max_threads": 1,
+      "ram": 192,
+      "seconds": 2,
+      "timeout": 30,
+      "priority": 30,
+      "needs": [
+        "v111-context-screen"
+      ],
+      "when": {
+        "job": "v111-context-screen",
+        "field": "admission",
+        "equals": "reject"
+      }
+    }
+  ]
+}

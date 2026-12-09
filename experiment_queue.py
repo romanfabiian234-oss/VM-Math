@@ -47,6 +47,38 @@ def lockfile(path):
         return None
 
 
+def lease_is_held(path):
+    """Observe a lease without creating a lock or relying on a stale PID."""
+    try:
+        with path.open("rb") as f:
+            try:
+                fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
+            except BlockingIOError:
+                return True
+            return False
+    except FileNotFoundError:
+        return False
+
+
+def inspect(storage):
+    current=storage/"queue.json"
+    data=read(current) if current.exists() else {}
+    # A last-known "running" record alone is not live process evidence.
+    live=[]; stale=[]
+    for k,v in data.items():
+        if v["status"]!="running":
+            continue
+        row=dict(job=k,pid=v.get("pid"),threads=v.get("threads"),
+                 started_unix=v.get("started_unix"))
+        if not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,54}",k):
+            raise ValueError("invalid job ID in journal")
+        (live if lease_is_held(storage/(k+".lock")) else stale).append(row)
+    return dict(observed_unix=time.time(),coordinator_lease=lease_is_held(storage/"owner.lock"),
+                live_jobs=live,recorded_running_without_lease=stale,
+                counts={k:sum(v["status"]==k for v in data.values())
+                        for k in ("pending","running","complete","failed","skipped")})
+
+
 def deadline_policy(storage):
     path=storage/"deadline.json"
     if not path.exists():
@@ -139,6 +171,13 @@ def clean_jobs(spec):
     for j in jobs.values():
         if j["id"] in j["needs"] or any(x not in jobs for x in j["needs"]):
             raise ValueError("invalid dependencies")
+        condition=j.get("when")
+        if condition is not None:
+            if (not isinstance(condition,dict) or set(condition)!={"job","field","equals"}
+                    or not all(isinstance(v,str) and 0<len(v)<=96 for v in condition.values())
+                    or condition["job"] not in j["needs"]
+                    or condition["field"] not in jobs[condition["job"]]["keys"]):
+                raise ValueError("outcome gate must read a declared key from a direct prerequisite")
     visited=set()
     def visit(x,trail):
         if x in trail:
@@ -242,6 +281,38 @@ def run_locked(a,storage,global_dir):
             emit("failed",job=key,exit=rc)
         atomic(current,data)
 
+    def outcome(j):
+        condition=j.get("when")
+        if condition is None:
+            return True
+        try:
+            value=read(Path(jobs[condition["job"]]["expected"]))[condition["field"]]
+        except (OSError,ValueError,KeyError,TypeError):
+            return None
+        return value==condition["equals"] if isinstance(value,str) else None
+
+    def prune():
+        # Propagate a known negative decision, never assume a malformed
+        # receipt is equivalent to an explicit rejection.
+        changed=True
+        while changed:
+            changed=False
+            for key,j in jobs.items():
+                state=data[key]
+                if state["status"]!="pending":
+                    continue
+                statuses=[data[k]["status"] for k in j["needs"]]
+                if "skipped" in statuses:
+                    reason="upstream_branch_skipped"
+                elif all(x=="complete" for x in statuses) and outcome(j) is False:
+                    reason="outcome_not_selected"
+                else:
+                    continue
+                state.update(status="skipped",skip_reason=reason,finished_unix=time.time())
+                changed=True
+                atomic(current,data)
+                emit("skipped",job=key,reason=reason)
+
     emit("policy",max_heavy=cap,logical_cpu_budget=cpu,reserve_mib=a.reserve_mib,disk_reserve_mib=disk_reserve)
     while True:
         try:
@@ -300,13 +371,14 @@ def run_locked(a,storage,global_dir):
             if state["status"]=="running":
                 finish(key,True,rc=None)
 
+        prune()
         while time.monotonic()-begin<a.start_window_s:
             if available_disk_mib(storage)<disk_reserve:
                 break
             ready=[]
             for k,j in jobs.items():
                 if (data[k]["status"]!="pending" or not all(data[q]["status"]=="complete" for q in j["needs"])
-                        or not fits_deadline(j,policy,time.time())):
+                        or outcome(j) is not True or not fits_deadline(j,policy,time.time())):
                     continue
                 observed=[v["wall_s"] for m,v in data.items()
                           if v["status"]=="complete" and "wall_s" in v
@@ -362,8 +434,12 @@ def run_locked(a,storage,global_dir):
                 emit('waiting_to_resume',pending=len(pending),reason='disk_reserve',free_mib=free,disk_reserve_mib=disk_reserve)
                 break
             dependencies_clear=[k for k in pending if all(data[x]["status"]=="complete" for x in jobs[k]["needs"])]
-            ready=any(fits_deadline(jobs[k],policy,time.time()) for k in dependencies_clear)
-            if dependencies_clear and not ready:
+            admitted=[k for k in dependencies_clear if outcome(jobs[k]) is True]
+            if dependencies_clear and not admitted:
+                emit("waiting_to_resume",pending=len(pending),reason="unverified_outcome_receipt")
+                break
+            ready=any(fits_deadline(jobs[k],policy,time.time()) for k in admitted)
+            if admitted and not ready:
                 emit("waiting_to_resume",pending=len(pending),reason="deadline_admission")
                 break
             blocked_since=blocked_since or time.monotonic()
@@ -375,16 +451,23 @@ def run_locked(a,storage,global_dir):
         time.sleep(.35)
     atomic(current,data)
     emit("leave",counts={k:sum(x["status"]==k for x in data.values())
-                         for k in ("pending","running","complete","failed")})
+                         for k in ("pending","running","complete","failed","skipped")})
 
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("manifest",type=Path)
+    p.add_argument("manifest",type=Path,nargs="?")
     p.add_argument("--state",type=Path,required=True)
     p.add_argument("--evidence",type=Path)
     p.add_argument("--max-heavy",type=int,choices=(1,2),default=2)
     p.add_argument("--start-window-s",type=float,default=600.)
     p.add_argument("--reserve-mib",type=int,default=1536)
     p.add_argument("--disk-reserve-mib",type=int,default=192)
-    run(p.parse_args())
+    p.add_argument("--inspect",action="store_true")
+    a=p.parse_args()
+    if a.inspect:
+        print(json.dumps(inspect(a.state),sort_keys=True))
+    elif a.manifest is None:
+        p.error("manifest is required to dispatch")
+    else:
+        run(a)
