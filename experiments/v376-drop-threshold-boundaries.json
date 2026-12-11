@@ -1,0 +1,96 @@
+{
+  "id": "v376-drop-threshold-boundaries",
+  "hypothesis": "Exact threshold flips in unseen passage fold admit an answer sensitivity diagnostic only if enough verified candidates.",
+  "jobs": [
+    {
+      "id": "v376-drop-threshold-candidates",
+      "script": "research_drop_threshold_v376.py",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/drop-v368.zip",
+        "--state",
+        "../vm-math-neural-state/recovery-v226",
+        "--stage",
+        "screen",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v376.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v376.json",
+      "keys": [
+        "route",
+        "counts"
+      ],
+      "needs": [
+        "v375-drop-scope-diagnosis"
+      ],
+      "ram": 512,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 45
+    },
+    {
+      "id": "v377-drop-boundary-check",
+      "script": "research_drop_threshold_v376.py",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/drop-v368.zip",
+        "--state",
+        "../vm-math-neural-state/recovery-v226",
+        "--stage",
+        "check",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v377.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v377.json",
+      "keys": [
+        "route",
+        "counts",
+        "next"
+      ],
+      "needs": [
+        "v376-drop-threshold-candidates"
+      ],
+      "ram": 512,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 45,
+      "when": {
+        "job": "v376-drop-threshold-candidates",
+        "field": "route",
+        "equals": "boundary_check"
+      }
+    },
+    {
+      "id": "v377-drop-source-shortfall",
+      "script": "research_drop_threshold_v376.py",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/drop-v368.zip",
+        "--state",
+        "../vm-math-neural-state/recovery-v226",
+        "--stage",
+        "shortfall",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v377-shortfall.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v377-shortfall.json",
+      "keys": [
+        "route",
+        "counts",
+        "next"
+      ],
+      "needs": [
+        "v376-drop-threshold-candidates"
+      ],
+      "ram": 512,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 45,
+      "when": {
+        "job": "v376-drop-threshold-candidates",
+        "field": "route",
+        "equals": "source_shortfall"
+      }
+    }
+  ]
+}
