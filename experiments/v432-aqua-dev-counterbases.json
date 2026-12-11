@@ -1,0 +1,30 @@
+{
+  "id": "v432-aqua-dev-counterbases",
+  "hypothesis": "Replicate exact denominator audit on author dev roots, challenge actual invalid denominator alternatives and separate missing correct options; no learning.",
+  "jobs": [
+    {
+      "id": "v432-aqua-dev-counterbases",
+      "script": "research_aqua_dev_counterbases_v432.py",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/aqua-v432-dev.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v432-aqua-dev-counterbases.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v432-aqua-dev-counterbases.json",
+      "keys": [
+        "route",
+        "n",
+        "rows",
+        "exact_author_labels"
+      ],
+      "needs": [
+        "v431-aqua-rationale-audit"
+      ],
+      "max_threads": 1,
+      "ram": 140,
+      "seconds": 3,
+      "timeout": 45
+    }
+  ]
+}

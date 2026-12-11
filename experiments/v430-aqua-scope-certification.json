@@ -1,0 +1,30 @@
+{
+  "id": "v430-aqua-scope-certification",
+  "hypothesis": "Correct V429 writer type only after exit 1; unchanged, preregistered denominator assertions. New ID retains evidence.",
+  "jobs": [
+    {
+      "id": "v430-aqua-scope-certification",
+      "script": "research_aqua_scope_cert_v430.py",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/aqua-v429-test.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v430-aqua-scope-certification.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v430-aqua-scope-certification.json",
+      "keys": [
+        "route",
+        "cases",
+        "counts",
+        "rows"
+      ],
+      "needs": [
+        "v428-gsmplus-op-stability"
+      ],
+      "max_threads": 1,
+      "ram": 140,
+      "seconds": 3,
+      "timeout": 45
+    }
+  ]
+}

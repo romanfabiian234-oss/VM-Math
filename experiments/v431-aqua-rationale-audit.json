@@ -1,0 +1,31 @@
+{
+  "id": "v431-aqua-rationale-audit",
+  "hypothesis": "Source labels fail by different mechanisms; replay author equations with the reported selected option and construct witnesses under omitted assumptions.",
+  "jobs": [
+    {
+      "id": "v431-aqua-rationale-audit",
+      "script": "research_aqua_rationale_v431.py",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/aqua-v429-test.jsonl",
+        "--cert",
+        "../vm-math-neural-state/recovery-v226/v430-aqua-scope-certification.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v431-aqua-rationale-audit.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v431-aqua-rationale-audit.json",
+      "keys": [
+        "route",
+        "n",
+        "rows"
+      ],
+      "needs": [
+        "v430-aqua-scope-certification"
+      ],
+      "max_threads": 1,
+      "ram": 140,
+      "seconds": 3,
+      "timeout": 45
+    }
+  ]
+}
