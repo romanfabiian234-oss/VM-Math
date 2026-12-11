@@ -1,0 +1,25 @@
+{
+  "audit": {
+    "checks": 2151,
+    "independent_type_crosschecks": 2151
+  },
+  "classifications": {
+    "False": 33,
+    "True": 36,
+    "Uncertain": 41,
+    "matches_release_label": 105
+  },
+  "counts": {
+    "admitted_rows": 110,
+    "source_rows": 204
+  },
+  "fair_cpu_medians": {
+    "batches": 330,
+    "fast_mask_ns": 14443250,
+    "independent_ns": 582189755,
+    "mixed_batches": 10
+  },
+  "performance_scope": "Actual compatible FOLIO validation batches, after parsing; mask compilation plus all single-premise deletions and full result; paired CPU comparison excludes batches where either solver abstains.",
+  "route": "compiled_boolean_masks_v685",
+  "story_roots": 40
+}
