@@ -1,0 +1,67 @@
+{
+  "metadata_drift": {
+    "affected_stimuli": 41,
+    "clean_votes": 204,
+    "human_rows_with_flipped_metadata": 204,
+    "strict_majority_matches_final": 41,
+    "ties": 0,
+    "votes_match_final": 177
+  },
+  "modelled_policy": {
+    "always_surface": {
+      "agrees_with_held_human_choices": 2582,
+      "correct_gold": 534,
+      "covered": 837,
+      "held_votes": 4120,
+      "matches_non_tied_majority": 534,
+      "n": 837,
+      "non_tied_majorities": 837
+    },
+    "train_global_majority": {
+      "agrees_with_held_human_choices": 2582,
+      "correct_gold": 534,
+      "covered": 837,
+      "held_votes": 4120,
+      "matches_non_tied_majority": 534,
+      "n": 837,
+      "non_tied_majorities": 837
+    },
+    "type_pair_confidence_gate": {
+      "abstained": 243,
+      "agrees_with_held_human_choices": 2668,
+      "correct_gold": 571,
+      "covered": 594,
+      "held_votes": 2922,
+      "matches_non_tied_majority": 571,
+      "n": 837,
+      "non_tied_majorities": 594
+    },
+    "type_pair_smoothed": {
+      "agrees_with_held_human_choices": 3282,
+      "correct_gold": 697,
+      "covered": 837,
+      "held_votes": 4120,
+      "matches_non_tied_majority": 697,
+      "n": 837,
+      "non_tied_majorities": 837
+    }
+  },
+  "participant_dedup": {
+    "conflicted_pairs_dropped": 1,
+    "conflicting_response_rows": 2,
+    "identical_duplicate_rows_removed": 14
+  },
+  "raw_presentation_rows": 1674,
+  "route": "scope_preference_grouped_gate",
+  "target": "Authors\u2019 gold/participant choice is a preference, not truth. Vote rows used in dataset validation are not an independent replication. No identities or sentence text exported.",
+  "unique_sentences": 837,
+  "unordered_lexical_groups": 130,
+  "voting": {
+    "at_least_one_dissent": 251,
+    "choice_agrees_with_gold": 3869,
+    "human_choices": 4120,
+    "strict_majority_disagrees_gold": 0,
+    "strict_majority_matches_gold": 837,
+    "ties": 0
+  }
+}

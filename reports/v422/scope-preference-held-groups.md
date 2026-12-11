@@ -1,0 +1,11 @@
+# V689–V690: Preferences transfer by quantifier type, not as logical certainty
+
+This is the pinned unrestricted Experiment 1B of [Kamath et al.](https://aclanthology.org/2024.tacl-1.41/), [official source](https://github.com/McGill-NLP/scope-ambiguity/tree/3d00bad00c7b0c3775e69706f5322f44ff1ccff0). It is a controlled benchmark, not new naturally occurring mathematical problems. Score preference for one scope interpretation, not whether the other reading is logically impossible.
+
+V689 compares selected **option text**, mapped to the final source's preferred scope, and does not use outdated gold answers in the response file as target labels. It collapses 1,674 presentations to 837 stimuli and cleans 4,136 human responses to 4,120 votes by removing 14 repeats and excluding one pair of conflicting duplicate answers. On the 41 stimuli affected by versioned metadata, the final designated option received 177 of 204 votes and a majority on all 41. The vote release was used for the authors' validation, so matching majority for all 837 stimuli is not an independent replication. On 251 stimuli at least one person selected the alternative.
+
+Hold out all examples for each **unordered** literal pair of operators, preventing the same pair in reverse order from contributing to the training-fold prior (130 groups). An always-surface baseline correctly predicted the final preference on 534/837. A smoothed table conditioned on the two ordered operator types reached 697/837. Taking a decision only when the training-fold estimated surface probability is at most 0.25 or at least 0.75 yielded 571/594, leaving 243 unanswered. Held choices supported the unconditional table on 3,282/4,120 votes versus 2,582/4,120 for always-surface. These are in-source preference results using supplied operator types, not an end-to-end parser, a test of exact scope disambiguation in math, or a new model-quality claim.
+
+V690 attempted a fixed, regularized lexical residual with exact duplicate masked wording excluded from each fold. It exited at the first update because the loss normalization inadvertently used the argument namespace rather than the training-set length. No score was produced. A corrected, separately tracked V691 is prepared and unexecuted.
+
+[Aggregate results](v689-scope-aligned-options.json)
