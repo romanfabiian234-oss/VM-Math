@@ -30,14 +30,14 @@ def compile_grammar(ts):
     return out
 def readings(s,ps):
     return [m.groupdict() for p in ps if (m:=p.fullmatch(s))]
-def canonical(s):
+def canonical(s,expected_nodes=32):
     lines=s.decode().splitlines()
     def section(key,end=None):
         k=next(i for i,z in enumerate(lines) if z.startswith(key))
         e=next((i for i,z in enumerate(lines) if i>k and end and z.startswith(end)),len(lines))
         return [list(map(int,v.split())) for v in lines[k+1:e] if re.fullmatch(r'\s*\d+(?:\s+\d+)*\s*',v)]
     pp=section('PRECEDENCE RELATIONS','REQUESTS/DURATIONS');rq=section('REQUESTS/DURATIONS','RESOURCEAVAILABILITIES');cc=section('RESOURCEAVAILABILITIES')
-    assert len(cc)==1 and len(pp)==len(rq)==32 and len(cc[0])==4
+    assert len(cc)==1 and len(pp)==len(rq)==expected_nodes and len(cc[0])==4
     nodes={i:(d,tuple(a)) for i,m,d,*a in rq}
     E={(i,j) for i,m,n,*js in pp for j in js}
     assert all(m==1 and n==len(js) for i,m,n,*js in pp) and all(m==1 and len(a)==4 for i,m,d,*a in rq)
@@ -46,7 +46,7 @@ def grammar(obj):
     return {'cap':compile_grammar(obj['resource_capacity']),
        'act':compile_grammar(sum(obj['activity'].values(),[])),
        'edge':compile_grammar(sum(obj['precedence'].values(),[]))}
-def render(t,g):
+def render(t,g,expected_nodes=32):
     caps={};ap={};records=[];other=[]
     parts=[l.strip() for l in t.splitlines() if l.strip()]
     # Only the constraint statements, not instructions/scene introduction.
@@ -78,7 +78,7 @@ def render(t,g):
                 if k in ap and ap[k]!=(p,q):return None,'conflicting_activity'
                 ap[k]=(p,q);continue
         records.append(x)
-    if len(caps)!=4 or len(ap)!=32:return None,'missing_typed_activity_or_capacity'
+    if len(caps)!=4 or len(ap)!=expected_nodes:return None,'missing_typed_activity_or_capacity'
     keys=tuple(sorted(caps)); pat=re.compile(r'(?<!\w)(?:'+ '|'.join(map(re.escape,sorted(keys,key=len,reverse=True)))+r')(?!\w)',re.I)
     nodes={}
     for name,(dur,s) in ap.items():
