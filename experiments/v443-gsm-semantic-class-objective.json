@@ -1,0 +1,36 @@
+{
+  "hypothesis": "Compare legal structured trace vs complete symbolic positive set with orientation-normalized classes and same class decoder. Real GSM TRAIN optimization, frozen checkpoint selection via development, prior-exposed ASDiv externally evaluated only.",
+  "id": "v443-gsm-semantic-class-objective",
+  "jobs": [
+    {
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--test",
+        "../vm-math-dec10-pilot-v364/gsm-v416-test.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v443-gsm-semantic-class-objective.json",
+        "--progress",
+        "../vm-math-neural-state/recovery-v226/v443-gsm-semantic-class-objective.progress.jsonl",
+        "--asdiv",
+        "../vm-math-dec10-pilot-v364/asdiv-v425.xml"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v443-gsm-semantic-class-objective.json",
+      "id": "v443-gsm-semantic-class-objective",
+      "keys": [
+        "route",
+        "rows",
+        "diagnostic",
+        "external_n"
+      ],
+      "max_threads": 2,
+      "needs": [
+        "v442-gsm-equivalent-target-coverage"
+      ],
+      "ram": 1200,
+      "script": "research_gsm_equiv_fit_v443.py",
+      "seconds": 450,
+      "timeout": 800
+    }
+  ]
+}

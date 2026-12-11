@@ -1,0 +1,31 @@
+{
+  "hypothesis": "Quantify the changed supervision set if semantic equivalence rather than one trace is the full program training target. Trace, equivalence, and same-answer-only ties remain separate.",
+  "id": "v442-gsm-equivalent-target-coverage",
+  "jobs": [
+    {
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--test",
+        "../vm-math-dec10-pilot-v364/gsm-v416-test.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v442-gsm-equivalent-target-coverage.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v442-gsm-equivalent-target-coverage.json",
+      "id": "v442-gsm-equivalent-target-coverage",
+      "keys": [
+        "route",
+        "by_split"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v440-gsm-structured-plan-loss",
+        "v441-gsm-symbolic-equivalence"
+      ],
+      "ram": 550,
+      "script": "research_gsm_equiv_target_v442.py",
+      "seconds": 10,
+      "timeout": 45
+    }
+  ]
+}
