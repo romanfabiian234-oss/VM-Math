@@ -1,0 +1,5 @@
+# Static preflight replay within the existing dispatcher (V614, V629)
+
+A reversible CLI preflight checks Python syntax, required explicit arguments, and likely shadowing of the parsed output namespace. It leaves the exact source digest, authorization, dependency state, canonical ledger, and resource policy unchanged. V627–V628 failed on colocated JSON of different shapes; V629 explicitly checks the manifest schema and keeps those two old failures recorded.
+
+The read-only replay checked 251 successful and 21 failed historical jobs whose source still matched its approved digest. It flagged zero successes and six failures (one missing CLI argument, one syntax error, four output-variable shadowing cases, including an error latent behind an earlier mathematical assertion). Thirteen unrelated JSON files were excluded. An unverified process exit remained unverified; neither quota exhaustion nor a provider process event follows from a static parser. These are coverage counts on tracked history, not a causal claim that all six cases would have completed without the warning. Keep the preflight advisory and review new proposals before admission.
