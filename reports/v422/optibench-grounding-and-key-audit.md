@@ -1,5 +1,7 @@
 # V472–V475: Holdout optimization labels need mathematical verification
 
+> **Source overlap update:** OptiBench includes exact copies of original NL4Opt TRAIN and TEST. Source names alone do not make a clean language holdout. The mathematical key audit below still stands; see [the overlap audit](overlap-correction-and-scope-learning.md).
+
 Pinned human-source candidate release: [author OptiBench](https://github.com/yangzhch6/PRIVATE-RS/blob/27ff7ecb3c6a4955fdcb031f7bf3419c6f462d2e/data/OptiBench.json), documented in the [ICLR paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/3deb687c44d3687ace0729e5db3b4efd-Abstract-Conference.html). Archived SHA-256 `0378fab2065e084563913340bc4cff6818a891dc06c5adc83452b40fbd18e85b`. Neither data nor source keys are reproduced here.
 
 ## Method

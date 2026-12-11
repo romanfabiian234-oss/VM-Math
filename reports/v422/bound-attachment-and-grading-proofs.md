@@ -1,5 +1,7 @@
 # V476–V478: Bound-attachment transfer and grading proofs
 
+> **Correction (V480–481):** V476's comparison is not independent. Six of ten roots match NL4Opt exactly. After filtering, only four roots/12 anchors remain, too small for a transfer claim. See [the overlap audit](overlap-correction-and-scope-learning.md).
+
 **Frozen transfer.** V476 replayed all four [V247](../v247/results.md) checkpoints against their original 220 held anchors and reproduced 209–210 correct exactly per run. On a separate, inspected panel of 27 manually checked OptiBench target numbers in 10 prompts, the frozen classifiers got 24–25 correct; a nearest cue learned only from original NL4Opt training got 27/27. The four frozen classifiers all correctly handled the 14 explicit anchors; 2–3 errors remained on 13 implicit anchors. These were given the target number and did not infer complete constraints. No evaluation score on full optimization or unseen natural problems.
 
 **Controlled attachment.** V477 then tested seven own grammatical families, 24 groups per family with all four decisions in a pair grouped. Across 672 direction decisions nearest cue got 528; the four frozen models scored 458–480. All methods had zero fully correct groups on the three tested negation/forward-backward/parenthetical families, even though the target numbers were marked. A cue-based improvement on familiar forms does not solve attachment. These controls have repeated structures and must not be treated as 672 independent human problems.
