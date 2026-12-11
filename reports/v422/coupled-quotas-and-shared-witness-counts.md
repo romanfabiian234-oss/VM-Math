@@ -1,0 +1,9 @@
+# V693–V694: Shared witnesses when row and column quotas interact
+
+V693 replaces the independent-row assumptions of V692 with a lower-bounded integral bipartite circulation. The cell arcs encode mandatory, excluded and optional cells. An otherwise permitted column can be forced full to check whether a shared witness is possible; restricting all column degrees below full tests whether a shared witness can fail to exist. The same circulation supports testing for a witness in each row and keeps invalid constraint systems distinct. All 106,076 scope results matched separate direct completion enumeration; all 27,090 feasible flows produced checked incidence matrices. The row-only approach missed 31,483 infeasible systems and disagreed on at least one result in 7,648 of the 27,090 feasible systems.
+
+V694 tests a stronger guarantee: at least how many columns must be shared? Give each column a free outlet of capacity `rows−1` and a one-unit overflow that routes through one shared cap of size `k`. A full column must spend an overflow unit. Conversely, any feasible matrix with at most `k` full columns fits by sending only full columns through the overflow. Thus disabling a threshold on a feasible base proves at least `k+1` shared columns. In all 5,258 threshold queries across 1,500 seeded small instances, the flow result agreed with direct enumeration. The timed comparison was 4.680 ms vs 206.747 ms aggregate CPU across 12 deliberately dense threshold-infeasible 5×9 fixtures, a favorable regime for the shared cap versus subset enumeration. This is not the maximum-number-of-full-columns problem.
+
+These are typed formal results and constructed cases. They do not show that VM-Math can extract row/column roles and quotas from unfamiliar prose. No fit or natural-language transfer claim.
+
+[Scope aggregate](v693-coupled-degree-scope.json) · [Threshold aggregate](v694-shared-witness-overflow.json)
