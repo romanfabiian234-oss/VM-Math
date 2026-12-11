@@ -6,7 +6,8 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 
-TERMINAL={"complete","failed","available_after_interruption"}
+OBSERVATION_ONLY={"available_after_interruption","interruption_unrecoverable","complete_recovered_receipt"}
+TERMINAL={"complete","failed"}|OBSERVATION_ONLY
 def iso(t):
     return datetime.fromtimestamp(t,timezone.utc).isoformat(timespec="microseconds").replace("+00:00","Z")
 
@@ -44,10 +45,12 @@ def summarize(rows, as_of):
             opens[k]=t
         elif typ in TERMINAL and k:
             a=opens.pop(k,None)
-            if a is None:anomalies["terminal_without_start"]+=1;continue
+            if a is None:
+                if typ not in OBSERVATION_ONLY:anomalies["terminal_without_start"]+=1
+                continue
             ends[typ]+=1
-            if typ=="available_after_interruption":
-                anomalies["interrupted_duration_not_credited"]+=1
+            if typ in OBSERVATION_ONLY:
+                anomalies["observation_without_exact_end_not_credited"]+=1
             else:
                 observed.append((a,t));complete.extend([(a,t)] if typ=="complete" else [])
         elif typ=="waiting_to_resume":

@@ -201,6 +201,17 @@ def valid(path,keys):
         return False
 
 
+def resumable_artifact(job):
+    path=job.get("resume_path")
+    if not isinstance(path,str) or not path:
+        return False
+    try:
+        artifact=Path(path)
+        return artifact.is_file() and artifact.stat().st_size>0
+    except OSError:
+        return False
+
+
 def run(a):
     if a.reserve_mib<512:
         raise ValueError("keep working memory headroom")
@@ -302,9 +313,15 @@ def run_locked(a,storage,global_dir):
                                   frontier_counts=fields.get("frontier_counts")))
         print(json.dumps(dict(event=event,time_unix=moment,**fields)),flush=True)
 
+    def mark_unrecoverable(key,reason):
+        state=data[key]
+        state.update(status="failed",exit=None,reconciled_unix=time.time(),
+                     failure_reason=reason)
+        emit("interruption_unrecoverable",job=key,reason=reason,exit=None)
+        atomic(current,data)
+
     def finish(key,success,rc=None):
         nonlocal last_observed_finish
-        last_observed_finish=time.time()
         j=jobs[key]
         state=data[key]
         out=Path(j["expected"])
@@ -312,14 +329,25 @@ def run_locked(a,storage,global_dir):
         if success and j["stdout_json"] and valid(captured,j["keys"]):
             out.parent.mkdir(parents=True,exist_ok=True)
             atomic(out,read(captured))
+        if rc is not None:
+            last_observed_finish=time.time()
         if success and valid(out,j["keys"]):
-            state.update(status="complete",finished_unix=time.time(),exit=rc)
-            emit("complete",job=key,peak_rss_mib=state.get("peak_rss_mib",0),threads=state.get("threads"))
-        elif rc is None and state["attempts"]<2 and (not out.exists() or j.get("resume_path")):
+            state.update(status="complete",exit=rc)
+            if rc is None:
+                state["reconciled_unix"]=time.time()
+                emit("complete_recovered_receipt",job=key,threads=state.get("threads"))
+            else:
+                state["finished_unix"]=last_observed_finish
+                emit("complete",job=key,peak_rss_mib=state.get("peak_rss_mib",0),threads=state.get("threads"))
+        elif rc is None and state["attempts"]<2 and resumable_artifact(j):
             state.update(status="pending",interrupted=True)
             emit("available_after_interruption",job=key)
+        elif rc is None:
+            mark_unrecoverable(key,"resume_attempt_limit" if state["attempts"]>=2
+                               else "no_verified_receipt_or_resumable_artifact")
+            return
         else:
-            state.update(status="failed",exit=rc,finished_unix=time.time())
+            state.update(status="failed",exit=rc,finished_unix=last_observed_finish)
             emit("failed",job=key,exit=rc)
         atomic(current,data)
 
@@ -470,12 +498,17 @@ def run_locked(a,storage,global_dir):
                 os.close(lease)
                 break
             state=data[key]
+            if state.get("interrupted") and not resumable_artifact(j):
+                os.close(slot); os.close(lease)
+                mark_unrecoverable(key,"resume_artifact_missing_before_launch")
+                prune()
+                continue
             state["attempts"]+=1
             path=storage/f'{key}.{state["attempts"]}.stdout'
             stderr=storage/f'{key}.{state["attempts"]}.stderr'
             f,g=path.open("wb"),stderr.open("wb")
             cmd=[sys.executable,j["script"],*j["args"],"--threads",str(n)]
-            if state.get("interrupted") and j.get("resume_path") and Path(j["resume_path"]).exists():
+            if state.get("interrupted"):
                 cmd.append("--resume")
             env={**os.environ,"OMP_NUM_THREADS":str(n),"OPENBLAS_NUM_THREADS":"1",
                  "MKL_NUM_THREADS":str(n),"NUMEXPR_NUM_THREADS":"1","PYTHONUNBUFFERED":"1"}

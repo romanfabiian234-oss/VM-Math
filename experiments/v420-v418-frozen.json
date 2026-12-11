@@ -1,0 +1,66 @@
+{
+  "id": "v420-gsm-v418-frozen",
+  "hypothesis": "In the separate completed V418 trial, contrast training is only worth a larger independent evaluation if exact plan and answer gains are directionally consistent on both S37 full and S83 partial with identical decoding, and reported separately from punctuation and uniqueness effects. Compare frozen results without further training; no model adoption from this scoped diagnostic.",
+  "jobs": [
+    {
+      "id": "v420-gsm-v418-frozen",
+      "script": "research_gsm_v418_frozen_v420.py",
+      "args": [
+        "--stage",
+        "fit_receipt",
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--test",
+        "../vm-math-dec10-pilot-v364/gsm-v416-test.jsonl",
+        "--bundle",
+        "../vm-math-neural-state/recovery-v226/v418-lifetime",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v420-gsm-v418-frozen.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v420-gsm-v418-frozen.json",
+      "keys": [
+        "route",
+        "test_size",
+        "majority",
+        "rows"
+      ],
+      "needs": [],
+      "max_threads": 1,
+      "ram": 800,
+      "seconds": 6,
+      "timeout": 90
+    },
+    {
+      "id": "v421-gsm-v418-paired-summary",
+      "script": "research_gsm_v418_frozen_v420.py",
+      "args": [
+        "--stage",
+        "stats",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v420-gsm-v418-frozen.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v421-gsm-v418-paired-summary.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v421-gsm-v418-paired-summary.json",
+      "keys": [
+        "route",
+        "test_size",
+        "results",
+        "majority",
+        "adoption"
+      ],
+      "needs": [
+        "v420-gsm-v418-frozen"
+      ],
+      "max_threads": 1,
+      "ram": 800,
+      "seconds": 6,
+      "timeout": 90,
+      "when": {
+        "job": "v420-gsm-v418-frozen",
+        "field": "route",
+        "equals": "compare_frozen"
+      }
+    }
+  ]
+}
