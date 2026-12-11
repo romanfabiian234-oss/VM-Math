@@ -1,0 +1,187 @@
+{
+  "closed_worker_fraction": 0.011843687432783622,
+  "closed_worker_seconds": 639.5591213703156,
+  "edge_unclassified_seconds": 5392.791703701019,
+  "end_utc": "2026-12-11T23:00:00+00:00",
+  "half_hour_worker_wall_seconds": [
+    [
+      "2026-12-11T08:00:00+00:00",
+      220.93471837043762
+    ],
+    [
+      "2026-12-11T08:30:00+00:00",
+      0
+    ],
+    [
+      "2026-12-11T09:00:00+00:00",
+      126.67148661613464
+    ],
+    [
+      "2026-12-11T09:30:00+00:00",
+      125.14345979690552
+    ],
+    [
+      "2026-12-11T10:00:00+00:00",
+      0
+    ],
+    [
+      "2026-12-11T10:30:00+00:00",
+      101.30228519439697
+    ],
+    [
+      "2026-12-11T11:00:00+00:00",
+      7.803379058837891
+    ],
+    [
+      "2026-12-11T11:30:00+00:00",
+      8.481763124465942
+    ],
+    [
+      "2026-12-11T12:00:00+00:00",
+      13.07944941520691
+    ],
+    [
+      "2026-12-11T12:30:00+00:00",
+      6.757262945175171
+    ],
+    [
+      "2026-12-11T13:00:00+00:00",
+      1.059497356414795
+    ],
+    [
+      "2026-12-11T13:30:00+00:00",
+      0.7074105739593506
+    ],
+    [
+      "2026-12-11T14:00:00+00:00",
+      0.7112174034118652
+    ],
+    [
+      "2026-12-11T14:30:00+00:00",
+      0.3538200855255127
+    ],
+    [
+      "2026-12-11T15:00:00+00:00",
+      1.0633268356323242
+    ],
+    [
+      "2026-12-11T15:30:00+00:00",
+      1.42289400100708
+    ],
+    [
+      "2026-12-11T16:00:00+00:00",
+      0.7073040008544922
+    ],
+    [
+      "2026-12-11T16:30:00+00:00",
+      0.3543822765350342
+    ],
+    [
+      "2026-12-11T17:00:00+00:00",
+      2.1231071949005127
+    ],
+    [
+      "2026-12-11T17:30:00+00:00",
+      1.4148917198181152
+    ],
+    [
+      "2026-12-11T18:00:00+00:00",
+      1.775545597076416
+    ],
+    [
+      "2026-12-11T18:30:00+00:00",
+      2.8359622955322266
+    ],
+    [
+      "2026-12-11T19:00:00+00:00",
+      2.4763243198394775
+    ],
+    [
+      "2026-12-11T19:30:00+00:00",
+      3.8921127319335938
+    ],
+    [
+      "2026-12-11T20:00:00+00:00",
+      0.7072491645812988
+    ],
+    [
+      "2026-12-11T20:30:00+00:00",
+      1.061051368713379
+    ],
+    [
+      "2026-12-11T21:00:00+00:00",
+      2.1226086616516113
+    ],
+    [
+      "2026-12-11T21:30:00+00:00",
+      4.596611261367798
+    ],
+    [
+      "2026-12-11T22:00:00+00:00",
+      0
+    ],
+    [
+      "2026-12-11T22:30:00+00:00",
+      0
+    ]
+  ],
+  "incomplete_or_duplicate_pairs": {},
+  "internal_gap_boundary_counts": {
+    "missing_code": 2,
+    "research_frontier_exhausted": 185
+  },
+  "internal_gap_boundary_seconds": {
+    "missing_code": 0.022438526153564453,
+    "research_frontier_exhausted": 47967.62673640251
+  },
+  "internal_gaps_at_least_600s": 24,
+  "interpretation": "Only closed workers counted, not agent thought or CPU time. A preceding dispatcher stop label describes a gap boundary, not necessarily its whole reason. Verified ready tails overlap the boundary-label totals; do not add them. A ready proposal in an unimported inbox is not a running job or live coordinator.",
+  "local_budget_stop_reason_counts": {
+    "rss": 1,
+    "timeout": 1
+  },
+  "longest_internal_gap_seconds": 1947.4321229457855,
+  "max_logged_concurrency": 2,
+  "proposal_ready_tail_counts": {
+    "aligned_proposal_tails": 185,
+    "ready_tail_at_least_60s": 2
+  },
+  "proposal_ready_tail_seconds": 3504.52366065979,
+  "ready_tails_at_least_60s": [
+    {
+      "job": "v689-scope-aligned-options",
+      "full_gap_s": 1715.462504863739,
+      "ready_tail_s": 1688.9577770233154,
+      "boundary_code": "research_frontier_exhausted"
+    },
+    {
+      "job": "v691-scope-lexical-residual",
+      "full_gap_s": 1776.9987568855286,
+      "ready_tail_s": 1765.952956199646,
+      "boundary_code": "research_frontier_exhausted"
+    }
+  ],
+  "route": "vm_worker_closeout_20261211",
+  "start_utc": "2026-12-11T08:00:00+00:00",
+  "terminal_receipts": {
+    "complete": 193,
+    "failed": 21
+  },
+  "uncovered_worker_wall_seconds": 53360.440878629684,
+  "window_seconds": 54000,
+  "inspected_queue_counts": {
+    "complete": 315,
+    "failed": 30,
+    "pending": 0,
+    "running": 0,
+    "skipped": 6
+  },
+  "live_jobs": 0,
+  "live_coordinator": false,
+  "retained_inbox_job_states": {
+    "failed": 29,
+    "complete": 309,
+    "skipped": 6
+  },
+  "scheduled_recovery_ended": true
+}
