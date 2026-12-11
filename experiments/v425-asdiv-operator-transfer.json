@@ -1,0 +1,33 @@
+{
+  "id": "v425-asdiv-operator-transfer",
+  "hypothesis": "GSM-only goal retrieval without tuning may generalize more than fixed training majority; require arithmetic-exact and disjoint normalized ASDiv records, not semantic validation.",
+  "jobs": [
+    {
+      "id": "v425-asdiv-operator-transfer",
+      "script": "research_asdiv_operator_transfer_v425.py",
+      "args": [
+        "--asdiv",
+        "../vm-math-dec10-pilot-v364/asdiv-v425.xml",
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--test",
+        "../vm-math-dec10-pilot-v364/gsm-v416-test.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v425-asdiv-operator-transfer.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v425-asdiv-operator-transfer.json",
+      "keys": [
+        "route",
+        "test_rows",
+        "metrics"
+      ],
+      "needs": [
+        "v424-gsm-operator-pair-fit"
+      ],
+      "max_threads": 1,
+      "ram": 800,
+      "seconds": 5,
+      "timeout": 90
+    }
+  ]
+}

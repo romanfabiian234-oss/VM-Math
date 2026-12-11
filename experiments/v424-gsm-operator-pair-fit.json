@@ -1,0 +1,31 @@
+{
+  "id": "v424-gsm-operator-pair-fit",
+  "hypothesis": "V423 showed modest goal-local lexical signal. Train two small jointly conditioned operator heads with matched capacity/updates, jointly decoded vs independently decoded, frozen held diagnostics.",
+  "jobs": [
+    {
+      "id": "v424-gsm-operator-pair-fit",
+      "script": "research_gsm_operator_pair_v424.py",
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--test",
+        "../vm-math-dec10-pilot-v364/gsm-v416-test.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v424-gsm-operator-pair-fit.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v424-gsm-operator-pair-fit.json",
+      "keys": [
+        "route",
+        "rows",
+        "diagnostic"
+      ],
+      "needs": [
+        "v423-gsm-operator-retrieval"
+      ],
+      "max_threads": 1,
+      "ram": 800,
+      "seconds": 30,
+      "timeout": 180
+    }
+  ]
+}

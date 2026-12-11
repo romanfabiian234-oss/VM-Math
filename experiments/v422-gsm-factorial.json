@@ -1,0 +1,33 @@
+{
+  "id": "v422-gsm-oracle-factorial",
+  "hypothesis": "Frozen V418 diagnostic: compare verified number positions versus verified operations under matched examples and distinguish role failures from operation failures, not independent performance.",
+  "jobs": [
+    {
+      "id": "v422-gsm-oracle-factorial",
+      "script": "research_gsm_oracle_v422.py",
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--test",
+        "../vm-math-dec10-pilot-v364/gsm-v416-test.jsonl",
+        "--bundle",
+        "../vm-math-neural-state/recovery-v226/v418-lifetime",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v422-gsm-factorial.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v422-gsm-factorial.json",
+      "keys": [
+        "route",
+        "test_size",
+        "rows"
+      ],
+      "needs": [
+        "v421-gsm-v418-paired-summary"
+      ],
+      "max_threads": 1,
+      "ram": 800,
+      "seconds": 5,
+      "timeout": 90
+    }
+  ]
+}

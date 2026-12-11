@@ -1,0 +1,31 @@
+{
+  "id": "v423-gsm-operator-retrieval",
+  "hypothesis": "V422 identifies operators as primary bottleneck; compare TRAIN-only lexical full text and question-only priors to fixed majority and frozen model, choosing k on development exclusively.",
+  "jobs": [
+    {
+      "id": "v423-gsm-operator-retrieval",
+      "script": "research_gsm_operator_retrieval_v423.py",
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--test",
+        "../vm-math-dec10-pilot-v364/gsm-v416-test.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v423-gsm-operator-retrieval.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v423-gsm-operator-retrieval.json",
+      "keys": [
+        "route",
+        "modes",
+        "majority_test"
+      ],
+      "needs": [
+        "v422-gsm-oracle-factorial"
+      ],
+      "max_threads": 1,
+      "ram": 800,
+      "seconds": 4,
+      "timeout": 90
+    }
+  ]
+}

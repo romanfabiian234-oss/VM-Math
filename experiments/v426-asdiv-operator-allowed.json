@@ -1,0 +1,33 @@
+{
+  "id": "v426-asdiv-operator-allowed",
+  "hypothesis": "V425 unrestricted majority was illegal in known-scope ASDiv; use legal operator baseline and leave k and TF-IDF unchanged.",
+  "jobs": [
+    {
+      "id": "v426-asdiv-operator-allowed",
+      "script": "research_asdiv_operator_allowed_v426.py",
+      "args": [
+        "--asdiv",
+        "../vm-math-dec10-pilot-v364/asdiv-v425.xml",
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--test",
+        "../vm-math-dec10-pilot-v364/gsm-v416-test.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v426-asdiv-operator-allowed.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v426-asdiv-operator-allowed.json",
+      "keys": [
+        "route",
+        "test_rows",
+        "metrics"
+      ],
+      "needs": [
+        "v425-asdiv-operator-transfer"
+      ],
+      "max_threads": 1,
+      "ram": 800,
+      "seconds": 5,
+      "timeout": 90
+    }
+  ]
+}
