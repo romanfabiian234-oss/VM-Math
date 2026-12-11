@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "controlled_baseline_correct": 2,
+    "controlled_frozen_correct": 15,
+    "controlled_incorrect_confident": 1,
+    "controlled_rows": 18,
+    "human_paraphrase_baseline_correct": 4,
+    "human_paraphrase_frozen_correct": 4,
+    "human_paraphrase_incorrect_confident": 0,
+    "human_paraphrase_rows": 7
+  },
+  "errors": [
+    {
+      "domain": "controlled",
+      "expected": "guarantee",
+      "index": 3,
+      "output": "abstain"
+    },
+    {
+      "domain": "controlled",
+      "expected": "adverse_witness",
+      "index": 5,
+      "output": "abstain"
+    },
+    {
+      "domain": "controlled",
+      "expected": "threshold_iid",
+      "index": 10,
+      "output": "p_iid"
+    },
+    {
+      "domain": "human_paraphrase",
+      "expected": "p_srs",
+      "index": 19,
+      "output": "abstain"
+    },
+    {
+      "domain": "human_paraphrase",
+      "expected": "p_srs",
+      "index": 20,
+      "output": "abstain"
+    },
+    {
+      "domain": "human_paraphrase",
+      "expected": "p_srs",
+      "index": 24,
+      "output": "abstain"
+    }
+  ],
+  "route": "sampling_answer_contract_frozen"
+}
