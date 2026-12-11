@@ -1,0 +1,58 @@
+{
+  "id": "v390-nlgraph-held-graph-goals",
+  "hypothesis": "Holding endpoints and weighted graph fixed, switching objective must change the selected plan on graphs with incompatible optimal paths.",
+  "jobs": [
+    {
+      "id": "v390-nlgraph-held-graph-goals",
+      "script": "research_nlgraph_goal_v390.py",
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/nlg390-train.json",
+        "--test",
+        "../vm-math-dec10-pilot-v364/nlg390-test.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v390-nlgraph-held-graph-goals.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v390-nlgraph-held-graph-goals.json",
+      "keys": [
+        "route",
+        "counts",
+        "scores"
+      ],
+      "needs": [
+        "v389-timeqa-independent-gate"
+      ],
+      "ram": 384,
+      "max_threads": 1,
+      "seconds": 6,
+      "timeout": 55
+    },
+    {
+      "id": "v391-nlgraph-paired-plan-metrics",
+      "script": "research_nlgraph_goal_v390.py",
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/nlg390-train.json",
+        "--test",
+        "../vm-math-dec10-pilot-v364/nlg390-test.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v391-nlgraph-paired-plan-metrics.json",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v390-nlgraph-held-graph-goals.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v391-nlgraph-paired-plan-metrics.json",
+      "keys": [
+        "route",
+        "paired_counts",
+        "next"
+      ],
+      "needs": [
+        "v390-nlgraph-held-graph-goals"
+      ],
+      "ram": 384,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 30
+    }
+  ]
+}
