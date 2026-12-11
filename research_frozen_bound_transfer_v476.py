@@ -25,25 +25,27 @@ class N(nn.Module):
         p=s.softmax(-1)
         return self.out(torch.cat([(z*p[:,:,None]).sum(1),q],-1)).squeeze(-1),p
 
-# Anchor fragments fixed before model scores. An explicit cue directly expresses the bound;
+# Anchors are reviewed numeric token positions; no source excerpts distributed.
+# Positions fixed before model scores. An explicit cue directly expresses the bound;
 # implicit includes coordinated quantities or an independently read resource-cap sentence.
-PANEL={
- 94:[('40%',0,'explicit'),('2000 calories',1,'explicit'),('90 grams',1,'implicit')],
- 139:[('20 Classic',0,'explicit'),('25 Modern',0,'implicit'),('40 hours',0,'explicit')],
- 140:[('500 gallons of oil 1',0,'implicit'),('1,000 gallons of oil 2',0,'implicit'),('1,500 more',0,'explicit')],
- 213:[('72 hours',0,'explicit'),('1,200 standard',0,'implicit'),('25,000 available',0,'implicit')],
- 226:[('7, a color',1,'explicit'),('5, and texture',1,'explicit'),('6. WP',1,'explicit')],
- 303:[('100 units of calcium',1,'explicit'),('50 units of iron',1,'implicit')],
- 350:[('450 units of platinum',0,'implicit'),('390 units of palladium',0,'implicit')],
- 497:[('100 seats available',0,'implicit'),('15 seats',1,'explicit')],
- 589:[('700 on inventory',0,'explicit'),('90 plush',1,'explicit'),('190 plush',0,'explicit')],
- 598:[('1000 minutes',0,'implicit'),('1200 minutes',0,'implicit'),('3000 minutes',0,'implicit')],
-}
+PANEL={94: [(69, 0, 'explicit'), (86, 1, 'explicit'), (89, 1, 'implicit')],
+ 139: [(42, 0, 'explicit'), (45, 0, 'implicit'), (171, 0, 'explicit')],
+ 140: [(83, 0, 'implicit'), (89, 0, 'implicit'), (100, 0, 'explicit')],
+ 213: [(15, 0, 'explicit'), (20, 0, 'implicit'), (48, 0, 'implicit')],
+ 226: [(153, 1, 'explicit'), (160, 1, 'explicit'), (167, 1, 'explicit')],
+ 303: [(22, 1, 'explicit'), (27, 1, 'implicit')],
+ 350: [(114, 0, 'implicit'), (119, 0, 'implicit')],
+ 497: [(18, 0, 'implicit'), (27, 1, 'explicit')],
+ 589: [(34, 0, 'explicit'), (68, 1, 'explicit'), (74, 0, 'explicit')],
+ 598: [(75, 0, 'implicit'), (81, 0, 'implicit'), (87, 0, 'implicit')]}
 
 def tokenize(s):
     return [re.sub(r'^\d[\d.,]*$','<num>',t[0].casefold()) for t in lex(s)]
 
 def find_anchor(s,frag):
+    if type(frag) is int:
+        assert 0<=frag<len(tokenize(s)) and tokenize(s)[frag]=='<num>'
+        return frag
     matches=list(re.finditer(r'(?<![\d.,])'+re.escape(frag),s,flags=re.I))
     assert len(matches)==1,(frag,[m.start() for m in matches])
     start=matches[0].start()

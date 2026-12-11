@@ -7,25 +7,32 @@ from audit_nl4opt_bound_scope_v246 import build,lex
 from experiment_queue import atomic
 from research_frozen_bound_transfer_v476 import N,torch,batchpred,find_anchor,scores,tokenize
 
-PANEL={
- 262:[('200 acres of land',0,'implicit'),('35,000 gallons',0,'explicit'),('8000 person-hours',0,'explicit')],
- 500:[('20,000 advertising budget',0,'implicit')],
- 393:[('14,000 is available',0,'implicit')],
- 85:[('120 units of raw material are available',0,'implicit')],
- 239:[('12 kg',0,'explicit')],
- 543:[('100 rollers per week',0,'implicit'),('160 hours of gear',0,'implicit'),('40 hours of polishing time available',0,'implicit')],
- 108:[('1550, 1450',0,'implicit'),('1450, 1150',0,'implicit'),('1150. The cost',0,'implicit')],
- 305:[('20% in municipal',0,'explicit'),('30% invested',1,'explicit')],
- 33:[('0.5% above',0,'explicit'),('10% and 10.5%',1,'explicit'),('10.5%;',0,'explicit'),('8% and 8.5%',1,'explicit'),('8.5%;',0,'explicit'),('12% and 12.5%',1,'explicit'),('12.5%).',0,'explicit')],
- 200:[('800 alarm valves',0,'explicit'),('1000 per week',0,'explicit'),('900 alarm valves',1,'explicit'),('600 alarm valves',1,'explicit')],
- 75:[('150 hours of labor',0,'implicit'),('160 sq yd of cloth',0,'implicit')],
- 483:[('300 and small wood',0,'implicit'),('500. The goal',0,'implicit')],
- 566:[('0.5mg',1,'implicit'),('15mg',1,'implicit'),('4g',1,'implicit')],
- 20:[('15 minutes (driving time)',0,'explicit')],
- 156:[('300 personal contacts',0,'explicit'),('20 volunteer hours',0,'implicit'),('40 volunteer hours',0,'implicit')],
- 587:[('120 units of glue 1',1,'explicit'),('150 units of glue 2',1,'explicit'),('200 units of glue 3',1,'explicit')],
- 131:[('40 percent of the money',0,'explicit'),('10,000 into an oil',1,'explicit')],
-}
+PANEL={20: [(46, 0, 'explicit')],
+ 33: [(277, 0, 'explicit'),
+      (289, 1, 'explicit'),
+      (292, 0, 'explicit'),
+      (301, 1, 'explicit'),
+      (304, 0, 'explicit'),
+      (313, 1, 'explicit'),
+      (316, 0, 'explicit')],
+ 75: [(104, 0, 'implicit'), (109, 0, 'implicit')],
+ 85: [(60, 0, 'implicit')],
+ 108: [(96, 0, 'implicit'), (98, 0, 'implicit'), (100, 0, 'implicit')],
+ 131: [(35, 0, 'explicit'), (50, 1, 'explicit')],
+ 156: [(62, 0, 'explicit'), (92, 0, 'implicit'), (99, 0, 'implicit')],
+ 200: [(42, 0, 'explicit'),
+       (53, 0, 'explicit'),
+       (66, 1, 'explicit'),
+       (78, 1, 'explicit')],
+ 239: [(18, 0, 'explicit')],
+ 262: [(4, 0, 'implicit'), (51, 0, 'explicit'), (73, 0, 'explicit')],
+ 305: [(51, 0, 'explicit'), (74, 1, 'explicit')],
+ 393: [(93, 0, 'implicit')],
+ 483: [(104, 0, 'implicit'), (110, 0, 'implicit')],
+ 500: [(5, 0, 'implicit')],
+ 543: [(129, 0, 'implicit'), (137, 0, 'implicit'), (144, 0, 'implicit')],
+ 566: [(313, 1, 'implicit'), (333, 1, 'implicit'), (352, 1, 'implicit')],
+ 587: [(128, 1, 'explicit'), (136, 1, 'explicit'), (145, 1, 'explicit')]}
 OMIT={137:'same facts as 393',420:'same task as 108',399:'same allocation as 305',216:'word numerals outside anchor model',487:'fractional quantity and derived bounds'}
 
 def main():
