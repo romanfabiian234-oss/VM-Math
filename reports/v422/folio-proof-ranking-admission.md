@@ -1,0 +1,7 @@
+# V678–V679: Proof-ranking training not admitted
+
+The intended experiment was to train a premise ranker on the author's training split and test exact premise-deletion sensitivity on distinct author-validation stories. Both attempts stopped before a fit. V678 failed reading a missing `conclusion-FOL` field. V679 skipped missing formal conclusions and found zero valid training inputs for this form of supervision; it then stopped attempting to create the training matrix. No parameter update, ranking quality estimate, or model outcome exists.
+
+A separate read-only rescan of the pinned [Yale-LILY FOLIO v0.0 release](https://github.com/Yale-LILY/FOLIO/blob/main/README.md) found 0/1,004 train and 204/204 validation rows with nonempty formal conclusions. Earlier V562 had already recorded that omission; the launch preflight caught neither the dependency on it nor the empty cohort. This is a local input-admission mistake, not a Dots time or memory limit. The nonempty validation set remains evaluation-only.
+
+The later [author release on Hugging Face](https://huggingface.co/datasets/yale-nlp/FOLIO) presents access conditions. Its files and train schema were not accessed or verified, and no mirror was used. Do not treat text-only conclusion labels as certified premise-level training labels. The next comparison needs an independently verified source of formal targets or an explicitly separate, auditable training generation pipeline.
