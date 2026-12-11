@@ -1,0 +1,105 @@
+{
+  "v644-recession-and-bounded-core": {
+    "counts": {
+      "bounded_finite": 547,
+      "bounded_infeasible": 503,
+      "strip_infeasible": 58,
+      "strip_unbounded": 58
+    },
+    "nonempty_rational_no_integer_case": true,
+    "orthant_lineality_checked": true,
+    "route": "exact_recession_and_bounded_core_not_language"
+  },
+  "v645-unbounded-scope-analytic-oracle": {
+    "cases": 1890,
+    "counts": {
+      "finite": 455,
+      "finite_with_infinitely_many_optimizers": 261,
+      "infeasible": 428,
+      "unbounded": 1007
+    },
+    "no_global_lex_min_for_unbounded_tie_line": true,
+    "route": "analytic_unbounded_lattice_scope_crosscheck_not_language"
+  },
+  "v646-possibly-infinite-objective-fibers": {
+    "analytic_families": 1700,
+    "counts": {
+      "empty": 672,
+      "finite_cardinality": 176,
+      "infinite_cardinality": 852,
+      "matched_recession_optimal_faces": 204,
+      "no_lex_min": 584
+    },
+    "random_general_candidates": 1250,
+    "route": "complete_unbounded_level_scope_not_language"
+  },
+  "v647-real-open-optimization-scope": {
+    "analytically_checked": 1760,
+    "counts": {
+      "infeasible": 427,
+      "max": 108,
+      "sup_only": 179,
+      "unbounded": 1046
+    },
+    "route": "real_open_domain_supremum_exact_not_language"
+  },
+  "v648-paired-real-integer-semantics": {
+    "counters": {
+      "infeasible_real__infeasible_integer": 364,
+      "max_real__infeasible_integer": 7,
+      "max_real__max_integer": 79,
+      "numeric_gap_despite_finite_both": 240,
+      "sup_only_real__infeasible_integer": 9,
+      "sup_only_real__max_integer": 181,
+      "unbounded_real__infeasible_integer": 13,
+      "unbounded_real__unbounded_integer": 897
+    },
+    "route": "paired_real_integer_goal_domain_audit_not_language",
+    "tests": 1550
+  },
+  "v649-frozen-extremum-role-contract": {
+    "route": "frozen_answer_role_routing_no_model_training",
+    "stats": {
+      "own": {
+        "broad_exact": 3,
+        "focused_abstained": 1,
+        "focused_exact": 12,
+        "focused_unrequested_role": 0,
+        "n": 12
+      }
+    }
+  },
+  "v650-frozen-extremum-human-goal-audit": {
+    "route": "frozen_answer_role_routing_no_model_training",
+    "stats": {
+      "fresh_ram": {
+        "broad_exact": 1,
+        "focused_abstained": 0,
+        "focused_exact": 1,
+        "focused_unrequested_role": 0,
+        "n": 2
+      },
+      "fresh_thiele": {
+        "broad_exact": 0,
+        "focused_abstained": 0,
+        "focused_exact": 1,
+        "focused_unrequested_role": 0,
+        "n": 1
+      },
+      "seen_boman_rogers": {
+        "broad_exact": 3,
+        "focused_abstained": 0,
+        "focused_exact": 3,
+        "focused_unrequested_role": 0,
+        "n": 3
+      },
+      "seen_lebl": {
+        "broad_exact": 2,
+        "focused_abstained": 0,
+        "focused_exact": 4,
+        "focused_unrequested_role": 0,
+        "n": 7
+      }
+    }
+  }
+}
