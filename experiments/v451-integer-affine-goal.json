@@ -1,0 +1,27 @@
+{
+  "hypothesis": "Verify exact affine objective scope and finite/unbounded optima on integer inequalities with independent exhaustive certificates for bounded cases.",
+  "id": "v451-integer-affine-goal",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v451-integer-affine-goal.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v451-integer-affine-goal.json",
+      "id": "v451-integer-affine-goal",
+      "keys": [
+        "route",
+        "counts",
+        "bounded_checks"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v450-umwp-bound-scope-controls"
+      ],
+      "ram": 550,
+      "script": "research_integer_affine_goal_v451.py",
+      "seconds": 10,
+      "timeout": 50
+    }
+  ]
+}

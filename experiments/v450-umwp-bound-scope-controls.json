@@ -1,0 +1,34 @@
+{
+  "hypothesis": "Control mathematically tractable answerable tasks with the same inequality phrase. Distinguish excess quantity from optimal goals, exact comparison, or inactive capacity.",
+  "id": "v450-umwp-bound-scope-controls",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/umwp-v445.jsonl",
+        "--witness",
+        "../vm-math-neural-state/recovery-v226/v449-umwp-punctuation-witness.json",
+        "--gsm",
+        "../vm-math-neural-state/recovery-v226/v447-umwp-arithmetic-witness.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v450-umwp-bound-scope-controls.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v450-umwp-bound-scope-controls.json",
+      "id": "v450-umwp-bound-scope-controls",
+      "keys": [
+        "route",
+        "reviewed_exact_controls",
+        "checked_underdetermined",
+        "baseline"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v449-umwp-punctuation-witness"
+      ],
+      "ram": 550,
+      "script": "research_umwp_bound_controls_v450.py",
+      "seconds": 10,
+      "timeout": 50
+    }
+  ]
+}
