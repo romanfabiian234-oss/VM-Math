@@ -1,0 +1,27 @@
+{
+  "id": "v434-im-ratio-scopes",
+  "hypothesis": "Independent author ratio/magnitude cases require projected ratio identifiability under positive denominator, not all-variable uniqueness.",
+  "jobs": [
+    {
+      "id": "v434-im-ratio-scopes",
+      "script": "research_im_ratio_scope_v434.py",
+      "args": [
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v434-im-ratio-scopes.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v434-im-ratio-scopes.json",
+      "keys": [
+        "route",
+        "roots",
+        "scope"
+      ],
+      "needs": [
+        "v433-aqua-premise-ablation"
+      ],
+      "max_threads": 1,
+      "ram": 140,
+      "seconds": 3,
+      "timeout": 45
+    }
+  ]
+}

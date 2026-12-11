@@ -1,0 +1,32 @@
+{
+  "id": "v433-aqua-premise-ablation",
+  "hypothesis": "User-selected rational tool must refuse underdetermined interpretations, recover known goal despite unrelated unknown and reject an inconsistent provided choice. Existing exact solver, named human-source premises, no classifier.",
+  "jobs": [
+    {
+      "id": "v433-aqua-premise-ablation",
+      "script": "research_aqua_premises_v433.py",
+      "args": [
+        "--test-cert",
+        "../vm-math-neural-state/recovery-v226/v430-aqua-scope-certification.json",
+        "--dev-cert",
+        "../vm-math-neural-state/recovery-v226/v432-aqua-dev-counterbases.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v433-aqua-premise-ablation.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v433-aqua-premise-ablation.json",
+      "keys": [
+        "route",
+        "rows",
+        "n",
+        "underspecified"
+      ],
+      "needs": [
+        "v432-aqua-dev-counterbases"
+      ],
+      "max_threads": 1,
+      "ram": 140,
+      "seconds": 3,
+      "timeout": 45
+    }
+  ]
+}
