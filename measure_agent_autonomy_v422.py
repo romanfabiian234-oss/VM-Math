@@ -9,14 +9,22 @@ from measure_vm_math_runtime import read_events, union, iso
 def ts(x):
     return datetime.fromisoformat(x.replace('Z','+00:00')).timestamp() if isinstance(x,str) else float(x)
 
+def subtract(a,b,waits):
+    pieces=[]
+    for c,d in union([(max(a,c),min(b,d)) for c,d in waits if min(b,d)>max(a,c)]):
+        if c>a:pieces.append((a,c))
+        a=max(a,d)
+    if a<b:pieces.append((a,b))
+    return pieces
+
 def calculate(notes,events,start,end):
     def clipped(a,b):return (max(start,a),min(end,b))
     def total(intervals):return sum(b-a for a,b in union([(a,b) for a,b in intervals if b>a]))
-    notes=[r for r in notes if start<=r['t']<=end]
+    notes=[r for r in notes if r['t']<=end]
     used=defaultdict(list)
     for r in notes:
         if r.get('id'):used[r['id']].append(r)
-    agent=[]; envelopes=[]
+    agent=[]; envelopes=[]; explicit_wait=[]
     for ident, rows in sorted(used.items(),key=lambda p:p[1][0]['t']):
         wakes=[x for x in rows if x['event']=='wake']
         if not wakes:
@@ -25,8 +33,20 @@ def calculate(notes,events,start,end):
         a=ts(w.get('start_utc',w.get('automation_started_utc',w['t'])))
         e=next((r for r in reversed(rows) if r['event']=='pre_final'),None)
         b=e['t'] if e else rows[-1]['t']
-        agent.append(clipped(a,b))
-        envelopes.append(dict(id=ident,first=iso(a),last=iso(b),observed_envelope_s=max(0,b-a),
+        lo,hi=clipped(a,b)
+        if hi<=lo:continue
+        waits=[]; anchor=None
+        for row in rows:
+            if row['event']=='tool_wait_start':anchor=row['t']
+            if row['event']=='tool_wait_end' and anchor is not None:
+                waits.append((anchor,row['t']));anchor=None
+        if anchor is not None:waits.append((anchor,hi))
+        active=subtract(lo,hi,waits)
+        agent+=active
+        wait_only=subtract(lo,hi,active)
+        explicit_wait+=wait_only
+        envelopes.append(dict(id=ident,first=iso(lo),last=iso(hi),observed_envelope_s=hi-lo,
+             agent_work_proxy_s=total(active),recorded_passive_wait_s=total(wait_only),
              termination=e.get('reason') if e else 'no_authoritative_end_only_last_marker',
              trigger=w.get('trigger'),actual_work_events=sum(x['event'] in ('decision','result') for x in rows),
              last_wake_ingress=iso(w['t'])))
@@ -60,12 +80,12 @@ def calculate(notes,events,start,end):
             gaps.append(dict(first=iso(last),last=iso(a),duration_s=a-last,observed_context=reason))
         last=max(last,b)
     return dict(window_start=iso(start),window_end=iso(end),window_wall_s=end-start,
-                agent_observed_envelope_s=observed,closed_worker_union_s=computed,
+                agent_observed_envelope_s=observed,closed_worker_union_s=computed,explicit_agent_wait_s=total(explicit_wait),
                 overlap_s=observed+computed-combined,coverage_union_s=combined,
                 gap_duration_s=end-start-combined,agent_envelopes=envelopes,closed_jobs=jobs,
                 no_exact_end_jobs=[k for k,t in unclosed if start<=t<=end],
-                inter_turn_uncovered_gaps=gaps,markers=dict(Counter(r['event'] for r in notes)),
-                cautions='Agent envelopes include tools and reasoning gaps, not CPU or exact typing/turn close. Uncovered time is not proof all work stopped. Only paired, observed timed worker starts/ends were credited.')
+                inter_turn_uncovered_gaps=gaps,markers=dict(Counter(r['event'] for r in notes if start<=r['t']<=end)),
+                cautions='Agent observation excludes explicitly logged passive waits, but otherwise includes tools and reasoning gaps, not CPU or exact typing/turn close. Uncovered time is not proof all work stopped. Only paired, observed timed worker starts/ends were credited.')
 def main():
     p=argparse.ArgumentParser()
     p.add_argument('--state',type=Path,required=True);p.add_argument('--start',required=True);p.add_argument('--end',required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
