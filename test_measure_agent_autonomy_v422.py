@@ -30,4 +30,13 @@ class TestMeasurement(unittest.TestCase):
         self.assertEqual(x['agent_observed_envelope_s'],0)
         self.assertEqual(x['gap_duration_s'],10)
 
+    def test_wait_tail_with_distant_fallback_not_misattributed(self):
+        n=[note(1,'wake','a'),note(2,'tool_wait_start','a'),note(4,'tool_wait_end','a'),note(5,'pre_final','a',reason='done'),
+           note(7,'wake','b',trigger='scheduled fallback'),note(9,'pre_final','b',reason='done')]
+        q=calculate(n,[run(2,'start'),run(3,'complete')],1,10)
+        gaps=q['inter_turn_uncovered_gaps']
+        self.assertEqual([g['observed_context'] for g in gaps],[
+          'explicit_wait_tail_after_compute','existing_schedule_fallback','scoring_window_tail_after_last_science_marker'])
+        self.assertEqual([g['duration_s'] for g in gaps],[1,2,1])
+
 if __name__=='__main__':unittest.main()

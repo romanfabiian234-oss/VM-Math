@@ -72,10 +72,15 @@ def calculate(notes,events,start,end):
     gaps=[]; last=start
     for a,b in covered+[(end,end)]:
         if a>last:
-            before=next((s for s in reversed(envelopes) if ts(s['last'])<=last+.001),None)
-            after=next((s for s in envelopes if ts(s['first'])>=a-.001),None)
+            # Boundary coincidence, not simply an earlier/later envelope. Otherwise
+            # a 0.2 s executor-return tail in a live turn inherits a distant fallback.
+            before=next((s for s in reversed(envelopes) if abs(ts(s['last'])-last)<.001),None)
+            after=next((s for s in envelopes if abs(ts(s['first'])-a)<.001),None)
+            wait_tail=any(c-.001<=last<=a<=d+.001 for c,d in explicit_wait)
             reason=('accepted_immediate_handoff_wait' if after and 'immediate' in (after['trigger'] or '') and before
                     else 'existing_schedule_fallback' if after and 'schedule' in (after['trigger'] or '') and before
+                    else 'explicit_wait_tail_after_compute' if wait_tail
+                    else 'scoring_window_tail_after_last_science_marker' if abs(a-end)<.001 and before
                     else 'no_observed_agent_or_compute_cause_not_established')
             gaps.append(dict(first=iso(last),last=iso(a),duration_s=a-last,observed_context=reason))
         last=max(last,b)
