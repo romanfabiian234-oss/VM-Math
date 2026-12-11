@@ -1,0 +1,31 @@
+{
+  "id": "v396-clutrr-manual-witness-motifs",
+  "hypothesis": "Source review can attribute pattern misses to binding scope or source evidence rather than treating all unmatched rows as errors.",
+  "jobs": [
+    {
+      "id": "v396-clutrr-manual-witness-motifs",
+      "script": "research_clutrr_review_v396.py",
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/clutrr-v394-train.csv",
+        "--test",
+        "../vm-math-dec10-pilot-v364/clutrr-v394-test.csv",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v396-clutrr-manual-witness-motifs.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v396-clutrr-manual-witness-motifs.json",
+      "keys": [
+        "route",
+        "counts",
+        "supported_per_motif"
+      ],
+      "needs": [
+        "v395-clutrr-template-review"
+      ],
+      "ram": 384,
+      "max_threads": 1,
+      "seconds": 10,
+      "timeout": 40
+    }
+  ]
+}

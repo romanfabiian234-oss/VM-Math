@@ -1,0 +1,58 @@
+{
+  "id": "v394-clutrr-ordered-edge-audit",
+  "hypothesis": "Human-derived language may express the annotated ordered relation chain beyond isolated keywords, with exact masking to reject repeated full templates.",
+  "jobs": [
+    {
+      "id": "v394-clutrr-ordered-edge-audit",
+      "script": "research_clutrr_edges_v394.py",
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/clutrr-v394-train.csv",
+        "--test",
+        "../vm-math-dec10-pilot-v364/clutrr-v394-test.csv",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v394-clutrr-ordered-edge-audit.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v394-clutrr-ordered-edge-audit.json",
+      "keys": [
+        "route",
+        "counts",
+        "supported_relation_pairs"
+      ],
+      "needs": [
+        "v393-nlgraph-unseen-surface-review"
+      ],
+      "ram": 384,
+      "max_threads": 1,
+      "seconds": 10,
+      "timeout": 40
+    },
+    {
+      "id": "v395-clutrr-template-review",
+      "script": "research_clutrr_edges_v394.py",
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/clutrr-v394-train.csv",
+        "--test",
+        "../vm-math-dec10-pilot-v364/clutrr-v394-test.csv",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v395-clutrr-template-review.json",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v394-clutrr-ordered-edge-audit.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v395-clutrr-template-review.json",
+      "keys": [
+        "route",
+        "counts",
+        "next"
+      ],
+      "needs": [
+        "v394-clutrr-ordered-edge-audit"
+      ],
+      "ram": 256,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 30
+    }
+  ]
+}
