@@ -1,0 +1,20 @@
+# Local branch binding and a sharp quantitative implicit radius (V588–596)
+
+The [MIT implicit-function question](https://live.ocw.mit.edu/courses/18-100b-real-analysis-spring-2025/mit18_100b_s25_pset10.pdf#page=1) admits the requested local derivative, even though a second real branch exists away from the nominated point. The [Toronto §3.1 tasks](https://www.math.utoronto.ca/courses/mat237y1/20199/notes/Chapter3/S3.1.html) and [UBC CLP tasks](https://personal.math.ubc.ca/~CLP/CLP3/clp_3_mc/sec_lin_approx.html) isolate requested unknowns and exact vs linear-approximation targets. On eight additional distinct author roots we checked the point, derivative block and required conclusion; four smooth graph claims are ruled out by inconsistent necessary derivative equations, not merely by singular determinants. On the axes, a unique continuous selected branch through the origin is compatible with the relation not being locally a graph. A cubed defining residual can lose first-order information while preserving the solution set. A failed formatting-equality assertion in V587 remains recorded; V588 verifies mathematical equivalence.
+
+**Approximate and exact need not agree near an implicit fold.** In the Toronto quadratic example, the open and closed smooth-radius questions have different attainment; a rational discriminant check identified 797 disagreements among 4,800 floating near-fold admissions. Conjugate evaluation did not give a false zero in 4,000 near-origin samples, unlike 1,600 by direct subtraction. The tangent approximation is a separate requested quantity. Toronto's printed directional inequality cannot be an upper bound on the absolute vertical derivative: it fails at the base point for any positive test radius. Its useful direction is a lower bound on the vertical derivative, and the base point must actually lie on the level set.
+
+## Sharp theorem under a global Hessian assumption (V596)
+
+Let F be C² on the entire plane, with F(0,0)=0, |F_x(0,0)|=c, |F_y(0,0)|=b>0, and Euclidean operator norm of the Hessian at most a>0 globally. The sharp universally guaranteed symmetric **open** x-radius for a unique C¹ root in |y|<b/a is
+
+**R = (sqrt(b²+c²) − c)/a.**
+
+This is an independently checked application of the standard [smooth convex two-jet inequality](https://optimization-online.org/wp-content/uploads/2015/03/4814.pdf), not a claim of priority. A weaker disk certificate and the intermediate vertical-convexity proof were separately verified in V594–595.
+
+1. Scale the Hessian bound to one and the initial gradient to (−t,1); write t=c/b and s for the normalized horizontal coordinate. Taylor bounds give opposite signs at y=−1 and y=1 whenever s²+2t|s|<1, so a root exists in the strip.
+2. For a root at d=(s,y), write g₀ and g_d for the two gradients. Apply the 2-smooth convex inequality in both directions to F+||·||²/2. Since F vanishes at both points, it gives ||g_d−g₀||²+2|(g_d+g₀)·d|≤||d||². The global domain justifies this use of the inequality.
+3. If its vertical derivative is zero, set w=g_{d,x}+t, D=y−2ts. The left side is 1+w²+2|sw+D|. For s>0, minimizing over w gives penalty D²/s² if |D|≤s², and 2|D|−s² otherwise. In the central piece the largest possible gap between right and left is no more than s²−1+(2ts)²/(1−s²)<0. In each outside piece the gap is convex in y, and the endpoints of that piece (including y=±1 if present) have negative gaps. Reflection covers s<0. At s=0 vertical monotonicity is strict in the strip.
+4. The number of roots locally persists by compactness and the Implicit Function Theorem: roots are simple and cannot leave through the horizontal strip boundaries. There is exactly one at s=0, hence one throughout the open interval. The smooth quadratic F(x,y)=−cx+by−a(x²+y²)/2 has no root at any x>R, proving sharpness.
+
+Two thousand rational cases checked the minimization and strict comparisons; this is supplemental to the proof. No extension is claimed for a merely local Hessian bound without the necessary enclosing domain, general vector-valued dependent variables, or the boundary itself.
