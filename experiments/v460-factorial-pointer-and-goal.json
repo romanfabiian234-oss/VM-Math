@@ -1,0 +1,29 @@
+{
+  "hypothesis": "Separate numeric extrapolation from new wording and measure pointer-role plus exact executor against matched direct classifier before any natural-text claim.",
+  "id": "v460-factorial-pointer-and-goal",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v460-factorial-pointer-and-goal.json",
+        "--progress",
+        "../vm-math-neural-state/recovery-v226/v460-factorial-pointer-and-goal.progress.jsonl"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v460-factorial-pointer-and-goal.json",
+      "id": "v460-factorial-pointer-and-goal",
+      "keys": [
+        "route",
+        "rows",
+        "test_cells"
+      ],
+      "max_threads": 2,
+      "needs": [
+        "v459-fact-goal-counterfactual-fit"
+      ],
+      "ram": 1400,
+      "script": "research_factored_scope_v460.py",
+      "seconds": 200,
+      "timeout": 600
+    }
+  ]
+}

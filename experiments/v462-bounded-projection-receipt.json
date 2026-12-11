@@ -1,0 +1,27 @@
+{
+  "hypothesis": "Verify complete integer fibers and exact min/max from mathematical receipts without trusting project() constructor; reject dropped slices and endpoints.",
+  "id": "v462-bounded-projection-receipt",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v462-bounded-projection-receipt.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v462-bounded-projection-receipt.json",
+      "id": "v462-bounded-projection-receipt",
+      "keys": [
+        "route",
+        "checks",
+        "trials"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v461-im-integer-box-projection"
+      ],
+      "ram": 180,
+      "script": "research_projection_receipt_v462.py",
+      "seconds": 10,
+      "timeout": 80
+    }
+  ]
+}

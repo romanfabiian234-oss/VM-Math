@@ -1,0 +1,27 @@
+{
+  "hypothesis": "Reduce proof size and time by enumerating the smaller finite coordinate. Preserve claim, true domain, and verified extrema under exact axis swap.",
+  "id": "v463-projection-axis-optimization",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v463-projection-axis-optimization.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v463-projection-axis-optimization.json",
+      "id": "v463-projection-axis-optimization",
+      "keys": [
+        "route",
+        "checks",
+        "measured"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v462-bounded-projection-receipt"
+      ],
+      "ram": 280,
+      "script": "research_projection_axis_opt_v463.py",
+      "seconds": 35,
+      "timeout": 90
+    }
+  ]
+}
