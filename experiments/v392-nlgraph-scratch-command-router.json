@@ -1,0 +1,63 @@
+{
+  "id": "v392-nlgraph-scratch-command-router",
+  "hypothesis": "A tiny scratch sequence router may transfer polarity and endpoint choice across newly authored structures; compare with positional and bag controls.",
+  "jobs": [
+    {
+      "id": "v392-nlgraph-scratch-command-router",
+      "script": "research_nlgraph_surface_v392.py",
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/nlg390-train.json",
+        "--test",
+        "../vm-math-dec10-pilot-v364/nlg390-test.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v392-nlgraph-scratch-command-router.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v392-nlgraph-scratch-command-router.json",
+      "keys": [
+        "route",
+        "roots",
+        "runs"
+      ],
+      "needs": [
+        "v391-nlgraph-paired-plan-metrics"
+      ],
+      "ram": 768,
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 55
+    },
+    {
+      "id": "v393-nlgraph-unseen-surface-review",
+      "script": "research_nlgraph_surface_v392.py",
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/nlg390-train.json",
+        "--test",
+        "../vm-math-dec10-pilot-v364/nlg390-test.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v393-nlgraph-unseen-surface-review.json",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v392-nlgraph-scratch-command-router.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v393-nlgraph-unseen-surface-review.json",
+      "keys": [
+        "route",
+        "held_summary",
+        "reason"
+      ],
+      "needs": [
+        "v392-nlgraph-scratch-command-router"
+      ],
+      "when": {
+        "job": "v392-nlgraph-scratch-command-router",
+        "field": "route",
+        "equals": "diagnose_transfer"
+      },
+      "ram": 768,
+      "max_threads": 1,
+      "seconds": 10,
+      "timeout": 40
+    }
+  ]
+}
