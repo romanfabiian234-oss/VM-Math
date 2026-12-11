@@ -1,0 +1,35 @@
+{
+  "id": "v428-gsmplus-op-stability",
+  "hypothesis": "Same-plan author perturbations should retain correct operator pair under real lexical noises. Freeze V423 prior k and compare accuracy on both views versus mere stable-wrong behavior.",
+  "jobs": [
+    {
+      "id": "v428-gsmplus-op-stability",
+      "script": "research_gsmplus_op_stability_v428.py",
+      "args": [
+        "--full",
+        "../vm-math-dec10-pilot-v364/gsmplus-full.jsonl",
+        "--mini",
+        "../vm-math-dec10-pilot-v364/gsmplus-mini.jsonl",
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--test",
+        "../vm-math-dec10-pilot-v364/gsm-v416-test.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v428-gsmplus-op-stability.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v428-gsmplus-op-stability.json",
+      "keys": [
+        "route",
+        "results",
+        "rejected"
+      ],
+      "needs": [
+        "v427-svamp-goal-pairs"
+      ],
+      "max_threads": 1,
+      "ram": 900,
+      "seconds": 7,
+      "timeout": 100
+    }
+  ]
+}

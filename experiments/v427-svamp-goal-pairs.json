@@ -1,0 +1,31 @@
+{
+  "id": "v427-svamp-goal-pairs",
+  "hypothesis": "Previous two-op ASDiv scope lacks naturally paired goals. Test single-step exact author SVAMP goal contrasts with 8+ distinct body groups and GSM-only fit scope. Masked overlap excluded; no held tuning or invented samples.",
+  "jobs": [
+    {
+      "id": "v427-svamp-goal-pairs",
+      "script": "research_svamp_goal_pairs_v427.py",
+      "args": [
+        "--svamp",
+        "../vm-math-dec10-pilot-v364/svamp-v427.json",
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v427-svamp-goal-pairs.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v427-svamp-goal-pairs.json",
+      "keys": [
+        "route",
+        "fit",
+        "screen"
+      ],
+      "needs": [
+        "v426-asdiv-operator-allowed"
+      ],
+      "max_threads": 1,
+      "ram": 900,
+      "seconds": 5,
+      "timeout": 90
+    }
+  ]
+}
