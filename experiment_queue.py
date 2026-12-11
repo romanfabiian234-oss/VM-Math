@@ -259,9 +259,19 @@ def run_locked(a,storage,global_dir):
     frontier=getattr(a,"frontier",None)
     registry_file=storage/"frontier.json"
     registry=read(registry_file) if registry_file.exists() else []
+    allowlist=getattr(a,"allowlist",None)
+    def approved(job):
+        if allowlist is not None:
+            known=read(allowlist)
+            name=job["script"]
+            if known.get(name)!=hashlib.sha256(Path(name).read_bytes()).hexdigest():
+                raise ValueError("queue script is not in the exact local allowlist")
     def combined(base, decisions):
         staged=[j for p in packets(inbox) for j in p["jobs"]]
-        return clean_jobs({"jobs":read(base)["jobs"]+staged+[j for d in decisions for j in d["jobs"]]})
+        out=clean_jobs({"jobs":read(base)["jobs"]+staged+[j for d in decisions for j in d["jobs"]]})
+        for job in out.values():
+            approved(job)
+        return out
     jobs=combined(a.manifest,registry)
     origins={j["id"]:(p["id"],p.get("ready_unix")) for p in packets(inbox) for j in p["jobs"]}
     policy=deadline_policy(storage)
@@ -379,7 +389,9 @@ def run_locked(a,storage,global_dir):
                 p,opened,started=runners[key]
                 rss=child_rss(p.pid)
                 state["peak_rss_mib"]=max(rss,state.get("peak_rss_mib",0))
-                if time.monotonic()-started>j["timeout"] and p.poll() is None:
+                over_rss=getattr(a,"enforce_rss",False) and rss>j["ram"]
+                if (time.monotonic()-started>j["timeout"] or over_rss) and p.poll() is None:
+                    emit("job_budget_stop",job=key,reason="rss" if over_rss else "timeout")
                     try:
                         os.killpg(p.pid,signal.SIGKILL)
                     except ProcessLookupError:
@@ -447,6 +459,7 @@ def run_locked(a,storage,global_dir):
             if not picked:
                 break
             j,n=picked
+            approved(j)
             key=j["id"]
             lease=lockfile(storage/(key+".lock"))
             if lease is None:
@@ -467,7 +480,10 @@ def run_locked(a,storage,global_dir):
             env={**os.environ,"OMP_NUM_THREADS":str(n),"OPENBLAS_NUM_THREADS":"1",
                  "MKL_NUM_THREADS":str(n),"NUMEXPR_NUM_THREADS":"1","PYTHONUNBUFFERED":"1"}
             try:
-                p=subprocess.Popen(cmd,stdout=f,stderr=g,env=env,start_new_session=True,pass_fds=(lease,slot))
+                # A separate process group gives timeout a bounded kill scope.
+                # In ordinary mode the child remains in the same POSIX session.
+                launch={"process_group":0} if getattr(a,"ordinary_group",False) else {"start_new_session":True}
+                p=subprocess.Popen(cmd,stdout=f,stderr=g,env=env,pass_fds=(lease,slot),**launch)
             except Exception:
                 f.close();g.close()
                 raise
@@ -539,6 +555,9 @@ if __name__=="__main__":
     p.add_argument("--reserve-mib",type=int,default=1536)
     p.add_argument("--disk-reserve-mib",type=int,default=192)
     p.add_argument("--inspect",action="store_true")
+    p.add_argument("--ordinary-group",action="store_true")
+    p.add_argument("--enforce-rss",action="store_true")
+    p.add_argument("--allowlist",type=Path)
     a=p.parse_args()
     if a.inspect:
         print(json.dumps(inspect(a.state),sort_keys=True))

@@ -1,0 +1,92 @@
+{
+  "id": "v372-drop-witness-families",
+  "hypothesis": "Separate exact difference and threshold counts before reviewing semantics; process only active recovery window.",
+  "jobs": [
+    {
+      "id": "v372-drop-screen",
+      "script": "research_drop_route_v372.py",
+      "args": [
+        "--mode",
+        "screen",
+        "--source",
+        "../vm-math-dec10-pilot-v364/drop-v368.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v372.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v372.json",
+      "keys": [
+        "route",
+        "roots_by_candidate_family"
+      ],
+      "needs": [],
+      "seconds": 5,
+      "ram": 512,
+      "max_threads": 1,
+      "timeout": 45
+    },
+    {
+      "id": "v373-drop-audit-sample",
+      "script": "research_drop_route_v372.py",
+      "args": [
+        "--mode",
+        "sample",
+        "--source",
+        "../vm-math-dec10-pilot-v364/drop-v368.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v373.json",
+        "--screen",
+        "../vm-math-neural-state/recovery-v226/v372.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v373.json",
+      "keys": [
+        "route",
+        "roots_by_candidate_family",
+        "next"
+      ],
+      "needs": [
+        "v372-drop-screen"
+      ],
+      "seconds": 5,
+      "ram": 512,
+      "max_threads": 1,
+      "timeout": 45,
+      "when": {
+        "job": "v372-drop-screen",
+        "field": "route",
+        "equals": "audit_sample"
+      }
+    },
+    {
+      "id": "v373-drop-yield-diagnostic",
+      "script": "research_drop_route_v372.py",
+      "args": [
+        "--mode",
+        "diagnose",
+        "--source",
+        "../vm-math-dec10-pilot-v364/drop-v368.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v373-yield.json",
+        "--screen",
+        "../vm-math-neural-state/recovery-v226/v372.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v373-yield.json",
+      "keys": [
+        "route",
+        "roots_by_candidate_family",
+        "next"
+      ],
+      "needs": [
+        "v372-drop-screen"
+      ],
+      "seconds": 5,
+      "ram": 512,
+      "max_threads": 1,
+      "timeout": 45,
+      "when": {
+        "job": "v372-drop-screen",
+        "field": "route",
+        "equals": "audit_yield"
+      }
+    }
+  ]
+}
