@@ -40,6 +40,15 @@ WINDOW
     --ordinary-group --enforce-rss --max-heavy 2 --start-window-s "$start_window" \
     --reserve-mib 1536 --disk-reserve-mib 192 |
     tee "$state/events-$(date -u +%Y%m%dT%H%M%S)-$$.jsonl"
+  # A measurement error must never discard the actual event journal.
+  if [[ -f measure_vm_math_runtime.py ]]; then
+    runtime_tmp="$state/.runtime-$(date -u +%Y%m%dT%H%M%S)-$$.json"
+    if "$py" measure_vm_math_runtime.py --state "$state" --at "$(date +%s.%N)" --out "$runtime_tmp"; then
+      mv -f "$runtime_tmp" "$state/runtime.latest.json"
+    else
+      printf '%s\n' 'runtime rollup unavailable; keep event journals' >&2
+    fi
+  fi
   exit
 fi
 # A remounted workspace may have tracked proposal packets but no observed local history.

@@ -1,0 +1,80 @@
+{
+  "id": "v413-pisa-mean-membership",
+  "hypothesis": "When source facts do not determine the answer, add just the missing cap or denominator condition and demand distinct exact certificates on two official OECD item roots.",
+  "jobs": [
+    {
+      "id": "v413-pisa-mean-membership",
+      "script": "research_pisa_necessary_scope_v413.py",
+      "needs": [
+        "v412-perturb-distinguish-plan-execution"
+      ],
+      "keys": [
+        "route",
+        "source_answer",
+        "authored_answer"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v413-pisa-mean-membership.json",
+      "args": [
+        "--stage",
+        "mean",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v413-pisa-mean-membership.json"
+      ],
+      "max_threads": 1,
+      "ram": 256,
+      "seconds": 4,
+      "timeout": 35
+    },
+    {
+      "id": "v414-pisa-missing-denominator",
+      "script": "research_pisa_necessary_scope_v413.py",
+      "needs": [
+        "v412-perturb-distinguish-plan-execution"
+      ],
+      "keys": [
+        "route",
+        "source_answer",
+        "authored_answer",
+        "rational_cases"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v414-pisa-missing-denominator.json",
+      "args": [
+        "--stage",
+        "forest",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v414-pisa-missing-denominator.json"
+      ],
+      "max_threads": 1,
+      "ram": 256,
+      "seconds": 4,
+      "timeout": 35
+    },
+    {
+      "id": "v415-pisa-plan-vs-fixed-answer",
+      "script": "research_pisa_necessary_scope_v413.py",
+      "needs": [
+        "v413-pisa-mean-membership",
+        "v414-pisa-missing-denominator"
+      ],
+      "keys": [
+        "route",
+        "correct_oracle_pairs",
+        "fixed_original_answer_pairs"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v415-pisa-plan-vs-fixed-answer.json",
+      "args": [
+        "--stage",
+        "compare",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v415-pisa-plan-vs-fixed-answer.json",
+        "--receipts",
+        "../vm-math-neural-state/recovery-v226/v413-pisa-mean-membership.json",
+        "../vm-math-neural-state/recovery-v226/v414-pisa-missing-denominator.json"
+      ],
+      "max_threads": 1,
+      "ram": 256,
+      "seconds": 4,
+      "timeout": 35
+    }
+  ]
+}

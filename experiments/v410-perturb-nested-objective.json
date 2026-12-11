@@ -1,0 +1,91 @@
+{
+  "id": "v410-perturb-nested-objective",
+  "hypothesis": "Test nested objective vs one-cue interpretation and exactly-two vs every-category selection on independently solvable source wording; add independent branches before launching.",
+  "jobs": [
+    {
+      "id": "v410-perturb-nested-objective",
+      "script": "research_perturb_goal_scope_v410.py",
+      "needs": [
+        "v408-perturb-factored-coin-label"
+      ],
+      "keys": [
+        "route",
+        "labels_matched",
+        "structure_plan_matches"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v410-perturb-nested-objective.json",
+      "args": [
+        "--simple",
+        "../vm-math-dec10-pilot-v364/mp-v397-simple.jsonl",
+        "--hard",
+        "../vm-math-dec10-pilot-v364/mp-v397-hard.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v410-perturb-nested-objective.json",
+        "--stage",
+        "nested"
+      ],
+      "max_threads": 1,
+      "ram": 256,
+      "seconds": 3,
+      "timeout": 35
+    },
+    {
+      "id": "v411-perturb-category-predicate",
+      "script": "research_perturb_goal_scope_v410.py",
+      "needs": [
+        "v408-perturb-factored-coin-label"
+      ],
+      "keys": [
+        "route",
+        "labels_matched",
+        "structure_plan_matches"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v411-perturb-category-predicate.json",
+      "args": [
+        "--simple",
+        "../vm-math-dec10-pilot-v364/mp-v397-simple.jsonl",
+        "--hard",
+        "../vm-math-dec10-pilot-v364/mp-v397-hard.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v411-perturb-category-predicate.json",
+        "--stage",
+        "cats"
+      ],
+      "max_threads": 1,
+      "ram": 256,
+      "seconds": 3,
+      "timeout": 35
+    },
+    {
+      "id": "v412-perturb-distinguish-plan-execution",
+      "script": "research_perturb_goal_scope_v410.py",
+      "needs": [
+        "v410-perturb-nested-objective",
+        "v411-perturb-category-predicate"
+      ],
+      "keys": [
+        "route",
+        "answers_verified",
+        "notes"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v412-perturb-distinguish-plan-execution.json",
+      "args": [
+        "--simple",
+        "../vm-math-dec10-pilot-v364/mp-v397-simple.jsonl",
+        "--hard",
+        "../vm-math-dec10-pilot-v364/mp-v397-hard.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v412-perturb-distinguish-plan-execution.json",
+        "--stage",
+        "decision",
+        "--receipts",
+        "../vm-math-neural-state/recovery-v226/v410-perturb-nested-objective.json",
+        "../vm-math-neural-state/recovery-v226/v411-perturb-category-predicate.json"
+      ],
+      "max_threads": 1,
+      "ram": 256,
+      "seconds": 3,
+      "timeout": 35
+    }
+  ]
+}
