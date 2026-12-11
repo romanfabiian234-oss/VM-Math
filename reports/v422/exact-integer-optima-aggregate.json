@@ -1,0 +1,106 @@
+{
+  "v637-bounded-integer-optimum": {
+    "cases": 1900,
+    "counts": {
+      "empty": 1452,
+      "multiple_optimizers": 87,
+      "negative_max": 131,
+      "nonconstant_multiple_optimizers": 64
+    },
+    "route": "exact_value_witness_and_ties_from_given_plan",
+    "wide_bound_digits": 30,
+    "wide_corner_certified": true
+  },
+  "v638-objective-level-fibers": {
+    "empty_levels": 7687,
+    "huge_tie_count_digits": 24,
+    "levels": 8713,
+    "nonempty_levels": 1026,
+    "optimum_independently_crosschecked": 800,
+    "route": "compact_complete_objective_fibers_not_language"
+  },
+  "v639-exact-strict-rational-plans": {
+    "adjacent_integer_25_digit_targets_distinguished": true,
+    "checked": 1250,
+    "route": "exact_strict_rational_plan_normalization_not_language",
+    "scope_counterfactuals": {
+      "changed_legal_set": 125,
+      "weaken_strict_changes_value_or_feasibility": 27
+    }
+  },
+  "v640-integer-relaxation-source-audit": {
+    "reason": "incorrect manually entered expected LP and integer values, independently resolved in V641",
+    "status": "failed"
+  },
+  "v641-verified-integer-relaxation-source-audit": {
+    "branch_trace_out_of_scope": true,
+    "coordinate_swap_not_independent": true,
+    "independent_roots": 5,
+    "ntu_positive_vs_nonnegative_optimal_value_same": true,
+    "route": "external_numerical_audit_given_plans_not_profile_accuracy",
+    "stats": [
+      {
+        "feasible_roundings": 2,
+        "floor_relaxation_gap": "1",
+        "nearest_feasible": false,
+        "root": "applied-mathematical-programming-9.4",
+        "rounding_can_certify_exact_optimum": false
+      },
+      {
+        "feasible_roundings": 1,
+        "floor_relaxation_gap": "2",
+        "nearest_feasible": false,
+        "root": "furini-2.1",
+        "rounding_can_certify_exact_optimum": false
+      },
+      {
+        "feasible_roundings": 1,
+        "floor_relaxation_gap": "0",
+        "nearest_feasible": true,
+        "root": "furini-2.2",
+        "rounding_can_certify_exact_optimum": false
+      },
+      {
+        "feasible_roundings": 1,
+        "floor_relaxation_gap": "0",
+        "nearest_feasible": false,
+        "root": "furini-2.3",
+        "rounding_can_certify_exact_optimum": false
+      },
+      {
+        "feasible_roundings": 1,
+        "floor_relaxation_gap": "2",
+        "nearest_feasible": false,
+        "root": "ntu-or-problem-1",
+        "rounding_can_certify_exact_optimum": true
+      }
+    ]
+  },
+  "v642-residue-and-dual-optimum-cap": {
+    "checks": 1700,
+    "counters": {
+      "calls": 3428,
+      "feasible": 877,
+      "feasible_solved_at_certified_top": 438,
+      "wide_threshold_calls": 0
+    },
+    "route": "certified_dual_and_lattice_bound_not_language",
+    "small_new_process_ns_median": 84435.0,
+    "small_old_process_ns_median": 144204.0,
+    "wide_cases": 20,
+    "wide_new_process_ns_median": 83885.0,
+    "wide_old_process_ns_median": 9947652.0
+  },
+  "v643-lattice-row-cuts": {
+    "cases": 1450,
+    "counters": {
+      "cap_reaches_integer_optimum_after_only": 41,
+      "congruence_or_constant_infeasible": 382,
+      "improved_meaningfully": 324,
+      "tightened_a_row": 795
+    },
+    "large_lp_gap_closed_digits": 46,
+    "route": "lattice_row_cuts_exact_preservation_not_language",
+    "shifted_negative_bound_verified": true
+  }
+}
