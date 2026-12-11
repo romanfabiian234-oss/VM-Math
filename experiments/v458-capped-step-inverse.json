@@ -1,0 +1,27 @@
+{
+  "hypothesis": "Certify time preimages under explicitly rounded capped block charging. Observed price may specify an interval, not a unique time; cap may truncate all valid elapsed time.",
+  "id": "v458-capped-step-inverse",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v458-capped-step-inverse.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v458-capped-step-inverse.json",
+      "id": "v458-capped-step-inverse",
+      "keys": [
+        "route",
+        "checks",
+        "cases"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v457-openstax-piecewise-budget"
+      ],
+      "ram": 180,
+      "script": "research_capped_step_inverse_v458.py",
+      "seconds": 10,
+      "timeout": 80
+    }
+  ]
+}

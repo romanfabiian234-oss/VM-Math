@@ -1,0 +1,30 @@
+{
+  "hypothesis": "Source-pinned distinction of repeated reference, inconsistent positive equal groups, and nonunique count of equal groups. Certify with independent enumeration.",
+  "id": "v455-umwp-inconsistent-vs-underdetermined",
+  "jobs": [
+    {
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/umwp-v445.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v455-umwp-inconsistent-vs-underdetermined.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v455-umwp-inconsistent-vs-underdetermined.json",
+      "id": "v455-umwp-inconsistent-vs-underdetermined",
+      "keys": [
+        "route",
+        "controls",
+        "contradiction",
+        "repeated_variable"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v454-umwp-lexical-calibration"
+      ],
+      "ram": 180,
+      "script": "research_umwp_equal_groups_v455.py",
+      "seconds": 15,
+      "timeout": 80
+    }
+  ]
+}

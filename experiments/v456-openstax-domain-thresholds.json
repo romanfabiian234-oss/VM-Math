@@ -1,0 +1,28 @@
+{
+  "hypothesis": "Test explicit integer and cent grids versus rational continuous strict/inclusive endpoints on independent publisher problems, independently validated and without default rounding.",
+  "id": "v456-openstax-domain-thresholds",
+  "jobs": [
+    {
+      "args": [
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v456-openstax-domain-thresholds.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v456-openstax-domain-thresholds.json",
+      "id": "v456-openstax-domain-thresholds",
+      "keys": [
+        "route",
+        "roots",
+        "bounded_checks",
+        "rational_membership_checks"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v455-umwp-inconsistent-vs-underdetermined"
+      ],
+      "ram": 180,
+      "script": "research_openstax_unit_scope_v456.py",
+      "seconds": 15,
+      "timeout": 80
+    }
+  ]
+}
