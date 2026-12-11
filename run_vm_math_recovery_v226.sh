@@ -16,6 +16,19 @@ assert data["qualifier"]=="v371-bounded-pass" and data["historical_ledger"]=="un
 LINEAGE
   exec 9>"$state/wrapper.lock"
   if ! flock -n 9; then printf '%s\n' '{"status":"already_running"}'; exit 0; fi
+  # The guard uses the owner's deadline rather than imposing a second 10-minute cutoff.
+  start_window="$("$py" - "$state/deadline.json" <<'WINDOW'
+import json,sys,time
+from datetime import datetime
+d=json.load(open(sys.argv[1],encoding="utf-8"))
+remaining=datetime.fromisoformat(d["finish_by"]).timestamp()-d["report_reserve_seconds"]-time.time()
+print(max(0,int(remaining)))
+WINDOW
+)"
+  if [[ "$start_window" == 0 ]]; then
+    printf '%s\n' '{"status":"deadline_reserve_no_launch"}'
+    exit 0
+  fi
   frontier_args=()
   if [[ -s "$state/frontier-current.json" ]]; then
     frontier_args=(--frontier "$state/frontier-current.json")
@@ -24,7 +37,7 @@ LINEAGE
   # historical ready proposals from the closed experimental window.
   "$py" experiment_queue.py experiments/vm-math-recovery-v226.json --state "$state" \
     --inbox "$state/ready-current" --allowlist "$state/approved-scripts.json" "${frontier_args[@]}" \
-    --ordinary-group --enforce-rss --max-heavy 2 --start-window-s 600 \
+    --ordinary-group --enforce-rss --max-heavy 2 --start-window-s "$start_window" \
     --reserve-mib 1536 --disk-reserve-mib 192 |
     tee "$state/events-$(date -u +%Y%m%dT%H%M%S)-$$.jsonl"
   exit
@@ -47,5 +60,5 @@ if ! flock -w 12 9; then
  printf '%s\n' '{"status":"already_running","scope":"recovered_vm_math"}'; exit 0
 fi
 "$py" experiment_queue.py experiments/vm-math-recovery-v226.json --state "$state" --inbox "$inbox" \
- --max-heavy 2 --start-window-s 600 --reserve-mib 1536 --disk-reserve-mib 192 |
+ --max-heavy 2 --start-window-s "$start_window" --reserve-mib 1536 --disk-reserve-mib 192 |
  tee "$state/events-$(date -u +%Y%m%dT%H%M%S)-$$.jsonl"
