@@ -1,0 +1,35 @@
+{
+  "hypothesis": "Test symbolic top-plan stability when values vary but the masked structure and admissible correct mathematical plan remain. One fixed frozen model rank plus candidate execution, no labels in actual decoding.",
+  "id": "v444-gsm-execution-stability",
+  "jobs": [
+    {
+      "args": [
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--test",
+        "../vm-math-dec10-pilot-v364/gsm-v416-test.jsonl",
+        "--bundle",
+        "../vm-math-neural-state/recovery-v226/v418-lifetime",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v444-gsm-execution-stability.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v444-gsm-execution-stability.json",
+      "id": "v444-gsm-execution-stability",
+      "keys": [
+        "route",
+        "rows",
+        "diagnostic",
+        "caveat"
+      ],
+      "max_threads": 1,
+      "needs": [
+        "v443-gsm-semantic-class-objective",
+        "v441-gsm-symbolic-equivalence"
+      ],
+      "ram": 550,
+      "script": "research_gsm_legality_stability_v444.py",
+      "seconds": 10,
+      "timeout": 50
+    }
+  ]
+}
