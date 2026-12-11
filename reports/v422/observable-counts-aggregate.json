@@ -1,0 +1,158 @@
+{
+  "v656-exact-projected-polygon-count": {
+    "cases": 2400,
+    "column_baseline_process_ns_median": 277941934,
+    "distinct_first": 276348,
+    "empty_cases": 1363,
+    "envelope_process_ns_median": 133138,
+    "ordered_pairs_differ": 788,
+    "paired_columns": 300000,
+    "points": 622640,
+    "route": "distinct_coordinate_projection_contract_exact"
+  },
+  "v657-ordered-vs-unordered-orbit-count": {
+    "counts": {
+      "all_four_counts_differ": 181,
+      "asymmetric_nonempty": 822,
+      "different_from_invalid_full_symmetry_formula": 822,
+      "different_ordered_and_unordered": 332,
+      "distinct_first_vs_second": 489
+    },
+    "independent_checks": 2250,
+    "route": "ordered_projection_unordered_answer_contracts_exact",
+    "wide_triangle_closed_form": true
+  },
+  "v658-distinct-linear-observable-count": {
+    "cases": 2050,
+    "counters": {
+      "distinct_sum_differs_from_tuple_count": 470,
+      "nonempty": 864,
+      "sum_and_difference_counts_differ": 274
+    },
+    "independent_observables": 8200,
+    "route": "exact_distinct_linear_values_with_given_plan",
+    "wide_arithmetic_checks": 3
+  },
+  "v659-frozen-controlled-counting-goals": {
+    "counts": {
+      "global_exact": 2,
+      "scoped_abstentions": 6,
+      "scoped_exact": 12
+    },
+    "route": "typed_goal_contract_frozen_before_counterfactuals",
+    "size": 13
+  },
+  "v660-counterfactual-goal-and-exact-answer": {
+    "ambiguous_or_unsupported": 6,
+    "distinct_mathematical_roots": 610,
+    "route": "exact_value_lookups_not_numeric_reasoning_frozen_routing",
+    "safe_abstentions": {
+      "global": 0,
+      "scoped": 6
+    },
+    "stats": {
+      "contrasting_utterance.global": {
+        "abstentions": 0,
+        "accidental_numeric_only": 300,
+        "directives": 6,
+        "exact_goal_and_numeric": 610,
+        "exact_roles_and_flags": 1,
+        "joint_rows": 3660
+      },
+      "contrasting_utterance.scoped": {
+        "abstentions": 0,
+        "accidental_numeric_only": 0,
+        "directives": 6,
+        "exact_goal_and_numeric": 3660,
+        "exact_roles_and_flags": 6,
+        "joint_rows": 3660
+      },
+      "overloaded_clauses.global": {
+        "abstentions": 0,
+        "accidental_numeric_only": 100,
+        "directives": 6,
+        "exact_goal_and_numeric": 1220,
+        "exact_roles_and_flags": 2,
+        "joint_rows": 3660
+      },
+      "overloaded_clauses.scoped": {
+        "abstentions": 6,
+        "accidental_numeric_only": 0,
+        "directives": 6,
+        "exact_goal_and_numeric": 0,
+        "exact_roles_and_flags": 0,
+        "joint_rows": 3660
+      },
+      "reference_switch.global": {
+        "abstentions": 0,
+        "accidental_numeric_only": 98,
+        "directives": 6,
+        "exact_goal_and_numeric": 1830,
+        "exact_roles_and_flags": 3,
+        "joint_rows": 3660
+      },
+      "reference_switch.scoped": {
+        "abstentions": 4,
+        "accidental_numeric_only": 0,
+        "directives": 6,
+        "exact_goal_and_numeric": 1220,
+        "exact_roles_and_flags": 2,
+        "joint_rows": 3660
+      },
+      "same_kind_proof_separation.global": {
+        "abstentions": 0,
+        "accidental_numeric_only": 3660,
+        "directives": 6,
+        "exact_goal_and_numeric": 0,
+        "exact_roles_and_flags": 0,
+        "joint_rows": 3660
+      },
+      "same_kind_proof_separation.scoped": {
+        "abstentions": 0,
+        "accidental_numeric_only": 1830,
+        "directives": 6,
+        "exact_goal_and_numeric": 1830,
+        "exact_roles_and_flags": 3,
+        "joint_rows": 3660
+      }
+    },
+    "unique_text_requests": 24
+  },
+  "v661-rank-distinct-observable-witness": {
+    "cases": 1500,
+    "checks": {
+      "correct_returned_witnesses": 4011,
+      "requests": 7500
+    },
+    "giant_rank_digits": 42,
+    "route": "exact_ranking_distinct_possible_values"
+  },
+  "v662-natural-counting-domain-rejection": {
+    "guarantee_threshold_is_not_number_of_classes": true,
+    "route": "frozen_natural_scope_abstention_audit_without_answer_exports",
+    "scope_unmodeled_all": true,
+    "source_roots": 5,
+    "stats": {
+      "bakersfield-trigonometric-roots": {
+        "global_abstained": false,
+        "scoped_abstained": true
+      },
+      "houston-digit-sums": {
+        "global_abstained": false,
+        "scoped_abstained": true
+      },
+      "levin-subsets": {
+        "global_abstained": false,
+        "scoped_abstained": true
+      },
+      "purdue-circular-count": {
+        "global_abstained": false,
+        "scoped_abstained": true
+      },
+      "washington-pigeonhole": {
+        "global_abstained": false,
+        "scoped_abstained": false
+      }
+    }
+  }
+}
