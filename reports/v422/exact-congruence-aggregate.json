@@ -1,0 +1,107 @@
+{
+  "v630-heterogeneous-congruence-projection": {
+    "differing_projected_cardinality": 732,
+    "exact_matches": 4200,
+    "feasible": 3295,
+    "infeasible": 905,
+    "multiple_pair_solutions": 1568,
+    "nonzero_shear": 940,
+    "route": "supported_exact_lattice_execution_not_language",
+    "systems": 4200
+  },
+  "v631-bounded-congruence-rank": {
+    "bounded_columns": 360000,
+    "differential": {
+      "globally_feasible_box_empty": 522,
+      "pairs_vs_x": 1000,
+      "x_vs_y": 1116
+    },
+    "exact_count": 119934,
+    "extreme_columns": 1000000000000000001,
+    "extreme_rank_roundtrip": true,
+    "floor_sum_process_ns_median": 20140,
+    "independently_checked": 2500,
+    "paired_repeats": 7,
+    "route": "bounded_count_and_rank_exact_not_language",
+    "scan_process_ns_median": 48491179
+  },
+  "v632-congruence-proof-receipts": {
+    "independent_check": "nested inclusion and equal finite index, plus divisibility contradictions",
+    "infeasible_verified": 903,
+    "mutants_total": 147445,
+    "rejected_mutants": {
+      "fabricated_contradiction": 21679,
+      "noncanonical": 21679,
+      "omit_valid_points": 43358,
+      "replace_contradiction_by_affine": 903,
+      "wrong_scope_or_coset": 59826
+    },
+    "route": "checked_completeness_receipts_not_language",
+    "valid_verified": 3600
+  },
+  "v633-congruence-goal-contract": {
+    "checked": {
+      "berkeley": {
+        "execution_with_given_plan": 1,
+        "fixed_one_witness_type_correct": 0
+      },
+      "gordon": {
+        "execution_with_given_plan": 4,
+        "fixed_one_witness_type_correct": 1
+      },
+      "mit": {
+        "execution_with_given_plan": 3,
+        "fixed_one_witness_type_correct": 0
+      },
+      "original": {
+        "execution_with_given_plan": 8,
+        "fixed_one_witness_type_correct": 0
+      },
+      "western": {
+        "execution_with_given_plan": 3,
+        "fixed_one_witness_type_correct": 0
+      }
+    },
+    "rice_historical_root_underdetermined_without_least_positive_or_upper_bound": true,
+    "route": "manual_public_goal_transcription_not_language_test",
+    "selected_out_of_scope": {
+      "berkeley_intermediate_crt_inverse_trace": 1,
+      "gordon_construct_congruences_with_changed_moduli": 1,
+      "gordon_general_symbolic_proof_count": 1
+    }
+  },
+  "v634-congruence-polygon-count": {
+    "comparisons": 2400,
+    "envelope_process_ns_median": 57416,
+    "exact_count": 739257,
+    "generated_checks": {
+      "duplicate_rational_lines": 1251,
+      "nonempty": 914
+    },
+    "paired_columns": 240000,
+    "paired_repeats": 5,
+    "route": "exact_polygon_count_not_language",
+    "scan_process_ns_median": 221574648
+  },
+  "v635-discrete-hull-congruence-count": {
+    "configured_timeout_seconds": 95,
+    "exit_signal": 9,
+    "reason": "dispatcher_per_job_timeout",
+    "status": "incomplete"
+  },
+  "v636-budget-calibrated-discrete-hull": {
+    "all_pairs_process_ns_median": 294088722,
+    "checks": {
+      "envelope_integer_columns": 108294,
+      "paired_counts": 1250
+    },
+    "hull_merge_process_ns_median": 950782,
+    "large_closed_form_agreement": true,
+    "paired_active_segments": 192,
+    "paired_exact_count": 11690378,
+    "paired_lines": 192,
+    "paired_repeats": 5,
+    "route": "exact_discrete_envelope_acceleration_not_language",
+    "separately_checked_lines": 6144
+  }
+}
