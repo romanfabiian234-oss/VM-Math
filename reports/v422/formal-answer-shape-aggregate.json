@@ -1,0 +1,1055 @@
+{
+  "v651-formal-answer-shape-admission": {
+    "duplicates": {
+      "across_source_exact_groups": 29,
+      "exact_group_shape_disagreement": 1,
+      "exact_repeat_groups": 30,
+      "exact_repeat_rows": 60
+    },
+    "input_sha256": "b32466b773bab86e1cfe6e7172b2b18f8e03daa5e8b129bb7393952699ba0774",
+    "no_answer_or_lean_statement_input": true,
+    "pin": "3e8bafd18a080fe01263ff93b9c3db78d993e1a1",
+    "route": "pin_and_audit_declared_output_types_not_math_accuracy",
+    "sources": {
+      "formal_math500": {
+        "admitted": 358,
+        "declared_shapes": {
+          "compound": 22,
+          "function": 6,
+          "other": 4,
+          "scalar": 310,
+          "set": 16
+        }
+      },
+      "minif2f_solving": {
+        "admitted": 344,
+        "declared_shapes": {
+          "compound": 6,
+          "scalar": 335,
+          "set": 3
+        }
+      },
+      "putnam_solving": {
+        "admitted": 324,
+        "declared_shapes": {
+          "compound": 26,
+          "function": 71,
+          "other": 8,
+          "proposition": 56,
+          "scalar": 104,
+          "set": 59
+        }
+      }
+    },
+    "total_rows": 1086
+  },
+  "v652-source-held-answer-shape-fit": {
+    "exit_signal": 9,
+    "job_limit_mib": 250,
+    "result": "no fit receipt",
+    "sampled_peak_mib": 253,
+    "stop_reason": "existing per-job RSS guard"
+  },
+  "v653-low-rss-answer-shape-transfer": {
+    "epochs": 160,
+    "purity": "normalized duplicates excluded all; cross-source near text removed, semantic overlap unknown",
+    "route": "actual_fit_source_transfer_declared_output_shape_not_math",
+    "source_holds": {
+      "formal_math500": {
+        "arms": {
+          "all1016": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                277,
+                303
+              ],
+              "0.9": [
+                240,
+                262
+              ]
+            },
+            "right": 307,
+            "roles": {
+              "compound": [
+                4,
+                22
+              ],
+              "function": [
+                2,
+                6
+              ],
+              "other": [
+                0,
+                4
+              ],
+              "scalar": [
+                299,
+                310
+              ],
+              "set": [
+                2,
+                16
+              ]
+            },
+            "total": 358
+          },
+          "all974": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                276,
+                302
+              ],
+              "0.9": [
+                240,
+                262
+              ]
+            },
+            "right": 307,
+            "roles": {
+              "compound": [
+                4,
+                22
+              ],
+              "function": [
+                2,
+                6
+              ],
+              "other": [
+                0,
+                4
+              ],
+              "scalar": [
+                299,
+                310
+              ],
+              "set": [
+                2,
+                16
+              ]
+            },
+            "total": 358
+          },
+          "always_scalar": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                310,
+                358
+              ],
+              "0.9": [
+                310,
+                358
+              ]
+            },
+            "right": 310,
+            "roles": {
+              "compound": [
+                0,
+                22
+              ],
+              "function": [
+                0,
+                6
+              ],
+              "other": [
+                0,
+                4
+              ],
+              "scalar": [
+                310,
+                310
+              ],
+              "set": [
+                0,
+                16
+              ]
+            },
+            "total": 358
+          },
+          "directive1016": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                255,
+                291
+              ],
+              "0.9": [
+                206,
+                226
+              ]
+            },
+            "right": 293,
+            "roles": {
+              "compound": [
+                3,
+                22
+              ],
+              "function": [
+                2,
+                6
+              ],
+              "other": [
+                0,
+                4
+              ],
+              "scalar": [
+                286,
+                310
+              ],
+              "set": [
+                2,
+                16
+              ]
+            },
+            "total": 358
+          },
+          "directive974": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                255,
+                291
+              ],
+              "0.9": [
+                207,
+                227
+              ]
+            },
+            "right": 293,
+            "roles": {
+              "compound": [
+                3,
+                22
+              ],
+              "function": [
+                2,
+                6
+              ],
+              "other": [
+                0,
+                4
+              ],
+              "scalar": [
+                286,
+                310
+              ],
+              "set": [
+                2,
+                16
+              ]
+            },
+            "total": 358
+          },
+          "dual1016": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                288,
+                315
+              ],
+              "0.9": [
+                251,
+                272
+              ]
+            },
+            "right": 312,
+            "roles": {
+              "compound": [
+                4,
+                22
+              ],
+              "function": [
+                2,
+                6
+              ],
+              "other": [
+                0,
+                4
+              ],
+              "scalar": [
+                304,
+                310
+              ],
+              "set": [
+                2,
+                16
+              ]
+            },
+            "total": 358
+          },
+          "dual974": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                288,
+                316
+              ],
+              "0.9": [
+                251,
+                272
+              ]
+            },
+            "right": 312,
+            "roles": {
+              "compound": [
+                4,
+                22
+              ],
+              "function": [
+                2,
+                6
+              ],
+              "other": [
+                0,
+                4
+              ],
+              "scalar": [
+                304,
+                310
+              ],
+              "set": [
+                2,
+                16
+              ]
+            },
+            "total": 358
+          }
+        },
+        "observed_train_roles": [
+          "compound",
+          "function",
+          "proposition",
+          "scalar",
+          "set"
+        ],
+        "removed_near": 1,
+        "train": 659
+      },
+      "minif2f_solving": {
+        "arms": {
+          "all1016": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                303,
+                307
+              ],
+              "0.9": [
+                258,
+                258
+              ]
+            },
+            "right": 330,
+            "roles": {
+              "compound": [
+                2,
+                6
+              ],
+              "scalar": [
+                325,
+                335
+              ],
+              "set": [
+                3,
+                3
+              ]
+            },
+            "total": 344
+          },
+          "all974": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                303,
+                307
+              ],
+              "0.9": [
+                258,
+                258
+              ]
+            },
+            "right": 330,
+            "roles": {
+              "compound": [
+                2,
+                6
+              ],
+              "scalar": [
+                325,
+                335
+              ],
+              "set": [
+                3,
+                3
+              ]
+            },
+            "total": 344
+          },
+          "always_scalar": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                335,
+                344
+              ],
+              "0.9": [
+                335,
+                344
+              ]
+            },
+            "right": 335,
+            "roles": {
+              "compound": [
+                0,
+                6
+              ],
+              "scalar": [
+                335,
+                335
+              ],
+              "set": [
+                0,
+                3
+              ]
+            },
+            "total": 344
+          },
+          "directive1016": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                300,
+                307
+              ],
+              "0.9": [
+                268,
+                273
+              ]
+            },
+            "right": 325,
+            "roles": {
+              "compound": [
+                2,
+                6
+              ],
+              "scalar": [
+                320,
+                335
+              ],
+              "set": [
+                3,
+                3
+              ]
+            },
+            "total": 344
+          },
+          "directive974": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                301,
+                308
+              ],
+              "0.9": [
+                268,
+                273
+              ]
+            },
+            "right": 325,
+            "roles": {
+              "compound": [
+                2,
+                6
+              ],
+              "scalar": [
+                320,
+                335
+              ],
+              "set": [
+                3,
+                3
+              ]
+            },
+            "total": 344
+          },
+          "dual1016": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                312,
+                317
+              ],
+              "0.9": [
+                280,
+                280
+              ]
+            },
+            "right": 330,
+            "roles": {
+              "compound": [
+                1,
+                6
+              ],
+              "scalar": [
+                326,
+                335
+              ],
+              "set": [
+                3,
+                3
+              ]
+            },
+            "total": 344
+          },
+          "dual974": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                312,
+                317
+              ],
+              "0.9": [
+                280,
+                280
+              ]
+            },
+            "right": 330,
+            "roles": {
+              "compound": [
+                1,
+                6
+              ],
+              "scalar": [
+                326,
+                335
+              ],
+              "set": [
+                3,
+                3
+              ]
+            },
+            "total": 344
+          }
+        },
+        "observed_train_roles": [
+          "compound",
+          "function",
+          "proposition",
+          "scalar",
+          "set"
+        ],
+        "removed_near": 0,
+        "train": 670
+      },
+      "putnam_solving": {
+        "arms": {
+          "all1016": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                104,
+                311
+              ],
+              "0.9": [
+                101,
+                296
+              ]
+            },
+            "right": 107,
+            "roles": {
+              "compound": [
+                0,
+                26
+              ],
+              "function": [
+                0,
+                71
+              ],
+              "other": [
+                0,
+                8
+              ],
+              "proposition": [
+                0,
+                56
+              ],
+              "scalar": [
+                104,
+                104
+              ],
+              "set": [
+                3,
+                59
+              ]
+            },
+            "total": 324
+          },
+          "all974": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                104,
+                311
+              ],
+              "0.9": [
+                101,
+                296
+              ]
+            },
+            "right": 107,
+            "roles": {
+              "compound": [
+                0,
+                26
+              ],
+              "function": [
+                0,
+                71
+              ],
+              "other": [
+                0,
+                8
+              ],
+              "proposition": [
+                0,
+                56
+              ],
+              "scalar": [
+                104,
+                104
+              ],
+              "set": [
+                3,
+                59
+              ]
+            },
+            "total": 324
+          },
+          "always_scalar": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                104,
+                324
+              ],
+              "0.9": [
+                104,
+                324
+              ]
+            },
+            "right": 104,
+            "roles": {
+              "compound": [
+                0,
+                26
+              ],
+              "function": [
+                0,
+                71
+              ],
+              "other": [
+                0,
+                8
+              ],
+              "proposition": [
+                0,
+                56
+              ],
+              "scalar": [
+                104,
+                104
+              ],
+              "set": [
+                0,
+                59
+              ]
+            },
+            "total": 324
+          },
+          "directive1016": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                101,
+                302
+              ],
+              "0.9": [
+                95,
+                275
+              ]
+            },
+            "right": 107,
+            "roles": {
+              "compound": [
+                2,
+                26
+              ],
+              "function": [
+                0,
+                71
+              ],
+              "other": [
+                0,
+                8
+              ],
+              "proposition": [
+                0,
+                56
+              ],
+              "scalar": [
+                103,
+                104
+              ],
+              "set": [
+                2,
+                59
+              ]
+            },
+            "total": 324
+          },
+          "directive974": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                101,
+                302
+              ],
+              "0.9": [
+                95,
+                275
+              ]
+            },
+            "right": 107,
+            "roles": {
+              "compound": [
+                2,
+                26
+              ],
+              "function": [
+                0,
+                71
+              ],
+              "other": [
+                0,
+                8
+              ],
+              "proposition": [
+                0,
+                56
+              ],
+              "scalar": [
+                103,
+                104
+              ],
+              "set": [
+                2,
+                59
+              ]
+            },
+            "total": 324
+          },
+          "dual1016": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                103,
+                311
+              ],
+              "0.9": [
+                102,
+                301
+              ]
+            },
+            "right": 108,
+            "roles": {
+              "compound": [
+                1,
+                26
+              ],
+              "function": [
+                0,
+                71
+              ],
+              "other": [
+                0,
+                8
+              ],
+              "proposition": [
+                0,
+                56
+              ],
+              "scalar": [
+                104,
+                104
+              ],
+              "set": [
+                3,
+                59
+              ]
+            },
+            "total": 324
+          },
+          "dual974": {
+            "at_confidence_right_and_covered": {
+              "0.75": [
+                103,
+                310
+              ],
+              "0.9": [
+                102,
+                301
+              ]
+            },
+            "right": 108,
+            "roles": {
+              "compound": [
+                1,
+                26
+              ],
+              "function": [
+                0,
+                71
+              ],
+              "other": [
+                0,
+                8
+              ],
+              "proposition": [
+                0,
+                56
+              ],
+              "scalar": [
+                104,
+                104
+              ],
+              "set": [
+                3,
+                59
+              ]
+            },
+            "total": 324
+          }
+        },
+        "observed_train_roles": [
+          "compound",
+          "function",
+          "scalar",
+          "set"
+        ],
+        "removed_near": 1,
+        "train": 697
+      }
+    }
+  },
+  "v654-selective-answer-contract": {
+    "manually_inspected_excluded": 15,
+    "route": "explicit_text_evidence_selective_routing_not_math_accuracy",
+    "sources": {
+      "formal_math500": {
+        "covered": 64,
+        "exact_covered": 62,
+        "n": 358,
+        "predictions": {
+          "None": {
+            "exact_declared_shape": 0,
+            "n": 294
+          },
+          "scalar": {
+            "exact_declared_shape": 59,
+            "n": 59
+          },
+          "set": {
+            "exact_declared_shape": 3,
+            "n": 5,
+            "wrong_gold_scalar": 2
+          }
+        },
+        "reason": {
+          "explicit_complete_collection": 5,
+          "explicit_numerical_kind": 59,
+          "more_than_one_explicit_directive": 1,
+          "no_concrete_request_at_boundary": 183,
+          "no_covered_output_kind": 109,
+          "parametric_or_form_sensitive": 1
+        }
+      },
+      "minif2f_solving": {
+        "covered": 60,
+        "exact_covered": 60,
+        "n": 344,
+        "predictions": {
+          "None": {
+            "exact_declared_shape": 0,
+            "n": 284
+          },
+          "scalar": {
+            "exact_declared_shape": 59,
+            "n": 59
+          },
+          "set": {
+            "exact_declared_shape": 1,
+            "n": 1
+          }
+        },
+        "reason": {
+          "explicit_complete_collection": 1,
+          "explicit_numerical_kind": 59,
+          "no_concrete_request_at_boundary": 136,
+          "no_covered_output_kind": 148
+        }
+      },
+      "putnam_solving": {
+        "covered": 87,
+        "exact_covered": 71,
+        "n": 309,
+        "predictions": {
+          "None": {
+            "exact_declared_shape": 0,
+            "n": 222
+          },
+          "proposition": {
+            "exact_declared_shape": 19,
+            "n": 19
+          },
+          "scalar": {
+            "exact_declared_shape": 12,
+            "n": 20,
+            "wrong_gold_compound": 1,
+            "wrong_gold_function": 6,
+            "wrong_gold_other": 1
+          },
+          "set": {
+            "exact_declared_shape": 40,
+            "n": 48,
+            "wrong_gold_compound": 1,
+            "wrong_gold_function": 6,
+            "wrong_gold_scalar": 1
+          }
+        },
+        "reason": {
+          "explicit_complete_collection": 48,
+          "explicit_numerical_kind": 20,
+          "explicit_truth_or_existence": 19,
+          "more_than_one_explicit_directive": 3,
+          "no_concrete_request_at_boundary": 80,
+          "no_covered_output_kind": 134,
+          "parametric_or_form_sensitive": 5
+        }
+      }
+    }
+  },
+  "v655-selective-contract-matched-coverage": {
+    "protocol": "rule active without labels; model confidence selects same count; same-item and agreement controls; no held tuning",
+    "route": "matched_coverage_controls_before_routing_promotion",
+    "sources": {
+      "formal_math500": {
+        "1016": {
+          "model_and_evidence_agree": {
+            "covered": 59,
+            "right": 59
+          },
+          "model_same_coverage": {
+            "covered": 64,
+            "right": 60
+          },
+          "model_same_items": {
+            "covered": 64,
+            "right": 61
+          },
+          "scalar_same_items": {
+            "covered": 64,
+            "right": 61
+          }
+        },
+        "974": {
+          "model_and_evidence_agree": {
+            "covered": 59,
+            "right": 59
+          },
+          "model_same_coverage": {
+            "covered": 64,
+            "right": 60
+          },
+          "model_same_items": {
+            "covered": 64,
+            "right": 61
+          },
+          "scalar_same_items": {
+            "covered": 64,
+            "right": 61
+          }
+        },
+        "evidence": {
+          "covered": 64,
+          "right": 62
+        }
+      },
+      "minif2f_solving": {
+        "1016": {
+          "model_and_evidence_agree": {
+            "covered": 60,
+            "right": 60
+          },
+          "model_same_coverage": {
+            "covered": 60,
+            "right": 60
+          },
+          "model_same_items": {
+            "covered": 60,
+            "right": 60
+          },
+          "scalar_same_items": {
+            "covered": 60,
+            "right": 59
+          }
+        },
+        "974": {
+          "model_and_evidence_agree": {
+            "covered": 60,
+            "right": 60
+          },
+          "model_same_coverage": {
+            "covered": 60,
+            "right": 60
+          },
+          "model_same_items": {
+            "covered": 60,
+            "right": 60
+          },
+          "scalar_same_items": {
+            "covered": 60,
+            "right": 59
+          }
+        },
+        "evidence": {
+          "covered": 60,
+          "right": 60
+        }
+      },
+      "putnam_solving": {
+        "1016": {
+          "model_and_evidence_agree": {
+            "covered": 22,
+            "right": 14
+          },
+          "model_same_coverage": {
+            "covered": 87,
+            "right": 34
+          },
+          "model_same_items": {
+            "covered": 87,
+            "right": 15
+          },
+          "scalar_same_items": {
+            "covered": 87,
+            "right": 13
+          }
+        },
+        "974": {
+          "model_and_evidence_agree": {
+            "covered": 22,
+            "right": 14
+          },
+          "model_same_coverage": {
+            "covered": 87,
+            "right": 34
+          },
+          "model_same_items": {
+            "covered": 87,
+            "right": 15
+          },
+          "scalar_same_items": {
+            "covered": 87,
+            "right": 13
+          }
+        },
+        "evidence": {
+          "covered": 87,
+          "right": 71
+        }
+      }
+    }
+  }
+}
