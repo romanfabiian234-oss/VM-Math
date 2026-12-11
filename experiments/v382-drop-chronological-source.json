@@ -1,0 +1,94 @@
+{
+  "id": "v382-drop-chronological-source",
+  "hypothesis": "Chronological first/last event binding may yield a different exact test family without changing the threshold panel.",
+  "jobs": [
+    {
+      "id": "v382-drop-chronological-source",
+      "script": "research_drop_order_v382.py",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/drop-v368.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v382.json",
+        "--stage",
+        "screen"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v382.json",
+      "keys": [
+        "route",
+        "counts"
+      ],
+      "needs": [
+        "v381-drop-classify-no-change"
+      ],
+      "ram": 512,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 45
+    },
+    {
+      "id": "v383-drop-chronological-candidate",
+      "script": "research_drop_order_v382.py",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/drop-v368.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v383.json",
+        "--stage",
+        "gate",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v382.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v383.json",
+      "keys": [
+        "route",
+        "counts",
+        "next"
+      ],
+      "needs": [
+        "v382-drop-chronological-source"
+      ],
+      "ram": 512,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 45,
+      "when": {
+        "job": "v382-drop-chronological-source",
+        "field": "route",
+        "equals": "manual_review"
+      }
+    },
+    {
+      "id": "v383-drop-chronological-shortfall",
+      "script": "research_drop_order_v382.py",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/drop-v368.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v383-shortfall.json",
+        "--stage",
+        "gate",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v382.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v383-shortfall.json",
+      "keys": [
+        "route",
+        "counts",
+        "next"
+      ],
+      "needs": [
+        "v382-drop-chronological-source"
+      ],
+      "ram": 512,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 45,
+      "when": {
+        "job": "v382-drop-chronological-source",
+        "field": "route",
+        "equals": "source_shortfall"
+      }
+    }
+  ]
+}

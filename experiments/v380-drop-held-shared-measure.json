@@ -1,0 +1,94 @@
+{
+  "id": "v380-drop-held-shared-measure",
+  "hypothesis": "Expand grouped verified units without admitting potentially missed events on a new fold.",
+  "jobs": [
+    {
+      "id": "v380-drop-held-grouped-counter",
+      "script": "research_drop_grouped_v380.py",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/drop-v368.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v380.json",
+        "--stage",
+        "screen"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v380.json",
+      "keys": [
+        "route",
+        "counts"
+      ],
+      "needs": [
+        "v379-drop-group-effect"
+      ],
+      "ram": 512,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 45
+    },
+    {
+      "id": "v381-drop-audit-numeric-changes",
+      "script": "research_drop_grouped_v380.py",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/drop-v368.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v381.json",
+        "--stage",
+        "audit",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v380.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v381.json",
+      "keys": [
+        "route",
+        "counts",
+        "next"
+      ],
+      "needs": [
+        "v380-drop-held-grouped-counter"
+      ],
+      "ram": 512,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 45,
+      "when": {
+        "job": "v380-drop-held-grouped-counter",
+        "field": "route",
+        "equals": "review_changes"
+      }
+    },
+    {
+      "id": "v381-drop-classify-no-change",
+      "script": "research_drop_grouped_v380.py",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/drop-v368.zip",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v381-no-change.json",
+        "--stage",
+        "classify",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v380.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v381-no-change.json",
+      "keys": [
+        "route",
+        "counts",
+        "next"
+      ],
+      "needs": [
+        "v380-drop-held-grouped-counter"
+      ],
+      "ram": 512,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 45,
+      "when": {
+        "job": "v380-drop-held-grouped-counter",
+        "field": "route",
+        "equals": "no_material_changes"
+      }
+    }
+  ]
+}
