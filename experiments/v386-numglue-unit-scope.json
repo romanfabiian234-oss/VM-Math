@@ -1,0 +1,59 @@
+{
+  "id": "v386-numglue-unit-scope",
+  "hypothesis": "Exact unit conversions may separate quantity comparison from source-label and template artifacts; count independent scenario roots, not numeric variants.",
+  "jobs": [
+    {
+      "script": "research_numglue_units_v386.py",
+      "ram": 256,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 30,
+      "id": "v386-numglue-unit-scope",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/numglue-v384-dev.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v386-numglue-unit-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v386-numglue-unit-scope.json",
+      "keys": [
+        "route",
+        "counts",
+        "root_counts"
+      ],
+      "needs": [
+        "v383-drop-chronological-shortfall"
+      ]
+    },
+    {
+      "script": "research_numglue_units_v386.py",
+      "ram": 256,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 30,
+      "id": "v387-numglue-unit-source-shortfall",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/numglue-v384-dev.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v387-numglue-unit-source-shortfall.json",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v386-numglue-unit-scope.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v387-numglue-unit-source-shortfall.json",
+      "keys": [
+        "route",
+        "root_counts",
+        "next"
+      ],
+      "needs": [
+        "v386-numglue-unit-scope"
+      ],
+      "when": {
+        "job": "v386-numglue-unit-scope",
+        "field": "route",
+        "equals": "source_shortfall"
+      }
+    }
+  ]
+}
