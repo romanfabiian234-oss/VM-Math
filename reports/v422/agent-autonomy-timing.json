@@ -1,0 +1,721 @@
+{
+  "agent_envelopes": [
+    {
+      "actual_work_events": 15,
+      "agent_work_proxy_s": 425.1185667514801,
+      "first": "2026-12-11T05:34:16.321000Z",
+      "last": "2026-12-11T05:41:21.439567Z",
+      "observed_envelope_s": 425.1185667514801,
+      "recorded_passive_wait_s": 0,
+      "supervision": "Сообщение владельца, начало теста"
+    },
+    {
+      "actual_work_events": 15,
+      "agent_work_proxy_s": 338.48134303092957,
+      "first": "2026-12-11T05:42:03.644909Z",
+      "last": "2026-12-11T05:47:42.126252Z",
+      "observed_envelope_s": 338.48134303092957,
+      "recorded_passive_wait_s": 0,
+      "supervision": "Отдельное внеплановое возобновление"
+    },
+    {
+      "actual_work_events": 23,
+      "agent_work_proxy_s": 682.0005779266357,
+      "first": "2026-12-11T06:00:55.288915Z",
+      "last": "2026-12-11T06:27:31.642877Z",
+      "observed_envelope_s": 1596.35396194458,
+      "recorded_passive_wait_s": 914.3533840179443,
+      "supervision": "Резерв, 06:00"
+    },
+    {
+      "actual_work_events": 34,
+      "agent_work_proxy_s": 1019.581680059433,
+      "first": "2026-12-11T06:30:55.474444Z",
+      "last": "2026-12-11T06:48:48.622359Z",
+      "observed_envelope_s": 1073.1479148864746,
+      "recorded_passive_wait_s": 53.566234827041626,
+      "supervision": "Резерв, 06:30"
+    },
+    {
+      "actual_work_events": 81,
+      "agent_work_proxy_s": 1881.7888600826263,
+      "first": "2026-12-11T07:00:56.037062Z",
+      "last": "2026-12-11T07:32:23.542802Z",
+      "observed_envelope_s": 1887.5057396888733,
+      "recorded_passive_wait_s": 5.716879606246948,
+      "supervision": "Резерв, 07:00"
+    }
+  ],
+  "agent_observed_envelope_s": 4346.971027851105,
+  "closed_jobs": [
+    {
+      "end": "2026-12-11T05:35:04.003313Z",
+      "job": "v422-gsm-oracle-factorial",
+      "start": "2026-12-11T05:35:01.896317Z",
+      "status": "complete",
+      "wall_s": 2.106996536254883
+    },
+    {
+      "end": "2026-12-11T05:35:23.251975Z",
+      "job": "v423-gsm-operator-retrieval",
+      "start": "2026-12-11T05:35:21.495623Z",
+      "status": "complete",
+      "wall_s": 1.756352186203003
+    },
+    {
+      "end": "2026-12-11T05:36:12.864089Z",
+      "job": "v424-gsm-operator-pair-fit",
+      "start": "2026-12-11T05:35:51.096660Z",
+      "status": "complete",
+      "wall_s": 21.7674298286438
+    },
+    {
+      "end": "2026-12-11T05:36:55.411354Z",
+      "job": "v425-asdiv-operator-transfer",
+      "start": "2026-12-11T05:36:53.305909Z",
+      "status": "complete",
+      "wall_s": 2.105445623397827
+    },
+    {
+      "end": "2026-12-11T05:37:13.707019Z",
+      "job": "v426-asdiv-operator-allowed",
+      "start": "2026-12-11T05:37:11.601150Z",
+      "status": "complete",
+      "wall_s": 2.1058695316314697
+    },
+    {
+      "end": "2026-12-11T05:38:26.471450Z",
+      "job": "v427-svamp-goal-pairs",
+      "start": "2026-12-11T05:38:24.716175Z",
+      "status": "complete",
+      "wall_s": 1.7552745342254639
+    },
+    {
+      "end": "2026-12-11T05:39:12.073681Z",
+      "job": "v428-gsmplus-op-stability",
+      "start": "2026-12-11T05:39:09.616893Z",
+      "status": "complete",
+      "wall_s": 2.456787347793579
+    },
+    {
+      "end": "2026-12-11T05:42:18.517835Z",
+      "job": "v429-aqua-scope-cert",
+      "start": "2026-12-11T05:42:18.166160Z",
+      "status": "failed",
+      "wall_s": 0.35167503356933594
+    },
+    {
+      "end": "2026-12-11T05:42:29.604356Z",
+      "job": "v430-aqua-scope-certification",
+      "start": "2026-12-11T05:42:29.253292Z",
+      "status": "complete",
+      "wall_s": 0.35106372833251953
+    },
+    {
+      "end": "2026-12-11T05:43:00.758254Z",
+      "job": "v431-aqua-rationale-audit",
+      "start": "2026-12-11T05:43:00.407101Z",
+      "status": "complete",
+      "wall_s": 0.3511528968811035
+    },
+    {
+      "end": "2026-12-11T05:44:03.805742Z",
+      "job": "v432-aqua-dev-counterbases",
+      "start": "2026-12-11T05:44:03.454494Z",
+      "status": "complete",
+      "wall_s": 0.35124802589416504
+    },
+    {
+      "end": "2026-12-11T05:45:37.028532Z",
+      "job": "v433-aqua-premise-ablation",
+      "start": "2026-12-11T05:45:36.677415Z",
+      "status": "complete",
+      "wall_s": 0.3511166572570801
+    },
+    {
+      "end": "2026-12-11T05:46:39.824450Z",
+      "job": "v434-im-ratio-scopes",
+      "start": "2026-12-11T05:46:39.473311Z",
+      "status": "complete",
+      "wall_s": 0.3511388301849365
+    },
+    {
+      "end": "2026-12-11T05:46:56.003389Z",
+      "job": "v435-ratio-scope-property",
+      "start": "2026-12-11T05:46:55.652049Z",
+      "status": "complete",
+      "wall_s": 0.35134005546569824
+    },
+    {
+      "end": "2026-12-11T06:01:44.589288Z",
+      "job": "v436-integer-percent-scope",
+      "start": "2026-12-11T06:01:44.237861Z",
+      "status": "failed",
+      "wall_s": 0.3514270782470703
+    },
+    {
+      "end": "2026-12-11T06:01:53.418127Z",
+      "job": "v437-integer-percent-scope",
+      "start": "2026-12-11T06:01:53.066348Z",
+      "status": "complete",
+      "wall_s": 0.351778507232666
+    },
+    {
+      "end": "2026-12-11T06:03:33.499142Z",
+      "job": "v439-gsm-frozen-execution",
+      "start": "2026-12-11T06:03:31.040782Z",
+      "status": "complete",
+      "wall_s": 2.4583592414855957
+    },
+    {
+      "end": "2026-12-11T06:05:56.231643Z",
+      "job": "v441-gsm-symbolic-equivalence",
+      "start": "2026-12-11T06:05:54.476404Z",
+      "status": "complete",
+      "wall_s": 1.7552382946014404
+    },
+    {
+      "end": "2026-12-11T06:17:09.973861Z",
+      "job": "v440-gsm-structured-plan-loss",
+      "start": "2026-12-11T06:04:16.103504Z",
+      "status": "complete",
+      "wall_s": 773.8703577518463
+    },
+    {
+      "end": "2026-12-11T06:17:31.410449Z",
+      "job": "v442-gsm-equivalent-target-coverage",
+      "start": "2026-12-11T06:17:29.296487Z",
+      "status": "complete",
+      "wall_s": 2.113961696624756
+    },
+    {
+      "end": "2026-12-11T06:24:01.336426Z",
+      "job": "v443-gsm-semantic-class-objective",
+      "start": "2026-12-11T06:18:17.410364Z",
+      "status": "complete",
+      "wall_s": 343.92606234550476
+    },
+    {
+      "end": "2026-12-11T06:24:37.715777Z",
+      "job": "v444-gsm-execution-stability",
+      "start": "2026-12-11T06:24:35.606625Z",
+      "status": "complete",
+      "wall_s": 2.109151840209961
+    },
+    {
+      "end": "2026-12-11T06:26:03.578017Z",
+      "job": "v445-umwp-bound-pair-admission",
+      "start": "2026-12-11T06:26:03.226925Z",
+      "status": "failed",
+      "wall_s": 0.3510921001434326
+    },
+    {
+      "end": "2026-12-11T06:26:17.386539Z",
+      "job": "v446-umwp-bound-pair-admission",
+      "start": "2026-12-11T06:26:17.035246Z",
+      "status": "complete",
+      "wall_s": 0.35129284858703613
+    },
+    {
+      "end": "2026-12-11T06:26:47.969829Z",
+      "job": "v447-umwp-arithmetic-witness",
+      "start": "2026-12-11T06:26:46.208560Z",
+      "status": "complete",
+      "wall_s": 1.7612695693969727
+    },
+    {
+      "end": "2026-12-11T06:31:56.166360Z",
+      "job": "v448-umwp-author-equation-witness",
+      "start": "2026-12-11T06:31:55.814703Z",
+      "status": "complete",
+      "wall_s": 0.3516566753387451
+    },
+    {
+      "end": "2026-12-11T06:32:20.565848Z",
+      "job": "v449-umwp-punctuation-witness",
+      "start": "2026-12-11T06:32:20.213939Z",
+      "status": "complete",
+      "wall_s": 0.35190868377685547
+    },
+    {
+      "end": "2026-12-11T06:32:52.901012Z",
+      "job": "v450-umwp-bound-scope-controls",
+      "start": "2026-12-11T06:32:52.549189Z",
+      "status": "complete",
+      "wall_s": 0.3518228530883789
+    },
+    {
+      "end": "2026-12-11T06:33:20.494825Z",
+      "job": "v451-integer-affine-goal",
+      "start": "2026-12-11T06:33:19.792234Z",
+      "status": "complete",
+      "wall_s": 0.7025914192199707
+    },
+    {
+      "end": "2026-12-11T06:35:36.641609Z",
+      "job": "v452-umwp-goal-boundary-fit",
+      "start": "2026-12-11T06:34:45.329918Z",
+      "status": "complete",
+      "wall_s": 51.31169104576111
+    },
+    {
+      "end": "2026-12-11T06:36:45.350708Z",
+      "job": "v453-umwp-no-punctuation-fit",
+      "start": "2026-12-11T06:35:53.350883Z",
+      "status": "complete",
+      "wall_s": 51.99982476234436
+    },
+    {
+      "end": "2026-12-11T06:37:14.544989Z",
+      "job": "v454-umwp-lexical-calibration",
+      "start": "2026-12-11T06:37:07.518192Z",
+      "status": "complete",
+      "wall_s": 7.026796817779541
+    },
+    {
+      "end": "2026-12-11T06:37:45.538785Z",
+      "job": "v455-umwp-inconsistent-vs-underdetermined",
+      "start": "2026-12-11T06:37:45.187400Z",
+      "status": "complete",
+      "wall_s": 0.35138440132141113
+    },
+    {
+      "end": "2026-12-11T06:38:50.037722Z",
+      "job": "v456-openstax-domain-thresholds",
+      "start": "2026-12-11T06:38:48.631791Z",
+      "status": "complete",
+      "wall_s": 1.4059312343597412
+    },
+    {
+      "end": "2026-12-11T06:39:17.647607Z",
+      "job": "v457-openstax-piecewise-budget",
+      "start": "2026-12-11T06:39:17.296025Z",
+      "status": "complete",
+      "wall_s": 0.3515815734863281
+    },
+    {
+      "end": "2026-12-11T06:39:50.351583Z",
+      "job": "v458-capped-step-inverse",
+      "start": "2026-12-11T06:39:50.000171Z",
+      "status": "complete",
+      "wall_s": 0.3514111042022705
+    },
+    {
+      "end": "2026-12-11T06:42:21.587462Z",
+      "job": "v459-fact-goal-counterfactual-fit",
+      "start": "2026-12-11T06:41:31.688432Z",
+      "status": "complete",
+      "wall_s": 49.89903020858765
+    },
+    {
+      "end": "2026-12-11T06:44:20.050631Z",
+      "job": "v460-factorial-pointer-and-goal",
+      "start": "2026-12-11T06:43:17.118860Z",
+      "status": "complete",
+      "wall_s": 62.93177127838135
+    },
+    {
+      "end": "2026-12-11T06:45:24.649494Z",
+      "job": "v461-im-integer-box-projection",
+      "start": "2026-12-11T06:45:23.946620Z",
+      "status": "complete",
+      "wall_s": 0.702873945236206
+    },
+    {
+      "end": "2026-12-11T06:46:05.596848Z",
+      "job": "v462-bounded-projection-receipt",
+      "start": "2026-12-11T06:46:04.894028Z",
+      "status": "complete",
+      "wall_s": 0.7028205394744873
+    },
+    {
+      "end": "2026-12-11T06:46:49.468888Z",
+      "job": "v463-projection-axis-optimization",
+      "start": "2026-12-11T06:46:47.008837Z",
+      "status": "complete",
+      "wall_s": 2.4600512981414795
+    },
+    {
+      "end": "2026-12-11T06:47:55.307832Z",
+      "job": "v464-staar-domain-option-witnesses",
+      "start": "2026-12-11T06:47:54.956389Z",
+      "status": "complete",
+      "wall_s": 0.3514420986175537
+    },
+    {
+      "end": "2026-12-11T07:01:52.728998Z",
+      "job": "v465-typed-mixed-domain",
+      "start": "2026-12-11T07:01:52.377383Z",
+      "status": "complete",
+      "wall_s": 0.35161566734313965
+    },
+    {
+      "end": "2026-12-11T07:02:23.476920Z",
+      "job": "v466-periodic-ticket-comparison",
+      "start": "2026-12-11T07:02:21.717757Z",
+      "status": "complete",
+      "wall_s": 1.759162425994873
+    },
+    {
+      "end": "2026-12-11T07:02:47.517244Z",
+      "job": "v467-goal-and-binding",
+      "start": "2026-12-11T07:02:47.165816Z",
+      "status": "failed",
+      "wall_s": 0.3514280319213867
+    },
+    {
+      "end": "2026-12-11T07:02:57.999863Z",
+      "job": "v468-goal-and-binding-corrected",
+      "start": "2026-12-11T07:02:57.645625Z",
+      "status": "complete",
+      "wall_s": 0.35423803329467773
+    },
+    {
+      "end": "2026-12-11T07:03:24.883067Z",
+      "job": "v469-integer-endpoint-certificate",
+      "start": "2026-12-11T07:03:24.178107Z",
+      "status": "complete",
+      "wall_s": 0.7049598693847656
+    },
+    {
+      "end": "2026-12-11T07:03:54.577882Z",
+      "job": "v470-objective-lattice",
+      "start": "2026-12-11T07:03:53.171813Z",
+      "status": "complete",
+      "wall_s": 1.4060683250427246
+    },
+    {
+      "end": "2026-12-11T07:04:18.172403Z",
+      "job": "v471-independent-level-receipts",
+      "start": "2026-12-11T07:04:16.414853Z",
+      "status": "complete",
+      "wall_s": 1.75754976272583
+    },
+    {
+      "end": "2026-12-11T07:05:41.784652Z",
+      "job": "v472-optibench-admission",
+      "start": "2026-12-11T07:05:41.433091Z",
+      "status": "complete",
+      "wall_s": 0.3515610694885254
+    },
+    {
+      "end": "2026-12-11T07:06:22.301978Z",
+      "job": "v473-optibench-domain-panel",
+      "start": "2026-12-11T07:06:21.949876Z",
+      "status": "complete",
+      "wall_s": 0.35210275650024414
+    },
+    {
+      "end": "2026-12-11T07:07:06.891833Z",
+      "job": "v474-optibench-key-counterwitness",
+      "start": "2026-12-11T07:07:06.188961Z",
+      "status": "failed",
+      "wall_s": 0.7028720378875732
+    },
+    {
+      "end": "2026-12-11T07:07:27.492016Z",
+      "job": "v475-optibench-key-certified",
+      "start": "2026-12-11T07:07:26.788017Z",
+      "status": "complete",
+      "wall_s": 0.7039995193481445
+    },
+    {
+      "end": "2026-12-11T07:09:18.018993Z",
+      "job": "v476-frozen-bound-transfer",
+      "start": "2026-12-11T07:09:15.911001Z",
+      "status": "complete",
+      "wall_s": 2.1079916954040527
+    },
+    {
+      "end": "2026-12-11T07:09:52.173500Z",
+      "job": "v477-bound-attachment-controls",
+      "start": "2026-12-11T07:09:50.416369Z",
+      "status": "complete",
+      "wall_s": 1.7571308612823486
+    },
+    {
+      "end": "2026-12-11T07:10:30.132358Z",
+      "job": "v478-scoped-primal-dual",
+      "start": "2026-12-11T07:10:29.780648Z",
+      "status": "complete",
+      "wall_s": 0.35170984268188477
+    },
+    {
+      "end": "2026-12-11T07:12:50.543284Z",
+      "job": "v479-cue-reversal-learning-seed37",
+      "start": "2026-12-11T07:11:27.207912Z",
+      "status": "complete",
+      "wall_s": 83.33537220954895
+    },
+    {
+      "end": "2026-12-11T07:12:50.902746Z",
+      "job": "v479-cue-reversal-learning-seed83",
+      "start": "2026-12-11T07:11:27.211368Z",
+      "status": "complete",
+      "wall_s": 83.69137835502625
+    },
+    {
+      "end": "2026-12-11T07:12:51.257044Z",
+      "job": "v480-held-source-overlap",
+      "start": "2026-12-11T07:12:50.551167Z",
+      "status": "complete",
+      "wall_s": 0.7058768272399902
+    },
+    {
+      "end": "2026-12-11T07:13:18.890060Z",
+      "job": "v481-overlap-corrected-bound-panel",
+      "start": "2026-12-11T07:13:16.429013Z",
+      "status": "complete",
+      "wall_s": 2.4610464572906494
+    },
+    {
+      "end": "2026-12-11T07:14:10.701079Z",
+      "job": "v482-clean-scope-panel-design",
+      "start": "2026-12-11T07:14:09.997828Z",
+      "status": "complete",
+      "wall_s": 0.703251838684082
+    },
+    {
+      "end": "2026-12-11T07:14:38.727286Z",
+      "job": "v483-root-cluster-correction",
+      "start": "2026-12-11T07:14:38.375645Z",
+      "status": "complete",
+      "wall_s": 0.3516416549682617
+    },
+    {
+      "end": "2026-12-11T07:15:30.689945Z",
+      "job": "v484-clean-human-anchors",
+      "start": "2026-12-11T07:15:28.579006Z",
+      "status": "complete",
+      "wall_s": 2.110938787460327
+    },
+    {
+      "end": "2026-12-11T07:16:00.797781Z",
+      "job": "v485-fixed-context-ablation",
+      "start": "2026-12-11T07:15:58.685244Z",
+      "status": "complete",
+      "wall_s": 2.112536668777466
+    },
+    {
+      "end": "2026-12-11T07:16:33.405475Z",
+      "job": "v486-missing-row-cover",
+      "start": "2026-12-11T07:16:33.053005Z",
+      "status": "complete",
+      "wall_s": 0.35246968269348145
+    },
+    {
+      "end": "2026-12-11T07:17:08.088587Z",
+      "job": "v487-transport-table-bindings",
+      "start": "2026-12-11T07:17:07.027950Z",
+      "status": "complete",
+      "wall_s": 1.0606365203857422
+    },
+    {
+      "end": "2026-12-11T07:17:49.507326Z",
+      "job": "v488-setup-resource-scope",
+      "start": "2026-12-11T07:17:48.803560Z",
+      "status": "complete",
+      "wall_s": 0.7037661075592041
+    },
+    {
+      "end": "2026-12-11T07:19:00.930872Z",
+      "job": "v489-orqa-grouped-admission",
+      "start": "2026-12-11T07:19:00.579044Z",
+      "status": "failed",
+      "wall_s": 0.35182762145996094
+    },
+    {
+      "end": "2026-12-11T07:19:14.903431Z",
+      "job": "v490-orqa-grouped-quarantine",
+      "start": "2026-12-11T07:19:14.199654Z",
+      "status": "complete",
+      "wall_s": 0.7037770748138428
+    },
+    {
+      "end": "2026-12-11T07:19:47.448054Z",
+      "job": "v491-orqa-role-controls",
+      "start": "2026-12-11T07:19:46.742341Z",
+      "status": "complete",
+      "wall_s": 0.7057132720947266
+    },
+    {
+      "end": "2026-12-11T07:20:27.306208Z",
+      "job": "v492-orqa-goal-witnesses",
+      "start": "2026-12-11T07:20:26.954291Z",
+      "status": "complete",
+      "wall_s": 0.3519163131713867
+    },
+    {
+      "end": "2026-12-11T07:20:53.309908Z",
+      "job": "v493-orqa-key-coherence",
+      "start": "2026-12-11T07:20:52.957655Z",
+      "status": "complete",
+      "wall_s": 0.3522531986236572
+    },
+    {
+      "end": "2026-12-11T07:22:13.255869Z",
+      "job": "v494-scheduling-with-idle",
+      "start": "2026-12-11T07:22:11.145961Z",
+      "status": "complete",
+      "wall_s": 2.109907388687134
+    },
+    {
+      "end": "2026-12-11T07:22:41.936154Z",
+      "job": "v495-l1-idle-projection",
+      "start": "2026-12-11T07:22:38.414641Z",
+      "status": "complete",
+      "wall_s": 3.5215132236480713
+    },
+    {
+      "end": "2026-12-11T07:23:12.957680Z",
+      "job": "v496-subgradient-receipt",
+      "start": "2026-12-11T07:23:12.606058Z",
+      "status": "complete",
+      "wall_s": 0.3516223430633545
+    },
+    {
+      "end": "2026-12-11T07:23:39.349532Z",
+      "job": "v497-release-time-precedence",
+      "start": "2026-12-11T07:23:38.294586Z",
+      "status": "complete",
+      "wall_s": 1.054945707321167
+    },
+    {
+      "end": "2026-12-11T07:24:08.541847Z",
+      "job": "v498-pareto-completeness-receipt",
+      "start": "2026-12-11T07:24:06.783817Z",
+      "status": "complete",
+      "wall_s": 1.7580301761627197
+    },
+    {
+      "end": "2026-12-11T07:25:28.997360Z",
+      "job": "v499-minimal-pareto-state-loss",
+      "start": "2026-12-11T07:25:28.645696Z",
+      "status": "complete",
+      "wall_s": 0.35166478157043457
+    },
+    {
+      "end": "2026-12-11T07:26:01.882696Z",
+      "job": "v500-reachable-schedule-certificate",
+      "start": "2026-12-11T07:26:01.178178Z",
+      "status": "complete",
+      "wall_s": 0.7045180797576904
+    },
+    {
+      "end": "2026-12-11T07:27:34.000880Z",
+      "job": "v501-partial-state-role-learning-seed37",
+      "start": "2026-12-11T07:27:24.141998Z",
+      "status": "complete",
+      "wall_s": 9.85888147354126
+    },
+    {
+      "end": "2026-12-11T07:27:34.003840Z",
+      "job": "v501-partial-state-role-learning-seed83",
+      "start": "2026-12-11T07:27:24.149833Z",
+      "status": "complete",
+      "wall_s": 9.854007244110107
+    },
+    {
+      "end": "2026-12-11T07:28:18.503420Z",
+      "job": "v502-typed-suffix-decoder-seed37",
+      "start": "2026-12-11T07:28:08.995204Z",
+      "status": "complete",
+      "wall_s": 9.508215427398682
+    },
+    {
+      "end": "2026-12-11T07:28:18.506791Z",
+      "job": "v502-typed-suffix-decoder-seed83",
+      "start": "2026-12-11T07:28:08.999621Z",
+      "status": "complete",
+      "wall_s": 9.50717043876648
+    },
+    {
+      "end": "2026-12-11T07:29:58.489100Z",
+      "job": "v503-partial-state-uncertainty",
+      "start": "2026-12-11T07:29:58.137043Z",
+      "status": "complete",
+      "wall_s": 0.35205769538879395
+    },
+    {
+      "end": "2026-12-11T07:30:21.644501Z",
+      "job": "v504-shared-bias-comparison",
+      "start": "2026-12-11T07:30:21.292859Z",
+      "status": "complete",
+      "wall_s": 0.3516418933868408
+    },
+    {
+      "end": "2026-12-11T07:31:25.233452Z",
+      "job": "v505-correlated-plus-residual",
+      "start": "2026-12-11T07:31:24.881842Z",
+      "status": "complete",
+      "wall_s": 0.3516099452972412
+    }
+  ],
+  "closed_worker_union_s": 1535.4264705181122,
+  "coverage_union_s": 5319.8275508880615,
+  "explicit_agent_wait_s": 973.6364984512329,
+  "gap_duration_s": 1880.1724491119385,
+  "inter_turn_uncovered_gaps": [
+    {
+      "duration_s": 42.205342054367065,
+      "first": "2026-12-11T05:41:21.439567Z",
+      "last": "2026-12-11T05:42:03.644909Z",
+      "observed_context": "accepted_immediate_handoff_wait"
+    },
+    {
+      "duration_s": 793.1626629829407,
+      "first": "2026-12-11T05:47:42.126252Z",
+      "last": "2026-12-11T06:00:55.288915Z",
+      "observed_context": "existing_schedule_fallback"
+    },
+    {
+      "duration_s": 0.190171480178833,
+      "first": "2026-12-11T06:17:09.973861Z",
+      "last": "2026-12-11T06:17:10.164033Z",
+      "observed_context": "explicit_wait_tail_after_compute"
+    },
+    {
+      "duration_s": 0.19746613502502441,
+      "first": "2026-12-11T06:24:01.336426Z",
+      "last": "2026-12-11T06:24:01.533892Z",
+      "observed_context": "explicit_wait_tail_after_compute"
+    },
+    {
+      "duration_s": 203.8315670490265,
+      "first": "2026-12-11T06:27:31.642877Z",
+      "last": "2026-12-11T06:30:55.474444Z",
+      "observed_context": "existing_schedule_fallback"
+    },
+    {
+      "duration_s": 0.2050020694732666,
+      "first": "2026-12-11T06:44:20.050631Z",
+      "last": "2026-12-11T06:44:20.255633Z",
+      "observed_context": "explicit_wait_tail_after_compute"
+    },
+    {
+      "duration_s": 727.414703130722,
+      "first": "2026-12-11T06:48:48.622359Z",
+      "last": "2026-12-11T07:00:56.037062Z",
+      "observed_context": "existing_schedule_fallback"
+    },
+    {
+      "duration_s": 0.18733572959899902,
+      "first": "2026-12-11T07:12:51.257044Z",
+      "last": "2026-12-11T07:12:51.444379Z",
+      "observed_context": "explicit_wait_tail_after_compute"
+    },
+    {
+      "duration_s": 112.77819848060608,
+      "first": "2026-12-11T07:32:23.542802Z",
+      "last": "2026-12-11T07:34:16.321000Z",
+      "observed_context": "scoring_window_tail_after_last_science_marker"
+    }
+  ],
+  "invalid_queue_events": 0,
+  "measurement_note": "Observed agent-turn proxy excludes explicit passive waits. Jobs list only paired start and observed normal/error process exits; wall time not CPU time. Interval coverage is not inference of exact server close.",
+  "no_exact_end_jobs": [],
+  "overlap_s": 562.5699474811554,
+  "window_end": "2026-12-11T07:34:16.321000Z",
+  "window_start": "2026-12-11T05:34:16.321000Z",
+  "window_wall_s": 7200.0
+}
