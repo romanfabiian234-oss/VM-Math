@@ -1,0 +1,54 @@
+{
+  "id": "v388-timeqa-source-witnesses",
+  "hypothesis": "Literal month endpoints bound to annotated answer spans may provide independent containment and two-term duration comparisons; count by source page.",
+  "jobs": [
+    {
+      "script": "research_timeqa_intervals_v388.py",
+      "ram": 256,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 30,
+      "id": "v388-timeqa-source-witnesses",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/timeqa-v388-annotated-dev.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v388-timeqa-source-witnesses.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v388-timeqa-source-witnesses.json",
+      "keys": [
+        "route",
+        "counts",
+        "forms"
+      ],
+      "needs": [
+        "v387-numglue-unit-source-shortfall"
+      ]
+    },
+    {
+      "script": "research_timeqa_intervals_v388.py",
+      "ram": 256,
+      "max_threads": 1,
+      "seconds": 4,
+      "timeout": 30,
+      "id": "v389-timeqa-independent-gate",
+      "args": [
+        "--source",
+        "../vm-math-dec10-pilot-v364/timeqa-v388-annotated-dev.json",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v389-timeqa-independent-gate.json",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v388-timeqa-source-witnesses.json"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v389-timeqa-independent-gate.json",
+      "keys": [
+        "route",
+        "counts",
+        "next"
+      ],
+      "needs": [
+        "v388-timeqa-source-witnesses"
+      ]
+    }
+  ]
+}
