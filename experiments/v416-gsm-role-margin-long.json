@@ -1,0 +1,79 @@
+{
+  "id": "v416-gsm-role-margin-long",
+  "hypothesis": "At equal training updates, explicit direction and distractor-role negatives may improve exact text-to-plan transfer compared with ordinary supervision; test two fixed seeds. Pre-admitted independent frozen decoding robustness stage must launch only after the same coordinator completes the long fit.",
+  "jobs": [
+    {
+      "id": "v416-gsm-role-margin-long",
+      "script": "research_gsm_role_margin_v416.py",
+      "needs": [
+        "v415-pisa-plan-vs-fixed-answer"
+      ],
+      "keys": [
+        "route",
+        "seeds",
+        "fit",
+        "development"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v416-gsm-role-margin-long.json",
+      "args": [
+        "--stage",
+        "fit",
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--test",
+        "../vm-math-dec10-pilot-v364/gsm-v416-test.jsonl",
+        "--bundle",
+        "../vm-math-neural-state/recovery-v226/v416-checkpoints",
+        "--progress",
+        "../vm-math-neural-state/recovery-v226/v416-progress.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v416-gsm-role-margin-long.json",
+        "--steps",
+        "4450"
+      ],
+      "max_threads": 2,
+      "seconds": 1495,
+      "timeout": 1840,
+      "ram": 1200
+    },
+    {
+      "id": "v417-gsm-frozen-decoding",
+      "script": "research_gsm_role_margin_v416.py",
+      "needs": [
+        "v416-gsm-role-margin-long"
+      ],
+      "keys": [
+        "route",
+        "scores",
+        "test",
+        "trained_seeds"
+      ],
+      "expected": "../vm-math-neural-state/recovery-v226/v417-gsm-frozen-decoding.json",
+      "args": [
+        "--stage",
+        "evaluate",
+        "--train",
+        "../vm-math-dec10-pilot-v364/gsm-v416-train.jsonl",
+        "--test",
+        "../vm-math-dec10-pilot-v364/gsm-v416-test.jsonl",
+        "--bundle",
+        "../vm-math-neural-state/recovery-v226/v416-checkpoints",
+        "--progress",
+        "../vm-math-neural-state/recovery-v226/v416-progress.jsonl",
+        "--out",
+        "../vm-math-neural-state/recovery-v226/v417-gsm-frozen-decoding.json",
+        "--receipt",
+        "../vm-math-neural-state/recovery-v226/v416-gsm-role-margin-long.json"
+      ],
+      "max_threads": 1,
+      "seconds": 20,
+      "timeout": 120,
+      "ram": 1200,
+      "when": {
+        "job": "v416-gsm-role-margin-long",
+        "field": "route",
+        "equals": "evaluate_frozen"
+      }
+    }
+  ]
+}
