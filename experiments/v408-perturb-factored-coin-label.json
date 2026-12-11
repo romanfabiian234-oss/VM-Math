@@ -1,0 +1,58 @@
+{
+  "series": [
+    {
+      "id": "v408-perturb-factored-coin-label",
+      "lane": "coins",
+      "priority": 40,
+      "hypothesis": "Retry only the diagnosed output-format failure after checking exact inert factor grammar.",
+      "after": [
+        "v405-perturb-confirm-label-disagreement"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v405-perturb-confirm-label-disagreement",
+            "enumeration"
+          ],
+          "minimum": 24
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v408-perturb-factored-coin-label",
+          "script": "research_perturb_factored_label_v408.py",
+          "needs": [
+            "v405-perturb-confirm-label-disagreement"
+          ],
+          "keys": [
+            "route",
+            "id",
+            "agreed_solvers",
+            "label_agreements",
+            "answers"
+          ],
+          "expected": "../vm-math-neural-state/recovery-v226/v408-perturb-factored-coin-label.json",
+          "args": [
+            "--simple",
+            "../vm-math-dec10-pilot-v364/mp-v397-simple.jsonl",
+            "--hard",
+            "../vm-math-dec10-pilot-v364/mp-v397-hard.jsonl",
+            "--out",
+            "../vm-math-neural-state/recovery-v226/v408-perturb-factored-coin-label.json",
+            "--stage",
+            "coins"
+          ],
+          "max_threads": 1,
+          "ram": 384,
+          "seconds": 7,
+          "timeout": 55
+        }
+      ],
+      "terminal_failure": {
+        "job": "v407-perturb-minimum-coins",
+        "exit": 1
+      }
+    }
+  ]
+}

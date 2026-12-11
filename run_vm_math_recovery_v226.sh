@@ -16,11 +16,15 @@ assert data["qualifier"]=="v371-bounded-pass" and data["historical_ledger"]=="un
 LINEAGE
   exec 9>"$state/wrapper.lock"
   if ! flock -n 9; then printf '%s\n' '{"status":"already_running"}'; exit 0; fi
+  frontier_args=()
+  if [[ -s "$state/frontier-current.json" ]]; then
+    frontier_args=(--frontier "$state/frontier-current.json")
+  fi
   # Resume the single existing queue engine and canonical state. Never replay
   # historical ready proposals from the closed experimental window.
   "$py" experiment_queue.py experiments/vm-math-recovery-v226.json --state "$state" \
-    --inbox "$state/ready-current" --allowlist "$state/approved-scripts.json" \
-    --ordinary-group --enforce-rss --max-heavy 1 --start-window-s 600 \
+    --inbox "$state/ready-current" --allowlist "$state/approved-scripts.json" "${frontier_args[@]}" \
+    --ordinary-group --enforce-rss --max-heavy 2 --start-window-s 600 \
     --reserve-mib 1536 --disk-reserve-mib 192 |
     tee "$state/events-$(date -u +%Y%m%dT%H%M%S)-$$.jsonl"
   exit

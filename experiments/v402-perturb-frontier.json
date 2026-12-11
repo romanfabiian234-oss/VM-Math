@@ -1,0 +1,148 @@
+{
+  "series": [
+    {
+      "id": "v402-perturb-residue-cycle",
+      "lane": "residue",
+      "priority": 30,
+      "hypothesis": "Compare two independent exact witnesses for changed residue scope; do not train on reviewed questions.",
+      "after": [
+        "v398-perturb-congruences"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v398-perturb-congruences",
+            "counts.dual_agreement"
+          ],
+          "minimum": 8
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v402-perturb-residue-cycle",
+          "script": "research_perturb_frontier_v402.py",
+          "needs": [
+            "v398-perturb-congruences"
+          ],
+          "keys": [
+            "route",
+            "counts",
+            "mismatch_ids"
+          ],
+          "expected": "../vm-math-neural-state/recovery-v226/v402-perturb-residue-cycle.json",
+          "args": [
+            "--simple",
+            "../vm-math-dec10-pilot-v364/mp-v397-simple.jsonl",
+            "--hard",
+            "../vm-math-dec10-pilot-v364/mp-v397-hard.jsonl",
+            "--out",
+            "../vm-math-neural-state/recovery-v226/v402-perturb-residue-cycle.json",
+            "--stage",
+            "residue"
+          ],
+          "max_threads": 1,
+          "ram": 384,
+          "seconds": 4,
+          "timeout": 30
+        }
+      ]
+    },
+    {
+      "id": "v403-perturb-digit-predicates",
+      "lane": "digits",
+      "priority": 20,
+      "hypothesis": "Compare two independent exact witnesses for changed digits scope; do not train on reviewed questions.",
+      "after": [
+        "v399-perturb-terminating-decimals"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v399-perturb-terminating-decimals",
+            "counts.dual_agreement"
+          ],
+          "minimum": 6
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v403-perturb-digit-predicates",
+          "script": "research_perturb_frontier_v402.py",
+          "needs": [
+            "v399-perturb-terminating-decimals"
+          ],
+          "keys": [
+            "route",
+            "counts",
+            "mismatch_ids"
+          ],
+          "expected": "../vm-math-neural-state/recovery-v226/v403-perturb-digit-predicates.json",
+          "args": [
+            "--simple",
+            "../vm-math-dec10-pilot-v364/mp-v397-simple.jsonl",
+            "--hard",
+            "../vm-math-dec10-pilot-v364/mp-v397-hard.jsonl",
+            "--out",
+            "../vm-math-neural-state/recovery-v226/v403-perturb-digit-predicates.json",
+            "--stage",
+            "digits"
+          ],
+          "max_threads": 1,
+          "ram": 384,
+          "seconds": 4,
+          "timeout": 30
+        }
+      ]
+    },
+    {
+      "id": "v404-perturb-function-composition",
+      "lane": "maps",
+      "priority": 10,
+      "hypothesis": "Compare two independent exact witnesses for changed maps scope; do not train on reviewed questions.",
+      "after": [
+        "v400-perturb-dice-events"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v400-perturb-dice-events",
+            "counts.dual_agreement"
+          ],
+          "minimum": 6
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v404-perturb-function-composition",
+          "script": "research_perturb_frontier_v402.py",
+          "needs": [
+            "v400-perturb-dice-events"
+          ],
+          "keys": [
+            "route",
+            "counts",
+            "mismatch_ids"
+          ],
+          "expected": "../vm-math-neural-state/recovery-v226/v404-perturb-function-composition.json",
+          "args": [
+            "--simple",
+            "../vm-math-dec10-pilot-v364/mp-v397-simple.jsonl",
+            "--hard",
+            "../vm-math-dec10-pilot-v364/mp-v397-hard.jsonl",
+            "--out",
+            "../vm-math-neural-state/recovery-v226/v404-perturb-function-composition.json",
+            "--stage",
+            "maps"
+          ],
+          "max_threads": 1,
+          "ram": 384,
+          "seconds": 4,
+          "timeout": 30
+        }
+      ]
+    }
+  ]
+}

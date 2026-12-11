@@ -1,0 +1,104 @@
+{
+  "series": [
+    {
+      "id": "v406-perturb-prime-product",
+      "lane": "prime",
+      "priority": 40,
+      "hypothesis": "Check a distinct held author example by independent exact certificates; compare labels, not model training.",
+      "after": [
+        "v402-perturb-residue-cycle"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v402-perturb-residue-cycle",
+            "counts.exact_certificates"
+          ],
+          "minimum": 6
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v406-perturb-prime-product",
+          "script": "research_perturb_bounds_v406.py",
+          "needs": [
+            "v402-perturb-residue-cycle"
+          ],
+          "keys": [
+            "route",
+            "id",
+            "agreed_solvers",
+            "label_agreements",
+            "answers"
+          ],
+          "expected": "../vm-math-neural-state/recovery-v226/v406-perturb-prime-product.json",
+          "args": [
+            "--simple",
+            "../vm-math-dec10-pilot-v364/mp-v397-simple.jsonl",
+            "--hard",
+            "../vm-math-dec10-pilot-v364/mp-v397-hard.jsonl",
+            "--out",
+            "../vm-math-neural-state/recovery-v226/v406-perturb-prime-product.json",
+            "--stage",
+            "prime"
+          ],
+          "max_threads": 1,
+          "ram": 384,
+          "seconds": 3,
+          "timeout": 27
+        }
+      ]
+    },
+    {
+      "id": "v407-perturb-minimum-coins",
+      "lane": "coins",
+      "priority": 40,
+      "hypothesis": "Check a distinct held author example by independent exact certificates; compare labels, not model training.",
+      "after": [
+        "v405-perturb-confirm-label-disagreement"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v405-perturb-confirm-label-disagreement",
+            "enumeration"
+          ],
+          "minimum": 24
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v407-perturb-minimum-coins",
+          "script": "research_perturb_bounds_v406.py",
+          "needs": [
+            "v405-perturb-confirm-label-disagreement"
+          ],
+          "keys": [
+            "route",
+            "id",
+            "agreed_solvers",
+            "label_agreements",
+            "answers"
+          ],
+          "expected": "../vm-math-neural-state/recovery-v226/v407-perturb-minimum-coins.json",
+          "args": [
+            "--simple",
+            "../vm-math-dec10-pilot-v364/mp-v397-simple.jsonl",
+            "--hard",
+            "../vm-math-dec10-pilot-v364/mp-v397-hard.jsonl",
+            "--out",
+            "../vm-math-neural-state/recovery-v226/v407-perturb-minimum-coins.json",
+            "--stage",
+            "coins"
+          ],
+          "max_threads": 1,
+          "ram": 384,
+          "seconds": 7,
+          "timeout": 55
+        }
+      ]
+    }
+  ]
+}

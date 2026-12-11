@@ -1,0 +1,100 @@
+{
+  "series": [
+    {
+      "id": "v405-perturb-confirm-label-disagreement",
+      "lane": "digit-label-followup",
+      "priority": 40,
+      "hypothesis": "Disagreement should survive a reduced search using divisibility by nine.",
+      "after": [
+        "v403-perturb-digit-predicates"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v403-perturb-digit-predicates",
+            "counts.label_agreement"
+          ],
+          "minimum": 4
+        }
+      ],
+      "accept_pass": false,
+      "jobs": [
+        {
+          "id": "v405-perturb-confirm-label-disagreement",
+          "script": "research_perturb_label_v405.py",
+          "needs": [
+            "v403-perturb-digit-predicates"
+          ],
+          "keys": [
+            "route",
+            "enumeration",
+            "published",
+            "source_id"
+          ],
+          "expected": "../vm-math-neural-state/recovery-v226/v405-perturb-confirm-label-disagreement.json",
+          "args": [
+            "--hard",
+            "../vm-math-dec10-pilot-v364/mp-v397-hard.jsonl",
+            "--prior",
+            "../vm-math-neural-state/recovery-v226/v403-perturb-digit-predicates.json",
+            "--mode",
+            "conflict",
+            "--out",
+            "../vm-math-neural-state/recovery-v226/v405-perturb-confirm-label-disagreement.json"
+          ],
+          "max_threads": 1,
+          "ram": 256,
+          "seconds": 3,
+          "timeout": 30
+        }
+      ]
+    },
+    {
+      "id": "v405-perturb-clean-label-receipt",
+      "lane": "digit-label-followup",
+      "priority": 40,
+      "hypothesis": "Confirm all labels agree before use.",
+      "after": [
+        "v403-perturb-digit-predicates"
+      ],
+      "checks": [
+        {
+          "left": [
+            "v403-perturb-digit-predicates",
+            "counts.label_agreement"
+          ],
+          "minimum": 4
+        }
+      ],
+      "accept_pass": true,
+      "jobs": [
+        {
+          "id": "v405-perturb-clean-label-receipt",
+          "script": "research_perturb_label_v405.py",
+          "needs": [
+            "v403-perturb-digit-predicates"
+          ],
+          "keys": [
+            "route",
+            "count"
+          ],
+          "expected": "../vm-math-neural-state/recovery-v226/v405-perturb-clean-label-receipt.json",
+          "args": [
+            "--hard",
+            "../vm-math-dec10-pilot-v364/mp-v397-hard.jsonl",
+            "--prior",
+            "../vm-math-neural-state/recovery-v226/v403-perturb-digit-predicates.json",
+            "--mode",
+            "clean",
+            "--out",
+            "../vm-math-neural-state/recovery-v226/v405-perturb-clean-label-receipt.json"
+          ],
+          "max_threads": 1,
+          "ram": 256,
+          "seconds": 3,
+          "timeout": 30
+        }
+      ]
+    }
+  ]
+}
