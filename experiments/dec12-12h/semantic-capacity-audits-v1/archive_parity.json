@@ -1,0 +1,90 @@
+{
+  "archives": {
+    "Astra_t2_export": {
+      "all_seven_mode_original_author_view_digests_equal": true,
+      "archive_sha256": "996e5d39a67b6c1e39a4add3065b86c2313957a7c4eddb26c7d0c7cf3ac92296",
+      "author_train_raw_logit_hashes": [
+        "d6c3e05b7c6b47651c71c0e2257fff22ec9d8eda1157446e964089401de704f0",
+        "80541c9b47b60f9db644c2f68406bccb66d5a4b79fcfa8d44a581b8db7c9dac6",
+        "29f2dce10ae549ac779fe713bcc6d97961d570313e3184706b316158c81cde70"
+      ],
+      "mode_digests": {
+        "adjacent": "09194a527f588b8320c26ea4b55220bf6f5a8ced0f20ec77623d03f90cc840d0",
+        "full": "db3143287ff13153f4beda5510c3678128d6ab0098331e851a846c4118880f98",
+        "rotate": "b91cc0d2e7d2e306da559c972883aaf1a86207b9540f55cb418592f68feadf67",
+        "scope": "f73a6de0bd7cbc15765f5525cc953f19f67c889ef97d59a1c4833a1b466093dd",
+        "scope_drop_edges": "b23d51dbb7faa66d8bd5e2acbda96ee6f7e5490063c585aa3df44d2adcd14ece",
+        "scope_edges": "f774e0ce016264c869cf65cad7cc8f979a2780a162cb23b46148d1bc5704a045",
+        "scope_flags": "bd9e166b2e27822e091b48b053e95ab10a588e8755c8348ae9f9d475ebdcaeec"
+      },
+      "strict_state_tensors": 36,
+      "training_input_fingerprint": "492bd956ecd0d7deedd8546293e3eff55ba053433cdb2266c10b99c74e46aa8d"
+    },
+    "Sol_t2_exacthistory": {
+      "all_seven_mode_original_author_view_digests_equal": true,
+      "archive_sha256": "1615a11da99e2e0a391d11bc83b66012b3fa94a21404d844e4bccdee7c0b42df",
+      "author_train_raw_logit_hashes": [
+        "1529f1fb311e7da54dafb46dd69d99bc21f22a2a0f7656d2ed831b60d37f3e1f",
+        "80541c9b47b60f9db644c2f68406bccb66d5a4b79fcfa8d44a581b8db7c9dac6",
+        "29f2dce10ae549ac779fe713bcc6d97961d570313e3184706b316158c81cde70"
+      ],
+      "mode_digests": {
+        "adjacent": "09194a527f588b8320c26ea4b55220bf6f5a8ced0f20ec77623d03f90cc840d0",
+        "full": "db3143287ff13153f4beda5510c3678128d6ab0098331e851a846c4118880f98",
+        "rotate": "b91cc0d2e7d2e306da559c972883aaf1a86207b9540f55cb418592f68feadf67",
+        "scope": "f73a6de0bd7cbc15765f5525cc953f19f67c889ef97d59a1c4833a1b466093dd",
+        "scope_drop_edges": "b23d51dbb7faa66d8bd5e2acbda96ee6f7e5490063c585aa3df44d2adcd14ece",
+        "scope_edges": "f774e0ce016264c869cf65cad7cc8f979a2780a162cb23b46148d1bc5704a045",
+        "scope_flags": "bd9e166b2e27822e091b48b053e95ab10a588e8755c8348ae9f9d475ebdcaeec"
+      },
+      "strict_state_tensors": 36,
+      "training_input_fingerprint": "492bd956ecd0d7deedd8546293e3eff55ba053433cdb2266c10b99c74e46aa8d"
+    }
+  },
+  "counts": {
+    "archives_loaded": 2,
+    "independent_challenge_reads": 0,
+    "matched_mode_digests_per_archive": 7,
+    "npz_state_tensors_compared": 36,
+    "training_fits": 0,
+    "wrong_sha_refused": 1
+  },
+  "per_model_array_drift": {
+    "0": {
+      "different_tensors": 12,
+      "max_abs_difference": 0.002465821336954832,
+      "tensors": 12
+    },
+    "1": {
+      "different_tensors": 0,
+      "max_abs_difference": 0.0,
+      "tensors": 12
+    },
+    "2": {
+      "different_tensors": 0,
+      "max_abs_difference": 0.0,
+      "tensors": 12
+    }
+  },
+  "route": "npz_compatibility_and_original_author_fixture_parity",
+  "runtime": {
+    "deterministic": false,
+    "interop": 1,
+    "numpy": "2.5.5",
+    "precision": "highest",
+    "python": "3.12.16",
+    "seeds": [
+      1301,
+      1423,
+      1619
+    ],
+    "threads": 2,
+    "torch": "2.8.0+cpu",
+    "updates": 144
+  },
+  "scope": "Both exacthistory SolT2 and differinghistory AstraT2 arrays are strictshape/dtype/finite compatible and match ALL ordered-decision digests on original AUTHOR syntheticdiagnosticfixtures. This is NOT equality of original historicalstate: originalacceptedweights neverarchived. Diagnosticarchives andoutputparity cannotbeusedtooverwrite original80candidatefreeze.80comparisonremainsBLOCKED/unscored;192/360closed. No retrospectiveprovenance claim, no independentaccuracy measurement.",
+  "source_sha256": {
+    "d12xa_scope_api.py": "d1dc36f89a469cca604a42281c89cd57400ecaaf58de6f090db38121ce2e1531",
+    "d12xa_scope_freeze.py": "dc44e0de328d15ee87f08a351e2ad3a4f7b9606593c1817a896f68cc8d690e97"
+  }
+}
