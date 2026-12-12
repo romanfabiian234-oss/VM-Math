@@ -1,0 +1,24 @@
+{
+  "code_sha256": "de9be8849cd18fe143c4f33574fc7cb6600123afc6416833fbb3c7b1bc595989",
+  "counts": {
+    "actual_api_equal": 408,
+    "identical_refusal": 12,
+    "negative_api_checked": 4,
+    "portable_unit_errors": 0,
+    "portable_unit_failures": 0,
+    "portable_unit_tests": 9,
+    "returned_candidate": 396
+  },
+  "evidence": "Actual raw predict entrypoint compared full result dictionaries on34dev prompts,3formats,2groupingoptions,2signed-domainoptions=408 forecasts;4negative API cases. Portable tests need stdlib only; neural integration requires prior frozen project weights, which are not distributed here. Earlier TRAIN/DEV token restoration and FP32 equality are supplementary, no new external test.",
+  "files": {
+    "d12xs_terminal_boundary_unit.py": "ede4018c158d034a574f53bd2ba74b1cc50ba9f405ea41066525a617b520f472",
+    "d12xs_terminal_canonical_v2.py": "de9be8849cd18fe143c4f33574fc7cb6600123afc6416833fbb3c7b1bc595989",
+    "d12xs_terminal_unit.py": "230754517a79f88ce7f4bbb01704c928691df3118d4bdb9d5618fbc45398ba19"
+  },
+  "guarantee": "Only measured homogeneous final ASCII question-mark runs, optional intervening ASCII whitespace, are canonicalized. Words/numbers/signs untouched. Entire mixed .!? runs, embedded marks and fullwidth punctuation unchanged. Length1..2048 validated before shrinking; non-ASCII body still handled/refused by original downstream parser.",
+  "history": "V1 mixed ?!?? suffix loophole found during stronger review, not released; v2 scans full terminal punctuation run. Earlier API test counted one permissive smoke case among negative checks; v2 removes it and requires four real refusals. Original receipts preserved privately.",
+  "reproduce": "python -B -m unittest -v d12xs_terminal_unit d12xs_terminal_boundary_unit",
+  "status": "No default change; narrow robustness repair, not learned math improvement.",
+  "title": "Opt-in repeated terminal question-mark normalization",
+  "version": "2"
+}
