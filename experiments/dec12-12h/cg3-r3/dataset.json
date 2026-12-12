@@ -1,0 +1,48 @@
+{
+ "files": {
+  "held": {
+   "bytes": 1699300,
+   "rows": 4608,
+   "same_bytes": true,
+   "sha256": "32f45638fe3a2b080f0928210331c6dc2707dad0d13da1a6c86ba16f6bdc8787"
+  },
+  "train": {
+   "bytes": 1150296,
+   "rows": 6144,
+   "same_bytes": true,
+   "sha256": "2c2c6989825911d400ef78cd4147a837a03e7c77c750be03784e27f6c512455b"
+  }
+ },
+ "protocol": {
+  "arms": [
+   "joint",
+   "local",
+   "viable",
+   "offset",
+   "count",
+   "conditional"
+  ],
+  "cues": "Independent uniform 0..17 per available positional source BEFORE scoring; no true role or numeric feature. One nuisance channel is not a grammar.",
+  "features": "register, immediate predecessor, ternary cue A, ternary cue B, binary cue C",
+  "gate": "All three seeds vs strongest non-joint arm per metric: main KL smaller by >=0.01 nat/operand AND main expected role higher by >=0.01; interaction expected role not worse by >0.01. All fits must converge. Failure rejects comparative advantage; no resampling or retuning. No claim of prose.",
+  "masks": "raw equal-value candidate mask; no eligible source earlier than x or at/after step; connected requires ALL nonfinal registers used. Count surrogate at least m-1 register picks. Viable removes cells absent from every valid graph. Offset uses per-edge uniform connected marginal as multiplicative training prior. Conditional masks all but actual choice whenever removing it would orphan a register. Joint/conditional losses sum over complete graphs or per-edge conditionals respectively. Every arm evaluated with same raw connected decoder; no held graph or prior at inference.",
+  "metrics": "Within-row nats / operand: KL(teacher||fit); expected role = mean teacher probability at first predicted marginal-max source. Observed role and exact-MAP graph separately; report teacher-relative mass of MAP graph. Average per-row metrics with equal weights, no selection by subpanel.",
+  "objective": "average negative log likelihood divided by operand count per row plus 0.0001 * squared parameter norm / 2",
+  "optimizer": "CPU float64 single thread, 40 full-batch BFGS steps, initial zero w and inverse 3I. Cap step norm 1. Arm invalid if final maxabs gradient exceeds 1e-5. No sweep. Connected decoder uses ascending-ID tie handling.",
+  "provenance": "Generator CPython 3.12.16 standard library. Exact seeded random.Random integer rejection. One integer rank per teacher and row; all observations and cue draws occur first. No model truth at evaluation beyond labels/metrics. Known oracle is not an adaptive fit.",
+  "splits": "TRAIN: n=3,4 x steps=2,3 x two styles x 256 rows. Held: n=5,6 x steps=4,5,6 x two styles x 128 rows. Per seed, no replacement for degenerate cases, raw cue repeats kept. New widths/depths but same controlled grammar.",
+  "teacher": "log2 potential -2 R - 1 latest + 2 A + B + C; interaction also + 2 R A",
+  "teachers": [
+   "main",
+   "interaction"
+  ]
+ },
+ "python": "3.12.16",
+ "route": "CG3 frozen protocol, no training or metric reads",
+ "seed": [
+  107,
+  509,
+  1601
+ ],
+ "source_sha": "ad1e32736a9d610a901414a08256d7b35ba7c5dcd28a1054887952afa23e8f11"
+}
