@@ -1,0 +1,415 @@
+{
+  "boundaries": {
+    "invalid": {
+      "extra movement": 1,
+      "missing event": 1,
+      "mixed owner": 1,
+      "mixed unit": 1,
+      "negative": 1,
+      "negative closing": 1,
+      "negative interim": 1,
+      "negative unknown amount": 1,
+      "noncount": 1,
+      "off-scale": 1,
+      "pronoun": 1,
+      "reused endpoint": 1,
+      "reused time": 1,
+      "second quantity": 1,
+      "self": 1,
+      "two actors": 1,
+      "unknown direction": 1,
+      "unrelated": 1,
+      "zero transfer": 1
+    },
+    "native_token_reconstruction": {
+      "admissions": 0,
+      "missing": 39,
+      "missing_admit": 0,
+      "observations": 409
+    },
+    "zero_close": true
+  },
+  "broader_negative_context": {
+    "admit": false,
+    "comparison": {
+      "1201": {
+        "eligible": 390,
+        "exact": 205,
+        "numeric": 210,
+        "stable": 167,
+        "total": 409
+      },
+      "713": {
+        "eligible": 390,
+        "exact": 198,
+        "numeric": 203,
+        "stable": 160,
+        "total": 409
+      },
+      "997": {
+        "eligible": 390,
+        "exact": 194,
+        "numeric": 199,
+        "stable": 156,
+        "total": 409
+      },
+      "flip": {
+        "exact": 202,
+        "numeric": 207,
+        "total": 409
+      },
+      "full": {
+        "eligible": 390,
+        "exact": 201,
+        "numeric": 206,
+        "stable": 163,
+        "total": 409
+      },
+      "miswired": {
+        "eligible": 390,
+        "exact": 190,
+        "numeric": 195,
+        "stable": 153,
+        "total": 409
+      },
+      "native": {
+        "eligible": 390,
+        "exact": 202,
+        "numeric": 207,
+        "stable": 164,
+        "total": 409
+      },
+      "original": {
+        "eligible": 390,
+        "exact": 198,
+        "numeric": 203,
+        "stable": 159,
+        "total": 409
+      },
+      "unordered": {
+        "eligible": 390,
+        "exact": 195,
+        "numeric": 200,
+        "stable": 158,
+        "total": 409
+      }
+    },
+    "gate": {
+      "exact": false,
+      "flip": false,
+      "folds": true,
+      "miswired": true,
+      "native": false,
+      "one_positive": true,
+      "pairs": true,
+      "seeds": false,
+      "stable": false,
+      "two_positive": false,
+      "unordered": true
+    },
+    "label": "Frozen existing nested role policy plus earlier signed stock event neural reranker. Reused GSM TRAIN. Aggregate context only.",
+    "prior_wording_axes": [
+      "balance phrasing",
+      "movement phrasing",
+      "actor names and count noun"
+    ],
+    "prior_wording_exact": {
+      "000": 384,
+      "001": 297,
+      "010": 48,
+      "011": 74,
+      "100": 101,
+      "101": 89,
+      "110": 72,
+      "111": 61
+    },
+    "prior_wording_legend": "0=seen, 1=new. Each activation changes exactly one generator factor, not necessarily one token.",
+    "synthetic_diagnostics": {
+      "full": {
+        "all_sequential_orders": 2,
+        "both": 1,
+        "exact": 61,
+        "groups": 64,
+        "permutation_consistent": 8,
+        "same_bag_pairs": 96,
+        "switched": 26,
+        "total": 384
+      },
+      "miswired": {
+        "all_sequential_orders": 0,
+        "both": 0,
+        "exact": 55,
+        "groups": 64,
+        "permutation_consistent": 0,
+        "same_bag_pairs": 96,
+        "switched": 50,
+        "total": 384
+      },
+      "native": {
+        "all_sequential_orders": 0,
+        "both": 0,
+        "exact": 19,
+        "groups": 64,
+        "permutation_consistent": 22,
+        "same_bag_pairs": 96,
+        "switched": 6,
+        "total": 384
+      },
+      "unordered": {
+        "all_sequential_orders": 2,
+        "both": 0,
+        "exact": 89,
+        "groups": 64,
+        "permutation_consistent": 8,
+        "same_bag_pairs": 96,
+        "switched": 0,
+        "total": 384
+      }
+    }
+  },
+  "development": {
+    "admit": false,
+    "gates": {
+      "bag": true,
+      "direct": false,
+      "direction": true,
+      "exact": true,
+      "pairs": true,
+      "raw": true,
+      "worlds": true
+    },
+    "rules": "joint >=288/384 final coefficients, >=48/96 both transfer directions, >=8/16 full worlds, >=346/384 query directions, >=48 exact over bag and over raw, >=24 exact over direct",
+    "scores": {
+      "bag": {
+        "absolute": 96,
+        "absolute_worlds": 4,
+        "complete": 4,
+        "correct_with_wrong_query": 0,
+        "exact": 96,
+        "forbidden": 0,
+        "inconsistent": 0,
+        "n": 384,
+        "paired": 0,
+        "pairs": 96,
+        "query": 288,
+        "switch": 0,
+        "worlds": 16
+      },
+      "direct": {
+        "absolute": 384,
+        "absolute_worlds": 16,
+        "complete": 12,
+        "correct_with_wrong_query": 0,
+        "exact": 380,
+        "forbidden": 0,
+        "inconsistent": 4,
+        "n": 384,
+        "paired": 94,
+        "pairs": 96,
+        "query": 384,
+        "switch": 96,
+        "worlds": 16
+      },
+      "joint": {
+        "absolute": 384,
+        "absolute_worlds": 16,
+        "complete": 16,
+        "correct_with_wrong_query": 0,
+        "exact": 384,
+        "forbidden": 0,
+        "inconsistent": 0,
+        "n": 384,
+        "paired": 96,
+        "pairs": 96,
+        "query": 384,
+        "switch": 96,
+        "worlds": 16
+      },
+      "raw": {
+        "absolute": 0,
+        "absolute_worlds": 0,
+        "complete": 0,
+        "correct_with_wrong_query": 0,
+        "exact": 0,
+        "forbidden": 240,
+        "inconsistent": 0,
+        "n": 384,
+        "paired": 0,
+        "pairs": 96,
+        "query": 240,
+        "switch": 48,
+        "worlds": 16
+      }
+    },
+    "unique": 192
+  },
+  "files": {
+    "d12xar_incidence.py": "f1c38b8636d174f22eb842ae031ba09964b3ac91c9b292b4b0ea039abe5a2752",
+    "d12xar_inventory_replay.py": "8dd2460f4db348cd87bc886600d5fc784f5b7d6de496e7880b72b2e65aad35ce",
+    "d12xar_inventory_v2.py": "afafd51a722ce5820e0c80412d3349e0a832412ec3efc7f606d4c8f7161965e7"
+  },
+  "independent_entry_refit_checks": {
+    "atom": true,
+    "curves": 12,
+    "exact": 4,
+    "product": 4,
+    "states": 12,
+    "vocab": 12
+  },
+  "local_receipt_pins": {
+    "flow-eval": "8dd000336c6c8979e99fc15abef4ce45da94c734212017c5695625c78fa036b6",
+    "flow-factor": "53dc3901a6bbaa51a04a783bfbc49e9301aa268eb49626a73d9ef59efc5a41b8",
+    "incidence-cover": "e8ca38bbb1988e75a3b90645376ef5ecadf2117d5d2cb4655d19aa2fc9f319ee",
+    "incidence-cv": "10a4444817b3d607aa9fe8933b04442e5831f8cdb1938236b3e9ce06ef77879c",
+    "inventory-portable": "990029946df8f41fad0466fe83ab05305c3fd5a27eab31775bfe37645c4bf6a1",
+    "inventory-scope-v2": "00befcc551a8704c85411b9a1550ac3010b3876cac7db21929c4060e44a4e08d"
+  },
+  "replay": {
+    "atoms": 60,
+    "grammar": 31104,
+    "ordered_atoms_sha": "e96a24cee8a498126a6becf8d62713ad5ebbef43b4fea6956b360c95429cf0c0",
+    "results": {
+      "bag": {
+        "correct_orientations": 10584,
+        "learned": 10584,
+        "minimum_signed_margins": [
+          -3.700324296951294,
+          -2.8840599060058594,
+          -2.672032594680786
+        ],
+        "projection": 10584,
+        "projection_disagreements": 0,
+        "query": 24624,
+        "ties": 0
+      },
+      "direct": {
+        "correct_orientations": 31104,
+        "learned": 30689,
+        "minimum_signed_margins": [
+          1.0129371881484985,
+          0.5224457383155823,
+          0.5276752710342407
+        ],
+        "projection": 31104,
+        "projection_disagreements": 415,
+        "query": 31104,
+        "reconstructed": 31104,
+        "ties": 0
+      },
+      "joint": {
+        "correct_orientations": 31104,
+        "learned": 31104,
+        "minimum_signed_margins": [
+          0.562385082244873,
+          0.1859128177165985,
+          0.544427752494812
+        ],
+        "projection": 31104,
+        "projection_disagreements": 0,
+        "query": 31104,
+        "reconstructed": 31104,
+        "ties": 0
+      },
+      "raw": {
+        "correct_orientations": 17424,
+        "learned": 17424,
+        "minimum_signed_margins": [
+          -5.54850959777832,
+          -5.909364223480225,
+          -5.726734161376953
+        ],
+        "projection": 17424,
+        "projection_disagreements": 0,
+        "query": 27216,
+        "ties": 0
+      }
+    },
+    "runtime": [
+      "3.12.16",
+      "2.8.0+cpu",
+      "2.5.5"
+    ],
+    "states": {
+      "bag": [
+        {
+          "loss": "56d5bd0fcfeed8cc210d3235e352d8c31fa953c7862336feb93c82d0e40c1cba",
+          "seed": 713,
+          "state": "d998c472f13f60e18b0564c3f7dc4913384eaa8e8e8d078835fd37fc7a79f138",
+          "vocab": "85fa86f1043dd19b420bb136065e83aef2cafcba5c311f005e8cf5fcbbeef588"
+        },
+        {
+          "loss": "1cba4474b2dade610e16c17cd9dc69529342f5f63e3d7bc6ea942950eee64efb",
+          "seed": 997,
+          "state": "960bddd5c259a88f682bd53e78a34c9164f370e0b97d151e3ea50522223738ea",
+          "vocab": "85fa86f1043dd19b420bb136065e83aef2cafcba5c311f005e8cf5fcbbeef588"
+        },
+        {
+          "loss": "783b7ded677cf9ea3177173c51a8a0fff300d38483aa278f207c68394ec6ef7b",
+          "seed": 1201,
+          "state": "bb90202c967c291a31f48caa78b7644543968788fd290be373801f5ea8b5ba27",
+          "vocab": "85fa86f1043dd19b420bb136065e83aef2cafcba5c311f005e8cf5fcbbeef588"
+        }
+      ],
+      "direct": [
+        {
+          "loss": "29dc46a31c0fdcf64a0f0c148515d5043990b9baaa274943dfd69f7b4e85d6c6",
+          "seed": 713,
+          "state": "d269d7714cbf9e50b6f7298211ecd7bdc12f7b84b49014bfceac9d29fecabb41",
+          "vocab": "d5c3deda494e7f002473df4fcd822bf5e406be4990dffcebcad409a5e7df667f"
+        },
+        {
+          "loss": "ebf32262e485772423c54df9d7f811c26ace6e003c6e7eef0b0ef26728edb65e",
+          "seed": 997,
+          "state": "c5d4ee759c535a68f7744f5691d004d4eacec1d1690a5893a76768a0aa3246c6",
+          "vocab": "d5c3deda494e7f002473df4fcd822bf5e406be4990dffcebcad409a5e7df667f"
+        },
+        {
+          "loss": "d1a3db9634bbecba10323a5da8f6a7b9a8b78d45369e33668c5e3f693b924abe",
+          "seed": 1201,
+          "state": "6b75e906d14cb5532c73c607a5b369ef0513eca439d6875bf965fea13b30aa97",
+          "vocab": "d5c3deda494e7f002473df4fcd822bf5e406be4990dffcebcad409a5e7df667f"
+        }
+      ],
+      "joint": [
+        {
+          "loss": "629b41eef06a9dcd621ad31b4d44ac658adcaa5a3e536376ab214fa16971f565",
+          "seed": 713,
+          "state": "672ec306cfa4734b51a101989f489b6df8cfcc73a7fc7d512b871dcdb30da19d",
+          "vocab": "d5c3deda494e7f002473df4fcd822bf5e406be4990dffcebcad409a5e7df667f"
+        },
+        {
+          "loss": "1229df6269da5186850bd43a5e50d9d178bcb347edb8fc8d40ccd1f6ae3c2d15",
+          "seed": 997,
+          "state": "8241a859140c4663a8d664aab1ee677e06e512fa1d6c0393f4c72cb1c8af2d60",
+          "vocab": "d5c3deda494e7f002473df4fcd822bf5e406be4990dffcebcad409a5e7df667f"
+        },
+        {
+          "loss": "f32c7ef8c3b0560f56511029632bce3534e1fbc3068d270a2bff36ee89ce4eb2",
+          "seed": 1201,
+          "state": "5ddbe6b9bf99144a67a400055c7b5c2deda69df1d6d6eed6a3f138013d805c41",
+          "vocab": "d5c3deda494e7f002473df4fcd822bf5e406be4990dffcebcad409a5e7df667f"
+        }
+      ],
+      "raw": [
+        {
+          "loss": "d36e521fbfe0244ddc480a4ee953f5a4ad4bd21a79b8d5582d866ac0ace5fe71",
+          "seed": 713,
+          "state": "f03b3bf6f1db1946cc6d5390104a9c2073e6531138944d3574c804941aeb3c7e",
+          "vocab": "60081a360f733999df1f19f48215d7c235420c73b049b831a9d97d15a2755ea4"
+        },
+        {
+          "loss": "f93c1d99958d99c82bd7f4bcc1f88823075c0acd17572595b5bd58388ff8e690",
+          "seed": 997,
+          "state": "d975700f4c19f29a1f7e7f22e34acbc4db2c0dc837d805b067f67e9fc906eeb8",
+          "vocab": "60081a360f733999df1f19f48215d7c235420c73b049b831a9d97d15a2755ea4"
+        },
+        {
+          "loss": "d565545267dc7858bda60154932784a33ba2e7c19b2334459f3e66db1132bf53",
+          "seed": 1201,
+          "state": "d486b7185d6810a3d3021b33eae6bbc7a8fd1eb6b5ae2b352e48b5d620084f58",
+          "vocab": "60081a360f733999df1f19f48215d7c235420c73b049b831a9d97d15a2755ea4"
+        }
+      ]
+    }
+  }
+}
