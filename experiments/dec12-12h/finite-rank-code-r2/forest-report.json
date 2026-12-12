@@ -1,0 +1,1155 @@
+{
+  "d12xar-forest": {
+    "class_sizes": {
+      "1": 43,
+      "2": 3
+    },
+    "direct_replays": 33614,
+    "distinct_coefficients": 46,
+    "keys": 92,
+    "legal_comparisons": {
+      "all_nonidentical": 7359,
+      "positive_common_separation": 7122,
+      "signed_common_separation": 7359
+    },
+    "limits": "Distinctness proved by separation, addition identity by expansion. Signed exact arithmetic only; no rounding. Common-legal means both functions defined, not necessarily outputs or restored quantities positive. No claim about training or generalization.",
+    "old": 80,
+    "old_intersection": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        1
+      ]
+    ],
+    "relabelings": 294,
+    "route": "forest_exact_integer_certificate",
+    "signature": "98acde3f1f635682c38902d75d3aee6785e3df70df0d236fb4e8f0f1e3adaf11",
+    "snippets": [
+      [
+        3,
+        6,
+        12
+      ],
+      [
+        3,
+        12,
+        6
+      ],
+      [
+        6,
+        3,
+        12
+      ],
+      [
+        6,
+        12,
+        3
+      ],
+      [
+        12,
+        3,
+        6
+      ],
+      [
+        12,
+        6,
+        3
+      ]
+    ],
+    "source_sha": "f8614ba7251af225e770f60aaa15689eae4827ed43b55e91412a4d306595b40d",
+    "trees": 49,
+    "union_size": 171,
+    "worlds": 343
+  },
+  "d12xar-forest-blind": {
+    "limits": "Post-hoc ceilings for deterministic predictors given only retained surface features and anonymized mention graph; numeric labels and latent role targets are not input. Computed before L2 normalization, which can merge more pairs. Raw multiset of clauses is not equivalent to role-blind neural input.",
+    "metric": {
+      "bag": {
+        "lexical": {
+          "distinct_tensors": 224,
+          "local_role_ceiling": 1152,
+          "n": 384,
+          "sign_swap_blind": {
+            "fewer": 0,
+            "higher": 0,
+            "lower": 0,
+            "more": 0,
+            "same": 0,
+            "swaps": 768
+          },
+          "text_ceiling": 224,
+          "total_roles": 1152
+        },
+        "rephrased": {
+          "distinct_tensors": 242,
+          "local_role_ceiling": 1152,
+          "n": 384,
+          "sign_swap_blind": {
+            "fewer": 0,
+            "higher": 0,
+            "lower": 0,
+            "more": 0,
+            "same": 0,
+            "swaps": 768
+          },
+          "text_ceiling": 242,
+          "total_roles": 1152
+        },
+        "shift": {
+          "distinct_tensors": 248,
+          "local_role_ceiling": 948,
+          "n": 384,
+          "sign_swap_blind": {
+            "above": 232,
+            "below": 260,
+            "fewer": 0,
+            "more": 0,
+            "same": 492,
+            "swaps": 768
+          },
+          "text_ceiling": 248,
+          "total_roles": 1152
+        }
+      },
+      "pos": {
+        "lexical": {
+          "distinct_tensors": 384,
+          "local_role_ceiling": 1152,
+          "n": 384,
+          "sign_swap_blind": {
+            "fewer": 0,
+            "higher": 0,
+            "lower": 0,
+            "more": 0,
+            "same": 0,
+            "swaps": 768
+          },
+          "text_ceiling": 384,
+          "total_roles": 1152
+        },
+        "rephrased": {
+          "distinct_tensors": 384,
+          "local_role_ceiling": 1152,
+          "n": 384,
+          "sign_swap_blind": {
+            "fewer": 0,
+            "higher": 0,
+            "lower": 0,
+            "more": 0,
+            "same": 0,
+            "swaps": 768
+          },
+          "text_ceiling": 384,
+          "total_roles": 1152
+        },
+        "shift": {
+          "distinct_tensors": 380,
+          "local_role_ceiling": 948,
+          "n": 384,
+          "sign_swap_blind": {
+            "above": 232,
+            "below": 260,
+            "fewer": 0,
+            "more": 0,
+            "same": 492,
+            "swaps": 768
+          },
+          "text_ceiling": 380,
+          "total_roles": 1152
+        }
+      }
+    },
+    "route": "forest_vocabulary_blindness_audit",
+    "source_sha": "f7d13a1e0193f87dc1adadcc23fec640c8ecc36c3b90ab5823d761fe34460262"
+  },
+  "d12xar-forest-data": {
+    "distinct_train": 1200,
+    "inputs": "9cc9483f8ae9755f98e920e0a832c5d696fa3fc0a8c072d41b44a0acc346ade1",
+    "route": "synthetic_measurement_tree_contrast",
+    "scope": "Raw template diagnostics. Sibling fork is familiar shape; every chain is an unseen function. Group ownership contrasts differ only in one actor. No generalization to natural questions or held claim.",
+    "source_sha": "401d6577f00919a01426f5bc5c4dd0299960f35a0e5a3b00586b42e4400e0935",
+    "stats": {
+      "lexical": {
+        "bag_goal_twins": 0,
+        "groups": 96,
+        "masked_collisions": 192,
+        "novel_chain_classes": 48,
+        "numeric_distinct": 192
+      },
+      "rephrased": {
+        "bag_goal_twins": 0,
+        "groups": 96,
+        "masked_collisions": 192,
+        "novel_chain_classes": 48,
+        "numeric_distinct": 192
+      },
+      "shift": {
+        "bag_goal_twins": 0,
+        "groups": 96,
+        "masked_collisions": 192,
+        "novel_chain_classes": 48,
+        "numeric_distinct": 192
+      }
+    },
+    "train": 1200
+  },
+  "d12xar-forest-guard": {
+    "counts": {
+      "bad_tree": 167,
+      "counts_accepted": 1992,
+      "counts_noninteger": 657,
+      "counts_rejected": 10258,
+      "explicit_bad": 4,
+      "positive_accepted": 418,
+      "positive_noninteger": 129,
+      "positive_rejected": 11832,
+      "signed_accepted": 12250,
+      "signed_noninteger": 3972,
+      "valid_tree": 49
+    },
+    "kernel": "f8614ba7251af225e770f60aaa15689eae4827ed43b55e91412a4d306595b40d",
+    "limits": "Opt-in typed API, no text coverage, no default changes. Invalid profile inputs raise ValueError. Inclusion checks count nonintegral results as structurally valid calls.",
+    "route": "forest_validated_integer_entrypoint",
+    "source_sha": "5f7776a1c7dde17aebe12469e0b1db781ddb23b090fca8fe81752eb7e961c6e3"
+  },
+  "d12xar-forest-learn": {
+    "admit": false,
+    "inputs": "9cc9483f8ae9755f98e920e0a832c5d696fa3fc0a8c072d41b44a0acc346ade1",
+    "limits": "All tasks are authored developer templates. Primary joint requires \u2265+3 full quartets vs each control on both wording changes in all seeds. Flat legal chart plus identical learned role and/or denotation objectives; retrieval has exact training role supervision. No evidence outside tested domain.",
+    "metrics": {
+      "bag": [
+        {
+          "lexical": {
+            "all4": 16,
+            "both_links": 96,
+            "chain": 112,
+            "exact": 224,
+            "fork": 112,
+            "function_only": 384,
+            "goal_only": 224,
+            "n": 384,
+            "numeric": 224
+          },
+          "rephrased": {
+            "all4": 11,
+            "both_links": 56,
+            "chain": 71,
+            "exact": 140,
+            "fork": 69,
+            "function_only": 236,
+            "goal_only": 242,
+            "n": 384,
+            "numeric": 140
+          },
+          "shift": {
+            "all4": 7,
+            "both_links": 13,
+            "chain": 21,
+            "exact": 42,
+            "fork": 21,
+            "function_only": 56,
+            "goal_only": 250,
+            "n": 384,
+            "numeric": 42
+          }
+        },
+        {
+          "lexical": {
+            "all4": 16,
+            "both_links": 96,
+            "chain": 112,
+            "exact": 224,
+            "fork": 112,
+            "function_only": 384,
+            "goal_only": 224,
+            "n": 384,
+            "numeric": 224
+          },
+          "rephrased": {
+            "all4": 11,
+            "both_links": 55,
+            "chain": 71,
+            "exact": 142,
+            "fork": 71,
+            "function_only": 236,
+            "goal_only": 242,
+            "n": 384,
+            "numeric": 142
+          },
+          "shift": {
+            "all4": 6,
+            "both_links": 14,
+            "chain": 21,
+            "exact": 43,
+            "fork": 22,
+            "function_only": 60,
+            "goal_only": 250,
+            "n": 384,
+            "numeric": 43
+          }
+        },
+        {
+          "lexical": {
+            "all4": 16,
+            "both_links": 96,
+            "chain": 112,
+            "exact": 224,
+            "fork": 112,
+            "function_only": 384,
+            "goal_only": 224,
+            "n": 384,
+            "numeric": 224
+          },
+          "rephrased": {
+            "all4": 12,
+            "both_links": 58,
+            "chain": 76,
+            "exact": 150,
+            "fork": 74,
+            "function_only": 248,
+            "goal_only": 242,
+            "n": 384,
+            "numeric": 150
+          },
+          "shift": {
+            "all4": 7,
+            "both_links": 14,
+            "chain": 22,
+            "exact": 43,
+            "fork": 21,
+            "function_only": 58,
+            "goal_only": 250,
+            "n": 384,
+            "numeric": 43
+          }
+        }
+      ],
+      "joint": [
+        {
+          "lexical": {
+            "all4": 96,
+            "both_links": 96,
+            "chain": 192,
+            "exact": 384,
+            "fork": 192,
+            "function_only": 384,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 384
+          },
+          "rephrased": {
+            "all4": 81,
+            "both_links": 81,
+            "chain": 174,
+            "exact": 336,
+            "fork": 162,
+            "function_only": 336,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 336
+          },
+          "shift": {
+            "all4": 11,
+            "both_links": 15,
+            "chain": 24,
+            "exact": 46,
+            "fork": 22,
+            "function_only": 64,
+            "goal_only": 304,
+            "n": 384,
+            "numeric": 46
+          }
+        },
+        {
+          "lexical": {
+            "all4": 96,
+            "both_links": 96,
+            "chain": 192,
+            "exact": 384,
+            "fork": 192,
+            "function_only": 384,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 384
+          },
+          "rephrased": {
+            "all4": 91,
+            "both_links": 91,
+            "chain": 190,
+            "exact": 372,
+            "fork": 182,
+            "function_only": 372,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 372
+          },
+          "shift": {
+            "all4": 17,
+            "both_links": 21,
+            "chain": 34,
+            "exact": 68,
+            "fork": 34,
+            "function_only": 86,
+            "goal_only": 304,
+            "n": 384,
+            "numeric": 69
+          }
+        },
+        {
+          "lexical": {
+            "all4": 96,
+            "both_links": 96,
+            "chain": 192,
+            "exact": 384,
+            "fork": 192,
+            "function_only": 384,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 384
+          },
+          "rephrased": {
+            "all4": 80,
+            "both_links": 80,
+            "chain": 172,
+            "exact": 332,
+            "fork": 160,
+            "function_only": 332,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 332
+          },
+          "shift": {
+            "all4": 11,
+            "both_links": 15,
+            "chain": 24,
+            "exact": 46,
+            "fork": 22,
+            "function_only": 62,
+            "goal_only": 304,
+            "n": 384,
+            "numeric": 46
+          }
+        }
+      ],
+      "nearest": {
+        "lexical": {
+          "all4": 96,
+          "both_links": 96,
+          "chain": 192,
+          "exact": 384,
+          "fork": 192,
+          "function_only": 384,
+          "goal_only": 384,
+          "n": 384,
+          "numeric": 384
+        },
+        "rephrased": {
+          "all4": 96,
+          "both_links": 96,
+          "chain": 192,
+          "exact": 384,
+          "fork": 192,
+          "function_only": 384,
+          "goal_only": 384,
+          "n": 384,
+          "numeric": 384
+        },
+        "shift": {
+          "all4": 31,
+          "both_links": 38,
+          "chain": 62,
+          "exact": 128,
+          "fork": 66,
+          "function_only": 156,
+          "goal_only": 304,
+          "n": 384,
+          "numeric": 128
+        }
+      },
+      "role": [
+        {
+          "lexical": {
+            "all4": 96,
+            "both_links": 96,
+            "chain": 192,
+            "exact": 384,
+            "fork": 192,
+            "function_only": 384,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 384
+          },
+          "rephrased": {
+            "all4": 91,
+            "both_links": 91,
+            "chain": 190,
+            "exact": 372,
+            "fork": 182,
+            "function_only": 372,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 372
+          },
+          "shift": {
+            "all4": 23,
+            "both_links": 29,
+            "chain": 48,
+            "exact": 96,
+            "fork": 48,
+            "function_only": 122,
+            "goal_only": 304,
+            "n": 384,
+            "numeric": 96
+          }
+        },
+        {
+          "lexical": {
+            "all4": 96,
+            "both_links": 96,
+            "chain": 192,
+            "exact": 384,
+            "fork": 192,
+            "function_only": 384,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 384
+          },
+          "rephrased": {
+            "all4": 91,
+            "both_links": 91,
+            "chain": 190,
+            "exact": 372,
+            "fork": 182,
+            "function_only": 372,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 372
+          },
+          "shift": {
+            "all4": 24,
+            "both_links": 30,
+            "chain": 48,
+            "exact": 96,
+            "fork": 48,
+            "function_only": 120,
+            "goal_only": 304,
+            "n": 384,
+            "numeric": 96
+          }
+        },
+        {
+          "lexical": {
+            "all4": 96,
+            "both_links": 96,
+            "chain": 192,
+            "exact": 384,
+            "fork": 192,
+            "function_only": 384,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 384
+          },
+          "rephrased": {
+            "all4": 91,
+            "both_links": 91,
+            "chain": 190,
+            "exact": 372,
+            "fork": 182,
+            "function_only": 372,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 372
+          },
+          "shift": {
+            "all4": 14,
+            "both_links": 18,
+            "chain": 32,
+            "exact": 60,
+            "fork": 28,
+            "function_only": 76,
+            "goal_only": 304,
+            "n": 384,
+            "numeric": 60
+          }
+        }
+      ],
+      "whole": [
+        {
+          "lexical": {
+            "all4": 96,
+            "both_links": 96,
+            "chain": 192,
+            "exact": 384,
+            "fork": 192,
+            "function_only": 384,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 384
+          },
+          "rephrased": {
+            "all4": 83,
+            "both_links": 83,
+            "chain": 174,
+            "exact": 340,
+            "fork": 166,
+            "function_only": 340,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 340
+          },
+          "shift": {
+            "all4": 21,
+            "both_links": 27,
+            "chain": 42,
+            "exact": 84,
+            "fork": 42,
+            "function_only": 108,
+            "goal_only": 304,
+            "n": 384,
+            "numeric": 84
+          }
+        },
+        {
+          "lexical": {
+            "all4": 96,
+            "both_links": 96,
+            "chain": 192,
+            "exact": 384,
+            "fork": 192,
+            "function_only": 384,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 384
+          },
+          "rephrased": {
+            "all4": 96,
+            "both_links": 96,
+            "chain": 192,
+            "exact": 384,
+            "fork": 192,
+            "function_only": 384,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 384
+          },
+          "shift": {
+            "all4": 23,
+            "both_links": 28,
+            "chain": 46,
+            "exact": 96,
+            "fork": 50,
+            "function_only": 118,
+            "goal_only": 304,
+            "n": 384,
+            "numeric": 96
+          }
+        },
+        {
+          "lexical": {
+            "all4": 96,
+            "both_links": 96,
+            "chain": 192,
+            "exact": 384,
+            "fork": 192,
+            "function_only": 384,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 384
+          },
+          "rephrased": {
+            "all4": 81,
+            "both_links": 81,
+            "chain": 180,
+            "exact": 342,
+            "fork": 162,
+            "function_only": 342,
+            "goal_only": 384,
+            "n": 384,
+            "numeric": 342
+          },
+          "shift": {
+            "all4": 14,
+            "both_links": 18,
+            "chain": 28,
+            "exact": 56,
+            "fork": 28,
+            "function_only": 72,
+            "goal_only": 304,
+            "n": 384,
+            "numeric": 57
+          }
+        }
+      ]
+    },
+    "route": "observation_chart_controlled_training",
+    "seeds": [
+      911,
+      2393,
+      4001
+    ],
+    "source_sha": "e5b92f0b32bca5c6175e157b42270344783807a8ec187be87c08bc192f94cafa",
+    "steps": 112
+  },
+  "d12xar-forest-parse": {
+    "bag_goal_twins_word_tokenized": {
+      "lexical": 80,
+      "rephrased": 71,
+      "shift": 67
+    },
+    "caveat": "Supersedes punctuation-attached whitespace bag count in forest-data. No weights or natural prompt claims. Structural probes validate surface chart coverage, not language accuracy.",
+    "counts": {
+      "lexical": 384,
+      "rephrased": 384,
+      "shift": 384,
+      "train": 1200
+    },
+    "legal_paths": {
+      "10": 36,
+      "3": 12,
+      "30": 1486,
+      "38": 372,
+      "9": 446
+    },
+    "numeric_invariance": 2352,
+    "raw_relabels": 2352,
+    "route": "forest_inference_chart",
+    "source_sha": "c19f48b1520527cd4f7ea919e6aa26428bb5b23ba4776682258ba3e9bd14a98d",
+    "unique_functions": {
+      "23": 1486,
+      "3": 12,
+      "34": 372,
+      "5": 36,
+      "8": 252,
+      "9": 194
+    }
+  },
+  "independent_guard": {
+    "counts": {
+      "expected_integer": 9914,
+      "expected_nonintegral": 4762,
+      "expected_rejection": 147401,
+      "finite_domain_grid": 162000,
+      "invalid_coefficient_rejections": 167,
+      "malformed denominator": 10,
+      "malformed profile": 8,
+      "malformed tree": 19,
+      "malformed values": 10,
+      "profile_boundaries": 30,
+      "valid_coefficient_checks": 98
+    },
+    "failures": [],
+    "portable": {
+      "errors": 0,
+      "failures": 0,
+      "grid_calls": 162000,
+      "list_container_calls": 98,
+      "malformed_calls": 47,
+      "portable_stdlib_tests": 5,
+      "profile_boundary_calls": 30
+    },
+    "scope": "Typed declared mathematical trees only. Controlled implementation checks, not a language, model accuracy, or corpus prevalence claim. Counts and positive require both observed offsets and restored states in the declared domain; signed permits negative values. None means exact mean nonintegral; malformed or profile-invalid raises ValueError."
+  },
+  "non_replayed_diagnostics": {
+    "admit": false,
+    "caveat": "Exposed official TRAIN subset, no new held input. Indirect items selected by one observer before the second independently derived formulas. Agreement numerical and annotator-based, not a formal guarantee on natural language. Surface frontend coverage is NOT prediction accuracy. 42 previously reviewed TRAIN-cue diagnostics only. Off-target means outside observation grammar; false proposals include wrong signed formula. Primary gate net TP-FP and minimum counts. Tiny exposed sample; no public or external performance claim.",
+    "cue_frontend_accepted": 0,
+    "natural_summary": {
+      "agree": 42,
+      "both_direct": 7,
+      "both_indirect": 4,
+      "n": 42
+    },
+    "numeric_aliases": {
+      "mean_chart_1": 6,
+      "mean_chart_2": 3,
+      "mean_chart_3": 2,
+      "old_chart_0": 7,
+      "old_chart_1": 4
+    },
+    "potential_exclusion_conflicts": {
+      "double_first": 72,
+      "max_minus_mean": 31,
+      "mean_minus_min": 12,
+      "zero_last": 17
+    },
+    "seeds": [
+      3331,
+      2153,
+      1381
+    ],
+    "soft_arms": {
+      "bodyblind": [
+        {
+          "exact_direct": 3,
+          "fp": 1,
+          "n": 42,
+          "net": 2,
+          "noninteger_refusal": 7,
+          "outside": 1,
+          "positive": 11,
+          "proposed": 4,
+          "tp": 3
+        },
+        {
+          "exact_direct": 2,
+          "fp": 2,
+          "n": 42,
+          "net": 0,
+          "noninteger_refusal": 6,
+          "outside": 2,
+          "positive": 11,
+          "proposed": 4,
+          "tp": 2
+        },
+        {
+          "exact_direct": 4,
+          "fp": 5,
+          "n": 42,
+          "net": -1,
+          "noninteger_refusal": 10,
+          "outside": 4,
+          "positive": 11,
+          "proposed": 9,
+          "tp": 4,
+          "wrong_relation": 1
+        }
+      ],
+      "factor": [
+        {
+          "exact_direct": 5,
+          "exact_relation": 1,
+          "fp": 4,
+          "n": 42,
+          "net": 2,
+          "noninteger_refusal": 9,
+          "outside": 2,
+          "positive": 11,
+          "proposed": 10,
+          "tp": 6,
+          "wrong_relation": 2
+        },
+        {
+          "exact_direct": 5,
+          "fp": 8,
+          "n": 42,
+          "net": -3,
+          "noninteger_refusal": 6,
+          "outside": 5,
+          "positive": 11,
+          "proposed": 13,
+          "tp": 5,
+          "wrong_relation": 3
+        },
+        {
+          "exact_direct": 5,
+          "fp": 5,
+          "n": 42,
+          "net": 0,
+          "noninteger_refusal": 8,
+          "outside": 4,
+          "positive": 11,
+          "proposed": 10,
+          "tp": 5,
+          "wrong_relation": 1
+        }
+      ],
+      "flat": [
+        {
+          "exact_direct": 5,
+          "fp": 3,
+          "n": 42,
+          "net": 2,
+          "noninteger_refusal": 4,
+          "outside": 3,
+          "positive": 11,
+          "proposed": 8,
+          "tp": 5
+        },
+        {
+          "exact_direct": 5,
+          "fp": 2,
+          "n": 42,
+          "net": 3,
+          "noninteger_refusal": 5,
+          "outside": 2,
+          "positive": 11,
+          "proposed": 7,
+          "tp": 5
+        },
+        {
+          "exact_direct": 5,
+          "fp": 2,
+          "n": 42,
+          "net": 3,
+          "noninteger_refusal": 2,
+          "outside": 2,
+          "positive": 11,
+          "proposed": 7,
+          "tp": 5
+        }
+      ],
+      "intent": [
+        {
+          "exact_direct": 5,
+          "fp": 5,
+          "n": 42,
+          "net": 0,
+          "noninteger_refusal": 8,
+          "outside": 3,
+          "positive": 11,
+          "proposed": 10,
+          "tp": 5,
+          "wrong_relation": 2
+        },
+        {
+          "exact_direct": 6,
+          "fp": 6,
+          "n": 42,
+          "net": 0,
+          "noninteger_refusal": 8,
+          "outside": 4,
+          "positive": 11,
+          "proposed": 12,
+          "tp": 6,
+          "wrong_relation": 2
+        },
+        {
+          "exact_direct": 5,
+          "fp": 5,
+          "n": 42,
+          "net": 0,
+          "noninteger_refusal": 7,
+          "outside": 2,
+          "positive": 11,
+          "proposed": 10,
+          "tp": 5,
+          "wrong_relation": 3
+        }
+      ],
+      "lexical": [
+        {
+          "exact_direct": 7,
+          "fp": 2,
+          "n": 42,
+          "net": 5,
+          "noninteger_refusal": 5,
+          "outside": 2,
+          "positive": 11,
+          "proposed": 9,
+          "tp": 7
+        }
+      ],
+      "literal": [
+        {
+          "exact_direct": 7,
+          "fp": 15,
+          "n": 42,
+          "net": -8,
+          "noninteger_refusal": 20,
+          "outside": 12,
+          "positive": 11,
+          "proposed": 22,
+          "tp": 7,
+          "wrong_relation": 3
+        }
+      ],
+      "nearest": [
+        {
+          "exact_direct": 6,
+          "fp": 8,
+          "n": 42,
+          "net": -2,
+          "noninteger_refusal": 10,
+          "outside": 5,
+          "positive": 11,
+          "proposed": 14,
+          "tp": 6,
+          "wrong_relation": 3
+        }
+      ]
+    },
+    "support": {
+      "both_legal_separation": 4,
+      "direct_integer": 7,
+      "direct_source_numeric_match": 7,
+      "indirect_integer": 4,
+      "indirect_source_numeric_match": 4
+    },
+    "synthetic_pool": {
+      "body": 624,
+      "positive": 624,
+      "query": 624
+    }
+  },
+  "numeric_control": {
+    "all_replay_figures_digest": "53e72c9732aa4a6a6b362e091b2b7c6a3995e760892becc0811837a12ac6e0e7",
+    "limits": "Original wording reused, no refit. Every alternative changes just three numbers; labels unchanged and all four examples retain positive ground truth. Maximum is deliberately privileged by original generation, not a valid mathematical rule. Counts conditional on visible grammar, not independent samples. Stable_all4 requires both goals and both graph structures on EVERY alternative within a wording group.",
+    "shift_nearest": {
+      "maximum": {
+        "all_legal_alts": {
+          "all4": 1066,
+          "any_answer_function_changed": 72,
+          "changing_rows": 11520,
+          "exact": 4292,
+          "gains": 216,
+          "groups": 96,
+          "losses": 500,
+          "quartets": 6096,
+          "refusal": 0,
+          "stable_all4": 19
+        },
+        "largest": {
+          "all4": 1066,
+          "any_answer_function_changed": 0,
+          "changing_rows": 0,
+          "exact": 4292,
+          "gains": 216,
+          "groups": 96,
+          "losses": 0,
+          "quartets": 3216,
+          "refusal": 0,
+          "stable_all4": 39
+        },
+        "nonlargest": {
+          "all4": 0,
+          "any_answer_function_changed": 72,
+          "changing_rows": 11520,
+          "exact": 0,
+          "gains": 0,
+          "groups": 72,
+          "losses": 500,
+          "quartets": 2880,
+          "refusal": 0,
+          "stable_all4": 0
+        },
+        "original": {
+          "all4": 39,
+          "any_answer_function_changed": 0,
+          "changing_rows": 0,
+          "exact": 158,
+          "gains": 8,
+          "groups": 96,
+          "losses": 0,
+          "quartets": 96,
+          "refusal": 0,
+          "stable_all4": 39
+        }
+      },
+      "positive": {
+        "all_legal_alts": {
+          "all4": 1932,
+          "any_answer_function_changed": 53,
+          "changing_rows": 9024,
+          "exact": 9112,
+          "gains": 582,
+          "groups": 96,
+          "losses": 0,
+          "quartets": 6096,
+          "refusal": 0,
+          "stable_all4": 31
+        },
+        "largest": {
+          "all4": 850,
+          "any_answer_function_changed": 38,
+          "changing_rows": 1992,
+          "exact": 4042,
+          "gains": 0,
+          "groups": 96,
+          "losses": 0,
+          "quartets": 3216,
+          "refusal": 0,
+          "stable_all4": 31
+        },
+        "nonlargest": {
+          "all4": 1082,
+          "any_answer_function_changed": 50,
+          "changing_rows": 7032,
+          "exact": 5070,
+          "gains": 582,
+          "groups": 72,
+          "losses": 0,
+          "quartets": 2880,
+          "refusal": 0,
+          "stable_all4": 27
+        },
+        "original": {
+          "all4": 31,
+          "any_answer_function_changed": 0,
+          "changing_rows": 0,
+          "exact": 128,
+          "gains": 0,
+          "groups": 96,
+          "losses": 0,
+          "quartets": 96,
+          "refusal": 0,
+          "stable_all4": 31
+        }
+      },
+      "signed": {
+        "all_legal_alts": {
+          "all4": 1350,
+          "any_answer_function_changed": 0,
+          "changing_rows": 0,
+          "exact": 5548,
+          "gains": 0,
+          "groups": 96,
+          "losses": 0,
+          "quartets": 6096,
+          "refusal": 0,
+          "stable_all4": 31
+        },
+        "largest": {
+          "all4": 850,
+          "any_answer_function_changed": 0,
+          "changing_rows": 0,
+          "exact": 3508,
+          "gains": 0,
+          "groups": 96,
+          "losses": 0,
+          "quartets": 3216,
+          "refusal": 0,
+          "stable_all4": 31
+        },
+        "nonlargest": {
+          "all4": 500,
+          "any_answer_function_changed": 0,
+          "changing_rows": 0,
+          "exact": 2040,
+          "gains": 0,
+          "groups": 72,
+          "losses": 0,
+          "quartets": 2880,
+          "refusal": 0,
+          "stable_all4": 16
+        },
+        "original": {
+          "all4": 31,
+          "any_answer_function_changed": 0,
+          "changing_rows": 0,
+          "exact": 128,
+          "gains": 0,
+          "groups": 96,
+          "losses": 0,
+          "quartets": 96,
+          "refusal": 0,
+          "stable_all4": 31
+        }
+      }
+    }
+  },
+  "source_pins": {
+    "OBSERVATION-FORESTS.md": "54797cab236060d8e616c6d3f97a6c6fc3cb206d9bcad393d432c708b7e8654d",
+    "d12xar_forest.py": "f8614ba7251af225e770f60aaa15689eae4827ed43b55e91412a4d306595b40d",
+    "d12xar_forest_blind.py": "f7d13a1e0193f87dc1adadcc23fec640c8ecc36c3b90ab5823d761fe34460262",
+    "d12xar_forest_data.py": "401d6577f00919a01426f5bc5c4dd0299960f35a0e5a3b00586b42e4400e0935",
+    "d12xar_forest_guard.py": "5f7776a1c7dde17aebe12469e0b1db781ddb23b090fca8fe81752eb7e961c6e3",
+    "d12xar_forest_learn.py": "e5b92f0b32bca5c6175e157b42270344783807a8ec187be87c08bc192f94cafa",
+    "d12xar_forest_numeric.py": "8e79e20b02e45e29ef9f0e7e59a94498e20fa4635af3e2df1dda82602e6b051b",
+    "d12xar_forest_parse.py": "c19f48b1520527cd4f7ea919e6aa26428bb5b23ba4776682258ba3e9bd14a98d",
+    "forest_guard_independent_cases.py": "8830501e646ac6a1e32aa945f0188461fe2adc883e8e98fbdc950fdd2468486d",
+    "test_forest_guard_independent.py": "289cb4fe07124389ce9824d50fc1247fdcb7a847957caa950a63eb46d1955b49"
+  }
+}
