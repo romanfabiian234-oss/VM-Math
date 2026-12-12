@@ -1,0 +1,189 @@
+{
+  "checks": {
+    "d12xar-measurement-audit": {
+      "consensus": {
+        "capacity": {
+          "exact": 1,
+          "n": 1
+        },
+        "continuous": {
+          "different_map": 7,
+          "domain_only": 3,
+          "exact": 5,
+          "n": 15
+        },
+        "coverage": {
+          "exact": 4,
+          "n": 4
+        },
+        "disputed": {
+          "different_map": 2,
+          "exact": 6,
+          "n": 8
+        },
+        "formula_unresolved": {
+          "different_map": 1,
+          "exact": 1,
+          "n": 2
+        },
+        "staged": {
+          "different_map": 1,
+          "exact": 3,
+          "n": 4
+        },
+        "unknown": {
+          "exact": 1,
+          "n": 1
+        },
+        "whole_exact": {
+          "different_map": 1,
+          "exact": 2,
+          "n": 3
+        }
+      },
+      "counts": {
+        "domain_only": 3,
+        "domain_only_not_relaxed": 0,
+        "dual_continuous_domain_only": 3,
+        "dual_continuous_rational_correct": 8,
+        "dual_scale": 7,
+        "explicit_unknown": 9,
+        "formula_agree_and_source": 36,
+        "frozen_formula_loss": 1,
+        "intent_match": 30,
+        "measured_rational_correct": 4,
+        "measured_rational_drift": 1,
+        "missing_formula": 1,
+        "n": 38,
+        "permit_continuous": 15,
+        "same_number": 26,
+        "strict_correct": 23,
+        "teacher_loss": 2,
+        "unit_flag_match": 38,
+        "wrong_map": 12
+      },
+      "receipt_sha256": "a3b0e38cbc9c5be09ee0146c6a987fcd4913cf1ae7498be40f615cfca4bb67b6"
+    },
+    "d12xar-measurement-crosscheck": {
+      "counts": {
+        "base": 15625,
+        "coarsened": 6050,
+        "integral_rational_coordinates": 11250,
+        "refined": 5200
+      },
+      "pins": {
+        "d12xar_measurement": "5eed70803719cbda1d425c5c69b36adf75e537b519496f80db1176da58280ced",
+        "d12xsr_quantity_intent": "dc9bb821e1ef5af6f034d086ae75098198a1cc8f24f59150a557f20cc3542be2",
+        "d12xsr_rational_unit_orbits": "1c839a802f8d4c10135bdf2a0c8bc2f83aa4eecb4985f51a8941490d079c4720"
+      },
+      "receipt_sha256": "86715fbfa700d39b7c8fe7bdc30b9a788c25a5e4bdf6812566a7473838fa7774"
+    },
+    "d12xar-measurement-named": {
+      "casts": [
+        [
+          "USD",
+          "cents",
+          100
+        ],
+        [
+          "hours",
+          "minutes",
+          60
+        ],
+        [
+          "kg",
+          "grams",
+          1000
+        ],
+        [
+          "kg",
+          "grams",
+          1000
+        ],
+        [
+          "meters",
+          "decimeters",
+          10
+        ],
+        [
+          "miles",
+          "yards",
+          1760
+        ],
+        [
+          "ml",
+          "microliters",
+          1000
+        ]
+      ],
+      "counts": {
+        "changed_raw_key": 2,
+        "changed_selected_key": 2,
+        "converted_actual_rational": 3,
+        "converted_actual_strict": 1,
+        "converted_actual_value": 3,
+        "converted_loss_from_filter": 1,
+        "converted_pretop_continuous_value": 2,
+        "converted_pretop_legal": 3,
+        "converted_pretop_rational": 2,
+        "converted_pretop_shape": 3,
+        "converted_saved_by_filter": 2,
+        "gained": 0,
+        "lost": 1,
+        "n": 7,
+        "original_actual_rational": 4,
+        "original_actual_strict": 2,
+        "original_actual_value": 4,
+        "original_loss_from_filter": 0,
+        "original_pretop_continuous_value": 3,
+        "original_pretop_legal": 4,
+        "original_pretop_rational": 3,
+        "original_pretop_shape": 4,
+        "original_saved_by_filter": 1,
+        "source_defined": 5,
+        "unchanged_formula_defined": 6,
+        "value_only": 3,
+        "verified": 7,
+        "words_only": 4
+      },
+      "receipt_sha256": "0202651e6557089848fc5dcdfb20c7ea8f1eba13f6c4ccd86369bb6219ffc21a"
+    },
+    "d12xar-measurement-screen-v2": {
+      "counts": {
+        "family": 60,
+        "hypothetical_teacher_loss": 15,
+        "pool": 38,
+        "prediction_domain_only": 3,
+        "prior_panel": 22
+      },
+      "receipt_sha256": "3ac853423d4fb1b6652d97d3d5b1dade56ae345a59af5330c06341a8a63dc592"
+    },
+    "d12xar-measurement-tests": {
+      "dual_unit_scaling": 1944,
+      "grid": 20250,
+      "passed": 7,
+      "receipt_sha256": "96584ddd78f2934e67c381920390dcd8f84021e12551c90bfc332baf6ac3b85c",
+      "wide_integer": 512
+    },
+    "d12xsr-measurement-agreement": {
+      "receipt_sha256": "72de9bd2f65c1f0abeb9eef15160dca74e9ee6457af7110a82925d3a24642a9c"
+    },
+    "d12xsr-rational-unit-orbits": {
+      "counts": {
+        "final_integer_coordinates": 10100,
+        "integral_coordinate_transforms": 334880,
+        "orbit_coordinates": 36400
+      },
+      "receipt_sha256": "5014e5764529caac17c88d3b65a131c7b054b22ae658e72f1fe7370ab358d620"
+    }
+  },
+  "files": {
+    "ORBITS.md": "6e9241c0970a2f2a5d2593414cbf2b6c4c1cb9160eeae7aa3738631a7a89e44e",
+    "README.md": "5c26f55d5d0a8c93e782955a5c336e9db0d83f2c8727b4f3a992b8dd963a9277",
+    "d12xar_measurement.py": "5eed70803719cbda1d425c5c69b36adf75e537b519496f80db1176da58280ced",
+    "d12xar_measurement_crosscheck.py": "02c6bc0fd23188047d848b1ffb7df5577bcc67b221530a9e29f4ce34b513a687",
+    "d12xsr_rational_unit_orbits.py": "1c839a802f8d4c10135bdf2a0c8bc2f83aa4eecb4985f51a8941490d079c4720",
+    "test_d12xar_measurement.py": "7a4ed97232f1ef39dc1757fc3c323a1b1b7cde4f7618dc6faaf50640ee7df1a0"
+  },
+  "scope": "Measured continuous arithmetic with explicit licensing. TRAIN-only diagnostics, no model, no natural examples."
+}
