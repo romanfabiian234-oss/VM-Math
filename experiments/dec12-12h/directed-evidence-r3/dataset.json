@@ -1,0 +1,25 @@
+{
+ "files": {
+  "channel": {
+   "bytes": 2212464,
+   "rows": 50272,
+   "sha": "11d294a05f9ae6494ef558bfe5376703a66110851f7b0a79d168a4c5db424d70"
+  },
+  "graphs": {
+   "bytes": 93540,
+   "rows": 1100,
+   "sha": "28273dbe9de8ef149325aae990ccbd93bf56108e18f10c0f2c53879d6a419f27"
+  }
+ },
+ "protocol": {
+  "answers": "Either abs(s_i u \u2212 s_j v) or a single directed signed response s_i u \u2212 s_j v replacing it. Under u>v>0, directed symbol reveals both endpoint signs. One error can change that entire response including both signs.",
+  "channel": "Bridge k3 all true signs with either \u22641 replacement or \u22642 erasures. Complete k4 all signs, \u22641 replacement and \u22641 erasure. Replacement controls flip either/both endpoint signs or use an impossible integer, applied to a logical answer. Keep duplicates as controls, not additional evidence. k=e*2+r+1.",
+  "claim": "Worst case for the stated absolute/directed pair contract only. No natural labels, semantic identification, transfer accuracy, average error, real interventions or fitting.",
+  "graph": "All labeled simple undirected graphs n2..5, lex endpoint list ascending index bitmask. Check k1..n. Cost integer, ascending-index tie rule. Additional two K4 and bridge k3, complete K5 k4.",
+  "roles": "One unknown sign per vertex, common center 100 plus sign times stated positive distinct offsets. Edge direction i then j. Fixed independent signs, all sign vectors possible. No natural input.",
+  "search": "No performance trial. For every graph and k verify optimal directed cost or impossibility, all directed subsets against all nonempty sign flip sets; graph capacities derived not learned. No choice adaptive to responses."
+ },
+ "python": "3.12.16",
+ "route": "DG3 fixed public-safe typed evidence family; no forecasts",
+ "source_sha": "8750c032e92d97ceecfdedbc90741bf49aa89bc0d4ea988050ab3b3561108670"
+}

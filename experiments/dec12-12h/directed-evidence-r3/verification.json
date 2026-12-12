@@ -1,0 +1,125 @@
+{
+ "channel": "11d294a05f9ae6494ef558bfe5376703a66110851f7b0a79d168a4c5db424d70",
+ "controls": {
+  "bridge_corrupt_index": 6,
+  "bridge_cost": 18,
+  "bridge_mask": 387,
+  "cheap_cost": 10,
+  "cheap_mask": 15,
+  "competing_weak_symbols": [
+   31,
+   49
+  ],
+  "malformed": 11,
+  "mixed_mask": 212,
+  "over_budget_wrong_accepted": [
+   0,
+   1
+  ]
+ },
+ "core": "40dcbeb95014fdc04b1fd5751033594fe278c32171c2c504b5ce59ece7d5362f",
+ "graphs": "28273dbe9de8ef149325aae990ccbd93bf56108e18f10c0f2c53879d6a419f27",
+ "route": "DG3 exhaustive alphabets, prices, cut witnesses and corruptions",
+ "scripts": {
+  "bridge/0/2": {
+   "erased": 43264,
+   "rows": 23552
+  },
+  "bridge/1/0": {
+   "changed": 11008,
+   "erased": 0,
+   "rows": 13568,
+   "same_mutation": 2304
+  },
+  "mixed/1/1": {
+   "changed": 10880,
+   "erased": 11840,
+   "rows": 13152,
+   "same_mutation": 1920
+  }
+ },
+ "small": {
+  "graphs": 1098,
+  "impossible": 4298,
+  "masks": 59808,
+  "numeric_flip_checks": 1841652,
+  "possible": 1106,
+  "prefix": 6447,
+  "routes": 7056,
+  "targets": 5404,
+  "tight": 1470
+ },
+ "source_sha": "d363d943e82ab78721f9d00d3b767fb2957e6492255989ba409551042fe05c5a",
+ "special": {
+  "bridge": {
+   "counts": {
+    "graphs": 1,
+    "masks": 8192,
+    "numeric_flip_checks": 2088960,
+    "possible": 1,
+    "prefix": 13,
+    "routes": 24,
+    "targets": 1,
+    "tight": 4
+   },
+   "solution": {
+    "cost": 18,
+    "kept_tight": [
+     [
+      8,
+      240
+     ],
+     [
+      7,
+      240
+     ],
+     [
+      1,
+      15
+     ],
+     [
+      0,
+      15
+     ]
+    ],
+    "mask": 387,
+    "status": "ok"
+   }
+  },
+  "mixed": {
+   "counts": {
+    "graphs": 1,
+    "masks": 1024,
+    "numeric_flip_checks": 31744,
+    "possible": 1,
+    "prefix": 10,
+    "routes": 20,
+    "targets": 1,
+    "tight": 4
+   },
+   "solution": {
+    "cost": 7,
+    "kept_tight": [
+     [
+      4,
+      31
+     ],
+     [
+      7,
+      31
+     ],
+     [
+      2,
+      31
+     ],
+     [
+      6,
+      31
+     ]
+    ],
+    "mask": 212,
+    "status": "ok"
+   }
+  }
+ }
+}
