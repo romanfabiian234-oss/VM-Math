@@ -1,0 +1,431 @@
+{
+  "caveats": "Signed exact is equality of the intended two-step partial integer function, not merely answer equality. Bound uses previous quantity-frame geometry and tree scores; 2-slot prompts retain original fallback. GSM8K numeric uses full denominator 1319; unsupported prompts count as misses. Permissive parsing is diagnostic only. Raw typed signed score 73 does not exceed the previous three-hour ensemble 75. No claim of broad generalization or support for arbitrary prose.",
+  "cv": {
+    "bound": {
+      "exact": 157,
+      "n": 409,
+      "numeric": 160,
+      "ops": 157,
+      "root": 207,
+      "solo": 145,
+      "typed_losses": 5,
+      "typed_wins": 16
+    },
+    "earliest": {
+      "exact": 157,
+      "n": 409,
+      "numeric": 161,
+      "ops": 162,
+      "root": 210,
+      "solo": 140,
+      "typed_losses": 5,
+      "typed_wins": 16
+    },
+    "no_goal": {
+      "exact": 166,
+      "n": 409,
+      "numeric": 171,
+      "ops": 166,
+      "root": 209,
+      "solo": 154,
+      "typed_losses": 4,
+      "typed_wins": 6
+    },
+    "shuffle": {
+      "exact": 160,
+      "n": 409,
+      "numeric": 163,
+      "ops": 160,
+      "root": 207,
+      "solo": 140,
+      "typed_losses": 5,
+      "typed_wins": 13
+    },
+    "typed": {
+      "exact": 168,
+      "n": 409,
+      "numeric": 173,
+      "ops": 167,
+      "root": 209,
+      "solo": 157,
+      "typed_losses": 0,
+      "typed_wins": 0
+    }
+  },
+  "decision": "No promotion or sealed evaluation. Holm correction across four planned contrasts (typed vs bound and earliest respectively, for SVAMP and CogComp) fails; paired distraction dual-correct also dropped 6 to 5. Other panels exploratory.",
+  "diagnostics": {
+    "asdiv": {
+      "both_exact": {},
+      "n": 180,
+      "signed_exact": {
+        "bound": 93,
+        "earliest": 96,
+        "no_goal": 99,
+        "shuffle": 96,
+        "typed": 97
+      },
+      "vs_bound": {
+        "deltas": [
+          4
+        ],
+        "groups": 180,
+        "losses": 3,
+        "net": 4,
+        "net_pp": 2.2222222222222223,
+        "paired_p": 0.34375,
+        "wins": 7
+      },
+      "vs_earliest": {
+        "deltas": [
+          1
+        ],
+        "groups": 180,
+        "losses": 5,
+        "net": 1,
+        "net_pp": 0.5555555555555556,
+        "paired_p": 1.0,
+        "wins": 6
+      }
+    },
+    "cogcomp": {
+      "both_exact": {},
+      "n": 189,
+      "signed_exact": {
+        "bound": 66,
+        "earliest": 68,
+        "no_goal": 71,
+        "shuffle": 70,
+        "typed": 75
+      },
+      "vs_bound": {
+        "deltas": [
+          9
+        ],
+        "groups": 189,
+        "losses": 3,
+        "net": 9,
+        "net_pp": 4.761904761904762,
+        "paired_p": 0.03515625,
+        "wins": 12
+      },
+      "vs_earliest": {
+        "deltas": [
+          7
+        ],
+        "groups": 189,
+        "losses": 4,
+        "net": 7,
+        "net_pp": 3.7037037037037037,
+        "paired_p": 0.11846923828125,
+        "wins": 11
+      }
+    },
+    "distraction insertion": {
+      "both_exact": {
+        "bound": 6,
+        "earliest": 5,
+        "no_goal": 5,
+        "shuffle": 7,
+        "typed": 5
+      },
+      "n": 74,
+      "signed_exact": {
+        "bound": 22,
+        "earliest": 21,
+        "no_goal": 22,
+        "shuffle": 24,
+        "typed": 23
+      },
+      "vs_bound": {
+        "deltas": [
+          1
+        ],
+        "groups": 37,
+        "losses": 2,
+        "net": 1,
+        "net_pp": 1.3513513513513513,
+        "paired_p": 1.0,
+        "wins": 3
+      },
+      "vs_earliest": {
+        "deltas": [
+          2
+        ],
+        "groups": 37,
+        "losses": 1,
+        "net": 2,
+        "net_pp": 2.7027027027027026,
+        "paired_p": 0.625,
+        "wins": 3
+      }
+    },
+    "gsm": {
+      "both_exact": {},
+      "n": 116,
+      "signed_exact": {
+        "bound": 43,
+        "earliest": 44,
+        "no_goal": 45,
+        "shuffle": 45,
+        "typed": 45
+      },
+      "vs_bound": {
+        "deltas": [
+          2
+        ],
+        "groups": 116,
+        "losses": 3,
+        "net": 2,
+        "net_pp": 1.7241379310344827,
+        "paired_p": 0.7265625,
+        "wins": 5
+      },
+      "vs_earliest": {
+        "deltas": [
+          1
+        ],
+        "groups": 116,
+        "losses": 4,
+        "net": 1,
+        "net_pp": 0.8620689655172413,
+        "paired_p": 1.0,
+        "wins": 5
+      }
+    },
+    "problem understanding": {
+      "both_exact": {
+        "bound": 8,
+        "earliest": 8,
+        "no_goal": 7,
+        "shuffle": 7,
+        "typed": 8
+      },
+      "n": 82,
+      "signed_exact": {
+        "bound": 24,
+        "earliest": 25,
+        "no_goal": 23,
+        "shuffle": 24,
+        "typed": 26
+      },
+      "vs_bound": {
+        "deltas": [
+          2
+        ],
+        "groups": 41,
+        "losses": 1,
+        "net": 2,
+        "net_pp": 2.4390243902439024,
+        "paired_p": 0.625,
+        "wins": 3
+      },
+      "vs_earliest": {
+        "deltas": [
+          1
+        ],
+        "groups": 41,
+        "losses": 2,
+        "net": 1,
+        "net_pp": 1.2195121951219512,
+        "paired_p": 1.0,
+        "wins": 3
+      }
+    },
+    "svamp": {
+      "both_exact": {},
+      "n": 94,
+      "signed_exact": {
+        "bound": 33,
+        "earliest": 33,
+        "no_goal": 35,
+        "shuffle": 35,
+        "typed": 35
+      },
+      "vs_bound": {
+        "deltas": [
+          2
+        ],
+        "groups": 94,
+        "losses": 3,
+        "net": 2,
+        "net_pp": 2.127659574468085,
+        "paired_p": 0.7265625,
+        "wins": 5
+      },
+      "vs_earliest": {
+        "deltas": [
+          2
+        ],
+        "groups": 94,
+        "losses": 3,
+        "net": 2,
+        "net_pp": 2.127659574468085,
+        "paired_p": 0.7265625,
+        "wins": 5
+      }
+    }
+  },
+  "folds": [
+    {
+      "bound": 46,
+      "earliest": 46,
+      "no_goal": 52,
+      "shuffle": 45,
+      "typed": 50
+    },
+    {
+      "bound": 57,
+      "earliest": 56,
+      "no_goal": 57,
+      "shuffle": 57,
+      "typed": 60
+    },
+    {
+      "bound": 54,
+      "earliest": 55,
+      "no_goal": 57,
+      "shuffle": 58,
+      "typed": 58
+    }
+  ],
+  "frozen_weights_digest": "3d840806724e7b6fdb3ffefddd791b2874f275f4b7eba9eea763df86cc394220",
+  "gsm8k_numeric": {
+    "bound": {
+      "correct": 70,
+      "n": 752,
+      "strict_correct": 69,
+      "strict_n": 719,
+      "total": 1319,
+      "two_correct": 21
+    },
+    "earliest": {
+      "correct": 69,
+      "n": 752,
+      "strict_correct": 68,
+      "strict_n": 719,
+      "total": 1319,
+      "two_correct": 21
+    },
+    "no_goal": {
+      "correct": 74,
+      "n": 752,
+      "strict_correct": 73,
+      "strict_n": 719,
+      "total": 1319,
+      "two_correct": 21
+    },
+    "shuffle": {
+      "correct": 71,
+      "n": 752,
+      "strict_correct": 70,
+      "strict_n": 719,
+      "total": 1319,
+      "two_correct": 21
+    },
+    "typed": {
+      "correct": 73,
+      "n": 752,
+      "strict_correct": 72,
+      "strict_n": 719,
+      "total": 1319,
+      "two_correct": 21
+    }
+  },
+  "hypothesis": "Soft propagation of unit exponents through both candidate operations adds compositional evidence beyond lexical binding.",
+  "replay": "python d12xa_propagation_public.py --train TRAIN.jsonl --test TEST.jsonl (official pinned GSM8K). Reproduces blocked TRAIN and strict GSM8K; other repeated diagnostic panels reported separately, no labels or weights distributed here.",
+  "replay_results": {
+    "blocked": {
+      "folds": [
+        {
+          "bound": 46,
+          "earliest": 46,
+          "no_goal": 52,
+          "shuffle": 45,
+          "typed": 50
+        },
+        {
+          "bound": 57,
+          "earliest": 56,
+          "no_goal": 57,
+          "shuffle": 57,
+          "typed": 60
+        },
+        {
+          "bound": 54,
+          "earliest": 55,
+          "no_goal": 57,
+          "shuffle": 58,
+          "typed": 58
+        }
+      ],
+      "n": 409,
+      "totals": {
+        "bound": 157,
+        "earliest": 157,
+        "no_goal": 166,
+        "shuffle": 160,
+        "typed": 168
+      }
+    },
+    "strict": {
+      "attempted": 719,
+      "correct": {
+        "bound": 69,
+        "earliest": 68,
+        "no_goal": 73,
+        "shuffle": 70,
+        "typed": 72
+      },
+      "n": 1319
+    }
+  },
+  "scope": "Same 597 primary stories, 409 physical and 179 other physical trees for pair training. TRAIN cue counts are descriptive only. No pretrained model. All variants keep the previous bound LCA model. Typed adds 32 soft chart features to geometry; earliest removes the second transition and its goal cues, no_goal removes only goal cues, shuffle deranges only new frame arguments. Two-slot prompts keep legacy answers.",
+  "source_cue_audit": {
+    "final_degree_gt_one": {
+      "random": 40.759,
+      "same_role_random_op": 42.542,
+      "true": 10
+    },
+    "final_denominator": {
+      "random": 87.112,
+      "same_role_random_op": 87.208,
+      "true": 67
+    },
+    "final_exact_goal": {
+      "random": 40.842,
+      "same_role_random_op": 49.75,
+      "true": 128
+    },
+    "final_soft_goal": {
+      "random": 85.15,
+      "same_role_random_op": 96.417,
+      "true": 192
+    },
+    "first_add_conflict": {
+      "random": 131.383,
+      "same_role_random_op": 119.5,
+      "true": 56
+    },
+    "first_cancel": {
+      "random": 51.183,
+      "same_role_random_op": 57.5,
+      "true": 77
+    },
+    "mid_exact_goal": {
+      "random": 41.729,
+      "same_role_random_op": 42.75,
+      "true": 91
+    },
+    "second_add_conflict": {
+      "random": 105.533,
+      "same_role_random_op": 110.25,
+      "true": 64
+    },
+    "second_cancel": {
+      "random": 46.237,
+      "same_role_random_op": 47.917,
+      "true": 107
+    }
+  },
+  "verified_sha256": "bd17de8f6ef7685cb8924573140364cd4613aca2635cc1934867f7fc6173041e"
+}
