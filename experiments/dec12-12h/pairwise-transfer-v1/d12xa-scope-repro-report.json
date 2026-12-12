@@ -1,0 +1,127 @@
+{
+  "caution": "Original CPU2 weights were not archived; training histories are not state hashes. The independent challenge is not scored. CPU1 is prospective only, no retrospective performance claim.",
+  "independent_process": {
+    "all_tensors": true,
+    "archive": "03e99c9d73bbe6d53d099606759ddce1cd51ab8a3e71a3ff01862b41195ed5c9",
+    "history": true,
+    "logits_and_views": true,
+    "max_delta": 0.0,
+    "note": "New prospective CPU1 standard. Not retrospective proof of CPU2 identity.",
+    "route": "cross_process_replay_t1",
+    "runtime": {
+      "deterministic": true,
+      "interop": 1,
+      "numpy": "2.5.5",
+      "precision": "highest",
+      "python": "3.12.16",
+      "seeds": [
+        1301,
+        1423,
+        1619
+      ],
+      "threads": 1,
+      "torch": "2.8.0+cpu",
+      "updates": 144
+    },
+    "stored": true,
+    "tensor_count": 36,
+    "valid": true
+  },
+  "new_cpu1": {
+    "archive_sha256": "03e99c9d73bbe6d53d099606759ddce1cd51ab8a3e71a3ff01862b41195ed5c9",
+    "channel_sha256": [
+      "a7acf16667c05449dd1af774303b1ae1d5a082c3324b15fb380532db7ee14c05",
+      "801b06825dc3a7c5130f51e77b4ab39e35541b7c328fa5d8f15377821a980c72",
+      "07e57db5829cb387e9c7f03ad75321ca949f4df711cbf5219ba16a6f8941dc93",
+      "a7fed896f82ebad9f50c6eb80b367aa48cf8f0a526420f29c8ce21e54c42f89b"
+    ],
+    "history": [
+      "f93856fac371d6bf98bd0fe53b77ca946f60e8a405b6a91698969db3281b0842",
+      "5eb5ae261ec638e3cb36e751b26bfc7ea496fa698c28d5fab893e63284cc747c",
+      "1182e23c65c6d74e30b76fadd7c817a5e9d13a50ccbbb5b771d4be9e3941cddf"
+    ],
+    "input_sha256": "492bd956ecd0d7deedd8546293e3eff55ba053433cdb2266c10b99c74e46aa8d",
+    "logits_sha256": [
+      "7bf629fc9f151c920931ab354b9cbc5697578146bb4ce82bd484379ef1d92da1",
+      "192c725e7577353e6a6d7c2b027a3a53da300a8bd9a4a2d6e47a3e388b57ee68",
+      "7de7ad8a5611938c39111fcde895595b413bce0522243d21122cc6cb6d8197fe"
+    ],
+    "runtime": {
+      "deterministic": true,
+      "interop": 1,
+      "numpy": "2.5.5",
+      "precision": "highest",
+      "python": "3.12.16",
+      "seeds": [
+        1301,
+        1423,
+        1619
+      ],
+      "threads": 1,
+      "torch": "2.8.0+cpu",
+      "updates": 144
+    },
+    "tensor_sha256": {
+      "0:attention.bias": "21eb9954120514d175a089b54b20c343af3fffca97088728755bccac888d256d",
+      "0:attention.weight": "93f505affe195f3f9a3ff04c17048915889eade85ac491c644977b2899cd1164",
+      "0:embed.bias": "707591dd9dbb88f05bd99e05bee46b468bf24a49adb960bd679985a38127ef98",
+      "0:embed.weight": "4819c150b09a8c217e4f0a19b9bd3de798e975bc6cb22ded3087aa8864a01472",
+      "0:head.0.bias": "5137583d3a35f8a1d42109c5b9bf757e0ea66523294f7cfd4bf5254c5fd45f84",
+      "0:head.0.weight": "43e485660863ea75c92f67e6b6eab6fd3f8f09f2b84c4d38e6482f6c23b66e83",
+      "0:head.3.bias": "bba6e02959c18398a3a7f748650d5ece89d3983a60e404ea15ab2b1b47b8190e",
+      "0:head.3.weight": "22bac54152573b7a7a2904bc3f99c786082a4547a9388b6cdccb658b6eaf87b0",
+      "0:layer.bias": "02c9d8024708fbce3797a0499b9638e703406af4fdd7c4e89b11ff6612527b24",
+      "0:layer.weight": "775f38489fd6438a914f0a6ec2625b1c2380490a27d017f6c9ea46c25f3f51ac",
+      "0:norm.bias": "ae4e8184f3a8a60a3c87d64bfa4c9a52f1ba74e8b3176a783c8809fa3f800aca",
+      "0:norm.weight": "0f6d469e19e9c4ea545aac648cdef872bf32aafe9fc4607d4e8915e23437e86d",
+      "1:attention.bias": "0ebaaf0f5fb181c392fa62de048fe4c06c741b2a2c101fc3a0dbe44420ea1960",
+      "1:attention.weight": "bf7b4a00d696f4a4a88bcc9f4023c03031067db95b6bbfede2a6e9c51ebe32d9",
+      "1:embed.bias": "70a45c411ec476a8731f77695d22b857cd343a81152cefc6bd72b69fffc3b568",
+      "1:embed.weight": "42cb8c0fc876d744f1702d4efef7ed8c65867f6b91cb99f248386670994afeab",
+      "1:head.0.bias": "699e3b29f0980f1fdf96074907d23fe5160bba796d157e21b0abd0e564a93427",
+      "1:head.0.weight": "f00120fa248a6d27d8b6a812ffe0376b5bc6e8812c775107b7d07cdc871a9765",
+      "1:head.3.bias": "4457f3d334115d8c5a75bfb34557ac5c5dbeb1d10ec799c96df00c502f2b6b48",
+      "1:head.3.weight": "12302d8be6f1cdcf70331f4e23fc5aa086582dbbecfa3d97684b63c0f160c500",
+      "1:layer.bias": "11d8078523b31f69e159261958b490a3068e35274965fcd22d75507794e21996",
+      "1:layer.weight": "9f8e46c90b00b48e076fac884c3de7619d5d30479682eb6c04b202e02f666f1a",
+      "1:norm.bias": "86a5c2728afb66b392f6705ffe031acc02445d87cd41acfed9b84b7d865c4863",
+      "1:norm.weight": "2a1854da8ab9ce7f87f616656a43d3f6e35287ea814ac82799c447495e0eb11e",
+      "2:attention.bias": "d79565411f13ac1ecd3702c116d01ea98cf996d5d8b30ef5a75c140a07722aa5",
+      "2:attention.weight": "6b0f00b59681a85d2bbed9b84d13bf8dfe518735596f24e75316219d746bb5e9",
+      "2:embed.bias": "5632b9e0790651f9b4fa53ced64eacd0337707d0efa93268ea53f724c432a043",
+      "2:embed.weight": "89dfd1967d179cbf70aed8fb0d18834424fa0ae9475841a214e826c3d80048ee",
+      "2:head.0.bias": "721249d2db67f0370336ec19ebe2d853d285404bec3a126aff287ae52f299160",
+      "2:head.0.weight": "341e2432c7500e0bd3451deb7c827dd3da2b6b7543ea4a7caa01fcbf9398f160",
+      "2:head.3.bias": "d67448e6530fcb776f4b3b3238ed731b982e704289a833fd90ba64ed250622bc",
+      "2:head.3.weight": "aa770d5a2fd78eb4cf4e742bc09b871d73768adfe88008ecde6d9290b29ead55",
+      "2:layer.bias": "c33186c36c0ca0da4640f15404cf5b26ed076287499df7b839d6f6e9e8d2c584",
+      "2:layer.weight": "66242db5a22d41f925adea53ab0fa1749259ab52760140cd2081e367e11084e8",
+      "2:norm.bias": "5356d9d335ee41e7b48114d655b6597353ae071635855ae5f3c3a9c6b2c851be",
+      "2:norm.weight": "bed00518c41aac901a962da7c00499f05ca6a6f4d47169a23d82a6f9243c76ba"
+    }
+  },
+  "old_cpu2": {
+    "archive_sha256": "996e5d39a67b6c1e39a4add3065b86c2313957a7c4eddb26c7d0c7cf3ac92296",
+    "conclusion": "One same-configuration rerun differed for seed 1301. Other two histories matched. Cause not identified; import order and CPU scheduling unproven.",
+    "digests": [
+      "5c5f595cebae997ac7f06b23f74464622cae7110eff2741fa5f86ce55ad342f4",
+      "899e02103d4e360ccbf0dc1743865e6ed2db7b1cc22d995a70879910f06f7623",
+      "646c66a7f0acc7fc9680aa12a275e14f2282069c13aaa41d0da350ba21fd4c68"
+    ],
+    "repeated_digests": [
+      "e7dc9a8c2a9db4de2f766ad94aa970aa6c9874fe5d16fb2f74bf380eb2a8f22f",
+      "899e02103d4e360ccbf0dc1743865e6ed2db7b1cc22d995a70879910f06f7623",
+      "646c66a7f0acc7fc9680aa12a275e14f2282069c13aaa41d0da350ba21fd4c68"
+    ],
+    "replicated": false
+  },
+  "original_controlled_decisions": {
+    "prospective_t1": true,
+    "reproduction_t2": true
+  },
+  "reproduction": "Run from the module folder with OMP_NUM_THREADS=MKL_NUM_THREADS=OPENBLAS_NUM_THREADS=1 in a clean process. import d12xa_scope_freeze as Z; Z.configure(); report=Z.export(\"scratch.npz\"). In another clean process configure, load with trusted report SHA, retrain via Z.P.train() and compare Z.signature and Z.evidence. No hidden prompts needed.",
+  "source": {
+    "d12xa_scope_freeze.py": "dc44e0de328d15ee87f08a351e2ad3a4f7b9606593c1817a896f68cc8d690e97"
+  },
+  "title": "CPU-only deterministic prospective freeze and independent-process replay"
+}
