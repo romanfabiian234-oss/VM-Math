@@ -1,0 +1,284 @@
+{
+  "window": {
+    "start": "2026-12-12T01:15:37.032899+00:00",
+    "cutoff": "2026-12-12T01:45:37.032899+00:00",
+    "seconds": 1800
+  },
+  "observed_research_marker_envelope_s": 1799.2728199958801,
+  "marker_coverage_not_exact_activity": true,
+  "known_context_observation_gap_s": 76.805,
+  "marker_sensitivity": {
+    "30": {
+      "marker_bridge_s": 240.649156332016,
+      "uncovered_s": 975.823086977005,
+      "with_workers_s": 824.176913022995
+    },
+    "60": {
+      "marker_bridge_s": 1444.3017177581787,
+      "uncovered_s": 314.93409490585327,
+      "with_workers_s": 1485.0659050941467
+    },
+    "90": {
+      "marker_bridge_s": 1601.6818039417267,
+      "uncovered_s": 169.25094032287598,
+      "with_workers_s": 1630.749059677124
+    }
+  },
+  "started": 32,
+  "outcomes": {
+    "complete": 31,
+    "failed": 1
+  },
+  "native_dispatch_invocations": 23,
+  "worker_wall_union_s": 693.8686037063599,
+  "worker_sum_wall_s": 744.5822358131409,
+  "compute_free_percent": 61.45174423853556,
+  "peak_logged_worker_concurrency": 2,
+  "longest_internal_no_worker_s": 195.78260588645935,
+  "median_internal_no_worker_s": 30.445809841156006,
+  "median_ready_to_start_s": 0.24933874607086182,
+  "same_live_dispatch_handoffs_ms": [
+    11.261,
+    12.355,
+    11.231
+  ],
+  "late_starts": [],
+  "terminal_after_cutoff": [],
+  "local_stops": [],
+  "actual_backend_model": null,
+  "requested_model": "GPT-6.3 Astra",
+  "outcomes_by_experiment": [
+    {
+      "id": "v695-astra-commitment-residual",
+      "start_offset_s": 0,
+      "duration_s": 2.836367,
+      "outcome": "complete",
+      "ready_to_start_s": 0.31841135025024414
+    },
+    {
+      "id": "v696-astra-scope-interventions",
+      "start_offset_s": 198.618973,
+      "duration_s": 5.655134,
+      "outcome": "complete",
+      "ready_to_start_s": 0.27581024169921875
+    },
+    {
+      "id": "v697-astra-shared-degree-extrema",
+      "start_offset_s": 277.808852,
+      "duration_s": 29.067256,
+      "outcome": "failed",
+      "ready_to_start_s": 0.28285837173461914
+    },
+    {
+      "id": "v698-astra-shared-degree-audit",
+      "start_offset_s": 328.03877,
+      "duration_s": 30.512672,
+      "outcome": "complete",
+      "ready_to_start_s": 0.2450556755065918
+    },
+    {
+      "id": "v699-astra-scope-leakage-gate",
+      "start_offset_s": 388.997252,
+      "duration_s": 0.706835,
+      "outcome": "complete",
+      "ready_to_start_s": 0.24129819869995117
+    },
+    {
+      "id": "v700-astra-scope-preference-transfer",
+      "start_offset_s": 428.718272,
+      "duration_s": 10.989905,
+      "outcome": "complete",
+      "ready_to_start_s": 0.25081491470336914
+    },
+    {
+      "id": "v701-astra-folio-signature-gate",
+      "start_offset_s": 517.54619,
+      "duration_s": 0.707026,
+      "outcome": "complete",
+      "ready_to_start_s": 0.24028325080871582
+    },
+    {
+      "id": "v702-astra-folio-signature-model",
+      "start_offset_s": 586.075663,
+      "duration_s": 78.739712,
+      "outcome": "complete",
+      "ready_to_start_s": 0.2240140438079834
+    },
+    {
+      "id": "v703-astra-folio-pad-audit",
+      "start_offset_s": 664.826635,
+      "duration_s": 2.834511,
+      "outcome": "complete",
+      "ready_to_start_s": 41.09805655479431
+    },
+    {
+      "id": "v704-astra-folio-length-control",
+      "start_offset_s": 675.111428,
+      "duration_s": 69.863811,
+      "outcome": "complete",
+      "ready_to_start_s": 0.22069120407104492
+    },
+    {
+      "id": "v705-astra-folio-intervention-gate",
+      "start_offset_s": 727.962387,
+      "duration_s": 1.062643,
+      "outcome": "complete",
+      "ready_to_start_s": 0.4015841484069824
+    },
+    {
+      "id": "v706-astra-folio-story-transfer",
+      "start_offset_s": 773.131835,
+      "duration_s": 2.835491,
+      "outcome": "complete",
+      "ready_to_start_s": 0.25864315032958984
+    },
+    {
+      "id": "v707-astra-folio-context-admission",
+      "start_offset_s": 826.956423,
+      "duration_s": 2.120112,
+      "outcome": "complete",
+      "ready_to_start_s": 0.23425745964050293
+    },
+    {
+      "id": "v708-astra-folio-context-model",
+      "start_offset_s": 872.340338,
+      "duration_s": 100.396029,
+      "outcome": "complete",
+      "ready_to_start_s": 0.2249760627746582
+    },
+    {
+      "id": "v710-astra-folio-external-gate",
+      "start_offset_s": 963.507502,
+      "duration_s": 0.70837,
+      "outcome": "complete",
+      "ready_to_start_s": 0.13437914848327637
+    },
+    {
+      "id": "v709-astra-folio-cue-interventions",
+      "start_offset_s": 972.748722,
+      "duration_s": 2.851827,
+      "outcome": "complete",
+      "ready_to_start_s": 50.3599910736084
+    },
+    {
+      "id": "v711-astra-folio-external-projection",
+      "start_offset_s": 998.157594,
+      "duration_s": 2.476013,
+      "outcome": "complete",
+      "ready_to_start_s": 0.24932026863098145
+    },
+    {
+      "id": "v712-astra-folio-replication-gate",
+      "start_offset_s": 1038.848679,
+      "duration_s": 2.12517,
+      "outcome": "complete",
+      "ready_to_start_s": 0.23883938789367676
+    },
+    {
+      "id": "v713-astra-folio-blocked-replication",
+      "start_offset_s": 1082.19077,
+      "duration_s": 240.488305,
+      "outcome": "complete",
+      "ready_to_start_s": 0.2583343982696533
+    },
+    {
+      "id": "v714-astra-folio-bilateral-replay",
+      "start_offset_s": 1126.556664,
+      "duration_s": 3.187834,
+      "outcome": "complete",
+      "ready_to_start_s": 0.4340531826019287
+    },
+    {
+      "id": "v715-astra-folio-rank-coverage",
+      "start_offset_s": 1171.675088,
+      "duration_s": 3.187028,
+      "outcome": "complete",
+      "ready_to_start_s": 0.13643932342529297
+    },
+    {
+      "id": "v716-astra-folio-open-signatures",
+      "start_offset_s": 1229.953092,
+      "duration_s": 39.38192,
+      "outcome": "complete",
+      "ready_to_start_s": 0.4068121910095215
+    },
+    {
+      "id": "v717-astra-folio-weight-audit",
+      "start_offset_s": 1278.653902,
+      "duration_s": 3.185837,
+      "outcome": "complete",
+      "ready_to_start_s": 0.17669010162353516
+    },
+    {
+      "id": "v718-astra-folio-storage-stress",
+      "start_offset_s": 1333.886921,
+      "duration_s": 3.566805,
+      "outcome": "complete",
+      "ready_to_start_s": 0.27458834648132324
+    },
+    {
+      "id": "v719-astra-folio-compact-arch",
+      "start_offset_s": 1388.931679,
+      "duration_s": 47.657607,
+      "outcome": "complete",
+      "ready_to_start_s": 0.23950910568237305
+    },
+    {
+      "id": "v720-astra-folio-serving-audit",
+      "start_offset_s": 1436.600517,
+      "duration_s": 4.249461,
+      "outcome": "complete",
+      "ready_to_start_s": 18.215996026992798
+    },
+    {
+      "id": "v721-astra-folio-early-exit",
+      "start_offset_s": 1475.139991,
+      "duration_s": 15.58645,
+      "outcome": "complete",
+      "ready_to_start_s": 0.2493572235107422
+    },
+    {
+      "id": "v722-astra-folio-exact-latency",
+      "start_offset_s": 1523.361047,
+      "duration_s": 14.557747,
+      "outcome": "complete",
+      "ready_to_start_s": 0.258542537689209
+    },
+    {
+      "id": "v723-astra-folio-mixed-router",
+      "start_offset_s": 1567.367092,
+      "duration_s": 14.875899,
+      "outcome": "complete",
+      "ready_to_start_s": 0.24158859252929688
+    },
+    {
+      "id": "v724-astra-folio-portable-replay",
+      "start_offset_s": 1611.540119,
+      "duration_s": 3.197562,
+      "outcome": "complete",
+      "ready_to_start_s": 0.23924970626831055
+    },
+    {
+      "id": "v725-astra-folio-root-uncertainty",
+      "start_offset_s": 1636.943081,
+      "duration_s": 2.481678,
+      "outcome": "complete",
+      "ready_to_start_s": 0.24276423454284668
+    },
+    {
+      "id": "v726-astra-folio-selective-audit",
+      "start_offset_s": 1668.329266,
+      "duration_s": 2.489215,
+      "outcome": "complete",
+      "ready_to_start_s": 0.29836463928222656
+    }
+  ],
+  "offsets_relative_to_first_compute_not_window_start": true,
+  "confirmed_no_worker_after_cutoff": true,
+  "v422_first_30min_worker_wall_s": 39.893,
+  "v422_first_30min_started": 18,
+  "v422_first_30min_closed_at_cutoff": 17,
+  "v422_full_2h_worker_wall_s": 1535.426,
+  "v422_full_2h_observed_agent_proxy_s": 4346.971,
+  "v422_full_2h_uncovered_s": 1880.172
+}
