@@ -1,0 +1,7263 @@
+{
+  "decision": "Co-primary held test failed (CogComp regression, weak SVAMP). Numeric-scale stress revealed brittle predictions. An eligibility-mask-only alternative and simple scale compensation also missed their respective gates. The separate unopened panel remained sealed. Retain controls; no promotion.",
+  "design": "Three neural out-of-fold predictions on GSM TRAIN. Each fold further divided in two to evaluate critic fit before full-refitting on all 597 predictions; 416 have an in-list exact label. Inner partition uses masked stems, not a guarantee of semantic independence. No TEST label in training. Held sources reused diagnostically; correlated observations, not fresh population evidence.",
+  "ensemble_shift": {
+    "diagnostic": {
+      "note": "Train OOF estimates vs reserved TRAIN-dev split. Critic was fit on OOF, not on dev; OOF full score is in-sample, not held evidence. Require log-probability spread to exceed ensemble by 50% as mechanism screen.",
+      "stats": {
+        "mean_domain/ensemble": {
+          "full": 38,
+          "mean_log_margin": 0.9848143428604322,
+          "mean_log_range": 7.2572795505737036,
+          "mean_max": 0.4568097490694668,
+          "mean_top8_mass": 0.9913083007032025,
+          "n": 90,
+          "top": 26,
+          "uncovered": 17,
+          "upper": 73
+        },
+        "mean_domain/individuals": {
+          "full": 166,
+          "mean_log_margin": 4.762773550766794,
+          "mean_log_range": 14.775339047620037,
+          "mean_max": 0.8491991326213993,
+          "mean_top8_mass": 0.9987553246180159,
+          "n": 450,
+          "top": 111,
+          "uncovered": 111,
+          "upper": 339
+        },
+        "mean_trace/ensemble": {
+          "full": 37,
+          "mean_log_margin": 1.1002136254781236,
+          "mean_log_range": 6.9506277690527,
+          "mean_max": 0.4587445188425476,
+          "mean_top8_mass": 0.9868605367123527,
+          "n": 90,
+          "top": 31,
+          "uncovered": 18,
+          "upper": 72
+        },
+        "mean_trace/individuals": {
+          "full": 178,
+          "mean_log_margin": 4.268757530448854,
+          "mean_log_range": 14.001944218352431,
+          "mean_max": 0.8328201512398271,
+          "mean_top8_mass": 0.9984626731381756,
+          "n": 450,
+          "top": 116,
+          "uncovered": 122,
+          "upper": 328
+        },
+        "oof_single": {
+          "full": 202,
+          "mean_log_margin": 4.545978009753687,
+          "mean_log_range": 13.363081302520982,
+          "mean_max": 0.8321022503350154,
+          "mean_top8_mass": 0.9974401881531376,
+          "n": 597,
+          "top": 141,
+          "uncovered": 181,
+          "upper": 416
+        }
+      }
+    },
+    "followup": {
+      "admitted": false,
+      "note": "All OOF and TRAIN-dev rows (including unseen-target ranks), no target-dependent scale. No held source. Require both +2 and reduced conditional NLL for each arm before spending on multi-OOF fit.",
+      "results": {
+        "mean_domain": {
+          "ensemble_logrange": 7.047912677050255,
+          "heads": {
+            "full": {
+              "before": {
+                "answer": 38,
+                "changed": 65,
+                "conditional_nll": 1.368758566664947,
+                "correct": 38,
+                "n": 90,
+                "reachable": 73
+              },
+              "corrected": {
+                "answer": 38,
+                "changed": 59,
+                "conditional_nll": 1.2840527120038692,
+                "correct": 38,
+                "n": 90,
+                "reachable": 73
+              },
+              "harmed": 3,
+              "helped": 3
+            },
+            "magnitude": {
+              "before": {
+                "answer": 35,
+                "changed": 66,
+                "conditional_nll": 1.5139603358648654,
+                "correct": 33,
+                "n": 90,
+                "reachable": 73
+              },
+              "corrected": {
+                "answer": 34,
+                "changed": 61,
+                "conditional_nll": 1.4109635387636197,
+                "correct": 31,
+                "n": 90,
+                "reachable": 73
+              },
+              "harmed": 2,
+              "helped": 0
+            },
+            "mass": {
+              "before": {
+                "answer": 25,
+                "changed": 17,
+                "conditional_nll": 1.8209528027649176,
+                "correct": 25,
+                "n": 90,
+                "reachable": 73
+              },
+              "corrected": {
+                "answer": 25,
+                "changed": 11,
+                "conditional_nll": 1.7176568733459259,
+                "correct": 25,
+                "n": 90,
+                "reachable": 73
+              },
+              "harmed": 1,
+              "helped": 1
+            }
+          },
+          "oof_logrange": 12.645169980334972,
+          "scale": 1.7941723400618694
+        },
+        "mean_trace": {
+          "ensemble_logrange": 6.45568925894114,
+          "heads": {
+            "full": {
+              "before": {
+                "answer": 38,
+                "changed": 59,
+                "conditional_nll": 1.40745100945498,
+                "correct": 37,
+                "n": 90,
+                "reachable": 72
+              },
+              "corrected": {
+                "answer": 42,
+                "changed": 52,
+                "conditional_nll": 1.3257849567149944,
+                "correct": 41,
+                "n": 90,
+                "reachable": 72
+              },
+              "harmed": 2,
+              "helped": 6
+            },
+            "magnitude": {
+              "before": {
+                "answer": 35,
+                "changed": 63,
+                "conditional_nll": 1.563812362446705,
+                "correct": 32,
+                "n": 90,
+                "reachable": 72
+              },
+              "corrected": {
+                "answer": 37,
+                "changed": 54,
+                "conditional_nll": 1.4630190563188057,
+                "correct": 36,
+                "n": 90,
+                "reachable": 72
+              },
+              "harmed": 2,
+              "helped": 6
+            },
+            "mass": {
+              "before": {
+                "answer": 30,
+                "changed": 21,
+                "conditional_nll": 1.847996449855866,
+                "correct": 29,
+                "n": 90,
+                "reachable": 72
+              },
+              "corrected": {
+                "answer": 30,
+                "changed": 14,
+                "conditional_nll": 1.7416063872280183,
+                "correct": 29,
+                "n": 90,
+                "reachable": 72
+              },
+              "harmed": 2,
+              "helped": 2
+            }
+          },
+          "oof_logrange": 12.645169980334972,
+          "scale": 1.9587637312036652
+        }
+      }
+    }
+  },
+  "files": {
+    "d12a_broad_package.py": "dcca154d52d8d9b906c79317493ed69075aec40b61bbdda8a788c73dbeeea087",
+    "d12a_critic_portable.py": "2747e5256d2cf680f8dacdcf986d00e7c46c344b731652c67bbb620a723d3ded",
+    "d12a_portable_fit.py": "3eb402f9e2828b9b272ce743cd43dec9bd6eb50851120a0a0230544bd4d9d8b8",
+    "d12a_projection_runtime.py": "5cd317addd9babd78139d5bb4d9f99889324ed50955eefd57e218618ba387949",
+    "d12a_runtime.py": "7ca8bc3fc1c62b7675f7b463be216a2fdb7b7f93ff3c9977838fd56b0f200e2e",
+    "d12s_integer_plan_classes.py": "6c6aa408855bafe1b484ba3170b45369283080ce3db56bad147de2fed8656e2a",
+    "d12s_integer_plan_extended.py": "be015a08418bc5d58ea29c423e15a0bb3fd293555732177676081e53df47110a"
+  },
+  "fitted_parameters": {
+    "forecasts": "9708cf63ebb679c11fe9409471a4de0acd273779c0b93094aa55de12e3864e12",
+    "models": {
+      "full": {
+        "coefficients": [
+          0.13770993852605673,
+          0.3073728425643043,
+          -0.6503333448262978,
+          -0.2812812229775447,
+          -0.5251712615124873,
+          -0.7898236963246706,
+          -0.751912285092823,
+          -0.025644924806617706,
+          -0.36151937745139884,
+          -0.05169673670146812,
+          -0.6287181216112271,
+          0.3100128903647249,
+          -0.25665360772890955,
+          -0.12111230835905024,
+          -1.331733998773365,
+          0.0,
+          0.40459736242117716,
+          -0.011983606366533178,
+          -0.3496747240537422,
+          -0.1387242079738322,
+          0.22297596259196795,
+          0.26542296943560395,
+          -0.5287549749121505,
+          -0.5202942664789911,
+          0.7615631021181128,
+          0.2874861392730263,
+          -0.43235543383373265,
+          -0.10246585451657042,
+          0.477832252296797,
+          0.05698903605350575,
+          -0.5247122406558765,
+          -0.4718079325469178,
+          0.4955874370123062,
+          0.5009327361904897,
+          0.03455337021322217,
+          0.3134270091262434,
+          -0.004833207716797299,
+          -0.34314717162266906,
+          0.18401811846500515,
+          0.6865002881734267,
+          -0.41266853211921894,
+          -0.4578498745192133,
+          0.24058047718303746,
+          0.23461420546472425,
+          0.0003516482278647376,
+          -0.47554633087562675,
+          0.6091254848162281,
+          -0.16766158750588653,
+          -0.09207432879376061,
+          -0.3493895685165808
+        ],
+        "n": 416
+      },
+      "magnitude": {
+        "coefficients": [
+          0.14478392449261163,
+          0.2517684493013733,
+          -0.5790552544592942,
+          -0.4531051656007349,
+          -0.4933292562629572,
+          -0.7373029427232807,
+          -0.853180964917925,
+          -0.06095688370387812,
+          -0.3765143186024716,
+          0.04002258199825096,
+          -0.5447997469457201,
+          0.4399192596242207,
+          -0.0814688443575519,
+          0.1933621647841613,
+          -1.298451989503998,
+          0.0,
+          0.1454992764492232,
+          -0.04157590158870483
+        ],
+        "n": 416
+      },
+      "mass": {
+        "coefficients": [
+          0.13545492552224786,
+          0.08678000835936697
+        ],
+        "n": 416
+      }
+    }
+  },
+  "forecast_fingerprint": "8f287e1ac0adfd1280ec349a069ff65bd2e542d1711b932b245cd50bfb793883",
+  "held": {
+    "mean_domain": {
+      "benchmarks": {
+        "asdiv": {
+          "counts": {
+            "base": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                52,
+                49,
+                64,
+                67,
+                67,
+                86
+              ],
+              "universal": [
+                52,
+                49,
+                64,
+                67,
+                67,
+                86
+              ]
+            },
+            "full": {
+              "collision": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                65,
+                59,
+                83,
+                70,
+                83,
+                71
+              ],
+              "universal": [
+                65,
+                59,
+                82,
+                70,
+                83,
+                71
+              ]
+            },
+            "magnitude": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                61,
+                52,
+                78,
+                67,
+                70,
+                62
+              ],
+              "universal": [
+                61,
+                52,
+                78,
+                67,
+                70,
+                62
+              ]
+            },
+            "mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                53,
+                52,
+                66,
+                68,
+                68,
+                89
+              ],
+              "universal": [
+                53,
+                52,
+                66,
+                68,
+                68,
+                89
+              ]
+            }
+          },
+          "info": {
+            "n": 180,
+            "n_groups": 180,
+            "sha256": "1daab06cad1a881407eaa21b9098df6ec749e0ab0ed01cac07bd3c5269274ab4"
+          },
+          "universal_contrasts": {
+            "base": {
+              "deltas": [
+                13,
+                10,
+                18,
+                3,
+                16
+              ],
+              "groups": 180,
+              "losses": 41,
+              "net": 60,
+              "net_pp": 6.666666666666667,
+              "paired_p": 0.0013982529512021034,
+              "wins": 70
+            },
+            "magnitude": {
+              "deltas": [
+                4,
+                7,
+                4,
+                3,
+                13
+              ],
+              "groups": 180,
+              "losses": 22,
+              "net": 31,
+              "net_pp": 3.4444444444444446,
+              "paired_p": 0.01195537336953451,
+              "wins": 48
+            },
+            "mass": {
+              "deltas": [
+                12,
+                7,
+                16,
+                2,
+                15
+              ],
+              "groups": 180,
+              "losses": 45,
+              "net": 52,
+              "net_pp": 5.777777777777778,
+              "paired_p": 0.006157193698182769,
+              "wins": 67
+            }
+          }
+        },
+        "cogcomp": {
+          "counts": {
+            "base": {
+              "collision": [
+                1,
+                1,
+                2,
+                1,
+                0,
+                0
+              ],
+              "numeric": [
+                29,
+                54,
+                39,
+                50,
+                57,
+                65
+              ],
+              "universal": [
+                28,
+                53,
+                37,
+                49,
+                57,
+                65
+              ]
+            },
+            "full": {
+              "collision": [
+                1,
+                1,
+                2,
+                1,
+                3,
+                5
+              ],
+              "numeric": [
+                33,
+                44,
+                42,
+                53,
+                54,
+                43
+              ],
+              "universal": [
+                32,
+                43,
+                40,
+                52,
+                51,
+                38
+              ]
+            },
+            "magnitude": {
+              "collision": [
+                1,
+                2,
+                2,
+                3,
+                3,
+                2
+              ],
+              "numeric": [
+                40,
+                52,
+                43,
+                54,
+                56,
+                52
+              ],
+              "universal": [
+                39,
+                50,
+                41,
+                51,
+                53,
+                50
+              ]
+            },
+            "mass": {
+              "collision": [
+                0,
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                30,
+                56,
+                37,
+                53,
+                56,
+                60
+              ],
+              "universal": [
+                30,
+                55,
+                36,
+                53,
+                56,
+                60
+              ]
+            }
+          },
+          "info": {
+            "n": 189,
+            "n_groups": 189,
+            "sha256": "a373017594a7d555974d9fc72f3a98361ea481f9dcd85f4beedff0679023a7cc"
+          },
+          "universal_contrasts": {
+            "base": {
+              "deltas": [
+                4,
+                -10,
+                3,
+                3,
+                -6
+              ],
+              "groups": 189,
+              "losses": 51,
+              "net": -6,
+              "net_pp": -0.6349206349206349,
+              "paired_p": 0.7778329137099906,
+              "wins": 45
+            },
+            "magnitude": {
+              "deltas": [
+                -7,
+                -7,
+                -1,
+                1,
+                -2
+              ],
+              "groups": 189,
+              "losses": 35,
+              "net": -16,
+              "net_pp": -1.693121693121693,
+              "paired_p": 0.0929744461401207,
+              "wins": 22
+            },
+            "mass": {
+              "deltas": [
+                2,
+                -12,
+                4,
+                -1,
+                -5
+              ],
+              "groups": 189,
+              "losses": 53,
+              "net": -12,
+              "net_pp": -1.2698412698412698,
+              "paired_p": 0.5382673215427427,
+              "wins": 43
+            }
+          }
+        },
+        "distraction insertion": {
+          "counts": {
+            "base": {
+              "both_numeric": [
+                5,
+                1,
+                3,
+                5,
+                3,
+                6
+              ],
+              "both_universal": [
+                5,
+                1,
+                3,
+                5,
+                3,
+                6
+              ],
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "numeric": [
+                21,
+                11,
+                13,
+                16,
+                15,
+                23
+              ],
+              "universal": [
+                21,
+                11,
+                13,
+                15,
+                14,
+                22
+              ]
+            },
+            "full": {
+              "both_numeric": [
+                6,
+                4,
+                5,
+                5,
+                5,
+                5
+              ],
+              "both_universal": [
+                6,
+                4,
+                5,
+                5,
+                5,
+                5
+              ],
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "numeric": [
+                26,
+                21,
+                17,
+                22,
+                20,
+                22
+              ],
+              "universal": [
+                26,
+                21,
+                17,
+                21,
+                20,
+                22
+              ]
+            },
+            "magnitude": {
+              "both_numeric": [
+                6,
+                3,
+                5,
+                6,
+                4,
+                3
+              ],
+              "both_universal": [
+                6,
+                3,
+                5,
+                6,
+                4,
+                3
+              ],
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                23,
+                16,
+                16,
+                21,
+                19,
+                17
+              ],
+              "universal": [
+                23,
+                16,
+                16,
+                21,
+                19,
+                17
+              ]
+            },
+            "mass": {
+              "both_numeric": [
+                4,
+                1,
+                3,
+                5,
+                3,
+                6
+              ],
+              "both_universal": [
+                4,
+                1,
+                3,
+                5,
+                3,
+                6
+              ],
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "numeric": [
+                21,
+                13,
+                13,
+                17,
+                15,
+                21
+              ],
+              "universal": [
+                21,
+                13,
+                13,
+                16,
+                14,
+                21
+              ]
+            }
+          },
+          "info": {
+            "n": 74,
+            "n_groups": 37,
+            "sha256": "c3e48039cf65332d9e81f9ad5604d70e255089f85ea32c9d0215529d45bd36a9"
+          },
+          "universal_contrasts": {
+            "base": {
+              "deltas": [
+                5,
+                10,
+                4,
+                6,
+                6
+              ],
+              "groups": 37,
+              "losses": 8,
+              "net": 31,
+              "net_pp": 8.378378378378379,
+              "paired_p": 0.01581031084060669,
+              "wins": 18
+            },
+            "magnitude": {
+              "deltas": [
+                3,
+                5,
+                1,
+                0,
+                1
+              ],
+              "groups": 37,
+              "losses": 6,
+              "net": 10,
+              "net_pp": 2.7027027027027026,
+              "paired_p": 0.1448955535888672,
+              "wins": 14
+            },
+            "mass": {
+              "deltas": [
+                5,
+                8,
+                4,
+                5,
+                6
+              ],
+              "groups": 37,
+              "losses": 7,
+              "net": 28,
+              "net_pp": 7.5675675675675675,
+              "paired_p": 0.02670454978942871,
+              "wins": 16
+            }
+          }
+        },
+        "gsm": {
+          "counts": {
+            "base": {
+              "collision": [
+                1,
+                1,
+                0,
+                3,
+                3,
+                1
+              ],
+              "numeric": [
+                43,
+                30,
+                30,
+                33,
+                39,
+                49
+              ],
+              "universal": [
+                42,
+                29,
+                30,
+                30,
+                36,
+                48
+              ]
+            },
+            "full": {
+              "collision": [
+                1,
+                3,
+                1,
+                4,
+                7,
+                3
+              ],
+              "numeric": [
+                54,
+                45,
+                46,
+                51,
+                52,
+                50
+              ],
+              "universal": [
+                53,
+                42,
+                45,
+                47,
+                45,
+                47
+              ]
+            },
+            "magnitude": {
+              "collision": [
+                1,
+                4,
+                1,
+                5,
+                3,
+                3
+              ],
+              "numeric": [
+                49,
+                43,
+                44,
+                46,
+                53,
+                42
+              ],
+              "universal": [
+                48,
+                39,
+                43,
+                41,
+                50,
+                39
+              ]
+            },
+            "mass": {
+              "collision": [
+                1,
+                1,
+                0,
+                3,
+                3,
+                0
+              ],
+              "numeric": [
+                45,
+                32,
+                31,
+                34,
+                40,
+                43
+              ],
+              "universal": [
+                44,
+                31,
+                31,
+                31,
+                37,
+                43
+              ]
+            }
+          },
+          "info": {
+            "n": 116,
+            "n_groups": 116,
+            "sha256": "5452a4f1286c29154f52f2d8dc91e37608a6cefeabcb7689eedabdcff2a739fb"
+          },
+          "universal_contrasts": {
+            "base": {
+              "deltas": [
+                11,
+                13,
+                15,
+                17,
+                9
+              ],
+              "groups": 116,
+              "losses": 21,
+              "net": 65,
+              "net_pp": 11.206896551724139,
+              "paired_p": 0.00010683193226546983,
+              "wins": 51
+            },
+            "magnitude": {
+              "deltas": [
+                5,
+                3,
+                2,
+                6,
+                -5
+              ],
+              "groups": 116,
+              "losses": 15,
+              "net": 11,
+              "net_pp": 1.896551724137931,
+              "paired_p": 0.26207954293045077,
+              "wins": 28
+            },
+            "mass": {
+              "deltas": [
+                9,
+                11,
+                14,
+                16,
+                8
+              ],
+              "groups": 116,
+              "losses": 22,
+              "net": 58,
+              "net_pp": 10.0,
+              "paired_p": 0.00042274129457886463,
+              "wins": 48
+            }
+          }
+        },
+        "problem understanding": {
+          "counts": {
+            "base": {
+              "both_numeric": [
+                4,
+                1,
+                1,
+                3,
+                8,
+                7
+              ],
+              "both_universal": [
+                4,
+                1,
+                1,
+                3,
+                7,
+                6
+              ],
+              "collision": [
+                0,
+                1,
+                0,
+                2,
+                2,
+                1
+              ],
+              "numeric": [
+                22,
+                14,
+                16,
+                17,
+                32,
+                31
+              ],
+              "universal": [
+                22,
+                13,
+                16,
+                15,
+                30,
+                30
+              ]
+            },
+            "full": {
+              "both_numeric": [
+                13,
+                8,
+                7,
+                7,
+                10,
+                10
+              ],
+              "both_universal": [
+                12,
+                8,
+                6,
+                7,
+                6,
+                8
+              ],
+              "collision": [
+                1,
+                0,
+                1,
+                3,
+                4,
+                4
+              ],
+              "numeric": [
+                37,
+                25,
+                22,
+                27,
+                34,
+                31
+              ],
+              "universal": [
+                36,
+                25,
+                21,
+                24,
+                30,
+                27
+              ]
+            },
+            "magnitude": {
+              "both_numeric": [
+                8,
+                4,
+                2,
+                5,
+                9,
+                6
+              ],
+              "both_universal": [
+                7,
+                4,
+                1,
+                5,
+                7,
+                6
+              ],
+              "collision": [
+                2,
+                0,
+                1,
+                2,
+                3,
+                2
+              ],
+              "numeric": [
+                32,
+                20,
+                21,
+                21,
+                36,
+                22
+              ],
+              "universal": [
+                30,
+                20,
+                20,
+                19,
+                33,
+                20
+              ]
+            },
+            "mass": {
+              "both_numeric": [
+                4,
+                3,
+                1,
+                3,
+                8,
+                7
+              ],
+              "both_universal": [
+                4,
+                3,
+                1,
+                3,
+                7,
+                7
+              ],
+              "collision": [
+                0,
+                1,
+                0,
+                2,
+                2,
+                0
+              ],
+              "numeric": [
+                24,
+                15,
+                15,
+                17,
+                31,
+                28
+              ],
+              "universal": [
+                24,
+                14,
+                15,
+                15,
+                29,
+                28
+              ]
+            }
+          },
+          "info": {
+            "n": 82,
+            "n_groups": 41,
+            "sha256": "b6da3357557380d6de7570053cbe3598512b105e59626bd75606d2e59cc980a3"
+          },
+          "universal_contrasts": {
+            "base": {
+              "deltas": [
+                14,
+                12,
+                5,
+                9,
+                0
+              ],
+              "groups": 41,
+              "losses": 13,
+              "net": 40,
+              "net_pp": 9.75609756097561,
+              "paired_p": 0.03543895483016968,
+              "wins": 20
+            },
+            "magnitude": {
+              "deltas": [
+                6,
+                5,
+                1,
+                5,
+                -3
+              ],
+              "groups": 41,
+              "losses": 9,
+              "net": 14,
+              "net_pp": 3.4146341463414633,
+              "paired_p": 0.15877008438110352,
+              "wins": 13
+            },
+            "mass": {
+              "deltas": [
+                12,
+                11,
+                6,
+                9,
+                1
+              ],
+              "groups": 41,
+              "losses": 12,
+              "net": 39,
+              "net_pp": 9.512195121951219,
+              "paired_p": 0.0392300512176007,
+              "wins": 21
+            }
+          }
+        },
+        "svamp": {
+          "counts": {
+            "base": {
+              "collision": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                23,
+                24,
+                33,
+                31,
+                29,
+                30
+              ],
+              "universal": [
+                22,
+                24,
+                33,
+                31,
+                29,
+                30
+              ]
+            },
+            "full": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                33,
+                34,
+                32,
+                30,
+                32,
+                33
+              ],
+              "universal": [
+                33,
+                34,
+                32,
+                30,
+                32,
+                33
+              ]
+            },
+            "magnitude": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                26,
+                29,
+                30,
+                27,
+                27,
+                29
+              ],
+              "universal": [
+                26,
+                29,
+                30,
+                27,
+                27,
+                29
+              ]
+            },
+            "mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                23,
+                23,
+                33,
+                32,
+                29,
+                35
+              ],
+              "universal": [
+                23,
+                23,
+                33,
+                32,
+                29,
+                35
+              ]
+            }
+          },
+          "info": {
+            "n": 94,
+            "n_groups": 94,
+            "sha256": "ddcc601e6698dd34d1bcc6b29ff1501086f39d1b7cb5577e96784955b3e72563"
+          },
+          "universal_contrasts": {
+            "base": {
+              "deltas": [
+                11,
+                10,
+                -1,
+                -1,
+                3
+              ],
+              "groups": 94,
+              "losses": 21,
+              "net": 22,
+              "net_pp": 4.680851063829787,
+              "paired_p": 0.08825054004713495,
+              "wins": 31
+            },
+            "magnitude": {
+              "deltas": [
+                7,
+                5,
+                2,
+                3,
+                5
+              ],
+              "groups": 94,
+              "losses": 8,
+              "net": 22,
+              "net_pp": 4.680851063829787,
+              "paired_p": 0.004779886454343796,
+              "wins": 26
+            },
+            "mass": {
+              "deltas": [
+                10,
+                11,
+                -1,
+                -2,
+                3
+              ],
+              "groups": 94,
+              "losses": 22,
+              "net": 21,
+              "net_pp": 4.468085106382978,
+              "paired_p": 0.11518816592523473,
+              "wins": 31
+            }
+          }
+        }
+      },
+      "raw_numeric_contrasts": {
+        "base": {
+          "deltas": [
+            23,
+            17,
+            18,
+            17,
+            23
+          ],
+          "groups": 752,
+          "losses": 51,
+          "net": 98,
+          "net_pp": 2.606382978723404,
+          "paired_p": 7.763653473512784e-06,
+          "wins": 95
+        },
+        "magnitude": {
+          "deltas": [
+            11,
+            1,
+            -4,
+            13,
+            -5
+          ],
+          "groups": 752,
+          "losses": 36,
+          "net": 16,
+          "net_pp": 0.425531914893617,
+          "paired_p": 0.2509300565091251,
+          "wins": 53
+        },
+        "mass": {
+          "deltas": [
+            24,
+            13,
+            17,
+            16,
+            21
+          ],
+          "groups": 752,
+          "losses": 50,
+          "net": 91,
+          "net_pp": 2.4202127659574466,
+          "paired_p": 2.8839539643456182e-05,
+          "wins": 92
+        }
+      }
+    },
+    "mean_trace": {
+      "benchmarks": {
+        "asdiv": {
+          "counts": {
+            "base": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                72,
+                53,
+                60,
+                66,
+                54,
+                84
+              ],
+              "universal": [
+                72,
+                53,
+                60,
+                66,
+                54,
+                84
+              ]
+            },
+            "full": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              "numeric": [
+                67,
+                64,
+                76,
+                72,
+                66,
+                58
+              ],
+              "universal": [
+                67,
+                64,
+                76,
+                72,
+                65,
+                58
+              ]
+            },
+            "magnitude": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                60,
+                63,
+                70,
+                75,
+                55,
+                60
+              ],
+              "universal": [
+                60,
+                63,
+                70,
+                75,
+                55,
+                60
+              ]
+            },
+            "mass": {
+              "collision": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                71,
+                57,
+                61,
+                64,
+                54,
+                82
+              ],
+              "universal": [
+                71,
+                56,
+                61,
+                64,
+                54,
+                82
+              ]
+            }
+          },
+          "info": {
+            "n": 180,
+            "n_groups": 180,
+            "sha256": "1daab06cad1a881407eaa21b9098df6ec749e0ab0ed01cac07bd3c5269274ab4"
+          },
+          "universal_contrasts": {
+            "base": {
+              "deltas": [
+                -5,
+                11,
+                16,
+                6,
+                11
+              ],
+              "groups": 180,
+              "losses": 45,
+              "net": 39,
+              "net_pp": 4.333333333333333,
+              "paired_p": 0.0401883945321812,
+              "wins": 61
+            },
+            "magnitude": {
+              "deltas": [
+                7,
+                1,
+                6,
+                -3,
+                10
+              ],
+              "groups": 180,
+              "losses": 24,
+              "net": 21,
+              "net_pp": 2.3333333333333335,
+              "paired_p": 0.05011717891339707,
+              "wins": 40
+            },
+            "mass": {
+              "deltas": [
+                -4,
+                8,
+                15,
+                8,
+                11
+              ],
+              "groups": 180,
+              "losses": 48,
+              "net": 38,
+              "net_pp": 4.222222222222222,
+              "paired_p": 0.05004958623503398,
+              "wins": 65
+            }
+          }
+        },
+        "cogcomp": {
+          "counts": {
+            "base": {
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "numeric": [
+                34,
+                33,
+                41,
+                50,
+                45,
+                53
+              ],
+              "universal": [
+                34,
+                33,
+                41,
+                49,
+                44,
+                53
+              ]
+            },
+            "full": {
+              "collision": [
+                2,
+                2,
+                1,
+                0,
+                2,
+                0
+              ],
+              "numeric": [
+                33,
+                48,
+                44,
+                47,
+                50,
+                43
+              ],
+              "universal": [
+                31,
+                46,
+                43,
+                47,
+                48,
+                43
+              ]
+            },
+            "magnitude": {
+              "collision": [
+                1,
+                1,
+                1,
+                2,
+                2,
+                1
+              ],
+              "numeric": [
+                34,
+                50,
+                43,
+                52,
+                48,
+                43
+              ],
+              "universal": [
+                33,
+                49,
+                42,
+                50,
+                46,
+                42
+              ]
+            },
+            "mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "numeric": [
+                36,
+                34,
+                42,
+                47,
+                42,
+                55
+              ],
+              "universal": [
+                36,
+                34,
+                42,
+                46,
+                41,
+                55
+              ]
+            }
+          },
+          "info": {
+            "n": 189,
+            "n_groups": 189,
+            "sha256": "a373017594a7d555974d9fc72f3a98361ea481f9dcd85f4beedff0679023a7cc"
+          },
+          "universal_contrasts": {
+            "base": {
+              "deltas": [
+                -3,
+                13,
+                2,
+                -2,
+                4
+              ],
+              "groups": 189,
+              "losses": 48,
+              "net": 14,
+              "net_pp": 1.4814814814814814,
+              "paired_p": 0.4470909916134914,
+              "wins": 47
+            },
+            "magnitude": {
+              "deltas": [
+                -2,
+                -3,
+                1,
+                -3,
+                2
+              ],
+              "groups": 189,
+              "losses": 25,
+              "net": -5,
+              "net_pp": -0.5291005291005291,
+              "paired_p": 0.6707472725427124,
+              "wins": 22
+            },
+            "mass": {
+              "deltas": [
+                -5,
+                12,
+                1,
+                1,
+                7
+              ],
+              "groups": 189,
+              "losses": 50,
+              "net": 16,
+              "net_pp": 1.693121693121693,
+              "paired_p": 0.3991551255788343,
+              "wins": 49
+            }
+          }
+        },
+        "distraction insertion": {
+          "counts": {
+            "base": {
+              "both_numeric": [
+                0,
+                0,
+                3,
+                4,
+                1,
+                3
+              ],
+              "both_universal": [
+                0,
+                0,
+                3,
+                4,
+                1,
+                3
+              ],
+              "collision": [
+                0,
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              "numeric": [
+                13,
+                9,
+                16,
+                15,
+                15,
+                20
+              ],
+              "universal": [
+                13,
+                9,
+                15,
+                15,
+                14,
+                20
+              ]
+            },
+            "full": {
+              "both_numeric": [
+                2,
+                5,
+                4,
+                3,
+                2,
+                4
+              ],
+              "both_universal": [
+                2,
+                5,
+                4,
+                3,
+                2,
+                4
+              ],
+              "collision": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                22,
+                22,
+                22,
+                17,
+                14,
+                19
+              ],
+              "universal": [
+                22,
+                22,
+                21,
+                17,
+                14,
+                19
+              ]
+            },
+            "magnitude": {
+              "both_numeric": [
+                2,
+                1,
+                4,
+                4,
+                1,
+                4
+              ],
+              "both_universal": [
+                2,
+                1,
+                4,
+                4,
+                1,
+                4
+              ],
+              "collision": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                17,
+                16,
+                18,
+                16,
+                11,
+                15
+              ],
+              "universal": [
+                17,
+                16,
+                17,
+                16,
+                11,
+                15
+              ]
+            },
+            "mass": {
+              "both_numeric": [
+                0,
+                0,
+                4,
+                4,
+                1,
+                2
+              ],
+              "both_universal": [
+                0,
+                0,
+                4,
+                4,
+                1,
+                2
+              ],
+              "collision": [
+                0,
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              "numeric": [
+                13,
+                9,
+                17,
+                15,
+                15,
+                16
+              ],
+              "universal": [
+                13,
+                9,
+                16,
+                15,
+                14,
+                16
+              ]
+            }
+          },
+          "info": {
+            "n": 74,
+            "n_groups": 37,
+            "sha256": "c3e48039cf65332d9e81f9ad5604d70e255089f85ea32c9d0215529d45bd36a9"
+          },
+          "universal_contrasts": {
+            "base": {
+              "deltas": [
+                9,
+                13,
+                6,
+                2,
+                0
+              ],
+              "groups": 37,
+              "losses": 11,
+              "net": 30,
+              "net_pp": 8.108108108108109,
+              "paired_p": 0.019626447930932045,
+              "wins": 19
+            },
+            "magnitude": {
+              "deltas": [
+                5,
+                6,
+                4,
+                1,
+                3
+              ],
+              "groups": 37,
+              "losses": 4,
+              "net": 19,
+              "net_pp": 5.135135135135135,
+              "paired_p": 0.038021087646484375,
+              "wins": 15
+            },
+            "mass": {
+              "deltas": [
+                9,
+                13,
+                5,
+                2,
+                0
+              ],
+              "groups": 37,
+              "losses": 11,
+              "net": 29,
+              "net_pp": 7.837837837837838,
+              "paired_p": 0.023142771795392036,
+              "wins": 19
+            }
+          }
+        },
+        "gsm": {
+          "counts": {
+            "base": {
+              "collision": [
+                2,
+                0,
+                1,
+                0,
+                2,
+                0
+              ],
+              "numeric": [
+                36,
+                38,
+                31,
+                32,
+                36,
+                46
+              ],
+              "universal": [
+                34,
+                38,
+                30,
+                32,
+                34,
+                46
+              ]
+            },
+            "full": {
+              "collision": [
+                3,
+                1,
+                6,
+                3,
+                1,
+                5
+              ],
+              "numeric": [
+                54,
+                53,
+                57,
+                52,
+                48,
+                55
+              ],
+              "universal": [
+                51,
+                52,
+                51,
+                49,
+                47,
+                50
+              ]
+            },
+            "magnitude": {
+              "collision": [
+                2,
+                1,
+                6,
+                2,
+                2,
+                2
+              ],
+              "numeric": [
+                47,
+                50,
+                53,
+                40,
+                48,
+                48
+              ],
+              "universal": [
+                45,
+                49,
+                47,
+                38,
+                46,
+                46
+              ]
+            },
+            "mass": {
+              "collision": [
+                2,
+                0,
+                1,
+                0,
+                2,
+                0
+              ],
+              "numeric": [
+                36,
+                37,
+                32,
+                34,
+                38,
+                44
+              ],
+              "universal": [
+                34,
+                37,
+                31,
+                34,
+                36,
+                44
+              ]
+            }
+          },
+          "info": {
+            "n": 116,
+            "n_groups": 116,
+            "sha256": "5452a4f1286c29154f52f2d8dc91e37608a6cefeabcb7689eedabdcff2a739fb"
+          },
+          "universal_contrasts": {
+            "base": {
+              "deltas": [
+                17,
+                14,
+                21,
+                17,
+                13
+              ],
+              "groups": 116,
+              "losses": 18,
+              "net": 82,
+              "net_pp": 14.137931034482758,
+              "paired_p": 1.4871419464661083e-06,
+              "wins": 54
+            },
+            "magnitude": {
+              "deltas": [
+                6,
+                3,
+                4,
+                11,
+                1
+              ],
+              "groups": 116,
+              "losses": 13,
+              "net": 25,
+              "net_pp": 4.310344827586207,
+              "paired_p": 0.01971758726540429,
+              "wins": 27
+            },
+            "mass": {
+              "deltas": [
+                17,
+                15,
+                20,
+                15,
+                11
+              ],
+              "groups": 116,
+              "losses": 18,
+              "net": 78,
+              "net_pp": 13.448275862068966,
+              "paired_p": 2.694124975897016e-06,
+              "wins": 54
+            }
+          }
+        },
+        "problem understanding": {
+          "counts": {
+            "base": {
+              "both_numeric": [
+                3,
+                0,
+                9,
+                7,
+                5,
+                8
+              ],
+              "both_universal": [
+                3,
+                0,
+                8,
+                7,
+                4,
+                8
+              ],
+              "collision": [
+                0,
+                0,
+                2,
+                1,
+                2,
+                0
+              ],
+              "numeric": [
+                17,
+                16,
+                27,
+                25,
+                27,
+                31
+              ],
+              "universal": [
+                17,
+                16,
+                25,
+                24,
+                25,
+                31
+              ]
+            },
+            "full": {
+              "both_numeric": [
+                9,
+                7,
+                12,
+                6,
+                8,
+                10
+              ],
+              "both_universal": [
+                9,
+                7,
+                11,
+                4,
+                7,
+                8
+              ],
+              "collision": [
+                0,
+                1,
+                2,
+                4,
+                2,
+                3
+              ],
+              "numeric": [
+                29,
+                27,
+                34,
+                27,
+                31,
+                28
+              ],
+              "universal": [
+                29,
+                26,
+                32,
+                23,
+                29,
+                25
+              ]
+            },
+            "magnitude": {
+              "both_numeric": [
+                8,
+                1,
+                10,
+                4,
+                6,
+                8
+              ],
+              "both_universal": [
+                8,
+                1,
+                10,
+                3,
+                6,
+                8
+              ],
+              "collision": [
+                0,
+                1,
+                1,
+                2,
+                1,
+                0
+              ],
+              "numeric": [
+                25,
+                18,
+                30,
+                18,
+                27,
+                22
+              ],
+              "universal": [
+                25,
+                17,
+                29,
+                16,
+                26,
+                22
+              ]
+            },
+            "mass": {
+              "both_numeric": [
+                3,
+                0,
+                9,
+                7,
+                5,
+                7
+              ],
+              "both_universal": [
+                3,
+                0,
+                8,
+                7,
+                4,
+                7
+              ],
+              "collision": [
+                0,
+                0,
+                2,
+                1,
+                2,
+                0
+              ],
+              "numeric": [
+                17,
+                16,
+                27,
+                26,
+                27,
+                26
+              ],
+              "universal": [
+                17,
+                16,
+                25,
+                25,
+                25,
+                26
+              ]
+            }
+          },
+          "info": {
+            "n": 82,
+            "n_groups": 41,
+            "sha256": "b6da3357557380d6de7570053cbe3598512b105e59626bd75606d2e59cc980a3"
+          },
+          "universal_contrasts": {
+            "base": {
+              "deltas": [
+                12,
+                10,
+                7,
+                -1,
+                4
+              ],
+              "groups": 41,
+              "losses": 14,
+              "net": 32,
+              "net_pp": 7.804878048780488,
+              "paired_p": 0.09784802561625838,
+              "wins": 19
+            },
+            "magnitude": {
+              "deltas": [
+                4,
+                9,
+                3,
+                7,
+                3
+              ],
+              "groups": 41,
+              "losses": 10,
+              "net": 26,
+              "net_pp": 6.341463414634147,
+              "paired_p": 0.039417192339897156,
+              "wins": 17
+            },
+            "mass": {
+              "deltas": [
+                12,
+                10,
+                7,
+                -2,
+                4
+              ],
+              "groups": 41,
+              "losses": 14,
+              "net": 31,
+              "net_pp": 7.560975609756097,
+              "paired_p": 0.11117450334131718,
+              "wins": 19
+            }
+          }
+        },
+        "svamp": {
+          "counts": {
+            "base": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                22,
+                24,
+                20,
+                24,
+                26,
+                30
+              ],
+              "universal": [
+                22,
+                24,
+                20,
+                24,
+                26,
+                30
+              ]
+            },
+            "full": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                32,
+                25,
+                24,
+                21,
+                30,
+                25
+              ],
+              "universal": [
+                32,
+                25,
+                24,
+                21,
+                30,
+                25
+              ]
+            },
+            "magnitude": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                33,
+                23,
+                19,
+                25,
+                23,
+                24
+              ],
+              "universal": [
+                33,
+                23,
+                19,
+                25,
+                23,
+                24
+              ]
+            },
+            "mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                22,
+                24,
+                19,
+                24,
+                27,
+                33
+              ],
+              "universal": [
+                22,
+                24,
+                19,
+                24,
+                27,
+                33
+              ]
+            }
+          },
+          "info": {
+            "n": 94,
+            "n_groups": 94,
+            "sha256": "ddcc601e6698dd34d1bcc6b29ff1501086f39d1b7cb5577e96784955b3e72563"
+          },
+          "universal_contrasts": {
+            "base": {
+              "deltas": [
+                10,
+                1,
+                4,
+                -3,
+                4
+              ],
+              "groups": 94,
+              "losses": 26,
+              "net": 16,
+              "net_pp": 3.404255319148936,
+              "paired_p": 0.2683567715265345,
+              "wins": 29
+            },
+            "magnitude": {
+              "deltas": [
+                -1,
+                2,
+                5,
+                -4,
+                7
+              ],
+              "groups": 94,
+              "losses": 12,
+              "net": 9,
+              "net_pp": 1.9148936170212767,
+              "paired_p": 0.2254333570599556,
+              "wins": 17
+            },
+            "mass": {
+              "deltas": [
+                10,
+                1,
+                5,
+                -3,
+                3
+              ],
+              "groups": 94,
+              "losses": 26,
+              "net": 16,
+              "net_pp": 3.404255319148936,
+              "paired_p": 0.2736360798023807,
+              "wins": 28
+            }
+          }
+        }
+      },
+      "raw_numeric_contrasts": {
+        "base": {
+          "deltas": [
+            29,
+            22,
+            24,
+            21,
+            17
+          ],
+          "groups": 752,
+          "losses": 47,
+          "net": 113,
+          "net_pp": 3.00531914893617,
+          "paired_p": 8.959028520407989e-07,
+          "wins": 90
+        },
+        "magnitude": {
+          "deltas": [
+            11,
+            7,
+            -5,
+            15,
+            -1
+          ],
+          "groups": 752,
+          "losses": 43,
+          "net": 27,
+          "net_pp": 0.7180851063829787,
+          "paired_p": 0.062100541326611636,
+          "wins": 52
+        },
+        "mass": {
+          "deltas": [
+            30,
+            23,
+            23,
+            19,
+            15
+          ],
+          "groups": 752,
+          "losses": 47,
+          "net": 110,
+          "net_pp": 2.925531914893617,
+          "paired_p": 1.3818094279598436e-06,
+          "wins": 89
+        }
+      }
+    }
+  },
+  "invariance_alternative": {
+    "gates": {
+      "blind_admission": false,
+      "primary_pass": false
+    },
+    "held": {
+      "mean_domain": {
+        "benchmarks": {
+          "asdiv": {
+            "counts": {
+              "base": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  52,
+                  49,
+                  64,
+                  67,
+                  67,
+                  86
+                ],
+                "universal": [
+                  52,
+                  49,
+                  64,
+                  67,
+                  67,
+                  86
+                ]
+              },
+              "full": {
+                "collision": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  65,
+                  59,
+                  83,
+                  70,
+                  83,
+                  71
+                ],
+                "universal": [
+                  65,
+                  59,
+                  82,
+                  70,
+                  83,
+                  71
+                ]
+              },
+              "invariant": {
+                "collision": [
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  58,
+                  63,
+                  65,
+                  67,
+                  78,
+                  68
+                ],
+                "universal": [
+                  58,
+                  62,
+                  65,
+                  66,
+                  78,
+                  68
+                ]
+              },
+              "language": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  55,
+                  53,
+                  67,
+                  65,
+                  78,
+                  67
+                ],
+                "universal": [
+                  55,
+                  53,
+                  67,
+                  65,
+                  78,
+                  67
+                ]
+              },
+              "magnitude": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  61,
+                  52,
+                  78,
+                  67,
+                  70,
+                  62
+                ],
+                "universal": [
+                  61,
+                  52,
+                  78,
+                  67,
+                  70,
+                  62
+                ]
+              },
+              "mass": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  53,
+                  52,
+                  66,
+                  68,
+                  68,
+                  89
+                ],
+                "universal": [
+                  53,
+                  52,
+                  66,
+                  68,
+                  68,
+                  89
+                ]
+              }
+            },
+            "info": {
+              "n": 180,
+              "n_groups": 180,
+              "sha256": "1daab06cad1a881407eaa21b9098df6ec749e0ab0ed01cac07bd3c5269274ab4"
+            },
+            "universal_contrasts": {
+              "base": {
+                "deltas": [
+                  6,
+                  13,
+                  1,
+                  -1,
+                  11
+                ],
+                "groups": 180,
+                "losses": 40,
+                "net": 30,
+                "net_pp": 3.3333333333333335,
+                "paired_p": 0.060719169553972184,
+                "wins": 57
+              },
+              "full": {
+                "deltas": [
+                  -7,
+                  3,
+                  -17,
+                  -4,
+                  -5
+                ],
+                "groups": 180,
+                "losses": 50,
+                "net": -30,
+                "net_pp": -3.3333333333333335,
+                "paired_p": 0.020130621661320888,
+                "wins": 29
+              },
+              "language": {
+                "deltas": [
+                  3,
+                  9,
+                  -2,
+                  1,
+                  0
+                ],
+                "groups": 180,
+                "losses": 30,
+                "net": 11,
+                "net_pp": 1.2222222222222223,
+                "paired_p": 0.3649101961164005,
+                "wins": 38
+              },
+              "magnitude": {
+                "deltas": [
+                  -3,
+                  10,
+                  -13,
+                  -1,
+                  8
+                ],
+                "groups": 180,
+                "losses": 43,
+                "net": 1,
+                "net_pp": 0.1111111111111111,
+                "paired_p": 1.0,
+                "wins": 44
+              },
+              "mass": {
+                "deltas": [
+                  5,
+                  10,
+                  -1,
+                  -2,
+                  10
+                ],
+                "groups": 180,
+                "losses": 42,
+                "net": 22,
+                "net_pp": 2.4444444444444446,
+                "paired_p": 0.18148291330115682,
+                "wins": 53
+              }
+            }
+          },
+          "cogcomp": {
+            "counts": {
+              "base": {
+                "collision": [
+                  1,
+                  1,
+                  2,
+                  1,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  29,
+                  54,
+                  39,
+                  50,
+                  57,
+                  65
+                ],
+                "universal": [
+                  28,
+                  53,
+                  37,
+                  49,
+                  57,
+                  65
+                ]
+              },
+              "full": {
+                "collision": [
+                  1,
+                  1,
+                  2,
+                  1,
+                  3,
+                  5
+                ],
+                "numeric": [
+                  33,
+                  44,
+                  42,
+                  53,
+                  54,
+                  43
+                ],
+                "universal": [
+                  32,
+                  43,
+                  40,
+                  52,
+                  51,
+                  38
+                ]
+              },
+              "invariant": {
+                "collision": [
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  1
+                ],
+                "numeric": [
+                  38,
+                  52,
+                  42,
+                  50,
+                  57,
+                  41
+                ],
+                "universal": [
+                  37,
+                  50,
+                  39,
+                  50,
+                  57,
+                  40
+                ]
+              },
+              "language": {
+                "collision": [
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  3
+                ],
+                "numeric": [
+                  36,
+                  55,
+                  43,
+                  51,
+                  63,
+                  44
+                ],
+                "universal": [
+                  35,
+                  53,
+                  40,
+                  51,
+                  63,
+                  41
+                ]
+              },
+              "magnitude": {
+                "collision": [
+                  1,
+                  2,
+                  2,
+                  3,
+                  3,
+                  2
+                ],
+                "numeric": [
+                  40,
+                  52,
+                  43,
+                  54,
+                  56,
+                  52
+                ],
+                "universal": [
+                  39,
+                  50,
+                  41,
+                  51,
+                  53,
+                  50
+                ]
+              },
+              "mass": {
+                "collision": [
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  30,
+                  56,
+                  37,
+                  53,
+                  56,
+                  60
+                ],
+                "universal": [
+                  30,
+                  55,
+                  36,
+                  53,
+                  56,
+                  60
+                ]
+              }
+            },
+            "info": {
+              "n": 189,
+              "n_groups": 189,
+              "sha256": "a373017594a7d555974d9fc72f3a98361ea481f9dcd85f4beedff0679023a7cc"
+            },
+            "universal_contrasts": {
+              "base": {
+                "deltas": [
+                  9,
+                  -3,
+                  2,
+                  1,
+                  0
+                ],
+                "groups": 189,
+                "losses": 31,
+                "net": 9,
+                "net_pp": 0.9523809523809523,
+                "paired_p": 0.5735939927972898,
+                "wins": 38
+              },
+              "full": {
+                "deltas": [
+                  5,
+                  7,
+                  -1,
+                  -2,
+                  6
+                ],
+                "groups": 189,
+                "losses": 35,
+                "net": 15,
+                "net_pp": 1.5873015873015872,
+                "paired_p": 0.3299904434352266,
+                "wins": 48
+              },
+              "language": {
+                "deltas": [
+                  2,
+                  -3,
+                  -1,
+                  -1,
+                  -6
+                ],
+                "groups": 189,
+                "losses": 29,
+                "net": -9,
+                "net_pp": -0.9523809523809523,
+                "paired_p": 0.37695971365509195,
+                "wins": 24
+              },
+              "magnitude": {
+                "deltas": [
+                  -2,
+                  0,
+                  -2,
+                  -1,
+                  4
+                ],
+                "groups": 189,
+                "losses": 49,
+                "net": -1,
+                "net_pp": -0.10582010582010581,
+                "paired_p": 1.0,
+                "wins": 47
+              },
+              "mass": {
+                "deltas": [
+                  7,
+                  -5,
+                  3,
+                  -3,
+                  1
+                ],
+                "groups": 189,
+                "losses": 35,
+                "net": 3,
+                "net_pp": 0.31746031746031744,
+                "paired_p": 0.8887586085086631,
+                "wins": 36
+              }
+            }
+          },
+          "distraction insertion": {
+            "counts": {
+              "base": {
+                "both_numeric": [
+                  5,
+                  1,
+                  3,
+                  5,
+                  3,
+                  6
+                ],
+                "both_universal": [
+                  5,
+                  1,
+                  3,
+                  5,
+                  3,
+                  6
+                ],
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "numeric": [
+                  21,
+                  11,
+                  13,
+                  16,
+                  15,
+                  23
+                ],
+                "universal": [
+                  21,
+                  11,
+                  13,
+                  15,
+                  14,
+                  22
+                ]
+              },
+              "full": {
+                "both_numeric": [
+                  6,
+                  4,
+                  5,
+                  5,
+                  5,
+                  5
+                ],
+                "both_universal": [
+                  6,
+                  4,
+                  5,
+                  5,
+                  5,
+                  5
+                ],
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  26,
+                  21,
+                  17,
+                  22,
+                  20,
+                  22
+                ],
+                "universal": [
+                  26,
+                  21,
+                  17,
+                  21,
+                  20,
+                  22
+                ]
+              },
+              "invariant": {
+                "both_numeric": [
+                  6,
+                  3,
+                  4,
+                  5,
+                  3,
+                  4
+                ],
+                "both_universal": [
+                  5,
+                  3,
+                  3,
+                  4,
+                  3,
+                  3
+                ],
+                "collision": [
+                  3,
+                  0,
+                  2,
+                  3,
+                  1,
+                  1
+                ],
+                "numeric": [
+                  24,
+                  14,
+                  14,
+                  20,
+                  15,
+                  16
+                ],
+                "universal": [
+                  21,
+                  14,
+                  12,
+                  17,
+                  14,
+                  15
+                ]
+              },
+              "language": {
+                "both_numeric": [
+                  8,
+                  2,
+                  4,
+                  6,
+                  4,
+                  4
+                ],
+                "both_universal": [
+                  8,
+                  2,
+                  4,
+                  5,
+                  4,
+                  4
+                ],
+                "collision": [
+                  1,
+                  0,
+                  0,
+                  2,
+                  1,
+                  1
+                ],
+                "numeric": [
+                  25,
+                  13,
+                  15,
+                  21,
+                  17,
+                  21
+                ],
+                "universal": [
+                  24,
+                  13,
+                  15,
+                  19,
+                  16,
+                  20
+                ]
+              },
+              "magnitude": {
+                "both_numeric": [
+                  6,
+                  3,
+                  5,
+                  6,
+                  4,
+                  3
+                ],
+                "both_universal": [
+                  6,
+                  3,
+                  5,
+                  6,
+                  4,
+                  3
+                ],
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  23,
+                  16,
+                  16,
+                  21,
+                  19,
+                  17
+                ],
+                "universal": [
+                  23,
+                  16,
+                  16,
+                  21,
+                  19,
+                  17
+                ]
+              },
+              "mass": {
+                "both_numeric": [
+                  4,
+                  1,
+                  3,
+                  5,
+                  3,
+                  6
+                ],
+                "both_universal": [
+                  4,
+                  1,
+                  3,
+                  5,
+                  3,
+                  6
+                ],
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "numeric": [
+                  21,
+                  13,
+                  13,
+                  17,
+                  15,
+                  21
+                ],
+                "universal": [
+                  21,
+                  13,
+                  13,
+                  16,
+                  14,
+                  21
+                ]
+              }
+            },
+            "info": {
+              "n": 74,
+              "n_groups": 37,
+              "sha256": "c3e48039cf65332d9e81f9ad5604d70e255089f85ea32c9d0215529d45bd36a9"
+            },
+            "universal_contrasts": {
+              "base": {
+                "deltas": [
+                  0,
+                  3,
+                  -1,
+                  2,
+                  0
+                ],
+                "groups": 37,
+                "losses": 9,
+                "net": 4,
+                "net_pp": 1.0810810810810811,
+                "paired_p": 0.7712502479553223,
+                "wins": 13
+              },
+              "full": {
+                "deltas": [
+                  -5,
+                  -7,
+                  -5,
+                  -4,
+                  -6
+                ],
+                "groups": 37,
+                "losses": 15,
+                "net": -27,
+                "net_pp": -7.297297297297297,
+                "paired_p": 0.019433021545410156,
+                "wins": 7
+              },
+              "language": {
+                "deltas": [
+                  -3,
+                  1,
+                  -3,
+                  -2,
+                  -2
+                ],
+                "groups": 37,
+                "losses": 8,
+                "net": -9,
+                "net_pp": -2.4324324324324325,
+                "paired_p": 0.1953125,
+                "wins": 4
+              },
+              "magnitude": {
+                "deltas": [
+                  -2,
+                  -2,
+                  -4,
+                  -4,
+                  -5
+                ],
+                "groups": 37,
+                "losses": 14,
+                "net": -17,
+                "net_pp": -4.594594594594595,
+                "paired_p": 0.13806724548339844,
+                "wins": 10
+              },
+              "mass": {
+                "deltas": [
+                  0,
+                  1,
+                  -1,
+                  1,
+                  0
+                ],
+                "groups": 37,
+                "losses": 10,
+                "net": 1,
+                "net_pp": 0.2702702702702703,
+                "paired_p": 1.0,
+                "wins": 13
+              }
+            }
+          },
+          "gsm": {
+            "counts": {
+              "base": {
+                "collision": [
+                  1,
+                  1,
+                  0,
+                  3,
+                  3,
+                  1
+                ],
+                "numeric": [
+                  43,
+                  30,
+                  30,
+                  33,
+                  39,
+                  49
+                ],
+                "universal": [
+                  42,
+                  29,
+                  30,
+                  30,
+                  36,
+                  48
+                ]
+              },
+              "full": {
+                "collision": [
+                  1,
+                  3,
+                  1,
+                  4,
+                  7,
+                  3
+                ],
+                "numeric": [
+                  54,
+                  45,
+                  46,
+                  51,
+                  52,
+                  50
+                ],
+                "universal": [
+                  53,
+                  42,
+                  45,
+                  47,
+                  45,
+                  47
+                ]
+              },
+              "invariant": {
+                "collision": [
+                  5,
+                  2,
+                  4,
+                  3,
+                  8,
+                  5
+                ],
+                "numeric": [
+                  45,
+                  42,
+                  39,
+                  42,
+                  44,
+                  41
+                ],
+                "universal": [
+                  40,
+                  40,
+                  35,
+                  39,
+                  36,
+                  36
+                ]
+              },
+              "language": {
+                "collision": [
+                  3,
+                  2,
+                  2,
+                  3,
+                  8,
+                  4
+                ],
+                "numeric": [
+                  45,
+                  38,
+                  42,
+                  41,
+                  45,
+                  43
+                ],
+                "universal": [
+                  42,
+                  36,
+                  40,
+                  38,
+                  37,
+                  39
+                ]
+              },
+              "magnitude": {
+                "collision": [
+                  1,
+                  4,
+                  1,
+                  5,
+                  3,
+                  3
+                ],
+                "numeric": [
+                  49,
+                  43,
+                  44,
+                  46,
+                  53,
+                  42
+                ],
+                "universal": [
+                  48,
+                  39,
+                  43,
+                  41,
+                  50,
+                  39
+                ]
+              },
+              "mass": {
+                "collision": [
+                  1,
+                  1,
+                  0,
+                  3,
+                  3,
+                  0
+                ],
+                "numeric": [
+                  45,
+                  32,
+                  31,
+                  34,
+                  40,
+                  43
+                ],
+                "universal": [
+                  44,
+                  31,
+                  31,
+                  31,
+                  37,
+                  43
+                ]
+              }
+            },
+            "info": {
+              "n": 116,
+              "n_groups": 116,
+              "sha256": "5452a4f1286c29154f52f2d8dc91e37608a6cefeabcb7689eedabdcff2a739fb"
+            },
+            "universal_contrasts": {
+              "base": {
+                "deltas": [
+                  -2,
+                  11,
+                  5,
+                  9,
+                  0
+                ],
+                "groups": 116,
+                "losses": 23,
+                "net": 23,
+                "net_pp": 3.9655172413793105,
+                "paired_p": 0.0767473510340355,
+                "wins": 37
+              },
+              "full": {
+                "deltas": [
+                  -13,
+                  -2,
+                  -10,
+                  -8,
+                  -9
+                ],
+                "groups": 116,
+                "losses": 37,
+                "net": -42,
+                "net_pp": -7.241379310344827,
+                "paired_p": 0.0015988146132865921,
+                "wins": 15
+              },
+              "language": {
+                "deltas": [
+                  -2,
+                  4,
+                  -5,
+                  1,
+                  -1
+                ],
+                "groups": 116,
+                "losses": 17,
+                "net": -3,
+                "net_pp": -0.5172413793103449,
+                "paired_p": 0.7863269806839526,
+                "wins": 16
+              },
+              "magnitude": {
+                "deltas": [
+                  -8,
+                  1,
+                  -8,
+                  -2,
+                  -14
+                ],
+                "groups": 116,
+                "losses": 37,
+                "net": -31,
+                "net_pp": -5.344827586206897,
+                "paired_p": 0.027835924077210472,
+                "wins": 20
+              },
+              "mass": {
+                "deltas": [
+                  -4,
+                  9,
+                  4,
+                  8,
+                  -1
+                ],
+                "groups": 116,
+                "losses": 26,
+                "net": 16,
+                "net_pp": 2.7586206896551726,
+                "paired_p": 0.24033082484222804,
+                "wins": 38
+              }
+            }
+          },
+          "problem understanding": {
+            "counts": {
+              "base": {
+                "both_numeric": [
+                  4,
+                  1,
+                  1,
+                  3,
+                  8,
+                  7
+                ],
+                "both_universal": [
+                  4,
+                  1,
+                  1,
+                  3,
+                  7,
+                  6
+                ],
+                "collision": [
+                  0,
+                  1,
+                  0,
+                  2,
+                  2,
+                  1
+                ],
+                "numeric": [
+                  22,
+                  14,
+                  16,
+                  17,
+                  32,
+                  31
+                ],
+                "universal": [
+                  22,
+                  13,
+                  16,
+                  15,
+                  30,
+                  30
+                ]
+              },
+              "full": {
+                "both_numeric": [
+                  13,
+                  8,
+                  7,
+                  7,
+                  10,
+                  10
+                ],
+                "both_universal": [
+                  12,
+                  8,
+                  6,
+                  7,
+                  6,
+                  8
+                ],
+                "collision": [
+                  1,
+                  0,
+                  1,
+                  3,
+                  4,
+                  4
+                ],
+                "numeric": [
+                  37,
+                  25,
+                  22,
+                  27,
+                  34,
+                  31
+                ],
+                "universal": [
+                  36,
+                  25,
+                  21,
+                  24,
+                  30,
+                  27
+                ]
+              },
+              "invariant": {
+                "both_numeric": [
+                  6,
+                  3,
+                  5,
+                  5,
+                  9,
+                  9
+                ],
+                "both_universal": [
+                  4,
+                  3,
+                  3,
+                  3,
+                  5,
+                  7
+                ],
+                "collision": [
+                  4,
+                  1,
+                  4,
+                  5,
+                  7,
+                  6
+                ],
+                "numeric": [
+                  30,
+                  17,
+                  21,
+                  22,
+                  34,
+                  29
+                ],
+                "universal": [
+                  26,
+                  16,
+                  17,
+                  17,
+                  27,
+                  23
+                ]
+              },
+              "language": {
+                "both_numeric": [
+                  7,
+                  3,
+                  3,
+                  7,
+                  9,
+                  9
+                ],
+                "both_universal": [
+                  6,
+                  3,
+                  2,
+                  6,
+                  6,
+                  7
+                ],
+                "collision": [
+                  2,
+                  1,
+                  3,
+                  4,
+                  7,
+                  6
+                ],
+                "numeric": [
+                  28,
+                  16,
+                  21,
+                  24,
+                  36,
+                  31
+                ],
+                "universal": [
+                  26,
+                  15,
+                  18,
+                  20,
+                  29,
+                  25
+                ]
+              },
+              "magnitude": {
+                "both_numeric": [
+                  8,
+                  4,
+                  2,
+                  5,
+                  9,
+                  6
+                ],
+                "both_universal": [
+                  7,
+                  4,
+                  1,
+                  5,
+                  7,
+                  6
+                ],
+                "collision": [
+                  2,
+                  0,
+                  1,
+                  2,
+                  3,
+                  2
+                ],
+                "numeric": [
+                  32,
+                  20,
+                  21,
+                  21,
+                  36,
+                  22
+                ],
+                "universal": [
+                  30,
+                  20,
+                  20,
+                  19,
+                  33,
+                  20
+                ]
+              },
+              "mass": {
+                "both_numeric": [
+                  4,
+                  3,
+                  1,
+                  3,
+                  8,
+                  7
+                ],
+                "both_universal": [
+                  4,
+                  3,
+                  1,
+                  3,
+                  7,
+                  7
+                ],
+                "collision": [
+                  0,
+                  1,
+                  0,
+                  2,
+                  2,
+                  0
+                ],
+                "numeric": [
+                  24,
+                  15,
+                  15,
+                  17,
+                  31,
+                  28
+                ],
+                "universal": [
+                  24,
+                  14,
+                  15,
+                  15,
+                  29,
+                  28
+                ]
+              }
+            },
+            "info": {
+              "n": 82,
+              "n_groups": 41,
+              "sha256": "b6da3357557380d6de7570053cbe3598512b105e59626bd75606d2e59cc980a3"
+            },
+            "universal_contrasts": {
+              "base": {
+                "deltas": [
+                  4,
+                  3,
+                  1,
+                  2,
+                  -3
+                ],
+                "groups": 41,
+                "losses": 14,
+                "net": 7,
+                "net_pp": 1.7073170731707317,
+                "paired_p": 0.6265343874692917,
+                "wins": 14
+              },
+              "full": {
+                "deltas": [
+                  -10,
+                  -9,
+                  -4,
+                  -7,
+                  -3
+                ],
+                "groups": 41,
+                "losses": 18,
+                "net": -33,
+                "net_pp": -8.048780487804878,
+                "paired_p": 0.006254673004150391,
+                "wins": 6
+              },
+              "language": {
+                "deltas": [
+                  0,
+                  1,
+                  -1,
+                  -3,
+                  -2
+                ],
+                "groups": 41,
+                "losses": 10,
+                "net": -5,
+                "net_pp": -1.2195121951219512,
+                "paired_p": 0.484649658203125,
+                "wins": 7
+              },
+              "magnitude": {
+                "deltas": [
+                  -4,
+                  -4,
+                  -3,
+                  -2,
+                  -6
+                ],
+                "groups": 41,
+                "losses": 19,
+                "net": -19,
+                "net_pp": -4.634146341463414,
+                "paired_p": 0.14985797554254532,
+                "wins": 9
+              },
+              "mass": {
+                "deltas": [
+                  2,
+                  2,
+                  2,
+                  2,
+                  -2
+                ],
+                "groups": 41,
+                "losses": 14,
+                "net": 6,
+                "net_pp": 1.4634146341463414,
+                "paired_p": 0.6810067445039749,
+                "wins": 14
+              }
+            }
+          },
+          "svamp": {
+            "counts": {
+              "base": {
+                "collision": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  23,
+                  24,
+                  33,
+                  31,
+                  29,
+                  30
+                ],
+                "universal": [
+                  22,
+                  24,
+                  33,
+                  31,
+                  29,
+                  30
+                ]
+              },
+              "full": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  33,
+                  34,
+                  32,
+                  30,
+                  32,
+                  33
+                ],
+                "universal": [
+                  33,
+                  34,
+                  32,
+                  30,
+                  32,
+                  33
+                ]
+              },
+              "invariant": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  22,
+                  30,
+                  37,
+                  30,
+                  29,
+                  33
+                ],
+                "universal": [
+                  22,
+                  30,
+                  37,
+                  30,
+                  29,
+                  33
+                ]
+              },
+              "language": {
+                "collision": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  25,
+                  29,
+                  40,
+                  31,
+                  31,
+                  36
+                ],
+                "universal": [
+                  24,
+                  29,
+                  40,
+                  31,
+                  31,
+                  36
+                ]
+              },
+              "magnitude": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  26,
+                  29,
+                  30,
+                  27,
+                  27,
+                  29
+                ],
+                "universal": [
+                  26,
+                  29,
+                  30,
+                  27,
+                  27,
+                  29
+                ]
+              },
+              "mass": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  23,
+                  23,
+                  33,
+                  32,
+                  29,
+                  35
+                ],
+                "universal": [
+                  23,
+                  23,
+                  33,
+                  32,
+                  29,
+                  35
+                ]
+              }
+            },
+            "info": {
+              "n": 94,
+              "n_groups": 94,
+              "sha256": "ddcc601e6698dd34d1bcc6b29ff1501086f39d1b7cb5577e96784955b3e72563"
+            },
+            "universal_contrasts": {
+              "base": {
+                "deltas": [
+                  0,
+                  6,
+                  4,
+                  -1,
+                  0
+                ],
+                "groups": 94,
+                "losses": 19,
+                "net": 9,
+                "net_pp": 1.9148936170212767,
+                "paired_p": 0.45231328418373096,
+                "wins": 26
+              },
+              "full": {
+                "deltas": [
+                  -11,
+                  -4,
+                  5,
+                  0,
+                  -3
+                ],
+                "groups": 94,
+                "losses": 25,
+                "net": -13,
+                "net_pp": -2.765957446808511,
+                "paired_p": 0.29833485197161735,
+                "wins": 19
+              },
+              "language": {
+                "deltas": [
+                  -2,
+                  1,
+                  -3,
+                  -1,
+                  -2
+                ],
+                "groups": 94,
+                "losses": 19,
+                "net": -7,
+                "net_pp": -1.4893617021276595,
+                "paired_p": 0.455106807872653,
+                "wins": 13
+              },
+              "magnitude": {
+                "deltas": [
+                  -4,
+                  1,
+                  7,
+                  3,
+                  2
+                ],
+                "groups": 94,
+                "losses": 20,
+                "net": 9,
+                "net_pp": 1.9148936170212767,
+                "paired_p": 0.4724415998337008,
+                "wins": 26
+              },
+              "mass": {
+                "deltas": [
+                  -1,
+                  7,
+                  4,
+                  -2,
+                  0
+                ],
+                "groups": 94,
+                "losses": 19,
+                "net": 8,
+                "net_pp": 1.702127659574468,
+                "paired_p": 0.5201157785899113,
+                "wins": 25
+              }
+            }
+          }
+        },
+        "raw_numeric_contrasts": {
+          "base": {
+            "deltas": [
+              9,
+              14,
+              11,
+              2,
+              6
+            ],
+            "groups": 752,
+            "losses": 54,
+            "net": 42,
+            "net_pp": 1.1170212765957446,
+            "paired_p": 0.017777758019757086,
+            "wins": 79
+          },
+          "full": {
+            "deltas": [
+              -14,
+              -3,
+              -7,
+              -15,
+              -17
+            ],
+            "groups": 752,
+            "losses": 78,
+            "net": -56,
+            "net_pp": -1.4893617021276595,
+            "paired_p": 0.0017383851626261064,
+            "wins": 48
+          },
+          "language": {
+            "deltas": [
+              -1,
+              6,
+              -4,
+              -3,
+              -4
+            ],
+            "groups": 752,
+            "losses": 40,
+            "net": -6,
+            "net_pp": -0.1595744680851064,
+            "paired_p": 0.6496612753268319,
+            "wins": 37
+          },
+          "magnitude": {
+            "deltas": [
+              -3,
+              -2,
+              -11,
+              -2,
+              -22
+            ],
+            "groups": 752,
+            "losses": 72,
+            "net": -40,
+            "net_pp": -1.0638297872340425,
+            "paired_p": 0.04601383651940843,
+            "wins": 52
+          },
+          "mass": {
+            "deltas": [
+              10,
+              10,
+              10,
+              1,
+              4
+            ],
+            "groups": 752,
+            "losses": 54,
+            "net": 35,
+            "net_pp": 0.9308510638297872,
+            "paired_p": 0.05346494104814278,
+            "wins": 79
+          }
+        }
+      },
+      "mean_trace": {
+        "benchmarks": {
+          "asdiv": {
+            "counts": {
+              "base": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  72,
+                  53,
+                  60,
+                  66,
+                  54,
+                  84
+                ],
+                "universal": [
+                  72,
+                  53,
+                  60,
+                  66,
+                  54,
+                  84
+                ]
+              },
+              "full": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "numeric": [
+                  67,
+                  64,
+                  76,
+                  72,
+                  66,
+                  58
+                ],
+                "universal": [
+                  67,
+                  64,
+                  76,
+                  72,
+                  65,
+                  58
+                ]
+              },
+              "invariant": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  63,
+                  63,
+                  63,
+                  67,
+                  69,
+                  64
+                ],
+                "universal": [
+                  63,
+                  63,
+                  63,
+                  67,
+                  69,
+                  64
+                ]
+              },
+              "language": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  63,
+                  52,
+                  61,
+                  56,
+                  54,
+                  59
+                ],
+                "universal": [
+                  63,
+                  52,
+                  61,
+                  56,
+                  54,
+                  59
+                ]
+              },
+              "magnitude": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  60,
+                  63,
+                  70,
+                  75,
+                  55,
+                  60
+                ],
+                "universal": [
+                  60,
+                  63,
+                  70,
+                  75,
+                  55,
+                  60
+                ]
+              },
+              "mass": {
+                "collision": [
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  71,
+                  57,
+                  61,
+                  64,
+                  54,
+                  82
+                ],
+                "universal": [
+                  71,
+                  56,
+                  61,
+                  64,
+                  54,
+                  82
+                ]
+              }
+            },
+            "info": {
+              "n": 180,
+              "n_groups": 180,
+              "sha256": "1daab06cad1a881407eaa21b9098df6ec749e0ab0ed01cac07bd3c5269274ab4"
+            },
+            "universal_contrasts": {
+              "base": {
+                "deltas": [
+                  -9,
+                  10,
+                  3,
+                  1,
+                  15
+                ],
+                "groups": 180,
+                "losses": 44,
+                "net": 20,
+                "net_pp": 2.2222222222222223,
+                "paired_p": 0.22101951764397718,
+                "wins": 50
+              },
+              "full": {
+                "deltas": [
+                  -4,
+                  -1,
+                  -13,
+                  -5,
+                  4
+                ],
+                "groups": 180,
+                "losses": 51,
+                "net": -19,
+                "net_pp": -2.111111111111111,
+                "paired_p": 0.2338701034341251,
+                "wins": 36
+              },
+              "language": {
+                "deltas": [
+                  0,
+                  11,
+                  2,
+                  11,
+                  15
+                ],
+                "groups": 180,
+                "losses": 25,
+                "net": 39,
+                "net_pp": 4.333333333333333,
+                "paired_p": 0.0011746581215146344,
+                "wins": 48
+              },
+              "magnitude": {
+                "deltas": [
+                  3,
+                  0,
+                  -7,
+                  -8,
+                  14
+                ],
+                "groups": 180,
+                "losses": 44,
+                "net": 2,
+                "net_pp": 0.2222222222222222,
+                "paired_p": 0.9488322311631856,
+                "wins": 40
+              },
+              "mass": {
+                "deltas": [
+                  -8,
+                  7,
+                  2,
+                  3,
+                  15
+                ],
+                "groups": 180,
+                "losses": 46,
+                "net": 19,
+                "net_pp": 2.111111111111111,
+                "paired_p": 0.24925411889009563,
+                "wins": 52
+              }
+            }
+          },
+          "cogcomp": {
+            "counts": {
+              "base": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "numeric": [
+                  34,
+                  33,
+                  41,
+                  50,
+                  45,
+                  53
+                ],
+                "universal": [
+                  34,
+                  33,
+                  41,
+                  49,
+                  44,
+                  53
+                ]
+              },
+              "full": {
+                "collision": [
+                  2,
+                  2,
+                  1,
+                  0,
+                  2,
+                  0
+                ],
+                "numeric": [
+                  33,
+                  48,
+                  44,
+                  47,
+                  50,
+                  43
+                ],
+                "universal": [
+                  31,
+                  46,
+                  43,
+                  47,
+                  48,
+                  43
+                ]
+              },
+              "invariant": {
+                "collision": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "numeric": [
+                  37,
+                  39,
+                  40,
+                  38,
+                  48,
+                  40
+                ],
+                "universal": [
+                  36,
+                  39,
+                  39,
+                  38,
+                  47,
+                  40
+                ]
+              },
+              "language": {
+                "collision": [
+                  2,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "numeric": [
+                  35,
+                  39,
+                  42,
+                  41,
+                  46,
+                  46
+                ],
+                "universal": [
+                  33,
+                  39,
+                  41,
+                  41,
+                  45,
+                  46
+                ]
+              },
+              "magnitude": {
+                "collision": [
+                  1,
+                  1,
+                  1,
+                  2,
+                  2,
+                  1
+                ],
+                "numeric": [
+                  34,
+                  50,
+                  43,
+                  52,
+                  48,
+                  43
+                ],
+                "universal": [
+                  33,
+                  49,
+                  42,
+                  50,
+                  46,
+                  42
+                ]
+              },
+              "mass": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0
+                ],
+                "numeric": [
+                  36,
+                  34,
+                  42,
+                  47,
+                  42,
+                  55
+                ],
+                "universal": [
+                  36,
+                  34,
+                  42,
+                  46,
+                  41,
+                  55
+                ]
+              }
+            },
+            "info": {
+              "n": 189,
+              "n_groups": 189,
+              "sha256": "a373017594a7d555974d9fc72f3a98361ea481f9dcd85f4beedff0679023a7cc"
+            },
+            "universal_contrasts": {
+              "base": {
+                "deltas": [
+                  2,
+                  6,
+                  -2,
+                  -11,
+                  3
+                ],
+                "groups": 189,
+                "losses": 37,
+                "net": -2,
+                "net_pp": -0.21164021164021163,
+                "paired_p": 0.9339995702789315,
+                "wins": 33
+              },
+              "full": {
+                "deltas": [
+                  5,
+                  -7,
+                  -4,
+                  -9,
+                  -1
+                ],
+                "groups": 189,
+                "losses": 34,
+                "net": -16,
+                "net_pp": -1.693121693121693,
+                "paired_p": 0.33968851240453624,
+                "wins": 35
+              },
+              "language": {
+                "deltas": [
+                  3,
+                  0,
+                  -2,
+                  -3,
+                  2
+                ],
+                "groups": 189,
+                "losses": 21,
+                "net": 0,
+                "net_pp": 0.0,
+                "paired_p": 1.0,
+                "wins": 21
+              },
+              "magnitude": {
+                "deltas": [
+                  3,
+                  -10,
+                  -3,
+                  -12,
+                  1
+                ],
+                "groups": 189,
+                "losses": 40,
+                "net": -21,
+                "net_pp": -2.2222222222222223,
+                "paired_p": 0.1969398422085129,
+                "wins": 37
+              },
+              "mass": {
+                "deltas": [
+                  0,
+                  5,
+                  -3,
+                  -8,
+                  6
+                ],
+                "groups": 189,
+                "losses": 38,
+                "net": 0,
+                "net_pp": 0.0,
+                "paired_p": 1.0,
+                "wins": 34
+              }
+            }
+          },
+          "distraction insertion": {
+            "counts": {
+              "base": {
+                "both_numeric": [
+                  0,
+                  0,
+                  3,
+                  4,
+                  1,
+                  3
+                ],
+                "both_universal": [
+                  0,
+                  0,
+                  3,
+                  4,
+                  1,
+                  3
+                ],
+                "collision": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "numeric": [
+                  13,
+                  9,
+                  16,
+                  15,
+                  15,
+                  20
+                ],
+                "universal": [
+                  13,
+                  9,
+                  15,
+                  15,
+                  14,
+                  20
+                ]
+              },
+              "full": {
+                "both_numeric": [
+                  2,
+                  5,
+                  4,
+                  3,
+                  2,
+                  4
+                ],
+                "both_universal": [
+                  2,
+                  5,
+                  4,
+                  3,
+                  2,
+                  4
+                ],
+                "collision": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  22,
+                  22,
+                  22,
+                  17,
+                  14,
+                  19
+                ],
+                "universal": [
+                  22,
+                  22,
+                  21,
+                  17,
+                  14,
+                  19
+                ]
+              },
+              "invariant": {
+                "both_numeric": [
+                  1,
+                  4,
+                  3,
+                  3,
+                  2,
+                  4
+                ],
+                "both_universal": [
+                  1,
+                  4,
+                  2,
+                  3,
+                  2,
+                  3
+                ],
+                "collision": [
+                  1,
+                  1,
+                  3,
+                  1,
+                  1,
+                  2
+                ],
+                "numeric": [
+                  15,
+                  16,
+                  18,
+                  18,
+                  14,
+                  16
+                ],
+                "universal": [
+                  14,
+                  15,
+                  15,
+                  17,
+                  13,
+                  14
+                ]
+              },
+              "language": {
+                "both_numeric": [
+                  2,
+                  3,
+                  4,
+                  4,
+                  2,
+                  5
+                ],
+                "both_universal": [
+                  2,
+                  3,
+                  4,
+                  4,
+                  2,
+                  5
+                ],
+                "collision": [
+                  1,
+                  1,
+                  2,
+                  1,
+                  1,
+                  1
+                ],
+                "numeric": [
+                  17,
+                  15,
+                  19,
+                  17,
+                  14,
+                  20
+                ],
+                "universal": [
+                  16,
+                  14,
+                  17,
+                  16,
+                  13,
+                  19
+                ]
+              },
+              "magnitude": {
+                "both_numeric": [
+                  2,
+                  1,
+                  4,
+                  4,
+                  1,
+                  4
+                ],
+                "both_universal": [
+                  2,
+                  1,
+                  4,
+                  4,
+                  1,
+                  4
+                ],
+                "collision": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  17,
+                  16,
+                  18,
+                  16,
+                  11,
+                  15
+                ],
+                "universal": [
+                  17,
+                  16,
+                  17,
+                  16,
+                  11,
+                  15
+                ]
+              },
+              "mass": {
+                "both_numeric": [
+                  0,
+                  0,
+                  4,
+                  4,
+                  1,
+                  2
+                ],
+                "both_universal": [
+                  0,
+                  0,
+                  4,
+                  4,
+                  1,
+                  2
+                ],
+                "collision": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "numeric": [
+                  13,
+                  9,
+                  17,
+                  15,
+                  15,
+                  16
+                ],
+                "universal": [
+                  13,
+                  9,
+                  16,
+                  15,
+                  14,
+                  16
+                ]
+              }
+            },
+            "info": {
+              "n": 74,
+              "n_groups": 37,
+              "sha256": "c3e48039cf65332d9e81f9ad5604d70e255089f85ea32c9d0215529d45bd36a9"
+            },
+            "universal_contrasts": {
+              "base": {
+                "deltas": [
+                  1,
+                  6,
+                  0,
+                  2,
+                  -1
+                ],
+                "groups": 37,
+                "losses": 12,
+                "net": 8,
+                "net_pp": 2.1621621621621623,
+                "paired_p": 0.5114506483078003,
+                "wins": 15
+              },
+              "full": {
+                "deltas": [
+                  -8,
+                  -7,
+                  -6,
+                  0,
+                  -1
+                ],
+                "groups": 37,
+                "losses": 15,
+                "net": -22,
+                "net_pp": -5.945945945945946,
+                "paired_p": 0.05343914031982422,
+                "wins": 6
+              },
+              "language": {
+                "deltas": [
+                  -2,
+                  1,
+                  -2,
+                  1,
+                  0
+                ],
+                "groups": 37,
+                "losses": 10,
+                "net": -2,
+                "net_pp": -0.5405405405405406,
+                "paired_p": 0.89068603515625,
+                "wins": 7
+              },
+              "magnitude": {
+                "deltas": [
+                  -3,
+                  -1,
+                  -2,
+                  1,
+                  2
+                ],
+                "groups": 37,
+                "losses": 13,
+                "net": -3,
+                "net_pp": -0.8108108108108109,
+                "paired_p": 0.8653500080108643,
+                "wins": 13
+              },
+              "mass": {
+                "deltas": [
+                  1,
+                  6,
+                  -1,
+                  2,
+                  -1
+                ],
+                "groups": 37,
+                "losses": 12,
+                "net": 7,
+                "net_pp": 1.8918918918918919,
+                "paired_p": 0.5688302516937256,
+                "wins": 15
+              }
+            }
+          },
+          "gsm": {
+            "counts": {
+              "base": {
+                "collision": [
+                  2,
+                  0,
+                  1,
+                  0,
+                  2,
+                  0
+                ],
+                "numeric": [
+                  36,
+                  38,
+                  31,
+                  32,
+                  36,
+                  46
+                ],
+                "universal": [
+                  34,
+                  38,
+                  30,
+                  32,
+                  34,
+                  46
+                ]
+              },
+              "full": {
+                "collision": [
+                  3,
+                  1,
+                  6,
+                  3,
+                  1,
+                  5
+                ],
+                "numeric": [
+                  54,
+                  53,
+                  57,
+                  52,
+                  48,
+                  55
+                ],
+                "universal": [
+                  51,
+                  52,
+                  51,
+                  49,
+                  47,
+                  50
+                ]
+              },
+              "invariant": {
+                "collision": [
+                  6,
+                  1,
+                  8,
+                  5,
+                  5,
+                  7
+                ],
+                "numeric": [
+                  43,
+                  37,
+                  49,
+                  45,
+                  42,
+                  39
+                ],
+                "universal": [
+                  37,
+                  36,
+                  41,
+                  40,
+                  37,
+                  32
+                ]
+              },
+              "language": {
+                "collision": [
+                  5,
+                  1,
+                  4,
+                  4,
+                  4,
+                  3
+                ],
+                "numeric": [
+                  45,
+                  42,
+                  42,
+                  38,
+                  40,
+                  37
+                ],
+                "universal": [
+                  40,
+                  41,
+                  38,
+                  34,
+                  36,
+                  34
+                ]
+              },
+              "magnitude": {
+                "collision": [
+                  2,
+                  1,
+                  6,
+                  2,
+                  2,
+                  2
+                ],
+                "numeric": [
+                  47,
+                  50,
+                  53,
+                  40,
+                  48,
+                  48
+                ],
+                "universal": [
+                  45,
+                  49,
+                  47,
+                  38,
+                  46,
+                  46
+                ]
+              },
+              "mass": {
+                "collision": [
+                  2,
+                  0,
+                  1,
+                  0,
+                  2,
+                  0
+                ],
+                "numeric": [
+                  36,
+                  37,
+                  32,
+                  34,
+                  38,
+                  44
+                ],
+                "universal": [
+                  34,
+                  37,
+                  31,
+                  34,
+                  36,
+                  44
+                ]
+              }
+            },
+            "info": {
+              "n": 116,
+              "n_groups": 116,
+              "sha256": "5452a4f1286c29154f52f2d8dc91e37608a6cefeabcb7689eedabdcff2a739fb"
+            },
+            "universal_contrasts": {
+              "base": {
+                "deltas": [
+                  3,
+                  -2,
+                  11,
+                  8,
+                  3
+                ],
+                "groups": 116,
+                "losses": 27,
+                "net": 23,
+                "net_pp": 3.9655172413793105,
+                "paired_p": 0.12298480418614856,
+                "wins": 38
+              },
+              "full": {
+                "deltas": [
+                  -14,
+                  -16,
+                  -10,
+                  -9,
+                  -10
+                ],
+                "groups": 116,
+                "losses": 45,
+                "net": -59,
+                "net_pp": -10.172413793103448,
+                "paired_p": 2.9980510563576424e-06,
+                "wins": 12
+              },
+              "language": {
+                "deltas": [
+                  -3,
+                  -5,
+                  3,
+                  6,
+                  1
+                ],
+                "groups": 116,
+                "losses": 21,
+                "net": 2,
+                "net_pp": 0.3448275862068966,
+                "paired_p": 0.9210714362270664,
+                "wins": 18
+              },
+              "magnitude": {
+                "deltas": [
+                  -8,
+                  -13,
+                  -6,
+                  2,
+                  -9
+                ],
+                "groups": 116,
+                "losses": 42,
+                "net": -34,
+                "net_pp": -5.862068965517241,
+                "paired_p": 0.011395537849013336,
+                "wins": 20
+              },
+              "mass": {
+                "deltas": [
+                  3,
+                  -1,
+                  10,
+                  6,
+                  1
+                ],
+                "groups": 116,
+                "losses": 27,
+                "net": 19,
+                "net_pp": 3.2758620689655173,
+                "paired_p": 0.19669030404692178,
+                "wins": 36
+              }
+            }
+          },
+          "problem understanding": {
+            "counts": {
+              "base": {
+                "both_numeric": [
+                  3,
+                  0,
+                  9,
+                  7,
+                  5,
+                  8
+                ],
+                "both_universal": [
+                  3,
+                  0,
+                  8,
+                  7,
+                  4,
+                  8
+                ],
+                "collision": [
+                  0,
+                  0,
+                  2,
+                  1,
+                  2,
+                  0
+                ],
+                "numeric": [
+                  17,
+                  16,
+                  27,
+                  25,
+                  27,
+                  31
+                ],
+                "universal": [
+                  17,
+                  16,
+                  25,
+                  24,
+                  25,
+                  31
+                ]
+              },
+              "full": {
+                "both_numeric": [
+                  9,
+                  7,
+                  12,
+                  6,
+                  8,
+                  10
+                ],
+                "both_universal": [
+                  9,
+                  7,
+                  11,
+                  4,
+                  7,
+                  8
+                ],
+                "collision": [
+                  0,
+                  1,
+                  2,
+                  4,
+                  2,
+                  3
+                ],
+                "numeric": [
+                  29,
+                  27,
+                  34,
+                  27,
+                  31,
+                  28
+                ],
+                "universal": [
+                  29,
+                  26,
+                  32,
+                  23,
+                  29,
+                  25
+                ]
+              },
+              "invariant": {
+                "both_numeric": [
+                  4,
+                  3,
+                  8,
+                  6,
+                  7,
+                  10
+                ],
+                "both_universal": [
+                  2,
+                  2,
+                  5,
+                  4,
+                  5,
+                  6
+                ],
+                "collision": [
+                  3,
+                  2,
+                  6,
+                  6,
+                  6,
+                  8
+                ],
+                "numeric": [
+                  18,
+                  19,
+                  29,
+                  26,
+                  29,
+                  27
+                ],
+                "universal": [
+                  15,
+                  17,
+                  23,
+                  20,
+                  23,
+                  19
+                ]
+              },
+              "language": {
+                "both_numeric": [
+                  4,
+                  3,
+                  11,
+                  6,
+                  6,
+                  11
+                ],
+                "both_universal": [
+                  3,
+                  2,
+                  9,
+                  4,
+                  4,
+                  7
+                ],
+                "collision": [
+                  2,
+                  2,
+                  5,
+                  6,
+                  6,
+                  7
+                ],
+                "numeric": [
+                  20,
+                  24,
+                  33,
+                  24,
+                  27,
+                  30
+                ],
+                "universal": [
+                  18,
+                  22,
+                  28,
+                  18,
+                  21,
+                  23
+                ]
+              },
+              "magnitude": {
+                "both_numeric": [
+                  8,
+                  1,
+                  10,
+                  4,
+                  6,
+                  8
+                ],
+                "both_universal": [
+                  8,
+                  1,
+                  10,
+                  3,
+                  6,
+                  8
+                ],
+                "collision": [
+                  0,
+                  1,
+                  1,
+                  2,
+                  1,
+                  0
+                ],
+                "numeric": [
+                  25,
+                  18,
+                  30,
+                  18,
+                  27,
+                  22
+                ],
+                "universal": [
+                  25,
+                  17,
+                  29,
+                  16,
+                  26,
+                  22
+                ]
+              },
+              "mass": {
+                "both_numeric": [
+                  3,
+                  0,
+                  9,
+                  7,
+                  5,
+                  7
+                ],
+                "both_universal": [
+                  3,
+                  0,
+                  8,
+                  7,
+                  4,
+                  7
+                ],
+                "collision": [
+                  0,
+                  0,
+                  2,
+                  1,
+                  2,
+                  0
+                ],
+                "numeric": [
+                  17,
+                  16,
+                  27,
+                  26,
+                  27,
+                  26
+                ],
+                "universal": [
+                  17,
+                  16,
+                  25,
+                  25,
+                  25,
+                  26
+                ]
+              }
+            },
+            "info": {
+              "n": 82,
+              "n_groups": 41,
+              "sha256": "b6da3357557380d6de7570053cbe3598512b105e59626bd75606d2e59cc980a3"
+            },
+            "universal_contrasts": {
+              "base": {
+                "deltas": [
+                  -2,
+                  1,
+                  -2,
+                  -4,
+                  -2
+                ],
+                "groups": 41,
+                "losses": 17,
+                "net": -9,
+                "net_pp": -2.1951219512195124,
+                "paired_p": 0.5215013871202245,
+                "wins": 17
+              },
+              "full": {
+                "deltas": [
+                  -14,
+                  -9,
+                  -9,
+                  -3,
+                  -6
+                ],
+                "groups": 41,
+                "losses": 20,
+                "net": -41,
+                "net_pp": -10.0,
+                "paired_p": 0.006126701831817627,
+                "wins": 7
+              },
+              "language": {
+                "deltas": [
+                  -3,
+                  -5,
+                  -5,
+                  2,
+                  2
+                ],
+                "groups": 41,
+                "losses": 10,
+                "net": -9,
+                "net_pp": -2.1951219512195124,
+                "paired_p": 0.23583984375,
+                "wins": 4
+              },
+              "magnitude": {
+                "deltas": [
+                  -10,
+                  0,
+                  -6,
+                  4,
+                  -3
+                ],
+                "groups": 41,
+                "losses": 20,
+                "net": -15,
+                "net_pp": -3.658536585365854,
+                "paired_p": 0.36588853772263974,
+                "wins": 14
+              },
+              "mass": {
+                "deltas": [
+                  -2,
+                  1,
+                  -2,
+                  -5,
+                  -2
+                ],
+                "groups": 41,
+                "losses": 17,
+                "net": -10,
+                "net_pp": -2.4390243902439024,
+                "paired_p": 0.47442656953353435,
+                "wins": 17
+              }
+            }
+          },
+          "svamp": {
+            "counts": {
+              "base": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  22,
+                  24,
+                  20,
+                  24,
+                  26,
+                  30
+                ],
+                "universal": [
+                  22,
+                  24,
+                  20,
+                  24,
+                  26,
+                  30
+                ]
+              },
+              "full": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  32,
+                  25,
+                  24,
+                  21,
+                  30,
+                  25
+                ],
+                "universal": [
+                  32,
+                  25,
+                  24,
+                  21,
+                  30,
+                  25
+                ]
+              },
+              "invariant": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  34,
+                  22,
+                  26,
+                  27,
+                  32,
+                  27
+                ],
+                "universal": [
+                  34,
+                  22,
+                  26,
+                  27,
+                  32,
+                  27
+                ]
+              },
+              "language": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  33,
+                  20,
+                  25,
+                  25,
+                  30,
+                  34
+                ],
+                "universal": [
+                  33,
+                  20,
+                  25,
+                  25,
+                  30,
+                  34
+                ]
+              },
+              "magnitude": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  33,
+                  23,
+                  19,
+                  25,
+                  23,
+                  24
+                ],
+                "universal": [
+                  33,
+                  23,
+                  19,
+                  25,
+                  23,
+                  24
+                ]
+              },
+              "mass": {
+                "collision": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "numeric": [
+                  22,
+                  24,
+                  19,
+                  24,
+                  27,
+                  33
+                ],
+                "universal": [
+                  22,
+                  24,
+                  19,
+                  24,
+                  27,
+                  33
+                ]
+              }
+            },
+            "info": {
+              "n": 94,
+              "n_groups": 94,
+              "sha256": "ddcc601e6698dd34d1bcc6b29ff1501086f39d1b7cb5577e96784955b3e72563"
+            },
+            "universal_contrasts": {
+              "base": {
+                "deltas": [
+                  12,
+                  -2,
+                  6,
+                  3,
+                  6
+                ],
+                "groups": 94,
+                "losses": 18,
+                "net": 25,
+                "net_pp": 5.319148936170213,
+                "paired_p": 0.05614088541022966,
+                "wins": 28
+              },
+              "full": {
+                "deltas": [
+                  2,
+                  -3,
+                  2,
+                  6,
+                  2
+                ],
+                "groups": 94,
+                "losses": 18,
+                "net": 9,
+                "net_pp": 1.9148936170212767,
+                "paired_p": 0.39612394469440915,
+                "wins": 21
+              },
+              "language": {
+                "deltas": [
+                  1,
+                  2,
+                  1,
+                  2,
+                  2
+                ],
+                "groups": 94,
+                "losses": 9,
+                "net": 8,
+                "net_pp": 1.702127659574468,
+                "paired_p": 0.3053014874458313,
+                "wins": 16
+              },
+              "magnitude": {
+                "deltas": [
+                  1,
+                  -1,
+                  7,
+                  2,
+                  9
+                ],
+                "groups": 94,
+                "losses": 17,
+                "net": 18,
+                "net_pp": 3.8297872340425534,
+                "paired_p": 0.09852509319262026,
+                "wins": 24
+              },
+              "mass": {
+                "deltas": [
+                  12,
+                  -2,
+                  7,
+                  3,
+                  5
+                ],
+                "groups": 94,
+                "losses": 18,
+                "net": 25,
+                "net_pp": 5.319148936170213,
+                "paired_p": 0.05614088541022966,
+                "wins": 28
+              }
+            }
+          }
+        },
+        "raw_numeric_contrasts": {
+          "base": {
+            "deltas": [
+              9,
+              -6,
+              11,
+              8,
+              3
+            ],
+            "groups": 752,
+            "losses": 65,
+            "net": 25,
+            "net_pp": 0.6648936170212766,
+            "paired_p": 0.21477309804247488,
+            "wins": 72
+          },
+          "full": {
+            "deltas": [
+              -20,
+              -28,
+              -13,
+              -13,
+              -14
+            ],
+            "groups": 752,
+            "losses": 83,
+            "net": -88,
+            "net_pp": -2.3404255319148937,
+            "paired_p": 2.0286296606612803e-06,
+            "wins": 36
+          },
+          "language": {
+            "deltas": [
+              -5,
+              -8,
+              2,
+              9,
+              -1
+            ],
+            "groups": 752,
+            "losses": 48,
+            "net": -3,
+            "net_pp": -0.0797872340425532,
+            "paired_p": 0.8823118636989966,
+            "wins": 43
+          },
+          "magnitude": {
+            "deltas": [
+              -9,
+              -21,
+              -18,
+              2,
+              -15
+            ],
+            "groups": 752,
+            "losses": 93,
+            "net": -61,
+            "net_pp": -1.622340425531915,
+            "paired_p": 0.0019563804235951604,
+            "wins": 51
+          },
+          "mass": {
+            "deltas": [
+              10,
+              -5,
+              10,
+              6,
+              1
+            ],
+            "groups": 752,
+            "losses": 66,
+            "net": 22,
+            "net_pp": 0.5851063829787234,
+            "paired_p": 0.2799479029089604,
+            "wins": 69
+          }
+        }
+      }
+    },
+    "training": {
+      "admitted": true,
+      "byfold": [
+        8,
+        14,
+        7
+      ],
+      "note": "Same nested source protocol and top-eight classes. No numeral or output magnitude enters the score beyond fixed exact arithmetic eligibility mask. Require +20 exact functions vs base, +10 vs mass, positive in two outer folds before evaluating transfer.",
+      "totals": {
+        "base": {
+          "answer": 151,
+          "collision": 10,
+          "n": 597,
+          "universal": 141
+        },
+        "invariant": {
+          "answer": 188,
+          "collision": 18,
+          "n": 597,
+          "universal": 170
+        },
+        "language": {
+          "answer": 181,
+          "collision": 17,
+          "n": 597,
+          "universal": 164
+        },
+        "mass": {
+          "answer": 154,
+          "collision": 9,
+          "n": 597,
+          "universal": 145
+        }
+      }
+    }
+  },
+  "magnitude_stress": {
+    "note": "Exactly three distinct positive physical slots, same masked words and same reference program, new values disjoint from original, preserve full 144-entry signed legality and nonnegative-final masks. Deterministic selection before model calls. Mathematical DAG robustness, not new natural-language accuracy. Per-seed rows are repeats.",
+    "panels": {
+      "asdiv": {
+        "candidate": 180,
+        "matched": 161,
+        "result": {
+          "mean_domain": {
+            "base/ensemble": {
+              "after": 77,
+              "before": 77,
+              "both": 77,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 161
+            },
+            "base/seeds": {
+              "after": 271,
+              "before": 271,
+              "both": 271,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 805
+            },
+            "full/ensemble": {
+              "after": 65,
+              "before": 66,
+              "both": 58,
+              "changed_function": 36,
+              "changed_path": 36,
+              "harmed": 8,
+              "helped": 7,
+              "n": 161
+            },
+            "full/seeds": {
+              "after": 304,
+              "before": 332,
+              "both": 283,
+              "changed_function": 182,
+              "changed_path": 182,
+              "harmed": 49,
+              "helped": 21,
+              "n": 805
+            },
+            "magnitude/ensemble": {
+              "after": 65,
+              "before": 61,
+              "both": 53,
+              "changed_function": 46,
+              "changed_path": 46,
+              "harmed": 8,
+              "helped": 12,
+              "n": 161
+            },
+            "magnitude/seeds": {
+              "after": 286,
+              "before": 303,
+              "both": 258,
+              "changed_function": 196,
+              "changed_path": 196,
+              "harmed": 45,
+              "helped": 28,
+              "n": 805
+            },
+            "mass/ensemble": {
+              "after": 77,
+              "before": 77,
+              "both": 77,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 161
+            },
+            "mass/seeds": {
+              "after": 275,
+              "before": 275,
+              "both": 275,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 805
+            }
+          },
+          "mean_trace": {
+            "base/ensemble": {
+              "after": 78,
+              "before": 78,
+              "both": 78,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 161
+            },
+            "base/seeds": {
+              "after": 283,
+              "before": 283,
+              "both": 283,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 805
+            },
+            "full/ensemble": {
+              "after": 55,
+              "before": 55,
+              "both": 47,
+              "changed_function": 45,
+              "changed_path": 45,
+              "harmed": 8,
+              "helped": 8,
+              "n": 161
+            },
+            "full/seeds": {
+              "after": 297,
+              "before": 323,
+              "both": 264,
+              "changed_function": 209,
+              "changed_path": 209,
+              "harmed": 59,
+              "helped": 33,
+              "n": 805
+            },
+            "magnitude/ensemble": {
+              "after": 56,
+              "before": 58,
+              "both": 50,
+              "changed_function": 41,
+              "changed_path": 41,
+              "harmed": 8,
+              "helped": 6,
+              "n": 161
+            },
+            "magnitude/seeds": {
+              "after": 284,
+              "before": 308,
+              "both": 256,
+              "changed_function": 204,
+              "changed_path": 204,
+              "harmed": 52,
+              "helped": 28,
+              "n": 805
+            },
+            "mass/ensemble": {
+              "after": 76,
+              "before": 76,
+              "both": 76,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 161
+            },
+            "mass/seeds": {
+              "after": 284,
+              "before": 284,
+              "both": 284,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 805
+            }
+          }
+        }
+      },
+      "cogcomp": {
+        "candidate": 163,
+        "matched": 150,
+        "result": {
+          "mean_domain": {
+            "base/ensemble": {
+              "after": 58,
+              "before": 58,
+              "both": 58,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 150
+            },
+            "base/seeds": {
+              "after": 196,
+              "before": 196,
+              "both": 196,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 750
+            },
+            "full/ensemble": {
+              "after": 37,
+              "before": 34,
+              "both": 27,
+              "changed_function": 47,
+              "changed_path": 47,
+              "harmed": 7,
+              "helped": 10,
+              "n": 150
+            },
+            "full/seeds": {
+              "after": 203,
+              "before": 186,
+              "both": 147,
+              "changed_function": 231,
+              "changed_path": 231,
+              "harmed": 39,
+              "helped": 56,
+              "n": 750
+            },
+            "magnitude/ensemble": {
+              "after": 38,
+              "before": 43,
+              "both": 27,
+              "changed_function": 53,
+              "changed_path": 53,
+              "harmed": 16,
+              "helped": 11,
+              "n": 150
+            },
+            "magnitude/seeds": {
+              "after": 210,
+              "before": 199,
+              "both": 164,
+              "changed_function": 225,
+              "changed_path": 225,
+              "harmed": 35,
+              "helped": 46,
+              "n": 750
+            },
+            "mass/ensemble": {
+              "after": 55,
+              "before": 55,
+              "both": 55,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 150
+            },
+            "mass/seeds": {
+              "after": 203,
+              "before": 203,
+              "both": 203,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 750
+            }
+          },
+          "mean_trace": {
+            "base/ensemble": {
+              "after": 48,
+              "before": 48,
+              "both": 48,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 150
+            },
+            "base/seeds": {
+              "after": 183,
+              "before": 183,
+              "both": 183,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 750
+            },
+            "full/ensemble": {
+              "after": 38,
+              "before": 37,
+              "both": 27,
+              "changed_function": 54,
+              "changed_path": 54,
+              "harmed": 10,
+              "helped": 11,
+              "n": 150
+            },
+            "full/seeds": {
+              "after": 182,
+              "before": 191,
+              "both": 146,
+              "changed_function": 225,
+              "changed_path": 225,
+              "harmed": 45,
+              "helped": 36,
+              "n": 750
+            },
+            "magnitude/ensemble": {
+              "after": 35,
+              "before": 35,
+              "both": 22,
+              "changed_function": 65,
+              "changed_path": 65,
+              "harmed": 13,
+              "helped": 13,
+              "n": 150
+            },
+            "magnitude/seeds": {
+              "after": 181,
+              "before": 192,
+              "both": 137,
+              "changed_function": 247,
+              "changed_path": 247,
+              "harmed": 55,
+              "helped": 44,
+              "n": 750
+            },
+            "mass/ensemble": {
+              "after": 51,
+              "before": 51,
+              "both": 51,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 150
+            },
+            "mass/seeds": {
+              "after": 180,
+              "before": 180,
+              "both": 180,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 750
+            }
+          }
+        }
+      },
+      "gsm": {
+        "candidate": 80,
+        "matched": 69,
+        "result": {
+          "mean_domain": {
+            "base/ensemble": {
+              "after": 27,
+              "before": 27,
+              "both": 27,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 69
+            },
+            "base/seeds": {
+              "after": 89,
+              "before": 89,
+              "both": 89,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 345
+            },
+            "full/ensemble": {
+              "after": 20,
+              "before": 29,
+              "both": 19,
+              "changed_function": 18,
+              "changed_path": 18,
+              "harmed": 10,
+              "helped": 1,
+              "n": 69
+            },
+            "full/seeds": {
+              "after": 125,
+              "before": 150,
+              "both": 115,
+              "changed_function": 92,
+              "changed_path": 92,
+              "harmed": 35,
+              "helped": 10,
+              "n": 345
+            },
+            "magnitude/ensemble": {
+              "after": 17,
+              "before": 22,
+              "both": 15,
+              "changed_function": 23,
+              "changed_path": 23,
+              "harmed": 7,
+              "helped": 2,
+              "n": 69
+            },
+            "magnitude/seeds": {
+              "after": 111,
+              "before": 134,
+              "both": 97,
+              "changed_function": 95,
+              "changed_path": 95,
+              "harmed": 37,
+              "helped": 14,
+              "n": 345
+            },
+            "mass/ensemble": {
+              "after": 21,
+              "before": 21,
+              "both": 21,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 69
+            },
+            "mass/seeds": {
+              "after": 95,
+              "before": 95,
+              "both": 95,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 345
+            }
+          },
+          "mean_trace": {
+            "base/ensemble": {
+              "after": 28,
+              "before": 28,
+              "both": 28,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 69
+            },
+            "base/seeds": {
+              "after": 99,
+              "before": 99,
+              "both": 99,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 345
+            },
+            "full/ensemble": {
+              "after": 28,
+              "before": 35,
+              "both": 25,
+              "changed_function": 20,
+              "changed_path": 20,
+              "harmed": 10,
+              "helped": 3,
+              "n": 69
+            },
+            "full/seeds": {
+              "after": 128,
+              "before": 169,
+              "both": 116,
+              "changed_function": 95,
+              "changed_path": 95,
+              "harmed": 53,
+              "helped": 12,
+              "n": 345
+            },
+            "magnitude/ensemble": {
+              "after": 18,
+              "before": 28,
+              "both": 16,
+              "changed_function": 22,
+              "changed_path": 22,
+              "harmed": 12,
+              "helped": 2,
+              "n": 69
+            },
+            "magnitude/seeds": {
+              "after": 124,
+              "before": 147,
+              "both": 109,
+              "changed_function": 91,
+              "changed_path": 91,
+              "harmed": 38,
+              "helped": 15,
+              "n": 345
+            },
+            "mass/ensemble": {
+              "after": 27,
+              "before": 27,
+              "both": 27,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 69
+            },
+            "mass/seeds": {
+              "after": 101,
+              "before": 101,
+              "both": 101,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 345
+            }
+          }
+        }
+      },
+      "svamp": {
+        "candidate": 89,
+        "matched": 84,
+        "result": {
+          "mean_domain": {
+            "base/ensemble": {
+              "after": 30,
+              "before": 30,
+              "both": 30,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 84
+            },
+            "base/seeds": {
+              "after": 136,
+              "before": 136,
+              "both": 136,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 420
+            },
+            "full/ensemble": {
+              "after": 29,
+              "before": 30,
+              "both": 23,
+              "changed_function": 29,
+              "changed_path": 29,
+              "harmed": 7,
+              "helped": 6,
+              "n": 84
+            },
+            "full/seeds": {
+              "after": 149,
+              "before": 152,
+              "both": 132,
+              "changed_function": 95,
+              "changed_path": 95,
+              "harmed": 20,
+              "helped": 17,
+              "n": 420
+            },
+            "magnitude/ensemble": {
+              "after": 28,
+              "before": 26,
+              "both": 21,
+              "changed_function": 26,
+              "changed_path": 26,
+              "harmed": 5,
+              "helped": 7,
+              "n": 84
+            },
+            "magnitude/seeds": {
+              "after": 127,
+              "before": 133,
+              "both": 113,
+              "changed_function": 108,
+              "changed_path": 108,
+              "harmed": 20,
+              "helped": 14,
+              "n": 420
+            },
+            "mass/ensemble": {
+              "after": 34,
+              "before": 34,
+              "both": 34,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 84
+            },
+            "mass/seeds": {
+              "after": 137,
+              "before": 137,
+              "both": 137,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 420
+            }
+          },
+          "mean_trace": {
+            "base/ensemble": {
+              "after": 30,
+              "before": 30,
+              "both": 30,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 84
+            },
+            "base/seeds": {
+              "after": 111,
+              "before": 111,
+              "both": 111,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 420
+            },
+            "full/ensemble": {
+              "after": 27,
+              "before": 25,
+              "both": 20,
+              "changed_function": 26,
+              "changed_path": 26,
+              "harmed": 5,
+              "helped": 7,
+              "n": 84
+            },
+            "full/seeds": {
+              "after": 133,
+              "before": 127,
+              "both": 107,
+              "changed_function": 109,
+              "changed_path": 109,
+              "harmed": 20,
+              "helped": 26,
+              "n": 420
+            },
+            "magnitude/ensemble": {
+              "after": 24,
+              "before": 24,
+              "both": 18,
+              "changed_function": 29,
+              "changed_path": 29,
+              "harmed": 6,
+              "helped": 6,
+              "n": 84
+            },
+            "magnitude/seeds": {
+              "after": 113,
+              "before": 119,
+              "both": 90,
+              "changed_function": 118,
+              "changed_path": 118,
+              "harmed": 29,
+              "helped": 23,
+              "n": 420
+            },
+            "mass/ensemble": {
+              "after": 33,
+              "before": 33,
+              "both": 33,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 84
+            },
+            "mass/seeds": {
+              "after": 111,
+              "before": 111,
+              "both": 111,
+              "changed_function": 0,
+              "changed_path": 0,
+              "harmed": 0,
+              "helped": 0,
+              "n": 420
+            }
+          }
+        }
+      }
+    }
+  },
+  "method": "Rank the top eight nonnegative-terminal integer functions by partial-map mass. Compare original posterior (base), two-feature mass adjustment (mass), magnitude confound control (magnitude), and added operator/language terms (full). Labels require exact partial-map and implicit-atom agreement; no training credit for equal numeric answers alone. The last network-output row is an equal-weight posterior ensemble, not an independent sixth trial.",
+  "other_stops": {
+    "confidence": {
+      "admitted": false,
+      "note": "GSM TRAIN %7==0 reserved masked stem, excluded from training and first-action auxiliary; duplicate masked stems removed. Signed domain legal class prediction. Cross score: square root of product of chosen class masses from five seed mean_domain and five seed mean_trace models, zero on disagreement. Fixed thresholds. Gate 20 accepted, 65% numeric precision, Wilson z=2.5 lower >50%, 8 structurally verifiable and 70% exact among them. Wilson screen is not a distribution-free guarantee. No test labels.",
+      "stats": {
+        "all": {
+          "coincidence": 0,
+          "correct": 39,
+          "incorrect": 563,
+          "lower_2p5": 0.04390741073682009,
+          "n": 602,
+          "negative": 83,
+          "universal": 23,
+          "verified": 90
+        },
+        "cross/0.5": {
+          "coincidence": 0,
+          "correct": 13,
+          "incorrect": 66,
+          "lower_2p5": 0.08578696623997877,
+          "n": 79,
+          "negative": 4,
+          "universal": 10,
+          "verified": 16
+        },
+        "cross/0.7": {
+          "coincidence": 0,
+          "correct": 8,
+          "incorrect": 13,
+          "lower_2p5": 0.1740893134635725,
+          "n": 21,
+          "negative": 1,
+          "universal": 6,
+          "verified": 7
+        },
+        "cross/0.9": {
+          "coincidence": 0,
+          "correct": 3,
+          "incorrect": 0,
+          "lower_2p5": 0.3243243243243244,
+          "n": 3,
+          "negative": 0,
+          "universal": 2,
+          "verified": 2
+        },
+        "cross/0.95": {
+          "coincidence": 0,
+          "correct": 2,
+          "incorrect": 0,
+          "lower_2p5": 0.24242424242424243,
+          "n": 2,
+          "negative": 0,
+          "universal": 1,
+          "verified": 1
+        },
+        "single/0.5": {
+          "coincidence": 0,
+          "correct": 17,
+          "incorrect": 103,
+          "lower_2p5": 0.07981733396020935,
+          "n": 120,
+          "negative": 6,
+          "universal": 14,
+          "verified": 26
+        },
+        "single/0.7": {
+          "coincidence": 0,
+          "correct": 10,
+          "incorrect": 31,
+          "lower_2p5": 0.11796247809569252,
+          "n": 41,
+          "negative": 2,
+          "universal": 7,
+          "verified": 10
+        },
+        "single/0.9": {
+          "coincidence": 0,
+          "correct": 6,
+          "incorrect": 7,
+          "lower_2p5": 0.18969433632955174,
+          "n": 13,
+          "negative": 2,
+          "universal": 5,
+          "verified": 6
+        },
+        "single/0.95": {
+          "coincidence": 0,
+          "correct": 2,
+          "incorrect": 6,
+          "lower_2p5": 0.05263157894736842,
+          "n": 8,
+          "negative": 1,
+          "universal": 1,
+          "verified": 2
+        },
+        "unanimous/1.0": {
+          "coincidence": 0,
+          "correct": 3,
+          "incorrect": 1,
+          "lower_2p5": 0.22666082132327933,
+          "n": 4,
+          "negative": 0,
+          "universal": 2,
+          "verified": 2
+        }
+      },
+      "threshold": null
+    },
+    "physical_copy": {
+      "admitted": false,
+      "note": "Physical-copy binding vs hidden value. Primary combined comparison +6 verified lifted matches, +3 vs identical router, at least 6 alias matches. Same optimizer and count, extra rows either 3 hidden repeats or 3 verified new copies.",
+      "totals": {
+        "copy/cue_direction": {
+          "alias": {
+            "binding": 32,
+            "n": 67,
+            "numeric": 6,
+            "universal": 6
+          },
+          "all": {
+            "binding": 191,
+            "collision": 9,
+            "n": 255,
+            "numeric": 41,
+            "universal": 32
+          },
+          "hidden": {
+            "binding": 159,
+            "collision": 9,
+            "n": 188,
+            "numeric": 35,
+            "universal": 26
+          }
+        },
+        "copy/cue_prior": {
+          "alias": {
+            "binding": 28,
+            "n": 67,
+            "numeric": 5,
+            "universal": 5
+          },
+          "all": {
+            "binding": 187,
+            "collision": 9,
+            "n": 255,
+            "numeric": 40,
+            "universal": 31
+          },
+          "hidden": {
+            "binding": 159,
+            "collision": 9,
+            "n": 188,
+            "numeric": 35,
+            "universal": 26
+          }
+        },
+        "copy/ridge": {
+          "alias": {
+            "binding": 32,
+            "n": 67,
+            "numeric": 6,
+            "universal": 6
+          },
+          "all": {
+            "binding": 195,
+            "collision": 10,
+            "n": 255,
+            "numeric": 43,
+            "universal": 33
+          },
+          "hidden": {
+            "binding": 163,
+            "collision": 10,
+            "n": 188,
+            "numeric": 37,
+            "universal": 27
+          }
+        },
+        "copy/unchanged": {
+          "alias": {
+            "collision": 6,
+            "n": 67,
+            "numeric": 6
+          },
+          "all": {
+            "binding": 174,
+            "collision": 16,
+            "n": 255,
+            "numeric": 44,
+            "universal": 28
+          },
+          "hidden": {
+            "binding": 174,
+            "collision": 10,
+            "n": 188,
+            "numeric": 38,
+            "universal": 28
+          }
+        },
+        "repeat/cue_direction": {
+          "alias": {
+            "binding": 32,
+            "collision": 2,
+            "n": 67,
+            "numeric": 3,
+            "universal": 1
+          },
+          "all": {
+            "binding": 191,
+            "collision": 10,
+            "n": 255,
+            "numeric": 36,
+            "universal": 26
+          },
+          "hidden": {
+            "binding": 159,
+            "collision": 8,
+            "n": 188,
+            "numeric": 33,
+            "universal": 25
+          }
+        },
+        "repeat/cue_prior": {
+          "alias": {
+            "binding": 28,
+            "collision": 2,
+            "n": 67,
+            "numeric": 3,
+            "universal": 1
+          },
+          "all": {
+            "binding": 187,
+            "collision": 10,
+            "n": 255,
+            "numeric": 36,
+            "universal": 26
+          },
+          "hidden": {
+            "binding": 159,
+            "collision": 8,
+            "n": 188,
+            "numeric": 33,
+            "universal": 25
+          }
+        },
+        "repeat/ridge": {
+          "alias": {
+            "binding": 32,
+            "collision": 2,
+            "n": 67,
+            "numeric": 3,
+            "universal": 1
+          },
+          "all": {
+            "binding": 195,
+            "collision": 10,
+            "n": 255,
+            "numeric": 37,
+            "universal": 27
+          },
+          "hidden": {
+            "binding": 163,
+            "collision": 8,
+            "n": 188,
+            "numeric": 34,
+            "universal": 26
+          }
+        },
+        "repeat/unchanged": {
+          "alias": {
+            "collision": 7,
+            "n": 67,
+            "numeric": 7
+          },
+          "all": {
+            "binding": 174,
+            "collision": 15,
+            "n": 255,
+            "numeric": 43,
+            "universal": 28
+          },
+          "hidden": {
+            "binding": 174,
+            "collision": 8,
+            "n": 188,
+            "numeric": 36,
+            "universal": 28
+          }
+        }
+      }
+    }
+  },
+  "pilot": {
+    "admitted": true,
+    "comparisons": {
+      "base": {
+        "deltas": [
+          30
+        ],
+        "groups": 597,
+        "losses": 34,
+        "net": 30,
+        "net_pp": 5.025125628140704,
+        "paired_p": 0.0031886785048038926,
+        "wins": 64
+      },
+      "magnitude": {
+        "deltas": [
+          6
+        ],
+        "groups": 597,
+        "losses": 22,
+        "net": 6,
+        "net_pp": 1.0050251256281406,
+        "paired_p": 0.47988766169832786,
+        "wins": 28
+      },
+      "mass": {
+        "deltas": [
+          26
+        ],
+        "groups": 597,
+        "losses": 34,
+        "net": 26,
+        "net_pp": 4.355108877721943,
+        "paired_p": 0.009547810466077418,
+        "wins": 60
+      }
+    },
+    "note": "Top eight nonnegative lifted classes. Compare full residual to original class ranking and mass-only logistic; magnitude controls and lexical terms. Nested 3x2 TRAIN-only splits. Require +12 vs base, +8 vs mass-only and p<.1 for held replication. No numeric coincidences in labels.",
+    "totals": {
+      "base": {
+        "collision": 10,
+        "n": 597,
+        "numeric": 151,
+        "universal": 141
+      },
+      "full": {
+        "changed": 305,
+        "collision": 16,
+        "n": 597,
+        "numeric": 187,
+        "universal": 171
+      },
+      "magnitude": {
+        "changed": 275,
+        "collision": 11,
+        "n": 597,
+        "numeric": 176,
+        "universal": 165
+      },
+      "mass": {
+        "changed": 48,
+        "collision": 9,
+        "n": 597,
+        "numeric": 154,
+        "universal": 145
+      }
+    }
+  },
+  "previous": "b01c6685d528890b8c1b8c4b48b4e3d25a1b562c0bb655e0f84fb1a976fab68a",
+  "raw_all_1319": {
+    "mean_domain": {
+      "answered": 752,
+      "domain": "nonnegative_final",
+      "negative_targets_in_scope": 1,
+      "numeric_correct": {
+        "base": [
+          64,
+          55,
+          50,
+          56,
+          61,
+          72
+        ],
+        "full": [
+          87,
+          72,
+          68,
+          73,
+          84,
+          77
+        ],
+        "magnitude": [
+          76,
+          71,
+          72,
+          60,
+          89,
+          65
+        ],
+        "mass": [
+          63,
+          59,
+          51,
+          57,
+          63,
+          63
+        ]
+      },
+      "total": 1319,
+      "warning": "Bench diagnostic only. Per supplied model in order, then ensemble. Numeric agreement does not certify language understanding; general transfer gate failed."
+    },
+    "mean_trace": {
+      "answered": 752,
+      "domain": "nonnegative_final",
+      "negative_targets_in_scope": 1,
+      "numeric_correct": {
+        "base": [
+          51,
+          69,
+          60,
+          58,
+          64,
+          78
+        ],
+        "full": [
+          80,
+          91,
+          84,
+          79,
+          81,
+          90
+        ],
+        "magnitude": [
+          69,
+          84,
+          89,
+          64,
+          82,
+          78
+        ],
+        "mass": [
+          50,
+          68,
+          61,
+          60,
+          66,
+          74
+        ]
+      },
+      "total": 1319,
+      "warning": "Bench diagnostic only. Per supplied model in order, then ensemble. Numeric agreement does not certify language understanding; general transfer gate failed."
+    }
+  },
+  "raw_limit": "1,319 as denominator, 752 answered, 567 abstentions and one eligible signed negative target outside this assumption. Numeric agreement does not certify meaning. Different grammar and abstention policy from prior historical single-operation models; not a controlled comparison to them.",
+  "receipt_sha256": {
+    "d12a-critic-fit.json": "af0047d7b52bf05d05ecc5a96099c34132974af315bca235c41fe89107385524",
+    "d12a-critic-forensics.json": "9b27b69aa55f8eb86aa0bc7ead0410cfcdaf5323a6e1e409beebd767b2774839",
+    "d12a-critic-held.json": "559f653c0f2b9279ba565e48c0734c00ba54ae570363912b928471091995c301",
+    "d12a-critic-rebuild2.json": "9586ccefbb2b34a452ca8f965cf309e9ba9b42952b0310a61df920cddad54aab",
+    "d12a-critic-verify2.json": "da4acecee33abfc69abe356f5d6f3317eb04900265790f8b7981ec181eb3112e",
+    "d12a-critic.json": "a5e6af5faca420662ce8d1948d284f5f82dbcc4033747e65d0fd17b09e9a08e0",
+    "d12a-duplicate-fit.json": "8c010da6c4fa9660d3319a50a12f3e95f9003b3f5446dc082871989c5971074d",
+    "d12a-ensemble-diagnosis.json": "5d35b3f40f18627b8b0e6cb5457f76100928f24f49f9ee4188718f3515163b0a",
+    "d12a-invariant-held.json": "ae422b97e46c8f747149e5613ce83f37026c711c2ee29cfd05abd60a5650fd43",
+    "d12a-invariant.json": "1b26e4de1a960e4149ef03a28ff7dcdc4b8abe6596c74140453bf42c9aefe628",
+    "d12a-magnitude-probe.json": "e29d65a5d46051a01f3a8a3e4a9b684d5412d915273649c2e3cc40e7902b7cea",
+    "d12a-selective.json": "eb010bf3df9de32e2e2146d8f3a6a7e68f920499014a80873bc268146da67a82",
+    "d12a-temp-probe.json": "075bd8328cda27cdaac3feb06acd1930d04c87eb76992f8841e8b6733878084a"
+  },
+  "reproducibility": {
+    "initial_failure": "Initial public implementation projected at two CPU threads. It missed the numeric fingerprint. Training at two threads followed by projection/critic fit at one exactly reproduced OOF input hashes and coefficients on this machine. Other kernels may differ.",
+    "projection_match_threads": [
+      1
+    ],
+    "raw_counts_all_verified": true,
+    "rebuild_verified": true,
+    "steps": [
+      "Supply original TRAIN and TEST at names train.jsonl and test.jsonl. Generate the five FP32 mean_domain archives, then separately the five mean_trace archives as in d12a-broad-report.json. Save per-archive SHA256 values.",
+      "python d12a_critic_portable.py --train train.jsonl --critic critic.json",
+      "python d12a_critic_portable.py --test test.jsonl --critic critic.json --model s37.npz SHA37 --model s83.npz SHA83 --model s109.npz SHA109 --model s139.npz SHA139 --model s173.npz SHA173",
+      "Substitute actual paths and digests, separately per arm. CLI reproduces raw GSM8K counts only; selected verified panels, stress tests and secondary analyses are aggregate receipts."
+    ]
+  },
+  "runtime": {
+    "cpu_threads": 2,
+    "numpy": "2.5.5",
+    "python": "3.12",
+    "torch": "2.8.0+cpu"
+  },
+  "seed_order": [
+    37,
+    83,
+    109,
+    139,
+    173,
+    "ensemble"
+  ],
+  "selection": {
+    "blind_admission": false,
+    "note": "Reference nonnegative class posterior replayed exactly. Primary mean_domain vs nonnegative base on CogComp and SVAMP with Holm, positive verified GSM8K and no raw loss. Require both net positive vs magnitude-only for unopened challenge. Paired randomization over masked stems, repeated seeds within stems. mean_trace descriptive only.",
+    "over_magnitude_holm": false,
+    "primary_pass": false
+  },
+  "source": "https://github.com/openai/grade-school-math/tree/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data",
+  "status": "Research diagnostic only. Declared nonnegative FINAL outputs, with signed intermediates, same lexical binding in all arms. Real raw GSM8K answer improvement under this diagnostic but unreliable transfer; not approved for automatic math answers or signed applications.",
+  "title": "VM-Math | Why a trainable top-eight reranker is not the new default"
+}
