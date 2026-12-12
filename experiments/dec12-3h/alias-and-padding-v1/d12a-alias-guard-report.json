@@ -1,0 +1,359 @@
+{
+  "base_dependencies": {
+    "audit_neural_text_alias_bridges_v103.py": "e4da0bfefa28f88c9f128ad505165e24997eb8aa7b3b70e848ca13ec497c0127",
+    "audit_neural_text_alias_clause_scope_v105.py": "d3168f9fc948f663b342186d118d391c00fa6d4dd1b30007efc534488f1efbe0",
+    "audit_neural_text_alias_twohop_v104.py": "d6b2fee1e2901e287e96d9ccf7a4e94e31584329979e497a100f1dd7e7f52d65",
+    "audit_neural_text_digit_selection_v99.py": "d6c5dd466202d5dbe48567f97ebc7c314751eb4c4019f78573a27cb4728ff36e",
+    "checkpoints/digit-relation-v97-fit-active-37-step600-weights.npz": "3336b1998f7c6c834d0808327f0c482ac7bd46c4006301171f229874bbeb501a",
+    "checkpoints/digit-relation-v97-fit-active-83-step600-weights.npz": "bb20f956903b213200b3736d497246e9f09017ee52c0f7c49365353abbce2862",
+    "checkpoints/text-alias-twohop-v104-fit-active-37-step600-weights.npz": "cc5654e6895af7ac59241c124e8b9020ac3df1664850294a45ee65b0ffee398f",
+    "checkpoints/text-alias-twohop-v104-fit-active-83-step600-weights.npz": "fb1ece7d794d4ecba31756d5e613fc40211935fb06f9e3b4dabdffa009bd43f5",
+    "experiment_queue.py": "bfd41c8a8526c4ecbf68d8ae7d6a5d5e6efc901eac5463051dd9f6d52779cff2",
+    "learned_arithmetic_chain.py": "aff0f8664e4e91632cfee160069576a410fa611c4a88a36fc0bc7b16809cd76a",
+    "neural_digit_relation_v97.py": "b2b192ba4a1157544557eaa45598d44001fbec37b15f764ea7faa497aefc7870",
+    "neural_digit_selection_v98.py": "7df3c97da5bd2967e8e84cbf0667847e2646a1498742e39cbceffbff1cc892ed",
+    "neural_gsm8k_two_step_planner.py": "bf1f781ca98061cab15c3f92055b50aaff37c6a087e7e71a5a178d50dc83592f",
+    "neural_hidden_rule_ordinal_chain.py": "f76b8d81a7ee0625f85e32b3a6765e4ae91bca840b8feddecf32283a79e0375e",
+    "neural_ordinal_bounded_decode.py": "18dd13222cc5aba1809968723f047bf6a1bf3720a39c727cf48ffa1f1d9f531a",
+    "neural_text_alias_twohop_v104.py": "6ca492cf124ac9a44306feaf432e32540d6a892623d5e4a72f382909a615e94b",
+    "neural_text_digit_selection_v99.py": "b6f850d6674717068ded9458f1bec5feeb044df004b3fe8df1b8f59ee39f43fe",
+    "neural_text_group_lexical_v102.py": "8302d55b006d16554e1498033c8f78d3abb03f6045aeaac8c7cdea5b9d281bbe",
+    "neural_transfer_story.py": "c995a857a45eeafac84fa3e8d0392963d4ed7c681af37ec3d66370ba8b905393",
+    "neural_transfer_story_local_roles.py": "48c4253ab10abe8a25ce4a28e1e7ece0fb3fb1e2f925cb71560f15ae4ee10467",
+    "neural_transfer_story_subword.py": "6f676242a95e6774b309eae2a0cf6a390c666be8d0647f35f0ad80eb7e839203",
+    "portable_optimizer.py": "968ce94288aa9678b8192f9d4e64880e8f7c485ee9452d7624e582aec554d6e0",
+    "reports/digit-relation-v97-held-active-37.json.gz": "0a6ab354490b7097d60292a03ede6cc05f3e3c0c86a552fe2798ce54893db33f",
+    "reports/digit-relation-v97-held-active-83.json.gz": "12b77cd4b43f0505d7e346ca9012252dbf9d297405f35beedf28ef4ccff40a3c",
+    "reports/text-alias-clauses-v105-merged-active-37.json.gz": "58da1e3577bd6f2b53f9ae2ee5b83f2d22ce7177dcf93db0a23742534025f6b6",
+    "reports/text-alias-clauses-v105-merged-active-83.json.gz": "c2dff1ba082a65d6a083bcc236147ab32c21277b6e0aee4fc124401a88f9355e",
+    "reports/text-alias-clauses-v105-split-active-37.json.gz": "f6db72a95f52f94a25b584cba2c5ac09b17b3c26d1a35539634c4eed3f9b10a5",
+    "reports/text-alias-clauses-v105-split-active-83.json.gz": "1861ae45edf71aa6e7e3e63798f402dab1f3a2b171933da6f3352a62c0db17e3",
+    "reports/text-alias-natural-v106-active-37.json.gz": "8b07477ecb1764b4978391866acaca1a02f0ce702dfb47867c3f05052771e80f",
+    "reports/text-alias-natural-v106-active-83.json.gz": "2de9504f384a45479776b7938a919801ffbc70dca9bdc0005196eece6dead728",
+    "reports/text-alias-twohop-v104-support-active-37.json.gz": "45bab19ecce29579dff8a59d71c97aea0f72e3090e672987a06c7d483588c933",
+    "reports/text-alias-twohop-v104-support-active-83.json.gz": "634f1e33e3ddadf2acdfaa5904bb6e2e9f0a87607ac4e9cb1da18a4dea7a7307",
+    "research_frontier.py": "3b7ab96ffedc39ad650b072b8ce06e6141e4f7d61ba64fc10b9a224e014e6f55",
+    "research_inbox.py": "9167abd58e3e7d6f2da6319afb54cd09ea5d756307860973dc4456f5d8252c2a",
+    "tests/fixtures/vm_text_digit_alias_bridges_v103_independent.json": "c151b3fe1a60a9ccda8ed7cdcf723ccadafcfdd4e6022c3d0bd7916f2274bb38",
+    "tests/fixtures/vm_text_digit_alias_natural_v106_independent.json": "7e1f3d704116d1be04e2880213a70078b9ae6bf4cfa117b6ac9d9bc1e4e612c8",
+    "tests/fixtures/vm_text_digit_alias_twohop_support_v104.json": "28c9367f5155045457a097ddee2ecc5253afc39fa6e484f0104c2e82de1b1924",
+    "tests/fixtures/vm_text_digit_alias_twohop_v104_independent.json": "83cc0d9a94303f0af51901f66d2b87c95789ee096feaf3be82f1434422b7a2b1",
+    "tests/fixtures/vm_text_digit_attention_v100_independent.json": "9c95509a9d3d350b1604de7d79c34b81519d2d46fad73d8640df7fc638070253",
+    "tests/fixtures/vm_text_digit_group_lexical_v102_independent.json": "5151cb7e209d1ec591f66d599516f37ed083aa87c97e7260c07ed4274e65dae8",
+    "tests/fixtures/vm_text_digit_group_twins_v101_independent.json": "fcd4eddd766edb427c1b5dfbefb969caf69d7559ad7b5ff70fb48b9b310ea26b",
+    "tests/fixtures/vm_text_digit_selection_v99_independent.json": "0738aa3672c2e4ab779209ca7fe51ca692e131ddfa18705a87bab31fe81ebba9",
+    "train_neural_digit_relation_v97.py": "94027c0da5d92fd3abaa5b7d12ddb6b1b4c07325f539fa48992f45dc99c5d9c6",
+    "train_neural_text_alias_bridges_v103.py": "82bab88667a4aeed9df866e69033aa32907d3b72edd69f8cfffef16b340babd4",
+    "train_neural_text_alias_twohop_v104.py": "1d66b3109bbac3a2169e768aef76cb61e2cfa8d5ebaa36c7eb1b2bc28e360da0",
+    "train_neural_text_digit_selection_v99.py": "36bdb1f19056fb1e2dadc205e4344cf6a4e98d0b776e6563e4846c8e820cc2c6",
+    "train_neural_text_group_lexical_v102.py": "2785c38e23188c25636c85e59080fa51e53b0a0a4a02646b8e2898c88a59f50b",
+    "train_neural_transfer_story.py": "ec39af3329f99d91079a929b601c7b605a8a48b5ba4d24b82aa2f06057735ce1",
+    "vm_digit_relation_data_v97.py": "9619f3d1543ff9d80d51797c779441af9d98e6de444dc1f7b5b7dc2cdaf7f566",
+    "vm_neural_transfer_story_data.py": "50373496d59e12fa55e8cc5701bf00f39b7ad71ca7104e13c61f37c6f45997f3",
+    "vm_text_digit_alias_bridges_v103.py": "a76e01c5fc399575ad875e5da3abd92a4f2857fd1c4cf4a75271f852a443077c",
+    "vm_text_digit_group_twins_v101.py": "6593a54ffc146643272b16cf2dd4c8f43c84e108ea9312ddc15e021c3228b922",
+    "vm_text_digit_selection_data_v99.py": "6bbbfefa76fabbb8b19a94adc05ab9f391d4e000ee95f8dbf186efb826c055f0"
+  },
+  "commands": [
+    "python d12a_alias_guard_scope.py --threads 1 --out scope.json",
+    "python d12a_extreme_safe_test.py --threads 1 --pre scope.json --out audit.json",
+    "from d12a_extreme_safe import GuardedExtreme; probe = GuardedExtreme(seed=37); result = probe(prompt)"
+  ],
+  "dependencies_report": "ae03c312d0bb4e5421b7edd324af86881f94efe49c95fbfc916253a19ab70fa1",
+  "files": {
+    "d12a_alias_guard_scope.py": "8c79c17d92de44df450c1c08fa8896f1c38fcf5d8fa5885ba93da1c825b33e0f",
+    "d12a_bounded_alias.py": "5a940e0f46ea4c5b3ad0c4679a61fefbcedc51182bf52ff901da87ed84f71b52",
+    "d12a_bounded_test.py": "ab02e627869b7ceff69e55a9efdf2b84d27b6e15c8927cf66b256753dad5d2ed",
+    "d12a_extreme_safe.py": "6662eaf787d8ea37c0576bce0818eee61d7cb95698aab6ea6e930fbeb1b02eb4",
+    "d12a_extreme_safe_test.py": "c08cf7edf601038c2eb3d9caf40807fd142d724e480b20328d482dce9842e729",
+    "d12a_historical.py": "c9f8937b65749a74903553051b6e5a46b45527127ed972ee69d8dc248f2fce5b"
+  },
+  "method": "Reject common unsupported literal forms, invalid lengths or types, detached cancellation clauses mentioning the requested label, tied candidate values and unsupported goals. Cross-check the proposed extremum against exact visible digits. If an explicit direction conflicts with learned intent, abstain rather than replacing the answer.",
+  "receipts": {
+    "d12a-alias-guard.json": "bc17f5544acea51e2b34b4551a626c8df79e9a7d3c0dedc7e95d4e565b7c157d",
+    "d12a-alias-scope.json": "c562c6aadd56d3cf278b0e79d383a4c09bdb44b321240fcff89b78902a61aad1",
+    "d12a-extreme-guard.json": "64821b97371a1ea939d4725840e432ff0b3af7fb6d7022ea07f02a512604e27d",
+    "d12a-extreme-safe.json": "72c90e1061023d8bcbf5d3e5ee4fef471d9af3ccc048a2a2bfa99030a54d99b2"
+  },
+  "rejected_broad_blocker": {
+    "37": {
+      "dropped_correct": 24,
+      "n": 24,
+      "new_exact": 0,
+      "new_used": 0,
+      "old_exact": 24,
+      "old_used": 24,
+      "wrong_admit": 0
+    },
+    "83": {
+      "dropped_correct": 24,
+      "n": 24,
+      "new_exact": 0,
+      "new_used": 0,
+      "old_exact": 24,
+      "old_used": 24,
+      "wrong_admit": 0
+    }
+  },
+  "results": {
+    "admitted": true,
+    "after": {
+      "cancellation": {
+        "admitted": 0,
+        "declined": 11,
+        "n": 11
+      },
+      "goal": {
+        "admitted": 0,
+        "declined": 7,
+        "n": 7
+      },
+      "invalid": {
+        "admitted": 0,
+        "declined": 5,
+        "n": 5
+      },
+      "numeric": {
+        "admitted": 0,
+        "declined": 18,
+        "n": 18
+      },
+      "old": {
+        "admitted": 0,
+        "declined": 11,
+        "n": 11
+      },
+      "tie": {
+        "admitted": false,
+        "declined": true,
+        "n": 1
+      }
+    },
+    "before": {
+      "cancellation": {
+        "admitted": 11,
+        "declined": 0,
+        "n": 11
+      },
+      "goal": {
+        "admitted": 7,
+        "declined": 0,
+        "n": 7
+      },
+      "invalid": {
+        "admitted": 1,
+        "declined": 0,
+        "error": 4,
+        "n": 5
+      },
+      "numeric": {
+        "admitted": 13,
+        "declined": 5,
+        "n": 18
+      },
+      "old": {
+        "admitted": 0,
+        "declined": 11,
+        "n": 11
+      },
+      "tie": {
+        "admitted": true,
+        "declined": false,
+        "n": 1
+      }
+    },
+    "code": "6662eaf787d8ea37c0576bce0818eee61d7cb95698aab6ea6e930fbeb1b02eb4",
+    "note": "Direct opt-in candidates only: no fallback on abstention; unsupported controls are synthetic rejections, not language scores. Preserve every historical direct success; no broader generalization implied.",
+    "polarity_checks": 12,
+    "route": "hardened_alias_guard",
+    "stats": {
+      "37": {
+        "merged": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 24,
+          "new_used": 24,
+          "old_exact": 24,
+          "old_used": 24,
+          "wrong_admit": 0
+        },
+        "natural": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 22,
+          "new_used": 22,
+          "old_exact": 22,
+          "old_used": 22,
+          "wrong_admit": 0
+        },
+        "split": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 24,
+          "new_used": 24,
+          "old_exact": 24,
+          "old_used": 24,
+          "wrong_admit": 0
+        },
+        "support": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 24,
+          "new_used": 24,
+          "old_exact": 24,
+          "old_used": 24,
+          "wrong_admit": 0
+        },
+        "vm_text_digit_alias_bridges_v103_independent": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 0,
+          "new_used": 0,
+          "old_exact": 0,
+          "old_used": 0,
+          "wrong_admit": 0
+        },
+        "vm_text_digit_alias_twohop_v104_independent": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 4,
+          "new_used": 4,
+          "old_exact": 4,
+          "old_used": 4,
+          "wrong_admit": 0
+        },
+        "vm_text_digit_attention_v100_independent": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 0,
+          "new_used": 0,
+          "old_exact": 0,
+          "old_used": 0,
+          "wrong_admit": 0
+        },
+        "vm_text_digit_group_lexical_v102_independent": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 0,
+          "new_used": 0,
+          "old_exact": 0,
+          "old_used": 0,
+          "wrong_admit": 0
+        },
+        "vm_text_digit_group_twins_v101_independent": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 0,
+          "new_used": 0,
+          "old_exact": 0,
+          "old_used": 0,
+          "wrong_admit": 0
+        },
+        "vm_text_digit_selection_v99_independent": {
+          "dropped_correct": 0,
+          "n": 32,
+          "new_exact": 0,
+          "new_used": 0,
+          "old_exact": 0,
+          "old_used": 0,
+          "wrong_admit": 0
+        }
+      },
+      "83": {
+        "merged": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 24,
+          "new_used": 24,
+          "old_exact": 24,
+          "old_used": 24,
+          "wrong_admit": 0
+        },
+        "natural": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 20,
+          "new_used": 20,
+          "old_exact": 20,
+          "old_used": 22,
+          "wrong_admit": 0
+        },
+        "split": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 24,
+          "new_used": 24,
+          "old_exact": 24,
+          "old_used": 24,
+          "wrong_admit": 0
+        },
+        "support": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 24,
+          "new_used": 24,
+          "old_exact": 24,
+          "old_used": 24,
+          "wrong_admit": 0
+        },
+        "vm_text_digit_alias_bridges_v103_independent": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 0,
+          "new_used": 0,
+          "old_exact": 0,
+          "old_used": 0,
+          "wrong_admit": 0
+        },
+        "vm_text_digit_alias_twohop_v104_independent": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 4,
+          "new_used": 4,
+          "old_exact": 4,
+          "old_used": 4,
+          "wrong_admit": 0
+        },
+        "vm_text_digit_attention_v100_independent": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 0,
+          "new_used": 0,
+          "old_exact": 0,
+          "old_used": 0,
+          "wrong_admit": 0
+        },
+        "vm_text_digit_group_lexical_v102_independent": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 0,
+          "new_used": 0,
+          "old_exact": 0,
+          "old_used": 0,
+          "wrong_admit": 0
+        },
+        "vm_text_digit_group_twins_v101_independent": {
+          "dropped_correct": 0,
+          "n": 24,
+          "new_exact": 0,
+          "new_used": 0,
+          "old_exact": 0,
+          "old_used": 0,
+          "wrong_admit": 0
+        },
+        "vm_text_digit_selection_v99_independent": {
+          "dropped_correct": 0,
+          "n": 32,
+          "new_exact": 0,
+          "new_used": 0,
+          "old_exact": 0,
+          "old_used": 0,
+          "wrong_admit": 0
+        }
+      }
+    }
+  },
+  "scope": "Known historical regressions only. V106 direct accepts 22/24 (seed 37) and 20/24 (seed 83), all accepted answers correct; other items are abstentions. This is not the earlier fallback score 23 and 21, or a new blind transfer result. Invented negative controls test specific format and scope failures, not unrestricted safety. Polarity injection controls use artificial intent outputs, not learned gains.",
+  "status": "Optional tighter boundary, no fallback and no retraining. Not a general English parser. Use only when caller establishes the task is the index of a single extreme over explicitly named repeated groups. No default routing change.",
+  "title": "VM-Math | Explicit named-extremum abstention profile"
+}

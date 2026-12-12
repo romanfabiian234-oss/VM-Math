@@ -1,0 +1,262 @@
+{
+  "window_utc": [
+    "2026-12-12T05:11:04+00:00",
+    "2026-12-12T08:11:04+00:00"
+  ],
+  "verified_part_s": 10800,
+  "total": {
+    "started": 283,
+    "unique_started": 283,
+    "outcomes": {
+      "complete": 269,
+      "failed": 14
+    },
+    "unpaired_starts": 0,
+    "worker_union_s": 7493.074161,
+    "worker_pct_of_window_observed": 69.380316,
+    "worker_without_record_s": 3306.925839,
+    "known_inter_worker_gaps_over_60s": 11,
+    "longest_inter_worker_gap_s": 129.59437,
+    "initial_gap_s": 82.551892,
+    "final_gap_s": 118.295674,
+    "peak_concurrent_journaled_jobs": 2,
+    "median_ready_to_start_s": 0.3302128314971924,
+    "skips_by_reason": {
+      "upstream_failed": 1,
+      "superseded_by_completed_bounded_variant": 2
+    },
+    "terminal_after_cutoff": 0,
+    "starts_after_cutoff": 0
+  },
+  "astra": {
+    "started": 184,
+    "unique_started": 184,
+    "outcomes": {
+      "complete": 176,
+      "failed": 8
+    },
+    "unpaired_starts": 0,
+    "worker_union_s": 7282.701883,
+    "worker_pct_of_window_observed": 67.432425,
+    "worker_without_record_s": 3517.298117,
+    "known_inter_worker_gaps_over_60s": 17,
+    "longest_inter_worker_gap_s": 151.301221,
+    "initial_gap_s": 82.551892,
+    "final_gap_s": 118.295674,
+    "peak_concurrent_journaled_jobs": 2,
+    "median_ready_to_start_s": 0.32817089557647705,
+    "skips_by_reason": {
+      "upstream_failed": 1
+    },
+    "terminal_after_cutoff": 0,
+    "starts_after_cutoff": 0
+  },
+  "sol": {
+    "started": 99,
+    "unique_started": 99,
+    "outcomes": {
+      "complete": 93,
+      "failed": 6
+    },
+    "unpaired_starts": 0,
+    "worker_union_s": 515.69539,
+    "worker_pct_of_window_observed": 4.774957,
+    "worker_without_record_s": 10284.30461,
+    "known_inter_worker_gaps_over_60s": 59,
+    "longest_inter_worker_gap_s": 433.018234,
+    "initial_gap_s": 104.387769,
+    "final_gap_s": 129.368193,
+    "peak_concurrent_journaled_jobs": 2,
+    "median_ready_to_start_s": 0.33388519287109375,
+    "skips_by_reason": {
+      "superseded_by_completed_bounded_variant": 2
+    },
+    "terminal_after_cutoff": 0,
+    "starts_after_cutoff": 0
+  },
+  "markers": {
+    "astra": {
+      "begin": {
+        "n": 1,
+        "first_utc": "2026-12-12T05:11:39.186969+00:00",
+        "last_utc": "2026-12-12T05:11:39.186969+00:00"
+      },
+      "submitted": {
+        "n": 185,
+        "first_utc": "2026-12-12T05:12:26.171846+00:00",
+        "last_utc": "2026-12-12T08:09:02.541835+00:00"
+      },
+      "freeze": {
+        "n": 4,
+        "first_utc": "2026-12-12T05:16:35.671487+00:00",
+        "last_utc": "2026-12-12T06:14:40.848384+00:00"
+      },
+      "decision": {
+        "n": 23,
+        "first_utc": "2026-12-12T05:20:12.481401+00:00",
+        "last_utc": "2026-12-12T08:09:21.098974+00:00"
+      },
+      "evidence": {
+        "n": 1,
+        "first_utc": "2026-12-12T05:20:12.481464+00:00",
+        "last_utc": "2026-12-12T05:20:12.481464+00:00"
+      },
+      "interruption": {
+        "n": 2,
+        "first_utc": "2026-12-12T05:29:56.006173+00:00",
+        "last_utc": "2026-12-12T06:02:29.164369+00:00"
+      },
+      "result": {
+        "n": 5,
+        "first_utc": "2026-12-12T05:36:08.778796+00:00",
+        "last_utc": "2026-12-12T06:02:29.164317+00:00"
+      },
+      "direction": {
+        "n": 1,
+        "first_utc": "2026-12-12T05:36:08.778873+00:00",
+        "last_utc": "2026-12-12T05:36:08.778873+00:00"
+      },
+      "correction": {
+        "n": 1,
+        "first_utc": "2026-12-12T05:41:15.764636+00:00",
+        "last_utc": "2026-12-12T05:41:15.764636+00:00"
+      },
+      "repair": {
+        "n": 4,
+        "first_utc": "2026-12-12T06:20:21.485826+00:00",
+        "last_utc": "2026-12-12T06:58:21.223769+00:00"
+      },
+      "harness_fix": {
+        "n": 2,
+        "first_utc": "2026-12-12T07:32:07.014396+00:00",
+        "last_utc": "2026-12-12T07:49:14.498333+00:00"
+      },
+      "dispatcher_reconciliation": {
+        "n": 1,
+        "first_utc": "2026-12-12T08:09:21.099025+00:00",
+        "last_utc": "2026-12-12T08:09:21.099025+00:00"
+      }
+    },
+    "sol": {
+      "submitted": {
+        "n": 103,
+        "first_utc": "2026-12-12T05:12:48.178740+00:00",
+        "last_utc": "2026-12-12T08:08:53.968481+00:00"
+      },
+      "begin": {
+        "n": 1,
+        "first_utc": "2026-12-12T05:11:52.172579+00:00",
+        "last_utc": "2026-12-12T05:11:52.172579+00:00"
+      },
+      "checked": {
+        "n": 1,
+        "first_utc": "2026-12-12T05:13:56.109239+00:00",
+        "last_utc": "2026-12-12T05:13:56.109239+00:00"
+      },
+      "decision": {
+        "n": 1,
+        "first_utc": "2026-12-12T05:40:23.667650+00:00",
+        "last_utc": "2026-12-12T05:40:23.667650+00:00"
+      },
+      "evidence": {
+        "n": 2,
+        "first_utc": "2026-12-12T05:40:23.667650+00:00",
+        "last_utc": "2026-12-12T05:40:23.667650+00:00"
+      },
+      "milestone": {
+        "n": 2,
+        "first_utc": "2026-12-12T07:00:11.234694+00:00",
+        "last_utc": "2026-12-12T07:34:27.031981+00:00"
+      }
+    }
+  },
+  "journal_anomaly_count": 0,
+  "historic_recorded_window_utc": [
+    "2026-12-08T04:50:39Z",
+    "2026-12-08T23:00:00Z"
+  ],
+  "historic_compute_wall_s": 25462.338,
+  "historic_wall_fraction_pct": 38.956469454261715,
+  "historic_is_not_best_equal_3h_slice": true,
+  "note": "Union of closed journal intervals, excludes unpaired jobs and agent thinking time. No-worker share is not agent idle.",
+  "agent_active_s": null,
+  "agent_idle_s": null,
+  "historical_equal_duration_subset": {
+    "scope": "Archived Dec 8 evening Seattle slice only; not all Dec 7–8.",
+    "archive_utc": [
+      "2026-12-09T00:29:54.410013+00:00",
+      "2026-12-09T05:02:03.798722+00:00"
+    ],
+    "archive_closed_pairs": 87,
+    "archive_worker_union_s": 191.94685697555542,
+    "terminal_counts": {
+      "complete": 83,
+      "failed": 4
+    },
+    "unpaired_start": 0,
+    "anomalies": [],
+    "best_fully_observed_3h_utc": [
+      "2026-12-09T01:27:11.633330+00:00",
+      "2026-12-09T04:27:11.633330+00:00"
+    ],
+    "best_slice_worker_union_s": 175.75672364234924,
+    "best_slice_worker_wall_pct": 1.627377070762493,
+    "best_slice_started": 77
+  },
+  "requested_native_models": {
+    "astra": {
+      "model": "gpt-6.3-astra",
+      "effort": "high",
+      "effective_backend_attested": false
+    },
+    "sol": {
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "effective_backend_attested": false
+    }
+  },
+  "checkpoints": {
+    "dec12-astra-public-checkpoint.json": {
+      "sha": "5c1bd42e5fa037d8d586e21440eb6dbe3c0a8677",
+      "path": "experiments/dec12-3h/alias-and-padding-v1"
+    },
+    "dec12-sol-public-packed-package.json": {
+      "sha": "92ceb289a7627bcf512eb4648f076c4cd1bc2fc0",
+      "path": "experiments/dec12-3h/witness-packed-v1"
+    },
+    "dec12-astra-public-broad-package.json": {
+      "sha": "0159ab6f93eefa856b055e86f2ce37df27451df3",
+      "path": "experiments/dec12-3h/two-step-broad-v1"
+    },
+    "dec12-astra-public-fused-package.json": {
+      "sha": "b94411ae4f62b5c13573ca0de06b7358ef9bdb91",
+      "path": "experiments/dec12-3h/two-step-broad-v1"
+    },
+    "dec12-astra-public-joined-guard-package.json": {
+      "sha": "821758f0a435f2cbd7c23378b96d4be57b181b6f",
+      "path": "experiments/dec12-3h/two-step-broad-v1"
+    },
+    "dec12-astra-public-geometry-package.json": {
+      "sha": "04c5d2d013fd67bbe8ecfee7082d1c867ce3ef30",
+      "path": "experiments/dec12-3h/two-step-broad-v1"
+    },
+    "dec12-astra-public-microbatch-package.json": {
+      "sha": "a63f6f7c20b543043b9c9eefd46cebbbb6093313",
+      "path": "experiments/dec12-3h/two-step-broad-v1"
+    },
+    "dec12-astra-public-continuation-package.json": {
+      "sha": "1467bf5f261f7cd05ad00515b8b6bc39168856a9",
+      "path": "experiments/dec12-3h/two-step-broad-v1"
+    }
+  },
+  "closeout": {
+    "original_queue_count": 1,
+    "running": 0,
+    "pending": 0,
+    "original_deadline_restored": true,
+    "superseded_never_started_retired": 2,
+    "planned_coordinator_handoff_preserved_existing_jobs": 2,
+    "scheduler_initiated_research_restarts": 0,
+    "model_session_end_known": false
+  }
+}

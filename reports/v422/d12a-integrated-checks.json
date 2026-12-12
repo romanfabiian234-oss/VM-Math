@@ -1,0 +1,234 @@
+{
+  "backend": {
+    "admitted": true,
+    "elapsed": 9.563297000990133,
+    "eps": 3e-05,
+    "note": "Same 719 strict prompts, 5-model mean_domain. Compare packed reference scores (batch 32), fused B1, adjacent mixed B8, and globally sorted diagnostic tiles B8. No claim that actual request sorting reorders across users. Timing not measured. Absolute epsilon is illustrative, not guaranteed for other inputs or machines.",
+    "route": "combined_fusion_numeric_guard",
+    "stats": {
+      "adjacent": {
+        "counts": {
+          "integer/function": {
+            "changed_admission": 0,
+            "correct": 67,
+            "decision_disagreement": 0,
+            "declined": 1,
+            "different": 0,
+            "n": 719
+          },
+          "integer/path": {
+            "changed_admission": 0,
+            "correct": 60,
+            "decision_disagreement": 0,
+            "declined": 2,
+            "different": 0,
+            "n": 719
+          },
+          "nonnegative_final/function": {
+            "changed_admission": 0,
+            "correct": 71,
+            "decision_disagreement": 0,
+            "declined": 0,
+            "different": 0,
+            "n": 719
+          },
+          "nonnegative_final/path": {
+            "changed_admission": 0,
+            "correct": 67,
+            "decision_disagreement": 0,
+            "declined": 0,
+            "different": 0,
+            "n": 719
+          }
+        },
+        "observed_logit_peak": 1.9073486328125e-05
+      },
+      "single": {
+        "counts": {
+          "integer/function": {
+            "changed_admission": 0,
+            "correct": 67,
+            "decision_disagreement": 0,
+            "declined": 1,
+            "different": 0,
+            "n": 719
+          },
+          "integer/path": {
+            "changed_admission": 0,
+            "correct": 60,
+            "decision_disagreement": 0,
+            "declined": 2,
+            "different": 0,
+            "n": 719
+          },
+          "nonnegative_final/function": {
+            "changed_admission": 0,
+            "correct": 71,
+            "decision_disagreement": 0,
+            "declined": 0,
+            "different": 0,
+            "n": 719
+          },
+          "nonnegative_final/path": {
+            "changed_admission": 0,
+            "correct": 67,
+            "decision_disagreement": 0,
+            "declined": 0,
+            "different": 0,
+            "n": 719
+          }
+        },
+        "observed_logit_peak": 2.6702880859375e-05
+      },
+      "sorted": {
+        "counts": {
+          "integer/function": {
+            "changed_admission": 0,
+            "correct": 67,
+            "decision_disagreement": 0,
+            "declined": 1,
+            "different": 0,
+            "n": 719
+          },
+          "integer/path": {
+            "changed_admission": 0,
+            "correct": 60,
+            "decision_disagreement": 0,
+            "declined": 2,
+            "different": 0,
+            "n": 719
+          },
+          "nonnegative_final/function": {
+            "changed_admission": 0,
+            "correct": 71,
+            "decision_disagreement": 0,
+            "declined": 0,
+            "different": 0,
+            "n": 719
+          },
+          "nonnegative_final/path": {
+            "changed_admission": 0,
+            "correct": 67,
+            "decision_disagreement": 0,
+            "declined": 0,
+            "different": 0,
+            "n": 719
+          }
+        },
+        "observed_logit_peak": 1.9073486328125e-05
+      }
+    }
+  },
+  "historical": {
+    "note": "Pre-existing reviewed regression rows, not new generalization. 12 archived pair IDs per set. both requires both items correct under one seed; both_seeds_correct_both_items requires all four decisions correct. Abstentions count as misses. No pooling of 48 correlated views as 48 independent questions.",
+    "panels": {
+      "merged": {
+        "historical_both_seeds_and_items": 0,
+        "paired": {
+          "direct_strict": {
+            "both_seeds_correct_both_items": 12,
+            "improved_groups": 12,
+            "lost_groups": 0,
+            "unchanged_groups": 0
+          },
+          "earlier_fallback": {
+            "both_seeds_correct_both_items": 12,
+            "improved_groups": 12,
+            "lost_groups": 0,
+            "unchanged_groups": 0
+          }
+        },
+        "per_seed": {
+          "37": {
+            "direct_strict": {
+              "both": 12,
+              "correct": 24
+            },
+            "earlier_fallback": {
+              "both": 12,
+              "correct": 24
+            },
+            "historical": {
+              "both": 0,
+              "correct": 0
+            }
+          },
+          "83": {
+            "direct_strict": {
+              "both": 12,
+              "correct": 24
+            },
+            "earlier_fallback": {
+              "both": 12,
+              "correct": 24
+            },
+            "historical": {
+              "both": 0,
+              "correct": 0
+            }
+          }
+        }
+      },
+      "natural": {
+        "historical_both_seeds_and_items": 0,
+        "paired": {
+          "direct_strict": {
+            "both_seeds_correct_both_items": 10,
+            "improved_groups": 11,
+            "lost_groups": 0,
+            "unchanged_groups": 1
+          },
+          "earlier_fallback": {
+            "both_seeds_correct_both_items": 10,
+            "improved_groups": 11,
+            "lost_groups": 0,
+            "unchanged_groups": 1
+          }
+        },
+        "per_seed": {
+          "37": {
+            "direct_strict": {
+              "both": 11,
+              "correct": 22
+            },
+            "earlier_fallback": {
+              "both": 11,
+              "correct": 23
+            },
+            "historical": {
+              "both": 0,
+              "correct": 5
+            }
+          },
+          "83": {
+            "direct_strict": {
+              "both": 10,
+              "correct": 20
+            },
+            "earlier_fallback": {
+              "both": 10,
+              "correct": 21
+            },
+            "historical": {
+              "both": 0,
+              "correct": 4
+            }
+          }
+        }
+      }
+    },
+    "route": "alias_paired_regressions"
+  },
+  "links": {
+    "d12a-alias-guard-report.json": "5eda4812b0036f39424dc115bbece34e2566017ccc1e8274a50806e677e78810",
+    "d12a-numerical-guard-report.json": "107283c2107bd19a4d9ca14738cea24aa8eab4b83dc17495de5133011f5e3d3a",
+    "d12a-tile-report.json": "55d23f998dc109cbd2e72c0ab80555119c29c390fa33fecde682f0873a59a9f6",
+    "d12a_alias_groups.py": "c93bcdec5919f76821a4daf1c5b8b0c747ff84b4b64641cf0e2a503da3d79c5a"
+  },
+  "receipts": {
+    "d12a-alias-groups.json": "215af946a80cd0619707290d67f3a832fe6c43fd90e4240c4969a4fd7fa4f6d0",
+    "d12a-backend-parity.json": "a953cc657f9c16e607ffbc8299f89f4fa8ec74575b24f81a3b97be7bcc92fe75"
+  },
+  "recipe": "Use the same archived dependencies as d12a-alias-guard-report.json, plus d12a_alias_groups.py; python d12a_alias_groups.py --threads 1 --out pairs.json.",
+  "scope": "Two separate checks: explicit-name regression and guarded arithmetic serving. All 8628 comparisons against packed scores agree, including three additional refusals per schedule. Each layout uses the same 719 prompts; only 719 distinct raw prompts, not 8628. No new learning."
+}
