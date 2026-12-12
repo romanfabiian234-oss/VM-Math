@@ -1,0 +1,392 @@
+{
+  "files": {
+    "d12a_broad_package.py": "dcca154d52d8d9b906c79317493ed69075aec40b61bbdda8a788c73dbeeea087",
+    "d12a_fused_cpu.py": "97c72dab0c714bb7b7ff2b7118aa98c643f3c3196b6fd6619d3a3af39d7eb402",
+    "d12a_fused_reproduce.py": "32cbb56b31cf140b94488e278c471009c067be0e20bfc6b526787b46a74332cd",
+    "d12a_portable_fit.py": "3eb402f9e2828b9b272ce743cd43dec9bd6eb50851120a0a0230544bd4d9d8b8",
+    "d12a_projection_runtime.py": "5cd317addd9babd78139d5bb4d9f99889324ed50955eefd57e218618ba387949",
+    "d12a_runtime.py": "7ca8bc3fc1c62b7675f7b463be216a2fdb7b7f93ff3c9977838fd56b0f200e2e",
+    "d12s_integer_plan_classes.py": "6c6aa408855bafe1b484ba3170b45369283080ce3db56bad147de2fed8656e2a",
+    "d12s_integer_plan_extended.py": "be015a08418bc5d58ea29c423e15a0bb3fd293555732177676081e53df47110a"
+  },
+  "inputs": "https://github.com/openai/grade-school-math/tree/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data",
+  "isolated": {
+    "fused": {
+      "end": {
+        "max_rss_kib": 241132,
+        "resident_bytes": 247443456
+      },
+      "order": 371,
+      "profiles": {
+        "integer": {
+          "all_prompt_digest": "705e37ad9f59ffc1cc76019f771d93db77575bc62f208858acd291bfb8a80437",
+          "cpu_ms": {
+            "maximum": 22.761861,
+            "mean": 3.194857356382979,
+            "p50": 2.9077984999999997,
+            "p95": 5.1659886499999965,
+            "p99": 8.061146999999998
+          },
+          "n": 752,
+          "wall_ms": {
+            "maximum": 31.552656,
+            "mean": 3.2136556436170216,
+            "p50": 2.9197075,
+            "p95": 5.205890749999997,
+            "p99": 8.063285089999999
+          }
+        },
+        "nonnegative_final": {
+          "all_prompt_digest": "0e4ec1a1ee71f6d7d9cb98ee56577f78077731c7b442155676291f1110592b33",
+          "cpu_ms": {
+            "maximum": 28.782480999999997,
+            "mean": 3.155533517287234,
+            "p50": 2.871604,
+            "p95": 5.0634359999999985,
+            "p99": 6.40900346
+          },
+          "n": 752,
+          "wall_ms": {
+            "maximum": 30.001486999999997,
+            "mean": 3.170070517287234,
+            "p50": 2.8769609999999997,
+            "p95": 5.09067435,
+            "p99": 6.44024109
+          }
+        }
+      },
+      "startup": {
+        "after_import": {
+          "max_rss_kib": 203464,
+          "resident_bytes": 208670720
+        },
+        "first_ms": 41.741717,
+        "import_ms": 1152.351247,
+        "load_ms": 90.924392,
+        "loaded": {
+          "max_rss_kib": 228528,
+          "resident_bytes": 234303488
+        },
+        "origin_to_first_ms": 1313.882881,
+        "pack_ms": 11.371272999999999,
+        "warmed": {
+          "max_rss_kib": 235272,
+          "resident_bytes": 241291264
+        }
+      },
+      "threads": 1
+    },
+    "reference": {
+      "end": {
+        "max_rss_kib": 241832,
+        "resident_bytes": 247939072
+      },
+      "order": 371,
+      "profiles": {
+        "integer": {
+          "all_prompt_digest": "705e37ad9f59ffc1cc76019f771d93db77575bc62f208858acd291bfb8a80437",
+          "cpu_ms": {
+            "maximum": 74.27970599999999,
+            "mean": 12.478155275265957,
+            "p50": 11.662052499999998,
+            "p95": 18.751566799999985,
+            "p99": 24.220124790000007
+          },
+          "n": 752,
+          "wall_ms": {
+            "maximum": 74.283022,
+            "mean": 12.480862656914892,
+            "p50": 11.6656815,
+            "p95": 18.761718899999984,
+            "p99": 24.223704490000006
+          }
+        },
+        "nonnegative_final": {
+          "all_prompt_digest": "0e4ec1a1ee71f6d7d9cb98ee56577f78077731c7b442155676291f1110592b33",
+          "cpu_ms": {
+            "maximum": 43.929555,
+            "mean": 14.486791702127658,
+            "p50": 13.431611,
+            "p95": 23.244079099999993,
+            "p99": 30.737816130000002
+          },
+          "n": 752,
+          "wall_ms": {
+            "maximum": 45.877137,
+            "mean": 14.509078138297872,
+            "p50": 13.435447499999999,
+            "p95": 23.283305549999998,
+            "p99": 30.740770390000005
+          }
+        }
+      },
+      "startup": {
+        "after_import": {
+          "max_rss_kib": 201512,
+          "resident_bytes": 206626816
+        },
+        "first_ms": 12.77674,
+        "import_ms": 1116.97026,
+        "load_ms": 134.171417,
+        "loaded": {
+          "max_rss_kib": 220424,
+          "resident_bytes": 223600640
+        },
+        "origin_to_first_ms": 1279.8244949999998,
+        "pack_ms": 0.004847,
+        "warmed": {
+          "max_rss_kib": 230156,
+          "resident_bytes": 235982848
+        }
+      },
+      "threads": 1
+    }
+  },
+  "method": "Stack five frozen GRU checkpoints across model and direction. Pack both recurrent directions in a common time loop. Single prompt only, no padding. Batch the remaining active heads; skip neural atom prediction under the fixed lexical-atom contract.",
+  "parent_sha256": "b01c6685d528890b8c1b8c4b48b4e3d25a1b562c0bb655e0f84fb1a976fab68a",
+  "qualification": "The isolated startup examples are individual processes, not cold-boot estimates; file caches and contention not controlled. Measured from script entry, interpreter startup excluded. Compare paired in-process totals for speed claims. Latency measured in milliseconds, warm batch size one, same one-thread CPU runtime, only 752 supported cases timed; 567 matched abstentions excluded from timing. Nonnegative final is an explicitly requested domain assumption, not the default. No extrapolation to training, batch throughput, different hardware or all future prompts.",
+  "receipts": {
+    "d12a-fused-held.json": "f48cf6c5b2dc240d73088ddbed7d933a172f0151097b7aa75c61733639ee1d38",
+    "d12a-fused-pre.json": "5595636da9141452eb898bf1dac03359053da5cbee3fd495cb1de7f249880aca",
+    "d12a-fused-recheck.json": "f4fb035ef45bf608d1f14926ac02f0418cba06d18576e9b1393f460384bdd535",
+    "d12a-tail-fused.json": "35029e40d6d5f0887fb6961a65aaf260e3841b444031053c2626117aa6bd6cb3",
+    "d12a-tail-reference.json": "2967791fed848e6ec5ee7b2281f4f600655c08649819916dd4d9f041933c16a3"
+  },
+  "replay": {
+    "malformed_rejected": 12,
+    "models": 5,
+    "note": "Timing vectors [wall, CPU], warm single-prompt parse + forward + posterior and arithmetic. Only eligible prompts timed. Explicit assumption on the second profile, not universal. No bitwise parity or extrapolation guaranteed.",
+    "profiles": [
+      {
+        "all_response_disagreements": 0,
+        "domain": "integer",
+        "eligible": 752,
+        "fused_total_ms": [
+          2392.507783,
+          2393.900192
+        ],
+        "numeric_correct": [
+          61,
+          61
+        ],
+        "pooling": "path",
+        "reference_over_fused": [
+          4.045056925108444,
+          4.0443123106612795
+        ],
+        "reference_total_ms": [
+          9677.830176,
+          9681.680016999999
+        ]
+      },
+      {
+        "all_response_disagreements": 0,
+        "domain": "nonnegative_final",
+        "eligible": 752,
+        "fused_total_ms": [
+          2300.412933,
+          2302.324447
+        ],
+        "numeric_correct": [
+          72,
+          72
+        ],
+        "pooling": "function",
+        "reference_over_fused": [
+          4.080383841677872,
+          4.077721728244325
+        ],
+        "reference_total_ms": [
+          9386.567761,
+          9388.238422999999
+        ]
+      }
+    ],
+    "raw": 1319,
+    "receipt": "f48cf6c5b2dc240d73088ddbed7d933a172f0151097b7aa75c61733639ee1d38",
+    "reproduction_script": "32cbb56b31cf140b94488e278c471009c067be0e20bfc6b526787b46a74332cd",
+    "route": "public_fused_reproduction",
+    "verified": true
+  },
+  "reproduce": [
+    "Use the five seed archives from the projection report in numerical seed order.",
+    "python d12a_fused_reproduce.py --model s37.npz SHA37 --model s83.npz SHA83 --model s109.npz SHA109 --model s139.npz SHA139 --model s173.npz SHA173 --test test.jsonl",
+    "For single prompts: python d12a_fused_cpu.py --model s37.npz SHA37 --model s83.npz SHA83 --model s109.npz SHA109 --model s139.npz SHA139 --model s173.npz SHA173 --prompt \"There are 3 rows of 8 desks and 5 extra desks. How many desks?\""
+  ],
+  "runtime": {
+    "cpu_threads": 1,
+    "numpy": "2.5.5",
+    "python": "3.12",
+    "torch": "2.8.0+cpu"
+  },
+  "status": "Opt-in FP32 research backend. Same parameter values, lexical resolver and decoder; logits are not bit-identical. All observed answers and plans matched in the registered tests. No claimed accuracy change.",
+  "timing": {
+    "accepted": true,
+    "architecture": "5 fixed mean_domain FP32 seeds; same lexical resolver, arithmetic and posterior aggregation. Single-item packed reference vs stacked seed and bidirectional GRU recurrence.",
+    "code": "97c72dab0c714bb7b7ff2b7118aa98c643f3c3196b6fd6619d3a3af39d7eb402",
+    "cold_first_call_sequence": [
+      {
+        "api": "standard",
+        "cpu_ms": 17.102998,
+        "wall_ms": 17.103689
+      },
+      {
+        "api": "fused",
+        "cpu_ms": 33.641327,
+        "wall_ms": 33.643378999999996
+      }
+    ],
+    "eligible": 752,
+    "ensemble_rounding_disagreements": {
+      "legal_answer": 0,
+      "legal_mass_answer": 0,
+      "legal_mass_plan": 0,
+      "legal_plan": 0,
+      "nonneg_answer": 0,
+      "nonneg_mass_answer": 0,
+      "nonneg_mass_plan": 0,
+      "nonneg_plan": 0
+    },
+    "fit_hash": "4eb8a173f3f43b3f5c71ce39916c1d8077617fb0abb49e874d88e33a0c58dd01",
+    "frozen_hash": "91a98f7927e16da57ca38efc1af7695dbfb3e821b2aba10a12e4b797fdb618f6",
+    "individual_rounding_disagreements": {
+      "legal_answer": 0,
+      "legal_mass_answer": 0,
+      "legal_mass_plan": 0,
+      "legal_plan": 0,
+      "nonneg_answer": 0,
+      "nonneg_mass_answer": 0,
+      "nonneg_mass_plan": 0,
+      "nonneg_plan": 0
+    },
+    "logits": {
+      "changed": 1725587,
+      "logits": 1990080
+    },
+    "max_abs_logit": 1.9073486328125e-05,
+    "n": 1319,
+    "note": "Both APIs include parse+neural inference+decode; initialization excluded. Mean interval: 1500 paired prompt-index resamples, not independent machines or scheduling environments. Alternating order on a fixed shuffled sequence. Timing denominators exclude matched abstentions. Warm single-item only. Other jobs may share CPU. Observed parity is not a bitwise or all-input guarantee.",
+    "pack_cpu_ms": 9.696819,
+    "pack_wall_ms": 9.697640999999999,
+    "policies": {
+      "legal": {
+        "mismatches": {
+          "answer": 0,
+          "plan": 0,
+          "response": 0
+        },
+        "numeric_correct": [
+          61,
+          61
+        ],
+        "timing": {
+          "cpu": {
+            "faster": 751,
+            "fused": {
+              "mean_ms": 3.330383650265958,
+              "p50_ms": 3.0068045,
+              "p90_ms": 4.4532621,
+              "total_ms": 2504.4485050000003
+            },
+            "mean_ratio_interval": [
+              3.684808831991525,
+              4.125851633515939
+            ],
+            "median_ratio": 4.030663450184407,
+            "reference": {
+              "mean_ms": 13.12897086968085,
+              "p50_ms": 12.119416999999999,
+              "p90_ms": 18.0331348,
+              "total_ms": 9872.986094
+            },
+            "total_ratio": 3.9421797151305373
+          },
+          "wall": {
+            "faster": 751,
+            "fused": {
+              "mean_ms": 3.332045768617021,
+              "p50_ms": 3.0083599999999997,
+              "p90_ms": 4.4549132,
+              "total_ms": 2505.698418
+            },
+            "mean_ratio_interval": [
+              3.6669783223134864,
+              4.117456460235095
+            ],
+            "median_ratio": 4.02920727572498,
+            "reference": {
+              "mean_ms": 13.131090921542555,
+              "p50_ms": 12.121305999999999,
+              "p90_ms": 18.0348929,
+              "total_ms": 9874.580373
+            },
+            "total_ratio": 3.9408495060956694
+          }
+        }
+      },
+      "nonneg_mass": {
+        "mismatches": {
+          "answer": 0,
+          "plan": 0,
+          "response": 0
+        },
+        "numeric_correct": [
+          72,
+          72
+        ],
+        "timing": {
+          "cpu": {
+            "faster": 751,
+            "fused": {
+              "mean_ms": 3.231612041223405,
+              "p50_ms": 2.951403,
+              "p90_ms": 4.427295699999999,
+              "total_ms": 2430.1722550000004
+            },
+            "mean_ratio_interval": [
+              3.935882204717768,
+              4.20977875438287
+            ],
+            "median_ratio": 4.116872043567076,
+            "reference": {
+              "mean_ms": 13.196339269946808,
+              "p50_ms": 12.1505485,
+              "p90_ms": 18.032508,
+              "total_ms": 9923.647131
+            },
+            "total_ratio": 4.0835159361985225
+          },
+          "wall": {
+            "faster": 751,
+            "fused": {
+              "mean_ms": 3.2332875571808515,
+              "p50_ms": 2.9530845,
+              "p90_ms": 4.428887799999999,
+              "total_ms": 2431.432243
+            },
+            "mean_ratio_interval": [
+              3.939431323181439,
+              4.225503594862647
+            ],
+            "median_ratio": 4.115114721573325,
+            "reference": {
+              "mean_ms": 13.199072710106382,
+              "p50_ms": 12.152281499999999,
+              "p90_ms": 18.036590399999998,
+              "total_ms": 9925.702678
+            },
+            "total_ratio": 4.08224523079996
+          }
+        }
+      }
+    },
+    "profile_hash": "5cd317addd9babd78139d5bb4d9f99889324ed50955eefd57e218618ba387949",
+    "rejections": 567,
+    "route": "single_prompt_cpu_fusion",
+    "seconds": 39.288743926008465,
+    "started_with_models_loaded": true,
+    "tensor_bytes": 6566600,
+    "threads": 1
+  },
+  "title": "VM-Math | Batch-one CPU recurrent fusion for the five-seed two-action model"
+}
