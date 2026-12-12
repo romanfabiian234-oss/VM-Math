@@ -1,0 +1,2412 @@
+{
+  "artifacts": {
+    "d12a-bound.json": "16c6ae27ab33a870a51fd324708d41497657726523e025883bacdd7da664c0c3",
+    "d12a-support-contract.json": "e1c36be95d520aa8a3dcf47c0814b90bdfd3922bd5370502459582767994bd4d",
+    "d12a-support-held.json": "93fcc4bbbb46e407742c1aee02154caed72b448ee29c795ae09822f1880d5643",
+    "d12a-support-replay.json": "c52c72c79e2108760ec6350b84ea25e357bea6ad053968c49a27a1f3a3902bee",
+    "d12a-support2.json": "20abae4597002625758200de8ec6a0872fb5a4e141fd93a1b506825d795b5041"
+  },
+  "decision": "Most single-model improvement comes from the domain prior, not parameter learning. Signed stress cases demonstrate real losses. Use only on caller-confirmed support. No adaptive early exit promoted; savings missed the prespecified 7% threshold.",
+  "files": {
+    "d12a_broad_package.py": "dcca154d52d8d9b906c79317493ed69075aec40b61bbdda8a788c73dbeeea087",
+    "d12a_portable_fit.py": "3eb402f9e2828b9b272ce743cd43dec9bd6eb50851120a0a0230544bd4d9d8b8",
+    "d12a_projection_runtime.py": "5cd317addd9babd78139d5bb4d9f99889324ed50955eefd57e218618ba387949",
+    "d12a_runtime.py": "7ca8bc3fc1c62b7675f7b463be216a2fdb7b7f93ff3c9977838fd56b0f200e2e",
+    "d12s_integer_plan_classes.py": "6c6aa408855bafe1b484ba3170b45369283080ce3db56bad147de2fed8656e2a",
+    "d12s_integer_plan_extended.py": "be015a08418bc5d58ea29c423e15a0bb3fd293555732177676081e53df47110a"
+  },
+  "held": {
+    "asdiv": {
+      "contrast": {
+        "deltas": [
+          13,
+          11,
+          23,
+          14,
+          10
+        ],
+        "groups": 180,
+        "losses": 1,
+        "net": 71,
+        "net_pp": 7.888888888888889,
+        "paired_p": 2.4424906541753444e-15,
+        "wins": 54
+      },
+      "counts": {
+        "legal": {
+          "collision": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            57,
+            44,
+            39,
+            50,
+            26,
+            51
+          ],
+          "numeric": [
+            39,
+            38,
+            41,
+            53,
+            57,
+            52
+          ],
+          "universal": [
+            39,
+            38,
+            41,
+            53,
+            57,
+            52
+          ]
+        },
+        "legal_mass": {
+          "collision": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            57,
+            46,
+            38,
+            50,
+            27,
+            47
+          ],
+          "numeric": [
+            40,
+            38,
+            43,
+            52,
+            59,
+            65
+          ],
+          "universal": [
+            40,
+            38,
+            43,
+            52,
+            59,
+            65
+          ]
+        },
+        "nonneg": {
+          "collision": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "numeric": [
+            53,
+            48,
+            61,
+            67,
+            66,
+            72
+          ],
+          "universal": [
+            53,
+            48,
+            61,
+            67,
+            66,
+            72
+          ]
+        },
+        "nonneg_mass": {
+          "collision": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "numeric": [
+            52,
+            49,
+            64,
+            67,
+            67,
+            86
+          ],
+          "universal": [
+            52,
+            49,
+            64,
+            67,
+            67,
+            86
+          ]
+        }
+      },
+      "meta": {
+        "n": 180,
+        "n_groups": 180,
+        "sha256": "1daab06cad1a881407eaa21b9098df6ec749e0ab0ed01cac07bd3c5269274ab4"
+      },
+      "universal_effects": {
+        "legal->legal_mass": {
+          "across_five": {
+            "base": 228,
+            "candidate": 232,
+            "harmed": 2,
+            "helped": 6
+          },
+          "ensemble": {
+            "base": 52,
+            "candidate": 65,
+            "harmed": 4,
+            "helped": 17
+          }
+        },
+        "legal->nonneg": {
+          "across_five": {
+            "base": 228,
+            "candidate": 295,
+            "harmed": 0,
+            "helped": 67
+          },
+          "ensemble": {
+            "base": 52,
+            "candidate": 72,
+            "harmed": 2,
+            "helped": 22
+          }
+        },
+        "legal->nonneg_mass": {
+          "across_five": {
+            "base": 228,
+            "candidate": 299,
+            "harmed": 1,
+            "helped": 72
+          },
+          "ensemble": {
+            "base": 52,
+            "candidate": 86,
+            "harmed": 4,
+            "helped": 38
+          }
+        },
+        "legal_mass->nonneg_mass": {
+          "across_five": {
+            "base": 232,
+            "candidate": 299,
+            "harmed": 0,
+            "helped": 67
+          },
+          "ensemble": {
+            "base": 65,
+            "candidate": 86,
+            "harmed": 2,
+            "helped": 23
+          }
+        },
+        "nonneg->nonneg_mass": {
+          "across_five": {
+            "base": 295,
+            "candidate": 299,
+            "harmed": 3,
+            "helped": 7
+          },
+          "ensemble": {
+            "base": 72,
+            "candidate": 86,
+            "harmed": 7,
+            "helped": 21
+          }
+        }
+      }
+    },
+    "cogcomp": {
+      "contrast": {
+        "deltas": [
+          10,
+          8,
+          10,
+          13,
+          12
+        ],
+        "groups": 189,
+        "losses": 1,
+        "net": 53,
+        "net_pp": 5.608465608465608,
+        "paired_p": 1.4097167877480388e-11,
+        "wins": 41
+      },
+      "counts": {
+        "legal": {
+          "collision": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            58,
+            44,
+            47,
+            48,
+            30,
+            48
+          ],
+          "numeric": [
+            18,
+            46,
+            27,
+            37,
+            45,
+            39
+          ],
+          "universal": [
+            18,
+            45,
+            27,
+            36,
+            45,
+            39
+          ]
+        },
+        "legal_mass": {
+          "collision": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            59,
+            43,
+            47,
+            48,
+            29,
+            44
+          ],
+          "numeric": [
+            17,
+            46,
+            27,
+            38,
+            47,
+            45
+          ],
+          "universal": [
+            17,
+            45,
+            27,
+            37,
+            47,
+            45
+          ]
+        },
+        "nonneg": {
+          "collision": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            1
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "numeric": [
+            31,
+            54,
+            38,
+            49,
+            55,
+            57
+          ],
+          "universal": [
+            30,
+            53,
+            36,
+            48,
+            55,
+            56
+          ]
+        },
+        "nonneg_mass": {
+          "collision": [
+            1,
+            1,
+            2,
+            1,
+            0,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "numeric": [
+            29,
+            54,
+            39,
+            50,
+            57,
+            65
+          ],
+          "universal": [
+            28,
+            53,
+            37,
+            49,
+            57,
+            65
+          ]
+        }
+      },
+      "meta": {
+        "n": 189,
+        "n_groups": 189,
+        "sha256": "a373017594a7d555974d9fc72f3a98361ea481f9dcd85f4beedff0679023a7cc"
+      },
+      "universal_effects": {
+        "legal->legal_mass": {
+          "across_five": {
+            "base": 171,
+            "candidate": 173,
+            "harmed": 1,
+            "helped": 3
+          },
+          "ensemble": {
+            "base": 39,
+            "candidate": 45,
+            "harmed": 5,
+            "helped": 11
+          }
+        },
+        "legal->nonneg": {
+          "across_five": {
+            "base": 171,
+            "candidate": 222,
+            "harmed": 0,
+            "helped": 51
+          },
+          "ensemble": {
+            "base": 39,
+            "candidate": 56,
+            "harmed": 2,
+            "helped": 19
+          }
+        },
+        "legal->nonneg_mass": {
+          "across_five": {
+            "base": 171,
+            "candidate": 224,
+            "harmed": 1,
+            "helped": 54
+          },
+          "ensemble": {
+            "base": 39,
+            "candidate": 65,
+            "harmed": 6,
+            "helped": 32
+          }
+        },
+        "legal_mass->nonneg_mass": {
+          "across_five": {
+            "base": 173,
+            "candidate": 224,
+            "harmed": 0,
+            "helped": 51
+          },
+          "ensemble": {
+            "base": 45,
+            "candidate": 65,
+            "harmed": 1,
+            "helped": 21
+          }
+        },
+        "nonneg->nonneg_mass": {
+          "across_five": {
+            "base": 222,
+            "candidate": 224,
+            "harmed": 3,
+            "helped": 5
+          },
+          "ensemble": {
+            "base": 56,
+            "candidate": 65,
+            "harmed": 8,
+            "helped": 17
+          }
+        }
+      }
+    },
+    "distraction insertion": {
+      "contrast": {
+        "deltas": [
+          6,
+          2,
+          2,
+          0,
+          1
+        ],
+        "groups": 37,
+        "losses": 0,
+        "net": 11,
+        "net_pp": 2.972972972972973,
+        "paired_p": 0.00390625,
+        "wins": 9
+      },
+      "counts": {
+        "legal": {
+          "both_numeric": [
+            3,
+            1,
+            3,
+            5,
+            3,
+            5
+          ],
+          "both_universal": [
+            3,
+            1,
+            3,
+            5,
+            3,
+            5
+          ],
+          "collision": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            15,
+            17,
+            11,
+            11,
+            15,
+            12
+          ],
+          "numeric": [
+            15,
+            9,
+            11,
+            16,
+            14,
+            20
+          ],
+          "universal": [
+            15,
+            9,
+            11,
+            15,
+            13,
+            20
+          ]
+        },
+        "legal_mass": {
+          "both_numeric": [
+            3,
+            1,
+            3,
+            5,
+            3,
+            6
+          ],
+          "both_universal": [
+            3,
+            1,
+            3,
+            5,
+            3,
+            6
+          ],
+          "collision": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            15,
+            17,
+            11,
+            11,
+            15,
+            9
+          ],
+          "numeric": [
+            16,
+            9,
+            11,
+            16,
+            14,
+            20
+          ],
+          "universal": [
+            16,
+            9,
+            11,
+            15,
+            13,
+            19
+          ]
+        },
+        "nonneg": {
+          "both_numeric": [
+            5,
+            1,
+            3,
+            5,
+            3,
+            5
+          ],
+          "both_universal": [
+            5,
+            1,
+            3,
+            5,
+            3,
+            5
+          ],
+          "collision": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "numeric": [
+            20,
+            10,
+            12,
+            16,
+            15,
+            21
+          ],
+          "universal": [
+            20,
+            10,
+            12,
+            15,
+            14,
+            21
+          ]
+        },
+        "nonneg_mass": {
+          "both_numeric": [
+            5,
+            1,
+            3,
+            5,
+            3,
+            6
+          ],
+          "both_universal": [
+            5,
+            1,
+            3,
+            5,
+            3,
+            6
+          ],
+          "collision": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "numeric": [
+            21,
+            11,
+            13,
+            16,
+            15,
+            23
+          ],
+          "universal": [
+            21,
+            11,
+            13,
+            15,
+            14,
+            22
+          ]
+        }
+      },
+      "meta": {
+        "n": 74,
+        "n_groups": 37,
+        "sha256": "c3e48039cf65332d9e81f9ad5604d70e255089f85ea32c9d0215529d45bd36a9"
+      },
+      "universal_effects": {
+        "legal->legal_mass": {
+          "across_five": {
+            "base": 63,
+            "candidate": 64,
+            "harmed": 0,
+            "helped": 1
+          },
+          "ensemble": {
+            "base": 20,
+            "candidate": 19,
+            "harmed": 3,
+            "helped": 2
+          }
+        },
+        "legal->nonneg": {
+          "across_five": {
+            "base": 63,
+            "candidate": 71,
+            "harmed": 0,
+            "helped": 8
+          },
+          "ensemble": {
+            "base": 20,
+            "candidate": 21,
+            "harmed": 0,
+            "helped": 1
+          }
+        },
+        "legal->nonneg_mass": {
+          "across_five": {
+            "base": 63,
+            "candidate": 74,
+            "harmed": 0,
+            "helped": 11
+          },
+          "ensemble": {
+            "base": 20,
+            "candidate": 22,
+            "harmed": 2,
+            "helped": 4
+          }
+        },
+        "legal_mass->nonneg_mass": {
+          "across_five": {
+            "base": 64,
+            "candidate": 74,
+            "harmed": 0,
+            "helped": 10
+          },
+          "ensemble": {
+            "base": 19,
+            "candidate": 22,
+            "harmed": 0,
+            "helped": 3
+          }
+        },
+        "nonneg->nonneg_mass": {
+          "across_five": {
+            "base": 71,
+            "candidate": 74,
+            "harmed": 0,
+            "helped": 3
+          },
+          "ensemble": {
+            "base": 21,
+            "candidate": 22,
+            "harmed": 2,
+            "helped": 3
+          }
+        }
+      }
+    },
+    "gsm": {
+      "contrast": {
+        "deltas": [
+          8,
+          3,
+          3,
+          0,
+          2
+        ],
+        "groups": 116,
+        "losses": 0,
+        "net": 16,
+        "net_pp": 2.7586206896551726,
+        "paired_p": 6.103515625e-05,
+        "wins": 15
+      },
+      "counts": {
+        "legal": {
+          "collision": [
+            1,
+            1,
+            0,
+            3,
+            3,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            23,
+            17,
+            13,
+            21,
+            10,
+            13
+          ],
+          "numeric": [
+            35,
+            27,
+            27,
+            33,
+            37,
+            41
+          ],
+          "universal": [
+            34,
+            26,
+            27,
+            30,
+            34,
+            41
+          ]
+        },
+        "legal_mass": {
+          "collision": [
+            1,
+            1,
+            0,
+            3,
+            3,
+            1
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            23,
+            16,
+            13,
+            20,
+            9,
+            8
+          ],
+          "numeric": [
+            36,
+            27,
+            28,
+            33,
+            38,
+            46
+          ],
+          "universal": [
+            35,
+            26,
+            28,
+            30,
+            35,
+            45
+          ]
+        },
+        "nonneg": {
+          "collision": [
+            1,
+            1,
+            0,
+            3,
+            3,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "numeric": [
+            42,
+            28,
+            29,
+            33,
+            39,
+            44
+          ],
+          "universal": [
+            41,
+            27,
+            29,
+            30,
+            36,
+            44
+          ]
+        },
+        "nonneg_mass": {
+          "collision": [
+            1,
+            1,
+            0,
+            3,
+            3,
+            1
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "numeric": [
+            43,
+            30,
+            30,
+            33,
+            39,
+            49
+          ],
+          "universal": [
+            42,
+            29,
+            30,
+            30,
+            36,
+            48
+          ]
+        }
+      },
+      "meta": {
+        "n": 116,
+        "n_groups": 116,
+        "sha256": "5452a4f1286c29154f52f2d8dc91e37608a6cefeabcb7689eedabdcff2a739fb"
+      },
+      "universal_effects": {
+        "legal->legal_mass": {
+          "across_five": {
+            "base": 151,
+            "candidate": 154,
+            "harmed": 0,
+            "helped": 3
+          },
+          "ensemble": {
+            "base": 41,
+            "candidate": 45,
+            "harmed": 3,
+            "helped": 7
+          }
+        },
+        "legal->nonneg": {
+          "across_five": {
+            "base": 151,
+            "candidate": 163,
+            "harmed": 0,
+            "helped": 12
+          },
+          "ensemble": {
+            "base": 41,
+            "candidate": 44,
+            "harmed": 0,
+            "helped": 3
+          }
+        },
+        "legal->nonneg_mass": {
+          "across_five": {
+            "base": 151,
+            "candidate": 167,
+            "harmed": 0,
+            "helped": 16
+          },
+          "ensemble": {
+            "base": 41,
+            "candidate": 48,
+            "harmed": 2,
+            "helped": 9
+          }
+        },
+        "legal_mass->nonneg_mass": {
+          "across_five": {
+            "base": 154,
+            "candidate": 167,
+            "harmed": 0,
+            "helped": 13
+          },
+          "ensemble": {
+            "base": 45,
+            "candidate": 48,
+            "harmed": 0,
+            "helped": 3
+          }
+        },
+        "nonneg->nonneg_mass": {
+          "across_five": {
+            "base": 163,
+            "candidate": 167,
+            "harmed": 0,
+            "helped": 4
+          },
+          "ensemble": {
+            "base": 44,
+            "candidate": 48,
+            "harmed": 3,
+            "helped": 7
+          }
+        }
+      }
+    },
+    "problem understanding": {
+      "contrast": {
+        "deltas": [
+          6,
+          2,
+          4,
+          0,
+          6
+        ],
+        "groups": 41,
+        "losses": 0,
+        "net": 18,
+        "net_pp": 4.390243902439025,
+        "paired_p": 0.0001220703125,
+        "wins": 14
+      },
+      "counts": {
+        "legal": {
+          "both_numeric": [
+            4,
+            1,
+            1,
+            3,
+            6,
+            6
+          ],
+          "both_universal": [
+            4,
+            1,
+            1,
+            3,
+            5,
+            6
+          ],
+          "collision": [
+            0,
+            0,
+            0,
+            2,
+            2,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            16,
+            18,
+            13,
+            18,
+            13,
+            16
+          ],
+          "numeric": [
+            16,
+            11,
+            12,
+            17,
+            26,
+            25
+          ],
+          "universal": [
+            16,
+            11,
+            12,
+            15,
+            24,
+            25
+          ]
+        },
+        "legal_mass": {
+          "both_numeric": [
+            4,
+            1,
+            1,
+            3,
+            7,
+            8
+          ],
+          "both_universal": [
+            4,
+            1,
+            1,
+            3,
+            6,
+            7
+          ],
+          "collision": [
+            0,
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            17,
+            18,
+            13,
+            17,
+            12,
+            11
+          ],
+          "numeric": [
+            16,
+            11,
+            12,
+            17,
+            27,
+            27
+          ],
+          "universal": [
+            16,
+            11,
+            12,
+            15,
+            25,
+            26
+          ]
+        },
+        "nonneg": {
+          "both_numeric": [
+            4,
+            1,
+            1,
+            3,
+            8,
+            8
+          ],
+          "both_universal": [
+            4,
+            1,
+            1,
+            3,
+            7,
+            8
+          ],
+          "collision": [
+            0,
+            1,
+            0,
+            2,
+            2,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "numeric": [
+            22,
+            13,
+            16,
+            17,
+            31,
+            31
+          ],
+          "universal": [
+            22,
+            12,
+            16,
+            15,
+            29,
+            31
+          ]
+        },
+        "nonneg_mass": {
+          "both_numeric": [
+            4,
+            1,
+            1,
+            3,
+            8,
+            7
+          ],
+          "both_universal": [
+            4,
+            1,
+            1,
+            3,
+            7,
+            6
+          ],
+          "collision": [
+            0,
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "numeric": [
+            22,
+            14,
+            16,
+            17,
+            32,
+            31
+          ],
+          "universal": [
+            22,
+            13,
+            16,
+            15,
+            30,
+            30
+          ]
+        }
+      },
+      "meta": {
+        "n": 82,
+        "n_groups": 41,
+        "sha256": "b6da3357557380d6de7570053cbe3598512b105e59626bd75606d2e59cc980a3"
+      },
+      "universal_effects": {
+        "legal->legal_mass": {
+          "across_five": {
+            "base": 78,
+            "candidate": 79,
+            "harmed": 0,
+            "helped": 1
+          },
+          "ensemble": {
+            "base": 25,
+            "candidate": 26,
+            "harmed": 3,
+            "helped": 4
+          }
+        },
+        "legal->nonneg": {
+          "across_five": {
+            "base": 78,
+            "candidate": 94,
+            "harmed": 0,
+            "helped": 16
+          },
+          "ensemble": {
+            "base": 25,
+            "candidate": 31,
+            "harmed": 0,
+            "helped": 6
+          }
+        },
+        "legal->nonneg_mass": {
+          "across_five": {
+            "base": 78,
+            "candidate": 96,
+            "harmed": 0,
+            "helped": 18
+          },
+          "ensemble": {
+            "base": 25,
+            "candidate": 30,
+            "harmed": 2,
+            "helped": 7
+          }
+        },
+        "legal_mass->nonneg_mass": {
+          "across_five": {
+            "base": 79,
+            "candidate": 96,
+            "harmed": 0,
+            "helped": 17
+          },
+          "ensemble": {
+            "base": 26,
+            "candidate": 30,
+            "harmed": 1,
+            "helped": 5
+          }
+        },
+        "nonneg->nonneg_mass": {
+          "across_five": {
+            "base": 94,
+            "candidate": 96,
+            "harmed": 0,
+            "helped": 2
+          },
+          "ensemble": {
+            "base": 31,
+            "candidate": 30,
+            "harmed": 4,
+            "helped": 3
+          }
+        }
+      }
+    },
+    "svamp": {
+      "contrast": {
+        "deltas": [
+          8,
+          4,
+          9,
+          7,
+          6
+        ],
+        "groups": 94,
+        "losses": 2,
+        "net": 34,
+        "net_pp": 7.23404255319149,
+        "paired_p": 3.203749656677246e-06,
+        "wins": 25
+      },
+      "counts": {
+        "legal": {
+          "collision": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            40,
+            22,
+            25,
+            21,
+            12,
+            28
+          ],
+          "numeric": [
+            15,
+            20,
+            24,
+            24,
+            23,
+            21
+          ],
+          "universal": [
+            14,
+            20,
+            24,
+            24,
+            23,
+            21
+          ]
+        },
+        "legal_mass": {
+          "collision": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            39,
+            23,
+            25,
+            22,
+            12,
+            27
+          ],
+          "numeric": [
+            14,
+            19,
+            25,
+            24,
+            23,
+            25
+          ],
+          "universal": [
+            13,
+            19,
+            25,
+            24,
+            23,
+            25
+          ]
+        },
+        "nonneg": {
+          "collision": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "numeric": [
+            25,
+            24,
+            32,
+            31,
+            28,
+            27
+          ],
+          "universal": [
+            24,
+            24,
+            32,
+            31,
+            28,
+            27
+          ]
+        },
+        "nonneg_mass": {
+          "collision": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_answer": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "neg_output": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "numeric": [
+            23,
+            24,
+            33,
+            31,
+            29,
+            30
+          ],
+          "universal": [
+            22,
+            24,
+            33,
+            31,
+            29,
+            30
+          ]
+        }
+      },
+      "meta": {
+        "n": 94,
+        "n_groups": 94,
+        "sha256": "ddcc601e6698dd34d1bcc6b29ff1501086f39d1b7cb5577e96784955b3e72563"
+      },
+      "universal_effects": {
+        "legal->legal_mass": {
+          "across_five": {
+            "base": 105,
+            "candidate": 104,
+            "harmed": 3,
+            "helped": 2
+          },
+          "ensemble": {
+            "base": 21,
+            "candidate": 25,
+            "harmed": 4,
+            "helped": 8
+          }
+        },
+        "legal->nonneg": {
+          "across_five": {
+            "base": 105,
+            "candidate": 139,
+            "harmed": 0,
+            "helped": 34
+          },
+          "ensemble": {
+            "base": 21,
+            "candidate": 27,
+            "harmed": 0,
+            "helped": 6
+          }
+        },
+        "legal->nonneg_mass": {
+          "across_five": {
+            "base": 105,
+            "candidate": 139,
+            "harmed": 2,
+            "helped": 36
+          },
+          "ensemble": {
+            "base": 21,
+            "candidate": 30,
+            "harmed": 4,
+            "helped": 13
+          }
+        },
+        "legal_mass->nonneg_mass": {
+          "across_five": {
+            "base": 104,
+            "candidate": 139,
+            "harmed": 0,
+            "helped": 35
+          },
+          "ensemble": {
+            "base": 25,
+            "candidate": 30,
+            "harmed": 2,
+            "helped": 7
+          }
+        },
+        "nonneg->nonneg_mass": {
+          "across_five": {
+            "base": 139,
+            "candidate": 139,
+            "harmed": 3,
+            "helped": 3
+          },
+          "ensemble": {
+            "base": 27,
+            "candidate": 30,
+            "harmed": 4,
+            "helped": 7
+          }
+        }
+      }
+    }
+  },
+  "member_savings_probe": {
+    "hist": {
+      "integer": {
+        "function": {
+          "3": 39,
+          "4": 150,
+          "5": 563
+        },
+        "trace": {
+          "3": 3,
+          "4": 73,
+          "5": 676
+        }
+      },
+      "nonnegative_final": {
+        "function": {
+          "3": 51,
+          "4": 159,
+          "5": 542
+        },
+        "trace": {
+          "3": 4,
+          "4": 83,
+          "5": 665
+        }
+      }
+    },
+    "n": 752,
+    "note": "Observational savings only, achieved by skipping late member evaluations when the leading function or exact path cannot be overtaken. Time must be measured separately. Require both domains saving at least 7% before a latency run.",
+    "route": "remaining_mass_early_exit_qualification",
+    "savings": {
+      "integer": {
+        "function": 0.06063829787234042,
+        "trace": 0.02101063829787234
+      },
+      "nonnegative_final": {
+        "function": 0.06941489361702127,
+        "trace": 0.02420212765957447
+      }
+    },
+    "seconds": 3.3663153150118887,
+    "test_function": false,
+    "test_trace": false
+  },
+  "model_sha256": "4eb8a173f3f43b3f5c71ce39916c1d8077617fb0abb49e874d88e33a0c58dd01",
+  "previous": "816cd5c675377948f862a15efb776d411e04aeb7299b1bc1e73695b01433a1a3",
+  "primary": "Mean-domain single models; signed path vs nonnegative final + class mass. Two-sided sign randomization grouped by masked prompt (paired perturbations by pair), aggregating seeds within group. Holm over SVAMP and CogComp passed. Reused source panels, no held-label fitting. Shared phrasing and small counts remain limitations.",
+  "raw_gsm8k": {
+    "abstained": 567,
+    "answered": 752,
+    "contrast": {
+      "deltas": [
+        8,
+        7,
+        4,
+        4,
+        4
+      ],
+      "groups": 752,
+      "losses": 2,
+      "net": 27,
+      "net_pp": 0.7180851063829787,
+      "paired_p": 2.4512410163879395e-06,
+      "wins": 26
+    },
+    "counts": {
+      "legal": {
+        "correct": [
+          56,
+          48,
+          46,
+          52,
+          57,
+          61
+        ],
+        "two_correct": [
+          19,
+          14,
+          16,
+          21,
+          17,
+          17
+        ]
+      },
+      "legal_mass": {
+        "correct": [
+          57,
+          46,
+          46,
+          52,
+          59,
+          68
+        ],
+        "two_correct": [
+          19,
+          14,
+          16,
+          21,
+          17,
+          20
+        ]
+      },
+      "nonneg": {
+        "correct": [
+          63,
+          54,
+          50,
+          56,
+          60,
+          68
+        ],
+        "two_correct": [
+          20,
+          16,
+          17,
+          23,
+          17,
+          16
+        ]
+      },
+      "nonneg_mass": {
+        "correct": [
+          64,
+          55,
+          50,
+          56,
+          61,
+          72
+        ],
+        "two_correct": [
+          20,
+          16,
+          17,
+          23,
+          17,
+          20
+        ]
+      }
+    },
+    "negative_targets_in_scope": 1,
+    "numeric_effects": {
+      "legal->legal_mass": {
+        "across_five": {
+          "base": 259,
+          "candidate": 260,
+          "harmed": 3,
+          "helped": 4
+        },
+        "ensemble": {
+          "base": 61,
+          "candidate": 68,
+          "harmed": 4,
+          "helped": 11
+        }
+      },
+      "legal->nonneg": {
+        "across_five": {
+          "base": 259,
+          "candidate": 283,
+          "harmed": 0,
+          "helped": 24
+        },
+        "ensemble": {
+          "base": 61,
+          "candidate": 68,
+          "harmed": 2,
+          "helped": 9
+        }
+      },
+      "legal->nonneg_mass": {
+        "across_five": {
+          "base": 259,
+          "candidate": 286,
+          "harmed": 2,
+          "helped": 29
+        },
+        "ensemble": {
+          "base": 61,
+          "candidate": 72,
+          "harmed": 4,
+          "helped": 15
+        }
+      },
+      "legal_mass->nonneg_mass": {
+        "across_five": {
+          "base": 260,
+          "candidate": 286,
+          "harmed": 0,
+          "helped": 26
+        },
+        "ensemble": {
+          "base": 68,
+          "candidate": 72,
+          "harmed": 1,
+          "helped": 5
+        }
+      },
+      "nonneg->nonneg_mass": {
+        "across_five": {
+          "base": 283,
+          "candidate": 286,
+          "harmed": 2,
+          "helped": 5
+        },
+        "ensemble": {
+          "base": 68,
+          "candidate": 72,
+          "harmed": 7,
+          "helped": 11
+        }
+      }
+    },
+    "total": 1319,
+    "warning": "Previously studied raw source, all 1,319 prompts count, no label-based omission. Correct numeric answer can be accidental. One eligible answer is negative, so this profile is not valid globally."
+  },
+  "reproduce": [
+    "Train mean_domain as described in d12a-broad-report.json for 37,83,109,139,173 in this order. Use distinct archive filenames, recording each digest.",
+    "python d12a_projection_runtime.py --model s37.npz SHA37 --model s83.npz SHA83 --model s109.npz SHA109 --model s139.npz SHA139 --model s173.npz SHA173 --test test.jsonl --domain nonnegative_final --pooling function",
+    "Omit --domain and --pooling for the signed path control; single-model evaluation uses one --model pair."
+  ],
+  "runtime": {
+    "cpu_threads": 2,
+    "numpy": "2.5.5",
+    "python": "3.12",
+    "torch": "2.8.0+cpu"
+  },
+  "seed_order": [
+    37,
+    83,
+    109,
+    139,
+    173,
+    "ensemble"
+  ],
+  "source": "https://github.com/openai/grade-school-math/tree/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data",
+  "source_folds": {
+    "delta": [
+      8,
+      8,
+      7
+    ],
+    "n": 597,
+    "note": "Primary nonnegative final + domain probability marginal vs signed legal path. Diagnostic only on three blocked train folds. Require +12 universal and two winning folds before held replay. No target sign assumption for general applications.",
+    "results": {
+      "chain": {
+        "changed": 128,
+        "collision": 10,
+        "n": 597,
+        "numeric": 148,
+        "universal": 138
+      },
+      "chain_mass": {
+        "changed": 135,
+        "collision": 10,
+        "n": 597,
+        "numeric": 152,
+        "universal": 142
+      },
+      "legal": {
+        "collision": 9,
+        "n": 597,
+        "negative": 125,
+        "numeric": 127,
+        "universal": 118
+      },
+      "legal_mass": {
+        "changed": 12,
+        "collision": 9,
+        "n": 597,
+        "negative": 127,
+        "numeric": 129,
+        "universal": 120
+      },
+      "nonneg": {
+        "changed": 125,
+        "collision": 10,
+        "n": 597,
+        "numeric": 147,
+        "universal": 137
+      },
+      "nonneg_mass": {
+        "changed": 132,
+        "collision": 10,
+        "n": 597,
+        "numeric": 151,
+        "universal": 141
+      }
+    }
+  },
+  "status": "Optional nonnegative_final is valid only when independently warranted. Never infer applicability from wording, benchmark membership or hidden answers. Default signed integer path. Arithmetic checks do not certify the chosen interpretation.",
+  "stress": {
+    "default_parity": 40,
+    "examples": [
+      {
+        "answer": -8,
+        "plan": [
+          0,
+          1,
+          2,
+          1,
+          0
+        ],
+        "text": "A warehouse had 3 items in stock, shipped 15, then received 4. Allow negative stock for backorders. What is the signed final stock?"
+      },
+      {
+        "answer": -6,
+        "plan": [
+          0,
+          1,
+          2,
+          1,
+          1
+        ],
+        "text": "At noon it was 3 degrees. By midnight it fell 7 degrees and then fell another 2 degrees. What temperature is it now?"
+      },
+      {
+        "answer": -10,
+        "plan": [
+          0,
+          1,
+          2,
+          0,
+          1
+        ],
+        "text": "A fund received 3 dollars in donations and 6 from a grant. Costs were 19 dollars. What is the net balance, including any deficit?"
+      },
+      {
+        "answer": -15,
+        "plan": [
+          1,
+          2,
+          0,
+          2,
+          4
+        ],
+        "text": "A score starts at 3 points. Each of 6 mistakes costs 3 points. What is the signed score after the penalties?"
+      },
+      {
+        "answer": -10,
+        "plan": [
+          0,
+          1,
+          2,
+          2,
+          1
+        ],
+        "text": "A business earns 3 dollars on each of 4 orders, then pays a fee of 22 dollars. What is the net profit, even if negative?"
+      }
+    ],
+    "forced_correct_score_ranking_control": {
+      "nonnegative_loses": 80,
+      "signed_reference_correct": 80
+    },
+    "malformed_slots_rejected": 6,
+    "negative_cases": {
+      "n": 40,
+      "n_groups": 5,
+      "sha256": "d5b44fd5d068045ce29bd9d2ec0f538f4fdf4e039a372c7bea96f0e0c4766e9c"
+    },
+    "negative_intermediate_preserved": true,
+    "results": {
+      "legal": {
+        "collision": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_op": [
+          0,
+          16,
+          8,
+          8,
+          16,
+          8
+        ],
+        "n": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "neg_answer": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "neg_output": [
+          8,
+          16,
+          16,
+          24,
+          16,
+          16
+        ],
+        "numeric": [
+          0,
+          16,
+          8,
+          8,
+          16,
+          8
+        ],
+        "root_op": [
+          0,
+          16,
+          8,
+          16,
+          24,
+          8
+        ],
+        "strict": [
+          0,
+          8,
+          8,
+          8,
+          16,
+          8
+        ],
+        "universal": [
+          0,
+          16,
+          8,
+          8,
+          16,
+          8
+        ]
+      },
+      "legal_mass": {
+        "collision": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_op": [
+          0,
+          16,
+          8,
+          8,
+          16,
+          8
+        ],
+        "n": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "neg_answer": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "neg_output": [
+          8,
+          16,
+          16,
+          24,
+          16,
+          16
+        ],
+        "numeric": [
+          0,
+          16,
+          8,
+          8,
+          16,
+          8
+        ],
+        "root_op": [
+          0,
+          16,
+          8,
+          16,
+          24,
+          8
+        ],
+        "strict": [
+          0,
+          8,
+          8,
+          8,
+          16,
+          8
+        ],
+        "universal": [
+          0,
+          16,
+          8,
+          8,
+          16,
+          8
+        ]
+      },
+      "nonneg": {
+        "collision": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_op": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "neg_answer": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "neg_output": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_op": [
+          0,
+          0,
+          8,
+          0,
+          8,
+          8
+        ],
+        "strict": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "universal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "nonneg_mass": {
+        "collision": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "joint_op": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "neg_answer": [
+          40,
+          40,
+          40,
+          40,
+          40,
+          40
+        ],
+        "neg_output": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "numeric": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_op": [
+          0,
+          0,
+          8,
+          0,
+          8,
+          0
+        ],
+        "strict": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "universal": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "route": "signed_application_counterexamples",
+    "scope": "40 intentionally negative synthetic targets over five templates. Forced scores use known plan only to test policy semantics, not neural predictions. Domain violation must cost every otherwise correct answer. No false claim about generalization.",
+    "seeds": [
+      37,
+      83,
+      109,
+      139,
+      173,
+      "ensemble"
+    ],
+    "unknown_policy_rejected": 3,
+    "vectorized_agreement": 2751984
+  },
+  "terminology": {
+    "legal": "Signed integer, path posterior. Exact intermediate and terminal division.",
+    "legal_mass": "Signed integer, posterior marginal over partial integer functions.",
+    "nonneg": "As legal but final value must be >=0. An intermediate may still be negative.",
+    "nonneg_mass": "Both interventions. Within each network normalize after excluding invalid paths, then average posteriors across networks. Pool paths only if equivalent for all signed integer inputs and defined on the same input domain.",
+    "rows": "Five paired seeds, then one equally weighted posterior ensemble. Repeated predictions are not independent problems.",
+    "universal": "Exact reference partial function and atom identity, not merely equal numeric answer."
+  },
+  "title": "VM-Math | explicit final support, class pooling, and signed counterexamples"
+}
