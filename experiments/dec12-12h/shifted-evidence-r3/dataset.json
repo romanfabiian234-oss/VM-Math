@@ -1,0 +1,13 @@
+{
+ "bytes": 1748813,
+ "cases": 24688,
+ "dataset": "cd115969eb6ae2727b71b0298182103697d0bea8506bcd61892285cea6516007",
+ "lock": {
+  "data": "All labeled n=2..4 masks through four edges, lex edges with u=5,v=2, A in 0,2,-2,5,-5,7 representing all six collision types. Additional explicit n=4,m=5,k=2 weighted failure. Separate raw answers not needed, regenerated arithmetically.",
+  "scope": "simple unordered graph, signs per vertex, ordered endpoint coefficients 0<v<u; A is known left-minus-right center shift, common reference +100. All sign vectors possible. No semantics or calibration.",
+  "verification": "All sign pairs by response law, all upgrade masks and every flip set, all distance thresholds 1..n. Check maximal downgrade sizes and augmentation directly. Compare k1 component characterization. Price order expensive first, lower edge index first at ties. No continuous optimization or learning."
+ },
+ "python": "3.12.16",
+ "route": "SG4 unequal-center finite envelope; byte replay",
+ "source_sha": "84d20fcf88ed4aface80592743b8d39b97e3123bfad8b1c932034452ba1917e3"
+}
