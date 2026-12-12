@@ -1,0 +1,208 @@
+{
+  "base": "57a52c057d5ac7057e784987a210cfe9251667ecd6d0a911c495b659a5fcdc0a",
+  "constraints": "Exhaustive increasing subset size, lexicographically first sufficient witness, distinct unordered inputs in [-2,2]^3, full permutations of each input, alphabet sign/undefined with optional rank and frequency; minimum only in this dictionary. No generalization or accuracy claim.",
+  "ordered": {
+    "rank": {
+      "distinguished": 80,
+      "n": 80,
+      "single_ordered": [
+        {
+          "minimum_distance": 1,
+          "minimum_worlds": 1,
+          "required": 1,
+          "tested": 11,
+          "witness": [
+            [
+              -2,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "minimum_distance": 3,
+          "minimum_worlds": 3,
+          "required": 3,
+          "tested": 4438,
+          "witness": [
+            [
+              -2,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "single_world": [
+        -2,
+        0,
+        1
+      ],
+      "union": 80
+    },
+    "sign": {
+      "distinguished": 77,
+      "n": 80,
+      "single_ordered": [
+        {
+          "minimum_distance": 1,
+          "minimum_worlds": 2,
+          "required": 1,
+          "tested": 45,
+          "witness": [
+            [
+              -2,
+              -2,
+              -2
+            ],
+            [
+              -2,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "minimum_distance": 3,
+          "minimum_worlds": 4,
+          "required": 3,
+          "tested": 14771,
+          "witness": [
+            [
+              -2,
+              -2,
+              -1
+            ],
+            [
+              -2,
+              -1,
+              1
+            ],
+            [
+              -2,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              2
+            ]
+          ]
+        }
+      ],
+      "single_world": [
+        -1,
+        0,
+        2
+      ],
+      "union": 80
+    }
+  },
+  "route": "minimum_signed_rank_certificate",
+  "source_sha": "802a3e0ad7b87d374aaefcd2655b31a8b863dcd54b0a4cb1f235d639c1943cca",
+  "symbols": {
+    "rank": [
+      {
+        "minimum_distance": 1,
+        "minimum_worlds": 1,
+        "required": 1,
+        "tested": 7,
+        "witness": [
+          [
+            -2,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "minimum_distance": 3,
+        "minimum_worlds": 3,
+        "required": 3,
+        "tested": 2980,
+        "witness": [
+          [
+            -2,
+            -1,
+            0
+          ],
+          [
+            -2,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            2
+          ]
+        ]
+      }
+    ],
+    "sign": [
+      {
+        "minimum_distance": 1,
+        "minimum_worlds": 2,
+        "required": 1,
+        "tested": 78,
+        "witness": [
+          [
+            -2,
+            -2,
+            -1
+          ],
+          [
+            -2,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "minimum_distance": 3,
+        "minimum_worlds": 5,
+        "required": 3,
+        "tested": 64545,
+        "witness": [
+          [
+            -2,
+            -2,
+            -2
+          ],
+          [
+            -2,
+            -2,
+            0
+          ],
+          [
+            -2,
+            -2,
+            1
+          ],
+          [
+            -2,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  "worlds": 35
+}
