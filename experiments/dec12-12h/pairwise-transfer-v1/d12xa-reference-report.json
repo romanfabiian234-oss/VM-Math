@@ -1,0 +1,509 @@
+{
+  "controls": "Reused Q255 TRAIN split, 22 uncertain cases uniformly omitted, same 233 validation positions and 112 dual labels across arms. Physical auxiliary grouping retained. 144 full-batch updates per fold, same family mass correction and exact signed inference. Extra 96 examples either family-count matched donor repetitions, plain new stories, or new stories plus class-margin loss against rotated or sibling foils. Reference trial keeps all 96 new stories, tests raw plain chart vs mean/scrambled/aligned ordered-reference vectors.",
+  "corpus": "48 entirely authored TRAIN pairs, two views each. Same visible values in each pair. Different masked wording, exact integer functions, and numeric answers. 12 motivation categories, 50 target classes represented in 96 samples. Independent answer table checks the typed expressions, not an independent human authorship audit. No exact or threshold-near intersection with Q255 under the existing masked four-gram criterion.",
+  "curriculum": {
+    "admission": false,
+    "effect": "Sibling loss is not better than ordinary cross-entropy. The matched natural-repeat control trails plain by 8/112 and 8/233, but none of the gain appears on the 121 unreviewed items. This is development evidence, not an independent gain.",
+    "scores": {
+      "plain": {
+        "alias": 30,
+        "all": 93,
+        "atom": 28,
+        "dual": 58,
+        "dual_family": 97,
+        "dual_head": 95,
+        "dual_numeric": 58,
+        "edited": 3,
+        "numeric": 96,
+        "train_pairs": 74,
+        "train_synthetic": 205,
+        "unreviewed": 35
+      },
+      "repetition": {
+        "alias": 24,
+        "all": 85,
+        "atom": 26,
+        "dual": 50,
+        "dual_family": 88,
+        "dual_head": 93,
+        "dual_numeric": 50,
+        "edited": 3,
+        "numeric": 89,
+        "train_pairs": 24,
+        "train_synthetic": 101,
+        "unreviewed": 35
+      },
+      "rotate": {
+        "alias": 30,
+        "all": 93,
+        "atom": 27,
+        "dual": 57,
+        "dual_family": 98,
+        "dual_head": 94,
+        "dual_numeric": 57,
+        "edited": 3,
+        "numeric": 95,
+        "train_pairs": 72,
+        "train_synthetic": 207,
+        "unreviewed": 36
+      },
+      "sibling": {
+        "alias": 29,
+        "all": 93,
+        "atom": 28,
+        "dual": 57,
+        "dual_family": 97,
+        "dual_head": 96,
+        "dual_numeric": 57,
+        "edited": 3,
+        "numeric": 96,
+        "train_pairs": 78,
+        "train_synthetic": 205,
+        "unreviewed": 36
+      }
+    },
+    "updates": 1728
+  },
+  "decision": "Aligned solves 14/27 repeated formerly impossible pair-fit opportunities vs plain 0 and mean 4. On the natural development panel aligned 59/112 (96/233) ties mean 59 (96), vs plain 58 (93). Predictive gate failed. No predictive opening of independent challenge sets; no deployment change.",
+  "impossibility": "All model input tensors (including source-selection and unit frames) and the ordered numeric pair coincide on 9 pairs despite distinct targets. For fixed deterministic evaluation the old system must fail at least one view per such pair. This bound applies to this representation and this set only. It does not apply to other VM-Math components.",
+  "oracle_diagnostics": {
+    "interpretation": "Replayed all three fixed aligned predictions with exact forecast digests. On reviewed data, restriction by true source alone permits 62/112 exact vs 59 unaided; restricting only by true first/root operation shapes permits 90. All nine repaired stories have correct operation-compatible highest classes under the latter oracle, vs 3 without. This suggests operation selection deserves direct supervision; it is not evidence of deployable answers or a causal model explanation.",
+    "metrics": {
+      "all": {
+        "collision_count": 639,
+        "correct_family": 192,
+        "exact": 96,
+        "miss_novel": 38,
+        "miss_seen": 99,
+        "n": 233,
+        "numeric": 100,
+        "oracle_copy_or_constant": 98,
+        "oracle_numeric": 219,
+        "oracle_op_shapes": 179,
+        "oracle_source": 104,
+        "oracle_source_op_shapes": 205,
+        "oracle_source_order": 121,
+        "rank_2": 28,
+        "rank_3to5": 39,
+        "rank_6to10": 28,
+        "rank_later": 42,
+        "target_supported": 189,
+        "unique_numeric": 91
+      },
+      "dual": {
+        "collision_count": 295,
+        "correct_family": 96,
+        "exact": 59,
+        "miss_novel": 8,
+        "miss_seen": 45,
+        "n": 112,
+        "numeric": 59,
+        "oracle_copy_or_constant": 59,
+        "oracle_numeric": 110,
+        "oracle_op_shapes": 90,
+        "oracle_source": 62,
+        "oracle_source_op_shapes": 100,
+        "oracle_source_order": 64,
+        "rank_2": 15,
+        "rank_3to5": 15,
+        "rank_6to10": 10,
+        "rank_later": 13,
+        "target_supported": 101,
+        "unique_numeric": 48
+      },
+      "original_alias": {
+        "collision_count": 173,
+        "correct_family": 49,
+        "exact": 30,
+        "miss_novel": 3,
+        "miss_seen": 24,
+        "n": 57,
+        "numeric": 30,
+        "oracle_copy_or_constant": 30,
+        "oracle_numeric": 57,
+        "oracle_op_shapes": 47,
+        "oracle_source": 31,
+        "oracle_source_op_shapes": 54,
+        "oracle_source_order": 31,
+        "rank_2": 9,
+        "rank_3to5": 6,
+        "rank_6to10": 5,
+        "rank_later": 7,
+        "target_supported": 54,
+        "unique_numeric": 22
+      },
+      "original_constant": {
+        "collision_count": 122,
+        "correct_family": 47,
+        "exact": 29,
+        "miss_novel": 5,
+        "miss_seen": 21,
+        "n": 55,
+        "numeric": 29,
+        "oracle_copy_or_constant": 29,
+        "oracle_numeric": 53,
+        "oracle_op_shapes": 43,
+        "oracle_source": 31,
+        "oracle_source_op_shapes": 46,
+        "oracle_source_order": 33,
+        "rank_2": 6,
+        "rank_3to5": 9,
+        "rank_6to10": 5,
+        "rank_later": 6,
+        "target_supported": 47,
+        "unique_numeric": 26
+      },
+      "repaired": {
+        "collision_count": 47,
+        "correct_family": 8,
+        "exact": 3,
+        "miss_novel": 0,
+        "miss_seen": 6,
+        "n": 9,
+        "numeric": 3,
+        "oracle_copy_or_constant": 3,
+        "oracle_numeric": 9,
+        "oracle_op_shapes": 9,
+        "oracle_source": 3,
+        "oracle_source_op_shapes": 9,
+        "oracle_source_order": 3,
+        "rank_2": 2,
+        "rank_3to5": 1,
+        "rank_6to10": 1,
+        "rank_later": 2,
+        "target_supported": 9,
+        "unique_numeric": 0
+      },
+      "unreviewed": {
+        "collision_count": 344,
+        "correct_family": 96,
+        "exact": 37,
+        "miss_novel": 30,
+        "miss_seen": 54,
+        "n": 121,
+        "numeric": 41,
+        "oracle_copy_or_constant": 39,
+        "oracle_numeric": 109,
+        "oracle_op_shapes": 89,
+        "oracle_source": 42,
+        "oracle_source_op_shapes": 105,
+        "oracle_source_order": 57,
+        "rank_2": 13,
+        "rank_3to5": 24,
+        "rank_6to10": 18,
+        "rank_later": 29,
+        "target_supported": 88,
+        "unique_numeric": 43
+      }
+    },
+    "protocol": "Diagnostic only. Use the full preexisting admissible class order, retain classes with at least one path whose source, whose (first operator, root operator), or whose first-to-last slots match some true representation under the given source as indicated. Operation shape merges reversed root signs, slot order keeps operand order. Does not give a model ground truth at inference."
+  },
+  "proposal": "Add direction-sensitive owner/object overlaps and later word attachments. Fit a linear projection into 17 per-slot mathematical response features. No token identity table or numeric answer enters this extension. All nine collisions disappear. Each witness [row,column,change] is a separate unit coefficient perturbation giving a nonzero change in the true alternatives\u2019 relative logits. It does NOT demonstrate simultaneous fitted accuracy.",
+  "question": "Can the old learned two-visible chart represent owner reversal or target reassignment? Does resolving collisions improve predictions?",
+  "receipts": {
+    "collisions": [
+      {
+        "answers": [
+          129,
+          115
+        ],
+        "classes": [
+          0,
+          6
+        ],
+        "combined_hashes": [
+          "0aaaff0fe382885ec77112bae986bf6d50ff8d432821b43cb251f4eace6b80ae",
+          "487445ca7fd5c86c58a94efff81617ec363501f4f0df34c3796ad7121048af96"
+        ],
+        "old_tensor_sha256": "7790ecd8410b921b868b0335261de94c7cf9046d6c2466739800b684cef6dfbe",
+        "pair_0_based": 4,
+        "values": [
+          61,
+          7
+        ],
+        "witness": [
+          3,
+          0,
+          -0.5196152422706632
+        ]
+      },
+      {
+        "answers": [
+          52,
+          68
+        ],
+        "classes": [
+          6,
+          0
+        ],
+        "combined_hashes": [
+          "ab02a1d3dcff5db62be77979b8724d8d31057e9f96168d7979e3dd3ff010fe86",
+          "4363435c40774dffe4c3353ae5c9387b6a3c1744a63f7ea6b574a686b6d51467"
+        ],
+        "old_tensor_sha256": "448ac8241f9556cb67c9137392d3c2319fda63a0926500ad659db3e337d0fad3",
+        "pair_0_based": 5,
+        "values": [
+          30,
+          8
+        ],
+        "witness": [
+          10,
+          0,
+          0.5196152422706632
+        ]
+      },
+      {
+        "answers": [
+          63,
+          45
+        ],
+        "classes": [
+          44,
+          53
+        ],
+        "combined_hashes": [
+          "2e8d4b671797d189336914acd778cdfe87eeaf5d8d97bdc764d9c15184639f4c",
+          "874567f3d4f5b54c8a6d3f578ec5421d00e0abdbedebce1808a5a6d0dee27db1"
+        ],
+        "old_tensor_sha256": "7fd79e87c9d34fe458ea9914ac95637569f3fa78941fee09825ad273201e28da",
+        "pair_0_based": 7,
+        "values": [
+          9,
+          27
+        ],
+        "witness": [
+          5,
+          0,
+          0.45
+        ]
+      },
+      {
+        "answers": [
+          144,
+          48
+        ],
+        "classes": [
+          10,
+          16
+        ],
+        "combined_hashes": [
+          "85a609a0dec48144526d2cd9b569a32bf4404052d98d9a1ccd14cdf9be25e4d2",
+          "0b7911d9a9887968983a20728acfea89d72b319e2a43afc03aeabc1dc9ad94b6"
+        ],
+        "old_tensor_sha256": "930f836a0eefe7cde0f51799a20fde812f579b0b0c951023bd34fefc0e50a198",
+        "pair_0_based": 8,
+        "values": [
+          36,
+          3
+        ],
+        "witness": [
+          19,
+          0,
+          0.45
+        ]
+      },
+      {
+        "answers": [
+          216,
+          54
+        ],
+        "classes": [
+          11,
+          19
+        ],
+        "combined_hashes": [
+          "7bcd9c0439236a86ec9e9647a7c2ceb4349a05ab696351fcac9bcf1812cdad0d",
+          "dc7074760a53575130a0bd0c5d182d814048a76120707c5cb1b72cb2b097508f"
+        ],
+        "old_tensor_sha256": "d8ee81dcd64222415b957611bcfee9d6c8f23f746ccbcfdc2a10e7b86cafaaed",
+        "pair_0_based": 10,
+        "values": [
+          72,
+          4
+        ],
+        "witness": [
+          19,
+          11,
+          0.45
+        ]
+      },
+      {
+        "answers": [
+          31,
+          26
+        ],
+        "classes": [
+          0,
+          44
+        ],
+        "combined_hashes": [
+          "7237b473c9c5bf6f576ea7b7e5c792110b5d52a69089d106b875a52e9be7bbe7",
+          "6d50c9ffc1aac5af3b6bd5bced0ca3955077e86904248a6308204fc7b1650059"
+        ],
+        "old_tensor_sha256": "10065c43fb630725fe0d02258f11e025f794c779ca0b48242a9f58a6163eb7d2",
+        "pair_0_based": 20,
+        "values": [
+          12,
+          7
+        ],
+        "witness": [
+          21,
+          9,
+          -0.9
+        ]
+      },
+      {
+        "answers": [
+          42,
+          33
+        ],
+        "classes": [
+          44,
+          0
+        ],
+        "combined_hashes": [
+          "501ca4848a30ab34689db473b9a988cffc22ef60b3826865b3984e03e0e60f85",
+          "dd8157fb84c06fa62c95200aa81bcc674b38587f606e2df0abbf169787bdff99"
+        ],
+        "old_tensor_sha256": "7d123a36d3b9c237da7aa0e271b77a34eb19a05f47629815d41929b0b2d92dae",
+        "pair_0_based": 24,
+        "values": [
+          8,
+          17
+        ],
+        "witness": [
+          23,
+          9,
+          -0.7681980515339464
+        ]
+      },
+      {
+        "answers": [
+          46,
+          58
+        ],
+        "classes": [
+          185,
+          209
+        ],
+        "combined_hashes": [
+          "8b1fb93a47fc492a1813e0a3eff2dcba49cc91399307d2fc491a48b20ef145e1",
+          "a045654dd1b298a59e6b3904b2d2ba87146229a48bc6daeb7d5152b666e5c4ce"
+        ],
+        "old_tensor_sha256": "418ccb95bf1edd1448ba0836f59b9a83aaaa403dc96f18ec7ee13dd5349de750",
+        "pair_0_based": 25,
+        "values": [
+          10,
+          16
+        ],
+        "witness": [
+          25,
+          9,
+          -0.9
+        ]
+      },
+      {
+        "answers": [
+          55,
+          70
+        ],
+        "classes": [
+          270,
+          293
+        ],
+        "combined_hashes": [
+          "1a4f49a13a18959cc9e295dfad660bc7ca42fc07af0d52fc46e649dfbf62080e",
+          "247413df4ed807797239f91c1385343b6454d0b982597ba6bd342a0bd0087c67"
+        ],
+        "old_tensor_sha256": "7ec238b151add4b98b316caa867ca68c1b1b801b6cfc5943b0c1fc53afac8669",
+        "pair_0_based": 27,
+        "values": [
+          60,
+          40
+        ],
+        "witness": [
+          29,
+          9,
+          -0.9
+        ]
+      }
+    ],
+    "digests": {
+      "d12xa_contrasts.py": "1315050745c32608419a503d839f09dfaefd1662a6987d0f3ec99f514e0f0703",
+      "d12xa_minimal_replay.py": "4b221f4a91a3fa6e4153550b4f625612fd42fc460a74c5b7a6f0a6a96e19f44c",
+      "d12xa_minimal_stories.py": "b3d536d29fd7dd2e0cab5896b7fa678b4c45f4bd07a0fda3c19ea1aa5c9fd445",
+      "d12xa_reference.py": "1d157fae559413452d11fb349658dba6ac65979c0b47310757529b8ba1728a87",
+      "d12xa_reference_probe.py": "943500f7f3637cb9bc570b6485615a55e6a5d31cda450dde8caedf99ac00b4de"
+    },
+    "n_pairs": 48,
+    "new": 0,
+    "old": 9,
+    "route": "public_minimal_replay"
+  },
+  "representation": {
+    "admission": false,
+    "parameters": {
+      "aligned": 4980,
+      "average": 4980,
+      "plain": 4028,
+      "scramble": 4980
+    },
+    "scores": {
+      "aligned": {
+        "alias": 30,
+        "all": 96,
+        "atom": 29,
+        "dual": 59,
+        "dual_family": 96,
+        "edited": 3,
+        "numeric": 100,
+        "train_correct": 237,
+        "train_pairs": 101,
+        "train_special": 14,
+        "unreviewed": 37
+      },
+      "average": {
+        "alias": 30,
+        "all": 96,
+        "atom": 29,
+        "dual": 59,
+        "dual_family": 97,
+        "edited": 3,
+        "numeric": 99,
+        "train_correct": 218,
+        "train_pairs": 84,
+        "train_special": 4,
+        "unreviewed": 37
+      },
+      "plain": {
+        "alias": 30,
+        "all": 93,
+        "atom": 28,
+        "dual": 58,
+        "dual_family": 97,
+        "edited": 3,
+        "numeric": 96,
+        "train_correct": 205,
+        "train_pairs": 74,
+        "train_special": 0,
+        "unreviewed": 35
+      },
+      "scramble": {
+        "alias": 29,
+        "all": 94,
+        "atom": 27,
+        "dual": 56,
+        "dual_family": 97,
+        "edited": 3,
+        "numeric": 97,
+        "train_correct": 228,
+        "train_pairs": 91,
+        "train_special": 7,
+        "unreviewed": 38
+      }
+    },
+    "updates": 1728
+  },
+  "reproduction": "Install these files beside the earlier semantic_public and effects modules. Run python d12xa_minimal_replay.py with assertions enabled for all 96 checks and nine certificates. Only authored synthetic examples are included. Training supervision beyond this corpus needs private reviewed data. The negative predictive result is retained.",
+  "units": "Metrics all=233, dual=112, unreviewed=121, alias=57, atom=55 (original source cohort), edited=9. Synthetic TRAIN-only columns sum over three fits: train_synthetic/train_correct out of 288, train_pairs out of 144, train_special out of 27. These are repeated fit opportunities and are not independent."
+}
