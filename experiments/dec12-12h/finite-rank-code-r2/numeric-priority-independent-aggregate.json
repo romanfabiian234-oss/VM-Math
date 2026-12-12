@@ -1,0 +1,36 @@
+{
+  "actual_status": {
+    "function_stable": 156,
+    "proved_numeric_only": 3,
+    "unstable": 231
+  },
+  "counts": {
+    "actual_priority_rows": 390,
+    "domain_blocked_candidate_paths": 20,
+    "independently_replayed_numeric_witnesses": 231,
+    "pair_disjoint": 174,
+    "pair_reciprocal": 18,
+    "pair_same_rational": 24,
+    "pair_separator": 2938,
+    "pair_sum_split": 6,
+    "symbolically_validated_implications": 10650
+  },
+  "limits": [
+    "All guarantees require fixed deterministic first-maximum score ordering, signed exact operations, and the certified strictly positive pairwise distinct input scope.",
+    "390 rows are saved exposed TRAIN diagnostics, not new generalization data or learned improvement.",
+    "Conditional numeric stability differs from global rational identity and full execution-domain equality.",
+    "No refit, new model forecast, TEST or private held panels. Status remains unknown whenever sufficient proof or an actual winning numeric witness is absent."
+  ],
+  "route": "independent_conditional_numeric_priority",
+  "source_pins": {
+    "d12xar_colegal_priority.py": "f6f52cf5fc42cf0cac12884fe33f85eb70d5ae5a2043a51d4befd94c068d89c3",
+    "d12xar_colegal_static.py": "49e75728ce15145ac7e07032aab8c72b431c0294c8fd1dcb8665fb7059416e37"
+  },
+  "symbolic_justifications": [
+    "Rational identities and reciprocal identities were checked using independently built sparse polynomials with full exponent tuples and exact integer coefficients, not the candidate inverse function.",
+    "Two defined exact integer reciprocal outputs q,r satisfy q*r=1, hence q=r=1 or q=r=-1.",
+    "For c/(a+b) and b/(c-a), strict positive exactness yields c>=a+b and c-a>=b>0; second exactness also gives b>=c-a, forcing c=a+b and both outputs one.",
+    "All declared domain implications were reconstructed by retaining exact divisibility atoms, projecting product divisibility to each factor, and multiplying an exact dividend by an integer. No converse was assumed.",
+    "A higher safe alias blocks a lower threat only where threat definedness implies the guard definedness, or the guard is always legal when reference is legal. A pairwise separator alone does not prove whole-ranking failure."
+  ]
+}

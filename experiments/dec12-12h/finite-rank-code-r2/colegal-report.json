@@ -1,0 +1,357 @@
+{
+  "eval": {
+    "history": [
+      [
+        0,
+        713,
+        "0db60bd253167106f216d49c7e7cf00f23f6f5fb4c33b73de2799db634e518bb"
+      ],
+      [
+        0,
+        997,
+        "0a0f7f56b5b830a65eb887d228366b6de8ec7fc21981275e8c881c4806a627aa"
+      ],
+      [
+        0,
+        1201,
+        "504a4a6649f54d3a9f7d9863e6eece9e982f216dfddf10e0d7b35402836c65f4"
+      ],
+      [
+        1,
+        713,
+        "664164af7e6f822643f20d9bfa865fb906c403083bf704fc778590ab2938dc3d"
+      ],
+      [
+        1,
+        997,
+        "2089ca001e74bd1d959ea7dfb7e17d842e74328a86ce0d3ec90c560835dd537a"
+      ],
+      [
+        1,
+        1201,
+        "11874930e8bc2cf764607525ca3363d34a85d43799f7b8feca0bde903a6ade81"
+      ],
+      [
+        2,
+        713,
+        "794bd9d1c29f2761e3d378d87f103e974841695bed9b7bdb23a4bf0c7f945551"
+      ],
+      [
+        2,
+        997,
+        "a52063c25cf8fb1170847c45c8bfdf1c6503dcc2a6066c12d7615812dbc89972"
+      ],
+      [
+        2,
+        1201,
+        "b0cea827ecb11eeeb58c16a7fdf9c794e14262aace6e2f7740ace96b65fe1441"
+      ]
+    ],
+    "scope": {
+      "eligible": 390,
+      "extra_slots": 19,
+      "total": 409
+    },
+    "seeds": [
+      713,
+      997,
+      1201
+    ],
+    "source_sha": "017d8801cb94bcf2aebb43c507f7f38cf14188cf23f9e24fb1cab978b6da48a4",
+    "totals": {
+      "1201": {
+        "certified": 155,
+        "counterexample_domain_only": 3,
+        "counterexample_equal_here": 1,
+        "counterexample_numeric": 231,
+        "fragile": 24,
+        "fragile_domain_only": 1,
+        "fragile_equal_here": 1,
+        "fragile_numeric": 22,
+        "n": 390,
+        "original": 179,
+        "protected_by_disjointness": 1,
+        "unmasked_exact": 154
+      },
+      "713": {
+        "certified": 156,
+        "counterexample_domain_only": 1,
+        "counterexample_equal_here": 1,
+        "counterexample_numeric": 232,
+        "fragile": 21,
+        "fragile_equal_here": 1,
+        "fragile_numeric": 20,
+        "n": 390,
+        "original": 177,
+        "protected_by_disjointness": 1,
+        "unmasked_exact": 155
+      },
+      "997": {
+        "certified": 161,
+        "counterexample_domain_only": 2,
+        "counterexample_equal_here": 1,
+        "counterexample_numeric": 226,
+        "fragile": 17,
+        "fragile_domain_only": 1,
+        "fragile_equal_here": 1,
+        "fragile_numeric": 15,
+        "n": 390,
+        "original": 178,
+        "protected_by_disjointness": 1,
+        "unmasked_exact": 160
+      },
+      "primary": {
+        "certified": 156,
+        "counterexample_domain_only": 2,
+        "counterexample_equal_here": 1,
+        "counterexample_numeric": 231,
+        "fragile": 23,
+        "fragile_equal_here": 1,
+        "fragile_numeric": 22,
+        "n": 390,
+        "original": 179,
+        "protected_by_disjointness": 1,
+        "unmasked_exact": 155
+      },
+      "typed": {
+        "certified": 150,
+        "counterexample_domain_only": 4,
+        "counterexample_equal_here": 1,
+        "counterexample_numeric": 235,
+        "fragile": 13,
+        "fragile_domain_only": 1,
+        "fragile_equal_here": 1,
+        "fragile_numeric": 11,
+        "n": 390,
+        "original": 163,
+        "protected_by_disjointness": 1,
+        "unmasked_exact": 149
+      }
+    },
+    "worlds": 39
+  },
+  "final": {
+    "folds": [
+      {
+        "function_stable": 47,
+        "proved_numeric_only": 1,
+        "unstable": 81
+      },
+      {
+        "function_stable": 55,
+        "proved_numeric_only": 2,
+        "unstable": 77
+      },
+      {
+        "function_stable": 54,
+        "unstable": 73
+      }
+    ],
+    "limits": "Each score row is a fixed masked chart over positive distinct inputs on the original reference-defined domain, not textual truth. Unknown is not an infeasibility claim.",
+    "residual_catalogue_pairs": [],
+    "route": "conditional_numeric_replay",
+    "source_sha": "de56cdd3aeee54560d13efba33711cccd95112cf2860bb82731eb8754ececb35",
+    "totals": {
+      "function_stable": 156,
+      "proved_numeric_only": 3,
+      "unstable": 231
+    }
+  },
+  "independent_chart_counts": {
+    "certified": 156,
+    "counterexample_domain_only": 2,
+    "counterexample_equal_here": 1,
+    "counterexample_numeric": 231,
+    "fragile": 23,
+    "fragile_equal_here": 1,
+    "fragile_numeric": 22,
+    "n": 390,
+    "original": 179,
+    "protected_by_disjointness": 1,
+    "unmasked_exact": 155
+  },
+  "independent_proof": {
+    "counts": {
+      "all_domain_pairs": 496,
+      "all_program_definedness_checks": 103680,
+      "common_pairs": 433,
+      "domain_executor_checks": 22320,
+      "domains": 31,
+      "farkas_positive_rhs_total": 1172,
+      "full_functions": 80,
+      "incompatible_pairs": 63,
+      "independent_farkas_rows": 378,
+      "max_witness": 18,
+      "necessary_inequality_checks": 3306,
+      "primitive_rule_types": 7,
+      "strict_orders_per_incompatible": 6,
+      "trace_to_domain_reconstructions": 144,
+      "witness_member_execution_replays": 4116
+    },
+    "rational_equal_but_one_undefined": [
+      {
+        "both_rational": 2,
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          2
+        ],
+        "first_exact": null,
+        "inputs": [
+          1,
+          2,
+          4
+        ],
+        "second": [
+          0,
+          2,
+          1,
+          2,
+          3
+        ],
+        "second_exact": 2
+      },
+      {
+        "both_rational": 6,
+        "first": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "first_exact": null,
+        "inputs": [
+          2,
+          3,
+          4
+        ],
+        "second": [
+          1,
+          2,
+          0,
+          2,
+          3
+        ],
+        "second_exact": 6
+      }
+    ],
+    "source_pins": {
+      "d12xar_colegal_grid.py": "90c440d62b57ba5217250ab4e3f5bac1457681c5f004d7123e123c5f67afb35c",
+      "d12xar_colegal_proof.py": "249ba15ee650b3882bc5f3547a2fdabaf973b4db00c3265c4d410241f24ebb79",
+      "d12xar_math/d12s_integer_plan_classes.py": "6c6aa408855bafe1b484ba3170b45369283080ce3db56bad147de2fed8656e2a",
+      "d12xar_math/d12s_integer_plan_extended.py": "be015a08418bc5d58ea29c423e15a0bb3fd293555732177676081e53df47110a",
+      "d12xar_orbit_code.py": "57a52c057d5ac7057e784987a210cfe9251667ecd6d0a911c495b659a5fcdc0a"
+    },
+    "symbolic_justifications": [
+      "For distinct positive integers d,n with d dividing n, n=q*d and n!=d imply q>=2.",
+      "If a*b divides c, c>=a*b. Distinctness c!=a,c!=b strengthens each bound to c>=2*a,c>=2*b even when a or b is one.",
+      "A nonzero integer dividend exactly divisible by a nonzero divisor has absolute value at least the absolute divisor. Sum positivity and difference nonzero follow from positive distinct inputs.",
+      "A divisor of a product need not divide either factor; no such constraint is emitted.",
+      "The six strict integer orders partition exactly the declared input scope. Nonnegative multipliers yielding zero coefficients and positive RHS contradict every real solution to the necessary inequalities.",
+      "Execution-domain identities for nested division preserve both intermediate exactness and nonzero denominators; rational cancellation alone does not prove equality."
+    ]
+  },
+  "priority": {
+    "atlas_sha": "57f68457856a65c2cc641864576a790c85ca7e5172c2a52a57bd7e8ecfcb163e",
+    "classes": 80,
+    "forced_priority": {
+      "function_stable": 348,
+      "proved_numeric_only": 96,
+      "unstable": 5876
+    },
+    "implication_stress": 346016,
+    "limits": "Exactly the fixed-score signed-three scope of colegal_static. Symbolic stability / witnessed instability / otherwise unknown. Pairwise coverage alone does not prove whole-ranking instability. No language or training claim.",
+    "overlap_stress": {
+      "reciprocal": 654,
+      "same_rational": 1308,
+      "sum_split": 240
+    },
+    "pairs": {
+      "disjoint": 174,
+      "reciprocal": 18,
+      "same_rational": 24,
+      "separator": 2938,
+      "sum_split": 6
+    },
+    "route": "conditional_numeric_priority",
+    "source_sha": "f6f52cf5fc42cf0cac12884fe33f85eb70d5ae5a2043a51d4befd94c068d89c3"
+  },
+  "proof_archive_sha256": "75c2e7c01e348c4a606cd17df19f1e265c06f73a48b901869346c0b53c6c702e",
+  "reciprocal_proof": [
+    "Reference shape is (a*b)/c, all higher-priority paths have shape c/(a*b); no other path can beat the best reference alias.",
+    "Let m=a*b>0. Reference exactness gives m=q*c for a positive integer q. If a higher-priority reciprocal is also exact, c=r*m for a positive integer r.",
+    "Substitution gives m=q*r*m. Since m>0, q*r=1; positive integers force q=r=1. Both executed outputs therefore equal one.",
+    "If both reciprocal paths are undefined, the highest reference alias wins, because all remaining paths have lower deterministic priority.",
+    "This establishes numerical correctness on the declared reference-defined domain for this score row while retaining its original full-function fragility label."
+  ],
+  "static": {
+    "checks": {
+      "disjoint": 942,
+      "equal": 408,
+      "overlap": 19386
+    },
+    "declines": 14,
+    "example_competitor": {
+      "challenger": [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      "chosen": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "other_value": 5,
+      "reference": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      "reference_value": 6,
+      "same_here": true,
+      "same_rational_map": false,
+      "stable": false,
+      "witness": [
+        2,
+        1,
+        3
+      ]
+    },
+    "example_own": {
+      "chosen": [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      "reference": [
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      "same_here": true,
+      "stable": true
+    },
+    "limits": "Stable is always conditional on the requested partial map being defined. This is a typed, fixed-score test and does not check any language model.",
+    "route": "standalone_forced_priority_audit",
+    "source_sha": "49e75728ce15145ac7e07032aab8c72b431c0294c8fd1dcb8665fb7059416e37"
+  },
+  "transition": {
+    "v1": "Two unresolved score rows after only rational + reciprocal alias proofs. Six unresolved catalogue pairs.",
+    "v2": "Positive sum/difference proof closes all catalogue pairs. A guaranteed fallback closes one score row.",
+    "v3": "Higher-priority blocker implication closes final score row. No model changes."
+  }
+}
