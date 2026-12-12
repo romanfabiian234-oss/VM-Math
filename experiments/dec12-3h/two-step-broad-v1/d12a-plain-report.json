@@ -1,0 +1,239 @@
+{
+  "base_report": "b01c6685d528890b8c1b8c4b48b4e3d25a1b562c0bb655e0f84fb1a976fab68a",
+  "files": {
+    "d12a_broad_package.py": "dcca154d52d8d9b906c79317493ed69075aec40b61bbdda8a788c73dbeeea087",
+    "d12a_plain_integer.py": "3893854876a78c18b6f8c3d9d1ab89dee4b43da0b5cea368ca04233f393dc50a",
+    "d12a_plain_regression.py": "260cdd374d87cf32d94ce3480983c60eee9cb3282e3e8de855067956316aa537",
+    "d12a_portable_fit.py": "3eb402f9e2828b9b272ce743cd43dec9bd6eb50851120a0a0230544bd4d9d8b8",
+    "d12a_projection_runtime.py": "5cd317addd9babd78139d5bb4d9f99889324ed50955eefd57e218618ba387949",
+    "d12a_runtime.py": "7ca8bc3fc1c62b7675f7b463be216a2fdb7b7f93ff3c9977838fd56b0f200e2e",
+    "d12s_integer_plan_classes.py": "6c6aa408855bafe1b484ba3170b45369283080ce3db56bad147de2fed8656e2a",
+    "d12s_integer_plan_extended.py": "be015a08418bc5d58ea29c423e15a0bb3fd293555732177676081e53df47110a"
+  },
+  "guard_evolution": [
+    {
+      "counts": {
+        "accepted_explicit_unsupported_notation": 8,
+        "accepted_wrapped_numeric_expression": 125,
+        "accepted_wrapped_symbolic_sign": 4,
+        "declared_valid_preserved": 25,
+        "unsupported_accepted": 137,
+        "unsupported_refused": 15
+      },
+      "scope": "Only independently constructed strings, no source TEST or blind panels. Wrapped signed arithmetic/fractions and apostrophe thousands are deliberately outside unsigned-literal policy. Rejection preference is conservative; this does not claim to parse all English quantities or certify text semantics.",
+      "source_sha256": "021b2b1ec00879de56cb295da230345992057f6d1880e1adf4e44349d7d64153"
+    },
+    {
+      "counts": {
+        "declared_valid_preserved": 25,
+        "unsupported_refused": 152
+      },
+      "scope": "Only independently constructed strings, no source TEST or blind panels. Wrapped signed arithmetic/fractions and apostrophe thousands are deliberately outside unsigned-literal policy. Rejection preference is conservative; this does not claim to parse all English quantities or certify text semantics.",
+      "source_sha256": "a3fa10bc839080263d7f5c938212f67692a7a24b024dad6e78752f851a945be5"
+    },
+    {
+      "counts": {
+        "accepted_encoded_numeric_markup": 5,
+        "accepted_wrapped_symbolic_x": 16,
+        "declared_valid_preserved": 25,
+        "unsupported_accepted": 21,
+        "unsupported_refused": 168
+      },
+      "scope": "Only independently constructed strings, no source TEST or blind panels. Wrapped signed arithmetic/fractions and apostrophe thousands are deliberately outside unsigned-literal policy. Rejection preference is conservative; this does not claim to parse all English quantities or certify text semantics.",
+      "source_sha256": "a3fa10bc839080263d7f5c938212f67692a7a24b024dad6e78752f851a945be5"
+    },
+    {
+      "counts": {
+        "declared_valid_preserved": 25,
+        "unsupported_refused": 189
+      },
+      "scope": "Only independently constructed strings, no source TEST or blind panels. Wrapped signed arithmetic/fractions and apostrophe thousands are deliberately outside unsigned-literal policy. Rejection preference is conservative; this does not claim to parse all English quantities or certify text semantics.",
+      "source_sha256": "3893854876a78c18b6f8c3d9d1ab89dee4b43da0b5cea368ca04233f393dc50a"
+    }
+  ],
+  "limitations": "Fixture suites were used to repair the guard, so final pass rates are regression evidence only. Old 752/1319 coverage becomes 719; 33 refusals include one former exact numeric hit. Explicit thousands adds 14 more attempted answers, no correct ones. Of 719 common examples all original outputs agree (1438 checks across two modes). No promotion as a score improvement.",
+  "prior_synthetic_inventory": {
+    "admitted_cases": [
+      "leading_decimal",
+      "spaced_fraction",
+      "spaced_time",
+      "sign_currency",
+      "currency_dot",
+      "large",
+      "percent",
+      "nested",
+      "placeholder",
+      "adjacent",
+      "annotated"
+    ],
+    "counts": {
+      "accepted": {
+        "adjacent_digits": 12,
+        "arithmetic_separator": 1,
+        "currency_cent": 33,
+        "hyphen_word": 155,
+        "leading_dot": 36,
+        "leading_zero": 5,
+        "percent_word": 35,
+        "total": 4295
+      },
+      "refused": {
+        "adjacent_digits": 20,
+        "arithmetic_separator": 593,
+        "bare_sign": 19,
+        "currency_cent": 16,
+        "grouped": 185,
+        "hyphen_word": 108,
+        "large_token": 1,
+        "leading_dot": 21,
+        "leading_zero": 357,
+        "percent_symbol": 877,
+        "percent_word": 16,
+        "signed_currency": 1,
+        "total": 3178
+      }
+    },
+    "note": "TRAIN inventory only. Counts overlap. Not all matches imply an error (e.g. hyphenated age). Synthetic fragments unsupported by an unsigned integer prompt contract.",
+    "repair": true,
+    "route": "unsigned_literal_risk",
+    "synthetic_cases": 11
+  },
+  "receipts": {
+    "d12a-guard-probe.json": "d849ddc498bb2cc40ef10f0408ac3abb28b91dbe3471d50d961de08a14f0eaa2",
+    "d12a-literal-inventory.json": "77f64230ee7f4be74db2dbef8c08e881eb58a0ff5e2bd2e9d7619221e97747f5",
+    "d12a-plain-probe.json": "00217a4e105cbee63bd113b457814bd61079d8551c1d8d25f7e14a8d7809cab0",
+    "d12a-plain-replay.json": "046b964a21ce8088d2fa517ceca6f4045603101205e17eac9ec2bdd30e16df9e",
+    "d12a-unsigned-probe.json": "f5e90a2fae1626a38e63c87c721353686ad9d7897d141f4760172a907421510e",
+    "d12s-literal-adversarial.json": "8b0cf2f00681355de6eec30a22534c54f79540a722d19479dbfb1e64b6c97b42",
+    "d12s-literal-final-regression.json": "89a3edb943ef3e8aa94e654ce882abd737c6d2e7286f8888784738883233f3e8",
+    "d12s-literal-guard-edge2.json": "c80c49102027d237dfa6e8425a41461d35ab2fa9f280a7dd960c2550cbb64155",
+    "d12s-literal-guard-recheck.json": "972cbc0287d7724e16201bd3df5bdf41036d80b928aea7a96e747b6eed3e7716"
+  },
+  "replay": {
+    "archive": "4eb8a173f3f43b3f5c71ce39916c1d8077617fb0abb49e874d88e33a0c58dd01",
+    "code": "3893854876a78c18b6f8c3d9d1ab89dee4b43da0b5cea368ca04233f393dc50a",
+    "errors": {},
+    "excluded": {
+      "ambiguous neighboring literals": 5,
+      "decimal or malformed punctuation": 5,
+      "percent is not an integer literal": 13,
+      "symbolic expression": 9,
+      "symbolic multiplication": 1
+    },
+    "fixtures": {
+      "decimal_mutation": 3000,
+      "grouped_equivalents": 3000,
+      "negative": 162,
+      "positive": 18
+    },
+    "grouped_additions": 14,
+    "metrics": {
+      "grouped": {
+        "abstained": 586,
+        "answered": 733,
+        "correct": 60,
+        "gained": 0,
+        "lost": 1,
+        "newly_in_scope": 14,
+        "now_refused": 33,
+        "total": 1319
+      },
+      "legacy": {
+        "abstained": 567,
+        "answered": 752,
+        "correct": 61,
+        "gained": 0,
+        "lost": 0,
+        "newly_in_scope": 0,
+        "now_refused": 0,
+        "total": 1319
+      },
+      "strict": {
+        "abstained": 600,
+        "answered": 719,
+        "correct": 60,
+        "gained": 0,
+        "lost": 1,
+        "newly_in_scope": 0,
+        "now_refused": 33,
+        "total": 1319
+      }
+    },
+    "note": "Unsigned input, signed integer path. Five original mean_domain seeds. Three entry points evaluated for every raw record; labels loaded after the three prediction lists were fixed. Retained rows require exact payload equality including plan. Guarded prose is not verified language interpretation; caller explicit grouping only.",
+    "regression": "260cdd374d87cf32d94ce3480983c60eee9cb3282e3e8de855067956316aa537",
+    "route": "guarded_literal_whole_entrypoint",
+    "token_fingerprint": "da649187482a9bab47f05f0a0fb054bded99a77d8c03f62bd2fff25f226509f8",
+    "unchanged_common_views": 1438
+  },
+  "runtime": {
+    "cpu_threads": 1,
+    "numpy": "2.5.5",
+    "python": "3.12",
+    "torch": "2.8.0+cpu"
+  },
+  "scope": "By default a tightly grouped comma string is not presumed to be thousands. Supply --grouped-thousands only for known conventions. Reject compound digit forms, unsupported operator notation, percentages, entity markup, signs and leading-dot decimals instead of misreading e.g. $.25 as 25 or 1 / 2 as independent 1 and 2. Some benign prompts are also refused. Spelled numbers, units, depth, implicit quantities, alternate locales and the interpretation of the question are not certified.",
+  "source": "https://github.com/openai/grade-school-math/tree/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data",
+  "status": "Prefer abstention to silent literal corruption in the ordinary-prose integer profile. Inputs are 2\u20136 unsigned integer literals, each 0\u2013999999. Signed integer outputs remain supported. This is a conservative syntactic filter, not a certified English parser.",
+  "steps": [
+    "Provide trained public mean_domain archives and trusted digests as in projection report.",
+    "python d12a_plain_regression.py",
+    "python d12a_plain_integer.py --model s37.npz SHA37 --prompt \"I had 3 boxes of 5 pencils and added 2. How many now?\"",
+    "python d12a_plain_integer.py --model s37.npz SHA37 --grouped-thousands --prompt \"The store has 1,234 pencils, sells 20 and adds 3. How many now?\"",
+    "The five-archive replay uses five --model pairs in numerical seed order. A returned research candidate is not certified as a correct solution."
+  ],
+  "title": "VM-Math | Opt-in unsigned integer literal guard",
+  "train_probe": {
+    "admitted": true,
+    "code": "3893854876a78c18b6f8c3d9d1ab89dee4b43da0b5cea368ca04233f393dc50a",
+    "errors": {},
+    "note": "All generated positives preserve token/numeric sequence; thousands only by explicit option. Train assignment by masked stem (may include duplicate stems), not unique admitted rows. No TEST data accessed.",
+    "refusal": {
+      "auxiliary": {
+        "ambiguous neighboring literals": 6,
+        "symbolic expression": 13
+      },
+      "other": {
+        "ambiguous digit separator": 1,
+        "ambiguous neighboring literals": 13,
+        "compound time or ratio": 1,
+        "decimal or malformed punctuation": 35,
+        "percent is not an integer literal": 90,
+        "signed or symbolic quantity": 1,
+        "symbolic expression": 28,
+        "symbolic multiplication": 3
+      },
+      "primary": {
+        "ambiguous neighboring literals": 1,
+        "symbolic expression": 5
+      }
+    },
+    "route": "strict_integer_train_boundary",
+    "scope": {
+      "auxiliary": {
+        "grouped": 724,
+        "strict": 724,
+        "total": 743
+      },
+      "not_admitted": {
+        "grouped": 77,
+        "total": 3178
+      },
+      "other": {
+        "grouped": 2782,
+        "strict": 2782,
+        "total": 2954
+      },
+      "primary": {
+        "grouped": 592,
+        "strict": 592,
+        "total": 598
+      }
+    },
+    "suites": {
+      "decimal_mutation": 3000,
+      "grouped_equivalents": 3000,
+      "negative": 162,
+      "positive": 18
+    }
+  }
+}

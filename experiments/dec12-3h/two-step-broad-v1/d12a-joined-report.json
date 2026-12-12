@@ -1,0 +1,2476 @@
+{
+  "base_report": "b01c6685d528890b8c1b8c4b48b4e3d25a1b562c0bb655e0f84fb1a976fab68a",
+  "files": {
+    "d12a_broad_package.py": "dcca154d52d8d9b906c79317493ed69075aec40b61bbdda8a788c73dbeeea087",
+    "d12a_joined_cli.py": "0e97446b3f27e3a2fbb6085fee7b40f38f186e828a033439bf7c9d541179bd46",
+    "d12a_joined_update.py": "d565778537777135b3e04bfa6645d785b72fe860ca6b604d0683619c76e47b99",
+    "d12a_portable_fit.py": "3eb402f9e2828b9b272ce743cd43dec9bd6eb50851120a0a0230544bd4d9d8b8",
+    "d12a_projection_runtime.py": "5cd317addd9babd78139d5bb4d9f99889324ed50955eefd57e218618ba387949",
+    "d12a_runtime.py": "7ca8bc3fc1c62b7675f7b463be216a2fdb7b7f93ff3c9977838fd56b0f200e2e",
+    "d12s_integer_plan_classes.py": "6c6aa408855bafe1b484ba3170b45369283080ce3db56bad147de2fed8656e2a",
+    "d12s_integer_plan_extended.py": "be015a08418bc5d58ea29c423e15a0bb3fd293555732177676081e53df47110a"
+  },
+  "independent_reproduction": {
+    "cli": "0e97446b3f27e3a2fbb6085fee7b40f38f186e828a033439bf7c9d541179bd46",
+    "joined": "d565778537777135b3e04bfa6645d785b72fe860ca6b604d0683619c76e47b99",
+    "note": "Noninterleaved separate public builds for the seed with largest final parameter drift vs control. Require all 54 tensors and both raw signed counts identical to paired reference. Time includes preprocessing, unbalanced order, not primary speed estimate.",
+    "results": {
+      "base": {
+        "matching": 27,
+        "meta": {
+          "bytes": 1255052,
+          "joined": false,
+          "seconds_including_preprocessing": 44.98716415200033,
+          "seed": 139
+        },
+        "signed": {
+          "answered": 752,
+          "domain": "integer",
+          "models": 1,
+          "negative_targets_in_scope": 1,
+          "note": "Numeric match only. If enabled, nonnegative_final is an assumption about this application; signed answers will fail.",
+          "numeric_correct": 52,
+          "pooling": "path",
+          "total": 1319
+        }
+      },
+      "joined": {
+        "matching": 27,
+        "meta": {
+          "bytes": 1254976,
+          "joined": true,
+          "seconds_including_preprocessing": 33.097738230004325,
+          "seed": 139
+        },
+        "signed": {
+          "answered": 752,
+          "domain": "integer",
+          "models": 1,
+          "negative_targets_in_scope": 1,
+          "note": "Numeric match only. If enabled, nonnegative_final is an assumption about this application; signed answers will fail.",
+          "numeric_correct": 52,
+          "pooling": "path",
+          "total": 1319
+        }
+      }
+    },
+    "route": "clean_paired_public_replay",
+    "verified": true
+  },
+  "method": "Every update still has 16 fully supervised and 16 partially supervised prompts drawn identically. Replace two packed bidirectional encoder calls by one 32-row call, split before the two losses. Same architecture, AdamW, gradient clipping and 540 updates. Pilot compares gradients at the same parameters. Full trial alternates timing order within each paired step.",
+  "pilot": {
+    "admitted": true,
+    "code": "d565778537777135b3e04bfa6645d785b72fe860ca6b604d0683619c76e47b99",
+    "comparisons": {
+      "1": {
+        "fitted": {
+          "aggregate_speedup": 1.2951075786103008,
+          "max_loss_delta": 2.384185791015625e-07,
+          "max_relative_gradient_delta": 4.6235290938057005e-05,
+          "median_baseline_ms": 64.6257760017761,
+          "median_joined_ms": 49.75943650060799,
+          "paired_median_speedup": 1.3362534643022648,
+          "pairs": 40
+        },
+        "initial": {
+          "aggregate_speedup": 1.299674416525684,
+          "max_loss_delta": 4.76837158203125e-07,
+          "max_relative_gradient_delta": 2.3576600938213232e-07,
+          "median_baseline_ms": 71.19383199460572,
+          "median_joined_ms": 53.10230850591324,
+          "paired_median_speedup": 1.3370779745424197,
+          "pairs": 40
+        }
+      },
+      "2": {
+        "fitted": {
+          "aggregate_speedup": 1.3958588125593472,
+          "max_loss_delta": 3.5762786865234375e-07,
+          "max_relative_gradient_delta": 4.4059062929591164e-05,
+          "median_baseline_ms": 83.60854000056861,
+          "median_joined_ms": 59.88296699797502,
+          "paired_median_speedup": 1.3839751732988026,
+          "pairs": 40
+        },
+        "initial": {
+          "aggregate_speedup": 1.3664319844989001,
+          "max_loss_delta": 9.5367431640625e-07,
+          "max_relative_gradient_delta": 3.0437240639002994e-07,
+          "median_baseline_ms": 83.36619350302499,
+          "median_joined_ms": 59.30309900577413,
+          "paired_median_speedup": 1.4039297722494464,
+          "pairs": 40
+        }
+      }
+    },
+    "note": "At fixed weights compare all losses, concatenated pre-clip gradients; alternating order excludes four warmups per CPU profile. Require absolute component delta <1e-4, relative gradient <2e-4 and paired median at least 1.2x throughout before complete training. Does not establish optimizer trajectory equivalence.",
+    "route": "joint_update_gradient_pilot"
+  },
+  "quality": {
+    "gate": {
+      "admitted": true,
+      "note": "No test fitting. Primary signed integer path. 8192 nested paired resamples of prompt clusters and seeds, holding 567 unprocessed raw rows fixed; descriptive limits only (5 seeds). Require wall+CPU speed >=1.2x, raw count lower bound >= -0.5pp, all four verified lower bounds >= -2pp for promotion. Other policies descriptive; failure to clear bounds is not proof of quality loss.",
+      "panel_bound": true,
+      "raw_bound": true,
+      "seeds": [
+        37,
+        83,
+        109,
+        139,
+        173
+      ],
+      "speed": true
+    },
+    "panels": {
+      "asdiv": {
+        "counts": {
+          "base": {
+            "legal": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                39,
+                38,
+                41,
+                53,
+                57,
+                52
+              ],
+              "universal": [
+                39,
+                38,
+                41,
+                53,
+                57,
+                52
+              ]
+            },
+            "legal_mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                40,
+                38,
+                43,
+                52,
+                59,
+                65
+              ],
+              "universal": [
+                40,
+                38,
+                43,
+                52,
+                59,
+                65
+              ]
+            },
+            "nonneg": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                53,
+                48,
+                61,
+                67,
+                66,
+                72
+              ],
+              "universal": [
+                53,
+                48,
+                61,
+                67,
+                66,
+                72
+              ]
+            },
+            "nonneg_mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                52,
+                49,
+                64,
+                67,
+                67,
+                86
+              ],
+              "universal": [
+                52,
+                49,
+                64,
+                67,
+                67,
+                86
+              ]
+            }
+          },
+          "joined": {
+            "legal": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                39,
+                39,
+                42,
+                52,
+                57,
+                50
+              ],
+              "universal": [
+                39,
+                39,
+                42,
+                52,
+                57,
+                50
+              ]
+            },
+            "legal_mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                40,
+                39,
+                42,
+                52,
+                59,
+                65
+              ],
+              "universal": [
+                40,
+                39,
+                42,
+                52,
+                59,
+                65
+              ]
+            },
+            "nonneg": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                52,
+                50,
+                62,
+                67,
+                66,
+                72
+              ],
+              "universal": [
+                52,
+                50,
+                62,
+                67,
+                66,
+                72
+              ]
+            },
+            "nonneg_mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                52,
+                51,
+                63,
+                68,
+                67,
+                88
+              ],
+              "universal": [
+                52,
+                51,
+                63,
+                68,
+                67,
+                88
+              ]
+            }
+          }
+        },
+        "effects": {
+          "legal": {
+            "ci_95_pp": [
+              -0.6666666666666666,
+              0.8888888888888888
+            ],
+            "denom": 180,
+            "groups": 180,
+            "mean_delta_pp": 0.1111111111111111,
+            "seed_delta": [
+              0.0,
+              1.0,
+              1.0,
+              -1.0,
+              0.0
+            ]
+          },
+          "legal_mass": {
+            "ci_95_pp": [
+              -0.6666666666666666,
+              0.6666666666666666
+            ],
+            "denom": 180,
+            "groups": 180,
+            "mean_delta_pp": 0.0,
+            "seed_delta": [
+              0.0,
+              1.0,
+              -1.0,
+              0.0,
+              0.0
+            ]
+          },
+          "nonneg": {
+            "ci_95_pp": [
+              -0.6666666666666666,
+              1.2222222222222223
+            ],
+            "denom": 180,
+            "groups": 180,
+            "mean_delta_pp": 0.2222222222222222,
+            "seed_delta": [
+              -1.0,
+              2.0,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          "nonneg_mass": {
+            "ci_95_pp": [
+              -0.4444444444444444,
+              1.1111111111111112
+            ],
+            "denom": 180,
+            "groups": 180,
+            "mean_delta_pp": 0.2222222222222222,
+            "seed_delta": [
+              0.0,
+              2.0,
+              -1.0,
+              1.0,
+              0.0
+            ]
+          }
+        },
+        "meta": {
+          "n": 180,
+          "n_groups": 180,
+          "sha256": "1daab06cad1a881407eaa21b9098df6ec749e0ab0ed01cac07bd3c5269274ab4"
+        }
+      },
+      "cogcomp": {
+        "counts": {
+          "base": {
+            "legal": {
+              "collision": [
+                0,
+                1,
+                0,
+                1,
+                0,
+                0
+              ],
+              "numeric": [
+                18,
+                46,
+                27,
+                37,
+                45,
+                39
+              ],
+              "universal": [
+                18,
+                45,
+                27,
+                36,
+                45,
+                39
+              ]
+            },
+            "legal_mass": {
+              "collision": [
+                0,
+                1,
+                0,
+                1,
+                0,
+                0
+              ],
+              "numeric": [
+                17,
+                46,
+                27,
+                38,
+                47,
+                45
+              ],
+              "universal": [
+                17,
+                45,
+                27,
+                37,
+                47,
+                45
+              ]
+            },
+            "nonneg": {
+              "collision": [
+                1,
+                1,
+                2,
+                1,
+                0,
+                1
+              ],
+              "numeric": [
+                31,
+                54,
+                38,
+                49,
+                55,
+                57
+              ],
+              "universal": [
+                30,
+                53,
+                36,
+                48,
+                55,
+                56
+              ]
+            },
+            "nonneg_mass": {
+              "collision": [
+                1,
+                1,
+                2,
+                1,
+                0,
+                0
+              ],
+              "numeric": [
+                29,
+                54,
+                39,
+                50,
+                57,
+                65
+              ],
+              "universal": [
+                28,
+                53,
+                37,
+                49,
+                57,
+                65
+              ]
+            }
+          },
+          "joined": {
+            "legal": {
+              "collision": [
+                0,
+                1,
+                0,
+                1,
+                0,
+                0
+              ],
+              "numeric": [
+                18,
+                46,
+                27,
+                37,
+                45,
+                39
+              ],
+              "universal": [
+                18,
+                45,
+                27,
+                36,
+                45,
+                39
+              ]
+            },
+            "legal_mass": {
+              "collision": [
+                0,
+                1,
+                0,
+                1,
+                0,
+                0
+              ],
+              "numeric": [
+                17,
+                46,
+                27,
+                38,
+                47,
+                46
+              ],
+              "universal": [
+                17,
+                45,
+                27,
+                37,
+                47,
+                46
+              ]
+            },
+            "nonneg": {
+              "collision": [
+                1,
+                1,
+                2,
+                1,
+                0,
+                1
+              ],
+              "numeric": [
+                31,
+                56,
+                38,
+                49,
+                56,
+                57
+              ],
+              "universal": [
+                30,
+                55,
+                36,
+                48,
+                56,
+                56
+              ]
+            },
+            "nonneg_mass": {
+              "collision": [
+                1,
+                1,
+                2,
+                1,
+                0,
+                0
+              ],
+              "numeric": [
+                29,
+                54,
+                39,
+                50,
+                57,
+                66
+              ],
+              "universal": [
+                28,
+                53,
+                37,
+                49,
+                57,
+                66
+              ]
+            }
+          }
+        },
+        "effects": {
+          "legal": {
+            "ci_95_pp": [
+              0.0,
+              0.0
+            ],
+            "denom": 189,
+            "groups": 189,
+            "mean_delta_pp": 0.0,
+            "seed_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "legal_mass": {
+            "ci_95_pp": [
+              0.0,
+              0.0
+            ],
+            "denom": 189,
+            "groups": 189,
+            "mean_delta_pp": 0.0,
+            "seed_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "nonneg": {
+            "ci_95_pp": [
+              0.0,
+              1.0582010582010581
+            ],
+            "denom": 189,
+            "groups": 189,
+            "mean_delta_pp": 0.31746031746031744,
+            "seed_delta": [
+              0.0,
+              2.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "nonneg_mass": {
+            "ci_95_pp": [
+              0.0,
+              0.0
+            ],
+            "denom": 189,
+            "groups": 189,
+            "mean_delta_pp": 0.0,
+            "seed_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "meta": {
+          "n": 189,
+          "n_groups": 189,
+          "sha256": "a373017594a7d555974d9fc72f3a98361ea481f9dcd85f4beedff0679023a7cc"
+        }
+      },
+      "distraction insertion": {
+        "counts": {
+          "base": {
+            "legal": {
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "numeric": [
+                15,
+                9,
+                11,
+                16,
+                14,
+                20
+              ],
+              "universal": [
+                15,
+                9,
+                11,
+                15,
+                13,
+                20
+              ]
+            },
+            "legal_mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "numeric": [
+                16,
+                9,
+                11,
+                16,
+                14,
+                20
+              ],
+              "universal": [
+                16,
+                9,
+                11,
+                15,
+                13,
+                19
+              ]
+            },
+            "nonneg": {
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "numeric": [
+                20,
+                10,
+                12,
+                16,
+                15,
+                21
+              ],
+              "universal": [
+                20,
+                10,
+                12,
+                15,
+                14,
+                21
+              ]
+            },
+            "nonneg_mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "numeric": [
+                21,
+                11,
+                13,
+                16,
+                15,
+                23
+              ],
+              "universal": [
+                21,
+                11,
+                13,
+                15,
+                14,
+                22
+              ]
+            }
+          },
+          "joined": {
+            "legal": {
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "numeric": [
+                15,
+                10,
+                11,
+                16,
+                14,
+                20
+              ],
+              "universal": [
+                15,
+                10,
+                11,
+                15,
+                13,
+                20
+              ]
+            },
+            "legal_mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "numeric": [
+                16,
+                10,
+                11,
+                16,
+                14,
+                20
+              ],
+              "universal": [
+                16,
+                10,
+                11,
+                15,
+                13,
+                19
+              ]
+            },
+            "nonneg": {
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "numeric": [
+                20,
+                12,
+                12,
+                16,
+                15,
+                21
+              ],
+              "universal": [
+                20,
+                12,
+                12,
+                15,
+                14,
+                21
+              ]
+            },
+            "nonneg_mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              "numeric": [
+                21,
+                12,
+                13,
+                16,
+                15,
+                22
+              ],
+              "universal": [
+                21,
+                12,
+                13,
+                15,
+                14,
+                21
+              ]
+            }
+          }
+        },
+        "effects": {
+          "legal": {
+            "ci_95_pp": [
+              0.0,
+              1.6216216216216217
+            ],
+            "denom": 74,
+            "groups": 37,
+            "mean_delta_pp": 0.2702702702702703,
+            "seed_delta": [
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "legal_mass": {
+            "ci_95_pp": [
+              0.0,
+              1.6216216216216217
+            ],
+            "denom": 74,
+            "groups": 37,
+            "mean_delta_pp": 0.2702702702702703,
+            "seed_delta": [
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "nonneg": {
+            "ci_95_pp": [
+              0.0,
+              2.4324324324324325
+            ],
+            "denom": 74,
+            "groups": 37,
+            "mean_delta_pp": 0.5405405405405406,
+            "seed_delta": [
+              0.0,
+              2.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "nonneg_mass": {
+            "ci_95_pp": [
+              0.0,
+              1.6216216216216217
+            ],
+            "denom": 74,
+            "groups": 37,
+            "mean_delta_pp": 0.2702702702702703,
+            "seed_delta": [
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "meta": {
+          "n": 74,
+          "n_groups": 37,
+          "sha256": "c3e48039cf65332d9e81f9ad5604d70e255089f85ea32c9d0215529d45bd36a9"
+        }
+      },
+      "gsm": {
+        "counts": {
+          "base": {
+            "legal": {
+              "collision": [
+                1,
+                1,
+                0,
+                3,
+                3,
+                0
+              ],
+              "numeric": [
+                35,
+                27,
+                27,
+                33,
+                37,
+                41
+              ],
+              "universal": [
+                34,
+                26,
+                27,
+                30,
+                34,
+                41
+              ]
+            },
+            "legal_mass": {
+              "collision": [
+                1,
+                1,
+                0,
+                3,
+                3,
+                1
+              ],
+              "numeric": [
+                36,
+                27,
+                28,
+                33,
+                38,
+                46
+              ],
+              "universal": [
+                35,
+                26,
+                28,
+                30,
+                35,
+                45
+              ]
+            },
+            "nonneg": {
+              "collision": [
+                1,
+                1,
+                0,
+                3,
+                3,
+                0
+              ],
+              "numeric": [
+                42,
+                28,
+                29,
+                33,
+                39,
+                44
+              ],
+              "universal": [
+                41,
+                27,
+                29,
+                30,
+                36,
+                44
+              ]
+            },
+            "nonneg_mass": {
+              "collision": [
+                1,
+                1,
+                0,
+                3,
+                3,
+                1
+              ],
+              "numeric": [
+                43,
+                30,
+                30,
+                33,
+                39,
+                49
+              ],
+              "universal": [
+                42,
+                29,
+                30,
+                30,
+                36,
+                48
+              ]
+            }
+          },
+          "joined": {
+            "legal": {
+              "collision": [
+                1,
+                1,
+                0,
+                3,
+                3,
+                0
+              ],
+              "numeric": [
+                35,
+                29,
+                27,
+                33,
+                37,
+                41
+              ],
+              "universal": [
+                34,
+                28,
+                27,
+                30,
+                34,
+                41
+              ]
+            },
+            "legal_mass": {
+              "collision": [
+                1,
+                1,
+                0,
+                3,
+                3,
+                1
+              ],
+              "numeric": [
+                36,
+                29,
+                29,
+                33,
+                38,
+                46
+              ],
+              "universal": [
+                35,
+                28,
+                29,
+                30,
+                35,
+                45
+              ]
+            },
+            "nonneg": {
+              "collision": [
+                1,
+                1,
+                0,
+                3,
+                3,
+                0
+              ],
+              "numeric": [
+                42,
+                31,
+                29,
+                33,
+                39,
+                44
+              ],
+              "universal": [
+                41,
+                30,
+                29,
+                30,
+                36,
+                44
+              ]
+            },
+            "nonneg_mass": {
+              "collision": [
+                1,
+                1,
+                0,
+                3,
+                3,
+                1
+              ],
+              "numeric": [
+                43,
+                32,
+                31,
+                33,
+                39,
+                48
+              ],
+              "universal": [
+                42,
+                31,
+                31,
+                30,
+                36,
+                47
+              ]
+            }
+          }
+        },
+        "effects": {
+          "legal": {
+            "ci_95_pp": [
+              -0.6896551724137931,
+              1.7241379310344827
+            ],
+            "denom": 116,
+            "groups": 116,
+            "mean_delta_pp": 0.3448275862068966,
+            "seed_delta": [
+              0.0,
+              2.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "legal_mass": {
+            "ci_95_pp": [
+              0.0,
+              1.7241379310344827
+            ],
+            "denom": 116,
+            "groups": 116,
+            "mean_delta_pp": 0.5172413793103449,
+            "seed_delta": [
+              0.0,
+              2.0,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          "nonneg": {
+            "ci_95_pp": [
+              -0.5172413793103449,
+              2.0689655172413794
+            ],
+            "denom": 116,
+            "groups": 116,
+            "mean_delta_pp": 0.5172413793103449,
+            "seed_delta": [
+              0.0,
+              3.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "nonneg_mass": {
+            "ci_95_pp": [
+              0.0,
+              1.7241379310344827
+            ],
+            "denom": 116,
+            "groups": 116,
+            "mean_delta_pp": 0.5172413793103449,
+            "seed_delta": [
+              0.0,
+              2.0,
+              1.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "meta": {
+          "n": 116,
+          "n_groups": 116,
+          "sha256": "5452a4f1286c29154f52f2d8dc91e37608a6cefeabcb7689eedabdcff2a739fb"
+        }
+      },
+      "problem understanding": {
+        "counts": {
+          "base": {
+            "legal": {
+              "collision": [
+                0,
+                0,
+                0,
+                2,
+                2,
+                0
+              ],
+              "numeric": [
+                16,
+                11,
+                12,
+                17,
+                26,
+                25
+              ],
+              "universal": [
+                16,
+                11,
+                12,
+                15,
+                24,
+                25
+              ]
+            },
+            "legal_mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                2,
+                2,
+                1
+              ],
+              "numeric": [
+                16,
+                11,
+                12,
+                17,
+                27,
+                27
+              ],
+              "universal": [
+                16,
+                11,
+                12,
+                15,
+                25,
+                26
+              ]
+            },
+            "nonneg": {
+              "collision": [
+                0,
+                1,
+                0,
+                2,
+                2,
+                0
+              ],
+              "numeric": [
+                22,
+                13,
+                16,
+                17,
+                31,
+                31
+              ],
+              "universal": [
+                22,
+                12,
+                16,
+                15,
+                29,
+                31
+              ]
+            },
+            "nonneg_mass": {
+              "collision": [
+                0,
+                1,
+                0,
+                2,
+                2,
+                1
+              ],
+              "numeric": [
+                22,
+                14,
+                16,
+                17,
+                32,
+                31
+              ],
+              "universal": [
+                22,
+                13,
+                16,
+                15,
+                30,
+                30
+              ]
+            }
+          },
+          "joined": {
+            "legal": {
+              "collision": [
+                0,
+                0,
+                0,
+                2,
+                2,
+                0
+              ],
+              "numeric": [
+                16,
+                11,
+                11,
+                17,
+                26,
+                26
+              ],
+              "universal": [
+                16,
+                11,
+                11,
+                15,
+                24,
+                26
+              ]
+            },
+            "legal_mass": {
+              "collision": [
+                0,
+                0,
+                0,
+                2,
+                2,
+                1
+              ],
+              "numeric": [
+                16,
+                11,
+                12,
+                17,
+                27,
+                27
+              ],
+              "universal": [
+                16,
+                11,
+                12,
+                15,
+                25,
+                26
+              ]
+            },
+            "nonneg": {
+              "collision": [
+                0,
+                1,
+                0,
+                2,
+                2,
+                0
+              ],
+              "numeric": [
+                22,
+                14,
+                15,
+                17,
+                31,
+                29
+              ],
+              "universal": [
+                22,
+                13,
+                15,
+                15,
+                29,
+                29
+              ]
+            },
+            "nonneg_mass": {
+              "collision": [
+                0,
+                1,
+                0,
+                2,
+                2,
+                1
+              ],
+              "numeric": [
+                22,
+                14,
+                16,
+                17,
+                32,
+                30
+              ],
+              "universal": [
+                22,
+                13,
+                16,
+                15,
+                30,
+                29
+              ]
+            }
+          }
+        },
+        "effects": {
+          "legal": {
+            "ci_95_pp": [
+              -1.4634146341463414,
+              0.0
+            ],
+            "denom": 82,
+            "groups": 41,
+            "mean_delta_pp": -0.24390243902439024,
+            "seed_delta": [
+              0.0,
+              0.0,
+              -1.0,
+              0.0,
+              0.0
+            ]
+          },
+          "legal_mass": {
+            "ci_95_pp": [
+              0.0,
+              0.0
+            ],
+            "denom": 82,
+            "groups": 41,
+            "mean_delta_pp": 0.0,
+            "seed_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "nonneg": {
+            "ci_95_pp": [
+              -1.4634146341463414,
+              1.4634146341463414
+            ],
+            "denom": 82,
+            "groups": 41,
+            "mean_delta_pp": 0.0,
+            "seed_delta": [
+              0.0,
+              1.0,
+              -1.0,
+              0.0,
+              0.0
+            ]
+          },
+          "nonneg_mass": {
+            "ci_95_pp": [
+              0.0,
+              0.0
+            ],
+            "denom": 82,
+            "groups": 41,
+            "mean_delta_pp": 0.0,
+            "seed_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "meta": {
+          "n": 82,
+          "n_groups": 41,
+          "sha256": "b6da3357557380d6de7570053cbe3598512b105e59626bd75606d2e59cc980a3"
+        }
+      },
+      "svamp": {
+        "counts": {
+          "base": {
+            "legal": {
+              "collision": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                15,
+                20,
+                24,
+                24,
+                23,
+                21
+              ],
+              "universal": [
+                14,
+                20,
+                24,
+                24,
+                23,
+                21
+              ]
+            },
+            "legal_mass": {
+              "collision": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                14,
+                19,
+                25,
+                24,
+                23,
+                25
+              ],
+              "universal": [
+                13,
+                19,
+                25,
+                24,
+                23,
+                25
+              ]
+            },
+            "nonneg": {
+              "collision": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                25,
+                24,
+                32,
+                31,
+                28,
+                27
+              ],
+              "universal": [
+                24,
+                24,
+                32,
+                31,
+                28,
+                27
+              ]
+            },
+            "nonneg_mass": {
+              "collision": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                23,
+                24,
+                33,
+                31,
+                29,
+                30
+              ],
+              "universal": [
+                22,
+                24,
+                33,
+                31,
+                29,
+                30
+              ]
+            }
+          },
+          "joined": {
+            "legal": {
+              "collision": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                15,
+                20,
+                25,
+                24,
+                23,
+                20
+              ],
+              "universal": [
+                14,
+                20,
+                25,
+                24,
+                23,
+                20
+              ]
+            },
+            "legal_mass": {
+              "collision": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                14,
+                19,
+                25,
+                24,
+                23,
+                24
+              ],
+              "universal": [
+                13,
+                19,
+                25,
+                24,
+                23,
+                24
+              ]
+            },
+            "nonneg": {
+              "collision": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                25,
+                23,
+                33,
+                31,
+                28,
+                26
+              ],
+              "universal": [
+                24,
+                23,
+                33,
+                31,
+                28,
+                26
+              ]
+            },
+            "nonneg_mass": {
+              "collision": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "numeric": [
+                23,
+                23,
+                33,
+                31,
+                29,
+                30
+              ],
+              "universal": [
+                22,
+                23,
+                33,
+                31,
+                29,
+                30
+              ]
+            }
+          }
+        },
+        "effects": {
+          "legal": {
+            "ci_95_pp": [
+              0.0,
+              1.2765957446808511
+            ],
+            "denom": 94,
+            "groups": 94,
+            "mean_delta_pp": 0.2127659574468085,
+            "seed_delta": [
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          "legal_mass": {
+            "ci_95_pp": [
+              0.0,
+              0.0
+            ],
+            "denom": 94,
+            "groups": 94,
+            "mean_delta_pp": 0.0,
+            "seed_delta": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "nonneg": {
+            "ci_95_pp": [
+              -1.2765957446808511,
+              1.0638297872340425
+            ],
+            "denom": 94,
+            "groups": 94,
+            "mean_delta_pp": 0.0,
+            "seed_delta": [
+              0.0,
+              -1.0,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          "nonneg_mass": {
+            "ci_95_pp": [
+              -1.2765957446808511,
+              0.0
+            ],
+            "denom": 94,
+            "groups": 94,
+            "mean_delta_pp": -0.2127659574468085,
+            "seed_delta": [
+              0.0,
+              -1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "meta": {
+          "n": 94,
+          "n_groups": 94,
+          "sha256": "ddcc601e6698dd34d1bcc6b29ff1501086f39d1b7cb5577e96784955b3e72563"
+        }
+      }
+    },
+    "raw": {
+      "base": {
+        "legal": {
+          "correct": [
+            56,
+            48,
+            46,
+            52,
+            57,
+            61
+          ],
+          "n": [
+            752,
+            752,
+            752,
+            752,
+            752,
+            752
+          ],
+          "total": [
+            1319,
+            1319,
+            1319,
+            1319,
+            1319,
+            1319
+          ],
+          "two_correct": [
+            19,
+            14,
+            16,
+            21,
+            17,
+            17
+          ]
+        },
+        "legal_mass": {
+          "correct": [
+            57,
+            46,
+            46,
+            52,
+            59,
+            68
+          ],
+          "n": [
+            752,
+            752,
+            752,
+            752,
+            752,
+            752
+          ],
+          "total": [
+            1319,
+            1319,
+            1319,
+            1319,
+            1319,
+            1319
+          ],
+          "two_correct": [
+            19,
+            14,
+            16,
+            21,
+            17,
+            20
+          ]
+        },
+        "nonneg": {
+          "correct": [
+            63,
+            54,
+            50,
+            56,
+            60,
+            68
+          ],
+          "n": [
+            752,
+            752,
+            752,
+            752,
+            752,
+            752
+          ],
+          "total": [
+            1319,
+            1319,
+            1319,
+            1319,
+            1319,
+            1319
+          ],
+          "two_correct": [
+            20,
+            16,
+            17,
+            23,
+            17,
+            16
+          ]
+        },
+        "nonneg_mass": {
+          "correct": [
+            64,
+            55,
+            50,
+            56,
+            61,
+            72
+          ],
+          "n": [
+            752,
+            752,
+            752,
+            752,
+            752,
+            752
+          ],
+          "total": [
+            1319,
+            1319,
+            1319,
+            1319,
+            1319,
+            1319
+          ],
+          "two_correct": [
+            20,
+            16,
+            17,
+            23,
+            17,
+            20
+          ]
+        }
+      },
+      "joined": {
+        "legal": {
+          "correct": [
+            55,
+            48,
+            46,
+            52,
+            57,
+            60
+          ],
+          "n": [
+            752,
+            752,
+            752,
+            752,
+            752,
+            752
+          ],
+          "total": [
+            1319,
+            1319,
+            1319,
+            1319,
+            1319,
+            1319
+          ],
+          "two_correct": [
+            18,
+            14,
+            16,
+            21,
+            17,
+            17
+          ]
+        },
+        "legal_mass": {
+          "correct": [
+            56,
+            47,
+            47,
+            51,
+            59,
+            68
+          ],
+          "n": [
+            752,
+            752,
+            752,
+            752,
+            752,
+            752
+          ],
+          "total": [
+            1319,
+            1319,
+            1319,
+            1319,
+            1319,
+            1319
+          ],
+          "two_correct": [
+            18,
+            14,
+            16,
+            21,
+            17,
+            20
+          ]
+        },
+        "nonneg": {
+          "correct": [
+            62,
+            56,
+            50,
+            56,
+            60,
+            68
+          ],
+          "n": [
+            752,
+            752,
+            752,
+            752,
+            752,
+            752
+          ],
+          "total": [
+            1319,
+            1319,
+            1319,
+            1319,
+            1319,
+            1319
+          ],
+          "two_correct": [
+            19,
+            16,
+            17,
+            23,
+            17,
+            16
+          ]
+        },
+        "nonneg_mass": {
+          "correct": [
+            63,
+            57,
+            51,
+            55,
+            61,
+            71
+          ],
+          "n": [
+            752,
+            752,
+            752,
+            752,
+            752,
+            752
+          ],
+          "total": [
+            1319,
+            1319,
+            1319,
+            1319,
+            1319,
+            1319
+          ],
+          "two_correct": [
+            19,
+            16,
+            17,
+            23,
+            17,
+            20
+          ]
+        }
+      }
+    },
+    "raw_delta": {
+      "legal": {
+        "ci_95_pp": [
+          -0.13646702047005307,
+          0.09097801364670205
+        ],
+        "denom": 1319,
+        "groups": 752,
+        "mean_delta_pp": -0.015163002274450341,
+        "seed_delta": [
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "legal_mass": {
+        "ci_95_pp": [
+          -0.12130401819560273,
+          0.12130401819560273
+        ],
+        "denom": 1319,
+        "groups": 752,
+        "mean_delta_pp": 0.0,
+        "seed_delta": [
+          -1.0,
+          1.0,
+          1.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "nonneg": {
+        "ci_95_pp": [
+          -0.09097801364670205,
+          0.1516300227445034
+        ],
+        "denom": 1319,
+        "groups": 752,
+        "mean_delta_pp": 0.015163002274450341,
+        "seed_delta": [
+          -1.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "nonneg_mass": {
+        "ci_95_pp": [
+          -0.09438968915845329,
+          0.13646702047005307
+        ],
+        "denom": 1319,
+        "groups": 752,
+        "mean_delta_pp": 0.015163002274450341,
+        "seed_delta": [
+          -1.0,
+          2.0,
+          1.0,
+          -1.0,
+          0.0
+        ]
+      }
+    },
+    "warning": "Legal is signed path; legal_mass is signed function pooling, nonneg and nonneg_mass additionally assume nonnegative terminal values. Five paired seeds in increasing order followed by one posterior ensemble. Primary raw signed individual mean 51.8 to 51.6/1319; ensemble 61 to 60/1319. No exact preservation claim. Seed bootstrap has limited resolution; reused benchmarks do not establish performance on new applications."
+  },
+  "receipts": {
+    "d12a-joined-eval.json": "5edd1beddd4796cc2c971dcfcf8e0ea1d114603645926cc773d9e6093c6d767c",
+    "d12a-joined-fit.json": "790922b3e08008d3d96116a7c02e5547da1de923336073efec9e2dd191a988d2",
+    "d12a-joined-pilot.json": "eec5ccc4a98eb5c3da356075d007ac8d43d707e006e2c6241f6d823f734a138d",
+    "d12a-joined-rebuild.json": "8dc8b407baf999e771e2168c9e8d1ba3d4cb524b3464dc7e4324bf453b50678d"
+  },
+  "runtime": {
+    "cpu_threads": 2,
+    "numpy": "2.5.5",
+    "python": "3.12",
+    "torch": "2.8.0+cpu"
+  },
+  "source": "https://github.com/openai/grade-school-math/tree/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data",
+  "speed": {
+    "aggregate": {
+      "cpu": {
+        "base": {
+          "max_ms": 396.77236,
+          "n": 2700,
+          "p50_ms": 167.0823575,
+          "p95_ms": 235.01742469999988,
+          "p99_ms": 319.6064171199996,
+          "sum_s": 464.273286333
+        },
+        "joined": {
+          "max_ms": 361.58889,
+          "n": 2700,
+          "p50_ms": 119.70273549999999,
+          "p95_ms": 167.2013314,
+          "p99_ms": 229.32578581999962,
+          "sum_s": 330.142464354
+        },
+        "ratio": 1.4062816403865461
+      },
+      "wall": {
+        "base": {
+          "max_ms": 232.00218999999998,
+          "n": 2700,
+          "p50_ms": 83.255263,
+          "p95_ms": 118.67570759999991,
+          "p99_ms": 170.79847150999984,
+          "sum_s": 233.241294536
+        },
+        "joined": {
+          "max_ms": 197.76718400000001,
+          "n": 2700,
+          "p50_ms": 59.792523,
+          "p95_ms": 84.53038214999998,
+          "p99_ms": 121.60026014999997,
+          "sum_s": 165.805864387
+        },
+        "ratio": 1.406713178682281
+      }
+    },
+    "per_seed": [
+      {
+        "cpu": {
+          "base": {
+            "max_ms": 387.592956,
+            "n": 540,
+            "p50_ms": 168.7497835,
+            "p95_ms": 246.73349435,
+            "p99_ms": 327.53599757000023,
+            "sum_s": 94.239944452
+          },
+          "joined": {
+            "max_ms": 361.58889,
+            "n": 540,
+            "p50_ms": 120.580667,
+            "p95_ms": 174.86658405,
+            "p99_ms": 236.67417988000017,
+            "sum_s": 67.364438863
+          },
+          "ratio": 1.3989568686775093
+        },
+        "max_abs": 0.00339430570602417,
+        "seed": 37,
+        "unmerged_reproduced": 27,
+        "wall": {
+          "base": {
+            "max_ms": 232.00218999999998,
+            "n": 540,
+            "p50_ms": 84.7810895,
+            "p95_ms": 123.29137519999989,
+            "p99_ms": 175.15302484,
+            "sum_s": 47.460319828
+          },
+          "joined": {
+            "max_ms": 197.76718400000001,
+            "n": 540,
+            "p50_ms": 60.6727285,
+            "p95_ms": 87.84384044999999,
+            "p99_ms": 128.40117858000005,
+            "sum_s": 33.868846362
+          },
+          "ratio": 1.4012972074906365
+        }
+      },
+      {
+        "cpu": {
+          "base": {
+            "max_ms": 347.911028,
+            "n": 540,
+            "p50_ms": 167.1154325,
+            "p95_ms": 222.89002219999998,
+            "p99_ms": 308.31286058000035,
+            "sum_s": 92.734342314
+          },
+          "joined": {
+            "max_ms": 274.933571,
+            "n": 540,
+            "p50_ms": 119.83835900000001,
+            "p95_ms": 166.16353859999998,
+            "p99_ms": 207.56216053,
+            "sum_s": 66.22539694700001
+          },
+          "ratio": 1.4002836764906827
+        },
+        "max_abs": 0.013222230598330498,
+        "seed": 83,
+        "unmerged_reproduced": 27,
+        "wall": {
+          "base": {
+            "max_ms": 185.69655500000002,
+            "n": 540,
+            "p50_ms": 83.2104965,
+            "p95_ms": 111.89446004999999,
+            "p99_ms": 159.51769026000017,
+            "sum_s": 46.522238213
+          },
+          "joined": {
+            "max_ms": 146.965033,
+            "n": 540,
+            "p50_ms": 59.843706499999996,
+            "p95_ms": 84.94107145,
+            "p99_ms": 109.15452985000012,
+            "sum_s": 33.235914165
+          },
+          "ratio": 1.3997580443263853
+        }
+      },
+      {
+        "cpu": {
+          "base": {
+            "max_ms": 338.595265,
+            "n": 540,
+            "p50_ms": 160.5315545,
+            "p95_ms": 241.06474174999954,
+            "p99_ms": 297.33144543000026,
+            "sum_s": 90.204684863
+          },
+          "joined": {
+            "max_ms": 324.85155,
+            "n": 540,
+            "p50_ms": 113.161079,
+            "p95_ms": 168.54847394999996,
+            "p99_ms": 235.9428551900001,
+            "sum_s": 63.970524536
+          },
+          "ratio": 1.4100976272632637
+        },
+        "max_abs": 0.004604995250701904,
+        "seed": 109,
+        "unmerged_reproduced": 27,
+        "wall": {
+          "base": {
+            "max_ms": 189.125529,
+            "n": 540,
+            "p50_ms": 80.5451685,
+            "p95_ms": 122.20928764999988,
+            "p99_ms": 163.72022274000003,
+            "sum_s": 45.340902701
+          },
+          "joined": {
+            "max_ms": 172.367232,
+            "n": 540,
+            "p50_ms": 57.072663,
+            "p95_ms": 85.27882525000001,
+            "p99_ms": 124.80368244000014,
+            "sum_s": 32.151812219
+          },
+          "ratio": 1.410212973133936
+        }
+      },
+      {
+        "cpu": {
+          "base": {
+            "max_ms": 377.51329300000003,
+            "n": 540,
+            "p50_ms": 167.7561735,
+            "p95_ms": 223.53732650000003,
+            "p99_ms": 312.99732847000024,
+            "sum_s": 92.999229151
+          },
+          "joined": {
+            "max_ms": 270.143375,
+            "n": 540,
+            "p50_ms": 120.1984525,
+            "p95_ms": 159.68205609999998,
+            "p99_ms": 218.4900350800003,
+            "sum_s": 66.13180023
+          },
+          "ratio": 1.4062709441986712
+        },
+        "max_abs": 0.02817511558532715,
+        "seed": 139,
+        "unmerged_reproduced": 27,
+        "wall": {
+          "base": {
+            "max_ms": 199.573426,
+            "n": 540,
+            "p50_ms": 83.89399,
+            "p95_ms": 112.113247,
+            "p99_ms": 162.6219343100001,
+            "sum_s": 46.652983514
+          },
+          "joined": {
+            "max_ms": 157.464762,
+            "n": 540,
+            "p50_ms": 60.34922600000001,
+            "p95_ms": 80.18897634999998,
+            "p99_ms": 115.39811494000001,
+            "sum_s": 33.239764679
+          },
+          "ratio": 1.4035292958458914
+        }
+      },
+      {
+        "cpu": {
+          "base": {
+            "max_ms": 396.77236,
+            "n": 540,
+            "p50_ms": 167.845585,
+            "p95_ms": 246.94775324999992,
+            "p99_ms": 348.98244747,
+            "sum_s": 94.095085553
+          },
+          "joined": {
+            "max_ms": 315.86951000000005,
+            "n": 540,
+            "p50_ms": 120.21173399999999,
+            "p95_ms": 160.4791309,
+            "p99_ms": 234.8043523100003,
+            "sum_s": 66.450303778
+          },
+          "ratio": 1.4160219021324094
+        },
+        "max_abs": 0.0014483998529613018,
+        "seed": 173,
+        "unmerged_reproduced": 27,
+        "wall": {
+          "base": {
+            "max_ms": 219.648108,
+            "n": 540,
+            "p50_ms": 83.85736100000001,
+            "p95_ms": 123.38431319999997,
+            "p99_ms": 181.31276728000003,
+            "sum_s": 47.26485028
+          },
+          "joined": {
+            "max_ms": 167.82641,
+            "n": 540,
+            "p50_ms": 60.3234855,
+            "p95_ms": 80.58545324999999,
+            "p99_ms": 119.91124826000006,
+            "sum_s": 33.309526962
+          },
+          "ratio": 1.4189589162860354
+        }
+      }
+    ],
+    "protocol": "Five alternating 540-update pairs, fixed optimization recipe and same 16 primary + 16 auxiliary samples. Unmerged must exactly reproduce all previous FP32 tensors. Speed ratio includes draw, forward/backward, clipping, AdamW. Excludes environment, data and checks. Quality evaluated separately, no assertion of equivalent optimization paths.",
+    "total_experiment_s": 401.9408828070009
+  },
+  "status": "Opt-in training optimization. Measured speed increase, not a mathematical accuracy gain. Rounding changes optimizer trajectories. Keep the original recipe for byte-sensitive replay.",
+  "steps": [
+    "Provide original GSM8K TRAIN and TEST as train.jsonl and test.jsonl; use the same Python and CPU PyTorch stack.",
+    "python d12a_joined_cli.py --train train.jsonl --test test.jsonl --seed 139 --archive baseline.npz --unmerged",
+    "python d12a_joined_cli.py --train train.jsonl --test test.jsonl --seed 139 --archive joined.npz",
+    "Repeat separately with 37, 83, 109 and 173 using fresh archive names. For ensemble inference follow the projection report, original signed default. CLI time includes preprocessing, unlike step-only alternating paired timing."
+  ],
+  "title": "VM-Math | Single recurrent training pass for two sources"
+}
