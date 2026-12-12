@@ -1,0 +1,255 @@
+{
+  "architecture": "13,072 trainable graph parameters per member. Ordered pair encoding averaged with role-correct reversal. Full path likelihood plus 0.5x local pair loss. AdamW lr .006 eta_min .0005 cosine, 132 updates per fit. Fused path sums standardized scores with the previous typed estimator. The no-GELU affine arm still uses layer normalization.",
+  "conclusion": "Known diagnostics only: 72/1319 detached vs 73 typed and 75 joint. ASDiv 97\u2192103 and CogComp 75\u219282, but SVAMP 35\u219235 and distraction both-correct 5\u21924. No evidence meeting the gate, no promotion or new independent evaluation.",
+  "design": "Discovery compared joint to detached and affine. Detached (stop gradient through local edge contribution only) unexpectedly won. Two newly grouped assignments with different seeds re-used the same TRAIN records and are not an independent validation set. All diagnostic arms here preserve two-slot legacy; never combine with virtual results in this report.",
+  "diagnostic": {
+    "frozen": "68fd1042d3cbc9e64267636eef2e9c44423329d0ae28240b6ce79b91e08a6fa9",
+    "holm_two": false,
+    "raw": {
+      "affine": {
+        "correct": 73,
+        "n": 752,
+        "strict_correct": 72,
+        "strict_n": 719,
+        "total": 1319,
+        "two_correct": 21
+      },
+      "detach": {
+        "correct": 72,
+        "n": 752,
+        "strict_correct": 71,
+        "strict_n": 719,
+        "total": 1319,
+        "two_correct": 21
+      },
+      "joint": {
+        "correct": 75,
+        "n": 752,
+        "strict_correct": 74,
+        "strict_n": 719,
+        "total": 1319,
+        "two_correct": 21
+      },
+      "typed": {
+        "correct": 73,
+        "n": 752,
+        "strict_correct": 72,
+        "strict_n": 719,
+        "total": 1319,
+        "two_correct": 21
+      }
+    },
+    "signed": {
+      "asdiv": {
+        "dual": {},
+        "exact": {
+          "affine": 101,
+          "detach": 103,
+          "joint": 105,
+          "typed": 97
+        },
+        "n": 180,
+        "vs_typed": {
+          "deltas": [
+            6
+          ],
+          "groups": 180,
+          "losses": 3,
+          "net": 6,
+          "net_pp": 3.3333333333333335,
+          "paired_p": 0.14599609375,
+          "wins": 9
+        }
+      },
+      "cogcomp": {
+        "dual": {},
+        "exact": {
+          "affine": 76,
+          "detach": 82,
+          "joint": 77,
+          "typed": 75
+        },
+        "n": 189,
+        "vs_typed": {
+          "deltas": [
+            7
+          ],
+          "groups": 189,
+          "losses": 4,
+          "net": 7,
+          "net_pp": 3.7037037037037037,
+          "paired_p": 0.11846923828125,
+          "wins": 11
+        }
+      },
+      "distraction insertion": {
+        "dual": {
+          "affine": 5,
+          "detach": 4,
+          "joint": 5,
+          "typed": 5
+        },
+        "exact": {
+          "affine": 23,
+          "detach": 22,
+          "joint": 23,
+          "typed": 23
+        },
+        "n": 74,
+        "vs_typed": {
+          "deltas": [
+            -1
+          ],
+          "groups": 37,
+          "losses": 2,
+          "net": -1,
+          "net_pp": -1.3513513513513513,
+          "paired_p": 1.0,
+          "wins": 2
+        }
+      },
+      "gsm": {
+        "dual": {},
+        "exact": {
+          "affine": 45,
+          "detach": 44,
+          "joint": 46,
+          "typed": 45
+        },
+        "n": 116,
+        "vs_typed": {
+          "deltas": [
+            -1
+          ],
+          "groups": 116,
+          "losses": 4,
+          "net": -1,
+          "net_pp": -0.8620689655172413,
+          "paired_p": 1.0,
+          "wins": 3
+        }
+      },
+      "problem understanding": {
+        "dual": {
+          "affine": 8,
+          "detach": 9,
+          "joint": 9,
+          "typed": 8
+        },
+        "exact": {
+          "affine": 31,
+          "detach": 33,
+          "joint": 32,
+          "typed": 26
+        },
+        "n": 82,
+        "vs_typed": {
+          "deltas": [
+            7
+          ],
+          "groups": 41,
+          "losses": 1,
+          "net": 7,
+          "net_pp": 8.536585365853659,
+          "paired_p": 0.0390625,
+          "wins": 8
+        }
+      },
+      "svamp": {
+        "dual": {},
+        "exact": {
+          "affine": 36,
+          "detach": 35,
+          "joint": 34,
+          "typed": 35
+        },
+        "n": 94,
+        "vs_typed": {
+          "deltas": [
+            0
+          ],
+          "groups": 94,
+          "losses": 4,
+          "net": 0,
+          "net_pp": 0.0,
+          "paired_p": 1.0,
+          "wins": 4
+        }
+      }
+    }
+  },
+  "discovery": {
+    "admitted_joint": false,
+    "counts": {
+      "affine": 156,
+      "affine_sum": 178,
+      "detach": 164,
+      "detach_sum": 183,
+      "joint": 162,
+      "joint_sum": 175,
+      "typed": 168
+    },
+    "seeds": [
+      713,
+      997,
+      1201
+    ]
+  },
+  "repeat": {
+    "assignments": {
+      "reshuffle": {
+        "fingerprint": "bb9d25f451b7ffa97579fde0421819b66dece160a98fb8269d8e6837f25e3d9b",
+        "groups": 773,
+        "joined_edges": 3,
+        "largest": 3
+      },
+      "strict": {
+        "fingerprint": "fed2dfe9c7bd291f6c2996f0b715dbc06a73ae56b272888a42baa07fd9a6178a",
+        "groups": 766,
+        "joined_edges": 16,
+        "largest": 8
+      }
+    },
+    "counts": {
+      "reshuffle": {
+        "affine": 157,
+        "affine_sum": 173,
+        "detach": 174,
+        "detach_sum": 177,
+        "joint": 168,
+        "joint_sum": 174,
+        "typed": 165
+      },
+      "strict": {
+        "affine": 145,
+        "affine_sum": 178,
+        "detach": 173,
+        "detach_sum": 179,
+        "joint": 162,
+        "joint_sum": 174,
+        "typed": 169
+      }
+    },
+    "passed_resplit": true,
+    "seeds": [
+      1447,
+      2017,
+      2801
+    ]
+  },
+  "replay": {
+    "command": "python d12xa_chart_public.py --train TRAIN.jsonl --test TEST.jsonl (pinned GSM8K)",
+    "results": {
+      "correct": {
+        "affine": 72,
+        "detach": 71,
+        "joint": 74,
+        "typed": 72
+      },
+      "eligible": 719,
+      "graph_parameters": 13072,
+      "total": 1319
+    },
+    "verified": "09f47c864c3597f6d6e4e96d0e36287bba9d5967dd92fba3374468a60f487fa9"
+  }
+}

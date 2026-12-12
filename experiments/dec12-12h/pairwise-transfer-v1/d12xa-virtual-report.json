@@ -1,0 +1,364 @@
+{
+  "arms": "old: original two-slot fallback; blank: append dummy; post: append typed feature string; anchor_plain: marker at cue; wrong: displaced marker with descriptors; anchor: predeclared primary with marker plus descriptors at cue. All other slot counts retain typed propagation.",
+  "blocked_train": {
+    "completeness": "Requires atom identity and equality of the partial integer function for an abstract third variable. A matching numerical answer alone is insufficient.",
+    "folds": [
+      {
+        "anchor": 25,
+        "anchor_plain": 24,
+        "blank": 16,
+        "old": 17,
+        "post": 20,
+        "wrong": 17
+      },
+      {
+        "anchor": 21,
+        "anchor_plain": 22,
+        "blank": 17,
+        "old": 17,
+        "post": 20,
+        "wrong": 16
+      },
+      {
+        "anchor": 24,
+        "anchor_plain": 23,
+        "blank": 17,
+        "old": 14,
+        "post": 23,
+        "wrong": 10
+      }
+    ],
+    "n": 188,
+    "summary": {
+      "anchor": {
+        "atom": 174,
+        "exact": 70,
+        "losses": 0,
+        "n": 188,
+        "numeric": 75,
+        "ops": 78,
+        "wins": 0
+      },
+      "anchor_plain": {
+        "atom": 174,
+        "exact": 69,
+        "losses": 4,
+        "n": 188,
+        "numeric": 73,
+        "ops": 74,
+        "wins": 5
+      },
+      "blank": {
+        "atom": 174,
+        "exact": 50,
+        "losses": 5,
+        "n": 188,
+        "numeric": 52,
+        "ops": 59,
+        "wins": 25
+      },
+      "old": {
+        "atom": 174,
+        "exact": 48,
+        "losses": 11,
+        "n": 188,
+        "numeric": 52,
+        "ops": 60,
+        "wins": 33
+      },
+      "post": {
+        "atom": 174,
+        "exact": 63,
+        "losses": 12,
+        "n": 188,
+        "numeric": 68,
+        "ops": 67,
+        "wins": 19
+      },
+      "wrong": {
+        "atom": 174,
+        "exact": 43,
+        "losses": 4,
+        "n": 188,
+        "numeric": 50,
+        "ops": 49,
+        "wins": 31
+      }
+    }
+  },
+  "conclusion": "Signed raw primary 81/1319 versus prior typed 73 (paired p=.096) and three-hour signed neural ensemble 75 (different estimator). Strict path 80/1319. Program label test 13/30 vs 9/30 (p=.219); primary Holm gate failed. Appended descriptors scored 83 raw; not substituted for the primary. No promotion or proof of transfer, and no change to the independent three-slot challenge.",
+  "diagnostic": {
+    "counts": {
+      "anchor": {
+        "correct": 81,
+        "n": 752,
+        "strict": 719,
+        "strict_correct": 80,
+        "two": 209,
+        "two_correct": 29,
+        "two_strict": 203,
+        "two_strict_correct": 28,
+        "verified_exact": 49,
+        "verified_n": 116,
+        "verified_two": 30,
+        "verified_two_atom": 24,
+        "verified_two_exact": 13
+      },
+      "anchor_plain": {
+        "correct": 75,
+        "n": 752,
+        "strict": 719,
+        "strict_correct": 75,
+        "two": 209,
+        "two_correct": 23,
+        "two_strict": 203,
+        "two_strict_correct": 23,
+        "verified_exact": 46,
+        "verified_n": 116,
+        "verified_two": 30,
+        "verified_two_atom": 24,
+        "verified_two_exact": 10
+      },
+      "blank": {
+        "correct": 78,
+        "n": 752,
+        "strict": 719,
+        "strict_correct": 78,
+        "two": 209,
+        "two_correct": 26,
+        "two_strict": 203,
+        "two_strict_correct": 26,
+        "verified_exact": 48,
+        "verified_n": 116,
+        "verified_two": 30,
+        "verified_two_atom": 24,
+        "verified_two_exact": 12
+      },
+      "old": {
+        "correct": 73,
+        "n": 752,
+        "strict": 719,
+        "strict_correct": 72,
+        "two": 209,
+        "two_correct": 21,
+        "two_strict": 203,
+        "two_strict_correct": 20,
+        "verified_exact": 45,
+        "verified_n": 116,
+        "verified_two": 30,
+        "verified_two_atom": 24,
+        "verified_two_exact": 9
+      },
+      "post": {
+        "correct": 83,
+        "n": 752,
+        "strict": 719,
+        "strict_correct": 83,
+        "two": 209,
+        "two_correct": 31,
+        "two_strict": 203,
+        "two_strict_correct": 31,
+        "verified_exact": 48,
+        "verified_n": 116,
+        "verified_two": 30,
+        "verified_two_atom": 24,
+        "verified_two_exact": 12
+      },
+      "wrong": {
+        "correct": 72,
+        "n": 752,
+        "strict": 719,
+        "strict_correct": 71,
+        "two": 209,
+        "two_correct": 20,
+        "two_strict": 203,
+        "two_strict_correct": 19,
+        "verified_exact": 46,
+        "verified_n": 116,
+        "verified_two": 30,
+        "verified_two_atom": 24,
+        "verified_two_exact": 10
+      }
+    },
+    "denominator": 1319,
+    "frozen_digest": "d03ff1b353c74648f14f08cf5a753137fbbd226d87c0cce654ab8ed6ec114463",
+    "holm_two": false,
+    "interpretation": "n is eligible subset, never full denominator. Every unsupported item counts as a miss. Strict subset uses public literal scope. verified_* fields require correct atom and equivalent partial integer function. two = exactly two visible slot candidates.",
+    "paired_raw_numeric": {
+      "anchor_plain": {
+        "deltas": [
+          6
+        ],
+        "groups": 752,
+        "losses": 1,
+        "net": 6,
+        "net_pp": 0.7978723404255319,
+        "paired_p": 0.0703125,
+        "wins": 7
+      },
+      "blank": {
+        "deltas": [
+          3
+        ],
+        "groups": 752,
+        "losses": 7,
+        "net": 3,
+        "net_pp": 0.39893617021276595,
+        "paired_p": 0.629058837890625,
+        "wins": 10
+      },
+      "old": {
+        "deltas": [
+          8
+        ],
+        "groups": 752,
+        "losses": 5,
+        "net": 8,
+        "net_pp": 1.0638297872340425,
+        "paired_p": 0.09625244140625,
+        "wins": 13
+      },
+      "post": {
+        "deltas": [
+          -2
+        ],
+        "groups": 752,
+        "losses": 9,
+        "net": -2,
+        "net_pp": -0.26595744680851063,
+        "paired_p": 0.803619384765625,
+        "wins": 7
+      },
+      "wrong": {
+        "deltas": [
+          9
+        ],
+        "groups": 752,
+        "losses": 2,
+        "net": 9,
+        "net_pp": 1.196808510638298,
+        "paired_p": 0.0224609375,
+        "wins": 11
+      }
+    },
+    "paired_two_slot_program": {
+      "anchor_plain": {
+        "deltas": [
+          3
+        ],
+        "groups": 30,
+        "losses": 0,
+        "net": 3,
+        "net_pp": 10.0,
+        "paired_p": 0.25,
+        "wins": 3
+      },
+      "blank": {
+        "deltas": [
+          1
+        ],
+        "groups": 30,
+        "losses": 1,
+        "net": 1,
+        "net_pp": 3.3333333333333335,
+        "paired_p": 1.0,
+        "wins": 2
+      },
+      "old": {
+        "deltas": [
+          4
+        ],
+        "groups": 30,
+        "losses": 1,
+        "net": 4,
+        "net_pp": 13.333333333333334,
+        "paired_p": 0.21875,
+        "wins": 5
+      },
+      "post": {
+        "deltas": [
+          1
+        ],
+        "groups": 30,
+        "losses": 1,
+        "net": 1,
+        "net_pp": 3.3333333333333335,
+        "paired_p": 1.0,
+        "wins": 2
+      },
+      "wrong": {
+        "deltas": [
+          3
+        ],
+        "groups": 30,
+        "losses": 1,
+        "net": 3,
+        "net_pp": 10.0,
+        "paired_p": 0.375,
+        "wins": 4
+      }
+    }
+  },
+  "hypothesis": "A virtual quantity token anchored near its lexical cue transfers role-aware scoring to two-slot stories. No extra symbolic premise at test time; the presumed value still comes from existing lexical guesses.",
+  "replay": {
+    "command": "python d12xa_virtual_public.py --train TRAIN.jsonl --test TEST.jsonl (pinned GSM8K)",
+    "results": {
+      "exact": {
+        "anchor": 70,
+        "anchor_plain": 69,
+        "blank": 50,
+        "old": 48,
+        "post": 63,
+        "wrong": 43
+      },
+      "folds": [
+        {
+          "anchor": 25,
+          "anchor_plain": 24,
+          "blank": 16,
+          "old": 17,
+          "post": 20,
+          "wrong": 17
+        },
+        {
+          "anchor": 21,
+          "anchor_plain": 22,
+          "blank": 17,
+          "old": 17,
+          "post": 20,
+          "wrong": 16
+        },
+        {
+          "anchor": 24,
+          "anchor_plain": 23,
+          "blank": 17,
+          "old": 14,
+          "post": 23,
+          "wrong": 10
+        }
+      ],
+      "strict": {
+        "correct": {
+          "anchor": 80,
+          "anchor_plain": 75,
+          "blank": 78,
+          "old": 72,
+          "post": 83,
+          "wrong": 71
+        },
+        "eligible": 719,
+        "total": 1319,
+        "two_correct": {
+          "anchor": 28,
+          "anchor_plain": 23,
+          "blank": 26,
+          "old": 20,
+          "post": 31,
+          "wrong": 19
+        },
+        "two_eligible": 203
+      }
+    },
+    "verified": "52d9be32bd5dc5ade8a38b9a33e70bcddccd6a6e11854c64b463b3989f922709"
+  }
+}
