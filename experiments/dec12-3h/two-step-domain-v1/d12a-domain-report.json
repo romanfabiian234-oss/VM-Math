@@ -1,0 +1,2453 @@
+{
+  "conclusion": "Stronger free transfer on two external diagnostic sets. Checked gains there did not reach significance. Single-seed mean checked performance tied in the unseen challenge and raw GSM8K did not exceed constant 4. Do not infer broad superiority.",
+  "files": {
+    "d12a_portable_fit.py": "3eb402f9e2828b9b272ce743cd43dec9bd6eb50851120a0a0230544bd4d9d8b8",
+    "d12a_runtime.py": "7ca8bc3fc1c62b7675f7b463be216a2fdb7b7f93ff3c9977838fd56b0f200e2e",
+    "d12s_integer_plan_classes.py": "6c6aa408855bafe1b484ba3170b45369283080ce3db56bad147de2fed8656e2a"
+  },
+  "negative_routes": {
+    "direct_augmentation_pass": false,
+    "feedback_cross_pass": false,
+    "transport_pass": false
+  },
+  "panels": {
+    "asdiv": {
+      "checked": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 42,
+            "universal": 42
+          },
+          "raw_domain": {
+            "answer": 80,
+            "universal": 80
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 20,
+            "universal": 20
+          },
+          "prior": {
+            "answer": 0,
+            "universal": 0
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              29,
+              61,
+              17,
+              32,
+              64
+            ],
+            "universal": [
+              28,
+              61,
+              17,
+              32,
+              64
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              29,
+              44,
+              33,
+              19,
+              56
+            ],
+            "universal": [
+              29,
+              44,
+              33,
+              19,
+              56
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              56,
+              48,
+              54,
+              40,
+              66
+            ],
+            "universal": [
+              56,
+              48,
+              54,
+              40,
+              66
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              41,
+              42,
+              35,
+              35,
+              60
+            ],
+            "universal": [
+              41,
+              41,
+              35,
+              35,
+              60
+            ]
+          }
+        }
+      },
+      "free": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 36,
+            "universal": 36
+          },
+          "raw_domain": {
+            "answer": 74,
+            "universal": 74
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 15,
+            "universal": 15
+          },
+          "prior": {
+            "answer": 0,
+            "universal": 0
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              14,
+              50,
+              5,
+              26,
+              50
+            ],
+            "universal": [
+              14,
+              50,
+              5,
+              26,
+              50
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              15,
+              38,
+              14,
+              10,
+              45
+            ],
+            "universal": [
+              15,
+              38,
+              14,
+              10,
+              45
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              52,
+              44,
+              46,
+              37,
+              60
+            ],
+            "universal": [
+              52,
+              44,
+              46,
+              37,
+              60
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              39,
+              37,
+              30,
+              29,
+              49
+            ],
+            "universal": [
+              39,
+              36,
+              30,
+              29,
+              49
+            ]
+          }
+        }
+      },
+      "matched_paired": {
+        "checked": {
+          "stems": {
+            "deltas": [
+              27,
+              4,
+              21,
+              21,
+              10
+            ],
+            "groups": 180,
+            "losses": 34,
+            "net": 83,
+            "net_pp": 9.222222222222221,
+            "paired_p": 8.994208645007449e-07,
+            "wins": 85
+          },
+          "templates": {
+            "deltas": [
+              27,
+              4,
+              21,
+              21,
+              10
+            ],
+            "groups": 180,
+            "losses": 34,
+            "net": 83,
+            "net_pp": 9.222222222222221,
+            "paired_p": 8.994208645007449e-07,
+            "wins": 85
+          }
+        },
+        "free": {
+          "stems": {
+            "deltas": [
+              37,
+              6,
+              32,
+              27,
+              15
+            ],
+            "groups": 180,
+            "losses": 18,
+            "net": 117,
+            "net_pp": 13.0,
+            "paired_p": 8.817558687376676e-14,
+            "wins": 89
+          },
+          "templates": {
+            "deltas": [
+              37,
+              6,
+              32,
+              27,
+              15
+            ],
+            "groups": 180,
+            "losses": 18,
+            "net": 117,
+            "net_pp": 13.0,
+            "paired_p": 8.817558687376676e-14,
+            "wins": 89
+          }
+        }
+      },
+      "n": 180,
+      "paired_rows": false
+    },
+    "chair": {
+      "checked": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 5,
+            "both_answer": 2,
+            "both_universal": 2,
+            "universal": 5
+          },
+          "raw_domain": {
+            "answer": 8,
+            "both_answer": 3,
+            "both_universal": 3,
+            "universal": 8
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 2,
+            "both_answer": 0,
+            "both_universal": 0,
+            "universal": 2
+          },
+          "prior": {
+            "answer": 0,
+            "both_answer": 0,
+            "both_universal": 0,
+            "universal": 0
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              4,
+              1,
+              4,
+              4,
+              4
+            ],
+            "both_answer": [
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "both_universal": [
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "universal": [
+              4,
+              1,
+              4,
+              4,
+              4
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              4,
+              0,
+              5,
+              5,
+              3
+            ],
+            "both_answer": [
+              0,
+              0,
+              1,
+              2,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              1,
+              2,
+              0
+            ],
+            "universal": [
+              4,
+              0,
+              5,
+              5,
+              3
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              2,
+              2,
+              3,
+              5,
+              5
+            ],
+            "both_answer": [
+              0,
+              1,
+              0,
+              2,
+              1
+            ],
+            "both_universal": [
+              0,
+              1,
+              0,
+              2,
+              1
+            ],
+            "universal": [
+              2,
+              2,
+              3,
+              5,
+              5
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              2,
+              5,
+              4,
+              2,
+              4
+            ],
+            "both_answer": [
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "both_universal": [
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "universal": [
+              2,
+              5,
+              4,
+              2,
+              4
+            ]
+          }
+        }
+      },
+      "free": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 0,
+            "both_answer": 0,
+            "both_universal": 0,
+            "universal": 0
+          },
+          "raw_domain": {
+            "answer": 3,
+            "both_answer": 1,
+            "both_universal": 1,
+            "universal": 3
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 1,
+            "both_answer": 0,
+            "both_universal": 0,
+            "universal": 1
+          },
+          "prior": {
+            "answer": 0,
+            "both_answer": 0,
+            "both_universal": 0,
+            "universal": 0
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              0,
+              0,
+              1,
+              0,
+              2
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              0,
+              0,
+              1,
+              0,
+              2
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              2,
+              0,
+              2,
+              1,
+              0
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              2,
+              0,
+              2,
+              1,
+              0
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              0,
+              0,
+              1,
+              2,
+              4
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "universal": [
+              0,
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              1,
+              1,
+              1,
+              2,
+              2
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "universal": [
+              1,
+              1,
+              1,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      "matched_paired": {
+        "checked": {
+          "stems": {
+            "deltas": [
+              -2,
+              2,
+              -2,
+              0,
+              2
+            ],
+            "groups": 12,
+            "losses": 3,
+            "net": 0,
+            "net_pp": 0.0,
+            "paired_p": 1.0,
+            "wins": 2
+          }
+        },
+        "free": {
+          "stems": {
+            "deltas": [
+              -2,
+              0,
+              -1,
+              1,
+              4
+            ],
+            "groups": 12,
+            "losses": 1,
+            "net": 2,
+            "net_pp": 1.6666666666666667,
+            "paired_p": 0.75,
+            "wins": 2
+          }
+        }
+      },
+      "n": 24,
+      "paired_rows": true
+    },
+    "cogcomp": {
+      "checked": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 48,
+            "universal": 48
+          },
+          "raw_domain": {
+            "answer": 67,
+            "universal": 66
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 16,
+            "universal": 16
+          },
+          "prior": {
+            "answer": 0,
+            "universal": 0
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              51,
+              45,
+              44,
+              47,
+              61
+            ],
+            "universal": [
+              50,
+              45,
+              44,
+              45,
+              59
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              37,
+              33,
+              46,
+              37,
+              33
+            ],
+            "universal": [
+              37,
+              33,
+              45,
+              36,
+              32
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              33,
+              46,
+              60,
+              35,
+              42
+            ],
+            "universal": [
+              33,
+              46,
+              59,
+              35,
+              41
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              25,
+              47,
+              47,
+              34,
+              48
+            ],
+            "universal": [
+              24,
+              47,
+              46,
+              33,
+              48
+            ]
+          }
+        }
+      },
+      "free": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 33,
+            "universal": 33
+          },
+          "raw_domain": {
+            "answer": 59,
+            "universal": 58
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 9,
+            "universal": 9
+          },
+          "prior": {
+            "answer": 0,
+            "universal": 0
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              23,
+              34,
+              19,
+              30,
+              47
+            ],
+            "universal": [
+              23,
+              34,
+              19,
+              30,
+              45
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              17,
+              23,
+              22,
+              17,
+              25
+            ],
+            "universal": [
+              17,
+              23,
+              22,
+              17,
+              25
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              31,
+              42,
+              50,
+              33,
+              32
+            ],
+            "universal": [
+              31,
+              42,
+              49,
+              33,
+              32
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              19,
+              40,
+              39,
+              33,
+              37
+            ],
+            "universal": [
+              19,
+              40,
+              38,
+              32,
+              37
+            ]
+          }
+        }
+      },
+      "matched_paired": {
+        "checked": {
+          "stems": {
+            "deltas": [
+              -4,
+              13,
+              14,
+              -1,
+              9
+            ],
+            "groups": 189,
+            "losses": 36,
+            "net": 31,
+            "net_pp": 3.2804232804232805,
+            "paired_p": 0.06495310046860595,
+            "wins": 57
+          },
+          "templates": {
+            "deltas": [
+              -4,
+              13,
+              14,
+              -1,
+              9
+            ],
+            "groups": 188,
+            "losses": 35,
+            "net": 31,
+            "net_pp": 3.2804232804232805,
+            "paired_p": 0.06289657592242917,
+            "wins": 57
+          }
+        },
+        "free": {
+          "stems": {
+            "deltas": [
+              14,
+              19,
+              27,
+              16,
+              7
+            ],
+            "groups": 189,
+            "losses": 24,
+            "net": 83,
+            "net_pp": 8.783068783068783,
+            "paired_p": 3.583535239156559e-08,
+            "wins": 71
+          },
+          "templates": {
+            "deltas": [
+              14,
+              19,
+              27,
+              16,
+              7
+            ],
+            "groups": 188,
+            "losses": 24,
+            "net": 83,
+            "net_pp": 8.783068783068783,
+            "paired_p": 3.583535239156559e-08,
+            "wins": 71
+          }
+        }
+      },
+      "n": 189,
+      "paired_rows": false
+    },
+    "distraction insertion": {
+      "checked": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 20,
+            "both_answer": 4,
+            "both_universal": 4,
+            "universal": 20
+          },
+          "raw_domain": {
+            "answer": 17,
+            "both_answer": 5,
+            "both_universal": 5,
+            "universal": 17
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 8,
+            "both_answer": 3,
+            "both_universal": 3,
+            "universal": 8
+          },
+          "prior": {
+            "answer": 7,
+            "both_answer": 2,
+            "both_universal": 2,
+            "universal": 7
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              17,
+              11,
+              15,
+              14,
+              15
+            ],
+            "both_answer": [
+              2,
+              1,
+              3,
+              3,
+              4
+            ],
+            "both_universal": [
+              1,
+              1,
+              3,
+              3,
+              4
+            ],
+            "universal": [
+              15,
+              11,
+              15,
+              14,
+              15
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              13,
+              15,
+              17,
+              14,
+              12
+            ],
+            "both_answer": [
+              2,
+              4,
+              4,
+              3,
+              2
+            ],
+            "both_universal": [
+              2,
+              4,
+              4,
+              3,
+              2
+            ],
+            "universal": [
+              13,
+              15,
+              17,
+              12,
+              12
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              19,
+              14,
+              15,
+              10,
+              10
+            ],
+            "both_answer": [
+              5,
+              4,
+              3,
+              2,
+              0
+            ],
+            "both_universal": [
+              4,
+              4,
+              3,
+              2,
+              0
+            ],
+            "universal": [
+              17,
+              14,
+              15,
+              10,
+              10
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              10,
+              10,
+              8,
+              8,
+              17
+            ],
+            "both_answer": [
+              2,
+              0,
+              1,
+              3,
+              4
+            ],
+            "both_universal": [
+              2,
+              0,
+              1,
+              3,
+              4
+            ],
+            "universal": [
+              10,
+              10,
+              8,
+              8,
+              17
+            ]
+          }
+        }
+      },
+      "free": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 13,
+            "both_answer": 1,
+            "both_universal": 1,
+            "universal": 13
+          },
+          "raw_domain": {
+            "answer": 15,
+            "both_answer": 4,
+            "both_universal": 4,
+            "universal": 15
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 8,
+            "both_answer": 3,
+            "both_universal": 3,
+            "universal": 8
+          },
+          "prior": {
+            "answer": 7,
+            "both_answer": 2,
+            "both_universal": 2,
+            "universal": 7
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              10,
+              8,
+              9,
+              8,
+              10
+            ],
+            "both_answer": [
+              1,
+              0,
+              1,
+              1,
+              3
+            ],
+            "both_universal": [
+              1,
+              0,
+              1,
+              1,
+              3
+            ],
+            "universal": [
+              9,
+              8,
+              9,
+              8,
+              10
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              8,
+              9,
+              14,
+              5,
+              8
+            ],
+            "both_answer": [
+              2,
+              2,
+              3,
+              1,
+              2
+            ],
+            "both_universal": [
+              2,
+              2,
+              3,
+              1,
+              2
+            ],
+            "universal": [
+              8,
+              9,
+              14,
+              5,
+              8
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              17,
+              9,
+              15,
+              9,
+              9
+            ],
+            "both_answer": [
+              4,
+              2,
+              3,
+              2,
+              0
+            ],
+            "both_universal": [
+              3,
+              2,
+              3,
+              2,
+              0
+            ],
+            "universal": [
+              15,
+              9,
+              15,
+              9,
+              9
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              9,
+              7,
+              7,
+              8,
+              14
+            ],
+            "both_answer": [
+              2,
+              0,
+              1,
+              3,
+              4
+            ],
+            "both_universal": [
+              2,
+              0,
+              1,
+              3,
+              4
+            ],
+            "universal": [
+              9,
+              7,
+              7,
+              8,
+              14
+            ]
+          }
+        }
+      },
+      "matched_paired": {
+        "checked": {
+          "stems": {
+            "deltas": [
+              4,
+              -1,
+              -2,
+              -2,
+              -2
+            ],
+            "groups": 37,
+            "losses": 12,
+            "net": -3,
+            "net_pp": -0.8108108108108109,
+            "paired_p": 0.8103330731391907,
+            "wins": 13
+          }
+        },
+        "free": {
+          "stems": {
+            "deltas": [
+              7,
+              0,
+              1,
+              4,
+              1
+            ],
+            "groups": 37,
+            "losses": 8,
+            "net": 13,
+            "net_pp": 3.5135135135135136,
+            "paired_p": 0.24184584617614746,
+            "wins": 15
+          }
+        }
+      },
+      "n": 74,
+      "paired_rows": true
+    },
+    "gsm": {
+      "checked": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 28,
+            "universal": 27
+          },
+          "raw_domain": {
+            "answer": 21,
+            "universal": 21
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 7,
+            "universal": 7
+          },
+          "prior": {
+            "answer": 8,
+            "universal": 8
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              24,
+              18,
+              26,
+              13,
+              23
+            ],
+            "universal": [
+              23,
+              18,
+              24,
+              13,
+              22
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              17,
+              19,
+              24,
+              22,
+              18
+            ],
+            "universal": [
+              16,
+              17,
+              22,
+              20,
+              18
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              23,
+              15,
+              17,
+              13,
+              17
+            ],
+            "universal": [
+              21,
+              15,
+              17,
+              13,
+              17
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              13,
+              17,
+              21,
+              15,
+              21
+            ],
+            "universal": [
+              12,
+              17,
+              21,
+              15,
+              21
+            ]
+          }
+        }
+      },
+      "free": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 20,
+            "universal": 20
+          },
+          "raw_domain": {
+            "answer": 20,
+            "universal": 20
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 7,
+            "universal": 7
+          },
+          "prior": {
+            "answer": 8,
+            "universal": 8
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              15,
+              16,
+              16,
+              8,
+              15
+            ],
+            "universal": [
+              14,
+              16,
+              15,
+              8,
+              15
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              12,
+              12,
+              19,
+              13,
+              14
+            ],
+            "universal": [
+              11,
+              10,
+              18,
+              13,
+              14
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              22,
+              11,
+              17,
+              12,
+              15
+            ],
+            "universal": [
+              20,
+              11,
+              17,
+              12,
+              15
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              11,
+              13,
+              19,
+              14,
+              16
+            ],
+            "universal": [
+              11,
+              13,
+              19,
+              14,
+              16
+            ]
+          }
+        }
+      },
+      "matched_paired": {
+        "checked": {
+          "stems": {
+            "deltas": [
+              5,
+              -2,
+              -5,
+              -7,
+              -1
+            ],
+            "groups": 66,
+            "losses": 20,
+            "net": -10,
+            "net_pp": -3.0303030303030303,
+            "paired_p": 0.23971489386167377,
+            "wins": 15
+          },
+          "templates": {
+            "deltas": [
+              5,
+              -2,
+              -5,
+              -7,
+              -1
+            ],
+            "groups": 66,
+            "losses": 20,
+            "net": -10,
+            "net_pp": -3.0303030303030303,
+            "paired_p": 0.23971489386167377,
+            "wins": 15
+          }
+        },
+        "free": {
+          "stems": {
+            "deltas": [
+              9,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "groups": 66,
+            "losses": 17,
+            "net": 9,
+            "net_pp": 2.727272727272727,
+            "paired_p": 0.4056602703058161,
+            "wins": 20
+          },
+          "templates": {
+            "deltas": [
+              9,
+              1,
+              -1,
+              -1,
+              1
+            ],
+            "groups": 66,
+            "losses": 17,
+            "net": 9,
+            "net_pp": 2.727272727272727,
+            "paired_p": 0.4056602703058161,
+            "wins": 20
+          }
+        }
+      },
+      "n": 66,
+      "paired_rows": false
+    },
+    "problem understanding": {
+      "checked": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 31,
+            "both_answer": 8,
+            "both_universal": 8,
+            "universal": 30
+          },
+          "raw_domain": {
+            "answer": 23,
+            "both_answer": 7,
+            "both_universal": 7,
+            "universal": 23
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 14,
+            "both_answer": 3,
+            "both_universal": 3,
+            "universal": 14
+          },
+          "prior": {
+            "answer": 6,
+            "both_answer": 3,
+            "both_universal": 3,
+            "universal": 6
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              26,
+              19,
+              27,
+              20,
+              29
+            ],
+            "both_answer": [
+              7,
+              6,
+              7,
+              4,
+              9
+            ],
+            "both_universal": [
+              7,
+              6,
+              6,
+              4,
+              8
+            ],
+            "universal": [
+              26,
+              19,
+              24,
+              19,
+              27
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              16,
+              20,
+              31,
+              22,
+              19
+            ],
+            "both_answer": [
+              4,
+              4,
+              12,
+              6,
+              5
+            ],
+            "both_universal": [
+              4,
+              4,
+              10,
+              4,
+              5
+            ],
+            "universal": [
+              16,
+              19,
+              29,
+              19,
+              19
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              22,
+              16,
+              16,
+              15,
+              15
+            ],
+            "both_answer": [
+              7,
+              3,
+              3,
+              4,
+              4
+            ],
+            "both_universal": [
+              7,
+              3,
+              3,
+              4,
+              4
+            ],
+            "universal": [
+              22,
+              16,
+              16,
+              15,
+              15
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              17,
+              18,
+              19,
+              13,
+              28
+            ],
+            "both_answer": [
+              3,
+              3,
+              4,
+              4,
+              6
+            ],
+            "both_universal": [
+              3,
+              3,
+              4,
+              4,
+              6
+            ],
+            "universal": [
+              17,
+              18,
+              19,
+              13,
+              28
+            ]
+          }
+        }
+      },
+      "free": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 18,
+            "both_answer": 3,
+            "both_universal": 3,
+            "universal": 18
+          },
+          "raw_domain": {
+            "answer": 23,
+            "both_answer": 7,
+            "both_universal": 7,
+            "universal": 23
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 14,
+            "both_answer": 3,
+            "both_universal": 3,
+            "universal": 14
+          },
+          "prior": {
+            "answer": 6,
+            "both_answer": 3,
+            "both_universal": 3,
+            "universal": 6
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              17,
+              17,
+              14,
+              13,
+              15
+            ],
+            "both_answer": [
+              4,
+              5,
+              2,
+              1,
+              2
+            ],
+            "both_universal": [
+              4,
+              5,
+              2,
+              1,
+              2
+            ],
+            "universal": [
+              17,
+              17,
+              13,
+              13,
+              15
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              13,
+              14,
+              22,
+              9,
+              11
+            ],
+            "both_answer": [
+              2,
+              4,
+              7,
+              1,
+              3
+            ],
+            "both_universal": [
+              2,
+              4,
+              7,
+              1,
+              3
+            ],
+            "universal": [
+              13,
+              13,
+              21,
+              9,
+              11
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              21,
+              12,
+              16,
+              15,
+              14
+            ],
+            "both_answer": [
+              6,
+              2,
+              3,
+              4,
+              4
+            ],
+            "both_universal": [
+              6,
+              2,
+              3,
+              4,
+              4
+            ],
+            "universal": [
+              21,
+              12,
+              16,
+              15,
+              14
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              17,
+              13,
+              19,
+              12,
+              22
+            ],
+            "both_answer": [
+              3,
+              3,
+              4,
+              3,
+              4
+            ],
+            "both_universal": [
+              3,
+              3,
+              4,
+              3,
+              4
+            ],
+            "universal": [
+              17,
+              13,
+              19,
+              12,
+              22
+            ]
+          }
+        }
+      },
+      "matched_paired": {
+        "checked": {
+          "stems": {
+            "deltas": [
+              6,
+              -3,
+              -13,
+              -4,
+              -4
+            ],
+            "groups": 41,
+            "losses": 19,
+            "net": -18,
+            "net_pp": -4.390243902439025,
+            "paired_p": 0.12160526169463992,
+            "wins": 13
+          }
+        },
+        "free": {
+          "stems": {
+            "deltas": [
+              8,
+              -1,
+              -5,
+              6,
+              3
+            ],
+            "groups": 41,
+            "losses": 13,
+            "net": 11,
+            "net_pp": 2.682926829268293,
+            "paired_p": 0.38838419131934643,
+            "wins": 17
+          }
+        }
+      },
+      "n": 82,
+      "paired_rows": true
+    },
+    "svamp": {
+      "checked": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 23,
+            "universal": 23
+          },
+          "raw_domain": {
+            "answer": 24,
+            "universal": 24
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 16,
+            "universal": 15
+          },
+          "prior": {
+            "answer": 0,
+            "universal": 0
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              14,
+              14,
+              12,
+              11,
+              24
+            ],
+            "universal": [
+              14,
+              14,
+              11,
+              11,
+              24
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              12,
+              15,
+              18,
+              11,
+              20
+            ],
+            "universal": [
+              12,
+              15,
+              17,
+              11,
+              20
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              19,
+              16,
+              18,
+              21,
+              21
+            ],
+            "universal": [
+              19,
+              16,
+              18,
+              21,
+              21
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              14,
+              9,
+              14,
+              15,
+              18
+            ],
+            "universal": [
+              14,
+              9,
+              14,
+              15,
+              18
+            ]
+          }
+        }
+      },
+      "free": {
+        "equal_ensemble": {
+          "legal_trace": {
+            "answer": 16,
+            "universal": 16
+          },
+          "raw_domain": {
+            "answer": 25,
+            "universal": 25
+          }
+        },
+        "fixed": {
+          "lexical": {
+            "answer": 14,
+            "universal": 13
+          },
+          "prior": {
+            "answer": 0,
+            "universal": 0
+          }
+        },
+        "per_seed": {
+          "legal_domain": {
+            "answer": [
+              8,
+              13,
+              0,
+              8,
+              18
+            ],
+            "universal": [
+              8,
+              13,
+              0,
+              8,
+              18
+            ]
+          },
+          "legal_trace": {
+            "answer": [
+              7,
+              13,
+              3,
+              8,
+              16
+            ],
+            "universal": [
+              7,
+              13,
+              3,
+              8,
+              16
+            ]
+          },
+          "raw_domain": {
+            "answer": [
+              19,
+              16,
+              18,
+              21,
+              16
+            ],
+            "universal": [
+              19,
+              16,
+              18,
+              21,
+              16
+            ]
+          },
+          "raw_trace": {
+            "answer": [
+              14,
+              9,
+              11,
+              11,
+              13
+            ],
+            "universal": [
+              14,
+              9,
+              11,
+              11,
+              13
+            ]
+          }
+        }
+      },
+      "matched_paired": {
+        "checked": {
+          "stems": {
+            "deltas": [
+              7,
+              1,
+              1,
+              10,
+              1
+            ],
+            "groups": 94,
+            "losses": 16,
+            "net": 20,
+            "net_pp": 4.25531914893617,
+            "paired_p": 0.09546814591193709,
+            "wins": 31
+          },
+          "templates": {
+            "deltas": [
+              7,
+              1,
+              1,
+              10,
+              1
+            ],
+            "groups": 83,
+            "losses": 14,
+            "net": 20,
+            "net_pp": 4.25531914893617,
+            "paired_p": 0.108655890266391,
+            "wins": 30
+          }
+        },
+        "free": {
+          "stems": {
+            "deltas": [
+              12,
+              3,
+              15,
+              13,
+              0
+            ],
+            "groups": 94,
+            "losses": 13,
+            "net": 43,
+            "net_pp": 9.148936170212766,
+            "paired_p": 0.00013966881266114228,
+            "wins": 38
+          },
+          "templates": {
+            "deltas": [
+              12,
+              3,
+              15,
+              13,
+              0
+            ],
+            "groups": 83,
+            "losses": 11,
+            "net": 43,
+            "net_pp": 9.148936170212766,
+            "paired_p": 0.00017694578188809373,
+            "wins": 37
+          }
+        }
+      },
+      "n": 94,
+      "paired_rows": false
+    }
+  },
+  "raw_GSM8K": {
+    "abstentions": {
+      "incorrect masked token or numeral count": 1,
+      "need 3-6 unsigned <=6-digit physical slots": 356,
+      "unsupported number form": 419
+    },
+    "baselines": {
+      "first_slot": {
+        "correct": 15,
+        "correct_on_retained_v416": 0,
+        "correct_without_verified_plan": 15
+      },
+      "lexical": {
+        "correct": 13,
+        "correct_on_retained_v416": 7,
+        "correct_without_verified_plan": 6
+      },
+      "prior": {
+        "correct": 15,
+        "correct_on_retained_v416": 8,
+        "correct_without_verified_plan": 7
+      },
+      "train_most_frequent_on_eligible": {
+        "correct": 23,
+        "correct_on_retained_v416": 3,
+        "correct_without_verified_plan": 20
+      },
+      "train_most_frequent_on_raw": {
+        "correct": 35,
+        "coverage": 1319,
+        "value": "4"
+      }
+    },
+    "delta": {
+      "deltas": [
+        6,
+        -5,
+        -6,
+        -4,
+        1
+      ],
+      "groups": 543,
+      "losses": 44,
+      "net": -8,
+      "net_pp": -0.2946593001841621,
+      "paired_p": 0.5612254769019438,
+      "wins": 39
+    },
+    "eligible": 543,
+    "n_raw": 1319,
+    "oracle": {
+      "any_path_to_target": 286,
+      "multiple_paths_to_target": 264,
+      "uniform_legal_expected": 9.422022813845288
+    },
+    "records": [
+      {
+        "arm": "legal_trace",
+        "confirmed_numeric_collision": 0,
+        "correct": 29,
+        "correct_on_retained_v416": 17,
+        "correct_without_verified_plan": 12,
+        "matches_train_constant": 7,
+        "rational_on_retained_v416": 17,
+        "seed": 37,
+        "universal_on_retained_v416": 16
+      },
+      {
+        "arm": "raw_domain",
+        "confirmed_numeric_collision": 1,
+        "correct": 35,
+        "correct_on_retained_v416": 23,
+        "correct_without_verified_plan": 12,
+        "matches_train_constant": 6,
+        "rational_on_retained_v416": 22,
+        "seed": 37,
+        "universal_on_retained_v416": 21
+      },
+      {
+        "arm": "legal_trace",
+        "confirmed_numeric_collision": 0,
+        "correct": 34,
+        "correct_on_retained_v416": 19,
+        "correct_without_verified_plan": 15,
+        "matches_train_constant": 6,
+        "rational_on_retained_v416": 19,
+        "seed": 83,
+        "universal_on_retained_v416": 17
+      },
+      {
+        "arm": "raw_domain",
+        "confirmed_numeric_collision": 0,
+        "correct": 29,
+        "correct_on_retained_v416": 15,
+        "correct_without_verified_plan": 14,
+        "matches_train_constant": 10,
+        "rational_on_retained_v416": 15,
+        "seed": 83,
+        "universal_on_retained_v416": 15
+      },
+      {
+        "arm": "legal_trace",
+        "confirmed_numeric_collision": 1,
+        "correct": 34,
+        "correct_on_retained_v416": 24,
+        "correct_without_verified_plan": 10,
+        "matches_train_constant": 13,
+        "rational_on_retained_v416": 23,
+        "seed": 109,
+        "universal_on_retained_v416": 22
+      },
+      {
+        "arm": "raw_domain",
+        "confirmed_numeric_collision": 0,
+        "correct": 28,
+        "correct_on_retained_v416": 17,
+        "correct_without_verified_plan": 11,
+        "matches_train_constant": 8,
+        "rational_on_retained_v416": 17,
+        "seed": 109,
+        "universal_on_retained_v416": 17
+      },
+      {
+        "arm": "legal_trace",
+        "confirmed_numeric_collision": 0,
+        "correct": 28,
+        "correct_on_retained_v416": 22,
+        "correct_without_verified_plan": 6,
+        "matches_train_constant": 18,
+        "rational_on_retained_v416": 22,
+        "seed": 139,
+        "universal_on_retained_v416": 20
+      },
+      {
+        "arm": "raw_domain",
+        "confirmed_numeric_collision": 0,
+        "correct": 24,
+        "correct_on_retained_v416": 13,
+        "correct_without_verified_plan": 11,
+        "matches_train_constant": 8,
+        "rational_on_retained_v416": 13,
+        "seed": 139,
+        "universal_on_retained_v416": 13
+      },
+      {
+        "arm": "legal_trace",
+        "confirmed_numeric_collision": 0,
+        "correct": 32,
+        "correct_on_retained_v416": 18,
+        "correct_without_verified_plan": 14,
+        "matches_train_constant": 8,
+        "rational_on_retained_v416": 18,
+        "seed": 173,
+        "universal_on_retained_v416": 18
+      },
+      {
+        "arm": "raw_domain",
+        "confirmed_numeric_collision": 0,
+        "correct": 33,
+        "correct_on_retained_v416": 17,
+        "correct_without_verified_plan": 16,
+        "matches_train_constant": 6,
+        "rational_on_retained_v416": 17,
+        "seed": 173,
+        "universal_on_retained_v416": 17
+      }
+    ],
+    "retained_v416": 65,
+    "warning": "Previously explored GSM test, not blind. Count abstentions as misses for raw total. Correct is exact numeric answer only. No semantic claim outside retained V416 cases. Any-path oracle uses test labels and is NOT a model. Constant uses all official train answers."
+  },
+  "receipt_sha256": {
+    "d12a-coverage.json": "88fd37a6c34b2323f971bd22777a6cdbd9ae40422382ab5e9fca88b53b42e278",
+    "d12a-cross.json": "923f625025ec3e2ac0da5e4c1ac0008cdba9b82dc7a648189b58753b1dfb44ee",
+    "d12a-domain-blind.json": "02b569e38515772cb193f84d19d303989f46507882149a30eb29fc5744d2c086",
+    "d12a-domain-fit.json": "17a78d48e1615e143c5a963cf20af3ca56aa242ab9c164ed3b0ade0cf84979ce",
+    "d12a-domain-full.json": "bcccea6ff9db7909a9c172d4031296b7268b7079a87f34c4d40a30cd4c8f270d",
+    "d12a-domain-held.json": "a5de1666a0ef046739eca3c66b4cd30c1b79c8a7f244c744bf01581acbbd1d46",
+    "d12a-domain-screen.json": "d3858d441f3dd1553d2f28fc002ec953fedaad5289fe942d8ced4b7a49a1aa9a",
+    "d12a-release-stress.json": "c7278d144f9f45a667244b1e5a00e1ed79d62ce34351146d4ac1aea1bc7437ee",
+    "d12a-release.json": "557f85ef4669913dd5f7f899252929eaa9248d104c90fcc8cb0df8a94cc69579",
+    "d12a-transport-fit.json": "95dd939ea5a10c6685f4253c13fd42162bdeabcb75656873ed0bc15356bf572e"
+  },
+  "runtime": {
+    "numpy": "required",
+    "python": "3.12",
+    "torch": "2.8.0+cpu"
+  },
+  "scoring": {
+    "answer": "Numeric answer match, including coincidences.",
+    "blind_sha256": "2f5fdb889a7835e394be016d123986b2c106a5de987a857138a623dd096a0dd8",
+    "checked": "Exclude paths with undefined or noninteger intermediate/final division. Does not validate semantics.",
+    "contrast": "raw_domain vs legal_trace; same batches, seeds and auxiliary first-step support. Other two arms are attribution checks.",
+    "free": "Raw path maximum before integer validity filtering. No numeral magnitudes in the scorer.",
+    "freeze_receipt_sha256": "5acc3410641037a79e80a543b6039d82eef2d0da1c4a1f152f0fd349f2d9c34c",
+    "passes": true,
+    "primary": "CogComp and SVAMP free universal gains positive in >=4/5 paired seeds, two-sided paired p<=0.025 on each and no net checked-universal loss.",
+    "scope": "Prior project use makes public sources diagnostics, not untouched corpora. Chair is the separately sealed 12-pair challenge, opened once after freeze. Paired sign-flips grouped by source item/stem; 5 seeds are not 5 independent copies of each case. GSMPlus families overlap by seed.",
+    "universal": "Same exact partial map over integer variables, not just same answer at observed values."
+  },
+  "seed_order": [
+    37,
+    83,
+    109,
+    139,
+    173
+  ],
+  "shadow_compression": {
+    "decision": "FP32 is reference. FP16 had three distinct checked-answer flips across 2,715 candidate evaluations in each ordering. Int8 had more. Archives load to FP32, so savings are storage, not RAM.",
+    "summary": [
+      {
+        "arm": "legal_trace",
+        "changed_by_view": {
+          "batch": {
+            "answer": 0,
+            "checked": 0,
+            "free": 0,
+            "function": 0,
+            "n": 2715
+          },
+          "reversed": {
+            "answer": 0,
+            "checked": 0,
+            "free": 0,
+            "function": 0,
+            "n": 2715
+          },
+          "single": {
+            "answer": 0,
+            "checked": 0,
+            "free": 0,
+            "function": 0,
+            "n": 2715
+          }
+        },
+        "codec": "fp32",
+        "mean_archive_bytes": 1200436.0
+      },
+      {
+        "arm": "legal_trace",
+        "changed_by_view": {
+          "batch": {
+            "answer": 0,
+            "checked": 0,
+            "free": 0,
+            "function": 0,
+            "n": 2715
+          },
+          "reversed": {
+            "answer": 0,
+            "checked": 0,
+            "free": 0,
+            "function": 0,
+            "n": 2715
+          },
+          "single": {
+            "answer": 0,
+            "checked": 0,
+            "free": 0,
+            "function": 0,
+            "n": 2715
+          }
+        },
+        "codec": "fp16",
+        "mean_archive_bytes": 606498.6
+      },
+      {
+        "arm": "legal_trace",
+        "changed_by_view": {
+          "batch": {
+            "answer": 39,
+            "checked": 46,
+            "free": 51,
+            "function": 42,
+            "n": 2715
+          }
+        },
+        "codec": "q8_matrix",
+        "mean_archive_bytes": 353516.0
+      },
+      {
+        "arm": "raw_domain",
+        "changed_by_view": {
+          "batch": {
+            "answer": 0,
+            "checked": 0,
+            "free": 0,
+            "function": 0,
+            "n": 2715
+          },
+          "reversed": {
+            "answer": 0,
+            "checked": 0,
+            "free": 0,
+            "function": 0,
+            "n": 2715
+          },
+          "single": {
+            "answer": 0,
+            "checked": 0,
+            "free": 0,
+            "function": 0,
+            "n": 2715
+          }
+        },
+        "codec": "fp32",
+        "mean_archive_bytes": 1200388.6
+      },
+      {
+        "arm": "raw_domain",
+        "changed_by_view": {
+          "batch": {
+            "answer": 3,
+            "checked": 3,
+            "free": 2,
+            "function": 3,
+            "n": 2715
+          },
+          "reversed": {
+            "answer": 3,
+            "checked": 3,
+            "free": 2,
+            "function": 3,
+            "n": 2715
+          },
+          "single": {
+            "answer": 3,
+            "checked": 3,
+            "free": 2,
+            "function": 3,
+            "n": 2715
+          }
+        },
+        "codec": "fp16",
+        "mean_archive_bytes": 606528.0
+      },
+      {
+        "arm": "raw_domain",
+        "changed_by_view": {
+          "batch": {
+            "answer": 22,
+            "checked": 26,
+            "free": 31,
+            "function": 23,
+            "n": 2715
+          }
+        },
+        "codec": "q8_matrix",
+        "mean_archive_bytes": 353544.8
+      }
+    ]
+  },
+  "status": "Opt-in research only. Do not replace the default parser. Training subset is defined by author traces; all-prompt coverage is separate.",
+  "title": "VM-Math | Frozen two-step raw-likelihood x universal partial-integer objective",
+  "train": {
+    "auxiliary": 935,
+    "command": "python d12a_portable_fit.py --train train.jsonl --seed 37 --arm raw_domain --codec fp32 --archive raw.npz",
+    "control": "python d12a_portable_fit.py --train train.jsonl --seed 37 --arm legal_trace --codec fp32 --archive control.npz",
+    "exact_train_only_replay": [
+      {
+        "archives": [
+          {
+            "codec": "fp32",
+            "nbytes": 1200252,
+            "sha256": "43278068d502bbd6b4ebe01c1b3a49fc546b2525456068651d3c5fefebd6307f"
+          },
+          {
+            "codec": "fp16",
+            "nbytes": 606443,
+            "sha256": "6dca44904a27f4af378e854a8ca14105eea050e8bf3fa0a1e2ea8dc35d8b049e"
+          }
+        ],
+        "arm": "legal_trace",
+        "mismatched": [],
+        "seed": 37,
+        "steps": 420,
+        "tensors": 22
+      },
+      {
+        "archives": [
+          {
+            "codec": "fp32",
+            "nbytes": 1200392,
+            "sha256": "705aa92e11c1ba348a5108f2b66759e20cde75f3f0bcb00957a3c26c5bf8c8de"
+          },
+          {
+            "codec": "fp16",
+            "nbytes": 606546,
+            "sha256": "f623fb782a5f2add81c1fbbd0e995325b1047b1e8bbdb379ba8ccb0ee2c01369"
+          }
+        ],
+        "arm": "raw_domain",
+        "mismatched": [],
+        "seed": 37,
+        "steps": 420,
+        "tensors": 22
+      }
+    ],
+    "parameters": 319000,
+    "predict": "python d12a_runtime.py raw.npz SHA256_FROM_TRAINING \"A shelf held 3 sets of 4 beads and 5 loose beads. How many beads?\"",
+    "prepared_sha256": "3d3ef880db3b7923d25cad41236f8f89856dfbf89166154e455be41b8b327bd4",
+    "primary": 312,
+    "sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "source": "https://github.com/openai/grade-school-math/blob/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/train.jsonl",
+    "steps_each": 420
+  },
+  "training_path_eligibility": {
+    "domain_path_count_hist": {
+      "1": 82,
+      "2": 139,
+      "4": 30,
+      "6": 61
+    },
+    "legal_here_but_different_domain": 78,
+    "legal_path_fraction": 0.6591576337814331,
+    "more_universal_rows": 113,
+    "n": 312,
+    "rational_paths": 985,
+    "rejected_rational_different_domain": 139,
+    "rows_with_illegal": 312,
+    "strict_paths": 511,
+    "universal_paths": 846
+  }
+}
