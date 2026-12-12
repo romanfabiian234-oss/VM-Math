@@ -1,0 +1,170 @@
+{
+  "benchmark_sha": "543a71c80a622b7759edb5c4ba940adc23715d82bed670432b8c08b12a69cd7d",
+  "comparisons": {
+    "matched_trace_entries": 25072
+  },
+  "counts": {
+    "fallback": 0,
+    "original": 409,
+    "paired": 386,
+    "refusal": 4,
+    "repeats": 1158,
+    "untouched": 23
+  },
+  "crossovers": {
+    "least_vs_guard": {
+      "cold_penalty_ms": -29.429029000000128,
+      "faster_hot_delta_ms": 939.0266290000001,
+      "first_persistent_extra_repeat_linear": 0,
+      "observed_faster_at_extra_repeats": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "least_vs_order": {
+      "cold_penalty_ms": 72.57944799999996,
+      "faster_hot_delta_ms": -2.7585698333333326,
+      "first_persistent_extra_repeat_linear": null,
+      "observed_faster_at_extra_repeats": []
+    },
+    "least_vs_prefix": {
+      "cold_penalty_ms": 65.30354050000005,
+      "faster_hot_delta_ms": -2.0847555,
+      "first_persistent_extra_repeat_linear": null,
+      "observed_faster_at_extra_repeats": []
+    },
+    "order_vs_guard": {
+      "cold_penalty_ms": -102.00847700000008,
+      "faster_hot_delta_ms": 941.7851988333333,
+      "first_persistent_extra_repeat_linear": 0,
+      "observed_faster_at_extra_repeats": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "order_vs_prefix": {
+      "cold_penalty_ms": -7.275907499999903,
+      "faster_hot_delta_ms": 0.6738143333333326,
+      "first_persistent_extra_repeat_linear": 0,
+      "observed_faster_at_extra_repeats": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "prefix_vs_guard": {
+      "cold_penalty_ms": -94.73256950000018,
+      "faster_hot_delta_ms": 941.1113845,
+      "first_persistent_extra_repeat_linear": 0,
+      "observed_faster_at_extra_repeats": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "prefix_vs_order": {
+      "cold_penalty_ms": 7.275907499999903,
+      "faster_hot_delta_ms": -0.6738143333333326,
+      "first_persistent_extra_repeat_linear": null,
+      "observed_faster_at_extra_repeats": []
+    }
+  },
+  "files": {
+    "README.md": "0d63c3fc0cc0d61ce5b209a089748ac6d4cb524a46355c90b23896de93de5b51",
+    "d12xar_guard_rank_v2.py": "2269bee2dc533d06c5768844b5e45d4b7bf86514f045d4a7e6748297f647d8af",
+    "d12xar_repeat_template_v2.py": "bf483183584395706c7f77f35db4b28aaf0b6bb12d455467ec6d3b677cffe197",
+    "test_d12xar_guard_rank_v2.py": "ceeb467d2ad67e16342e2be3ad615538b0541f23c0362dbaf13b01f6e8ef59bb"
+  },
+  "init_ns": 2188037,
+  "models": {
+    "guard": {
+      "all_original": 1335.129247,
+      "cold_twons": 2427343831,
+      "cumulative": [
+        1213.6719155,
+        2209.892837,
+        3191.003431,
+        4154.6757135
+      ],
+      "hot_average": 980.3345993333334,
+      "hot_sixns": 5882007596,
+      "paired_first": 1213.6719155
+    },
+    "least": {
+      "all_original": 1296.123509,
+      "cold_twons": 2368485773,
+      "cumulative": [
+        1184.2428865,
+        1230.0661965,
+        1270.9511975,
+        1308.274812
+      ],
+      "hot_average": 41.30797033333333,
+      "hot_sixns": 247847822,
+      "numeric_payload": {
+        "max": 52,
+        "median": 2.0,
+        "total": 2336
+      },
+      "paired_first": 1184.2428865
+    },
+    "order": {
+      "all_original": 1225.0239525,
+      "cold_twons": 2223326877,
+      "cumulative": [
+        1111.6634385,
+        1156.353976,
+        1195.8591575,
+        1229.1549825
+      ],
+      "hot_average": 38.5494005,
+      "hot_sixns": 231296403,
+      "numeric_payload": {
+        "max": 1296,
+        "median": 1296.0,
+        "total": 500256
+      },
+      "paired_first": 1111.6634385
+    },
+    "prefix": {
+      "all_original": 1233.594435,
+      "cold_twons": 2237878692,
+      "cumulative": [
+        1118.939346,
+        1161.7811775,
+        1200.854051,
+        1236.6089905
+      ],
+      "hot_average": 39.22321483333333,
+      "hot_sixns": 235339289,
+      "numeric_payload": {
+        "max": 104,
+        "median": 2.0,
+        "total": 4118
+      },
+      "paired_first": 1118.939346
+    }
+  },
+  "scope": "V2 repeated-template study. No adoption or ordinary-query speed claim.",
+  "tests": {
+    "orderings": 40,
+    "pins": {
+      "d12xar_guard_rank_v2": "2269bee2dc533d06c5768844b5e45d4b7bf86514f045d4a7e6748297f647d8af",
+      "d12xar_least": "b390578c48b920e1ee7f80d9759913008d8a1a001b487e48916f3a8b74186198",
+      "d12xar_least_core": "de1bacdf82cde0a643a8d42d98f4a8fbf5ba4a2c68d7e2462552cc5a3eb67cc8",
+      "test_d12xar_guard_rank_v2": "ceeb467d2ad67e16342e2be3ad615538b0541f23c0362dbaf13b01f6e8ef59bb"
+    },
+    "route": "compiled_margin_strict_scope_v2",
+    "source_sha": "0e3b2ba2fbf88561cb680f8de059e914242442d05c82215d9e7408a580fb0d1e",
+    "strategy_comparisons": 19520,
+    "tests": 3,
+    "worlds": 244
+  },
+  "tests_sha": "b9e20caf36e6aa300cc3ce639a404d52b206ac43b2fd3f4ae2672a97deceb152"
+}
