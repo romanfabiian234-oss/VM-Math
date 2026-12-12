@@ -1,0 +1,31 @@
+{
+  "baseline_source_sha": "b18f910d769cad1e2e11b1d2ab4384e9ee219ee17c0a80a81a3cefa5455dcc2c",
+  "candidate_source_sha": "6536f62a345a0cd6ab57b53f46bec5c7e82a36aa8d7fb74ab67d7084b32a2db4",
+  "format": "9 compact ASCII JSON lines, exactly one LF each. fields profile,B,n,m,x,steps,zshape,zhex,okshape,okhex. z little-endian IEEE754binary64, mask uint8.",
+  "input_bytes": 2061117,
+  "input_sha256": "bbd0fbae8c765d74d872b87bc41748686a4be76548a3035f9ca0fd991e785d1d",
+  "observed_environment": {
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "thread_limits": {
+      "MKL_NUM_THREADS": null,
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null
+    }
+  },
+  "order": "flat,two_value,distinct_chain, each B1,32,256",
+  "original_confirmation_wrapper_sha": "ec7af27fbb6e5e7892cc03441059ed7a8a45ea3f43ef6477cce0fbf01d182fb2",
+  "portable_source_sha256": {
+    "benchmark.py": "1a52aa9ec41e2b086c2f6ab2eb78a285f09b4ec0b7c27b848eef445a9fef72b1",
+    "cold_probe.py": "7e29a06ae99d3c37b4832edab1a1168bf6c919c5551b48075163bbf816945737",
+    "d12xa3_partition.py": "b18f910d769cad1e2e11b1d2ab4384e9ee219ee17c0a80a81a3cefa5455dcc2c",
+    "d12xs3_factor.py": "6536f62a345a0cd6ab57b53f46bec5c7e82a36aa8d7fb74ab67d7084b32a2db4",
+    "make_inputs.py": "19efdd8b070d483a28ca970816582a9bbfd0b843afa5cf881e56f616a62276f7",
+    "test_factor.py": "bc3deff0dd3cf03ab3deb7e4f2f3c864ee9b5f412886a9ec67bae3ffc3b6c2f2"
+  },
+  "scope_before_confirmation": "maximum incidence-component state count<32 andB>=32; all4 two_value/distinct cases need full-pipeline warm median ratio>=1.1. All9 retained; no weighted aggregate.",
+  "seed": null,
+  "split": "none; all9 synthetic runtime regimes, no corpus",
+  "z_formula": "((b*13+t*7+j*5)%17-8)/4 exactly dyadic, integer generation, no RNG/libm"
+}

@@ -1,0 +1,371 @@
+{
+  "started_utc": "2026-12-12T20:42:40.962437+00:00",
+  "ended_utc": "2026-12-12T20:42:48.020772+00:00",
+  "counts": {
+    "warm_cases": 9,
+    "paired_rounds": 5,
+    "fresh_sequential_processes": 36,
+    "scoped_warm_cases": 4
+  },
+  "input_sha": "bbd0fbae8c765d74d872b87bc41748686a4be76548a3035f9ca0fd991e785d1d",
+  "candidate_sha": "6536f62a345a0cd6ab57b53f46bec5c7e82a36aa8d7fb74ab67d7084b32a2db4",
+  "scoped_gate_all4_ratio_atleast1p1": true,
+  "warm": [
+    {
+      "case": 0,
+      "profile": "flat",
+      "B": 1,
+      "states": 32,
+      "scoped_before_confirmation": false,
+      "warm_full_pipeline_ms": {
+        "base": [
+          0.285187,
+          0.277106,
+          0.625956,
+          0.331599,
+          0.326493
+        ],
+        "factor": [
+          0.321764,
+          0.364062,
+          3.452551,
+          0.392099,
+          0.311442
+        ]
+      },
+      "median_ms": {
+        "base": 0.326493,
+        "factor": 0.364062
+      },
+      "ratio": 0.8968060385318983,
+      "one_prepare_ms": 0.322362,
+      "warm_calls_to_amortize_setup": null
+    },
+    {
+      "case": 1,
+      "profile": "flat",
+      "B": 32,
+      "states": 32,
+      "scoped_before_confirmation": false,
+      "warm_full_pipeline_ms": {
+        "base": [
+          1.656593,
+          1.866748,
+          4.444747,
+          1.807983,
+          1.6371
+        ],
+        "factor": [
+          1.74084,
+          1.840322,
+          1.629332,
+          1.839993,
+          1.536742
+        ]
+      },
+      "median_ms": {
+        "base": 1.807983,
+        "factor": 1.74084
+      },
+      "ratio": 1.0385693113669263,
+      "one_prepare_ms": 0.105885,
+      "warm_calls_to_amortize_setup": 1.577007282963229
+    },
+    {
+      "case": 2,
+      "profile": "flat",
+      "B": 256,
+      "states": 32,
+      "scoped_before_confirmation": false,
+      "warm_full_pipeline_ms": {
+        "base": [
+          17.38583,
+          19.789015,
+          21.141262,
+          21.628371,
+          22.082917
+        ],
+        "factor": [
+          20.741467,
+          20.240038,
+          20.308497,
+          21.497458,
+          23.196111
+        ]
+      },
+      "median_ms": {
+        "base": 21.141262,
+        "factor": 20.741467
+      },
+      "ratio": 1.019275155416924,
+      "one_prepare_ms": 0.276726,
+      "warm_calls_to_amortize_setup": 0.6921697369902058
+    },
+    {
+      "case": 3,
+      "profile": "two_value",
+      "B": 1,
+      "states": 8,
+      "scoped_before_confirmation": false,
+      "warm_full_pipeline_ms": {
+        "base": [
+          0.28618,
+          0.270415,
+          0.421441,
+          0.303649,
+          0.304715
+        ],
+        "factor": [
+          0.350639,
+          0.290456,
+          0.331614,
+          0.316655,
+          0.280916
+        ]
+      },
+      "median_ms": {
+        "base": 0.303649,
+        "factor": 0.316655
+      },
+      "ratio": 0.9589269078334465,
+      "one_prepare_ms": 0.089571,
+      "warm_calls_to_amortize_setup": null
+    },
+    {
+      "case": 4,
+      "profile": "two_value",
+      "B": 32,
+      "states": 8,
+      "scoped_before_confirmation": true,
+      "warm_full_pipeline_ms": {
+        "base": [
+          1.552412,
+          1.749483,
+          1.672496,
+          4.538338,
+          1.990445
+        ],
+        "factor": [
+          1.290898,
+          1.200235,
+          1.346246,
+          1.2025,
+          1.396275
+        ]
+      },
+      "median_ms": {
+        "base": 1.749483,
+        "factor": 1.290898
+      },
+      "ratio": 1.3552449535129807,
+      "one_prepare_ms": 0.078709,
+      "warm_calls_to_amortize_setup": 0.17163448433769102
+    },
+    {
+      "case": 5,
+      "profile": "two_value",
+      "B": 256,
+      "states": 8,
+      "scoped_before_confirmation": true,
+      "warm_full_pipeline_ms": {
+        "base": [
+          22.978713,
+          19.663914,
+          21.794611,
+          20.239086,
+          20.348526
+        ],
+        "factor": [
+          10.715621,
+          11.152151,
+          12.184231,
+          10.584789,
+          9.794055
+        ]
+      },
+      "median_ms": {
+        "base": 20.348526,
+        "factor": 10.715621
+      },
+      "ratio": 1.898959099057348,
+      "one_prepare_ms": 0.232611,
+      "warm_calls_to_amortize_setup": 0.024147544276622683
+    },
+    {
+      "case": 6,
+      "profile": "distinct_chain",
+      "B": 1,
+      "states": 2,
+      "scoped_before_confirmation": false,
+      "warm_full_pipeline_ms": {
+        "base": [
+          0.292524,
+          2.447865,
+          0.317705,
+          0.265669,
+          0.266903
+        ],
+        "factor": [
+          0.467418,
+          0.317866,
+          0.417839,
+          0.329902,
+          0.365021
+        ]
+      },
+      "median_ms": {
+        "base": 0.292524,
+        "factor": 0.365021
+      },
+      "ratio": 0.8013895090967369,
+      "one_prepare_ms": 0.080763,
+      "warm_calls_to_amortize_setup": null
+    },
+    {
+      "case": 7,
+      "profile": "distinct_chain",
+      "B": 32,
+      "states": 2,
+      "scoped_before_confirmation": true,
+      "warm_full_pipeline_ms": {
+        "base": [
+          3.04375,
+          3.141598,
+          3.831184,
+          1.699827,
+          1.69263
+        ],
+        "factor": [
+          1.422151,
+          1.497831,
+          1.409322,
+          1.33025,
+          2.58318
+        ]
+      },
+      "median_ms": {
+        "base": 3.04375,
+        "factor": 1.422151
+      },
+      "ratio": 2.1402438981514624,
+      "one_prepare_ms": 0.080767,
+      "warm_calls_to_amortize_setup": 0.049807011474476734
+    },
+    {
+      "case": 8,
+      "profile": "distinct_chain",
+      "B": 256,
+      "states": 2,
+      "scoped_before_confirmation": true,
+      "warm_full_pipeline_ms": {
+        "base": [
+          17.188806,
+          21.682279,
+          19.994773,
+          20.728936,
+          21.199506
+        ],
+        "factor": [
+          11.502348,
+          13.519638,
+          11.968604,
+          12.647455,
+          12.572718
+        ]
+      },
+      "median_ms": {
+        "base": 20.728936,
+        "factor": 12.572718
+      },
+      "ratio": 1.6487235297888652,
+      "one_prepare_ms": 0.243603,
+      "warm_calls_to_amortize_setup": 0.02986715166269464
+    }
+  ],
+  "cold": [
+    {
+      "case": 0,
+      "base": {
+        "outer_process_wall_ms": 149.704326,
+        "import_parse_compute_ms": 109.897418,
+        "compute_with_bind_ms": 0.701288
+      },
+      "factor": {
+        "outer_process_wall_ms": 155.033746,
+        "import_parse_compute_ms": 113.995549,
+        "compute_with_bind_ms": 1.305697
+      }
+    },
+    {
+      "case": 2,
+      "base": {
+        "outer_process_wall_ms": 187.335859,
+        "import_parse_compute_ms": 143.615946,
+        "compute_with_bind_ms": 32.252004
+      },
+      "factor": {
+        "outer_process_wall_ms": 185.814498,
+        "import_parse_compute_ms": 149.910321,
+        "compute_with_bind_ms": 31.090895
+      }
+    },
+    {
+      "case": 3,
+      "base": {
+        "outer_process_wall_ms": 150.82729,
+        "import_parse_compute_ms": 112.700639,
+        "compute_with_bind_ms": 1.381842
+      },
+      "factor": {
+        "outer_process_wall_ms": 156.532819,
+        "import_parse_compute_ms": 120.860415,
+        "compute_with_bind_ms": 1.530644
+      }
+    },
+    {
+      "case": 5,
+      "base": {
+        "outer_process_wall_ms": 184.745983,
+        "import_parse_compute_ms": 145.336461,
+        "compute_with_bind_ms": 35.752913
+      },
+      "factor": {
+        "outer_process_wall_ms": 172.185113,
+        "import_parse_compute_ms": 133.137192,
+        "compute_with_bind_ms": 18.743147
+      }
+    },
+    {
+      "case": 6,
+      "base": {
+        "outer_process_wall_ms": 153.534931,
+        "import_parse_compute_ms": 116.411819,
+        "compute_with_bind_ms": 0.758595
+      },
+      "factor": {
+        "outer_process_wall_ms": 152.344975,
+        "import_parse_compute_ms": 115.72161,
+        "compute_with_bind_ms": 1.16962
+      }
+    },
+    {
+      "case": 8,
+      "base": {
+        "outer_process_wall_ms": 183.510512,
+        "import_parse_compute_ms": 143.628288,
+        "compute_with_bind_ms": 31.118731
+      },
+      "factor": {
+        "outer_process_wall_ms": 168.710242,
+        "import_parse_compute_ms": 132.868452,
+        "compute_with_bind_ms": 19.076059
+      }
+    }
+  ],
+  "memory": "No RAM gain claimed; identical ru_maxrss may inherit parent high-watermark and is inconclusive.",
+  "original_full_receipt_sha": "36f6150cf1feee95920c89021f0247bb1656a6d0e95bf51cf1b809b850924cee",
+  "FP64_errors_screen_logZ_mu": [
+    3.552713678800501e-15,
+    4.440892098500626e-16
+  ]
+}
