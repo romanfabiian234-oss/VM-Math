@@ -1,0 +1,692 @@
+{
+  "evidence": {
+    "algebra-audit": {
+      "aggregate": {
+        "counts": {
+          "anonymous_signature_changed_but_flags_equal": 73,
+          "constructed_kernel_output_queries": 29,
+          "exact_boolean_typed_plan_rows": 242064,
+          "near_tie_first_argmax_counterexample": 1,
+          "simultaneous_unit_goal_renaming_cases": 193,
+          "uint16_row_and_uint8_count_boundary": 1,
+          "unsupported_index_or_count_rejection": 3
+        },
+        "limits": [
+          "Constructed exact-count algebra and typed-signature checks only; no model fitting, source corpus inspection or additional held predictions.",
+          "Feature document frequency threshold, weighted square-root term counts, cosine normalization and polynomial .8k+.2k\u00b2 are unchanged in real arithmetic. uint8 stores counts, not quantized learned weights. Output sums may differ at floating-point roundoff.",
+          "None dimensions differ from known dimensionless (). Unknown goal-only dimensions can be omitted because result dimensions are built only from input dimensions; asked is preserved. Unit extraction remains a soft authored text cue, not dimensional proof of natural-language intent.",
+          "Simultaneous unit/goal renaming preserves flags. Anonymous signature itself need not be canonical across a renaming that reverses sorted names within the first compound dimension; this can reduce cache reuse but does not change the typed matrix.",
+          "An arbitrarily small numeric perturbation can change exact first-argmax at a tie. Prospective claims need actual chosen-path/function/answer parity or a strict competing-margin bound, not only a max error tolerance.",
+          "Dense support bytes are an analytic baseline for this prospective scorer, not measured historical memory. Exported feature keys can contain training-language fragments and stay private."
+        ],
+        "max_constructed_kernel_output_error": 3.552713678800501e-15,
+        "route": "independent_compact_postings_algebra",
+        "source_sha": "edf71fbc453e81d368b8f5e3fdbdec5b00b8aa75bd801fe10e4e644ffa231101"
+      },
+      "receipt_sha256": "e650c9d2d5ad48e45a656665375d2d278f74c8f9e0272712433cd38a3ad7e301"
+    },
+    "bench": {
+      "aggregate": {
+        "arms": [
+          "indexed_dense",
+          "float_postings",
+          "compact",
+          "shared_float"
+        ],
+        "candidate": "edf71fbc453e81d368b8f5e3fdbdec5b00b8aa75bd801fe10e4e644ffa231101",
+        "limits": "CPU single-thread interleaving, four rotated passes per fold and batch size, models and layouts loaded before timing. Input strict parsing, geometry, kernel scores, signed legality and output included. Exact and anonymous text caches cleared per pass; common library/arity maps warmed. Indexed dense and float posting layouts are newly defined reference implementations, not prior production versions or historical RAM. Arrays exclude dictionary/object/allocator overhead. Measured worker peak includes simultaneously retained competitors and is not the compact model memory footprint.",
+        "raw": [
+          {
+            "arm_diffs": {
+              "compact": 0,
+              "float_postings": 0,
+              "indexed_dense": 0,
+              "shared_float": 0
+            },
+            "eligible": 134,
+            "explicit_invalid": 4,
+            "k": 0,
+            "n": 134,
+            "structures": [
+              {
+                "compact": 2481429,
+                "float_postings": 4940039,
+                "indexed_dense": 562610991
+              },
+              {
+                "compact": 374356,
+                "float_postings": 627442,
+                "indexed_dense": 12441030
+              }
+            ]
+          },
+          {
+            "arm_diffs": {
+              "compact": 0,
+              "float_postings": 0,
+              "indexed_dense": 0,
+              "shared_float": 0
+            },
+            "eligible": 137,
+            "explicit_invalid": 4,
+            "k": 1,
+            "n": 140,
+            "structures": [
+              {
+                "compact": 2494791,
+                "float_postings": 4964855,
+                "indexed_dense": 567367255
+              },
+              {
+                "compact": 366765,
+                "float_postings": 616861,
+                "indexed_dense": 11900033
+              }
+            ]
+          },
+          {
+            "arm_diffs": {
+              "compact": 0,
+              "float_postings": 0,
+              "indexed_dense": 0,
+              "shared_float": 0
+            },
+            "eligible": 134,
+            "explicit_invalid": 4,
+            "k": 2,
+            "n": 135,
+            "structures": [
+              {
+                "compact": 2475027,
+                "float_postings": 4923634,
+                "indexed_dense": 559829756
+              },
+              {
+                "compact": 371402,
+                "float_postings": 623488,
+                "indexed_dense": 12295680
+              }
+            ]
+          }
+        ],
+        "route": "nested_raw_interleaved_latency",
+        "source_sha": "b1fad7d7cc6936b4429b263d4f6a79d0803f98def16628d0b2ce5f782f3abfba",
+        "summary": {
+          "1": {
+            "compact": {
+              "cpu_median": 1.3437588329999972,
+              "median": 1.3443192735021512,
+              "total_409": [
+                1.2897639769998932,
+                1.3456052849996922,
+                1.3430332620046102,
+                1.4213181369996164
+              ],
+              "vs_compact": 1.0
+            },
+            "float_postings": {
+              "cpu_median": 1.72579439,
+              "median": 1.7264337035003336,
+              "total_409": [
+                1.7418697309985873,
+                1.681331890000365,
+                1.71099767600208,
+                1.839657411997905
+              ],
+              "vs_compact": 1.284243808394354
+            },
+            "indexed_dense": {
+              "cpu_median": 1.6801888525000033,
+              "median": 1.6813557269997546,
+              "total_409": [
+                1.710324359999504,
+                1.6007497730006435,
+                1.6523870940000052,
+                1.75731960900157
+              ],
+              "vs_compact": 1.2507116130378562
+            },
+            "shared_float": {
+              "cpu_median": 1.2572387414999984,
+              "median": 1.2573100279996652,
+              "total_409": [
+                1.2703306599978532,
+                1.2302278010010923,
+                1.2442893960014771,
+                1.3756495170000562
+              ],
+              "vs_compact": 0.9352763534544781
+            }
+          },
+          "32": {
+            "compact": {
+              "cpu_median": 0.7897212679999992,
+              "median": 0.7897826315011116,
+              "total_409": [
+                0.8445036839984823,
+                0.8108767049998278,
+                0.7392282319979131,
+                0.7686885580023954
+              ],
+              "vs_compact": 1.0
+            },
+            "float_postings": {
+              "cpu_median": 1.047861560000003,
+              "median": 1.0491640770005688,
+              "total_409": [
+                1.08215027299957,
+                1.1198076430009678,
+                1.0161778810015676,
+                0.9574859219974314
+              ],
+              "vs_compact": 1.3284213087928511
+            },
+            "indexed_dense": {
+              "cpu_median": 0.9943849220000036,
+              "median": 0.9956672224998329,
+              "total_409": [
+                1.0420091569994838,
+                0.9909110320004402,
+                1.0004234129992255,
+                0.9559838920013135
+              ],
+              "vs_compact": 1.2606851338417049
+            },
+            "shared_float": {
+              "cpu_median": 0.7252888939999966,
+              "median": 0.7253169104997141,
+              "total_409": [
+                0.7598912119974557,
+                0.7415840219982783,
+                0.70904979900115,
+                0.6968032710010448
+              ],
+              "vs_compact": 0.9183753624983246
+            }
+          }
+        }
+      },
+      "receipt_sha256": "6324e2d910a2250084accd39dd2da157735eecde4939437c27787e18b0560c75"
+    },
+    "check": {
+      "aggregate": {
+        "candidate": "edf71fbc453e81d368b8f5e3fdbdec5b00b8aa75bd801fe10e4e644ffa231101",
+        "folds": [
+          {
+            "cache": {
+              "currsize": 82,
+              "hits": 186,
+              "maxsize": 128,
+              "misses": 82
+            },
+            "coefficient_bytes": 32,
+            "compile_seconds": 1.179254372998912,
+            "k": 0,
+            "model_language_bytes": 189664,
+            "stats": {
+              "eligible": 129,
+              "exact": 55,
+              "numeric": 58,
+              "stable": 45,
+              "total": 134
+            },
+            "structures": [
+              {
+                "analytic_dense": 561347872,
+                "bytes": {
+                  "b": 32,
+                  "idf": 277072,
+                  "inv": 16208,
+                  "keys": 921183,
+                  "ptr": 138540,
+                  "root": 2048,
+                  "rows": 707676,
+                  "tf": 353838,
+                  "w": 64832
+                },
+                "full": 2481429,
+                "n": 2026,
+                "nnz": 353838,
+                "terms": 34634
+              },
+              {
+                "analytic_dense": 12203400,
+                "bytes": {
+                  "b": 192,
+                  "idf": 44376,
+                  "inv": 2200,
+                  "keys": 140262,
+                  "ptr": 22192,
+                  "root": 2048,
+                  "rows": 73524,
+                  "tf": 36762,
+                  "w": 52800
+                },
+                "full": 374356,
+                "n": 275,
+                "nnz": 36762,
+                "terms": 5547
+              }
+            ]
+          },
+          {
+            "cache": {
+              "currsize": 89,
+              "hits": 191,
+              "maxsize": 128,
+              "misses": 89
+            },
+            "coefficient_bytes": 32,
+            "compile_seconds": 1.142808087000958,
+            "k": 1,
+            "model_language_bytes": 189664,
+            "stats": {
+              "eligible": 134,
+              "exact": 72,
+              "numeric": 74,
+              "stable": 55,
+              "total": 140
+            },
+            "structures": [
+              {
+                "analytic_dense": 566096568,
+                "bytes": {
+                  "b": 32,
+                  "idf": 278728,
+                  "inv": 16248,
+                  "keys": 926935,
+                  "ptr": 139368,
+                  "root": 2048,
+                  "rows": 710960,
+                  "tf": 355480,
+                  "w": 64992
+                },
+                "full": 2494791,
+                "n": 2031,
+                "nnz": 355480,
+                "terms": 34841
+              },
+              {
+                "analytic_dense": 11668144,
+                "bytes": {
+                  "b": 192,
+                  "idf": 43376,
+                  "inv": 2152,
+                  "keys": 136673,
+                  "ptr": 21692,
+                  "root": 2048,
+                  "rows": 72656,
+                  "tf": 36328,
+                  "w": 51648
+                },
+                "full": 366765,
+                "n": 269,
+                "nnz": 36328,
+                "terms": 5422
+              }
+            ]
+          },
+          {
+            "cache": {
+              "currsize": 93,
+              "hits": 173,
+              "maxsize": 128,
+              "misses": 93
+            },
+            "coefficient_bytes": 32,
+            "compile_seconds": 1.0784997239989025,
+            "k": 2,
+            "model_language_bytes": 189664,
+            "stats": {
+              "eligible": 127,
+              "exact": 71,
+              "numeric": 71,
+              "stable": 59,
+              "total": 135
+            },
+            "structures": [
+              {
+                "analytic_dense": 558568464,
+                "bytes": {
+                  "b": 32,
+                  "idf": 276656,
+                  "inv": 16152,
+                  "keys": 919996,
+                  "ptr": 138332,
+                  "root": 2048,
+                  "rows": 704802,
+                  "tf": 352401,
+                  "w": 64608
+                },
+                "full": 2475027,
+                "n": 2019,
+                "nnz": 352401,
+                "terms": 34582
+              },
+              {
+                "analytic_dense": 12060384,
+                "bytes": {
+                  "b": 192,
+                  "idf": 44016,
+                  "inv": 2192,
+                  "keys": 138480,
+                  "ptr": 22012,
+                  "root": 2048,
+                  "rows": 73236,
+                  "tf": 36618,
+                  "w": 52608
+                },
+                "full": 371402,
+                "n": 274,
+                "nnz": 36618,
+                "terms": 5502
+              }
+            ]
+          }
+        ],
+        "limits": "Compact arrays include vocabulary JSON bytes, private support coefficients and derived postings, not allocator/runtime overhead or an installed model. Earlier study cached evaluation scores; dense support bytes are an analytic comparison only. Original masked inputs and recovered ensembles, no test set.",
+        "max_abs": {
+          "batch": 2.398081733190338e-14,
+          "endpoint": 6.5780714209040525e-15,
+          "joint": 9.992007221626409e-16,
+          "singleton": 7.832423762899055e-07
+        },
+        "route": "compact_chart_natural_parity",
+        "source_sha": "0fcebd4d870d80aef2b12de72e7d604e582731fafa217cfe724b449e3d5c72dd",
+        "tally": {
+          "batch_n": 409,
+          "batch_numeric_bits_changed": 0,
+          "batch_plans_changed": 0,
+          "batch_robust_changed": 0,
+          "singleton_n": 409,
+          "singleton_numeric_bits_changed": 0,
+          "singleton_plans_changed": 0,
+          "singleton_robust_changed": 0
+        }
+      },
+      "receipt_sha256": "a556a69ab4762d5ce5db3316602266e94f03fb4c188532e2f2efe02f5d72f50b"
+    },
+    "fullstack-audit": {
+      "aggregate": {
+        "counts": {
+          "all_catalog_domain_path_parity_rows": 390,
+          "all_catalog_domain_worlds": 15210,
+          "masked_chosen_path_parity": 409,
+          "original_exact_score_tie_rows": 0,
+          "strict_competing_function_margin_certificates": 409,
+          "strict_raw_frontend_refusals": 4,
+          "strict_raw_path_and_answer_parity": 405,
+          "unique_margin_path_certificates": 409
+        },
+        "folds": [
+          {
+            "all_catalog_domain_path_parity_rows": 129,
+            "all_catalog_domain_worlds": 5031,
+            "masked_chosen_path_parity": 134,
+            "original_exact_score_tie_rows": 0,
+            "strict_competing_function_margin_certificates": 134,
+            "strict_raw_path_and_answer_parity": 134,
+            "unique_margin_path_certificates": 134
+          },
+          {
+            "all_catalog_domain_path_parity_rows": 134,
+            "all_catalog_domain_worlds": 5226,
+            "masked_chosen_path_parity": 140,
+            "original_exact_score_tie_rows": 0,
+            "strict_competing_function_margin_certificates": 140,
+            "strict_raw_frontend_refusals": 3,
+            "strict_raw_path_and_answer_parity": 137,
+            "unique_margin_path_certificates": 140
+          },
+          {
+            "all_catalog_domain_path_parity_rows": 127,
+            "all_catalog_domain_worlds": 4953,
+            "masked_chosen_path_parity": 135,
+            "original_exact_score_tie_rows": 0,
+            "strict_competing_function_margin_certificates": 135,
+            "strict_raw_frontend_refusals": 1,
+            "strict_raw_path_and_answer_parity": 134,
+            "unique_margin_path_certificates": 135
+          }
+        ],
+        "limits": [
+          "Frozen existing TRAIN only, no refit, no TEST or new panel. Raw input parsing, scoring and exact decoder were called at the actual public entrypoint.",
+          "Masked 409-row parity and raw 405 accepted plus four strict refusals are reported separately; the stricter frontend is not credited with solving refused inputs.",
+          "Bound-based certificates use the actual maximum per-row score perturbation and the strict competing gap; exact tie groups must remain exactly tied for a first-path certificate. Observed parity without such a bound is not universal equivalence.",
+          "Three-slot domain-world parity uses the fixed complete positive-distinct domain witness catalog; not arbitrary signed/zero/repeated inputs, changed text features or all n4+ worlds.",
+          "All state/support recovery and compilation are outside this correctness audit; runtime and RAM claims must use the separately named benchmark/array-layout conventions."
+        ],
+        "max_logit_error": 2.398081733190338e-14,
+        "min_strict_score_gap": 0.0016476116679893238,
+        "route": "independent_compact_fullstack_ties",
+        "source_sha": "edf71fbc453e81d368b8f5e3fdbdec5b00b8aa75bd801fe10e4e644ffa231101"
+      },
+      "receipt_sha256": "d5b5ecfe9c5372170ee18f8db67dafb72f409f191139ebf84f2bbca341f77b73"
+    },
+    "guard-probe": {
+      "aggregate": {
+        "counts": {
+          "alias_or_distinct_function_margin_controls": 10,
+          "bit_exact_original_dense_kernel_outputs": 5,
+          "empty_vocabulary_or_dense_budget_refusals": 2,
+          "illegal_path_tie_ignored": 1,
+          "invalid_original_score_vector_refusals": 3
+        },
+        "limits": [
+          "Constructed support and score tests only, no model fits or new natural-language forecasts. Genuine archived-state fallback parity is separately audited by the owning lane.",
+          "dense_output exactly matches the original K.kernel operation ordering on five support/query controls including empty and entirely out-of-vocabulary queries.",
+          "The empirical 1e-5 trigger is a policy, not a uniform error bound or universal equivalence certificate on future inputs. Exact alias ties are deliberately treated conservatively.",
+          "False ties on illegal paths do not trigger a fallback. A fallback recomputes reference scores and preserves first-path decoder semantics; it does not consult a gold answer.",
+          "Reference callbacks and model arrays are trusted finite compatible states. This probe does not validate arbitrary adversarial callbacks or forge a general memory guarantee; dense reconstruction can use substantial temporary RAM within the explicit support budget."
+        ],
+        "max_compact_dense_error": 8.881784197001252e-16,
+        "route": "independent_postings_singleton_guard",
+        "source_sha": "99163a83cf89683f84906f127d55c545c3b583aec4d24bbe7a5218a241ddc506"
+      },
+      "receipt_sha256": "faada70ccf545e2d53faa2a7b87489dbd78e9ba0a9814e8cfa9ee6ce74f23902"
+    },
+    "guard-test": {
+      "aggregate": {
+        "candidate": "edf71fbc453e81d368b8f5e3fdbdec5b00b8aa75bd801fe10e4e644ffa231101",
+        "controls": {
+          "empty_refused": 1,
+          "exact_and_small_gaps_fallback": 4,
+          "illegal_tie_skipped": 1,
+          "outside_gap_direct": 1
+        },
+        "folds": [
+          {
+            "actual_fallback": 0,
+            "exact_dense_scores": 2,
+            "exact_reference_logits": 1,
+            "forced_reference": 1,
+            "k": 0,
+            "matched": 134,
+            "received": 134,
+            "rejected": 0
+          },
+          {
+            "actual_fallback": 0,
+            "exact_dense_scores": 2,
+            "exact_reference_logits": 1,
+            "forced_reference": 1,
+            "k": 1,
+            "matched": 137,
+            "received": 140,
+            "rejected": 3
+          },
+          {
+            "actual_fallback": 0,
+            "exact_dense_scores": 2,
+            "exact_reference_logits": 1,
+            "forced_reference": 1,
+            "k": 2,
+            "matched": 134,
+            "received": 135,
+            "rejected": 1
+          }
+        ],
+        "guard_sha": "99163a83cf89683f84906f127d55c545c3b583aec4d24bbe7a5218a241ddc506",
+        "limits": "One genuine old singleton K.kernel and legacy language score per fold compared with reconstructed dense output, not all rows or all platforms. Threshold empirical; forced callback tests routing separately. No universal floating-error guarantee; near ties may allocate the complete original dense matrix.",
+        "route": "guarded_scoring_dense_singleton",
+        "source_sha": "06d2b50709aeedfcda6b9492812b041fb096e125a8d8922e2a8a7f14a83cc2b7"
+      },
+      "receipt_sha256": "5ea682b3568af2ca42d9d3d4c67a1b026d98e92e4c2cd23c2c955d70875911bf"
+    },
+    "order": {
+      "aggregate": {
+        "candidate": "edf71fbc453e81d368b8f5e3fdbdec5b00b8aa75bd801fe10e4e644ffa231101",
+        "controls": {
+          "changed_at_other_world": true,
+          "earlier_total_shields_lower": true,
+          "first_path_tie": true,
+          "one_ulp_flip": true
+        },
+        "limits": "For each paired score vector fixed before signed execution and single-path decoding, the common stable-ordered prefix including a total plan suffices for identical plans at ALL 0..999999 slot assignments, including zeros or repeats. Applies to these observed masked prompts and layouts, not arbitrary prompts or mixtures. Prefix failure is unknown; small absolute error alone is insufficient. 1e-5 is an empirical fallback threshold, not a universal bound.",
+        "route": "first_total_prefix_certificate",
+        "source_sha": "8f7742ed07f2c30cb7907ab73bebebb5a8ef037b7ab768ed9b640edda80e1a64",
+        "stats": {
+          "32": {
+            "all_assignments_certified": 409,
+            "all_paths_same": 409,
+            "max_drift": 7.890208992833436e-07,
+            "max_prefix": 100,
+            "min_legal_gap": 0.0016476116679893238,
+            "n": 409,
+            "near_tie": 0,
+            "nontrivial_prefix_equal": 150,
+            "one_step_certified": 259,
+            "point_equal": 409,
+            "separated": 409
+          },
+          "fold": {
+            "all_assignments_certified": 409,
+            "all_paths_same": 409,
+            "max_drift": 2.398081733190338e-14,
+            "max_prefix": 100,
+            "min_legal_gap": 0.0016476116679893238,
+            "n": 409,
+            "near_tie": 0,
+            "nontrivial_prefix_equal": 150,
+            "one_step_certified": 259,
+            "point_equal": 409,
+            "separated": 409
+          },
+          "single": {
+            "all_assignments_certified": 409,
+            "all_paths_same": 409,
+            "max_drift": 7.832423762899055e-07,
+            "max_prefix": 100,
+            "min_legal_gap": 0.0016476346445593038,
+            "n": 409,
+            "near_tie": 0,
+            "nontrivial_prefix_equal": 150,
+            "one_step_certified": 259,
+            "point_equal": 409,
+            "separated": 409
+          }
+        }
+      },
+      "receipt_sha256": "46abc39e21b8face328541a1cc87af91f3dbe91a7dddbaae3f379c6568184865"
+    },
+    "replay-check": {
+      "aggregate": {
+        "adapter": "ef34b865d26feb80998eb2f3932ac3c60953596a9c5a2a5cb67182bb6d1aebf3",
+        "bench": {
+          "changed": {
+            "guarded": 0,
+            "plain": 0
+          },
+          "seconds": {
+            "guarded": [
+              1.421794697002042,
+              1.500845267000841,
+              1.4397224220010685,
+              1.4139843200009636
+            ],
+            "plain": [
+              1.4572853970021242,
+              1.3372669340005814,
+              1.4307683530005306,
+              1.2702759639978467
+            ]
+          }
+        },
+        "candidate": "edf71fbc453e81d368b8f5e3fdbdec5b00b8aa75bd801fe10e4e644ffa231101",
+        "guard": "99163a83cf89683f84906f127d55c545c3b583aec4d24bbe7a5218a241ddc506",
+        "layout_probes": 24,
+        "result": {
+          "controls": {
+            "changed_at_other_world": true,
+            "earlier_total_shields_lower": true,
+            "first_path_tie": true,
+            "one_ulp_flip": true
+          },
+          "guard_controls": {
+            "empty_refused": 1,
+            "exact_and_small_gaps_fallback": 4,
+            "illegal_tie_skipped": 1,
+            "outside_gap_direct": 1
+          },
+          "stats": {
+            "32": {
+              "all_assignments_certified": 409,
+              "all_paths_same": 409,
+              "max_drift": 7.890208992833436e-07,
+              "max_prefix": 100,
+              "min_legal_gap": 0.0016476116679893238,
+              "n": 409,
+              "near_tie": 0,
+              "nontrivial_prefix_equal": 150,
+              "one_step_certified": 259,
+              "point_equal": 409,
+              "separated": 409
+            },
+            "fold": {
+              "all_assignments_certified": 409,
+              "all_paths_same": 409,
+              "max_drift": 2.398081733190338e-14,
+              "max_prefix": 100,
+              "min_legal_gap": 0.0016476116679893238,
+              "n": 409,
+              "near_tie": 0,
+              "nontrivial_prefix_equal": 150,
+              "one_step_certified": 259,
+              "point_equal": 409,
+              "separated": 409
+            },
+            "single": {
+              "all_assignments_certified": 409,
+              "all_paths_same": 409,
+              "max_drift": 7.832423762899055e-07,
+              "max_prefix": 100,
+              "min_legal_gap": 0.0016476346445593038,
+              "n": 409,
+              "near_tie": 0,
+              "nontrivial_prefix_equal": 150,
+              "one_step_certified": 259,
+              "point_equal": 409,
+              "separated": 409
+            }
+          },
+          "strict": {
+            "changed": 0,
+            "dense_equal": 6,
+            "fallback": 0,
+            "received": 405,
+            "refused": 4
+          }
+        },
+        "route": "public_compact_adapter",
+        "scope": "Original private numeric states with different report lineage, no model refit, public adapter. Legacy dense reconstruction checked using two kernels on ONE singleton per fold. Layout probes first six rows only. Singleton guarded timing alternates order against plain; no actual fallback among approved prompts.",
+        "source_sha": "f0ecc0d4c278f32408b93215139c60f12230ab210aec801011598c7c1da8ea96"
+      },
+      "receipt_sha256": "21550b785c563f82e70d62e5917a9c569cb92acf4c852c286a595be959e11973"
+    }
+  },
+  "sources": {
+    "d12xar_postings.py": "edf71fbc453e81d368b8f5e3fdbdec5b00b8aa75bd801fe10e4e644ffa231101",
+    "d12xar_postings_guard.py": "99163a83cf89683f84906f127d55c545c3b583aec4d24bbe7a5218a241ddc506",
+    "d12xar_postings_replay.py": "ef34b865d26feb80998eb2f3932ac3c60953596a9c5a2a5cb67182bb6d1aebf3"
+  }
+}
