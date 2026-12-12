@@ -1,0 +1,178 @@
+{
+  "ar-inverse-check": {
+    "code": "df95035c94295b76dfa8ad12e16b89fe2ccaba483d7142e497a5c7ea3c983f35",
+    "counts": {
+      "euclid_impossible": 8842,
+      "euclid_nonunique": 9,
+      "euclid_positive_integer_false_positive": 630,
+      "euclid_unique": 839,
+      "gcd_impossible": 26760,
+      "gcd_integer_false_positive": 6230,
+      "gcd_two_divisibilities_insufficient": 36,
+      "gcd_unique": 240
+    },
+    "example": {
+      "integer_candidate": true,
+      "premise_status": "impossible",
+      "reason": "gcd_must_divide_known",
+      "role_type": "explicit_known_gcd_lcm"
+    },
+    "passed": 6,
+    "receipt_sha256": "fc94c1bf00c404a4d03fc554ac2d66bb21733d2d300ef3d75e7b01992b90c7d0",
+    "tests": "b7777f1ba296fb1eb2d51f64391cfcccd8471ffc90f5c89f6f646810a3c2011d"
+  },
+  "ar-math-cue-ceiling": {
+    "decision": "no_fit",
+    "receipt_sha256": "2e7f7b254b696ada8734965c7bba869ac9da4c6a0cac67c17d3ad6cddb23bd0e",
+    "strict_minus40_groups": {
+      "gcd_and_lcm": 5,
+      "gcd_or_lcm_only": 1,
+      "only_one_explicit_pair_cue": 24,
+      "quotient_and_remainder": 6,
+      "rem_and_division_without_quotient": 22
+    },
+    "strict_untouched_after_program_screen": 0
+  },
+  "ar-math-join": {
+    "counts": {
+      "dual_reject_despite_number": 1,
+      "n": 24,
+      "nonnull_ordered_agree": 23,
+      "source_exact": 22,
+      "source_number": 23,
+      "source_ordered": 21,
+      "source_rational": 23,
+      "status_agree": 23
+    },
+    "receipt_sha256": "04b3929fec870a6a574de3e3ed21f6baf02b88566deeb07ae4f1428f043267e9",
+    "status": {
+      "clear/clear": 12,
+      "clear/conditional": 1,
+      "conditional/conditional": 10,
+      "reject/reject": 1
+    }
+  },
+  "ar-math-long-bound": {
+    "counts": {
+      "no_pair_with_two_unique_leaves": 1411,
+      "short": 841,
+      "structural_upper_bound": 609,
+      "typed_argument": 246,
+      "unsupported_op": 472
+    },
+    "receipt_sha256": "b7bc22a5074137ac51d1935a266d918d36dca6e8c8325059bd291d3b80d5f5c7",
+    "upper_bound_lexical_groups": 194
+  },
+  "ar-math-long-exact": {
+    "counts": {
+      "eligible_upper_bound": 100,
+      "literal_mismatch": 189,
+      "noninteger_step": 196,
+      "not_plain_option": 67,
+      "option_layout": 4,
+      "prior_40": 2,
+      "selected_value_mismatch": 51
+    },
+    "gate": false,
+    "groups_required": 180,
+    "receipt_sha256": "d224825bb2c9f49669810d1f3e5dc0f874ce077312d556b8d9003f210401fef6",
+    "upper_bound_lexical_groups": 42
+  },
+  "ar-math-match": {
+    "counts": {
+      "constants_reuse_or_form": 139,
+      "disconnected_or_reused": 5,
+      "literal_annotation_mismatch": 143,
+      "matched": 111,
+      "noninteger_final": 44,
+      "noninteger_intermediate": 16,
+      "not_plain_option": 54,
+      "not_three_leaves_once": 15,
+      "not_two_steps": 1805,
+      "other_operation": 12,
+      "selected_value_mismatch": 8
+    },
+    "dedup": {
+      "within_component": 71
+    },
+    "n": 40,
+    "raw_audit": 24,
+    "receipt_sha256": "fc8b29ccf2fb72b2d539c75bb2b67c68656067f899d0eec608c7677f24f288c0",
+    "shapes": 11,
+    "support_gate": false
+  },
+  "ar-math-mismatch": {
+    "mismatches": {
+      "order_commutation_only": 143
+    },
+    "receipt_sha256": "05f63811fa148fa4f7511a177fa3f11ac6e1abc334fcc0e6b88ac3dcd1cebb63",
+    "shape_counts_sorted": [
+      12,
+      9,
+      5,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "unique_ordered_constants_and_function": 39,
+    "unique_sorted_constants_and_transported_function": 39
+  },
+  "ar-math-owners": {
+    "edges": {
+      "exact_duplicate_rows": 17992,
+      "masked_edges": 4355,
+      "rare9_edges": 6923
+    },
+    "groups": 628,
+    "raw_counts": {
+      "duplicates": 848,
+      "kept": 2352,
+      "linked_to_MathQA_reserved": 733,
+      "non_ascii": 1728,
+      "not_plain_unsigned": 973,
+      "not_three_numeric_tokens": 19432,
+      "scale_cue": 383,
+      "separator_operator": 3340,
+      "strict_frontend": 48
+    },
+    "receipt_sha256": "acb29c22515c125b56aeef87601b51c0a4d4962f7c6ed3ab842244dc243bbaf2"
+  },
+  "cue_scope": "Raw cue strings do not guarantee a semantic match. The remaining five and six strict lexical groups with both GCD/LCM and quotient/remainder terms, respectively, were already accessed by the eligibility filter. No language fit.",
+  "scope": "All corpus counts are frozen TRAIN diagnostics only. No learned-model selection, natural inference, benchmark improvement or raw records.",
+  "source_pins": {
+    "GSM8K_train_sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "MathQA_train_sha256": "00e8919347d65dbba9289bf04ed998a6c48dbf451ca909eeb66a35f2419c2bf6",
+    "typed_helper_sha256": "dc9bb821e1ef5af6f034d086ae75098198a1cc8f24f59150a557f20cc3542be2"
+  },
+  "sr-inverse-premises-independent": {
+    "counts": {
+      "euclidean_impossible": 19196,
+      "euclidean_nonunique": 13,
+      "euclidean_queries": 20475,
+      "euclidean_unique": 1266,
+      "integral_product_identity_false_positive": 14581,
+      "large_partner_controls": 3,
+      "large_signed_euclidean_controls": 15,
+      "partner_impossible": 65043,
+      "partner_queries": 65536,
+      "partner_unique": 493,
+      "positive_integral_divisor_identity_false_positive": 1442,
+      "strict_invalid_types_rejected": 42
+    },
+    "module_sha": "df95035c94295b76dfa8ad12e16b89fe2ccaba483d7142e497a5c7ea3c983f35",
+    "receipt_sha256": "9f6eb6b3adf9d33a2e6c644ab6c3eccfb4116f224832d8842b67d72683f44eba"
+  },
+  "sr-mathqa-source-audit": {
+    "counts": {
+      "accepted_alignment": 40,
+      "distinct_ordered_plan_types": 22,
+      "frontend_same_physical_order": 40
+    },
+    "receipt_sha256": "872cb945f0c8280c19fed5c84b3d29431ecd53cf1ae44a122864359bcb28f5c1"
+  }
+}
