@@ -1,0 +1,158 @@
+{
+  "all_view_contrasts": {
+    "ownership": {
+      "aligned_collisions": 15,
+      "broken_legacy_collisions": 18,
+      "broken_with_program_witness": 18,
+      "legacy_collisions": 33,
+      "pairs": 63,
+      "program_logit_witness": 45
+    },
+    "query": {
+      "aligned_collisions": 0,
+      "broken_legacy_collisions": 0,
+      "broken_with_program_witness": 0,
+      "legacy_collisions": 0,
+      "pairs": 27,
+      "program_logit_witness": 9
+    }
+  },
+  "by_family": {
+    "owner_fewer": {
+      "aligned_collisions": 0,
+      "broken_legacy_collisions": 6,
+      "broken_with_program_witness": 6,
+      "legacy_collisions": 6,
+      "pairs": 9,
+      "program_logit_witness": 9
+    },
+    "owner_half_ratio": {
+      "aligned_collisions": 0,
+      "broken_legacy_collisions": 0,
+      "broken_with_program_witness": 0,
+      "legacy_collisions": 0,
+      "pairs": 9,
+      "program_logit_witness": 9
+    },
+    "owner_more": {
+      "aligned_collisions": 3,
+      "broken_legacy_collisions": 6,
+      "broken_with_program_witness": 6,
+      "legacy_collisions": 9,
+      "pairs": 9,
+      "program_logit_witness": 6
+    },
+    "owner_ratio": {
+      "aligned_collisions": 0,
+      "broken_legacy_collisions": 0,
+      "broken_with_program_witness": 0,
+      "legacy_collisions": 0,
+      "pairs": 9,
+      "program_logit_witness": 6
+    },
+    "owner_twice_chain": {
+      "aligned_collisions": 3,
+      "broken_legacy_collisions": 6,
+      "broken_with_program_witness": 6,
+      "legacy_collisions": 9,
+      "pairs": 9,
+      "program_logit_witness": 6
+    },
+    "query_total_gap": {
+      "aligned_collisions": 0,
+      "broken_legacy_collisions": 0,
+      "broken_with_program_witness": 0,
+      "legacy_collisions": 0,
+      "pairs": 9,
+      "program_logit_witness": 0
+    },
+    "query_total_ratio_gap": {
+      "aligned_collisions": 0,
+      "broken_legacy_collisions": 0,
+      "broken_with_program_witness": 0,
+      "legacy_collisions": 0,
+      "pairs": 9,
+      "program_logit_witness": 0
+    },
+    "query_twice_half_duration": {
+      "aligned_collisions": 0,
+      "broken_legacy_collisions": 0,
+      "broken_with_program_witness": 0,
+      "legacy_collisions": 0,
+      "pairs": 9,
+      "program_logit_witness": 9
+    },
+    "rate_owner": {
+      "aligned_collisions": 0,
+      "broken_legacy_collisions": 0,
+      "broken_with_program_witness": 0,
+      "legacy_collisions": 0,
+      "pairs": 9,
+      "program_logit_witness": 9
+    },
+    "rectangle_axis": {
+      "aligned_collisions": 9,
+      "broken_legacy_collisions": 0,
+      "broken_with_program_witness": 0,
+      "legacy_collisions": 9,
+      "pairs": 9,
+      "program_logit_witness": 0
+    }
+  },
+  "code_sha256": {
+    "d12xa_reference.py": "1d157fae559413452d11fb349658dba6ac65979c0b47310757529b8ba1728a87",
+    "d12xa_reference_probe.py": "943500f7f3637cb9bc570b6485615a55e6a5d31cda450dde8caedf99ac00b4de"
+  },
+  "counts": {
+    "binding_panel_read": 0,
+    "model_forecasts": 0,
+    "raw_views": 180,
+    "training_fits": 0,
+    "unique_raw_prompts": 168,
+    "weights_loaded": 0
+  },
+  "detail_sha256": "e33488dba65299a32b06ea641d1e52104a31d6b34f7d00a4db420696ed3fc703",
+  "fixture_sha256": "2c0b7843bee57b3f3e0d2f1d4a551f70d6b4c2614d0c3fc47a41163ffb9e9bdc",
+  "function_equivalent_aliases": {
+    "paraphrase": {
+      "aligned_equal": 0,
+      "legacy_equal": 0,
+      "links": 60,
+      "no_op": 0,
+      "nontrivial": 60
+    },
+    "rename": {
+      "aligned_equal": 48,
+      "legacy_equal": 48,
+      "links": 60,
+      "no_op": 12,
+      "nontrivial": 48
+    }
+  },
+  "number_blind_controls": {
+    "aligned_equal": 120,
+    "legacy_equal": 120,
+    "links": 120,
+    "numbers_different": 120
+  },
+  "route": "independent_reference_identifiability_structural_only",
+  "scope": "Exact torch.equal on actual frozen inference tensors; incompatible targetfunctions verified with full catalog. New vector is CONCATENATED with old, so no loss of existing separation is constructional, not a learned quality result. A unit-coefficient witness is a nonzero relative-logit response for selected representative PROGRAMS, not proof of class-posterior separation, calibrated prediction or accuracy. Twelve no-op rename links disclosed/excluded from nontrivial metrics; identical raw contrast pairs deduplicated separately. Numeric-blind/equivalent-alias controls reported, no predictor, corpus/test, binding360 or Sol192 evaluated.",
+  "unique_raw_contrasts": {
+    "ownership": {
+      "aligned_collisions": 12,
+      "broken_legacy_collisions": 18,
+      "broken_with_program_witness": 18,
+      "legacy_collisions": 30,
+      "pairs": 60,
+      "program_logit_witness": 45
+    },
+    "query": {
+      "aligned_collisions": 0,
+      "broken_legacy_collisions": 0,
+      "broken_with_program_witness": 0,
+      "legacy_collisions": 0,
+      "pairs": 24,
+      "program_logit_witness": 6
+    }
+  }
+}
