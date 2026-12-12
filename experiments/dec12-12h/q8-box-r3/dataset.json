@@ -1,0 +1,16 @@
+{
+ "box": "e24364b5037654c8722693ba839118281a714a51538578c7f3a7db07bec33f87",
+ "bytes": 251904,
+ "input_sha": "213f88313ccb9601edca823ecb5c95e673019b6e8a8dc2190f951c04859eb51d",
+ "lock": {
+  "data": "Concatenate raw bytes in MA3 input order, dimension given by each row. Plain int8 offset by 128, step=1/32, round nearest ties even; reject endpoint bytes 0 and 255. Closed independent radius 1/64, conservative vs preimage.",
+  "performance": "Five rotated warm passes, wall per cell32; one untimed cell pass per arm before timing. Precomputed resident bytes, same in-memory score fallback, original full dyadic matching, scalar exact mask through m10. Include parse+action+fallback, exclude file reads, generation and imports. Encode measured separately. No claim compression saves time.",
+  "quality": "Nominal differs, exact box certifies, local+price sufficient, actual fallback counts, storage payload incl fallback. Keep grid and continuous; report rejection and all doubts. No adoption.",
+  "scope": "Post hoc diagnostic only. All MA3 profiles/rows; no fitting or selection. Reuse already pinned exact input. No clipped rows allowed in this dataset."
+ },
+ "python": "3.12.16",
+ "quantized": "a8170136f740ebe5f5488da382726021f70ba2367fd5badabf0bad20da46b647",
+ "route": "Q8 exact material verification before use",
+ "rows": 1152,
+ "source_sha": "3866eadd1fa7b7f92dbfda42f455e323b7cf291f408c521894b70302ba2fb505"
+}
