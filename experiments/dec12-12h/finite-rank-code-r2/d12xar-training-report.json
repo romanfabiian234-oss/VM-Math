@@ -1,0 +1,2471 @@
+{
+  "receipts": {
+    "action-pre": "0ebe7c2c7e90a4779afbc6ef97f7141c4cf499feae6e5bb579691abd46372b75",
+    "chart-check-v2": "f176d65cd0f64bf6a1aa5848a23e79b05e786a1d74fd57f8440aee7b131daefe",
+    "clause-audit": "2704be210884cbad8a1f78de2acd20a186b5eed8514300506f663839511bacda",
+    "freeze": "1c0df8e2542ab162d1fe9ddfc2c23dcc59e55690dec9b78421cbc5d072cb1e60",
+    "order-ctrl": "15552b39feae6896e567667aeb6345a758b546aad4910691017888aa73eee30c",
+    "rank-formal": "3963b2002ef434c0fe4b1f5696766762fc1e3b2ab59e317bc5d7b083174facb1",
+    "rank-natural": "600684b58667f7a0a3a9ac9af4bb7736763898ee88293bef3f2eec89102ae55f",
+    "study-data": "2e8ba73c70bbed9b6e4ab7dbbcbc5188767b4532a02d7bf2dba6818b33a1434d",
+    "symbol-loss-cv": "124ad47aa9d0be0af86ffc43503b261e1325133fb0bfb75a3a547548c45a175c"
+  },
+  "results": {
+    "action-pre": {
+      "arms": [
+        "direct",
+        "frequency",
+        "rank",
+        "action"
+      ],
+      "config": [
+        "3.12.16",
+        "2.8.0+cpu",
+        "2.5.5",
+        "deterministic CPU1 high-precision FP32"
+      ],
+      "contract": "New syntax split by first minus collapsed second operator mod 4, test two prompt forms per expression, 288 views. Rank or action decoder requires >=100 exact, >=5 over every other decoder, and more complete paired cases on each seed. Head-only diagnostics secondary. Formal TRAIN only.",
+      "dev_pin": "5ba9988ada61d252a82f40dbb16e049457af5e7fd438240b14a3b7cc0fc9e99c",
+      "gate": {
+        "action": true,
+        "rank": false
+      },
+      "route": "prospective_semantic_vs_action",
+      "seeds": [
+        1811,
+        2129,
+        3571
+      ],
+      "source_sha": "fe838887b37be10a161d91f74dfb321e210397558bcfda688edc375c41c38495",
+      "totals": {
+        "1811": {
+          "action": {
+            "body_first": 140,
+            "complete": 25,
+            "consistent": 26,
+            "exact": 165,
+            "head_exact": 7,
+            "n": 288,
+            "novel": 204,
+            "novel_exact": 110,
+            "pairs": 144,
+            "query_first": 25,
+            "raw": 165,
+            "raw_shape": 175,
+            "shape": 175
+          },
+          "direct": {
+            "body_first": 0,
+            "complete": 0,
+            "consistent": 15,
+            "exact": 7,
+            "head_exact": 7,
+            "n": 288,
+            "novel": 204,
+            "novel_exact": 0,
+            "pairs": 144,
+            "query_first": 7,
+            "raw": 7,
+            "raw_shape": 10,
+            "shape": 10
+          },
+          "frequency": {
+            "body_first": 0,
+            "complete": 0,
+            "consistent": 16,
+            "exact": 6,
+            "head_exact": 7,
+            "n": 288,
+            "novel": 204,
+            "novel_exact": 0,
+            "pairs": 144,
+            "query_first": 6,
+            "raw": 6,
+            "raw_shape": 11,
+            "shape": 11
+          },
+          "rank": {
+            "body_first": 55,
+            "complete": 16,
+            "consistent": 25,
+            "exact": 86,
+            "head_exact": 10,
+            "n": 288,
+            "novel": 204,
+            "novel_exact": 62,
+            "pairs": 144,
+            "query_first": 31,
+            "raw": 86,
+            "raw_shape": 93,
+            "shape": 93
+          }
+        },
+        "2129": {
+          "action": {
+            "body_first": 136,
+            "complete": 24,
+            "consistent": 25,
+            "exact": 161,
+            "head_exact": 8,
+            "n": 288,
+            "novel": 204,
+            "novel_exact": 110,
+            "pairs": 144,
+            "query_first": 25,
+            "raw": 161,
+            "raw_shape": 173,
+            "shape": 173
+          },
+          "direct": {
+            "body_first": 0,
+            "complete": 0,
+            "consistent": 19,
+            "exact": 11,
+            "head_exact": 11,
+            "n": 288,
+            "novel": 204,
+            "novel_exact": 0,
+            "pairs": 144,
+            "query_first": 11,
+            "raw": 11,
+            "raw_shape": 18,
+            "shape": 18
+          },
+          "frequency": {
+            "body_first": 1,
+            "complete": 1,
+            "consistent": 17,
+            "exact": 10,
+            "head_exact": 7,
+            "n": 288,
+            "novel": 204,
+            "novel_exact": 0,
+            "pairs": 144,
+            "query_first": 9,
+            "raw": 10,
+            "raw_shape": 16,
+            "shape": 16
+          },
+          "rank": {
+            "body_first": 46,
+            "complete": 19,
+            "consistent": 34,
+            "exact": 77,
+            "head_exact": 11,
+            "n": 288,
+            "novel": 204,
+            "novel_exact": 53,
+            "pairs": 144,
+            "query_first": 31,
+            "raw": 77,
+            "raw_shape": 95,
+            "shape": 95
+          }
+        },
+        "3571": {
+          "action": {
+            "body_first": 142,
+            "complete": 25,
+            "consistent": 25,
+            "exact": 167,
+            "head_exact": 9,
+            "n": 288,
+            "novel": 204,
+            "novel_exact": 112,
+            "pairs": 144,
+            "query_first": 25,
+            "raw": 167,
+            "raw_shape": 179,
+            "shape": 179
+          },
+          "direct": {
+            "body_first": 0,
+            "complete": 0,
+            "consistent": 23,
+            "exact": 8,
+            "head_exact": 8,
+            "n": 288,
+            "novel": 204,
+            "novel_exact": 0,
+            "pairs": 144,
+            "query_first": 8,
+            "raw": 8,
+            "raw_shape": 18,
+            "shape": 18
+          },
+          "frequency": {
+            "body_first": 1,
+            "complete": 0,
+            "consistent": 19,
+            "exact": 7,
+            "head_exact": 5,
+            "n": 288,
+            "novel": 204,
+            "novel_exact": 2,
+            "pairs": 144,
+            "query_first": 6,
+            "raw": 7,
+            "raw_shape": 10,
+            "shape": 10
+          },
+          "rank": {
+            "body_first": 43,
+            "complete": 16,
+            "consistent": 31,
+            "exact": 67,
+            "head_exact": 11,
+            "n": 288,
+            "novel": 204,
+            "novel_exact": 47,
+            "pairs": 144,
+            "query_first": 24,
+            "raw": 67,
+            "raw_shape": 78,
+            "shape": 78
+          }
+        }
+      },
+      "train_pin": "87b6950d5d7e3420e8147d9877d8f671e628454e0d5d4abe60280f8736517cc4"
+    },
+    "chart-check-v2": {
+      "all_390_text_plan_values_identical": true,
+      "auxiliary": 179,
+      "blobs": {
+        "d12a_critic_portable.py": "b875ac7936a58342dbfcc238b9920b23bae69146",
+        "d12a_plain_integer.py": "a4a5eab36a0fea29442410c77a21a7c6024104b1",
+        "d12a_projection_runtime.py": "efdf66dbdb7e26863f9ac9c9d554e475cfabf003",
+        "d12a_role_geometry.py": "ef0595acf09cd6fad511b1b1b389d8e247f9c331",
+        "d12xa_chart_public.py": "2bbefd4ecea432024c7c1be84fd3ca2a011c786a",
+        "d12xa_pairwise_public.py": "28b485a8fb1ef6391a26b2ecd8483cfca384fe8f",
+        "d12xa_propagation_public.py": "00093c02541b8daa5c6f35d2553071dd3198eff3",
+        "d12xa_units_public.py": "ae14f049fe480245254c0da16f7be0619e427da0",
+        "d12xa_whole_maps.py": "f9feda992b3e34456fbb2ff0bed191906006dff0"
+      },
+      "derived_fingerprint": "f0ea53154fcd5cfb68f3369613d0f186db2227ed2db9c38cc617084543ada046",
+      "derived_target": "f0ea53154fcd5cfb68f3369613d0f186db2227ed2db9c38cc617084543ada046",
+      "formal_map_counts": {
+        "1": 243,
+        "3": 133,
+        "5": 33
+      },
+      "groups_primary": 389,
+      "labeled": 588,
+      "note": "Raw SHA is different from the structured primary and auxiliary fingerprint by definition. Same published upstream read, different folds; never an independent natural test.",
+      "old_new_fold_crosstab": [
+        [
+          39,
+          42,
+          48
+        ],
+        [
+          49,
+          45,
+          40
+        ],
+        [
+          45,
+          40,
+          42
+        ]
+      ],
+      "physical": 409,
+      "primary": 597,
+      "raw_sha": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+      "root_commit": "bc8896a24de0e01d485902663ce12fb0e35c5061",
+      "route": "derived_and_raw_pins",
+      "source_raw_target": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+      "source_sha": "889c0c9fb2c9f84de9b225cfa6bdc3043f580222e02ed90cb20a667d62108167"
+    },
+    "clause-audit": {
+      "adapter": "7c2550678a411132adaac7085d3816134fe879d7fecbf10b170353e32d905e3b",
+      "data_pin": "cdc6d25d933c8e6efc7e2954bb652a3ceb7fe62ab1c62198fa80f8a4fefacec3",
+      "note": "Development only, not the independent author panel. Four paired forms per program; assignment routing is offline only after input-only forecasts for every state. Same words and punctuation; ordering changes local boundaries, relative positions and clause markers concurrently.",
+      "predictions": "0abc389a525d9360811628d5addfa44880cfd7dd593facaae84ed4f3ea578833",
+      "receipts": "0ebe7c2c7e90a4779afbc6ef97f7141c4cf499feae6e5bb579691abd46372b75",
+      "route": "frozen_formal_clause_order",
+      "scores": {
+        "1811": {
+          "action": {
+            "crossed": {
+              "both": 54,
+              "changed": 224,
+              "gained": 0,
+              "goal_first": 54,
+              "lost": 201,
+              "n": 288,
+              "statement_first": 255
+            },
+            "matched": {
+              "both": 56,
+              "changed": 232,
+              "gained": 0,
+              "goal_first": 56,
+              "lost": 229,
+              "n": 288,
+              "statement_first": 285
+            },
+            "total": {
+              "both": 110,
+              "changed": 456,
+              "gained": 0,
+              "goal_first": 110,
+              "lost": 430,
+              "n": 576,
+              "statement_first": 540
+            }
+          },
+          "direct": {
+            "crossed": {
+              "both": 0,
+              "changed": 237,
+              "gained": 16,
+              "goal_first": 16,
+              "lost": 0,
+              "n": 288,
+              "statement_first": 0
+            },
+            "matched": {
+              "both": 0,
+              "changed": 259,
+              "gained": 15,
+              "goal_first": 15,
+              "lost": 0,
+              "n": 288,
+              "statement_first": 0
+            },
+            "total": {
+              "both": 0,
+              "changed": 496,
+              "gained": 31,
+              "goal_first": 31,
+              "lost": 0,
+              "n": 576,
+              "statement_first": 0
+            }
+          },
+          "frequency": {
+            "crossed": {
+              "both": 0,
+              "changed": 255,
+              "gained": 11,
+              "goal_first": 11,
+              "lost": 0,
+              "n": 288,
+              "statement_first": 0
+            },
+            "matched": {
+              "both": 0,
+              "changed": 265,
+              "gained": 14,
+              "goal_first": 14,
+              "lost": 0,
+              "n": 288,
+              "statement_first": 0
+            },
+            "total": {
+              "both": 0,
+              "changed": 520,
+              "gained": 25,
+              "goal_first": 25,
+              "lost": 0,
+              "n": 576,
+              "statement_first": 0
+            }
+          },
+          "rank": {
+            "crossed": {
+              "both": 38,
+              "changed": 210,
+              "gained": 25,
+              "goal_first": 63,
+              "lost": 62,
+              "n": 288,
+              "statement_first": 100
+            },
+            "matched": {
+              "both": 33,
+              "changed": 233,
+              "gained": 31,
+              "goal_first": 64,
+              "lost": 69,
+              "n": 288,
+              "statement_first": 102
+            },
+            "total": {
+              "both": 71,
+              "changed": 443,
+              "gained": 56,
+              "goal_first": 127,
+              "lost": 131,
+              "n": 576,
+              "statement_first": 202
+            }
+          }
+        },
+        "2129": {
+          "action": {
+            "crossed": {
+              "both": 55,
+              "changed": 230,
+              "gained": 0,
+              "goal_first": 55,
+              "lost": 229,
+              "n": 288,
+              "statement_first": 284
+            },
+            "matched": {
+              "both": 61,
+              "changed": 227,
+              "gained": 1,
+              "goal_first": 62,
+              "lost": 224,
+              "n": 288,
+              "statement_first": 285
+            },
+            "total": {
+              "both": 116,
+              "changed": 457,
+              "gained": 1,
+              "goal_first": 117,
+              "lost": 453,
+              "n": 576,
+              "statement_first": 569
+            }
+          },
+          "direct": {
+            "crossed": {
+              "both": 0,
+              "changed": 226,
+              "gained": 11,
+              "goal_first": 11,
+              "lost": 0,
+              "n": 288,
+              "statement_first": 0
+            },
+            "matched": {
+              "both": 0,
+              "changed": 253,
+              "gained": 9,
+              "goal_first": 9,
+              "lost": 0,
+              "n": 288,
+              "statement_first": 0
+            },
+            "total": {
+              "both": 0,
+              "changed": 479,
+              "gained": 20,
+              "goal_first": 20,
+              "lost": 0,
+              "n": 576,
+              "statement_first": 0
+            }
+          },
+          "frequency": {
+            "crossed": {
+              "both": 1,
+              "changed": 259,
+              "gained": 11,
+              "goal_first": 12,
+              "lost": 0,
+              "n": 288,
+              "statement_first": 1
+            },
+            "matched": {
+              "both": 2,
+              "changed": 270,
+              "gained": 12,
+              "goal_first": 14,
+              "lost": 0,
+              "n": 288,
+              "statement_first": 2
+            },
+            "total": {
+              "both": 3,
+              "changed": 529,
+              "gained": 23,
+              "goal_first": 26,
+              "lost": 0,
+              "n": 576,
+              "statement_first": 3
+            }
+          },
+          "rank": {
+            "crossed": {
+              "both": 42,
+              "changed": 210,
+              "gained": 21,
+              "goal_first": 63,
+              "lost": 63,
+              "n": 288,
+              "statement_first": 105
+            },
+            "matched": {
+              "both": 42,
+              "changed": 211,
+              "gained": 24,
+              "goal_first": 66,
+              "lost": 61,
+              "n": 288,
+              "statement_first": 103
+            },
+            "total": {
+              "both": 84,
+              "changed": 421,
+              "gained": 45,
+              "goal_first": 129,
+              "lost": 124,
+              "n": 576,
+              "statement_first": 208
+            }
+          }
+        },
+        "3571": {
+          "action": {
+            "crossed": {
+              "both": 54,
+              "changed": 234,
+              "gained": 0,
+              "goal_first": 54,
+              "lost": 226,
+              "n": 288,
+              "statement_first": 280
+            },
+            "matched": {
+              "both": 65,
+              "changed": 223,
+              "gained": 0,
+              "goal_first": 65,
+              "lost": 219,
+              "n": 288,
+              "statement_first": 284
+            },
+            "total": {
+              "both": 119,
+              "changed": 457,
+              "gained": 0,
+              "goal_first": 119,
+              "lost": 445,
+              "n": 576,
+              "statement_first": 564
+            }
+          },
+          "direct": {
+            "crossed": {
+              "both": 0,
+              "changed": 239,
+              "gained": 10,
+              "goal_first": 10,
+              "lost": 0,
+              "n": 288,
+              "statement_first": 0
+            },
+            "matched": {
+              "both": 0,
+              "changed": 260,
+              "gained": 13,
+              "goal_first": 13,
+              "lost": 0,
+              "n": 288,
+              "statement_first": 0
+            },
+            "total": {
+              "both": 0,
+              "changed": 499,
+              "gained": 23,
+              "goal_first": 23,
+              "lost": 0,
+              "n": 576,
+              "statement_first": 0
+            }
+          },
+          "frequency": {
+            "crossed": {
+              "both": 0,
+              "changed": 259,
+              "gained": 11,
+              "goal_first": 11,
+              "lost": 3,
+              "n": 288,
+              "statement_first": 3
+            },
+            "matched": {
+              "both": 0,
+              "changed": 278,
+              "gained": 15,
+              "goal_first": 15,
+              "lost": 1,
+              "n": 288,
+              "statement_first": 1
+            },
+            "total": {
+              "both": 0,
+              "changed": 537,
+              "gained": 26,
+              "goal_first": 26,
+              "lost": 4,
+              "n": 576,
+              "statement_first": 4
+            }
+          },
+          "rank": {
+            "crossed": {
+              "both": 33,
+              "changed": 216,
+              "gained": 28,
+              "goal_first": 61,
+              "lost": 53,
+              "n": 288,
+              "statement_first": 86
+            },
+            "matched": {
+              "both": 28,
+              "changed": 229,
+              "gained": 24,
+              "goal_first": 52,
+              "lost": 66,
+              "n": 288,
+              "statement_first": 94
+            },
+            "total": {
+              "both": 61,
+              "changed": 445,
+              "gained": 52,
+              "goal_first": 113,
+              "lost": 119,
+              "n": 576,
+              "statement_first": 180
+            }
+          }
+        }
+      },
+      "source_sha": "c777fd98156a2ddc35275ee933132d7da16d47aa4d03f8c95c5469f4175f1151"
+    },
+    "freeze": {
+      "base_pins": {
+        "action_control": "fe838887b37be10a161d91f74dfb321e210397558bcfda688edc375c41c38495",
+        "orbit_code": "57a52c057d5ac7057e784987a210cfe9251667ecd6d0a911c495b659a5fcdc0a",
+        "orbit_distance": "802a3e0ad7b87d374aaefcd2655b31a8b863dcd54b0a4cb1f235d639c1943cca",
+        "rank_learn": "afdc53fec437b256a2c6abc2133e0f7bc456e34f69468487f16091c4aa0ab982",
+        "study_data": "0e3692b3b69d27b9750bf830177cec4b121bba4eed428d8bf18e73052d3b0059",
+        "symbol": "ba44388aec900050bd8a93ab2cfe7ce55d00f187b88158b50869e1a043c9a140"
+      },
+      "contract": "Lock all 48 complete prediction arrays before opening labels. Retrospective routing for evaluation only: choose k=(u-(v if v<4 else {4:1,5:3}[v]))%4 for each reference. Compare exact signed partial functions, not plan spelling or observed values. Primary action vs rank, frequency and direct on 288 independent-style views; >=100 exact, >=5 over each and more two-style complete pairs, each seed. A pair means the same p in both styles. Grouped by 144 syntactic programs, not independent samples. Research formal task only, no promotion to natural use.",
+      "fixture_digest": "21c2f64661c9cfd0d206986bbb86948531c8943005634a5f87bae43edbd1cf00",
+      "meta": "0ebe7c2c7e90a4779afbc6ef97f7141c4cf499feae6e5bb579691abd46372b75",
+      "n": 48,
+      "plans": 384,
+      "route": "verified_pre_challenge_adapter",
+      "source_sha": "7c2550678a411132adaac7085d3816134fe879d7fecbf10b170353e32d905e3b"
+    },
+    "order-ctrl": {
+      "bounds": "Purely formal development. Counts 576 pairs per seed. Rule is conditional on an explicit production contract. Unordered encoder cannot handle temporal update chains. Require more fully correct pairs than rule without first-order regression on every seed, or no learned adoption.",
+      "counts": {
+        "1811": {
+          "augmented": {
+            "both": 328,
+            "changed": 158,
+            "first": 418,
+            "gain": 27,
+            "loss": 90,
+            "n": 576,
+            "second": 355
+          },
+          "plain": {
+            "both": 110,
+            "changed": 456,
+            "first": 540,
+            "gain": 0,
+            "loss": 430,
+            "n": 576,
+            "second": 110
+          },
+          "rule": {
+            "both": 540,
+            "changed": 0,
+            "first": 540,
+            "gain": 0,
+            "loss": 0,
+            "n": 576,
+            "second": 540
+          },
+          "unordered": {
+            "both": 422,
+            "changed": 0,
+            "first": 422,
+            "gain": 0,
+            "loss": 0,
+            "n": 576,
+            "second": 422
+          }
+        },
+        "2129": {
+          "augmented": {
+            "both": 253,
+            "changed": 206,
+            "first": 373,
+            "gain": 49,
+            "loss": 120,
+            "n": 576,
+            "second": 302
+          },
+          "plain": {
+            "both": 116,
+            "changed": 457,
+            "first": 569,
+            "gain": 1,
+            "loss": 453,
+            "n": 576,
+            "second": 117
+          },
+          "rule": {
+            "both": 569,
+            "changed": 0,
+            "first": 569,
+            "gain": 0,
+            "loss": 0,
+            "n": 576,
+            "second": 569
+          },
+          "unordered": {
+            "both": 475,
+            "changed": 0,
+            "first": 475,
+            "gain": 0,
+            "loss": 0,
+            "n": 576,
+            "second": 475
+          }
+        },
+        "3571": {
+          "augmented": {
+            "both": 309,
+            "changed": 172,
+            "first": 425,
+            "gain": 22,
+            "loss": 116,
+            "n": 576,
+            "second": 331
+          },
+          "plain": {
+            "both": 119,
+            "changed": 457,
+            "first": 564,
+            "gain": 0,
+            "loss": 445,
+            "n": 576,
+            "second": 119
+          },
+          "rule": {
+            "both": 564,
+            "changed": 0,
+            "first": 564,
+            "gain": 0,
+            "loss": 0,
+            "n": 576,
+            "second": 564
+          },
+          "unordered": {
+            "both": 441,
+            "changed": 0,
+            "first": 441,
+            "gain": 0,
+            "loss": 0,
+            "n": 576,
+            "second": 441
+          }
+        }
+      },
+      "gate": {
+        "augmented": false,
+        "unordered": false
+      },
+      "negative_controls": {
+        "different": 6,
+        "guard_unchanged": 6,
+        "symmetric_collisions": 6
+      },
+      "route": "matched_clause_control",
+      "source_sha": "bd2c379bd54f7cf9955d8cdbadadc69d42a0b6f6f30e4548af39fc81ad45a0d7"
+    },
+    "rank-formal": {
+      "admission": {
+        "composition": false,
+        "style": false
+      },
+      "arms": [
+        "direct",
+        "rank",
+        "random",
+        "frequency"
+      ],
+      "data": "5f0332fab0e26a7f3c0a8e916eaede5a343e5bf459faa10183c5165c3db4c640",
+      "entry_sha": "f0bfe501e1810e1ddebd90a3f6b005304d4b208ed5938727302b536b10ea55a7",
+      "mode": "formal",
+      "note": "Primary rank_head vs direct, permuted and frequency permuted heads, +6 synthetic or +4 natural per seed. Joint/code secondary. No external evaluation. Repeated styles, folds and seeds are dependent.",
+      "route": "role_semantic_multitask",
+      "runs": 60,
+      "seeds": [
+        1709,
+        2027,
+        3263
+      ],
+      "source_sha": "afdc53fec437b256a2c6abc2133e0f7bc456e34f69468487f16091c4aa0ab982",
+      "torch": "2.8.0+cpu",
+      "totals": {
+        "composition": {
+          "1709": {
+            "direct_head": {
+              "complete": 0,
+              "consistent": 18,
+              "exact": 1,
+              "loss": 0,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 1,
+              "raw_shape": 7,
+              "shape": 7,
+              "win": 0
+            },
+            "frequency_code": {
+              "complete": 0,
+              "consistent": 3,
+              "exact": 1,
+              "loss": 1,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 1,
+              "pairs": 144,
+              "raw": 1,
+              "raw_shape": 3,
+              "shape": 3,
+              "win": 1
+            },
+            "frequency_head": {
+              "complete": 0,
+              "consistent": 17,
+              "exact": 0,
+              "loss": 1,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 0,
+              "raw_shape": 4,
+              "shape": 4,
+              "win": 0
+            },
+            "frequency_joint": {
+              "complete": 0,
+              "consistent": 9,
+              "exact": 0,
+              "loss": 1,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 0,
+              "raw_shape": 2,
+              "shape": 2,
+              "win": 0
+            },
+            "random_code": {
+              "complete": 0,
+              "consistent": 11,
+              "exact": 0,
+              "loss": 1,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 0,
+              "raw_shape": 8,
+              "shape": 8,
+              "win": 0
+            },
+            "random_head": {
+              "complete": 0,
+              "consistent": 11,
+              "exact": 0,
+              "loss": 1,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 0,
+              "raw_shape": 6,
+              "shape": 6,
+              "win": 0
+            },
+            "random_joint": {
+              "complete": 0,
+              "consistent": 14,
+              "exact": 0,
+              "loss": 1,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 0,
+              "raw_shape": 6,
+              "shape": 6,
+              "win": 0
+            },
+            "rank_code": {
+              "complete": 16,
+              "consistent": 22,
+              "exact": 68,
+              "loss": 1,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 54,
+              "pairs": 144,
+              "raw": 68,
+              "raw_shape": 77,
+              "shape": 77,
+              "win": 68
+            },
+            "rank_head": {
+              "complete": 0,
+              "consistent": 10,
+              "exact": 1,
+              "loss": 1,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 1,
+              "raw_shape": 8,
+              "shape": 8,
+              "win": 1
+            },
+            "rank_joint": {
+              "complete": 0,
+              "consistent": 11,
+              "exact": 8,
+              "loss": 1,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 8,
+              "raw_shape": 14,
+              "shape": 14,
+              "win": 8
+            }
+          },
+          "2027": {
+            "direct_head": {
+              "complete": 0,
+              "consistent": 26,
+              "exact": 4,
+              "loss": 0,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 4,
+              "raw_shape": 9,
+              "shape": 9,
+              "win": 0
+            },
+            "frequency_code": {
+              "complete": 0,
+              "consistent": 23,
+              "exact": 1,
+              "loss": 4,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 1,
+              "pairs": 144,
+              "raw": 1,
+              "raw_shape": 1,
+              "shape": 1,
+              "win": 1
+            },
+            "frequency_head": {
+              "complete": 0,
+              "consistent": 23,
+              "exact": 1,
+              "loss": 4,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 1,
+              "raw_shape": 7,
+              "shape": 7,
+              "win": 1
+            },
+            "frequency_joint": {
+              "complete": 0,
+              "consistent": 23,
+              "exact": 1,
+              "loss": 4,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 1,
+              "raw_shape": 1,
+              "shape": 1,
+              "win": 1
+            },
+            "random_code": {
+              "complete": 2,
+              "consistent": 18,
+              "exact": 8,
+              "loss": 4,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 4,
+              "pairs": 144,
+              "raw": 8,
+              "raw_shape": 20,
+              "shape": 20,
+              "win": 8
+            },
+            "random_head": {
+              "complete": 0,
+              "consistent": 23,
+              "exact": 1,
+              "loss": 4,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 1,
+              "raw_shape": 7,
+              "shape": 7,
+              "win": 1
+            },
+            "random_joint": {
+              "complete": 0,
+              "consistent": 25,
+              "exact": 4,
+              "loss": 4,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 4,
+              "raw_shape": 10,
+              "shape": 10,
+              "win": 4
+            },
+            "rank_code": {
+              "complete": 14,
+              "consistent": 24,
+              "exact": 62,
+              "loss": 4,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 49,
+              "pairs": 144,
+              "raw": 62,
+              "raw_shape": 70,
+              "shape": 70,
+              "win": 62
+            },
+            "rank_head": {
+              "complete": 0,
+              "consistent": 21,
+              "exact": 4,
+              "loss": 3,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 4,
+              "raw_shape": 10,
+              "shape": 10,
+              "win": 3
+            },
+            "rank_joint": {
+              "complete": 0,
+              "consistent": 11,
+              "exact": 9,
+              "loss": 4,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 9,
+              "raw_shape": 15,
+              "shape": 15,
+              "win": 9
+            }
+          },
+          "3263": {
+            "direct_head": {
+              "complete": 0,
+              "consistent": 19,
+              "exact": 0,
+              "loss": 0,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 0,
+              "raw_shape": 6,
+              "shape": 6,
+              "win": 0
+            },
+            "frequency_code": {
+              "complete": 1,
+              "consistent": 11,
+              "exact": 3,
+              "loss": 0,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 3,
+              "raw_shape": 8,
+              "shape": 8,
+              "win": 3
+            },
+            "frequency_head": {
+              "complete": 0,
+              "consistent": 12,
+              "exact": 1,
+              "loss": 0,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 1,
+              "raw_shape": 7,
+              "shape": 7,
+              "win": 1
+            },
+            "frequency_joint": {
+              "complete": 0,
+              "consistent": 9,
+              "exact": 3,
+              "loss": 0,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 3,
+              "raw_shape": 4,
+              "shape": 4,
+              "win": 3
+            },
+            "random_code": {
+              "complete": 0,
+              "consistent": 29,
+              "exact": 2,
+              "loss": 0,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 2,
+              "raw_shape": 10,
+              "shape": 10,
+              "win": 2
+            },
+            "random_head": {
+              "complete": 0,
+              "consistent": 18,
+              "exact": 0,
+              "loss": 0,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 0,
+              "raw_shape": 6,
+              "shape": 6,
+              "win": 0
+            },
+            "random_joint": {
+              "complete": 0,
+              "consistent": 26,
+              "exact": 2,
+              "loss": 0,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 2,
+              "raw_shape": 7,
+              "shape": 7,
+              "win": 2
+            },
+            "rank_code": {
+              "complete": 17,
+              "consistent": 24,
+              "exact": 65,
+              "loss": 0,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 51,
+              "pairs": 144,
+              "raw": 65,
+              "raw_shape": 73,
+              "shape": 73,
+              "win": 65
+            },
+            "rank_head": {
+              "complete": 0,
+              "consistent": 10,
+              "exact": 3,
+              "loss": 0,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 3,
+              "raw_shape": 10,
+              "shape": 10,
+              "win": 3
+            },
+            "rank_joint": {
+              "complete": 0,
+              "consistent": 13,
+              "exact": 9,
+              "loss": 0,
+              "n": 288,
+              "novel": 204,
+              "novel_exact": 0,
+              "pairs": 144,
+              "raw": 9,
+              "raw_shape": 15,
+              "shape": 15,
+              "win": 9
+            }
+          }
+        },
+        "style": {
+          "1709": {
+            "direct_head": {
+              "complete": 31,
+              "consistent": 33,
+              "exact": 171,
+              "loss": 0,
+              "n": 288,
+              "pairs": 144,
+              "raw": 171,
+              "raw_shape": 186,
+              "shape": 186,
+              "win": 0
+            },
+            "frequency_code": {
+              "complete": 24,
+              "consistent": 24,
+              "exact": 126,
+              "loss": 51,
+              "n": 288,
+              "pairs": 144,
+              "raw": 126,
+              "raw_shape": 141,
+              "shape": 141,
+              "win": 6
+            },
+            "frequency_head": {
+              "complete": 34,
+              "consistent": 35,
+              "exact": 174,
+              "loss": 2,
+              "n": 288,
+              "pairs": 144,
+              "raw": 174,
+              "raw_shape": 188,
+              "shape": 188,
+              "win": 5
+            },
+            "frequency_joint": {
+              "complete": 28,
+              "consistent": 28,
+              "exact": 167,
+              "loss": 8,
+              "n": 288,
+              "pairs": 144,
+              "raw": 167,
+              "raw_shape": 184,
+              "shape": 184,
+              "win": 4
+            },
+            "random_code": {
+              "complete": 19,
+              "consistent": 23,
+              "exact": 111,
+              "loss": 62,
+              "n": 288,
+              "pairs": 144,
+              "raw": 111,
+              "raw_shape": 125,
+              "shape": 125,
+              "win": 2
+            },
+            "random_head": {
+              "complete": 30,
+              "consistent": 31,
+              "exact": 170,
+              "loss": 5,
+              "n": 288,
+              "pairs": 144,
+              "raw": 170,
+              "raw_shape": 182,
+              "shape": 182,
+              "win": 4
+            },
+            "random_joint": {
+              "complete": 31,
+              "consistent": 33,
+              "exact": 167,
+              "loss": 9,
+              "n": 288,
+              "pairs": 144,
+              "raw": 167,
+              "raw_shape": 180,
+              "shape": 180,
+              "win": 5
+            },
+            "rank_code": {
+              "complete": 49,
+              "consistent": 52,
+              "exact": 184,
+              "loss": 11,
+              "n": 288,
+              "pairs": 144,
+              "raw": 184,
+              "raw_shape": 198,
+              "shape": 198,
+              "win": 24
+            },
+            "rank_head": {
+              "complete": 30,
+              "consistent": 32,
+              "exact": 170,
+              "loss": 3,
+              "n": 288,
+              "pairs": 144,
+              "raw": 170,
+              "raw_shape": 188,
+              "shape": 188,
+              "win": 2
+            },
+            "rank_joint": {
+              "complete": 29,
+              "consistent": 32,
+              "exact": 168,
+              "loss": 7,
+              "n": 288,
+              "pairs": 144,
+              "raw": 168,
+              "raw_shape": 183,
+              "shape": 183,
+              "win": 4
+            }
+          },
+          "2027": {
+            "direct_head": {
+              "complete": 31,
+              "consistent": 31,
+              "exact": 172,
+              "loss": 0,
+              "n": 288,
+              "pairs": 144,
+              "raw": 172,
+              "raw_shape": 183,
+              "shape": 183,
+              "win": 0
+            },
+            "frequency_code": {
+              "complete": 27,
+              "consistent": 29,
+              "exact": 137,
+              "loss": 43,
+              "n": 288,
+              "pairs": 144,
+              "raw": 137,
+              "raw_shape": 153,
+              "shape": 153,
+              "win": 8
+            },
+            "frequency_head": {
+              "complete": 31,
+              "consistent": 31,
+              "exact": 173,
+              "loss": 4,
+              "n": 288,
+              "pairs": 144,
+              "raw": 173,
+              "raw_shape": 190,
+              "shape": 190,
+              "win": 5
+            },
+            "frequency_joint": {
+              "complete": 36,
+              "consistent": 36,
+              "exact": 177,
+              "loss": 4,
+              "n": 288,
+              "pairs": 144,
+              "raw": 177,
+              "raw_shape": 188,
+              "shape": 188,
+              "win": 9
+            },
+            "random_code": {
+              "complete": 15,
+              "consistent": 16,
+              "exact": 121,
+              "loss": 56,
+              "n": 288,
+              "pairs": 144,
+              "raw": 121,
+              "raw_shape": 142,
+              "shape": 142,
+              "win": 5
+            },
+            "random_head": {
+              "complete": 33,
+              "consistent": 33,
+              "exact": 174,
+              "loss": 4,
+              "n": 288,
+              "pairs": 144,
+              "raw": 174,
+              "raw_shape": 182,
+              "shape": 182,
+              "win": 6
+            },
+            "random_joint": {
+              "complete": 28,
+              "consistent": 28,
+              "exact": 167,
+              "loss": 9,
+              "n": 288,
+              "pairs": 144,
+              "raw": 167,
+              "raw_shape": 181,
+              "shape": 181,
+              "win": 4
+            },
+            "rank_code": {
+              "complete": 51,
+              "consistent": 54,
+              "exact": 184,
+              "loss": 12,
+              "n": 288,
+              "pairs": 144,
+              "raw": 184,
+              "raw_shape": 197,
+              "shape": 197,
+              "win": 24
+            },
+            "rank_head": {
+              "complete": 32,
+              "consistent": 33,
+              "exact": 174,
+              "loss": 2,
+              "n": 288,
+              "pairs": 144,
+              "raw": 174,
+              "raw_shape": 185,
+              "shape": 185,
+              "win": 4
+            },
+            "rank_joint": {
+              "complete": 35,
+              "consistent": 36,
+              "exact": 176,
+              "loss": 1,
+              "n": 288,
+              "pairs": 144,
+              "raw": 176,
+              "raw_shape": 189,
+              "shape": 189,
+              "win": 5
+            }
+          },
+          "3263": {
+            "direct_head": {
+              "complete": 32,
+              "consistent": 32,
+              "exact": 174,
+              "loss": 0,
+              "n": 288,
+              "pairs": 144,
+              "raw": 174,
+              "raw_shape": 187,
+              "shape": 187,
+              "win": 0
+            },
+            "frequency_code": {
+              "complete": 25,
+              "consistent": 26,
+              "exact": 123,
+              "loss": 54,
+              "n": 288,
+              "pairs": 144,
+              "raw": 123,
+              "raw_shape": 150,
+              "shape": 150,
+              "win": 3
+            },
+            "frequency_head": {
+              "complete": 32,
+              "consistent": 32,
+              "exact": 172,
+              "loss": 4,
+              "n": 288,
+              "pairs": 144,
+              "raw": 172,
+              "raw_shape": 191,
+              "shape": 191,
+              "win": 2
+            },
+            "frequency_joint": {
+              "complete": 32,
+              "consistent": 32,
+              "exact": 170,
+              "loss": 5,
+              "n": 288,
+              "pairs": 144,
+              "raw": 170,
+              "raw_shape": 190,
+              "shape": 190,
+              "win": 1
+            },
+            "random_code": {
+              "complete": 22,
+              "consistent": 22,
+              "exact": 132,
+              "loss": 43,
+              "n": 288,
+              "pairs": 144,
+              "raw": 132,
+              "raw_shape": 147,
+              "shape": 147,
+              "win": 1
+            },
+            "random_head": {
+              "complete": 32,
+              "consistent": 32,
+              "exact": 171,
+              "loss": 4,
+              "n": 288,
+              "pairs": 144,
+              "raw": 171,
+              "raw_shape": 186,
+              "shape": 186,
+              "win": 1
+            },
+            "random_joint": {
+              "complete": 31,
+              "consistent": 31,
+              "exact": 171,
+              "loss": 5,
+              "n": 288,
+              "pairs": 144,
+              "raw": 171,
+              "raw_shape": 182,
+              "shape": 182,
+              "win": 2
+            },
+            "rank_code": {
+              "complete": 46,
+              "consistent": 48,
+              "exact": 179,
+              "loss": 18,
+              "n": 288,
+              "pairs": 144,
+              "raw": 179,
+              "raw_shape": 187,
+              "shape": 187,
+              "win": 23
+            },
+            "rank_head": {
+              "complete": 35,
+              "consistent": 35,
+              "exact": 176,
+              "loss": 3,
+              "n": 288,
+              "pairs": 144,
+              "raw": 176,
+              "raw_shape": 186,
+              "shape": 186,
+              "win": 5
+            },
+            "rank_joint": {
+              "complete": 36,
+              "consistent": 36,
+              "exact": 176,
+              "loss": 5,
+              "n": 288,
+              "pairs": 144,
+              "raw": 176,
+              "raw_shape": 186,
+              "shape": 186,
+              "win": 7
+            }
+          }
+        }
+      }
+    },
+    "rank-natural": {
+      "admission": {
+        "natural": false
+      },
+      "arms": [
+        "direct",
+        "rank",
+        "random",
+        "frequency"
+      ],
+      "data": "5f0332fab0e26a7f3c0a8e916eaede5a343e5bf459faa10183c5165c3db4c640",
+      "entry_sha": "f0bfe501e1810e1ddebd90a3f6b005304d4b208ed5938727302b536b10ea55a7",
+      "mode": "natural",
+      "note": "Primary rank_head vs direct, permuted and frequency permuted heads, +6 synthetic or +4 natural per seed. Joint/code secondary. No external evaluation. Repeated styles, folds and seeds are dependent.",
+      "route": "role_semantic_multitask",
+      "runs": 36,
+      "seeds": [
+        1709,
+        2027,
+        3263
+      ],
+      "source_sha": "afdc53fec437b256a2c6abc2133e0f7bc456e34f69468487f16091c4aa0ab982",
+      "torch": "2.8.0+cpu",
+      "totals": {
+        "natural": {
+          "1709": {
+            "direct_head": {
+              "exact": 82,
+              "loss": 0,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 83,
+              "raw": 72,
+              "raw_shape": 87,
+              "shape": 95,
+              "unchecked_illegal": 99,
+              "win": 0
+            },
+            "frequency_code": {
+              "exact": 67,
+              "loss": 30,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 68,
+              "raw": 62,
+              "raw_shape": 82,
+              "shape": 86,
+              "unchecked_illegal": 125,
+              "win": 15
+            },
+            "frequency_head": {
+              "exact": 80,
+              "loss": 12,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 80,
+              "raw": 68,
+              "raw_shape": 83,
+              "shape": 92,
+              "unchecked_illegal": 93,
+              "win": 10
+            },
+            "frequency_joint": {
+              "exact": 82,
+              "loss": 16,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 84,
+              "raw": 73,
+              "raw_shape": 95,
+              "shape": 100,
+              "unchecked_illegal": 101,
+              "win": 16
+            },
+            "random_code": {
+              "exact": 76,
+              "loss": 25,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 1,
+              "numeric": 77,
+              "raw": 58,
+              "raw_shape": 70,
+              "shape": 89,
+              "unchecked_illegal": 136,
+              "win": 19
+            },
+            "random_head": {
+              "exact": 84,
+              "loss": 9,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 84,
+              "raw": 77,
+              "raw_shape": 97,
+              "shape": 102,
+              "unchecked_illegal": 88,
+              "win": 11
+            },
+            "random_joint": {
+              "exact": 77,
+              "loss": 21,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 77,
+              "raw": 70,
+              "raw_shape": 87,
+              "shape": 92,
+              "unchecked_illegal": 88,
+              "win": 16
+            },
+            "rank_code": {
+              "exact": 87,
+              "loss": 26,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 93,
+              "raw": 70,
+              "raw_shape": 88,
+              "shape": 105,
+              "unchecked_illegal": 136,
+              "win": 31
+            },
+            "rank_head": {
+              "exact": 85,
+              "loss": 12,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 86,
+              "raw": 75,
+              "raw_shape": 89,
+              "shape": 99,
+              "unchecked_illegal": 88,
+              "win": 15
+            },
+            "rank_joint": {
+              "exact": 94,
+              "loss": 14,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 95,
+              "raw": 72,
+              "raw_shape": 89,
+              "shape": 112,
+              "unchecked_illegal": 117,
+              "win": 26
+            }
+          },
+          "2027": {
+            "direct_head": {
+              "exact": 89,
+              "loss": 0,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 92,
+              "raw": 83,
+              "raw_shape": 100,
+              "shape": 104,
+              "unchecked_illegal": 82,
+              "win": 0
+            },
+            "frequency_code": {
+              "exact": 78,
+              "loss": 28,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 1,
+              "numeric": 78,
+              "raw": 61,
+              "raw_shape": 85,
+              "shape": 93,
+              "unchecked_illegal": 116,
+              "win": 17
+            },
+            "frequency_head": {
+              "exact": 91,
+              "loss": 8,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 92,
+              "raw": 82,
+              "raw_shape": 97,
+              "shape": 104,
+              "unchecked_illegal": 78,
+              "win": 10
+            },
+            "frequency_joint": {
+              "exact": 88,
+              "loss": 19,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 88,
+              "raw": 77,
+              "raw_shape": 97,
+              "shape": 104,
+              "unchecked_illegal": 100,
+              "win": 18
+            },
+            "random_code": {
+              "exact": 69,
+              "loss": 34,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 70,
+              "raw": 55,
+              "raw_shape": 76,
+              "shape": 90,
+              "unchecked_illegal": 147,
+              "win": 14
+            },
+            "random_head": {
+              "exact": 89,
+              "loss": 12,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 90,
+              "raw": 76,
+              "raw_shape": 97,
+              "shape": 105,
+              "unchecked_illegal": 93,
+              "win": 12
+            },
+            "random_joint": {
+              "exact": 82,
+              "loss": 22,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 84,
+              "raw": 71,
+              "raw_shape": 93,
+              "shape": 98,
+              "unchecked_illegal": 98,
+              "win": 15
+            },
+            "rank_code": {
+              "exact": 80,
+              "loss": 32,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 88,
+              "raw": 65,
+              "raw_shape": 87,
+              "shape": 95,
+              "unchecked_illegal": 133,
+              "win": 23
+            },
+            "rank_head": {
+              "exact": 93,
+              "loss": 11,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 95,
+              "raw": 79,
+              "raw_shape": 99,
+              "shape": 108,
+              "unchecked_illegal": 88,
+              "win": 15
+            },
+            "rank_joint": {
+              "exact": 95,
+              "loss": 19,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 96,
+              "raw": 73,
+              "raw_shape": 91,
+              "shape": 109,
+              "unchecked_illegal": 113,
+              "win": 25
+            }
+          },
+          "3263": {
+            "direct_head": {
+              "exact": 86,
+              "loss": 0,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 87,
+              "raw": 82,
+              "raw_shape": 103,
+              "shape": 105,
+              "unchecked_illegal": 56,
+              "win": 0
+            },
+            "frequency_code": {
+              "exact": 68,
+              "loss": 31,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 69,
+              "raw": 63,
+              "raw_shape": 82,
+              "shape": 86,
+              "unchecked_illegal": 112,
+              "win": 13
+            },
+            "frequency_head": {
+              "exact": 92,
+              "loss": 6,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 93,
+              "raw": 87,
+              "raw_shape": 107,
+              "shape": 108,
+              "unchecked_illegal": 67,
+              "win": 12
+            },
+            "frequency_joint": {
+              "exact": 91,
+              "loss": 14,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 91,
+              "raw": 81,
+              "raw_shape": 102,
+              "shape": 112,
+              "unchecked_illegal": 82,
+              "win": 19
+            },
+            "random_code": {
+              "exact": 66,
+              "loss": 33,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 67,
+              "raw": 57,
+              "raw_shape": 74,
+              "shape": 79,
+              "unchecked_illegal": 132,
+              "win": 13
+            },
+            "random_head": {
+              "exact": 86,
+              "loss": 10,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 86,
+              "raw": 81,
+              "raw_shape": 99,
+              "shape": 100,
+              "unchecked_illegal": 65,
+              "win": 10
+            },
+            "random_joint": {
+              "exact": 75,
+              "loss": 26,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 78,
+              "raw": 70,
+              "raw_shape": 91,
+              "shape": 92,
+              "unchecked_illegal": 77,
+              "win": 15
+            },
+            "rank_code": {
+              "exact": 92,
+              "loss": 15,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 95,
+              "raw": 74,
+              "raw_shape": 96,
+              "shape": 111,
+              "unchecked_illegal": 121,
+              "win": 21
+            },
+            "rank_head": {
+              "exact": 88,
+              "loss": 6,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 88,
+              "raw": 84,
+              "raw_shape": 102,
+              "shape": 103,
+              "unchecked_illegal": 69,
+              "win": 8
+            },
+            "rank_joint": {
+              "exact": 91,
+              "loss": 9,
+              "n": 390,
+              "novel": 16,
+              "novel_exact": 0,
+              "numeric": 92,
+              "raw": 80,
+              "raw_shape": 102,
+              "shape": 111,
+              "unchecked_illegal": 95,
+              "win": 14
+            }
+          }
+        }
+      }
+    },
+    "study-data": {
+      "authored": 864,
+      "bounds": "No held data. Exact arithmetic and visible provenance are screening checks, not semantic verification. Authored synthetic is an explicit formal language. TRAIN is separately evaluated, no pooling or transfer claim.",
+      "filter": {
+        "conflicting_origin": 122,
+        "disconnected_trace": 26,
+        "duplicate_same": 1,
+        "multiple_nonvisible": 22,
+        "not_exactly_two_marked_binary": 3263,
+        "not_three_physical": 258,
+        "outside_constant_bank": 61,
+        "prior_reserve_excluded": 54,
+        "repeated_register": 7,
+        "reused_operand": 91,
+        "unsupported_literal": 3178
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "labels": 80,
+          "mode": "style",
+          "seen_label": 288,
+          "seen_shape": 288,
+          "shapes": 20,
+          "train": 576,
+          "val": 288
+        },
+        {
+          "fold": 0,
+          "labels": 54,
+          "mode": "composition",
+          "seen_label": 0,
+          "seen_shape": 0,
+          "shapes": 14,
+          "train": 432,
+          "val": 72
+        },
+        {
+          "fold": 1,
+          "labels": 71,
+          "mode": "composition",
+          "seen_label": 48,
+          "seen_shape": 48,
+          "shapes": 18,
+          "train": 432,
+          "val": 72
+        },
+        {
+          "fold": 2,
+          "labels": 68,
+          "mode": "composition",
+          "seen_label": 36,
+          "seen_shape": 36,
+          "shapes": 17,
+          "train": 432,
+          "val": 72
+        },
+        {
+          "fold": 3,
+          "labels": 56,
+          "mode": "composition",
+          "seen_label": 0,
+          "seen_shape": 0,
+          "shapes": 14,
+          "train": 432,
+          "val": 72
+        },
+        {
+          "fold": 0,
+          "labels": 53,
+          "mode": "natural",
+          "seen_label": 124,
+          "seen_shape": 133,
+          "shapes": 20,
+          "train": 257,
+          "val": 133
+        },
+        {
+          "fold": 1,
+          "labels": 56,
+          "mode": "natural",
+          "seen_label": 123,
+          "seen_shape": 127,
+          "shapes": 20,
+          "train": 263,
+          "val": 127
+        },
+        {
+          "fold": 2,
+          "labels": 57,
+          "mode": "natural",
+          "seen_label": 127,
+          "seen_shape": 130,
+          "shapes": 20,
+          "train": 260,
+          "val": 130
+        }
+      ],
+      "groups": 389,
+      "inputs": "5f0332fab0e26a7f3c0a8e916eaede5a343e5bf459faa10183c5165c3db4c640",
+      "official_subset": 390,
+      "route": "rank_training_inputs",
+      "source_sha": "0e3692b3b69d27b9750bf830177cec4b121bba4eed428d8bf18e73052d3b0059",
+      "upstream_sha": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+    },
+    "symbol-loss-cv": {
+      "admission": {
+        "action": false,
+        "rank": false
+      },
+      "controls": [
+        "detach",
+        "alternate",
+        "rank",
+        "frequency",
+        "action"
+      ],
+      "folds": [
+        {
+          "decisions": "1aeb4df2ac4e90eb7864692932154fbb847c46e6f48673b4a7c40bed6d2db017",
+          "per_seed": {
+            "action": [
+              53,
+              54,
+              53
+            ],
+            "alternate": [
+              52,
+              55,
+              51
+            ],
+            "detach": [
+              53,
+              55,
+              51
+            ],
+            "frequency": [
+              53,
+              56,
+              52
+            ],
+            "rank": [
+              52,
+              54,
+              50
+            ]
+          },
+          "scores": {
+            "action": {
+              "exact": 54,
+              "loss": 2,
+              "n": 134,
+              "numeric": 57,
+              "three_exact": 52,
+              "three_n": 129,
+              "win": 2
+            },
+            "alternate": {
+              "exact": 54,
+              "loss": 0,
+              "n": 134,
+              "numeric": 57,
+              "three_exact": 52,
+              "three_n": 129,
+              "win": 0
+            },
+            "detach": {
+              "exact": 56,
+              "n": 134,
+              "numeric": 58,
+              "three_exact": 54,
+              "three_n": 129
+            },
+            "frequency": {
+              "exact": 54,
+              "loss": 1,
+              "n": 134,
+              "numeric": 57,
+              "three_exact": 52,
+              "three_n": 129,
+              "win": 1
+            },
+            "rank": {
+              "exact": 54,
+              "loss": 1,
+              "n": 134,
+              "numeric": 57,
+              "three_exact": 52,
+              "three_n": 129,
+              "win": 1
+            }
+          }
+        },
+        {
+          "decisions": "42dbde3105a6f56838eb08886b7975788cc0b3b7dfe3ad0ff922059ea3aa8d4a",
+          "per_seed": {
+            "action": [
+              64,
+              65,
+              66
+            ],
+            "alternate": [
+              65,
+              65,
+              67
+            ],
+            "detach": [
+              64,
+              65,
+              63
+            ],
+            "frequency": [
+              64,
+              65,
+              65
+            ],
+            "rank": [
+              65,
+              65,
+              67
+            ]
+          },
+          "scores": {
+            "action": {
+              "exact": 65,
+              "loss": 1,
+              "n": 140,
+              "numeric": 66,
+              "three_exact": 63,
+              "three_n": 134,
+              "win": 1
+            },
+            "alternate": {
+              "exact": 65,
+              "loss": 0,
+              "n": 140,
+              "numeric": 66,
+              "three_exact": 63,
+              "three_n": 134,
+              "win": 0
+            },
+            "detach": {
+              "exact": 64,
+              "n": 140,
+              "numeric": 66,
+              "three_exact": 62,
+              "three_n": 134
+            },
+            "frequency": {
+              "exact": 64,
+              "loss": 1,
+              "n": 140,
+              "numeric": 65,
+              "three_exact": 62,
+              "three_n": 134,
+              "win": 0
+            },
+            "rank": {
+              "exact": 66,
+              "loss": 0,
+              "n": 140,
+              "numeric": 67,
+              "three_exact": 64,
+              "three_n": 134,
+              "win": 1
+            }
+          }
+        },
+        {
+          "decisions": "4cc6f7caee74ed67414da9c477702fe636204437a0b724b20b37bb1c501eb082",
+          "per_seed": {
+            "action": [
+              59,
+              64,
+              64
+            ],
+            "alternate": [
+              66,
+              64,
+              67
+            ],
+            "detach": [
+              63,
+              61,
+              62
+            ],
+            "frequency": [
+              66,
+              65,
+              64
+            ],
+            "rank": [
+              65,
+              64,
+              66
+            ]
+          },
+          "scores": {
+            "action": {
+              "exact": 66,
+              "loss": 0,
+              "n": 135,
+              "numeric": 66,
+              "three_exact": 64,
+              "three_n": 127,
+              "win": 0
+            },
+            "alternate": {
+              "exact": 66,
+              "loss": 0,
+              "n": 135,
+              "numeric": 66,
+              "three_exact": 64,
+              "three_n": 127,
+              "win": 0
+            },
+            "detach": {
+              "exact": 63,
+              "n": 135,
+              "numeric": 63,
+              "three_exact": 61,
+              "three_n": 127
+            },
+            "frequency": {
+              "exact": 68,
+              "loss": 0,
+              "n": 135,
+              "numeric": 68,
+              "three_exact": 66,
+              "three_n": 127,
+              "win": 2
+            },
+            "rank": {
+              "exact": 68,
+              "loss": 1,
+              "n": 135,
+              "numeric": 68,
+              "three_exact": 66,
+              "three_n": 127,
+              "win": 3
+            }
+          }
+        }
+      ],
+      "meta": {
+        "components": 594,
+        "edges": 3,
+        "max_group": 3
+      },
+      "route": "chart_symbol_marginal",
+      "scope": "TRAIN 409 reused grouped. Auxiliary 18 code symbols applied to 390 three-visible examples only, not at inference. Direct supervised action labels are specific source spelling; rank labels alias invariant. Win/loss vs alternate. No held data. +5 full functions, >=2 positive folds vs every other arm required.",
+      "seeds": [
+        713,
+        997,
+        1201
+      ],
+      "source_sha": "b0c5c4b2d06ba299de992d234f434d31665d98aaeb131c54d3462f40e563f73a",
+      "totals": {
+        "action": {
+          "exact": 185,
+          "loss": 3,
+          "n": 409,
+          "numeric": 189,
+          "three_exact": 179,
+          "three_n": 390,
+          "win": 3
+        },
+        "alternate": {
+          "exact": 185,
+          "loss": 0,
+          "n": 409,
+          "numeric": 189,
+          "three_exact": 179,
+          "three_n": 390,
+          "win": 0
+        },
+        "detach": {
+          "exact": 183,
+          "n": 409,
+          "numeric": 187,
+          "three_exact": 177,
+          "three_n": 390
+        },
+        "frequency": {
+          "exact": 186,
+          "loss": 2,
+          "n": 409,
+          "numeric": 190,
+          "three_exact": 180,
+          "three_n": 390,
+          "win": 3
+        },
+        "rank": {
+          "exact": 188,
+          "loss": 2,
+          "n": 409,
+          "numeric": 192,
+          "three_exact": 182,
+          "three_n": 390,
+          "win": 5
+        }
+      }
+    }
+  },
+  "route": "formal_actions_and_natural_comparators",
+  "scope": "TRAIN material only. Read TRAIN-EXPERIMENTS.md. Independent style challenge not included. No production change.",
+  "source_sha": "0f7298ade85fa9037c905f2d12c21b9df672586d13d250332bd69dd82c82ab4b",
+  "sources": {
+    "TRAIN-EXPERIMENTS.md": "eca9385ea9960d1795d8f9af2013414f17f6f8429e2c7f43d53db695d907b26c",
+    "d12xar_action_control.py": "fe838887b37be10a161d91f74dfb321e210397558bcfda688edc375c41c38495",
+    "d12xar_blind.py": "7c2550678a411132adaac7085d3816134fe879d7fecbf10b170353e32d905e3b",
+    "d12xar_chart_check_v2.py": "889c0c9fb2c9f84de9b225cfa6bdc3043f580222e02ed90cb20a667d62108167",
+    "d12xar_clause_audit.py": "c777fd98156a2ddc35275ee933132d7da16d47aa4d03f8c95c5469f4175f1151",
+    "d12xar_rank_learn.py": "afdc53fec437b256a2c6abc2133e0f7bc456e34f69468487f16091c4aa0ab982",
+    "d12xar_sentence_control.py": "bd2c379bd54f7cf9955d8cdbadadc69d42a0b6f6f30e4548af39fc81ad45a0d7",
+    "d12xar_study_data.py": "0e3692b3b69d27b9750bf830177cec4b121bba4eed428d8bf18e73052d3b0059",
+    "d12xar_symbol_loss.py": "b0c5c4b2d06ba299de992d234f434d31665d98aaeb131c54d3462f40e563f73a",
+    "d12xar_train_public.py": "0f7298ade85fa9037c905f2d12c21b9df672586d13d250332bd69dd82c82ab4b"
+  },
+  "structure": {
+    "controls": {
+      "different": 6,
+      "guard_unchanged": 6,
+      "symmetric_collisions": 6
+    },
+    "dev_pin": "5ba9988ada61d252a82f40dbb16e049457af5e7fd438240b14a3b7cc0fc9e99c",
+    "high_level": "Purely formal intervention and matched temporal counterexamples.",
+    "paired": 576,
+    "pairs": "cdc6d25d933c8e6efc7e2954bb652a3ceb7fe62ab1c62198fa80f8a4fefacec3",
+    "prospective": 288,
+    "syntax": 864,
+    "training_pin": "87b6950d5d7e3420e8147d9877d8f671e628454e0d5d4abe60280f8736517cc4"
+  }
+}
