@@ -1,0 +1,572 @@
+{
+  "files": {
+    "d12a_broad_package.py": "dcca154d52d8d9b906c79317493ed69075aec40b61bbdda8a788c73dbeeea087",
+    "d12a_fused_cpu.py": "97c72dab0c714bb7b7ff2b7118aa98c643f3c3196b6fd6619d3a3af39d7eb402",
+    "d12a_microbatch.py": "989abbfbc2bc5d307af9c32e572b90084a461916b10f9bdc03f064d4076acc9c",
+    "d12a_microbatch_check.py": "b54465af6685554e952308aeb68a9548a38b2226e8f54e933059d263145ac807",
+    "d12a_mixed_cpu.py": "5837d377fc19c0e24cbf6c3e652714739dec17849669468e3bd002da486252df",
+    "d12a_plain_integer.py": "3893854876a78c18b6f8c3d9d1ab89dee4b43da0b5cea368ca04233f393dc50a",
+    "d12a_plain_regression.py": "260cdd374d87cf32d94ce3480983c60eee9cb3282e3e8de855067956316aa537",
+    "d12a_portable_fit.py": "3eb402f9e2828b9b272ce743cd43dec9bd6eb50851120a0a0230544bd4d9d8b8",
+    "d12a_projection_runtime.py": "5cd317addd9babd78139d5bb4d9f99889324ed50955eefd57e218618ba387949",
+    "d12a_runtime.py": "7ca8bc3fc1c62b7675f7b463be216a2fdb7b7f93ff3c9977838fd56b0f200e2e",
+    "d12s_integer_plan_classes.py": "6c6aa408855bafe1b484ba3170b45369283080ce3db56bad147de2fed8656e2a",
+    "d12s_integer_plan_extended.py": "be015a08418bc5d58ea29c423e15a0bb3fd293555732177676081e53df47110a"
+  },
+  "inputs": "https://github.com/openai/grade-school-math/tree/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data",
+  "method": "Combine model and direction on batched matrices. Reverse each unpadded prefix separately, discard padded recurrent outputs before all readouts. Strict parser and exact signed two-instruction execution. Dispatch after parsing to single fused for B=1, mixed for B=2..8 and packed for B=9..128. Optional nonnegative_final only with caller domain support.",
+  "paired_primary": {
+    "admitted": true,
+    "elapsed": 130.6826864379982,
+    "note": "Signed path, one CPU thread, five models. Three-way rotating order. Each size uses maximum complete groups among 719 strict eligible inputs, no artificial padding to fill the final call. Times include raw guard, model and arithmetic decoding. Stress includes all raw records including rejected prompts, not part of timing.",
+    "records": {
+      "2": {
+        "cpu_ms": {
+          "auto": {
+            "calls": 359,
+            "maximum": 47.992348,
+            "median": 4.51159,
+            "p95": 7.789080699999997,
+            "p99": 12.595520180000007,
+            "sum_ms": 1844.5037000000002
+          },
+          "packed": {
+            "calls": 359,
+            "maximum": 104.17693299999999,
+            "median": 14.637386,
+            "p95": 22.876311699999995,
+            "p99": 30.33491316000005,
+            "sum_ms": 5675.915404
+          },
+          "single": {
+            "calls": 359,
+            "maximum": 50.103263,
+            "median": 5.5593449999999995,
+            "p95": 8.861481699999997,
+            "p99": 12.66340902000005,
+            "sum_ms": 2156.6730399999997
+          }
+        },
+        "cpu_vs_better": 1.1692430001631333,
+        "disagreements": {
+          "auto": 0,
+          "packed": 0,
+          "single": 0
+        },
+        "eligible": 718,
+        "wall_ms": {
+          "auto": {
+            "calls": 359,
+            "maximum": 47.995467999999995,
+            "median": 4.513485,
+            "p95": 7.791150899999997,
+            "p99": 12.597628420000007,
+            "sum_ms": 1845.2861329999998
+          },
+          "packed": {
+            "calls": 359,
+            "maximum": 104.18013099999999,
+            "median": 14.639334,
+            "p95": 22.879146099999996,
+            "p99": 30.337591520000053,
+            "sum_ms": 5677.184305999999
+          },
+          "single": {
+            "calls": 359,
+            "maximum": 50.106092999999994,
+            "median": 5.561717,
+            "p95": 8.871611799999998,
+            "p99": 12.66602976000005,
+            "sum_ms": 2157.4982609999997
+          }
+        },
+        "wall_vs_better": 1.1691944259573537
+      },
+      "4": {
+        "cpu_ms": {
+          "auto": {
+            "calls": 179,
+            "maximum": 34.601182,
+            "median": 7.610532,
+            "p95": 13.2708671,
+            "p99": 18.896823599999994,
+            "sum_ms": 1504.0467409999999
+          },
+          "packed": {
+            "calls": 179,
+            "maximum": 35.615989,
+            "median": 19.444936,
+            "p95": 27.412665099999998,
+            "p99": 32.58879311999999,
+            "sum_ms": 3613.267218
+          },
+          "single": {
+            "calls": 179,
+            "maximum": 20.457279,
+            "median": 10.906576,
+            "p95": 16.350371899999995,
+            "p99": 18.71405866,
+            "sum_ms": 2058.017043
+          }
+        },
+        "cpu_vs_better": 1.368319871250597,
+        "disagreements": {
+          "auto": 0,
+          "packed": 0,
+          "single": 0
+        },
+        "eligible": 716,
+        "wall_ms": {
+          "auto": {
+            "calls": 179,
+            "maximum": 34.604006999999996,
+            "median": 7.6132349999999995,
+            "p95": 13.2745771,
+            "p99": 18.90653439999999,
+            "sum_ms": 1504.4954979999998
+          },
+          "packed": {
+            "calls": 179,
+            "maximum": 35.619717,
+            "median": 19.447530999999998,
+            "p95": 27.4165938,
+            "p99": 32.592462219999994,
+            "sum_ms": 3613.777935
+          },
+          "single": {
+            "calls": 179,
+            "maximum": 20.461,
+            "median": 10.908957,
+            "p95": 16.353562199999995,
+            "p99": 18.717383059999996,
+            "sum_ms": 2058.479333
+          }
+        },
+        "wall_vs_better": 1.368219004800239
+      },
+      "8": {
+        "cpu_ms": {
+          "auto": {
+            "calls": 89,
+            "maximum": 33.832051,
+            "median": 15.201804,
+            "p95": 23.2959744,
+            "p99": 29.296889160000024,
+            "sum_ms": 1406.053698
+          },
+          "packed": {
+            "calls": 89,
+            "maximum": 46.330731,
+            "median": 27.053373999999998,
+            "p95": 39.20552379999999,
+            "p99": 44.25838204000001,
+            "sum_ms": 2483.237898
+          },
+          "single": {
+            "calls": 89,
+            "maximum": 42.214231999999996,
+            "median": 21.580617,
+            "p95": 29.448217999999983,
+            "p99": 35.61757072000003,
+            "sum_ms": 2004.3092709999996
+          }
+        },
+        "cpu_vs_better": 1.425485579854433,
+        "disagreements": {
+          "auto": 0,
+          "packed": 0,
+          "single": 0
+        },
+        "eligible": 712,
+        "wall_ms": {
+          "auto": {
+            "calls": 89,
+            "maximum": 33.834475999999995,
+            "median": 15.203935,
+            "p95": 23.300293999999997,
+            "p99": 29.29969960000002,
+            "sum_ms": 1406.310139
+          },
+          "packed": {
+            "calls": 89,
+            "maximum": 46.335803999999996,
+            "median": 27.055835,
+            "p95": 39.20878339999999,
+            "p99": 44.26121456000001,
+            "sum_ms": 2483.5348719999997
+          },
+          "single": {
+            "calls": 89,
+            "maximum": 42.229054999999995,
+            "median": 21.583721,
+            "p95": 29.451482599999984,
+            "p99": 35.622924040000036,
+            "sum_ms": 2004.5785959999998
+          }
+        },
+        "wall_vs_better": 1.425417154017973
+      }
+    },
+    "route": "warm_cpu_microbatch",
+    "rule": "Require 1.15x against faster of packed and serial fused total at 2,4,8; no view disagreements; maximum logit error <0.001.",
+    "sources": {
+      "d12a_microbatch.py": "989abbfbc2bc5d307af9c32e572b90084a461916b10f9bdc03f064d4076acc9c",
+      "d12a_microbatch_check.py": "b54465af6685554e952308aeb68a9548a38b2226e8f54e933059d263145ac807",
+      "d12a_mixed_cpu.py": "5837d377fc19c0e24cbf6c3e652714739dec17849669468e3bd002da486252df"
+    },
+    "stress": {
+      "decision_changes": 0,
+      "decision_views": 8628,
+      "max_logit_error": 1.9073486328125e-05,
+      "raw_payload_changes": 0,
+      "raw_views": 18466
+    }
+  },
+  "paired_repeat": {
+    "admitted": true,
+    "elapsed": 31.1358534280007,
+    "note": "Signed path, one CPU thread, five models. Three-way rotating order. Each size uses maximum complete groups among 719 strict eligible inputs, no artificial padding to fill the final call. Times include raw guard, model and arithmetic decoding. Stress includes all raw records including rejected prompts, not part of timing.",
+    "peak_process_rss_kib": 303752,
+    "records": {
+      "2": {
+        "cpu_ms": {
+          "auto": {
+            "calls": 359,
+            "maximum": 39.465236,
+            "median": 4.763684,
+            "p95": 8.770604399999995,
+            "p99": 11.429664020000006,
+            "sum_ms": 1896.2239
+          },
+          "packed": {
+            "calls": 359,
+            "maximum": 96.61619499999999,
+            "median": 15.727694999999999,
+            "p95": 23.727534999999996,
+            "p99": 31.3102693,
+            "sum_ms": 5989.859423
+          },
+          "single": {
+            "calls": 359,
+            "maximum": 15.571543,
+            "median": 5.787665,
+            "p95": 8.767915199999997,
+            "p99": 12.798582420000008,
+            "sum_ms": 2199.5892809999996
+          }
+        },
+        "cpu_vs_better": 1.1599839454612928,
+        "disagreements": {
+          "auto": 0,
+          "packed": 0,
+          "single": 0
+        },
+        "eligible": 718,
+        "wall_ms": {
+          "auto": {
+            "calls": 359,
+            "maximum": 39.467275,
+            "median": 4.770236,
+            "p95": 8.772361599999995,
+            "p99": 11.432242060000005,
+            "sum_ms": 1897.634554
+          },
+          "packed": {
+            "calls": 359,
+            "maximum": 96.619396,
+            "median": 15.730412999999999,
+            "p95": 23.864286399999997,
+            "p99": 31.68250912000001,
+            "sum_ms": 5998.773857
+          },
+          "single": {
+            "calls": 359,
+            "maximum": 15.834869,
+            "median": 5.790426,
+            "p95": 8.770101399999998,
+            "p99": 12.811437440000006,
+            "sum_ms": 2200.90916
+          }
+        },
+        "wall_vs_better": 1.1598171815330467
+      },
+      "4": {
+        "cpu_ms": {
+          "auto": {
+            "calls": 179,
+            "maximum": 22.978793,
+            "median": 7.920342,
+            "p95": 12.556485799999999,
+            "p99": 14.57438006,
+            "sum_ms": 1488.504539
+          },
+          "packed": {
+            "calls": 179,
+            "maximum": 47.098982,
+            "median": 19.648889,
+            "p95": 26.853917899999995,
+            "p99": 32.90209589999999,
+            "sum_ms": 3624.9216610000003
+          },
+          "single": {
+            "calls": 179,
+            "maximum": 34.317884,
+            "median": 11.041246,
+            "p95": 14.865245799999999,
+            "p99": 25.651281939999986,
+            "sum_ms": 2073.83879
+          }
+        },
+        "cpu_vs_better": 1.3932364569027358,
+        "disagreements": {
+          "auto": 0,
+          "packed": 0,
+          "single": 0
+        },
+        "eligible": 716,
+        "wall_ms": {
+          "auto": {
+            "calls": 179,
+            "maximum": 22.981806,
+            "median": 7.92251,
+            "p95": 12.580745199999997,
+            "p99": 14.5768829,
+            "sum_ms": 1490.1224149999998
+          },
+          "packed": {
+            "calls": 179,
+            "maximum": 47.101205,
+            "median": 19.650648999999998,
+            "p95": 26.856707499999995,
+            "p99": 32.90530187999999,
+            "sum_ms": 3627.121637
+          },
+          "single": {
+            "calls": 179,
+            "maximum": 36.142900999999995,
+            "median": 11.043579,
+            "p95": 14.867399299999999,
+            "p99": 27.06442563999999,
+            "sum_ms": 2080.4465849999997
+          }
+        },
+        "wall_vs_better": 1.3961581706694883
+      },
+      "8": {
+        "cpu_ms": {
+          "auto": {
+            "calls": 89,
+            "maximum": 82.596025,
+            "median": 15.347541,
+            "p95": 21.496305999999997,
+            "p99": 39.57223276000022,
+            "sum_ms": 1464.341796
+          },
+          "packed": {
+            "calls": 89,
+            "maximum": 39.688733,
+            "median": 27.401151,
+            "p95": 35.0435558,
+            "p99": 39.161415,
+            "sum_ms": 2461.6103789999997
+          },
+          "single": {
+            "calls": 89,
+            "maximum": 77.73077599999999,
+            "median": 21.949804999999998,
+            "p95": 26.581615799999998,
+            "p99": 37.913779440000205,
+            "sum_ms": 2023.46264
+          }
+        },
+        "cpu_vs_better": 1.3818240014232306,
+        "disagreements": {
+          "auto": 0,
+          "packed": 0,
+          "single": 0
+        },
+        "eligible": 712,
+        "wall_ms": {
+          "auto": {
+            "calls": 89,
+            "maximum": 88.924815,
+            "median": 15.350909,
+            "p95": 21.49916,
+            "p99": 40.34181460000025,
+            "sum_ms": 1472.640331
+          },
+          "packed": {
+            "calls": 89,
+            "maximum": 39.691438,
+            "median": 27.416307999999997,
+            "p95": 35.0465844,
+            "p99": 39.20234104,
+            "sum_ms": 2464.299341
+          },
+          "single": {
+            "calls": 89,
+            "maximum": 77.767488,
+            "median": 21.994289,
+            "p95": 26.5847342,
+            "p99": 37.92023264000021,
+            "sum_ms": 2024.7115059999999
+          }
+        },
+        "wall_vs_better": 1.374885274685581
+      }
+    },
+    "route": "warm_cpu_microbatch",
+    "stress": {},
+    "stress_secondary": {
+      "changed": 0,
+      "max_logit_error": 1.71661376953125e-05,
+      "views": 3360
+    }
+  },
+  "qualification": "Timings in milliseconds on complete same-size groups of strict admitted cases. Includes parse, forecast and arithmetic. Compare total against faster of original packed and previously fused single-item serial serving. Not every group or tail improves. Absolute times depend on contention. Secondary memory is whole-process peak including model preparation, not incremental usage. The extra secondary stress test sampled length extremes, repeated and mixed rows from the same public set. The 18,466, 8,628 and 3,360 parity comparisons are repeated views, not independent questions. Score remains a research candidate only. No claim of accuracy improvement.",
+  "receipts": {
+    "d12a-mixed-full.json": "b769c6222523b7ef84b140929ca948a60c81941a5b33ed64ea9e15886c3df55a",
+    "d12a-mixed-pre.json": "46a513f6be323ccfd45fa905d88557a51ca2a18167dc6441ceee7dc0c182b29f",
+    "d12a-mixed-repeat.json": "002d425f566dbe690df692d29a43332f95cc81620bcecd1f09913485415b3dbe"
+  },
+  "reproduce": [
+    "Use the five seed archives from the projection report in numerical seed order.",
+    "python d12a_microbatch_check.py --model s37.npz SHA37 --model s83.npz SHA83 --model s109.npz SHA109 --model s139.npz SHA139 --model s173.npz SHA173 --test test.jsonl --full",
+    "For an independent warm timing run, omit --full. Construct d12a_microbatch.Service(models); predict([prompt1,prompt2]) returns a list in original order. Keep the models immutable."
+  ],
+  "runtime": {
+    "cpu_threads": 1,
+    "numpy": "2.5.5",
+    "python": "3.12",
+    "torch": "2.8.0+cpu"
+  },
+  "screening": {
+    "admitted": true,
+    "eligible_batches": [
+      "2",
+      "4",
+      "8"
+    ],
+    "note": "Five networks on random TRAIN prompts, per-row reversed lengths, interleaved timing after 2 warmups. Speed is logits including tensorization, excludes parsing and decoding. Require >=20% CPU and wall speed with zero observed policy changes at two batch sizes before end-to-end testing.",
+    "route": "mixed_serving_screen",
+    "sha": "5837d377fc19c0e24cbf6c3e652714739dec17849669468e3bd002da486252df",
+    "stats": {
+      "16": {
+        "base": {
+          "mean_ms": 30.654892583333332,
+          "p50_ms": 28.7234745,
+          "p90_ms": 37.7550637,
+          "total_ms": 367.85871099999997
+        },
+        "changed": 0,
+        "cpu_ratio": 1.1756439388046327,
+        "decisions": 896,
+        "mixed": {
+          "mean_ms": 26.07498033333333,
+          "p50_ms": 24.205554999999997,
+          "p90_ms": 33.128726,
+          "total_ms": 312.89976399999995
+        },
+        "peak": 1.9073486328125e-05,
+        "wall_ratio": 1.175630263299348
+      },
+      "2": {
+        "base": {
+          "mean_ms": 12.689451499999999,
+          "p50_ms": 12.7696885,
+          "p90_ms": 14.0923354,
+          "total_ms": 152.273418
+        },
+        "changed": 0,
+        "cpu_ratio": 3.5735591378376035,
+        "decisions": 112,
+        "mixed": {
+          "mean_ms": 3.5509280833333325,
+          "p50_ms": 3.5378039999999995,
+          "p90_ms": 4.1895288,
+          "total_ms": 42.61113699999999
+        },
+        "peak": 1.52587890625e-05,
+        "wall_ratio": 3.572920373412127
+      },
+      "32": {
+        "base": {
+          "mean_ms": 45.41153699999999,
+          "p50_ms": 44.319504499999994,
+          "p90_ms": 50.4860869,
+          "total_ms": 544.9384439999999
+        },
+        "changed": 0,
+        "cpu_ratio": 0.7803054008704579,
+        "decisions": 1792,
+        "mixed": {
+          "mean_ms": 58.19713275,
+          "p50_ms": 57.328106500000004,
+          "p90_ms": 71.3193058,
+          "total_ms": 698.365593
+        },
+        "peak": 1.9073486328125e-05,
+        "wall_ratio": 0.7803791068291094
+      },
+      "4": {
+        "base": {
+          "mean_ms": 14.393376666666667,
+          "p50_ms": 13.441095,
+          "p90_ms": 18.1022841,
+          "total_ms": 172.72052
+        },
+        "changed": 0,
+        "cpu_ratio": 2.7899884364114818,
+        "decisions": 224,
+        "mixed": {
+          "mean_ms": 5.15893775,
+          "p50_ms": 4.79114,
+          "p90_ms": 7.1003286,
+          "total_ms": 61.907253
+        },
+        "peak": 1.52587890625e-05,
+        "wall_ratio": 2.7897584267862783
+      },
+      "64": {
+        "base": {
+          "mean_ms": 74.06479808333333,
+          "p50_ms": 72.810769,
+          "p90_ms": 79.1191987,
+          "total_ms": 888.777577
+        },
+        "changed": 0,
+        "cpu_ratio": 0.5483583616077824,
+        "decisions": 3584,
+        "mixed": {
+          "mean_ms": 135.0664150833333,
+          "p50_ms": 122.45280199999999,
+          "p90_ms": 142.4501455,
+          "total_ms": 1620.7969809999997
+        },
+        "peak": 1.9073486328125e-05,
+        "wall_ratio": 0.548385290779542
+      },
+      "8": {
+        "base": {
+          "mean_ms": 20.48988316666667,
+          "p50_ms": 19.1721005,
+          "p90_ms": 25.243641,
+          "total_ms": 245.878598
+        },
+        "changed": 0,
+        "cpu_ratio": 1.8058696400728078,
+        "decisions": 448,
+        "mixed": {
+          "mean_ms": 11.346269249999999,
+          "p50_ms": 11.322699,
+          "p90_ms": 14.542931099999999,
+          "total_ms": 136.155231
+        },
+        "peak": 1.52587890625e-05,
+        "wall_ratio": 1.8056122634841851
+      }
+    }
+  },
+  "status": "Experimental opt-in CPU serving path, mean_domain, one thread, 5 frozen FP32 models (37,83,109,139,173). No changed parameters, training policy or measured decisions. Not bitwise identical or a guarantee on new prompts.",
+  "title": "VM-Math | Per-row reversal and masked readouts in a batched bidirectional GRU"
+}
