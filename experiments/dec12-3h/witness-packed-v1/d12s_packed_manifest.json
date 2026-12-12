@@ -1,0 +1,28 @@
+{
+  "entrypoint": "python -B d12s_packed_cli.py --domain shared-witness --input REQUEST.json",
+  "modules": [
+    "d12s_witness_optin.py",
+    "d12s_vm_math_optin.py",
+    "d12s_packed_dp.py",
+    "d12s_packed_cli.py",
+    "d12s_packed_selftest.py"
+  ],
+  "fixtures": [
+    "d12s_tie_regression.json",
+    "d12s_repro_expected.json"
+  ],
+  "sha256": {
+    "d12s_witness_optin.py": "ed8d5b08b4365ba3c6f6ba314063b25a25e3e3b621cf06cd61ed0557c07ac44c",
+    "d12s_vm_math_optin.py": "0ecb997492ec4c4df0ed9536b60810738ab80776652ddaa35e6738fb024a95e2",
+    "d12s_packed_dp.py": "dd87ad8f7bc399e4b2cf6e8f1459dc107fe57689f4155701d56eee2c30b99509",
+    "d12s_packed_cli.py": "cc719cb31069410bff339d934e0394586a3cd15689e4edf0a4e2f66570ba4f09",
+    "d12s_packed_selftest.py": "3d1e4956feab5a820c87c01d0ee35f4c507403db293da4c22756fdd2b2302a7d",
+    "d12s_tie_regression.json": "12c9b609dd78f40f3d4f2eb6111698ad08c2b92792510afabd2e09643953106c",
+    "d12s_repro_expected.json": "65bab77defcb79ccea1b4c462c9dcceae28c430be8ef9e14b538f4db40089e93"
+  },
+  "dependencies": "Python standard library only; no pip packages, model weights, paid API, network, or original repository required",
+  "default_deployment": "unchanged; this entrypoint explicitly opts in",
+  "math_scope": "ternary board, explicit interval/nonconvex count domains, nonnegative weighted shared-column AND groups",
+  "budget_scope": "per-stage enumeration budgets, not a global wall-clock/RAM hard limit; unknown never means infeasible",
+  "proof_scope": "existing independent interval laminar-flow optimality/mincut certificates unchanged; nonconvex/crossing proof backend unsupported"
+}

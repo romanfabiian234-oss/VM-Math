@@ -1,0 +1,72 @@
+{
+  "case_sha256": "57ddcda1baec56a24ac33a1883a7fce0922c02c1c1e5207607d995685cb3119e",
+  "comparisons": {
+    "historical_vs_packed": {
+      "aggregate_case_bootstrap95": [
+        2.3615156158903683,
+        3.7843516059665294
+      ],
+      "aggregate_speedup": 3.4577531938197406,
+      "faster_cases": 571,
+      "median_paired_speedup": 1.6213725917102844
+    },
+    "stable_vs_packed": {
+      "aggregate_case_bootstrap95": [
+        1.8062226260268508,
+        3.41523763168164
+      ],
+      "aggregate_speedup": 3.108243515537795,
+      "faster_cases": 391,
+      "median_paired_speedup": 1.044098558013383
+    }
+  },
+  "counts": {
+    "historical_exact_count_dp": 99,
+    "historical_fixed_cell_laminar_flow": 1425,
+    "historical_single_group_bounds_match": 261,
+    "historical_single_group_flow": 15,
+    "identical_answer_cases": 600,
+    "packed_domain_dp": 909,
+    "packed_fast_bounds_match": 210,
+    "packed_fast_fold": 660,
+    "packed_fast_singleton": 9,
+    "packed_legacy_tie_certificate": 12,
+    "stable_domain_dp": 909,
+    "stable_fast_bounds_match": 210,
+    "stable_fast_fold": 660,
+    "stable_fast_singleton": 9,
+    "stable_legacy_tie_certificate": 12
+  },
+  "cpu_s": 53.260582367000005,
+  "latency": {
+    "historical": {
+      "median_s": 0.0008043945,
+      "observed_max_s": 3.470484806,
+      "p95_s": 0.005758251,
+      "p99_s": 0.09750158
+    },
+    "packed": {
+      "median_s": 0.0003808505,
+      "observed_max_s": 0.84414858,
+      "p95_s": 0.003994042,
+      "p99_s": 0.021641277
+    },
+    "stable": {
+      "median_s": 0.0004360175,
+      "observed_max_s": 3.132083793,
+      "p95_s": 0.004439052,
+      "p99_s": 0.053660816
+    }
+  },
+  "peak_rss_kib": 21980,
+  "repeats": 3,
+  "route": "paired_packed_dp_public_serving",
+  "scope": "Frozen carry-free packing, unchanged default gated routing, fresh seed before measurement. Identical synthetic typed inputs; randomized route order, median repeated CPU percase. Bootstrap is descriptive case-level uncertainty. Observed p99/max are samples, not hard bounds. No neural accuracy/model-size claim.",
+  "seed": 120502,
+  "totals_cpu_s": {
+    "historical": 7.874274012,
+    "packed": 2.277280526,
+    "stable": 7.078342428
+  },
+  "wall_s": 53.3035671710968
+}

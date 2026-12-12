@@ -1,0 +1,72 @@
+{
+  "case_sha256": "40d64486aa05be06303a2aa9a47d16c49dfcd3c4c6e8795aad47e4ec1a2ee163",
+  "comparisons": {
+    "historical_vs_packed": {
+      "aggregate_case_bootstrap95": [
+        2.3526640949621065,
+        3.477752507833413
+      ],
+      "aggregate_speedup": 3.1196188989537936,
+      "faster_cases": 577,
+      "median_paired_speedup": 1.6582764619538533
+    },
+    "stable_vs_packed": {
+      "aggregate_case_bootstrap95": [
+        1.8781153541659188,
+        3.1507086753849207
+      ],
+      "aggregate_speedup": 2.774176995573244,
+      "faster_cases": 374,
+      "median_paired_speedup": 1.0264504873053037
+    }
+  },
+  "counts": {
+    "historical_exact_count_dp": 84,
+    "historical_fixed_cell_laminar_flow": 1347,
+    "historical_single_group_bounds_match": 333,
+    "historical_single_group_flow": 36,
+    "identical_answer_cases": 600,
+    "packed_domain_dp": 876,
+    "packed_fast_bounds_match": 285,
+    "packed_fast_fold": 615,
+    "packed_fast_singleton": 21,
+    "packed_legacy_tie_certificate": 3,
+    "stable_domain_dp": 876,
+    "stable_fast_bounds_match": 285,
+    "stable_fast_fold": 615,
+    "stable_fast_singleton": 21,
+    "stable_legacy_tie_certificate": 3
+  },
+  "cpu_s": 34.157486958,
+  "latency": {
+    "historical": {
+      "median_s": 0.0008194669999999999,
+      "observed_max_s": 1.617874136,
+      "p95_s": 0.005408441,
+      "p99_s": 0.102135501
+    },
+    "packed": {
+      "median_s": 0.00039824649999999995,
+      "observed_max_s": 0.428579191,
+      "p95_s": 0.003575719,
+      "p99_s": 0.036379103
+    },
+    "stable": {
+      "median_s": 0.000452472,
+      "observed_max_s": 1.546876006,
+      "p95_s": 0.00348816,
+      "p99_s": 0.095046514
+    }
+  },
+  "peak_rss_kib": 20652,
+  "repeats": 3,
+  "route": "paired_packed_dp_public_serving",
+  "scope": "Frozen carry-free packing, unchanged default gated routing, fresh seed before measurement. Identical synthetic typed inputs; randomized route order, median repeated CPU percase. Bootstrap is descriptive case-level uncertainty. Observed p99/max are samples, not hard bounds. No neural accuracy/model-size claim.",
+  "seed": 120501,
+  "totals_cpu_s": {
+    "historical": 5.059562328,
+    "packed": 1.621852698,
+    "stable": 4.499306445
+  },
+  "wall_s": 34.167641401290894
+}
