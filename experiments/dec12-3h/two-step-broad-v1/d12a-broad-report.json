@@ -1,0 +1,1592 @@
+{
+  "decision": "Higher raw numeric counts vs previous narrower diagnostic, not evidence of greater open-ended reasoning. No significant domain-vs-trace win. Lexical atom policy beats learned atom predictor on average. Neither ensemble got a physical case on the sealed panel. Do not promote.",
+  "files": {
+    "d12a_broad_package.py": "dcca154d52d8d9b906c79317493ed69075aec40b61bbdda8a788c73dbeeea087",
+    "d12a_portable_fit.py": "3eb402f9e2828b9b272ce743cd43dec9bd6eb50851120a0a0230544bd4d9d8b8",
+    "d12a_runtime.py": "7ca8bc3fc1c62b7675f7b463be216a2fdb7b7f93ff3c9977838fd56b0f200e2e",
+    "d12s_integer_plan_classes.py": "6c6aa408855bafe1b484ba3170b45369283080ce3db56bad147de2fed8656e2a",
+    "d12s_integer_plan_extended.py": "be015a08418bc5d58ea29c423e15a0bb3fd293555732177676081e53df47110a"
+  },
+  "gsm8k": {
+    "abstentions": 567,
+    "by_arm": {
+      "mean_domain": {
+        "lexical": {
+          "correct": [
+            56,
+            48,
+            46,
+            52,
+            57
+          ],
+          "correct_outside_reference": [
+            21,
+            21,
+            19,
+            19,
+            20
+          ],
+          "correct_two": [
+            19,
+            14,
+            16,
+            21,
+            17
+          ],
+          "verified": {
+            "all": {
+              "answer": [
+                35,
+                27,
+                27,
+                33,
+                37
+              ],
+              "coincidence": [
+                1,
+                1,
+                0,
+                3,
+                3
+              ],
+              "free_universal": [
+                27,
+                22,
+                27,
+                24,
+                27
+              ],
+              "universal": [
+                34,
+                26,
+                27,
+                30,
+                34
+              ]
+            },
+            "physical": {
+              "answer": [
+                24,
+                21,
+                20,
+                22,
+                27
+              ],
+              "coincidence": [
+                0,
+                1,
+                0,
+                2,
+                2
+              ],
+              "free_universal": [
+                18,
+                16,
+                20,
+                19,
+                20
+              ],
+              "universal": [
+                24,
+                20,
+                20,
+                20,
+                25
+              ]
+            },
+            "virtual": {
+              "answer": [
+                11,
+                6,
+                7,
+                11,
+                10
+              ],
+              "coincidence": [
+                1,
+                0,
+                0,
+                1,
+                1
+              ],
+              "free_universal": [
+                9,
+                6,
+                7,
+                5,
+                7
+              ],
+              "universal": [
+                10,
+                6,
+                7,
+                10,
+                9
+              ]
+            }
+          }
+        },
+        "neural": {
+          "correct": [
+            51,
+            42,
+            42,
+            48,
+            50
+          ],
+          "correct_outside_reference": [
+            21,
+            19,
+            17,
+            19,
+            18
+          ],
+          "correct_two": [
+            14,
+            8,
+            12,
+            17,
+            10
+          ],
+          "verified": {
+            "all": {
+              "answer": [
+                30,
+                23,
+                25,
+                29,
+                32
+              ],
+              "coincidence": [
+                1,
+                1,
+                0,
+                3,
+                3
+              ],
+              "free_universal": [
+                22,
+                18,
+                25,
+                22,
+                22
+              ],
+              "universal": [
+                29,
+                22,
+                25,
+                26,
+                29
+              ]
+            },
+            "physical": {
+              "answer": [
+                24,
+                21,
+                20,
+                22,
+                27
+              ],
+              "coincidence": [
+                0,
+                1,
+                0,
+                2,
+                2
+              ],
+              "free_universal": [
+                18,
+                16,
+                20,
+                19,
+                20
+              ],
+              "universal": [
+                24,
+                20,
+                20,
+                20,
+                25
+              ]
+            },
+            "virtual": {
+              "answer": [
+                6,
+                2,
+                5,
+                7,
+                5
+              ],
+              "coincidence": [
+                1,
+                0,
+                0,
+                1,
+                1
+              ],
+              "free_universal": [
+                4,
+                2,
+                5,
+                3,
+                2
+              ],
+              "universal": [
+                5,
+                2,
+                5,
+                6,
+                4
+              ]
+            }
+          }
+        },
+        "prior": {
+          "correct": [
+            50,
+            45,
+            42,
+            45,
+            51
+          ],
+          "correct_outside_reference": [
+            21,
+            22,
+            18,
+            19,
+            20
+          ],
+          "correct_two": [
+            13,
+            11,
+            12,
+            14,
+            11
+          ],
+          "verified": {
+            "all": {
+              "answer": [
+                29,
+                23,
+                24,
+                26,
+                31
+              ],
+              "coincidence": [
+                1,
+                1,
+                1,
+                3,
+                2
+              ],
+              "free_universal": [
+                21,
+                17,
+                23,
+                20,
+                22
+              ],
+              "universal": [
+                28,
+                22,
+                23,
+                23,
+                29
+              ]
+            },
+            "physical": {
+              "answer": [
+                24,
+                21,
+                20,
+                22,
+                27
+              ],
+              "coincidence": [
+                0,
+                1,
+                0,
+                2,
+                2
+              ],
+              "free_universal": [
+                18,
+                16,
+                20,
+                19,
+                20
+              ],
+              "universal": [
+                24,
+                20,
+                20,
+                20,
+                25
+              ]
+            },
+            "virtual": {
+              "answer": [
+                5,
+                2,
+                4,
+                4,
+                4
+              ],
+              "coincidence": [
+                1,
+                0,
+                1,
+                1,
+                0
+              ],
+              "free_universal": [
+                3,
+                1,
+                3,
+                1,
+                2
+              ],
+              "universal": [
+                4,
+                2,
+                3,
+                3,
+                4
+              ]
+            }
+          }
+        }
+      },
+      "mean_trace": {
+        "lexical": {
+          "correct": [
+            41,
+            63,
+            53,
+            50,
+            60
+          ],
+          "correct_outside_reference": [
+            13,
+            26,
+            27,
+            23,
+            27
+          ],
+          "correct_two": [
+            15,
+            22,
+            16,
+            24,
+            19
+          ],
+          "verified": {
+            "all": {
+              "answer": [
+                28,
+                37,
+                26,
+                27,
+                33
+              ],
+              "coincidence": [
+                1,
+                0,
+                1,
+                0,
+                0
+              ],
+              "free_universal": [
+                24,
+                31,
+                23,
+                20,
+                27
+              ],
+              "universal": [
+                27,
+                37,
+                25,
+                27,
+                33
+              ]
+            },
+            "physical": {
+              "answer": [
+                19,
+                26,
+                21,
+                16,
+                26
+              ],
+              "coincidence": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "free_universal": [
+                19,
+                20,
+                18,
+                13,
+                21
+              ],
+              "universal": [
+                19,
+                26,
+                20,
+                16,
+                26
+              ]
+            },
+            "virtual": {
+              "answer": [
+                9,
+                11,
+                5,
+                11,
+                7
+              ],
+              "coincidence": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "free_universal": [
+                5,
+                11,
+                5,
+                7,
+                6
+              ],
+              "universal": [
+                8,
+                11,
+                5,
+                11,
+                7
+              ]
+            }
+          }
+        },
+        "neural": {
+          "correct": [
+            36,
+            51,
+            51,
+            48,
+            52
+          ],
+          "correct_outside_reference": [
+            15,
+            20,
+            27,
+            22,
+            23
+          ],
+          "correct_two": [
+            10,
+            10,
+            14,
+            22,
+            11
+          ],
+          "verified": {
+            "all": {
+              "answer": [
+                21,
+                31,
+                24,
+                26,
+                29
+              ],
+              "coincidence": [
+                0,
+                0,
+                1,
+                0,
+                1
+              ],
+              "free_universal": [
+                20,
+                25,
+                21,
+                19,
+                23
+              ],
+              "universal": [
+                21,
+                31,
+                23,
+                26,
+                28
+              ]
+            },
+            "physical": {
+              "answer": [
+                19,
+                26,
+                21,
+                16,
+                26
+              ],
+              "coincidence": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "free_universal": [
+                19,
+                20,
+                18,
+                13,
+                21
+              ],
+              "universal": [
+                19,
+                26,
+                20,
+                16,
+                26
+              ]
+            },
+            "virtual": {
+              "answer": [
+                2,
+                5,
+                3,
+                10,
+                3
+              ],
+              "coincidence": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "free_universal": [
+                1,
+                5,
+                3,
+                6,
+                2
+              ],
+              "universal": [
+                2,
+                5,
+                3,
+                10,
+                2
+              ]
+            }
+          }
+        },
+        "prior": {
+          "correct": [
+            37,
+            57,
+            51,
+            48,
+            52
+          ],
+          "correct_outside_reference": [
+            14,
+            25,
+            28,
+            25,
+            25
+          ],
+          "correct_two": [
+            11,
+            16,
+            14,
+            22,
+            11
+          ],
+          "verified": {
+            "all": {
+              "answer": [
+                23,
+                32,
+                23,
+                23,
+                27
+              ],
+              "coincidence": [
+                1,
+                0,
+                1,
+                0,
+                0
+              ],
+              "free_universal": [
+                21,
+                26,
+                20,
+                18,
+                22
+              ],
+              "universal": [
+                22,
+                32,
+                22,
+                23,
+                27
+              ]
+            },
+            "physical": {
+              "answer": [
+                19,
+                26,
+                21,
+                16,
+                26
+              ],
+              "coincidence": [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              "free_universal": [
+                19,
+                20,
+                18,
+                13,
+                21
+              ],
+              "universal": [
+                19,
+                26,
+                20,
+                16,
+                26
+              ]
+            },
+            "virtual": {
+              "answer": [
+                4,
+                6,
+                2,
+                7,
+                1
+              ],
+              "coincidence": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "free_universal": [
+                2,
+                6,
+                2,
+                5,
+                1
+              ],
+              "universal": [
+                3,
+                6,
+                2,
+                7,
+                1
+              ]
+            }
+          }
+        }
+      }
+    },
+    "eligible": 752,
+    "fixed": {
+      "majority": 21,
+      "nearest": 27
+    },
+    "forecast_fingerprint": "0e7c93df19a28de155e99c19b3b67b21fd5fdf19cb1d55e935cd1a19e7f5975b",
+    "masked_overlap": 0,
+    "paired": {
+      "deltas": [
+        15,
+        -15,
+        -7,
+        2,
+        -3
+      ],
+      "groups": 752,
+      "losses": 70,
+      "net": -8,
+      "net_pp": -0.2127659574468085,
+      "paired_p": 0.6453067944988017,
+      "wins": 62
+    },
+    "status": "Previously seen diagnostic; no novel distribution claim.",
+    "total": 1319,
+    "verified": {
+      "all": 116,
+      "physical": 86,
+      "virtual": 30
+    }
+  },
+  "input_sha256": {
+    "fitted": "1be22e7b62dd17beb3c14a237a38237d6b5c4ef55d3ce174af773619e25b1fc1",
+    "test": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "train": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+  },
+  "receipt_sha256": {
+    "d12a-broad-blind.json": "69f0be694b43ea83ea1cb61f50e937c20ec6e27d945856acc4a63a7895c0d3e6",
+    "d12a-broad-eval.json": "15a5fc0803fb6927e765772c5010d4bf57d70f03e288347a9f181d42e040210e",
+    "d12a-broad-release.json": "aa2cfb72c1bef62917641a6a3d1c73ece65c4e3b41446c4bb843d990a72bacc8",
+    "d12a-extended-full.json": "4eb8a173f3f43b3f5c71ce39916c1d8077617fb0abb49e874d88e33a0c58dd01"
+  },
+  "replication": [
+    {
+      "arm": "mean_trace",
+      "exact_tensors": 27,
+      "fp32_bytes": 1255177,
+      "metrics": {
+        "abstentions": 567,
+        "answered": 752,
+        "numeric_correct": {
+          "lexical": 41,
+          "neural": 36,
+          "prior": 37
+        },
+        "total": 1319,
+        "warning": "Numeric agreement, not proof of correct language interpretation."
+      },
+      "private_reference_sha256": "ace6a1be681a6c10767c35cc7b1588368b115166f14bda12748b5fc4fcb9db76",
+      "seed": 37,
+      "steps": 540
+    },
+    {
+      "arm": "mean_domain",
+      "exact_tensors": 27,
+      "fp32_bytes": 1254924,
+      "metrics": {
+        "abstentions": 567,
+        "answered": 752,
+        "numeric_correct": {
+          "lexical": 56,
+          "neural": 51,
+          "prior": 50
+        },
+        "total": 1319,
+        "warning": "Numeric agreement, not proof of correct language interpretation."
+      },
+      "private_reference_sha256": "ace6a1be681a6c10767c35cc7b1588368b115166f14bda12748b5fc4fcb9db76",
+      "seed": 37,
+      "steps": 540
+    }
+  ],
+  "reproduce": [
+    "python d12a_broad_package.py train --train train.jsonl --archive model.npz --arm mean_domain --seed 37",
+    "python d12a_broad_package.py benchmark model.npz SHA256_FROM_TRAINING --test test.jsonl",
+    "python d12a_broad_package.py predict model.npz SHA256_FROM_TRAINING \"A tailor has 6 long belts, twice that many short belts, and gives away 3 short belts. How many short belts remain?\""
+  ],
+  "runtime": {
+    "cpu_threads": 2,
+    "numpy": "2.5.5",
+    "python": "3.12",
+    "torch": "2.8.0+cpu"
+  },
+  "schema": "[i,j,k,u,v] uses three distinct zero-based slots. First op u=0..3 is +,-,*,/. Root v=0..3 applies same op to result and k; v=4,5 compute k-result, k/result respectively. Divisions exact, nonzero denominator. For 2 visible numbers only, infer one extra slot from 2,3,4,7,12,60. lexical uses fixed words, neural is a learned head, prior always uses 2.",
+  "scoring": "Raw: abstentions count as misses. Gold answer and annotated program become available after forecasts only. Universal credit requires correct atom and matching partial-integer function, not only matching final value. Pairs require both. A changed numeric answer alone does not imply a correct plan.",
+  "sealed": {
+    "by_arm": {
+      "mean_domain": {
+        "lexical": {
+          "overall": {
+            "answer": [
+              3,
+              3,
+              2,
+              3,
+              2
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "universal": [
+              3,
+              3,
+              2,
+              3,
+              2
+            ]
+          },
+          "physical": {
+            "answer": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          "virtual": {
+            "answer": [
+              3,
+              3,
+              2,
+              2,
+              1
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "universal": [
+              3,
+              3,
+              2,
+              2,
+              1
+            ]
+          }
+        },
+        "neural": {
+          "overall": {
+            "answer": [
+              3,
+              1,
+              0,
+              2,
+              2
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              3,
+              1,
+              0,
+              2,
+              2
+            ]
+          },
+          "physical": {
+            "answer": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          "virtual": {
+            "answer": [
+              3,
+              1,
+              0,
+              1,
+              1
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              3,
+              1,
+              0,
+              1,
+              1
+            ]
+          }
+        },
+        "prior": {
+          "overall": {
+            "answer": [
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              1,
+              1,
+              0,
+              1,
+              1
+            ]
+          },
+          "physical": {
+            "answer": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          "virtual": {
+            "answer": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "mean_trace": {
+        "lexical": {
+          "overall": {
+            "answer": [
+              2,
+              4,
+              3,
+              4,
+              4
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "universal": [
+              2,
+              4,
+              3,
+              4,
+              4
+            ]
+          },
+          "physical": {
+            "answer": [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "virtual": {
+            "answer": [
+              1,
+              4,
+              3,
+              4,
+              3
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "universal": [
+              1,
+              4,
+              3,
+              4,
+              3
+            ]
+          }
+        },
+        "neural": {
+          "overall": {
+            "answer": [
+              2,
+              2,
+              1,
+              1,
+              5
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "universal": [
+              2,
+              2,
+              1,
+              1,
+              5
+            ]
+          },
+          "physical": {
+            "answer": [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "virtual": {
+            "answer": [
+              1,
+              2,
+              1,
+              1,
+              4
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "universal": [
+              1,
+              2,
+              1,
+              1,
+              4
+            ]
+          }
+        },
+        "prior": {
+          "overall": {
+            "answer": [
+              1,
+              1,
+              1,
+              0,
+              2
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              1,
+              1,
+              1,
+              0,
+              2
+            ]
+          },
+          "physical": {
+            "answer": [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "virtual": {
+            "answer": [
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "both_answer": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "both_universal": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "universal": [
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "ensembles": {
+      "mean_domain": {
+        "overall": {
+          "answer": 4,
+          "atom_correct": 20,
+          "both_answer": 0,
+          "both_universal": 0,
+          "change_required": 12,
+          "changed": 10,
+          "coincidence": 0,
+          "free_universal": 4,
+          "n": 24,
+          "pairs": 12,
+          "role": 6,
+          "strict": 4,
+          "universal": 4
+        },
+        "physical": {
+          "answer": 0,
+          "atom_correct": 12,
+          "both_answer": 0,
+          "both_universal": 0,
+          "change_required": 6,
+          "changed": 4,
+          "coincidence": 0,
+          "free_universal": 0,
+          "n": 12,
+          "pairs": 6,
+          "role": 0,
+          "strict": 0,
+          "universal": 0
+        },
+        "virtual": {
+          "answer": 4,
+          "atom_correct": 8,
+          "both_answer": 0,
+          "both_universal": 0,
+          "change_required": 6,
+          "changed": 6,
+          "coincidence": 0,
+          "free_universal": 4,
+          "n": 12,
+          "pairs": 6,
+          "role": 6,
+          "strict": 4,
+          "universal": 4
+        }
+      },
+      "mean_trace": {
+        "overall": {
+          "answer": 6,
+          "atom_correct": 20,
+          "both_answer": 2,
+          "both_universal": 2,
+          "change_required": 12,
+          "changed": 10,
+          "coincidence": 0,
+          "free_universal": 4,
+          "n": 24,
+          "pairs": 12,
+          "role": 8,
+          "strict": 6,
+          "universal": 6
+        },
+        "physical": {
+          "answer": 0,
+          "atom_correct": 12,
+          "both_answer": 0,
+          "both_universal": 0,
+          "change_required": 6,
+          "changed": 6,
+          "coincidence": 0,
+          "free_universal": 0,
+          "n": 12,
+          "pairs": 6,
+          "role": 0,
+          "strict": 0,
+          "universal": 0
+        },
+        "virtual": {
+          "answer": 6,
+          "atom_correct": 8,
+          "both_answer": 2,
+          "both_universal": 2,
+          "change_required": 6,
+          "changed": 4,
+          "coincidence": 0,
+          "free_universal": 4,
+          "n": 12,
+          "pairs": 6,
+          "role": 8,
+          "strict": 6,
+          "universal": 6
+        }
+      }
+    },
+    "fixed": {
+      "majority": {
+        "overall": {
+          "answer": 0,
+          "atom_correct": 20,
+          "both_answer": 0,
+          "both_universal": 0,
+          "change_required": 12,
+          "changed": 3,
+          "coincidence": 0,
+          "free_universal": 0,
+          "n": 24,
+          "pairs": 12,
+          "role": 0,
+          "strict": 0,
+          "universal": 0
+        },
+        "physical": {
+          "answer": 0,
+          "atom_correct": 12,
+          "both_answer": 0,
+          "both_universal": 0,
+          "change_required": 6,
+          "changed": 3,
+          "coincidence": 0,
+          "free_universal": 0,
+          "n": 12,
+          "pairs": 6,
+          "role": 0,
+          "strict": 0,
+          "universal": 0
+        },
+        "virtual": {
+          "answer": 0,
+          "atom_correct": 8,
+          "both_answer": 0,
+          "both_universal": 0,
+          "change_required": 6,
+          "changed": 0,
+          "coincidence": 0,
+          "free_universal": 0,
+          "n": 12,
+          "pairs": 6,
+          "role": 0,
+          "strict": 0,
+          "universal": 0
+        }
+      },
+      "nearest": {
+        "overall": {
+          "answer": 2,
+          "atom_correct": 20,
+          "both_answer": 0,
+          "both_universal": 0,
+          "change_required": 12,
+          "changed": 6,
+          "coincidence": 0,
+          "free_universal": 1,
+          "n": 24,
+          "pairs": 12,
+          "role": 2,
+          "strict": 2,
+          "universal": 2
+        },
+        "physical": {
+          "answer": 1,
+          "atom_correct": 12,
+          "both_answer": 0,
+          "both_universal": 0,
+          "change_required": 6,
+          "changed": 3,
+          "coincidence": 0,
+          "free_universal": 1,
+          "n": 12,
+          "pairs": 6,
+          "role": 1,
+          "strict": 1,
+          "universal": 1
+        },
+        "virtual": {
+          "answer": 1,
+          "atom_correct": 8,
+          "both_answer": 0,
+          "both_universal": 0,
+          "change_required": 6,
+          "changed": 3,
+          "coincidence": 0,
+          "free_universal": 0,
+          "n": 12,
+          "pairs": 6,
+          "role": 1,
+          "strict": 1,
+          "universal": 1
+        }
+      }
+    },
+    "lock": "0240a0cc145641a52fbad94a427fd302e740891debcebfe95bf52053565ba4b0",
+    "n": 24,
+    "paired": {
+      "deltas": [
+        1,
+        -1,
+        -1,
+        -1,
+        -2
+      ],
+      "groups": 12,
+      "losses": 5,
+      "net": -4,
+      "net_pp": -3.3333333333333335,
+      "paired_p": 0.21875,
+      "wins": 1
+    },
+    "pairs": 12,
+    "physical": 12,
+    "sha256": "9ac6079273d6316ac286ab08a379d8f71df280aca94fe49bd06288e743da1cd4",
+    "virtual": 12
+  },
+  "source": "https://github.com/openai/grade-school-math/tree/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data",
+  "status": "Research candidate only. Not used as a general resolver.",
+  "title": "VM-Math: broader two-action grammar, from-scratch model and fixed atom policy",
+  "training": {
+    "contrast": "mean_domain vs mean_trace; identical seed, vocabulary, batching and auxiliary loss. Domain targets pool exact equivalent partial functions on signed integers. Trace allows the annotated order and commutative first-operation swap.",
+    "params": 333280,
+    "partial": 749,
+    "primary": 597,
+    "seeds": [
+      37,
+      83,
+      109,
+      139,
+      173
+    ],
+    "steps": 540
+  }
+}
