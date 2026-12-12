@@ -1,0 +1,399 @@
+{
+  "caveats": "SVAMP and CogComp three contrasts each, Holm family of six failed. ASDiv and GSM-Plus exploratory. No source author boundary in feature extractor. Raw full GSM8K numeric includes abstentions as misses, not equation equivalence.",
+  "compare": "base = original learned geometry. sibling = base plus local relations on same stories; transfer = base plus relations fit with 179 other grounded trees; shuffle = deranged lexical bindings. All use standardized sum except base, signed exact arithmetic. A two-literal prompt stays on the base policy.",
+  "decision": "Opt-in reproduction only. Broader admission failed. No sealed challenge opened for these trials.",
+  "diagnostics": {
+    "asdiv": {
+      "exact": {
+        "base": 55,
+        "shuffle": 67,
+        "sibling": 70,
+        "transfer": 80
+      },
+      "n": 180,
+      "pairs": {},
+      "vs_base": {
+        "deltas": [
+          25
+        ],
+        "groups": 180,
+        "losses": 3,
+        "net": 25,
+        "net_pp": 13.88888888888889,
+        "paired_p": 4.649162292480469e-06,
+        "wins": 28
+      }
+    },
+    "cogcomp": {
+      "exact": {
+        "base": 33,
+        "shuffle": 33,
+        "sibling": 43,
+        "transfer": 47
+      },
+      "n": 189,
+      "pairs": {},
+      "vs_base": {
+        "deltas": [
+          14
+        ],
+        "groups": 189,
+        "losses": 7,
+        "net": 14,
+        "net_pp": 7.407407407407407,
+        "paired_p": 0.012540951371192932,
+        "wins": 21
+      }
+    },
+    "distraction insertion": {
+      "exact": {
+        "base": 17,
+        "shuffle": 13,
+        "sibling": 12,
+        "transfer": 14
+      },
+      "n": 74,
+      "pairs": {
+        "base": 5,
+        "shuffle": 3,
+        "sibling": 2,
+        "transfer": 3
+      },
+      "vs_base": {
+        "deltas": [
+          -3
+        ],
+        "groups": 37,
+        "losses": 4,
+        "net": -3,
+        "net_pp": -4.054054054054054,
+        "paired_p": 0.375,
+        "wins": 1
+      }
+    },
+    "gsm": {
+      "exact": {
+        "base": 37,
+        "shuffle": 34,
+        "sibling": 39,
+        "transfer": 38
+      },
+      "n": 116,
+      "pairs": {},
+      "vs_base": {
+        "deltas": [
+          1
+        ],
+        "groups": 116,
+        "losses": 5,
+        "net": 1,
+        "net_pp": 0.8620689655172413,
+        "paired_p": 1.0,
+        "wins": 6
+      }
+    },
+    "problem understanding": {
+      "exact": {
+        "base": 23,
+        "shuffle": 15,
+        "sibling": 20,
+        "transfer": 18
+      },
+      "n": 82,
+      "pairs": {
+        "base": 5,
+        "shuffle": 4,
+        "sibling": 5,
+        "transfer": 5
+      },
+      "vs_base": {
+        "deltas": [
+          -5
+        ],
+        "groups": 41,
+        "losses": 6,
+        "net": -5,
+        "net_pp": -6.097560975609756,
+        "paired_p": 0.234375,
+        "wins": 2
+      }
+    },
+    "svamp": {
+      "exact": {
+        "base": 28,
+        "shuffle": 32,
+        "sibling": 32,
+        "transfer": 33
+      },
+      "n": 94,
+      "pairs": {},
+      "vs_base": {
+        "deltas": [
+          5
+        ],
+        "groups": 94,
+        "losses": 2,
+        "net": 5,
+        "net_pp": 5.319148936170213,
+        "paired_p": 0.1796875,
+        "wins": 7
+      }
+    }
+  },
+  "evidence_sha256": {
+    "goal-cv": "d80a80f3d766d3ac683af0e418d85e74aee7e6fab2d14bb411b1e9437cbbb3c3",
+    "goal-held": "946dc4f2e304fb30286aae56fe917e4622c891106e39cc54167a3e02a6cbed4a",
+    "lca-held": "6ae65aa39760ba6619af2dbcdd1d83d08745cb2d1902a9c8a63961b2d6a66ee4",
+    "lca-neural": "859482e9181af973df019812e7187b42fa0c2e3c30a0cc631db53b7c24937ef9",
+    "lca-rebuild": "60d0e54011f2b25a391903960c3b27e699c4459a06b95138c5163cbecbb385dc",
+    "relevance-cv": "155a65832730298836a4358cf0a913b42aeaa7266b95df02273057c1020a0207",
+    "trace-pairs": "cd4210bf4f2c659fc9057ba6f2b5bdbaf1d9db8551cd6f7e2f5fa1d573e0b016",
+    "trace-pilot": "6f1ae53b1adcade6313192982fc2362e9cab2b0a79704ddd7f26a960d768f9b8"
+  },
+  "exploratory": {
+    "distractor": {
+      "decision": "Mismatched or local-only inputs explain much of the synthetic gains. No general claim; no automatic deletion.",
+      "synthetic": {
+        "held": {
+          "aligned": {
+            "deleted": 726,
+            "exact": 214,
+            "n": 730,
+            "numeric": 220,
+            "paired": 214,
+            "slot": 726
+          },
+          "base": {
+            "exact": 95,
+            "n": 730,
+            "numeric": 98,
+            "paired": 92,
+            "slot": 288
+          },
+          "local": {
+            "deleted": 726,
+            "exact": 214,
+            "n": 730,
+            "numeric": 220,
+            "paired": 214,
+            "slot": 726
+          },
+          "oracle": {
+            "deleted": 730,
+            "exact": 214,
+            "n": 730,
+            "numeric": 220,
+            "paired": 214,
+            "slot": 730
+          },
+          "shuffle": {
+            "deleted": 725,
+            "exact": 214,
+            "n": 730,
+            "numeric": 220,
+            "paired": 214,
+            "slot": 726
+          }
+        },
+        "near": {
+          "aligned": {
+            "deleted": 696,
+            "exact": 202,
+            "n": 725,
+            "numeric": 208,
+            "paired": 202,
+            "slot": 686,
+            "wrong_delete": 21
+          },
+          "base": {
+            "exact": 97,
+            "n": 725,
+            "numeric": 103,
+            "paired": 93,
+            "slot": 269
+          },
+          "local": {
+            "deleted": 672,
+            "exact": 198,
+            "n": 725,
+            "numeric": 203,
+            "paired": 197,
+            "slot": 667,
+            "wrong_delete": 22
+          },
+          "oracle": {
+            "deleted": 725,
+            "exact": 212,
+            "n": 725,
+            "numeric": 218,
+            "paired": 212,
+            "slot": 725
+          },
+          "shuffle": {
+            "deleted": 670,
+            "exact": 198,
+            "n": 725,
+            "numeric": 203,
+            "paired": 197,
+            "slot": 663,
+            "wrong_delete": 23
+          }
+        }
+      }
+    },
+    "focus": {
+      "decision": "Fewer shifts after synthetic punctuation erasure, but native exactness not preserved. Do not refit or change defaults.",
+      "strict_raw": {
+        "anchor": [
+          38,
+          60,
+          53,
+          54,
+          57
+        ],
+        "anchor_erase": [
+          38,
+          60,
+          53,
+          54,
+          57
+        ],
+        "base": [
+          40,
+          62,
+          53,
+          50,
+          58
+        ],
+        "erase": [
+          41,
+          57,
+          51,
+          49,
+          64
+        ],
+        "only": [
+          40,
+          62,
+          53,
+          49,
+          57
+        ],
+        "only_erase": [
+          40,
+          62,
+          53,
+          49,
+          57
+        ]
+      },
+      "train_held": {
+        "orig": {
+          "both": 97,
+          "input": 122,
+          "input_numeric": 129,
+          "n": 597,
+          "shift": 143,
+          "stable_case_paired": 44,
+          "stress": 108,
+          "stress_available": 323,
+          "stress_numeric": 117
+        },
+        "refit": {
+          "both": 113,
+          "input": 113,
+          "input_numeric": 127,
+          "n": 597,
+          "stable_case_paired": 65,
+          "stress": 113,
+          "stress_available": 323,
+          "stress_numeric": 127
+        },
+        "relabel": {
+          "both": 119,
+          "input": 119,
+          "input_numeric": 125,
+          "n": 597,
+          "stable_case_paired": 69,
+          "stress": 119,
+          "stress_available": 323,
+          "stress_numeric": 125
+        }
+      }
+    },
+    "rational_DAG": {
+      "count": {
+        "anchors": 4180,
+        "atomic": 696,
+        "implicit": 871,
+        "long": 1161,
+        "reuse": 476,
+        "stories": 1364
+      },
+      "decision": "Mixing more pair labels was harmful vs 135/409.",
+      "exact": {
+        "all": 123,
+        "all_alone": 115,
+        "geometry": 119,
+        "old": 135,
+        "old_alone": 128,
+        "ordinary": 120,
+        "ordinary_alone": 111,
+        "repeat": 126,
+        "repeat_alone": 104,
+        "scramble": 115,
+        "scramble_alone": 97
+      },
+      "old_agree": 588
+    },
+    "short_neural_transfer": {
+      "decision": "not advanced",
+      "plus_vs_linear": {
+        "by_fold": [
+          -1,
+          2,
+          0
+        ],
+        "gains": 14,
+        "losses": 13,
+        "net": 1
+      }
+    }
+  },
+  "method": "Read-once trees supply directed operator labels at the lowest common ancestor of each leaf pair and whether the operands are immediate siblings. No magnitudes enter the scorer. Cross-check physical partial-integer function, not just numeric answer.",
+  "release": {
+    "matched": true,
+    "results": {
+      "gsm8k_strict": {
+        "attempted": 719,
+        "correct": {
+          "base": 62,
+          "shuffle": 54,
+          "sibling": 64,
+          "transfer": 61
+        },
+        "total": 1319
+      },
+      "train_only_blocked": {
+        "deltas": [
+          7,
+          4,
+          5
+        ],
+        "exact": {
+          "base": 119,
+          "shuffle": 113,
+          "sibling": 125,
+          "transfer": 135
+        },
+        "extra": 179,
+        "physical": 409
+      }
+    },
+    "route": "pairwise_standalone_rebuild",
+    "sha256": "64e105939680456936a9e2aa1ea4a9544a116dd23abc88bef2cdcf26a120d84b"
+  },
+  "run": "Place d12xa_pairwise_public.py beside the Python modules from experiments/dec12-3h/two-step-broad-v1; python d12xa_pairwise_public.py --train train.jsonl --test test.jsonl with pytorch 2.8.0+cpu, numpy, Python 3.12. Files from openai/grade-school-math commit 3101c7d5072418e28b9008a6636bde82a006892c. Rebuild confirms TRAIN folded and strict GSM8K counts only. No pretrained weights or raw data.",
+  "source": "All training uses pinned GSM8K TRAIN; repeated diagnostic sources do not count as an independent downstream confirmation.",
+  "title": "VM-Math | Pairwise transfer, controls and rejection evidence"
+}
