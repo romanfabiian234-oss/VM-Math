@@ -1,0 +1,288 @@
+{
+  "files": {
+    "README.md": "e5fa9ad7fbd586eee323a6703e181d03a49d9929757efff792c9ac513ae180c9",
+    "d12xar_least.py": "b390578c48b920e1ee7f80d9759913008d8a1a001b487e48916f3a8b74186198",
+    "d12xar_least_core.py": "de1bacdf82cde0a643a8d42d98f4a8fbf5ba4a2c68d7e2462552cc5a3eb67cc8",
+    "d12xar_orbit_chart.py": "725743dbc54c55bc2a65eb64ba38dfac65c0f24697a4c85702a60bda91b63af3",
+    "test_d12xar_least.py": "f7900044b4fc04b963cc2d3e5666a2489f8e12c3917ce77867c4fb37b712c526",
+    "test_d12xar_orbit_chart.py": "0490c8e19ee16f62a59b7eb12a1b8f13188f5fdd82019062103b86c77e06e3ed"
+  },
+  "results": {
+    "d12xar-least-apply": {
+      "blocked": {
+        "no_previous_implication_proof": 1,
+        "proper_implication": 7,
+        "same_domain": 125,
+        "total": 72
+      },
+      "counts": {
+        "always_on_gold": 156,
+        "always_unconditional": 112,
+        "ever": 186,
+        "n": 390,
+        "never": 204,
+        "never_even_rational": 197,
+        "point": 179,
+        "variable": 30,
+        "wrong_reachable": 7
+      },
+      "folds": [
+        {
+          "always_on_gold": 47,
+          "always_unconditional": 39,
+          "ever": 53,
+          "n": 129,
+          "never": 76,
+          "never_even_rational": 71,
+          "point": 52,
+          "variable": 6,
+          "wrong_reachable": 1
+        },
+        {
+          "always_on_gold": 55,
+          "always_unconditional": 37,
+          "ever": 66,
+          "n": 134,
+          "never": 68,
+          "never_even_rational": 66,
+          "point": 63,
+          "variable": 11,
+          "wrong_reachable": 3
+        },
+        {
+          "always_on_gold": 54,
+          "always_unconditional": 36,
+          "ever": 67,
+          "n": 127,
+          "never": 60,
+          "never_even_rational": 60,
+          "point": 64,
+          "variable": 13,
+          "wrong_reachable": 3
+        }
+      ],
+      "histogram": {
+        "1": 258,
+        "10": 4,
+        "11": 2,
+        "13": 2,
+        "14": 1,
+        "16": 2,
+        "2": 34,
+        "23": 1,
+        "3": 29,
+        "4": 16,
+        "5": 11,
+        "6": 10,
+        "7": 11,
+        "8": 3,
+        "9": 6
+      },
+      "implications": {
+        "complete": 10818,
+        "prior": 10650,
+        "undecided": 0
+      },
+      "receipt_sha256": "1fb8807119a8bcaf017588b9b58db1110615b6931116cd6de99c271bd91e1459",
+      "unit_tests": 4
+    },
+    "d12xar-orbit-report": {
+      "counts": {
+        "duplicate_display": 20,
+        "runtime_cells": 200,
+        "runtime_program_checks": 28800
+      },
+      "receipt_sha256": "13565381469740f56639c853363f007d65318c7d58f5f227e4e9a13f4793a0ee",
+      "summary": {
+        "named_all": {
+          "always_exact": 1,
+          "always_map": 3,
+          "always_value": 3,
+          "cells": 100,
+          "ever_exact": 2,
+          "ever_map": 4,
+          "ever_value": 4,
+          "ever_wrong_domain_right_map": 2,
+          "ever_wrong_map_right_value": 0,
+          "n": 7,
+          "point_exact": 1,
+          "point_map": 3,
+          "point_value": 3,
+          "same_function": 6,
+          "same_map": 6,
+          "same_path": 6
+        },
+        "named_distinct_cap": {
+          "always_exact": 1,
+          "always_map": 3,
+          "always_value": 3,
+          "cells": 90,
+          "ever_exact": 2,
+          "ever_map": 4,
+          "ever_value": 4,
+          "ever_wrong_domain_right_map": 2,
+          "ever_wrong_map_right_value": 0,
+          "n": 7,
+          "point_exact": 1,
+          "point_map": 3,
+          "point_value": 3,
+          "same_function": 6,
+          "same_map": 6,
+          "same_path": 6
+        },
+        "named_physical_cap": {
+          "always_exact": 1,
+          "always_map": 3,
+          "always_value": 3,
+          "cells": 100,
+          "ever_exact": 2,
+          "ever_map": 4,
+          "ever_value": 4,
+          "ever_wrong_domain_right_map": 2,
+          "ever_wrong_map_right_value": 0,
+          "n": 7,
+          "point_exact": 1,
+          "point_map": 3,
+          "point_value": 3,
+          "same_function": 6,
+          "same_map": 6,
+          "same_path": 6
+        },
+        "original_all": {
+          "always_exact": 1,
+          "always_map": 3,
+          "always_value": 3,
+          "cells": 100,
+          "ever_exact": 2,
+          "ever_map": 4,
+          "ever_value": 4,
+          "ever_wrong_domain_right_map": 2,
+          "ever_wrong_map_right_value": 0,
+          "n": 7,
+          "point_exact": 2,
+          "point_map": 4,
+          "point_value": 4,
+          "same_function": 5,
+          "same_map": 5,
+          "same_path": 5
+        },
+        "original_distinct_cap": {
+          "always_exact": 1,
+          "always_map": 3,
+          "always_value": 3,
+          "cells": 90,
+          "ever_exact": 2,
+          "ever_map": 4,
+          "ever_value": 4,
+          "ever_wrong_domain_right_map": 2,
+          "ever_wrong_map_right_value": 0,
+          "n": 7,
+          "point_exact": 2,
+          "point_map": 4,
+          "point_value": 4,
+          "same_function": 5,
+          "same_map": 5,
+          "same_path": 5
+        },
+        "original_physical_cap": {
+          "always_exact": 1,
+          "always_map": 3,
+          "always_value": 3,
+          "cells": 100,
+          "ever_exact": 2,
+          "ever_map": 4,
+          "ever_value": 4,
+          "ever_wrong_domain_right_map": 2,
+          "ever_wrong_map_right_value": 0,
+          "n": 7,
+          "point_exact": 2,
+          "point_map": 4,
+          "point_value": 4,
+          "same_function": 5,
+          "same_map": 5,
+          "same_path": 5
+        }
+      }
+    },
+    "d12xar-orbit-tests": {
+      "exact_grid_checks": 1185408,
+      "receipt_sha256": "20db47b8f2296e3829ae8b6faab22a83fdab537ab1b0d75446cde9e9f04a2339",
+      "tests": 5
+    },
+    "d12xsr-least-apply-independent": {
+      "counts": {
+        "always_on_gold": 156,
+        "always_unconditional": 112,
+        "conditional_bad_witnesses": 234,
+        "ever": 186,
+        "frozen_rankings_replayed": 390,
+        "n": 390,
+        "never": 204,
+        "never_even_rational": 197,
+        "point": 179,
+        "variable": 30,
+        "wrong_reachable": 7
+      },
+      "receipt_sha256": "3438e170caad4f6c3c0d8293cafbc7ac0b92daf6efe2e664e4ea26c7d1a9709b"
+    },
+    "d12xsr-least-core-independent": {
+      "conditional_counterexample": {
+        "core_gold_legal_count": 1,
+        "counterexample": [
+          4,
+          2,
+          6
+        ],
+        "gold": [
+          0,
+          1,
+          2,
+          0,
+          3
+        ],
+        "gold_value": 1,
+        "priority": "wrong then gold; all others disabled",
+        "selected_wrong_value": 8,
+        "wrong": [
+          0,
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      "counts": {
+        "api_least_witness_path_checks": 4464,
+        "domain_implications": 97,
+        "least_witness_path_checks": 4464,
+        "missing_domain_implications_separated": 864,
+        "path_implications": 10818,
+        "random_api_blocker_checks": 50396,
+        "random_api_winner_witnesses": 622,
+        "random_fixed_rankings": 400,
+        "separating_adversarial_priorities": 31
+      },
+      "receipt_sha256": "44f7112c37b57ca7d2fb72e26d957fa5c77449657ccd69fbe39437845f1c0e68"
+    },
+    "d12xsr-orbit-archive-independent": {
+      "counts": {
+        "duplicate_displays": 20,
+        "fixed_views": 14,
+        "replayed_cells": 200,
+        "replayed_path_legality": 28800
+      },
+      "receipt_sha256": "19da1882905039ef752285f2aaa02cac3bd8b0c2ba1f6af5f10e94a732f401ef"
+    },
+    "d12xsr-orbit-chart-independent": {
+      "counts": {
+        "all_finite_domain_points_checked": 14077,
+        "exact_program_coordinate_checks": 2015136,
+        "independent_symbolic_root_sets": 32400,
+        "partitions": 225,
+        "ranked_cap_member_checks": 10738
+      },
+      "receipt_sha256": "fb965adaa31971ba630852699220b96613283e26b3ab691ab02a24eb95e0d20b"
+    }
+  },
+  "scope": "Pure arithmetic regression with standalone tests. Saved one-row rankings on previously exposed TRAIN, no new labels or training. No source-specific forecasts supplied."
+}
