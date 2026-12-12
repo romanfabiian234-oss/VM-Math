@@ -1,0 +1,520 @@
+{
+  "architecture": "Graph channel emits cue flags, local punctuation and comparison types, marker words, positions, immediate repeated-token flags and sparse directed occurrence links. No open word vocabulary table. Same surface token need not denote the same referent; lack of an exact repeated word does not rule out a common referent.",
+  "direction": {
+    "note": "128 actor-comparison training prompts, 64 different-style synthetic diagnostic prompts from same author. Known restricted 12 comparison classes. Positive-only reviewed 43 and authored 47 selected by target class. They are development diagnostics, not end-to-end accuracy. Explicit owner supervision learns the attention positions yet does not improve all comparisons; plain 64/64 artificial contrasts on these styles is compatible with a repeated-word shortcut.",
+    "parameters": 14985,
+    "passed": false,
+    "results": {
+      "erased": {
+        "authored": {
+          "base": 42,
+          "correct": 16,
+          "n": 47,
+          "predicted": 47,
+          "ratio": 18,
+          "ratio_correct": 9
+        },
+        "reviewed": {
+          "base": 41,
+          "correct": 22,
+          "n": 43,
+          "predicted": 43,
+          "ratio": 13,
+          "ratio_correct": 5
+        },
+        "style": {
+          "base": 64,
+          "both_owner_links": 0,
+          "correct": 32,
+          "n": 64,
+          "pairs": 0,
+          "predicted": 64,
+          "ratio": 32,
+          "ratio_correct": 16,
+          "target_probability": 0.016487054526805878
+        }
+      },
+      "lexical": {
+        "authored": {
+          "base": 31,
+          "correct": 21,
+          "n": 47,
+          "predicted": 31,
+          "ratio": 18,
+          "ratio_correct": 8
+        },
+        "reviewed": {
+          "base": 31,
+          "correct": 19,
+          "n": 43,
+          "predicted": 31,
+          "ratio": 13,
+          "ratio_correct": 2
+        },
+        "style": {
+          "base": 64,
+          "correct": 60,
+          "n": 64,
+          "pairs": 28,
+          "predicted": 64,
+          "ratio": 32,
+          "ratio_correct": 32
+        }
+      },
+      "owner": {
+        "authored": {
+          "base": 40,
+          "correct": 16,
+          "n": 47,
+          "predicted": 47,
+          "ratio": 18,
+          "ratio_correct": 7
+        },
+        "reviewed": {
+          "base": 37,
+          "correct": 24,
+          "n": 43,
+          "predicted": 43,
+          "ratio": 13,
+          "ratio_correct": 5
+        },
+        "style": {
+          "base": 64,
+          "both_owner_links": 59,
+          "correct": 53,
+          "n": 64,
+          "pairs": 22,
+          "predicted": 64,
+          "ratio": 32,
+          "ratio_correct": 24,
+          "target_probability": 0.8689484596252441
+        }
+      },
+      "plain": {
+        "authored": {
+          "base": 38,
+          "correct": 17,
+          "n": 47,
+          "predicted": 47,
+          "ratio": 18,
+          "ratio_correct": 9
+        },
+        "reviewed": {
+          "base": 38,
+          "correct": 15,
+          "n": 43,
+          "predicted": 43,
+          "ratio": 13,
+          "ratio_correct": 3
+        },
+        "style": {
+          "base": 64,
+          "both_owner_links": 0,
+          "correct": 64,
+          "n": 64,
+          "pairs": 32,
+          "predicted": 64,
+          "ratio": 32,
+          "ratio_correct": 32,
+          "target_probability": 0.018336288630962372
+        }
+      },
+      "shifted": {
+        "authored": {
+          "base": 40,
+          "correct": 17,
+          "n": 47,
+          "predicted": 47,
+          "ratio": 18,
+          "ratio_correct": 9
+        },
+        "reviewed": {
+          "base": 38,
+          "correct": 17,
+          "n": 43,
+          "predicted": 43,
+          "ratio": 13,
+          "ratio_correct": 4
+        },
+        "style": {
+          "base": 64,
+          "both_owner_links": 0,
+          "correct": 63,
+          "n": 64,
+          "pairs": 31,
+          "predicted": 64,
+          "ratio": 32,
+          "ratio_correct": 31,
+          "target_probability": 0.00038397061871364713
+        }
+      }
+    },
+    "steps": 1728
+  },
+  "mechanism": {
+    "criterion": "This is a controlled representation/learning diagnostic on authored data. Same 32 contrasts, four order views; robust count out of 32, not 128. Reversal changes only mention edges in balanced pairs. Test_only entries intervene on a single frozen model. Admission requires >=24 robust and +8 vs controls, >=28 original style pairs. No natural-language superiority claim.",
+    "invariants": {
+      "balanced": {
+        "out_edges": 1440,
+        "pairs": 96,
+        "permuted": 1324,
+        "same_links": 0,
+        "same_slots": 96,
+        "same_vectors": 96
+      },
+      "bare": {
+        "out_edges": 672,
+        "pairs": 96,
+        "permuted": 490,
+        "same_links": 0,
+        "same_slots": 96,
+        "same_vectors": 0
+      },
+      "neutral": {
+        "out_edges": 1056,
+        "pairs": 96,
+        "permuted": 874,
+        "same_links": 0,
+        "same_slots": 96,
+        "same_vectors": 0
+      }
+    },
+    "note": "Balanced examples name both actors before and after the comparison. For each opposing pair all token vectors, masks, slots, and distances are equal. Only the occurrence links differ. Flags-only must choose the same answer on both views for any fixed deterministic weights; completion of even one opposing pair is impossible. Permutation swaps endpoint matching where feasible while retaining forward and backward support. This control may be partly invertible and must not be described as eliminating all information.",
+    "passed": false,
+    "scores": {
+      "balanced_flags": {
+        "digest": "2d438a57609db442815b9dc28e19a15de1be6873759830e6a0ad88ddda0e7ccd",
+        "invariant": 64,
+        "panels": {
+          "balanced_00": {
+            "complete": 0,
+            "correct": 32
+          },
+          "balanced_01": {
+            "complete": 0,
+            "correct": 32
+          },
+          "balanced_10": {
+            "complete": 0,
+            "correct": 32
+          },
+          "balanced_11": {
+            "complete": 0,
+            "correct": 32
+          },
+          "bare": {
+            "complete": 3,
+            "correct": 32
+          },
+          "neutral": {
+            "complete": 3,
+            "correct": 35
+          }
+        },
+        "robust": 0
+      },
+      "balanced_full": {
+        "digest": "10a0a7c3d91d0bd3a82a012e2eabdeab4e5345cac3d82456f5bf28ba16d534c4",
+        "invariant": 43,
+        "panels": {
+          "balanced_00": {
+            "complete": 23,
+            "correct": 51
+          },
+          "balanced_01": {
+            "complete": 20,
+            "correct": 48
+          },
+          "balanced_10": {
+            "complete": 23,
+            "correct": 51
+          },
+          "balanced_11": {
+            "complete": 21,
+            "correct": 49
+          },
+          "bare": {
+            "complete": 0,
+            "correct": 28
+          },
+          "neutral": {
+            "complete": 0,
+            "correct": 27
+          }
+        },
+        "robust": 15
+      },
+      "balanced_permuted": {
+        "digest": "909165b267a1fef14d269e419d892983013eda2f4e9450ffbb5d1ca18c897263",
+        "invariant": 43,
+        "panels": {
+          "balanced_00": {
+            "complete": 12,
+            "correct": 40
+          },
+          "balanced_01": {
+            "complete": 10,
+            "correct": 38
+          },
+          "balanced_10": {
+            "complete": 12,
+            "correct": 40
+          },
+          "balanced_11": {
+            "complete": 11,
+            "correct": 38
+          },
+          "bare": {
+            "complete": 8,
+            "correct": 39
+          },
+          "neutral": {
+            "complete": 7,
+            "correct": 37
+          }
+        },
+        "robust": 8
+      },
+      "bare_flags": {
+        "digest": "335209ade5c642e2c5491c21b8245f361d3d001b956ba61a2906acd5ee120436",
+        "invariant": 64,
+        "panels": {
+          "balanced_00": {
+            "complete": 0,
+            "correct": 29
+          },
+          "balanced_01": {
+            "complete": 0,
+            "correct": 29
+          },
+          "balanced_10": {
+            "complete": 0,
+            "correct": 29
+          },
+          "balanced_11": {
+            "complete": 0,
+            "correct": 29
+          },
+          "bare": {
+            "complete": 32,
+            "correct": 64
+          },
+          "neutral": {
+            "complete": 32,
+            "correct": 64
+          }
+        },
+        "robust": 0
+      },
+      "bare_full": {
+        "digest": "db3143287ff13153f4beda5510c3678128d6ab0098331e851a846c4118880f98",
+        "invariant": 62,
+        "panels": {
+          "balanced_00": {
+            "complete": 1,
+            "correct": 32
+          },
+          "balanced_01": {
+            "complete": 0,
+            "correct": 32
+          },
+          "balanced_10": {
+            "complete": 1,
+            "correct": 33
+          },
+          "balanced_11": {
+            "complete": 0,
+            "correct": 32
+          },
+          "bare": {
+            "complete": 32,
+            "correct": 64
+          },
+          "neutral": {
+            "complete": 32,
+            "correct": 64
+          }
+        },
+        "robust": 0
+      },
+      "neutral_full": {
+        "digest": "e00e29a1e1e116d5ce454339d7853cc25c8d66536785f052125b9c081c15237b",
+        "invariant": 64,
+        "panels": {
+          "balanced_00": {
+            "complete": 1,
+            "correct": 33
+          },
+          "balanced_01": {
+            "complete": 1,
+            "correct": 33
+          },
+          "balanced_10": {
+            "complete": 1,
+            "correct": 33
+          },
+          "balanced_11": {
+            "complete": 1,
+            "correct": 33
+          },
+          "bare": {
+            "complete": 31,
+            "correct": 63
+          },
+          "neutral": {
+            "complete": 31,
+            "correct": 63
+          }
+        },
+        "robust": 1
+      },
+      "test_only_edges": {
+        "digest": "29f88aa8855e375368fb95f51526208ae467f2a7b11392dcf30993b908476b96",
+        "invariant": 35,
+        "panels": {
+          "balanced_00": {
+            "complete": 12,
+            "correct": 39
+          },
+          "balanced_01": {
+            "complete": 12,
+            "correct": 38
+          },
+          "balanced_10": {
+            "complete": 13,
+            "correct": 37
+          },
+          "balanced_11": {
+            "complete": 11,
+            "correct": 39
+          },
+          "bare": {
+            "complete": 4,
+            "correct": 32
+          },
+          "neutral": {
+            "complete": 3,
+            "correct": 29
+          }
+        },
+        "robust": 5
+      },
+      "test_only_flags": {
+        "digest": "2f1bbc2f698ce7c76ef9449cb6deadf75a8c43e7b629efdeeb43df69baf4af27",
+        "invariant": 64,
+        "panels": {
+          "balanced_00": {
+            "complete": 0,
+            "correct": 32
+          },
+          "balanced_01": {
+            "complete": 0,
+            "correct": 32
+          },
+          "balanced_10": {
+            "complete": 0,
+            "correct": 32
+          },
+          "balanced_11": {
+            "complete": 0,
+            "correct": 32
+          },
+          "bare": {
+            "complete": 0,
+            "correct": 26
+          },
+          "neutral": {
+            "complete": 0,
+            "correct": 27
+          }
+        },
+        "robust": 0
+      },
+      "test_only_permuted": {
+        "digest": "fb37a63b1612ce75f98eb082dd6ca178f80c715f0f731e787860f296f455fd16",
+        "invariant": 47,
+        "panels": {
+          "balanced_00": {
+            "complete": 4,
+            "correct": 29
+          },
+          "balanced_01": {
+            "complete": 6,
+            "correct": 31
+          },
+          "balanced_10": {
+            "complete": 4,
+            "correct": 29
+          },
+          "balanced_11": {
+            "complete": 6,
+            "correct": 31
+          },
+          "bare": {
+            "complete": 0,
+            "correct": 27
+          },
+          "neutral": {
+            "complete": 0,
+            "correct": 27
+          }
+        },
+        "robust": 1
+      }
+    },
+    "steps": 2592
+  },
+  "natural": {
+    "metrics": {
+      "anonymous": {
+        "alias": 34,
+        "all": 93,
+        "dual": 61,
+        "edited": 4,
+        "raw": 40,
+        "raw_dual": 30,
+        "unreviewed": 32
+      },
+      "ordered": {
+        "alias": 35,
+        "all": 90,
+        "dual": 63,
+        "edited": 4,
+        "raw": 38,
+        "raw_dual": 30,
+        "unreviewed": 27
+      },
+      "rewired": {
+        "alias": 30,
+        "all": 80,
+        "dual": 53,
+        "edited": 4,
+        "raw": 34,
+        "raw_dual": 28,
+        "unreviewed": 27
+      },
+      "surface": {
+        "alias": 35,
+        "all": 92,
+        "dual": 63,
+        "edited": 4,
+        "raw": 37,
+        "raw_dual": 29,
+        "unreviewed": 29
+      }
+    },
+    "note": "233 retained Q TRAIN positions, 112 dual interpretations. Authored 96 minimal contrasts included as additional training data. 8129-parameter graph averaged over two seeds and then averaged with the fixed reference posterior. Raw is graph-alone. Ordered model ties surface-only at 63/112 but unreviewed falls to 27 from reference 37 and overall 90 from 96, so not admitted.",
+    "passed": false,
+    "steps": 2304
+  },
+  "reproduction": "Run python d12xa_identity_experiment.py beside these and the previously published reference, operation and role modules. It generates the 128 training examples and all balanced and unbalanced evaluation views locally, verifies the exact graph invariants, fits the six arms x three seeds, and prints the mechanism diagnostics. For the earlier owner result use owner_stories.records(TRAIN), owner_net.fit and owner_net.raw. Private reviewed rows are not included. No external network access or pretrained weights needed.",
+  "scope": "VM-Math research only, no default API change. All challenge prompts in the portable package are generated from original authored patterns. Numeric magnitudes are masked in network inputs, then checked for signed exact divisibility. No independent external-language claim.",
+  "source": {
+    "d12xa_balanced_links.py": "0ffed82655802274b94fdd0fec67bbb9d05fcf3774cd2dcc48d5e1f013b7f86e",
+    "d12xa_identity_experiment.py": "fadd7d3324a338de36c5ddd9deee060263d49647cba81824af5744c3564d3c73",
+    "d12xa_mention_net.py": "41187f70e1bbd5c084b1da7efbf1ad7daa74ce4fca97861b372d5b0c625a4733",
+    "d12xa_mentions.py": "aaac2aa394ec410944dffdfafe71190c19c8e092243b6bc03ed822d04c68a249",
+    "d12xa_owner_net.py": "6e776072a9c640e12459b83431b16fb9241cbd453a9c0d51f8328cb3e5770c52",
+    "d12xa_owner_stories.py": "90a7e7920ec41dbbd4fdb7d7b8b2dce609244d8c31899abac16f50ef749ebdd8"
+  }
+}

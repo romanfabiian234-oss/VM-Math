@@ -1,0 +1,439 @@
+{
+  "api": {
+    "checks": 384,
+    "per_mode": {
+      "adjacent": 368,
+      "full": 257,
+      "lexical": 360,
+      "scope": 384
+    },
+    "pins": [
+      "5c5f595cebae997ac7f06b23f74464622cae7110eff2741fa5f86ce55ad342f4",
+      "899e02103d4e360ccbf0dc1743865e6ed2db7b1cc22d995a70879910f06f7623",
+      "646c66a7f0acc7fc9680aa12a275e14f2282069c13aaa41d0da350ba21fd4c68"
+    ],
+    "route": "restricted_pointer_eligibility",
+    "sha": {
+      "d12xa_scope_api.py": "d1dc36f89a469cca604a42281c89cd57400ecaaf58de6f090db38121ce2e1531",
+      "d12xa_scope_links_v2.py": "d119d43ad303ba6ed4779ddc6324160506af0d7abb49e4ac3e8ba433826341bc"
+    }
+  },
+  "controlled": {
+    "checks": {
+      "preserved": 1152,
+      "same_support": 256
+    },
+    "digests": [
+      "5c5f595cebae997ac7f06b23f74464622cae7110eff2741fa5f86ce55ad342f4",
+      "899e02103d4e360ccbf0dc1743865e6ed2db7b1cc22d995a70879910f06f7623",
+      "646c66a7f0acc7fc9680aa12a275e14f2282069c13aaa41d0da350ba21fd4c68"
+    ],
+    "note": "Fixed same three original unpadded trained models; only graph pointer and/or pointer-presence channels changed at inference. 32 underlying pairs, not 128. Require >=28 robust and >=+8 vs original and rotated, 32 original, >=31 neutral. Adjacent support is a competing descriptive ablation. No predictive claim outside controlled grammar.",
+    "passed": true,
+    "route": "scope_conditioned_identity",
+    "scores": {
+      "adjacent": {
+        "digest": "09194a527f588b8320c26ea4b55220bf6f5a8ced0f20ec77623d03f90cc840d0",
+        "invariant": 56,
+        "panels": {
+          "balanced_00": {
+            "complete": 24,
+            "correct": 56
+          },
+          "balanced_01": {
+            "complete": 24,
+            "correct": 56
+          },
+          "balanced_10": {
+            "complete": 32,
+            "correct": 64
+          },
+          "balanced_11": {
+            "complete": 32,
+            "correct": 64
+          },
+          "bare": {
+            "complete": 32,
+            "correct": 64
+          },
+          "neutral": {
+            "complete": 32,
+            "correct": 64
+          }
+        },
+        "robust": 24
+      },
+      "full": {
+        "digest": "db3143287ff13153f4beda5510c3678128d6ab0098331e851a846c4118880f98",
+        "invariant": 62,
+        "panels": {
+          "balanced_00": {
+            "complete": 1,
+            "correct": 32
+          },
+          "balanced_01": {
+            "complete": 0,
+            "correct": 32
+          },
+          "balanced_10": {
+            "complete": 1,
+            "correct": 33
+          },
+          "balanced_11": {
+            "complete": 0,
+            "correct": 32
+          },
+          "bare": {
+            "complete": 32,
+            "correct": 64
+          },
+          "neutral": {
+            "complete": 32,
+            "correct": 64
+          }
+        },
+        "robust": 0
+      },
+      "rotate": {
+        "digest": "b91cc0d2e7d2e306da559c972883aaf1a86207b9540f55cb418592f68feadf67",
+        "invariant": 64,
+        "panels": {
+          "balanced_00": {
+            "complete": 0,
+            "correct": 27
+          },
+          "balanced_01": {
+            "complete": 0,
+            "correct": 27
+          },
+          "balanced_10": {
+            "complete": 0,
+            "correct": 27
+          },
+          "balanced_11": {
+            "complete": 0,
+            "correct": 27
+          },
+          "bare": {
+            "complete": 14,
+            "correct": 46
+          },
+          "neutral": {
+            "complete": 2,
+            "correct": 29
+          }
+        },
+        "robust": 0
+      },
+      "scope": {
+        "digest": "f73a6de0bd7cbc15765f5525cc953f19f67c889ef97d59a1c4833a1b466093dd",
+        "invariant": 64,
+        "panels": {
+          "balanced_00": {
+            "complete": 32,
+            "correct": 64
+          },
+          "balanced_01": {
+            "complete": 32,
+            "correct": 64
+          },
+          "balanced_10": {
+            "complete": 32,
+            "correct": 64
+          },
+          "balanced_11": {
+            "complete": 32,
+            "correct": 64
+          },
+          "bare": {
+            "complete": 32,
+            "correct": 64
+          },
+          "neutral": {
+            "complete": 32,
+            "correct": 64
+          }
+        },
+        "robust": 32
+      },
+      "scope_drop_edges": {
+        "digest": "b23d51dbb7faa66d8bd5e2acbda96ee6f7e5490063c585aa3df44d2adcd14ece",
+        "invariant": 64,
+        "panels": {
+          "balanced_00": {
+            "complete": 29,
+            "correct": 61
+          },
+          "balanced_01": {
+            "complete": 29,
+            "correct": 61
+          },
+          "balanced_10": {
+            "complete": 29,
+            "correct": 61
+          },
+          "balanced_11": {
+            "complete": 29,
+            "correct": 61
+          },
+          "bare": {
+            "complete": 29,
+            "correct": 61
+          },
+          "neutral": {
+            "complete": 29,
+            "correct": 61
+          }
+        },
+        "robust": 29
+      },
+      "scope_edges": {
+        "digest": "f774e0ce016264c869cf65cad7cc8f979a2780a162cb23b46148d1bc5704a045",
+        "invariant": 64,
+        "panels": {
+          "balanced_00": {
+            "complete": 1,
+            "correct": 33
+          },
+          "balanced_01": {
+            "complete": 1,
+            "correct": 33
+          },
+          "balanced_10": {
+            "complete": 1,
+            "correct": 33
+          },
+          "balanced_11": {
+            "complete": 1,
+            "correct": 33
+          },
+          "bare": {
+            "complete": 32,
+            "correct": 64
+          },
+          "neutral": {
+            "complete": 32,
+            "correct": 64
+          }
+        },
+        "robust": 1
+      },
+      "scope_flags": {
+        "digest": "bd9e166b2e27822e091b48b053e95ab10a588e8755c8348ae9f9d475ebdcaeec",
+        "invariant": 64,
+        "panels": {
+          "balanced_00": {
+            "complete": 31,
+            "correct": 63
+          },
+          "balanced_01": {
+            "complete": 31,
+            "correct": 63
+          },
+          "balanced_10": {
+            "complete": 31,
+            "correct": 63
+          },
+          "balanced_11": {
+            "complete": 31,
+            "correct": 63
+          },
+          "bare": {
+            "complete": 32,
+            "correct": 64
+          },
+          "neutral": {
+            "complete": 32,
+            "correct": 64
+          }
+        },
+        "robust": 31
+      }
+    }
+  },
+  "limitations": [
+    "Repeated variants of 32 generated pairs, not independent samples.",
+    "No evidence of general eligibility; deliberately forcing onto unsupported input fails.",
+    "External author synthetic role probe scored separately. No held 192/360 used.",
+    "v1 module alias import failed before fit; v2 corrected alias. No deployed change."
+  ],
+  "reviewed_train": {
+    "metrics": {
+      "all_reviewed": {
+        "adjacent": {
+          "answer": 112,
+          "exact": 24,
+          "loss": 5,
+          "n": 112,
+          "numeric": 24,
+          "parsed": 112,
+          "permissive_exact": 24,
+          "win": 11
+        },
+        "full": {
+          "answer": 112,
+          "exact": 18,
+          "loss": 0,
+          "n": 112,
+          "numeric": 19,
+          "parsed": 112,
+          "permissive_exact": 18,
+          "win": 0
+        },
+        "lexical": {
+          "answer": 40,
+          "exact": 20,
+          "loss": 6,
+          "n": 112,
+          "numeric": 20,
+          "parsed": 112,
+          "permissive_exact": 20,
+          "win": 8
+        },
+        "scope": {
+          "answer": 112,
+          "exact": 22,
+          "loss": 2,
+          "n": 112,
+          "numeric": 23,
+          "parsed": 112,
+          "permissive_exact": 22,
+          "win": 6
+        }
+      },
+      "eligible": {
+        "adjacent": {
+          "answer": 52,
+          "exact": 24,
+          "loss": 5,
+          "n": 52,
+          "numeric": 24,
+          "parsed": 52,
+          "permissive_exact": 24,
+          "win": 11
+        },
+        "full": {
+          "answer": 52,
+          "exact": 18,
+          "loss": 0,
+          "n": 52,
+          "numeric": 18,
+          "parsed": 52,
+          "permissive_exact": 18,
+          "win": 0
+        },
+        "lexical": {
+          "answer": 29,
+          "exact": 20,
+          "loss": 6,
+          "n": 52,
+          "numeric": 20,
+          "parsed": 52,
+          "permissive_exact": 20,
+          "win": 8
+        },
+        "scope": {
+          "answer": 52,
+          "exact": 22,
+          "loss": 2,
+          "n": 52,
+          "numeric": 23,
+          "parsed": 52,
+          "permissive_exact": 22,
+          "win": 6
+        }
+      },
+      "prior_alias": {
+        "adjacent": {
+          "answer": 43,
+          "exact": 20,
+          "loss": 4,
+          "n": 43,
+          "numeric": 20,
+          "parsed": 43,
+          "permissive_exact": 20,
+          "win": 9
+        },
+        "full": {
+          "answer": 43,
+          "exact": 15,
+          "loss": 0,
+          "n": 43,
+          "numeric": 15,
+          "parsed": 43,
+          "permissive_exact": 15,
+          "win": 0
+        },
+        "lexical": {
+          "answer": 28,
+          "exact": 19,
+          "loss": 3,
+          "n": 43,
+          "numeric": 19,
+          "parsed": 43,
+          "permissive_exact": 19,
+          "win": 7
+        },
+        "scope": {
+          "answer": 43,
+          "exact": 19,
+          "loss": 2,
+          "n": 43,
+          "numeric": 20,
+          "parsed": 43,
+          "permissive_exact": 19,
+          "win": 6
+        }
+      },
+      "unsupported": {
+        "adjacent": {
+          "answer": 60,
+          "exact": 0,
+          "loss": 0,
+          "n": 60,
+          "numeric": 0,
+          "parsed": 60,
+          "permissive_exact": 0,
+          "win": 0
+        },
+        "full": {
+          "answer": 60,
+          "exact": 0,
+          "loss": 0,
+          "n": 60,
+          "numeric": 1,
+          "parsed": 60,
+          "permissive_exact": 0,
+          "win": 0
+        },
+        "lexical": {
+          "answer": 11,
+          "exact": 0,
+          "loss": 0,
+          "n": 60,
+          "numeric": 0,
+          "parsed": 60,
+          "permissive_exact": 0,
+          "win": 0
+        },
+        "scope": {
+          "answer": 60,
+          "exact": 0,
+          "loss": 0,
+          "n": 60,
+          "numeric": 0,
+          "parsed": 60,
+          "permissive_exact": 0,
+          "win": 0
+        }
+      }
+    },
+    "note": "Previously examined TRAIN readings only. Eligible is oracle selected and unavailable in general use. Prior_alias refers to 43 originally copy-labeled positives in previous diagnostic. Unsupported can yield accidental correct numbers, never correct function. Not a deployment eligibility decision.",
+    "route": "strict_scope_natural_limit"
+  },
+  "source": {
+    "d12xa_scope_api.py": "d1dc36f89a469cca604a42281c89cd57400ecaaf58de6f090db38121ce2e1531",
+    "d12xa_scope_links_v2.py": "d119d43ad303ba6ed4779ddc6324160506af0d7abb49e4ac3e8ba433826341bc"
+  },
+  "title": "Restricted comparison solver: quantity-bearing sentence scope"
+}
