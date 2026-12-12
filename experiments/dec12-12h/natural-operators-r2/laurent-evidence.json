@@ -1,0 +1,1517 @@
+{
+  "sources": {
+    "d12xar_laurent.py": "eaa6815f7fa0b82400e895237973dbd8916f11ffcb3c756b3d6b0595a2636d53",
+    "d12xar_laurent_certificate.py": "1bad1f260577f129cef970d3c1b1fc928d1eb5dc50e8296f0d390e0038ed7747",
+    "d12xar_laurent_reader.py": "deb4a6c0b9eb7a6ba7660cfbda9f97b9a21b0f758eba8229933b815995a50d82"
+  },
+  "studies": {
+    "laurent-eval": {
+      "admit": false,
+      "caveats": "Exposed TRAIN only. Law and its variants tie rationally equivalent paths, so exact-domain ambiguity remains. Nonlinear student scores adjust frozen logits, followed by unchanged exact signed execution and deterministic first argmax. No oracle support, recipe or gold intent at inference. Raw domain tie counts distinct full partial functions, which can include distinct rational values.",
+      "checks": {
+        "affine": true,
+        "component": false,
+        "duplicate": false,
+        "exact": false,
+        "folds": false,
+        "interaction": false,
+        "masked": false,
+        "misbind": false,
+        "permuted": true,
+        "stable": false,
+        "tree": false
+      },
+      "components": {
+        "duplicate": [
+          199,
+          189,
+          188
+        ],
+        "law": [
+          197,
+          192,
+          192
+        ],
+        "masked": [
+          198,
+          195,
+          203
+        ],
+        "misbind": [
+          200,
+          196,
+          194
+        ],
+        "permuted": [
+          183,
+          181,
+          180
+        ],
+        "tree": [
+          198,
+          202,
+          198
+        ]
+      },
+      "pairs": {
+        "duplicate": {
+          "gains": 12,
+          "losses": 12
+        },
+        "law": {
+          "gains": 0,
+          "losses": 0
+        },
+        "masked": {
+          "gains": 12,
+          "losses": 15
+        },
+        "misbind": {
+          "gains": 8,
+          "losses": 10
+        },
+        "nested": {
+          "gains": 10,
+          "losses": 12
+        },
+        "permuted": {
+          "gains": 27,
+          "losses": 9
+        },
+        "tree": {
+          "gains": 10,
+          "losses": 17
+        }
+      },
+      "plain": {
+        "duplicate": {
+          "affine_exact": 49,
+          "answer_only": 6,
+          "changed_function": 317,
+          "domain_loss": 6,
+          "edge": 160,
+          "eligible": 390,
+          "exact": 87,
+          "exact_gains": 26,
+          "exact_losses": 137,
+          "interaction_exact": 38,
+          "numeric": 93,
+          "rational": 93,
+          "role": 164,
+          "same_rational_changed_domain": 5,
+          "stable": 66,
+          "structure": 159,
+          "total": 409
+        },
+        "law": {
+          "affine_exact": 50,
+          "answer_only": 5,
+          "changed_function": 244,
+          "domain_loss": 4,
+          "edge": 237,
+          "eligible": 390,
+          "exact": 145,
+          "exact_gains": 37,
+          "exact_losses": 90,
+          "interaction_exact": 95,
+          "numeric": 150,
+          "rational": 149,
+          "role": 161,
+          "same_rational_changed_domain": 6,
+          "stable": 123,
+          "structure": 212,
+          "total": 409
+        },
+        "masked": {
+          "affine_exact": 51,
+          "answer_only": 7,
+          "changed_function": 239,
+          "domain_loss": 5,
+          "edge": 225,
+          "eligible": 390,
+          "exact": 136,
+          "exact_gains": 30,
+          "exact_losses": 92,
+          "interaction_exact": 85,
+          "numeric": 143,
+          "rational": 141,
+          "role": 154,
+          "same_rational_changed_domain": 6,
+          "stable": 118,
+          "structure": 208,
+          "total": 409
+        },
+        "misbind": {
+          "affine_exact": 50,
+          "answer_only": 5,
+          "changed_function": 233,
+          "domain_loss": 4,
+          "edge": 232,
+          "eligible": 390,
+          "exact": 134,
+          "exact_gains": 25,
+          "exact_losses": 89,
+          "interaction_exact": 84,
+          "numeric": 139,
+          "rational": 138,
+          "role": 155,
+          "same_rational_changed_domain": 5,
+          "stable": 118,
+          "structure": 206,
+          "total": 409
+        },
+        "permuted": {
+          "affine_exact": 8,
+          "answer_only": 1,
+          "changed_function": 362,
+          "domain_loss": 0,
+          "edge": 79,
+          "eligible": 390,
+          "exact": 29,
+          "exact_gains": 5,
+          "exact_losses": 174,
+          "interaction_exact": 21,
+          "numeric": 30,
+          "rational": 29,
+          "role": 49,
+          "same_rational_changed_domain": 0,
+          "stable": 27,
+          "structure": 56,
+          "total": 409
+        },
+        "tree": {
+          "affine_exact": 53,
+          "answer_only": 5,
+          "changed_function": 211,
+          "domain_loss": 4,
+          "edge": 247,
+          "eligible": 390,
+          "exact": 162,
+          "exact_gains": 33,
+          "exact_losses": 69,
+          "interaction_exact": 109,
+          "numeric": 167,
+          "rational": 166,
+          "role": 175,
+          "same_rational_changed_domain": 3,
+          "stable": 145,
+          "structure": 228,
+          "total": 409
+        }
+      },
+      "prereg": {
+        "absolute": ">=208 exact of409 and >=167 conditionally stable of390; >=4 more exact than every matched control, two or more folds better than nested198; all components with fusion >=198; >=155/303 nonaffine and >=49/106 affine exact.",
+        "limits": "22 ambiguous affine cases excluded only from new training. Other supervision is arithmetic provenance, not semantic proof. Only previously derived rational labels; all original exact paths retained. 409 evaluation tasks are reused TRAIN. No held tests unless independent prospective gate.",
+        "primary": "law fused with archived nested at .80 * within-prompt standardization of mean raw student scores. All legal paths; order preserved on exact ties. Fixed five controls. Original 409 TRAIN, not TEST."
+      },
+      "receipt_sha256": "7ee23c7d74d01e8c44cbe6db9cc0d5be8ba4a364099fa00429dc6f9a23b70085",
+      "ties": {
+        "duplicate": {
+          "fused_tie": 0,
+          "raw_domain_tie": 335,
+          "raw_tie": 376,
+          "raw_value_tie": 330
+        },
+        "law": {
+          "fused_tie": 0,
+          "raw_domain_tie": 39,
+          "raw_tie": 373,
+          "raw_value_tie": 0
+        },
+        "masked": {
+          "fused_tie": 0,
+          "raw_domain_tie": 30,
+          "raw_tie": 370,
+          "raw_value_tie": 0
+        },
+        "misbind": {
+          "fused_tie": 0,
+          "raw_domain_tie": 27,
+          "raw_tie": 370,
+          "raw_value_tie": 0
+        },
+        "permuted": {
+          "fused_tie": 0,
+          "raw_domain_tie": 4,
+          "raw_tie": 402,
+          "raw_value_tie": 0
+        },
+        "tree": {
+          "fused_tie": 0,
+          "raw_domain_tie": 0,
+          "raw_tie": 349,
+          "raw_value_tie": 0
+        }
+      },
+      "totals": {
+        "duplicate": {
+          "affine_exact": 56,
+          "answer_only": 4,
+          "changed_function": 80,
+          "domain_loss": 4,
+          "edge": 270,
+          "eligible": 390,
+          "exact": 196,
+          "exact_gains": 16,
+          "exact_losses": 18,
+          "interaction_exact": 140,
+          "numeric": 200,
+          "rational": 200,
+          "role": 210,
+          "same_rational_changed_domain": 0,
+          "stable": 162,
+          "structure": 268,
+          "total": 409
+        },
+        "law": {
+          "affine_exact": 56,
+          "answer_only": 4,
+          "changed_function": 62,
+          "domain_loss": 4,
+          "edge": 272,
+          "eligible": 390,
+          "exact": 196,
+          "exact_gains": 10,
+          "exact_losses": 12,
+          "interaction_exact": 140,
+          "numeric": 200,
+          "rational": 200,
+          "role": 207,
+          "same_rational_changed_domain": 0,
+          "stable": 163,
+          "structure": 267,
+          "total": 409
+        },
+        "masked": {
+          "affine_exact": 55,
+          "answer_only": 4,
+          "changed_function": 55,
+          "domain_loss": 4,
+          "edge": 264,
+          "eligible": 390,
+          "exact": 199,
+          "exact_gains": 13,
+          "exact_losses": 12,
+          "interaction_exact": 144,
+          "numeric": 203,
+          "rational": 203,
+          "role": 211,
+          "same_rational_changed_domain": 0,
+          "stable": 164,
+          "structure": 265,
+          "total": 409
+        },
+        "misbind": {
+          "affine_exact": 55,
+          "answer_only": 4,
+          "changed_function": 60,
+          "domain_loss": 4,
+          "edge": 266,
+          "eligible": 390,
+          "exact": 198,
+          "exact_gains": 13,
+          "exact_losses": 13,
+          "interaction_exact": 143,
+          "numeric": 202,
+          "rational": 202,
+          "role": 210,
+          "same_rational_changed_domain": 0,
+          "stable": 159,
+          "structure": 264,
+          "total": 409
+        },
+        "nested": {
+          "affine_exact": 51,
+          "answer_only": 5,
+          "changed_function": 0,
+          "domain_loss": 5,
+          "edge": 264,
+          "eligible": 390,
+          "exact": 198,
+          "exact_gains": 0,
+          "exact_losses": 0,
+          "interaction_exact": 147,
+          "numeric": 203,
+          "rational": 203,
+          "role": 212,
+          "same_rational_changed_domain": 0,
+          "stable": 159,
+          "structure": 269,
+          "total": 409
+        },
+        "permuted": {
+          "affine_exact": 45,
+          "answer_only": 2,
+          "changed_function": 76,
+          "domain_loss": 2,
+          "edge": 254,
+          "eligible": 390,
+          "exact": 178,
+          "exact_gains": 9,
+          "exact_losses": 29,
+          "interaction_exact": 133,
+          "numeric": 180,
+          "rational": 180,
+          "role": 195,
+          "same_rational_changed_domain": 0,
+          "stable": 153,
+          "structure": 248,
+          "total": 409
+        },
+        "tree": {
+          "affine_exact": 58,
+          "answer_only": 3,
+          "changed_function": 62,
+          "domain_loss": 3,
+          "edge": 272,
+          "eligible": 390,
+          "exact": 203,
+          "exact_gains": 13,
+          "exact_losses": 8,
+          "interaction_exact": 145,
+          "numeric": 206,
+          "rational": 206,
+          "role": 214,
+          "same_rational_changed_domain": 2,
+          "stable": 171,
+          "structure": 272,
+          "total": 409
+        }
+      }
+    },
+    "laurent-fit": {
+      "arms": [
+        "tree",
+        "duplicate",
+        "permuted",
+        "misbind",
+        "masked",
+        "law"
+      ],
+      "gate": {
+        "absolute": ">=208 exact of409 and >=167 conditionally stable of390; >=4 more exact than every matched control, two or more folds better than nested198; all components with fusion >=198; >=155/303 nonaffine and >=49/106 affine exact.",
+        "limits": "22 ambiguous affine cases excluded only from new training. Other supervision is arithmetic provenance, not semantic proof. Only previously derived rational labels; all original exact paths retained. 409 evaluation tasks are reused TRAIN. No held tests unless independent prospective gate.",
+        "primary": "law fused with archived nested at .80 * within-prompt standardization of mean raw student scores. All legal paths; order preserved on exact ties. Fixed five controls. Original 409 TRAIN, not TEST."
+      },
+      "receipt_sha256": "2c0718b78ba93d6e27bac472f130ff286f00ca0d456341885e73d23aa8067d57",
+      "runtime": [
+        "3.12.16",
+        "2.8.0+cpu",
+        "2.5.5",
+        1,
+        1,
+        true
+      ],
+      "seeds": [
+        713,
+        997,
+        1201
+      ],
+      "steps": 168,
+      "total_archives_verified": 54
+    },
+    "laurent-floor": {
+      "catalogue": [
+        {
+          "by_pattern": {
+            "1": 65,
+            "5": 3
+          },
+          "classes": 80,
+          "layout": "law",
+          "n": 3,
+          "path_to_class_float_error": 2.173874191768732e-08,
+          "patterns": 68
+        },
+        {
+          "by_pattern": {
+            "1": 260,
+            "5": 12
+          },
+          "classes": 320,
+          "layout": "law",
+          "n": 4,
+          "path_to_class_float_error": 2.173874236177653e-08,
+          "patterns": 272
+        },
+        {
+          "by_pattern": {
+            "1": 650,
+            "5": 30
+          },
+          "classes": 800,
+          "layout": "law",
+          "n": 5,
+          "path_to_class_float_error": 2.173874236177653e-08,
+          "patterns": 680
+        },
+        {
+          "by_pattern": {
+            "1": 1300,
+            "5": 60
+          },
+          "classes": 1600,
+          "layout": "law",
+          "n": 6,
+          "path_to_class_float_error": 2.173874236177653e-08,
+          "patterns": 1360
+        },
+        {
+          "by_pattern": {
+            "1": 42,
+            "2": 6,
+            "5": 1,
+            "7": 3
+          },
+          "classes": 80,
+          "layout": "duplicate",
+          "n": 3,
+          "path_to_class_float_error": 2.173874191768732e-08,
+          "patterns": 52
+        },
+        {
+          "by_pattern": {
+            "1": 168,
+            "2": 24,
+            "5": 4,
+            "7": 12
+          },
+          "classes": 320,
+          "layout": "duplicate",
+          "n": 4,
+          "path_to_class_float_error": 2.1738741973198472e-08,
+          "patterns": 208
+        },
+        {
+          "by_pattern": {
+            "1": 420,
+            "2": 60,
+            "5": 10,
+            "7": 30
+          },
+          "classes": 800,
+          "layout": "duplicate",
+          "n": 5,
+          "path_to_class_float_error": 2.173874236177653e-08,
+          "patterns": 520
+        },
+        {
+          "by_pattern": {
+            "1": 840,
+            "2": 120,
+            "5": 20,
+            "7": 60
+          },
+          "classes": 1600,
+          "layout": "duplicate",
+          "n": 6,
+          "path_to_class_float_error": 2.173874236177653e-08,
+          "patterns": 1040
+        }
+      ],
+      "folds": [
+        {
+          "above_floor": [
+            0.11667744131940344,
+            0.11436749311345557,
+            0.12711734386342505
+          ],
+          "final": [
+            0.37666356563568115,
+            0.3743536174297333,
+            0.38710346817970276
+          ],
+          "fold": 0,
+          "layout": "law",
+          "lower": 0.2599861243162777,
+          "multiplicity": {
+            "1": 218,
+            "5": 42
+          }
+        },
+        {
+          "above_floor": [
+            0.03475380630648339,
+            0.036033041192652826,
+            0.04267031641161645
+          ],
+          "final": [
+            0.894315779209137,
+            0.8955950140953064,
+            0.90223228931427
+          ],
+          "fold": 0,
+          "layout": "duplicate",
+          "lower": 0.8595619729026536,
+          "multiplicity": {
+            "1": 88,
+            "2": 74,
+            "5": 55,
+            "7": 43
+          }
+        },
+        {
+          "above_floor": [
+            0.13561700318067837,
+            0.12624062631338406,
+            0.15423642132490445
+          ],
+          "final": [
+            0.411162793636322,
+            0.4017864167690277,
+            0.4297822117805481
+          ],
+          "fold": 1,
+          "layout": "law",
+          "lower": 0.27554579045564365,
+          "multiplicity": {
+            "1": 213,
+            "5": 44
+          }
+        },
+        {
+          "above_floor": [
+            0.03846671464908735,
+            0.030562125472909374,
+            0.060488365917092723
+          ],
+          "final": [
+            0.9326198697090149,
+            0.9247152805328369,
+            0.9546415209770203
+          ],
+          "fold": 1,
+          "layout": "duplicate",
+          "lower": 0.8941531550599275,
+          "multiplicity": {
+            "1": 77,
+            "2": 83,
+            "5": 49,
+            "7": 48
+          }
+        },
+        {
+          "above_floor": [
+            0.09552659127920438,
+            0.07552365992277432,
+            0.10238318178861905
+          ],
+          "final": [
+            0.371072381734848,
+            0.35106945037841797,
+            0.3779289722442627
+          ],
+          "fold": 2,
+          "layout": "law",
+          "lower": 0.27554579045564365,
+          "multiplicity": {
+            "1": 213,
+            "5": 44
+          }
+        },
+        {
+          "above_floor": [
+            0.030158483566932626,
+            0.040434622349433846,
+            0.04660477596729273
+          ],
+          "final": [
+            0.9443944096565247,
+            0.9546705484390259,
+            0.9608407020568848
+          ],
+          "fold": 2,
+          "layout": "duplicate",
+          "lower": 0.914235926089592,
+          "multiplicity": {
+            "1": 77,
+            "2": 77,
+            "5": 56,
+            "7": 47
+          }
+        }
+      ],
+      "receipt_sha256": "66aa6c83c1e5e1d26fff233a4fb591eef86e7cbbade46a77c82e429ad04dca16",
+      "scope": "In real arithmetic, exact-alias log-count correction gives one vote to each exact class. If k such classes have identical coefficient design the best per-item loss is log(k), not zero, and the induced unnormalized mass for that pattern is k*exp(score). This is a per-item lower bound not necessarily jointly attained by a shared reader. Every legal prediction still uses its original legality filter. No modified training or alternative score selection."
+    },
+    "laurent-release": {
+      "catalogue": [
+        {
+          "codes": 68,
+          "edge_density": {
+            "0": 36,
+            "1": 36,
+            "2": 36,
+            "3": 36
+          },
+          "functions": 80,
+          "multiplicity": {
+            "1": 65,
+            "5": 3
+          },
+          "n": 3,
+          "programs": 144,
+          "role_ids": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "codes": 272,
+          "edge_density": {
+            "0": 144,
+            "1": 144,
+            "2": 144,
+            "3": 144
+          },
+          "functions": 320,
+          "multiplicity": {
+            "1": 260,
+            "5": 12
+          },
+          "n": 4,
+          "programs": 576,
+          "role_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "codes": 680,
+          "edge_density": {
+            "0": 360,
+            "1": 360,
+            "2": 360,
+            "3": 360
+          },
+          "functions": 800,
+          "multiplicity": {
+            "1": 650,
+            "5": 30
+          },
+          "n": 5,
+          "programs": 1440,
+          "role_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "codes": 1360,
+          "edge_density": {
+            "0": 720,
+            "1": 720,
+            "2": 720,
+            "3": 720
+          },
+          "functions": 1600,
+          "multiplicity": {
+            "1": 1300,
+            "5": 60
+          },
+          "n": 6,
+          "programs": 2880,
+          "role_ids": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "fingerprint": {
+        "cyclic_classes": 72,
+        "five_way_codes": [
+          [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "functions": 80,
+        "programs": 144,
+        "worlds": [
+          [
+            2,
+            4,
+            8
+          ],
+          [
+            4,
+            8,
+            2
+          ],
+          [
+            8,
+            2,
+            4
+          ],
+          [
+            1,
+            6,
+            2
+          ],
+          [
+            2,
+            1,
+            6
+          ]
+        ]
+      },
+      "losses": [
+        {
+          "layout": "law",
+          "n": 3,
+          "pattern_multiplicities": {
+            "1": 65,
+            "5": 3
+          }
+        },
+        {
+          "layout": "duplicate",
+          "n": 3,
+          "pattern_multiplicities": {
+            "1": 42,
+            "2": 6,
+            "5": 1,
+            "7": 3
+          }
+        },
+        {
+          "layout": "law",
+          "n": 4,
+          "pattern_multiplicities": {
+            "1": 260,
+            "5": 12
+          }
+        },
+        {
+          "layout": "duplicate",
+          "n": 4,
+          "pattern_multiplicities": {
+            "1": 168,
+            "2": 24,
+            "5": 4,
+            "7": 12
+          }
+        },
+        {
+          "layout": "law",
+          "n": 5,
+          "pattern_multiplicities": {
+            "1": 650,
+            "5": 30
+          }
+        },
+        {
+          "layout": "duplicate",
+          "n": 5,
+          "pattern_multiplicities": {
+            "1": 420,
+            "2": 60,
+            "5": 10,
+            "7": 30
+          }
+        },
+        {
+          "layout": "law",
+          "n": 6,
+          "pattern_multiplicities": {
+            "1": 1300,
+            "5": 60
+          }
+        },
+        {
+          "layout": "duplicate",
+          "n": 6,
+          "pattern_multiplicities": {
+            "1": 840,
+            "2": 120,
+            "5": 20,
+            "7": 60
+          }
+        }
+      ],
+      "obligations": {
+        "colliding_classes": 15,
+        "orientation_tests": 6,
+        "reciprocals": 3
+      },
+      "receipt_sha256": "f53e50ffa2deb69d15d21eb8b4765436e6868d89c45af4ddfc738f36f39a62ed"
+    },
+    "tree-decision": {
+      "components": {
+        "exact_count": [
+          {
+            "eligible": 390,
+            "exact": 196,
+            "numeric": 200,
+            "stable": 164,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 202,
+            "numeric": 206,
+            "stable": 170,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 197,
+            "numeric": 200,
+            "stable": 163,
+            "total": 409
+          }
+        ],
+        "exact_raw": [
+          {
+            "eligible": 390,
+            "exact": 195,
+            "numeric": 200,
+            "stable": 167,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 202,
+            "numeric": 206,
+            "stable": 169,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 196,
+            "numeric": 201,
+            "stable": 163,
+            "total": 409
+          }
+        ],
+        "masked_count": [
+          {
+            "eligible": 390,
+            "exact": 195,
+            "numeric": 201,
+            "stable": 164,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 198,
+            "numeric": 202,
+            "stable": 166,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 196,
+            "numeric": 200,
+            "stable": 161,
+            "total": 409
+          }
+        ],
+        "rational_count": [
+          {
+            "eligible": 390,
+            "exact": 185,
+            "numeric": 191,
+            "stable": 158,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 190,
+            "numeric": 197,
+            "stable": 165,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 191,
+            "numeric": 196,
+            "stable": 160,
+            "total": 409
+          }
+        ],
+        "rational_raw": [
+          {
+            "eligible": 390,
+            "exact": 190,
+            "numeric": 197,
+            "stable": 164,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 194,
+            "numeric": 201,
+            "stable": 164,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 195,
+            "numeric": 203,
+            "stable": 161,
+            "total": 409
+          }
+        ],
+        "source_count": [
+          {
+            "eligible": 390,
+            "exact": 196,
+            "numeric": 201,
+            "stable": 161,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 198,
+            "numeric": 202,
+            "stable": 169,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 195,
+            "numeric": 198,
+            "stable": 163,
+            "total": 409
+          }
+        ],
+        "source_raw": [
+          {
+            "eligible": 390,
+            "exact": 195,
+            "numeric": 199,
+            "stable": 158,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 201,
+            "numeric": 205,
+            "stable": 166,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 201,
+            "numeric": 205,
+            "stable": 162,
+            "total": 409
+          }
+        ],
+        "unary_count": [
+          {
+            "eligible": 390,
+            "exact": 207,
+            "numeric": 212,
+            "stable": 171,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 201,
+            "numeric": 206,
+            "stable": 166,
+            "total": 409
+          },
+          {
+            "eligible": 390,
+            "exact": 197,
+            "numeric": 202,
+            "stable": 166,
+            "total": 409
+          }
+        ]
+      },
+      "contrasts": {
+        "count": {
+          "arms": [
+            [
+              "exact_count",
+              "exact_raw"
+            ],
+            [
+              "source_count",
+              "source_raw"
+            ],
+            [
+              "rational_count",
+              "rational_raw"
+            ]
+          ],
+          "gains": [
+            {
+              "exact": 1,
+              "stable": -1
+            },
+            {
+              "exact": -9,
+              "stable": -6
+            },
+            {
+              "exact": -1,
+              "stable": 1
+            }
+          ],
+          "recurrence_and_contrast": false,
+          "uniform_three": false
+        },
+        "domain": {
+          "arms": [
+            [
+              "exact_count",
+              "rational_count"
+            ],
+            [
+              "exact_raw",
+              "rational_raw"
+            ]
+          ],
+          "gains": [
+            {
+              "exact": 11,
+              "stable": 5
+            },
+            {
+              "exact": 9,
+              "stable": 7
+            }
+          ],
+          "recurrence_and_contrast": false,
+          "uniform_three": true
+        },
+        "features": {
+          "arms": [
+            [
+              "exact_count",
+              "masked_count"
+            ]
+          ],
+          "gains": [
+            {
+              "exact": -4,
+              "stable": -1
+            }
+          ],
+          "recurrence_and_contrast": false,
+          "uniform_three": false
+        },
+        "links": {
+          "arms": [
+            [
+              "exact_count",
+              "unary_count"
+            ]
+          ],
+          "gains": [
+            {
+              "exact": -4,
+              "stable": -1
+            }
+          ],
+          "recurrence_and_contrast": false,
+          "uniform_three": false
+        },
+        "marginal": {
+          "arms": [
+            [
+              "exact_count",
+              "source_count"
+            ],
+            [
+              "exact_raw",
+              "source_raw"
+            ]
+          ],
+          "gains": [
+            {
+              "exact": 7,
+              "stable": 7
+            },
+            {
+              "exact": -3,
+              "stable": 2
+            }
+          ],
+          "recurrence_and_contrast": false,
+          "uniform_three": false
+        }
+      },
+      "limits": "Every gate here is an explanatory screen on repeatedly seen development samples. Seeds are different optimizer starts, not independent data. No choosing the best control after the fact. Counts do not establish statistical significance, intent fidelity or transfer.",
+      "pairs": {
+        "exact_count": {
+          "exact_gain": 0,
+          "exact_loss": 0,
+          "stable_gain": 0,
+          "stable_loss": 0
+        },
+        "exact_raw": {
+          "exact_gain": 6,
+          "exact_loss": 5,
+          "stable_gain": 4,
+          "stable_loss": 5
+        },
+        "masked_count": {
+          "exact_gain": 8,
+          "exact_loss": 12,
+          "stable_gain": 9,
+          "stable_loss": 10
+        },
+        "nested": {
+          "exact_gain": 13,
+          "exact_loss": 13,
+          "stable_gain": 18,
+          "stable_loss": 11
+        },
+        "rational_count": {
+          "exact_gain": 15,
+          "exact_loss": 4,
+          "stable_gain": 11,
+          "stable_loss": 6
+        },
+        "rational_raw": {
+          "exact_gain": 14,
+          "exact_loss": 4,
+          "stable_gain": 12,
+          "stable_loss": 6
+        },
+        "source_count": {
+          "exact_gain": 11,
+          "exact_loss": 4,
+          "stable_gain": 12,
+          "stable_loss": 5
+        },
+        "source_raw": {
+          "exact_gain": 7,
+          "exact_loss": 9,
+          "stable_gain": 8,
+          "stable_loss": 7
+        },
+        "unary_count": {
+          "exact_gain": 8,
+          "exact_loss": 12,
+          "stable_gain": 7,
+          "stable_loss": 8
+        }
+      },
+      "promoted": false,
+      "receipt_sha256": "46685ac678e48777277d6ffec51cca1689607880f8aae6dbb7d0a5228948d2cb",
+      "recurrence": {
+        "components": false,
+        "ensemble": false,
+        "folds": true
+      },
+      "total": {
+        "exact_count": {
+          "affine_exact": 53,
+          "answer_only": 4,
+          "changed_function": 68,
+          "domain_loss": 4,
+          "edge": 271,
+          "eligible": 390,
+          "exact": 198,
+          "exact_gains": 13,
+          "exact_losses": 13,
+          "interaction_exact": 145,
+          "numeric": 202,
+          "rational": 202,
+          "role": 211,
+          "same_rational_changed_domain": 1,
+          "stable": 166,
+          "structure": 267,
+          "total": 409
+        },
+        "exact_raw": {
+          "affine_exact": 54,
+          "answer_only": 6,
+          "changed_function": 61,
+          "domain_loss": 6,
+          "edge": 266,
+          "eligible": 390,
+          "exact": 197,
+          "exact_gains": 11,
+          "exact_losses": 12,
+          "interaction_exact": 143,
+          "numeric": 203,
+          "rational": 203,
+          "role": 214,
+          "same_rational_changed_domain": 2,
+          "stable": 167,
+          "structure": 268,
+          "total": 409
+        },
+        "masked_count": {
+          "affine_exact": 53,
+          "answer_only": 4,
+          "changed_function": 64,
+          "domain_loss": 4,
+          "edge": 271,
+          "eligible": 390,
+          "exact": 202,
+          "exact_gains": 15,
+          "exact_losses": 11,
+          "interaction_exact": 149,
+          "numeric": 206,
+          "rational": 206,
+          "role": 216,
+          "same_rational_changed_domain": 1,
+          "stable": 167,
+          "structure": 275,
+          "total": 409
+        },
+        "nested": {
+          "affine_exact": 51,
+          "answer_only": 5,
+          "changed_function": 0,
+          "domain_loss": 5,
+          "edge": 264,
+          "eligible": 390,
+          "exact": 198,
+          "exact_gains": 0,
+          "exact_losses": 0,
+          "interaction_exact": 147,
+          "numeric": 203,
+          "rational": 203,
+          "role": 212,
+          "same_rational_changed_domain": 0,
+          "stable": 159,
+          "structure": 269,
+          "total": 409
+        },
+        "rational_count": {
+          "affine_exact": 51,
+          "answer_only": 6,
+          "changed_function": 72,
+          "domain_loss": 6,
+          "edge": 269,
+          "eligible": 390,
+          "exact": 187,
+          "exact_gains": 9,
+          "exact_losses": 20,
+          "interaction_exact": 136,
+          "numeric": 193,
+          "rational": 193,
+          "role": 202,
+          "same_rational_changed_domain": 4,
+          "stable": 161,
+          "structure": 262,
+          "total": 409
+        },
+        "rational_raw": {
+          "affine_exact": 51,
+          "answer_only": 7,
+          "changed_function": 68,
+          "domain_loss": 7,
+          "edge": 263,
+          "eligible": 390,
+          "exact": 188,
+          "exact_gains": 8,
+          "exact_losses": 18,
+          "interaction_exact": 137,
+          "numeric": 195,
+          "rational": 195,
+          "role": 205,
+          "same_rational_changed_domain": 5,
+          "stable": 160,
+          "structure": 260,
+          "total": 409
+        },
+        "source_count": {
+          "affine_exact": 49,
+          "answer_only": 4,
+          "changed_function": 67,
+          "domain_loss": 4,
+          "edge": 270,
+          "eligible": 390,
+          "exact": 191,
+          "exact_gains": 10,
+          "exact_losses": 17,
+          "interaction_exact": 142,
+          "numeric": 195,
+          "rational": 195,
+          "role": 207,
+          "same_rational_changed_domain": 0,
+          "stable": 159,
+          "structure": 262,
+          "total": 409
+        },
+        "source_raw": {
+          "affine_exact": 53,
+          "answer_only": 4,
+          "changed_function": 70,
+          "domain_loss": 4,
+          "edge": 271,
+          "eligible": 390,
+          "exact": 200,
+          "exact_gains": 16,
+          "exact_losses": 14,
+          "interaction_exact": 147,
+          "numeric": 204,
+          "rational": 204,
+          "role": 215,
+          "same_rational_changed_domain": 0,
+          "stable": 165,
+          "structure": 268,
+          "total": 409
+        },
+        "unary_count": {
+          "affine_exact": 51,
+          "answer_only": 5,
+          "changed_function": 76,
+          "domain_loss": 5,
+          "edge": 276,
+          "eligible": 390,
+          "exact": 202,
+          "exact_gains": 19,
+          "exact_losses": 15,
+          "interaction_exact": 151,
+          "numeric": 207,
+          "rational": 207,
+          "role": 217,
+          "same_rational_changed_domain": 3,
+          "stable": 167,
+          "structure": 277,
+          "total": 409
+        }
+      }
+    },
+    "tree-factorial": {
+      "arms": [
+        "exact_count",
+        "exact_raw",
+        "source_count",
+        "source_raw",
+        "rational_count",
+        "rational_raw",
+        "unary_count",
+        "masked_count"
+      ],
+      "receipt_sha256": "fe42593b7f5777eec5a3360825a3ffdd75c94acad5dddcfd1191bfbc0d146c0e",
+      "rules": {
+        "contrasts": "Mechanism supported descriptively only if recurrence and both exact and stable differences >=3 in each matched comparison: count over raw at all three supervision scopes; exact over source at both count settings; exact over rational at both settings. Separately compare typed links to duplicated roles, extra event features to masking. No independent significance or retraining on evaluation.",
+        "disclosure": "The raw path and corrected denominators differ at training only. Source trains on one supplied author path, exact marginal on all paths equivalent including definedness, rational on all unconditional rational aliases. Rational target training does not change the legal signed decoder or exact evaluation.",
+        "primary": "exact_count, old tree matched control on fresh seeds only. Same exposed data. No promotion regardless of outcome.",
+        "recurrence": ">=203 exact and >=167 stable; all three component fusions >=198 exact and >=159 stable; at least two grouped folds positive over frozen nested on BOTH exact and stable jointly."
+      },
+      "runtime": [
+        "3.12.16",
+        "2.8.0+cpu",
+        "2.5.5",
+        1,
+        1,
+        true
+      ],
+      "seeds": [
+        1717,
+        2549,
+        3251
+      ],
+      "steps": 168,
+      "total_archives_verified": 72
+    }
+  }
+}
