@@ -1,0 +1,85 @@
+{
+  "decision": "Source errors verified and corrected for this experiment only. No learned improvement admitted: 21\u219222/52, but repeat also 22. No promotion, no held model selection. Source-identity accuracy is not mathematical equivalence.",
+  "evidence": {
+    "one_training_run_steps": 144,
+    "public_refit": {
+      "decisions": 729,
+      "fits": 9,
+      "updates": 1296
+    },
+    "trainer": "f18199b03bdcdc20ebbe0c0d647101630618ee448a56f3d31efde937be8b1206",
+    "warning": "69f564bae1af2ac2bbe360740e08280301189ae3255af5de02ef24d00ae28d65"
+  },
+  "kernel_control": {
+    "corrected": 13,
+    "repeat": 13,
+    "source": 13
+  },
+  "model": "4,028 weights from scratch. 8 family choices \u00d7 144 programs, score shared geometry and compositional unit features; aggregate over 554 classes, initial mass normalized by class multiplicity, plus 0.35 family-head loss. 3 folds \u00d7 3 arms \u00d7 144 full-batch updates. Primary exact function over 52 dual judgments. Other pooled scores on 243 still include unreviewed labels.",
+  "protocol": "Pinned GSM8K TRAIN only, two visible numerals, initial pool 188 virtual constants and 67 physical aliases. 32+32 selected by old masked-text fold, old risk flag, division flag and nearest length. Two independent native model readings sealed before comparison with source. Convenience sample, not human adjudication or an error-rate estimate.",
+  "question": "Does correcting hidden-constant provenance on a small dual-reviewed subset improve mathematical interpretation?",
+  "replay": "Private supervised examples omitted. Trainer interface in d12xa_semantic_public.py, warning in d12xa_alias_warning_public.py, exact class definitions in d12xa_virtual_classes.py. Local portable refit verified all 729 predictions across nine fits; an outside reader needs separately reviewed records to train. No prompts, source IDs, raw judgments, policies or secrets in this report.",
+  "results": {
+    "all": {
+      "corrected": {
+        "chosen_family": 181,
+        "corrected_gain": 0,
+        "corrected_loss": 0,
+        "exact": 84,
+        "family_head": 194,
+        "n": 243,
+        "numeric": 89
+      },
+      "repeat": {
+        "chosen_family": 178,
+        "corrected_gain": 5,
+        "corrected_loss": 2,
+        "exact": 81,
+        "family_head": 190,
+        "n": 243,
+        "numeric": 87
+      },
+      "source": {
+        "chosen_family": 174,
+        "corrected_gain": 5,
+        "corrected_loss": 2,
+        "exact": 81,
+        "family_head": 189,
+        "n": 243,
+        "numeric": 86
+      }
+    },
+    "dual": {
+      "corrected": {
+        "chosen_family": 43,
+        "corrected_gain": 0,
+        "corrected_loss": 0,
+        "exact": 22,
+        "family_head": 41,
+        "n": 52,
+        "numeric": 22
+      },
+      "repeat": {
+        "chosen_family": 42,
+        "corrected_gain": 1,
+        "corrected_loss": 1,
+        "exact": 22,
+        "family_head": 42,
+        "n": 52,
+        "numeric": 22
+      },
+      "source": {
+        "chosen_family": 41,
+        "corrected_gain": 1,
+        "corrected_loss": 0,
+        "exact": 21,
+        "family_head": 39,
+        "n": 52,
+        "numeric": 21
+      }
+    }
+  },
+  "semantics": "52 dual accepted readings agreed on bound two-variable partial integer functions; 8 had different representation family IDs. Existing source matched observed answers for all 52 but only 48 full functions. Four reviewed entries had copied a visible value instead of using an independent written constant. Correction preserves current numerical answers, but 38 alternative legal value assignments separate the two interpretations. These are mathematical witnesses, not independent natural problems.",
+  "training": "12 cases not dual-accepted omitted identically in every arm. Same 243 row positions. Source = previous labels. Corrected = replace four labels in place. Repeat = replace those rows by nearest available already-present hidden stories with same original fold, risk and division flags, preserving total hidden count but not exact atom histogram. Physical auxiliary pool of 409 stories grouped jointly with primary stories, excluding the entire validation fold. No numeric or author fields enter the text encoder.",
+  "warning": "Post hoc warning on 67 alias cases returned 7 candidates, including all 4 confirmed errors. Other 3 not adjudicated in this iteration. Never use the warning to relabel automatically. For example a nonnumeric adjective can mention double without giving an arithmetic premise."
+}
