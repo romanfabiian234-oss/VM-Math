@@ -1,0 +1,319 @@
+{
+  "caution": "Use only own trusted checkpoints with SHA-256 obtained from a separate trusted record. Hash equality is not authentication. Store snapshots and receipts privately. Cross-platform, hardware or version reproducibility not established. A lost worker must still be replaced by the caller after confirming it stopped. No kill, outage, scheduler or quota event was induced.",
+  "fault_exercise": {
+    "admitted": true,
+    "api": "84c69a49c25afa7224c83130efb4805c90f4c89841b543067010e08e1bc83bfa",
+    "core": "588bc51d65d873fe0ac34f93c11e47b4fc261b62f9a81f44924274e64405bd84",
+    "elapsed": 43.11087300600775,
+    "failure_step": 303,
+    "note": "Deliberately simulated archive writer failure, not an operating-system kill. Partial generation remained unpublished; resumed in fresh directory from earlier trusted receipt, changed cadence. Compares final model bytes against archived independent joined optimizer run. No claim about automatic scheduling.",
+    "published": [
+      {
+        "bytes": 3704515,
+        "chain": "391d764ab4047b41bb684bbab5496f04dabc845c4212fa44a2a5bb9ac8f62aa8",
+        "previous_step": 0,
+        "save_s": 0.226996836005128,
+        "seed": 109,
+        "sha256": "89eb0545a889ad867d4be14bb3cdcf25405dade7b6f031038630b319ea0a2d74",
+        "step": 101,
+        "train_s": 6.486454040001263
+      },
+      {
+        "bytes": 3773435,
+        "chain": "6461629b55a88662cc420cfd81876fc097ff96323e5ae7b1a2758a81e893e62b",
+        "previous_step": 101,
+        "save_s": 0.1695108510029968,
+        "seed": 109,
+        "sha256": "1563410e1cca2abae610b8771c64952d27c77478d91b09ab04a2c638ce9a3180",
+        "step": 202,
+        "train_s": 6.1920690319966525
+      },
+      {
+        "bytes": 3780172,
+        "chain": "0a9e81c7180a237a7b47d2f3e0d955696e9502d1f5748b880a3c0add1116eab2",
+        "previous_step": 202,
+        "save_s": 0.1746333990013227,
+        "seed": 109,
+        "sha256": "27adc4339fd01c2dc8533575ecc2f5e0b8066426f6e16f84e5a217f7128220f3",
+        "step": 315,
+        "train_s": 6.527311070996802
+      },
+      {
+        "bytes": 3779752,
+        "chain": "7d902e436233f31045270c6aa1fd2f9efdcbd3e189c6fb6c78f4487428c8dbc8",
+        "previous_step": 315,
+        "save_s": 0.29922093299683183,
+        "seed": 109,
+        "sha256": "a7579cd7a8e02f5ace8d3d55c18fed32179839cc01d211601ae2d029674c289b",
+        "step": 428,
+        "train_s": 6.85699869900418
+      },
+      {
+        "bytes": 3782399,
+        "chain": "077371064fbe1a6856bfd19626b36a0e9f8ceb2d60fda9615e94e4349cc471f6",
+        "previous_step": 428,
+        "save_s": 0.21274893199733924,
+        "seed": 109,
+        "sha256": "e60d3fe8c3201362e11dd489650977cf6a1774b30afa8cdd69d148342ddb0271",
+        "step": 540,
+        "train_s": 7.328127840009984
+      }
+    ],
+    "recovered_from": 202,
+    "redone_steps": 101,
+    "route": "inprocess_checkpoint_failure",
+    "seed": 109,
+    "verified_tensors": 27
+  },
+  "files": {
+    "d12a_broad_package.py": "dcca154d52d8d9b906c79317493ed69075aec40b61bbdda8a788c73dbeeea087",
+    "d12a_continuation.py": "588bc51d65d873fe0ac34f93c11e47b4fc261b62f9a81f44924274e64405bd84",
+    "d12a_joined_update.py": "d565778537777135b3e04bfa6645d785b72fe860ca6b604d0683619c76e47b99",
+    "d12a_periodic.py": "84c69a49c25afa7224c83130efb4805c90f4c89841b543067010e08e1bc83bfa",
+    "d12a_portable_fit.py": "3eb402f9e2828b9b272ce743cd43dec9bd6eb50851120a0a0230544bd4d9d8b8",
+    "d12a_runtime.py": "7ca8bc3fc1c62b7675f7b463be216a2fdb7b7f93ff3c9977838fd56b0f200e2e",
+    "d12a_verify_resume.py": "fe0a2fc8675cb03e337eb72bd6162853a9be3bfa11db317516acc3557b118e17",
+    "d12s_integer_plan_classes.py": "6c6aa408855bafe1b484ba3170b45369283080ce3db56bad147de2fed8656e2a",
+    "d12s_integer_plan_extended.py": "be015a08418bc5d58ea29c423e15a0bb3fd293555732177676081e53df47110a",
+    "neural_checkpoint.py": "ff1e7dd91562c6b46c1177cf43a9217514fdfa95ba4a17f2d9e078417861cb1b"
+  },
+  "method": "Existing tensor/JSON portable format (numpy allow_pickle=False). Verify recipe, data and code hashes, two CPU threads, optimizer moments and step, Python sampler, torch RNG, model, and an incrementally hashed chain over sample IDs and all three loss terms. Before publication fsync and read back every generation, then link atomically without overwriting on a local POSIX volume. Earlier generations remain usable.",
+  "motivation": "The earlier joined benchmark saved model tensors but not a resumable optimizer. Keep the full private state and trusted generation receipt, not only weights. This profile is specific to the 540-update FP32 joined mean_domain recipe.",
+  "public_replay": {
+    "chain": "452a513fc479a1ab3427ca6bee9c8f95c029c62a18933aee22bf1715ea809c7f",
+    "equal_fields": [
+      "chain",
+      "config",
+      "model",
+      "optimizer",
+      "sampling",
+      "step",
+      "torch_cpu"
+    ],
+    "model_tensors": 27,
+    "optimizer_slots": 27,
+    "seed": 37,
+    "state_equal": true,
+    "step": 540
+  },
+  "qualification": "Separate ordinary worker invocations for two seeds. Both final models equal the archived earlier uninterrupted models, 54/54 tensors. Fresh controls match the entire restored state, including exact float tensor bytes; the batch/loss chain is a digest comparison, not a full published trace. A separate third seed fault test interrupts only a temporary archive writer at update 303 in a single job: step 202 survives, 101 steps redone, then 27/27 model tensors match. Worker timing in UTC, intervals between worker-script marks include command startup and dispatch, not unexplained idle.",
+  "receipts": {
+    "d12a-periodic-recovery.json": "3c406e70c0f7b0df2d23c31fb13f8384b2787b19f33c17b81c2872f345b34c59",
+    "d12a-resume-control.json": "0a143d52a19fb4a4b65c18941775c34914d1857355b18b6ad7c1309841b09778",
+    "d12a-resume-final.json": "e78d4b982251d5e31e2f95a056621d11232ffd4c23a348db1e0d05dbf1f03ee2",
+    "d12a-resume-middle.json": "fc07c6daf3f968664afc33042ec5ef77d4697e09ef658e4eb93574b23b24b358",
+    "d12a-resume-portable.json": "a2a00348923992415120fc6bfe5d59baef2153e3deb7949302fba69315b58604",
+    "d12a-resume-precheck.json": "3effa420318ca65862b2cbda7bc431c08ec5e0cb0b5c4aa25823c97dfa5236aa",
+    "d12a-resume-start.json": "6e3994ab2872c7157b9a44009d2db376b22904f5b834dbb0e8d34bf46bd51934"
+  },
+  "reproduce": [
+    "Use the listed modules together, trusted official GSM8K train.jsonl, one Python process at a time. OS: Linux with POSIX hard links. Do not run Python with assertions disabled. Replace SHA placeholders only with trusted JSON receipts printed by the preceding command.",
+    "python d12a_continuation.py --train train.jsonl --seed 37 --stop 137 --out a.npz",
+    "python d12a_continuation.py --train train.jsonl --seed 37 --resume a.npz SHA_A --stop 389 --out b.npz",
+    "python d12a_continuation.py --train train.jsonl --seed 37 --resume b.npz SHA_B --stop 540 --out c.npz",
+    "python d12a_verify_resume.py --train train.jsonl --seed 37 --checkpoint c.npz SHA_C",
+    "Repeat for seed 83 using fresh names. For a single trainer with intra-run generations:",
+    "python d12a_periodic.py --train train.jsonl --seed 109 --every 101 --out-dir generations",
+    "To continue from a previously verified 202 snapshot, only after the earlier process has stopped:",
+    "python d12a_periodic.py --train train.jsonl --seed 109 --every 113 --resume generations/step-0202.npz SHA_202 --out-dir continued"
+  ],
+  "runtime": {
+    "cpu_threads": 2,
+    "numpy": "2.5.5",
+    "python": "3.12",
+    "torch": "2.8.0+cpu"
+  },
+  "safety": {
+    "admitted": true,
+    "bytes": 2396467,
+    "chain": "3f1b34f0dc88dc4b8a3f0b8af889e10ac4177b714617edf2fa7981e8b96d684c",
+    "code": "588bc51d65d873fe0ac34f93c11e47b4fc261b62f9a81f44924274e64405bd84",
+    "note": "Three steps + restore + four steps exact on model, optimizer, random streams and batch/loss hash, same process only. Does not prove cross-process replay.",
+    "refusals": [
+      "wrong_seed",
+      "truncated",
+      "untrusted",
+      "overwrite",
+      "sampling",
+      "optimizer",
+      "torch_cpu"
+    ],
+    "route": "resume_safety"
+  },
+  "source": "https://github.com/openai/grade-school-math/tree/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data",
+  "stages": [
+    {
+      "admitted": true,
+      "began": "2026-12-12T07:57:17.768607+00:00",
+      "code": "588bc51d65d873fe0ac34f93c11e47b4fc261b62f9a81f44924274e64405bd84",
+      "dependency": null,
+      "elapsed": 18.471547947003273,
+      "ended": "2026-12-12T07:57:36.240145+00:00",
+      "entries": {
+        "37": {
+          "bytes": 3740566,
+          "chain": "d0ad9eb810282cc92fe6d3add3f80ea08bf2ce5d672f8f862885b70eac953f87",
+          "init_or_restore_s": 0.629760041992995,
+          "save_or_compare_s": 0.17817717300204094,
+          "sha256": "6bed1e8a086373496b1f797f1f4d2a51593c75bd2d68c5744c1dc58c1f67e8b0",
+          "start_step": 0,
+          "step": 137,
+          "train_s": 7.93232316999638
+        },
+        "83": {
+          "bytes": 3751304,
+          "chain": "75fd3f4c1f83bb7936f50aa67c39dc9e788dc1e0d95646440289420494d0f10e",
+          "init_or_restore_s": 0.0076718199998140335,
+          "save_or_compare_s": 0.1864678629935952,
+          "sha256": "85179870bd5c7ef18c0fa6c0e217635d5df54531747c755ccccdb660eb442c4d",
+          "start_step": 0,
+          "step": 137,
+          "train_s": 8.483703060002881
+        }
+      },
+      "part": "prefix",
+      "portable": "ff1e7dd91562c6b46c1177cf43a9217514fdfa95ba4a17f2d9e078417861cb1b",
+      "prior": "790922b3e08008d3d96116a7c02e5547da1de923336073efec9e2dd191a988d2",
+      "route": "resume_cross_invocation"
+    },
+    {
+      "admitted": true,
+      "began": "2026-12-12T07:57:38.030775+00:00",
+      "code": "588bc51d65d873fe0ac34f93c11e47b4fc261b62f9a81f44924274e64405bd84",
+      "dependency": "6e3994ab2872c7157b9a44009d2db376b22904f5b834dbb0e8d34bf46bd51934",
+      "elapsed": 30.173051050005597,
+      "ended": "2026-12-12T07:58:08.203811+00:00",
+      "entries": {
+        "37": {
+          "bytes": 3780319,
+          "chain": "d3be2f079c7f1291ccabcf4b6e249a902237de0bc78f13172b930dd43bc1a8b1",
+          "init_or_restore_s": 0.5541539469995769,
+          "save_or_compare_s": 0.1646577450010227,
+          "sha256": "7fd99ba3be43db5b17cb35a2cd0d0a0329d7e901438f9a054fa24c6477eba082",
+          "start_step": 137,
+          "step": 389,
+          "train_s": 14.232085018986254
+        },
+        "83": {
+          "bytes": 3780404,
+          "chain": "850ba03bb0b8b1f5614a6da77a1993707356940af82cc8ed82da196b39ac91aa",
+          "init_or_restore_s": 0.04022264000377618,
+          "save_or_compare_s": 0.16957931400975212,
+          "sha256": "6c5b88407d4c46b4f0533a3c97aeec7c2ef5ae9e8203c8a37477847654974bf4",
+          "start_step": 137,
+          "step": 389,
+          "train_s": 14.111694567996892
+        }
+      },
+      "part": "middle",
+      "portable": "ff1e7dd91562c6b46c1177cf43a9217514fdfa95ba4a17f2d9e078417861cb1b",
+      "prior": "790922b3e08008d3d96116a7c02e5547da1de923336073efec9e2dd191a988d2",
+      "route": "resume_cross_invocation"
+    },
+    {
+      "admitted": true,
+      "began": "2026-12-12T07:58:10.156734+00:00",
+      "code": "588bc51d65d873fe0ac34f93c11e47b4fc261b62f9a81f44924274e64405bd84",
+      "dependency": "fc07c6daf3f968664afc33042ec5ef77d4697e09ef658e4eb93574b23b24b358",
+      "elapsed": 18.489959211001405,
+      "ended": "2026-12-12T07:58:28.646684+00:00",
+      "entries": {
+        "37": {
+          "bytes": 3782316,
+          "chain": "452a513fc479a1ab3427ca6bee9c8f95c029c62a18933aee22bf1715ea809c7f",
+          "init_or_restore_s": 0.6165359590086155,
+          "matched_original_tensors": 27,
+          "save_or_compare_s": 0.16938286898948718,
+          "sha256": "1795664df8e19a2513e8e1d24265c37ac935f9de830ccea15ace11a08f9fe367",
+          "start_step": 389,
+          "step": 540,
+          "train_s": 8.50496703099634
+        },
+        "83": {
+          "bytes": 3781613,
+          "chain": "e2ea4c0bf38e0d94cbb88f5389c96526bdaf628306a95c4c95bbbfe13036e5e7",
+          "init_or_restore_s": 0.042900636995909736,
+          "matched_original_tensors": 27,
+          "save_or_compare_s": 0.17389107501367107,
+          "sha256": "c6faa49f4535bc6da03cb35ed3e3f83d9839a268968088f79933900df93b8fed",
+          "start_step": 389,
+          "step": 540,
+          "train_s": 7.943779367997195
+        }
+      },
+      "part": "remainder",
+      "portable": "ff1e7dd91562c6b46c1177cf43a9217514fdfa95ba4a17f2d9e078417861cb1b",
+      "prior": "790922b3e08008d3d96116a7c02e5547da1de923336073efec9e2dd191a988d2",
+      "route": "resume_cross_invocation"
+    },
+    {
+      "admitted": true,
+      "began": "2026-12-12T07:58:30.286163+00:00",
+      "code": "588bc51d65d873fe0ac34f93c11e47b4fc261b62f9a81f44924274e64405bd84",
+      "dependency": "e78d4b982251d5e31e2f95a056621d11232ffd4c23a348db1e0d05dbf1f03ee2",
+      "elapsed": 62.965633245999925,
+      "ended": "2026-12-12T07:59:33.251784+00:00",
+      "entries": {
+        "37": {
+          "bytewise_match": true,
+          "chain": "452a513fc479a1ab3427ca6bee9c8f95c029c62a18933aee22bf1715ea809c7f",
+          "fields": [
+            "chain",
+            "config",
+            "model",
+            "optimizer",
+            "sampling",
+            "step",
+            "torch_cpu"
+          ],
+          "init_or_restore_s": 0.5035004189994652,
+          "matched_original_tensors": 27,
+          "optimizer_slots": 27,
+          "save_or_compare_s": 0.04174532300385181,
+          "start_step": 0,
+          "step": 540,
+          "train_s": 30.47510658900137
+        },
+        "83": {
+          "bytewise_match": true,
+          "chain": "e2ea4c0bf38e0d94cbb88f5389c96526bdaf628306a95c4c95bbbfe13036e5e7",
+          "fields": [
+            "chain",
+            "config",
+            "model",
+            "optimizer",
+            "sampling",
+            "step",
+            "torch_cpu"
+          ],
+          "init_or_restore_s": 0.006024150003213435,
+          "matched_original_tensors": 27,
+          "optimizer_slots": 27,
+          "save_or_compare_s": 0.04957654100144282,
+          "start_step": 0,
+          "step": 540,
+          "train_s": 30.929808631000924
+        }
+      },
+      "part": "control",
+      "portable": "ff1e7dd91562c6b46c1177cf43a9217514fdfa95ba4a17f2d9e078417861cb1b",
+      "prior": "790922b3e08008d3d96116a7c02e5547da1de923336073efec9e2dd191a988d2",
+      "route": "resume_cross_invocation"
+    }
+  ],
+  "status": "Experimental training recovery method. No change to model parameters, existing queue, scheduler or default launch path. No claim of automatic restart, continuous activity or resistance to platform limits.",
+  "timing": {
+    "adjacent_worker_start_gaps_s": [
+      1.79063,
+      1.952923
+    ],
+    "median_adjacent_worker_start_gap_s": 1.8717765,
+    "median_save_s": 0.1717351945117116,
+    "saves": 6,
+    "snapshot_bytes": [
+      3740566,
+      3782316
+    ]
+  },
+  "title": "VM-Math | Reproducible joined CPU optimizer continuation"
+}
