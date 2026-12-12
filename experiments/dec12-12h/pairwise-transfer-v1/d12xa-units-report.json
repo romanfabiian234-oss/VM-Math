@@ -1,0 +1,430 @@
+{
+  "caveats": "Signed exact is equality of the intended two-step partial integer function, not merely answer equality. Legacy uses previous standardized geometry and tree scores. GSM8K numeric uses full denominator 1319; unsupported prompts count as misses. Permissive parsing is diagnostic only. Raw signed score 70 does not exceed the previous three-hour ensemble 75. No claim of broad generalization or support for arbitrary prose.",
+  "cv": {
+    "bound": {
+      "answer": 160,
+      "bound_losses": 0,
+      "bound_wins": 0,
+      "exact": 157,
+      "geometry": 145,
+      "lca": 153,
+      "n": 409,
+      "op": 157,
+      "root": 207
+    },
+    "legacy": {
+      "answer": 141,
+      "bound_losses": 19,
+      "bound_wins": 41,
+      "exact": 135,
+      "geometry": 119,
+      "lca": 128,
+      "n": 409,
+      "op": 131,
+      "root": 186
+    },
+    "mean": {
+      "answer": 136,
+      "bound_losses": 6,
+      "bound_wins": 30,
+      "exact": 133,
+      "geometry": 122,
+      "lca": 133,
+      "n": 409,
+      "op": 135,
+      "root": 195
+    },
+    "shuffle": {
+      "answer": 138,
+      "bound_losses": 15,
+      "bound_wins": 38,
+      "exact": 134,
+      "geometry": 117,
+      "lca": 132,
+      "n": 409,
+      "op": 139,
+      "root": 201
+    },
+    "slots": {
+      "answer": 149,
+      "bound_losses": 12,
+      "bound_wins": 22,
+      "exact": 147,
+      "geometry": 129,
+      "lca": 143,
+      "n": 409,
+      "op": 147,
+      "root": 205
+    }
+  },
+  "decision": "No promotion or sealed evaluation. Holm correction across four planned contrasts (bound vs legacy and shuffle respectively, for SVAMP and CogComp) fails; no difference on SVAMP vs legacy. Other panels exploratory.",
+  "diagnostics": {
+    "asdiv": {
+      "both_exact": {},
+      "n": 180,
+      "signed_exact": {
+        "bound": 93,
+        "legacy": 80,
+        "mean": 85,
+        "shuffle": 81,
+        "slots": 85
+      },
+      "vs_legacy": {
+        "deltas": [
+          13
+        ],
+        "groups": 180,
+        "losses": 6,
+        "net": 13,
+        "net_pp": 7.222222222222222,
+        "paired_p": 0.01463329792022705,
+        "wins": 19
+      },
+      "vs_shuffle": {
+        "deltas": [
+          12
+        ],
+        "groups": 180,
+        "losses": 8,
+        "net": 12,
+        "net_pp": 6.666666666666667,
+        "paired_p": 0.03569813817739487,
+        "wins": 20
+      }
+    },
+    "cogcomp": {
+      "both_exact": {},
+      "n": 189,
+      "signed_exact": {
+        "bound": 66,
+        "legacy": 47,
+        "mean": 55,
+        "shuffle": 52,
+        "slots": 60
+      },
+      "vs_legacy": {
+        "deltas": [
+          19
+        ],
+        "groups": 189,
+        "losses": 6,
+        "net": 19,
+        "net_pp": 10.052910052910052,
+        "paired_p": 0.0008779102936387062,
+        "wins": 25
+      },
+      "vs_shuffle": {
+        "deltas": [
+          14
+        ],
+        "groups": 189,
+        "losses": 8,
+        "net": 14,
+        "net_pp": 7.407407407407407,
+        "paired_p": 0.016124801710247993,
+        "wins": 22
+      }
+    },
+    "distraction insertion": {
+      "both_exact": {
+        "bound": 6,
+        "legacy": 3,
+        "mean": 3,
+        "shuffle": 3,
+        "slots": 4
+      },
+      "n": 74,
+      "signed_exact": {
+        "bound": 22,
+        "legacy": 14,
+        "mean": 16,
+        "shuffle": 14,
+        "slots": 17
+      },
+      "vs_legacy": {
+        "deltas": [
+          8
+        ],
+        "groups": 37,
+        "losses": 1,
+        "net": 8,
+        "net_pp": 10.81081081081081,
+        "paired_p": 0.078125,
+        "wins": 6
+      },
+      "vs_shuffle": {
+        "deltas": [
+          8
+        ],
+        "groups": 37,
+        "losses": 2,
+        "net": 8,
+        "net_pp": 10.81081081081081,
+        "paired_p": 0.13671875,
+        "wins": 8
+      }
+    },
+    "gsm": {
+      "both_exact": {},
+      "n": 116,
+      "signed_exact": {
+        "bound": 43,
+        "legacy": 38,
+        "mean": 42,
+        "shuffle": 35,
+        "slots": 44
+      },
+      "vs_legacy": {
+        "deltas": [
+          5
+        ],
+        "groups": 116,
+        "losses": 6,
+        "net": 5,
+        "net_pp": 4.310344827586207,
+        "paired_p": 0.332305908203125,
+        "wins": 11
+      },
+      "vs_shuffle": {
+        "deltas": [
+          8
+        ],
+        "groups": 116,
+        "losses": 6,
+        "net": 8,
+        "net_pp": 6.896551724137931,
+        "paired_p": 0.11531829833984375,
+        "wins": 14
+      }
+    },
+    "problem understanding": {
+      "both_exact": {
+        "bound": 8,
+        "legacy": 5,
+        "mean": 8,
+        "shuffle": 5,
+        "slots": 7
+      },
+      "n": 82,
+      "signed_exact": {
+        "bound": 24,
+        "legacy": 18,
+        "mean": 22,
+        "shuffle": 18,
+        "slots": 20
+      },
+      "vs_legacy": {
+        "deltas": [
+          6
+        ],
+        "groups": 41,
+        "losses": 3,
+        "net": 6,
+        "net_pp": 7.317073170731708,
+        "paired_p": 0.216796875,
+        "wins": 7
+      },
+      "vs_shuffle": {
+        "deltas": [
+          6
+        ],
+        "groups": 41,
+        "losses": 4,
+        "net": 6,
+        "net_pp": 7.317073170731708,
+        "paired_p": 0.213134765625,
+        "wins": 9
+      }
+    },
+    "svamp": {
+      "both_exact": {},
+      "n": 94,
+      "signed_exact": {
+        "bound": 33,
+        "legacy": 33,
+        "mean": 33,
+        "shuffle": 32,
+        "slots": 34
+      },
+      "vs_legacy": {
+        "deltas": [
+          0
+        ],
+        "groups": 94,
+        "losses": 5,
+        "net": 0,
+        "net_pp": 0.0,
+        "paired_p": 1.0,
+        "wins": 5
+      },
+      "vs_shuffle": {
+        "deltas": [
+          1
+        ],
+        "groups": 94,
+        "losses": 5,
+        "net": 1,
+        "net_pp": 1.0638297872340425,
+        "paired_p": 1.0,
+        "wins": 6
+      }
+    }
+  },
+  "folds": [
+    {
+      "bound": 46,
+      "legacy": 42,
+      "mean": 41,
+      "shuffle": 41,
+      "slots": 45
+    },
+    {
+      "bound": 57,
+      "legacy": 51,
+      "mean": 50,
+      "shuffle": 48,
+      "slots": 56
+    },
+    {
+      "bound": 54,
+      "legacy": 42,
+      "mean": 42,
+      "shuffle": 45,
+      "slots": 46
+    }
+  ],
+  "frozen_weights_digest": "2d927ea61d414efda67caae019c4033c9446abdcfdf74e967954d874e5e1708c",
+  "gsm8k_numeric": {
+    "bound": {
+      "correct": 70,
+      "n": 752,
+      "strict_correct": 69,
+      "strict_n": 719,
+      "total": 1319,
+      "two_correct": 21
+    },
+    "legacy": {
+      "correct": 62,
+      "n": 752,
+      "strict_correct": 61,
+      "strict_n": 719,
+      "total": 1319,
+      "two_correct": 21
+    },
+    "mean": {
+      "correct": 69,
+      "n": 752,
+      "strict_correct": 68,
+      "strict_n": 719,
+      "total": 1319,
+      "two_correct": 21
+    },
+    "shuffle": {
+      "correct": 60,
+      "n": 752,
+      "strict_correct": 59,
+      "strict_n": 719,
+      "total": 1319,
+      "two_correct": 21
+    },
+    "slots": {
+      "correct": 69,
+      "n": 752,
+      "strict_correct": 68,
+      "strict_n": 719,
+      "total": 1319,
+      "two_correct": 21
+    }
+  },
+  "hypothesis": "Unit and denominator alignment improves learned operation and role choice over pairwise geometry.",
+  "replay": "python d12xa_units_public.py --train TRAIN.jsonl --test TEST.jsonl (official pinned GSM8K). Reproduces blocked TRAIN and strict GSM8K; other repeated diagnostic panels reported separately, no labels or weights distributed here.",
+  "replay_results": {
+    "gsm8k_strict": {
+      "attempted": 719,
+      "correct": {
+        "bound": 69,
+        "legacy": 61,
+        "mean": 68,
+        "shuffle": 59,
+        "slots": 68
+      },
+      "total": 1319
+    },
+    "train_only_blocked": {
+      "deltas": [
+        4,
+        6,
+        12
+      ],
+      "exact": {
+        "bound": 157,
+        "legacy": 135,
+        "mean": 133,
+        "shuffle": 134,
+        "slots": 147
+      },
+      "extra": 179,
+      "physical": 409
+    }
+  },
+  "scope": "Same 597 primary stories, 409 physical and 179 other physical trees for pair training. TRAIN cue counts are descriptive only. No pretrained model. Candidate, slot-only, mean and shuffle variants add cues to both linear models; shuffle only deranges new slot bindings. Two-slot prompts keep legacy answers.",
+  "source_cue_audit": {
+    "all": {
+      "add": 581,
+      "direct": 409,
+      "div": 296,
+      "mul": 350,
+      "n": 1227
+    },
+    "cancel": {
+      "add": 24,
+      "direct": 60,
+      "div": 9,
+      "mul": 92,
+      "n": 125
+    },
+    "diff": {
+      "add": 167,
+      "direct": 202,
+      "div": 134,
+      "mul": 323,
+      "n": 624
+    },
+    "money": {
+      "add": 130,
+      "direct": 82,
+      "div": 67,
+      "mul": 81,
+      "n": 278
+    },
+    "rate": {
+      "add": 160,
+      "direct": 179,
+      "div": 173,
+      "mul": 256,
+      "n": 589
+    },
+    "ratio": {
+      "add": 11,
+      "direct": 14,
+      "div": 7,
+      "mul": 31,
+      "n": 49
+    },
+    "same": {
+      "add": 370,
+      "direct": 181,
+      "div": 155,
+      "mul": 14,
+      "n": 539
+    },
+    "time": {
+      "add": 69,
+      "direct": 64,
+      "div": 47,
+      "mul": 95,
+      "n": 211
+    }
+  },
+  "verified_sha256": "7c54b91e64927a1bdc1ef8670fcc636a0dd3fa79a47ffbef103f48d4f2f08067"
+}
