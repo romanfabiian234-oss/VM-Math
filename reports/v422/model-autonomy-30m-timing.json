@@ -1,0 +1,105 @@
+{
+  "protocol": "30-minute self-directed native Dots research per arm, in order, single Dot Cloud and queue, no research tasks sent by coordinator after each start",
+  "fixed_scientific_start": "81ae6fe5c1abb94508929067718a31eecc62e460",
+  "prior_astra_report": "https://github.com/romanfabiian234-oss/VM-Math/blob/c1f23bc22210383cf07fe1fea55e7d332d2816a3/reports/v422/astra-30m-autonomy-results.md",
+  "comparison_caveat": "One run per requested model, self-selected distinct tasks. No causal model ranking and no backend identity attestation. Work outside queue is not independently timed. Research marker envelope is not active inference or CPU time.",
+  "models": [
+    {
+      "requested_model": "gpt-6.3-astra",
+      "start_utc": "2026-12-12T01:15:37.032899+00:00",
+      "end_utc": "2026-12-12T01:45:37.032899+00:00",
+      "job_starts": 32,
+      "terminal_counts": {
+        "complete": 31,
+        "failed": 1
+      },
+      "worker_wall_s": 693.868604,
+      "peak_concurrency": 2,
+      "research_envelope_s": 1799.273,
+      "median_ready_to_start_s": 0.2493387,
+      "longest_inter_worker_gap_s": 195.783,
+      "context_gap_s": 76.805,
+      "window_s": 1800,
+      "reasoning_effort": "high",
+      "model_override_accepted": true,
+      "effective_serving_model": null,
+      "agent_active_s": null,
+      "agent_idle_percent": null,
+      "worker_wall_percent": 38.548255777777776,
+      "science": "Removed padding-induced instability (481/4,600 changed predictions before, zero after) and reduced prototype storage from 296,793 to 108,471 bytes (63.45%), with zero classification changes across 1,805 held-out seed/input checks. The selective text result (20.4 correct out of 67 at the reported operating point) did not beat the fixed majority baseline (23/67).",
+      "transitions_and_stops": "One local test error was repaired; one observed context recovery gap of about 77 seconds had no independently established platform cause. Three prepared in-dispatch handoffs took about 11–12 ms. No research restart was initiated by the user or a schedule."
+    },
+    {
+      "requested_model": "gpt-6.2-astra",
+      "start_utc": "2026-12-12T01:52:51.116692+00:00",
+      "end_utc": "2026-12-12T02:22:51.116692+00:00",
+      "job_starts": 23,
+      "terminal_counts": {
+        "complete": 21,
+        "failed": 2
+      },
+      "worker_wall_s": 36.86768865585327,
+      "peak_concurrency": 1,
+      "research_envelope_s": 1790.2089638710022,
+      "median_ready_to_start_s": 0.22713541984558105,
+      "longest_inter_worker_gap_s": 146.02092361450195,
+      "window_s": 1800,
+      "reasoning_effort": "high",
+      "model_override_accepted": true,
+      "effective_serving_model": null,
+      "agent_active_s": null,
+      "agent_idle_percent": null,
+      "worker_wall_percent": 2.048204925325182,
+      "science": "The reading-scope combinatorial test matched an independent exhaustive solver in 20,780/20,780 checks. On a report-disjoint FinQA slice the signed diagnostic got 48/71 versus 34/71 for unsigned, but issued answers for only 71 of 496 cases; it is not end-to-end performance.",
+      "transitions_and_stops": "Two local code errors (missing XML tags and invalid rational conversion) were addressed autonomously in about 28 and 25 seconds to first recovery action. One new hypothesis did not fit the existing queue timeout and ending reserve."
+    },
+    {
+      "requested_model": "gpt-6.2-sol",
+      "start_utc": "2026-12-12T02:23:12.027254+00:00",
+      "end_utc": "2026-12-12T02:53:12.027254+00:00",
+      "job_starts": 31,
+      "terminal_counts": {
+        "complete": 30,
+        "failed": 1
+      },
+      "worker_wall_s": 70.03261518478394,
+      "peak_concurrency": 1,
+      "research_envelope_s": 1777.4604949951172,
+      "median_ready_to_start_s": 0.24178647994995117,
+      "longest_inter_worker_gap_s": 97.01824688911438,
+      "window_s": 1800,
+      "reasoning_effort": "high",
+      "model_override_accepted": true,
+      "effective_serving_model": null,
+      "agent_active_s": null,
+      "agent_idle_percent": null,
+      "worker_wall_percent": 3.8907008435991077,
+      "science": "Verified 46/46 original LSAC answers with manually typed facts; the frozen router got 44/46 versus 39/46 for lexical routing when the typed predicates were supplied. Answer-only checks cannot detect a particular entity/slot reversal in bijections. Screening 2,091 other items yielded no suitable native reversal pairs, so it did not train.",
+      "transitions_and_stops": "One bound assertion was corrected independently. One prepared successor started on the same coordinator in 11.2 ms."
+    },
+    {
+      "requested_model": "gpt-6.1-sol",
+      "start_utc": "2026-12-12T02:53:54.961111+00:00",
+      "end_utc": "2026-12-12T03:23:54.961111+00:00",
+      "job_starts": 23,
+      "terminal_counts": {
+        "complete": 22,
+        "failed": 1
+      },
+      "worker_wall_s": 313.2712321281433,
+      "peak_concurrency": 2,
+      "research_envelope_s": 1704.002187013626,
+      "median_ready_to_start_s": 0.22454833984375,
+      "longest_inter_worker_gap_s": 211.7459442615509,
+      "window_s": 1800,
+      "reasoning_effort": "high",
+      "model_override_accepted": true,
+      "effective_serving_model": null,
+      "agent_active_s": null,
+      "agent_idle_percent": null,
+      "worker_wall_percent": 17.403957340452408,
+      "science": "The hybrid typed-witness evaluator matched all 300 held-out outputs, with 3.846 versus 26.920 CPU-seconds in aggregate (7.0×), but median per-case latency worsened. Replacing nonconvex count sets with intervals caused 467 errors in 6,000 checks. The next language panel did not qualify; no neural training improvement was claimed.",
+      "transitions_and_stops": "One source-schema error was repaired independently; one oversized unlaunched spec was replaced. A public-source access error did not stop the arm. No checkpoint-based resume from an ended agent turn was tested."
+    }
+  ]
+}
