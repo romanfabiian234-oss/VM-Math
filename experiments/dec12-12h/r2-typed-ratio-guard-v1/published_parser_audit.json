@@ -1,0 +1,231 @@
+{
+  "annotation_flag_coverage": {
+    "fractional_reference_report": {
+      "broad_frontend_accepted": 44,
+      "legacy_integer_annotation_accepted": 0,
+      "plain_frontend_accepted": 40,
+      "qualified_two_step": 0
+    },
+    "rounding_keyword_NOT_intent_label": {
+      "broad_frontend_accepted": 251,
+      "legacy_integer_annotation_accepted": 215,
+      "plain_frontend_accepted": 239,
+      "qualified_two_step": 46
+    },
+    "simple_noninteger_reference_step": {
+      "broad_frontend_accepted": 44,
+      "legacy_integer_annotation_accepted": 0,
+      "plain_frontend_accepted": 40,
+      "qualified_two_step": 0
+    }
+  },
+  "compute_finished_utc": "2026-12-12T12:07:17.659057+00:00",
+  "compute_started_utc": "2026-12-12T12:07:16.071007+00:00",
+  "controlled_count_ratio_results": [
+    {
+      "intent": "maximum_whole",
+      "legality_only_path_output": {
+        "integer": {
+          "answer": 801,
+          "program": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        },
+        "nonnegative_final": {
+          "answer": 801,
+          "program": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        }
+      },
+      "literal_frontend_accepted": true,
+      "typed_status": "answer",
+      "typed_value": 1
+    },
+    {
+      "intent": "required_whole",
+      "legality_only_path_output": {
+        "integer": {
+          "answer": 801,
+          "program": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        },
+        "nonnegative_final": {
+          "answer": 801,
+          "program": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        }
+      },
+      "literal_frontend_accepted": true,
+      "typed_status": "answer",
+      "typed_value": 2
+    },
+    {
+      "intent": "continuous_ratio",
+      "legality_only_path_output": {
+        "integer": {
+          "answer": 801,
+          "program": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        },
+        "nonnegative_final": {
+          "answer": 801,
+          "program": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        }
+      },
+      "literal_frontend_accepted": true,
+      "typed_status": "answer",
+      "typed_value": {
+        "denominator": 201,
+        "numerator": 400
+      }
+    },
+    {
+      "intent": "exact_integer",
+      "legality_only_path_output": {
+        "integer": {
+          "answer": 801,
+          "program": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        },
+        "nonnegative_final": {
+          "answer": 801,
+          "program": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        }
+      },
+      "literal_frontend_accepted": true,
+      "typed_status": "abstain",
+      "typed_value": null
+    },
+    {
+      "intent": "unresolved",
+      "legality_only_path_output": {
+        "integer": {
+          "answer": 801,
+          "program": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        },
+        "nonnegative_final": {
+          "answer": 801,
+          "program": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        }
+      },
+      "literal_frontend_accepted": true,
+      "typed_status": "abstain",
+      "typed_value": null
+    }
+  ],
+  "counts": {
+    "broad_unsigned_frontend_accepted": 4295,
+    "controlled_frontend_rows": 5,
+    "controlled_score_arrays_NOT_model": 1,
+    "fractional_reference_report": 178,
+    "held_or_TEST_reads": 0,
+    "legacy_integer_annotation_parse": 3527,
+    "models_loaded_or_fit": 0,
+    "rounding_keyword_NOT_intent_label": 433,
+    "rounding_related_keyword_rows_NOT_semantic_labels": 433,
+    "rows": 7473,
+    "simple_noninteger_reference_step": 178
+  },
+  "generation": "r2",
+  "legacy_source_commit": "bc8896a24de0e01d485902663ce12fb0e35c5061",
+  "legacy_source_sha256": {
+    "d12a_broad_package.py": "dcca154d52d8d9b906c79317493ed69075aec40b61bbdda8a788c73dbeeea087",
+    "d12a_plain_integer.py": "3893854876a78c18b6f8c3d9d1ab89dee4b43da0b5cea368ca04233f393dc50a",
+    "d12a_portable_fit.py": "3eb402f9e2828b9b272ce743cd43dec9bd6eb50851120a0a0230544bd4d9d8b8",
+    "d12a_projection_runtime.py": "5cd317addd9babd78139d5bb4d9f99889324ed50955eefd57e218618ba387949",
+    "d12a_runtime.py": "7ca8bc3fc1c62b7675f7b463be216a2fdb7b7f93ff3c9977838fd56b0f200e2e"
+  },
+  "plain_frontend_reasons": {
+    "accepted": 4098,
+    "ambiguous digit separator": 1,
+    "ambiguous neighboring literals": 574,
+    "attached identifier": 99,
+    "compound time or ratio": 62,
+    "decimal or malformed punctuation": 38,
+    "expected unsigned integer with at most six digits": 100,
+    "incorrect masked token or numeral count": 2,
+    "need 3-6 unsigned <=6-digit physical slots": 956,
+    "non-ASCII input": 41,
+    "percent is not an integer literal": 862,
+    "signed expression": 15,
+    "signed or symbolic quantity": 1,
+    "symbolic expression": 620,
+    "symbolic multiplication": 4
+  },
+  "route": "new_r2_verified_TRAIN_parser_and_count_contract_audit",
+  "runtime": {
+    "numpy": "2.5.5"
+  },
+  "scope": "TRAIN-only corpus/annotation and publishedSOURCE-contract audit, not benchmark or model accuracy. Original purefunctions extracted unchanged by AST into minimalexplicit namespace; no modelimports/refits. Lexicalroundingflags NOTtruth, simplecalculationround/mismatchNOTsourceerrorlabel. Purefrontend canaccept countquestions withoutsemantics; exactlegalityselector canchooseanotherarithmeticprogram whenrequestedplanundefined, NOTsafesemanticabstention. Controlledlogits are fabricated diagnosticvalues and neverreportedasmodelexperiment. Forchosen500/100/201numbers all144legalcatalogueoutputs exclude floor1 andceil2, showingcurrentgrammarboundary ratherthanlearningfailure. Privateindicesonly, no rawcorpusquestions/export. No missing80/192/360 reconstruction/replay.",
+  "source": {
+    "commit": "3101c7d5072418e28b9008a6636bde82a006892c",
+    "git_blob": "7d97154b91aef28d01c3301741c81ce90039a4b1",
+    "path": "grade_school_math/data/train.jsonl",
+    "repository": "openai/grade-school-math",
+    "sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+  },
+  "two_step_qualifier_status": {
+    "conflicting_origin": 122,
+    "disconnected_trace": 26,
+    "multiple_nonvisible": 22,
+    "not_exactly_two_marked_binary": 3263,
+    "ok": 703,
+    "outside_constant_bank": 61,
+    "repeated_register": 7,
+    "reused_operand": 91,
+    "unsupported_literal": 3178
+  }
+}
