@@ -1,0 +1,107 @@
+{
+  "affected_primary_train": {
+    "oof": {
+      "changed": 1,
+      "gain": 0,
+      "loss": 0,
+      "n": 4,
+      "new": 1,
+      "old": 1
+    },
+    "train": {
+      "changed": 2,
+      "gain": 1,
+      "loss": 0,
+      "n": 4,
+      "new": 2,
+      "old": 1
+    }
+  },
+  "constructed_development": {
+    "answer": 20,
+    "n": 20,
+    "new": 20,
+    "prior": 5
+  },
+  "focused_contrasts": [
+    10,
+    9
+  ],
+  "independent_syntax": {
+    "base_sha256": "7c54b91e64927a1bdc1ef8670fcc636a0dd3fa79a47ffbef103f48d4f2f08067",
+    "by_group": {
+      "duration": {
+        "candidate": 2,
+        "harmed": 0,
+        "helped": 1,
+        "n": 4,
+        "old": 1
+      },
+      "following": {
+        "candidate": 2,
+        "harmed": 0,
+        "helped": 1,
+        "n": 4,
+        "old": 1
+      },
+      "morphology_extension": {
+        "candidate": 0,
+        "harmed": 0,
+        "helped": 0,
+        "n": 4,
+        "old": 0
+      },
+      "ordinal": {
+        "candidate": 12,
+        "harmed": 0,
+        "helped": 0,
+        "n": 12,
+        "old": 12
+      },
+      "plural_control": {
+        "candidate": 4,
+        "harmed": 0,
+        "helped": 0,
+        "n": 4,
+        "old": 4
+      },
+      "preposed": {
+        "candidate": 1,
+        "harmed": 0,
+        "helped": 1,
+        "n": 4,
+        "old": 0
+      }
+    },
+    "candidate_sha256": "89cdca2628524c8e2d3e9bbd3f9721554435a55628b397a3157d0a146d87ac6d",
+    "counts": {
+      "extension_stories": 4,
+      "math_holdout_read": 0,
+      "primary_control_stories": 28,
+      "stories": 32
+    },
+    "decision_sha256": "c37ee03cc9985de3d7cf365737fa24ee1d8aeef9471ce14bc833615e9db7d11d",
+    "fixture_sha256": "e9d5233c1ec5eb835d907effa1724c42f4a5e511909649e7e4ddeb28939cb9f6",
+    "primary_control": {
+      "candidate": 21,
+      "harmed": 0,
+      "helped": 3,
+      "n": 28,
+      "old": 18
+    },
+    "route": "fresh_independent_temporal_v2_syntax",
+    "scope": "Fresh independently authored syntax after v2 freeze; implementation not inspected beyond callable names before fixture generation. No fitted weights/model answers or mathematical benchmark.28 temporal/ordinal/plural stories plus4morphology extensions reported separately. Aggregate only shown trainer; raw prompts/labels remain private during this one comparison. Does not certify all possible grammar or broad mathematical understanding.",
+    "serialization_correction": "V1 could not encode Frame.aliases frozenset at final atomic write; same frozen inputs and scoring replayed, no candidate/fixture selection."
+  },
+  "issue": "The unit parser skips singular second as if it were an ordinal, while keeping the time unit seconds. V2 rewrites only a narrow, explicitly delimited temporal context. It is opt-in and does not change legacy weights, answer policy or earlier results.",
+  "limits": "Development targeting raised the previously inspected 29 checks to 29/29. Independently authored fresh syntax was 18\u219221/28 with zero regressions, including all 16 non-target controls. Among 12 temporal positives, only 5/12 pass after the fix. Four extra morphology checks all fail. On four affected TRAIN rates, semantic success remained 1/4 in blocked cross-fit. No broad math claim or default activation.",
+  "replay": "python d12xa_temporal_public.py (10 temporal plus 9 ordinal checks); callable predict_text with d12xa_units_public.train_arms models, uses existing strict literal frontend.",
+  "shared_development": {
+    "base": 17,
+    "loss": 0,
+    "n": 29,
+    "v1": 24,
+    "v2": 29
+  },
+  "unchanged_malformed": 3
+}
