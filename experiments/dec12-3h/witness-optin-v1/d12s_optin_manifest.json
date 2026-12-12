@@ -1,0 +1,22 @@
+{
+  "production": [
+    "d12s_witness.py",
+    "d12s_optin_cli.py"
+  ],
+  "selftest": "d12s_optin_selftest.py",
+  "fixtures": [
+    "d12s_tie_regression.json",
+    "d12s_repro_expected.json"
+  ],
+  "dependencies": "Python standard library only for shared-witness domain; legacy-domain forwarding needs original VM-Math checkout",
+  "files_sha256": {
+    "d12s_witness.py": "da94f186ac1e9f712f03470ce32a1b66e6d81f0c2a72f010d3d23901bed39445",
+    "d12s_optin_cli.py": "ef9766dbd19a725f24002dd9f110a310ed07f259c9dd99ca27ad5a4accbf4b7e",
+    "d12s_optin_selftest.py": "6c2c36a9ba51619b98e55cca14b537328ddd2346d49e496ea8feb202056e6bc7",
+    "d12s_tie_regression.json": "12c9b609dd78f40f3d4f2eb6111698ad08c2b92792510afabd2e09643953106c",
+    "d12s_repro_expected.json": "65bab77defcb79ccea1b4c462c9dcceae28c430be8ef9e14b538f4db40089e93"
+  },
+  "command": "python -B d12s_optin_selftest.py",
+  "opt_in_only": true,
+  "default_vm_math_entrypoint_replaced": false
+}
