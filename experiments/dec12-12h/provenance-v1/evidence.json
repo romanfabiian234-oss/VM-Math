@@ -1,0 +1,45 @@
+{
+  "cases": [
+    {
+      "changed_compiled": "52",
+      "changed_semantic": "42",
+      "extracted_direct": false,
+      "extracted_operator": "multiply",
+      "false_physical_pair": [
+        0,
+        1
+      ],
+      "id": "duration_vs_word_multiplier",
+      "original_answer": "39",
+      "original_arithmetic_correct": true
+    },
+    {
+      "changed_compiled": "5",
+      "changed_semantic": "10",
+      "extracted_direct": false,
+      "extracted_operator": "multiply",
+      "false_physical_pair": [
+        1,
+        2
+      ],
+      "id": "percentage_unit_vs_computed_register",
+      "original_answer": "10",
+      "original_arithmetic_correct": true
+    }
+  ],
+  "counts": {
+    "full_project_counterexamples": 2,
+    "replica_agreement": 2,
+    "unit_failures": 0,
+    "unit_tests": 7
+  },
+  "files": {
+    "README.md": "362b8607f608fe92ecab64335e324b7c8b32bb0716f161af13240cebbd143514",
+    "provenance_demo.py": "16066f3523dd0107bb99220f975a2cbbb271b316e33498f3f701952b8c602bbc",
+    "test_provenance_demo.py": "6fa694923b24aabf6159d94c5df35ccb348173c5592f62b219bd54518245b237"
+  },
+  "full_project_receipt_sha256": "91024a53d9b5c245a3b0cb1bc80f66837d31f689010451b25f06c8e2a926ddcc",
+  "full_project_source_sha256": "66cb95799e24c117822e5a5808cc6e648dfa53da4e6f8d109a9724f8f44cf961",
+  "limitations": "No prevalence estimate, no learned-model accuracy or generalization claim, no default change or blanket corpus rejection. Independent occurrence paths confirm labels of the compiled arithmetic graph, not semantic referents.",
+  "scope": "Original synthetic counterexamples only, no source-corpus text or model/held data. Standalone arithmetic replica, not a natural-language parser."
+}
