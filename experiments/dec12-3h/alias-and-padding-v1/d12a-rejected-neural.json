@@ -1,0 +1,226 @@
+{
+  "first": {
+    "blind_aggregates": [
+      {
+        "metrics": {
+          "baseline": {
+            "both_bindings_exact": 0,
+            "both_composed": 0,
+            "change_required": 12,
+            "changed_nonempty": 1,
+            "composed_correct": 2,
+            "direct_correct": 2,
+            "eligible_exact": 1,
+            "goal_exact": 16,
+            "pairs": 12,
+            "refused": 19,
+            "rows": 24
+          },
+          "boolean": {
+            "both_bindings_exact": 1,
+            "both_composed": 1,
+            "change_required": 12,
+            "changed_nonempty": 1,
+            "composed_correct": 8,
+            "direct_correct": 2,
+            "eligible_exact": 2,
+            "goal_exact": 16,
+            "pairs": 12,
+            "refused": 0,
+            "rows": 24
+          },
+          "local": {
+            "both_bindings_exact": 1,
+            "both_composed": 1,
+            "change_required": 12,
+            "changed_nonempty": 1,
+            "composed_correct": 8,
+            "direct_correct": 2,
+            "eligible_exact": 2,
+            "goal_exact": 16,
+            "pairs": 12,
+            "refused": 0,
+            "rows": 24
+          }
+        },
+        "seed": 37
+      },
+      {
+        "metrics": {
+          "baseline": {
+            "both_bindings_exact": 0,
+            "both_composed": 0,
+            "change_required": 12,
+            "changed_nonempty": 1,
+            "composed_correct": 2,
+            "direct_correct": 3,
+            "eligible_exact": 2,
+            "goal_exact": 19,
+            "pairs": 12,
+            "refused": 19,
+            "rows": 24
+          },
+          "boolean": {
+            "both_bindings_exact": 1,
+            "both_composed": 1,
+            "change_required": 12,
+            "changed_nonempty": 2,
+            "composed_correct": 9,
+            "direct_correct": 3,
+            "eligible_exact": 2,
+            "goal_exact": 19,
+            "pairs": 12,
+            "refused": 0,
+            "rows": 24
+          },
+          "local": {
+            "both_bindings_exact": 1,
+            "both_composed": 1,
+            "change_required": 12,
+            "changed_nonempty": 2,
+            "composed_correct": 9,
+            "direct_correct": 3,
+            "eligible_exact": 2,
+            "goal_exact": 19,
+            "pairs": 12,
+            "refused": 0,
+            "rows": 24
+          }
+        },
+        "seed": 83
+      }
+    ],
+    "candidate": "local",
+    "disposition": "Reject learned increment; no gain over best deterministic reference. Prior historical results are regressions, not untouched transfer.",
+    "freeze": {
+      "d12a-freeze.json": "9feff25e735785d61f4c7ec4d00a83da18cb8ecc8662e4e7185131d446992f5a"
+    },
+    "panel_sha256": "7b653365c443b0ece458c8efaef95a575e53ba0002e5ae8bf6096961e0bc4501",
+    "receipt_digests": {
+      "d12a-alias-blind.json": "3c71146f92afc0b483f67fa52d5f2e49eed872bccc46c4292c3e69eebc6cd20f",
+      "d12a-alias-historical.json": "1dccb0b474b2e506ae6bdd3b0f1b257f7cbb1341a6821a8625074ab2e5c3ff4a",
+      "d12a-graph-fit.json": "fc9c43d4b0d2df2dd85c4318cb9f95f5b744480ad1c7499e5233d4d5f013b556"
+    }
+  },
+  "second": {
+    "blind_aggregates": [
+      {
+        "metrics": {
+          "baseline": {
+            "both_bindings_exact": 0,
+            "both_composed": 1,
+            "change_required": 10,
+            "changed_nonempty": 1,
+            "composed_correct": 4,
+            "direct_correct": 3,
+            "eligible_exact": 1,
+            "false_admissions": 1,
+            "goal_exact": 18,
+            "missed_slots": 34,
+            "pairs": 10,
+            "refused": 15,
+            "rows": 20,
+            "rows_overadmitted": 1
+          },
+          "typed": {
+            "both_bindings_exact": 2,
+            "both_composed": 1,
+            "change_required": 10,
+            "changed_nonempty": 7,
+            "composed_correct": 7,
+            "direct_correct": 3,
+            "eligible_exact": 4,
+            "false_admissions": 6,
+            "goal_exact": 18,
+            "missed_slots": 20,
+            "pairs": 10,
+            "refused": 1,
+            "rows": 20,
+            "rows_overadmitted": 5
+          },
+          "typed_rule": {
+            "both_bindings_exact": 2,
+            "both_composed": 1,
+            "change_required": 10,
+            "changed_nonempty": 7,
+            "composed_correct": 7,
+            "direct_correct": 3,
+            "eligible_exact": 4,
+            "false_admissions": 6,
+            "goal_exact": 18,
+            "missed_slots": 20,
+            "pairs": 10,
+            "refused": 1,
+            "rows": 20,
+            "rows_overadmitted": 5
+          }
+        },
+        "seed": 37
+      },
+      {
+        "metrics": {
+          "baseline": {
+            "both_bindings_exact": 0,
+            "both_composed": 1,
+            "change_required": 10,
+            "changed_nonempty": 1,
+            "composed_correct": 4,
+            "direct_correct": 3,
+            "eligible_exact": 1,
+            "false_admissions": 3,
+            "goal_exact": 20,
+            "missed_slots": 34,
+            "pairs": 10,
+            "refused": 15,
+            "rows": 20,
+            "rows_overadmitted": 3
+          },
+          "typed": {
+            "both_bindings_exact": 2,
+            "both_composed": 2,
+            "change_required": 10,
+            "changed_nonempty": 7,
+            "composed_correct": 9,
+            "direct_correct": 3,
+            "eligible_exact": 4,
+            "false_admissions": 6,
+            "goal_exact": 20,
+            "missed_slots": 20,
+            "pairs": 10,
+            "refused": 1,
+            "rows": 20,
+            "rows_overadmitted": 5
+          },
+          "typed_rule": {
+            "both_bindings_exact": 2,
+            "both_composed": 2,
+            "change_required": 10,
+            "changed_nonempty": 7,
+            "composed_correct": 9,
+            "direct_correct": 3,
+            "eligible_exact": 4,
+            "false_admissions": 6,
+            "goal_exact": 20,
+            "missed_slots": 20,
+            "pairs": 10,
+            "refused": 1,
+            "rows": 20,
+            "rows_overadmitted": 5
+          }
+        },
+        "seed": 83
+      }
+    ],
+    "candidate": "typed",
+    "disposition": "Reject learned increment; no gain over best deterministic reference. Prior historical results are regressions, not untouched transfer.",
+    "freeze": {
+      "d12a-freeze2.json": "efaeb881506a9bb3215130d1026d2bb81783a90f7881268e0a84be61ced2b1b1"
+    },
+    "panel_sha256": "8cf8087fa28db87fab27dd40d4e1d5e63020eb241f20a0c87dee3ec2afb5edcb",
+    "receipt_digests": {
+      "d12a-anchors-blind.json": "93492ec7cbbcc654bf7a0e32a62241ebb2eb9428b214cffb09097d579ab62657",
+      "d12a-anchors-history.json": "27a0f3a6501e887789fcc5e000148c6b18f8e1242b0cee13f7173927b281004b",
+      "d12a-anchors.json": "e66db73f838f25b0ce71eb8e83a265d7e765ef5cfe0c999e16e1687fef1b810f"
+    }
+  }
+}
