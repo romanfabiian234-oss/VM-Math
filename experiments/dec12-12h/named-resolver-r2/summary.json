@@ -1,0 +1,322 @@
+{
+ "receipts": {
+  "audit-v2": "b4863f35c099769666519f464856dd3be30d1cfaf507be9468b42dd87d23e001",
+  "external": "1df606e948d04c8f3bb4a3ab4521de74d4c227380face614b9dd549c44b6fc7a",
+  "scope": "88d924279dd0fdccb8fc3e6f579bc2ce824921e710f28fbbff96924ad94cd096"
+ },
+ "regressions": {
+  "alias_executions": 18000,
+  "class_grid": 10000,
+  "pins": {
+   "d12xar_dimensions": "14e8a9d28618a7c49cf8095fe142925c6a96f77f40c1c481a35539a9e0b43ff9",
+   "d12xar_orbit_chart": "725743dbc54c55bc2a65eb64ba38dfac65c0f24697a4c85702a60bda91b63af3",
+   "d12xar_ordered_code": "caab8445c809b0ff97c728e5a46d8c29e83eca874be4eda56a2444e4586d7928",
+   "d12xar_ordered_five": "5fe3078f3d5b1514db8a1daea1ad0a566ce57b9cd30789a1934d6eca088cfd8b",
+   "d12xar_resolve_plan_v2": "d9918ca56237867af662101cbb05ba9e293ab233eb896a546eedba6d2cf108e6",
+   "test_d12xar_resolve_plan_v2": "a3b8ad20d397a7bd4e141149638970bce349033960d11c993fc0948a0f55bd4b"
+  },
+  "route": "resolver-strict-world-entrypoint",
+  "source_sha": "8e8f19e12b5d11bd1e6a01ce28f0e61f7de003a3d110a7d2caf11b399a391c3c",
+  "tests": 9,
+  "wall": 0.27918076515197754
+ },
+ "scope": {
+  "adapter": "d9918ca56237867af662101cbb05ba9e293ab233eb896a546eedba6d2cf108e6",
+  "cases": [
+   {
+    "class_radius_one_guarantee": 35,
+    "clean_singleton_budget_0": 64,
+    "clean_singleton_budget_1": 53,
+    "distance": {
+     "0": 68,
+     "1": 19,
+     "2": 315,
+     "3": 372,
+     "4": 251,
+     "5": 2135
+    },
+    "guard": [
+     "alpha",
+     "beta"
+    ],
+    "keep": [
+     0,
+     1,
+     3,
+     4,
+     7
+    ],
+    "mode": "raw"
+   },
+   {
+    "class_radius_one_guarantee": 4,
+    "clean_singleton_budget_0": 60,
+    "clean_singleton_budget_1": 32,
+    "distance": {
+     "0": 70,
+     "1": 50,
+     "2": 411,
+     "3": 584,
+     "4": 852,
+     "5": 1193
+    },
+    "guard": [
+     "alpha",
+     "beta"
+    ],
+    "keep": [
+     0,
+     1,
+     3,
+     4,
+     7
+    ],
+    "mode": "symbol"
+   },
+   {
+    "class_radius_one_guarantee": 32,
+    "clean_singleton_budget_0": 61,
+    "clean_singleton_budget_1": 42,
+    "distance": {
+     "0": 81,
+     "1": 269,
+     "2": 115,
+     "3": 501,
+     "4": 2194
+    },
+    "guard": [
+     "alpha",
+     "gamma"
+    ],
+    "keep": [
+     0,
+     3,
+     6,
+     7
+    ],
+    "mode": "raw"
+   },
+   {
+    "class_radius_one_guarantee": 0,
+    "clean_singleton_budget_0": 44,
+    "clean_singleton_budget_1": 13,
+    "distance": {
+     "0": 91,
+     "1": 292,
+     "2": 378,
+     "3": 1038,
+     "4": 1361
+    },
+    "guard": [
+     "alpha",
+     "gamma"
+    ],
+    "keep": [
+     0,
+     3,
+     6,
+     7
+    ],
+    "mode": "symbol"
+   },
+   {
+    "class_radius_one_guarantee": 32,
+    "clean_singleton_budget_0": 61,
+    "clean_singleton_budget_1": 42,
+    "distance": {
+     "0": 81,
+     "1": 269,
+     "2": 115,
+     "3": 501,
+     "4": 2194
+    },
+    "guard": [
+     "beta",
+     "alpha"
+    ],
+    "keep": [
+     2,
+     5,
+     6,
+     8
+    ],
+    "mode": "raw"
+   },
+   {
+    "class_radius_one_guarantee": 0,
+    "clean_singleton_budget_0": 44,
+    "clean_singleton_budget_1": 13,
+    "distance": {
+     "0": 91,
+     "1": 292,
+     "2": 378,
+     "3": 1038,
+     "4": 1361
+    },
+    "guard": [
+     "beta",
+     "alpha"
+    ],
+    "keep": [
+     2,
+     5,
+     6,
+     8
+    ],
+    "mode": "symbol"
+   },
+   {
+    "class_radius_one_guarantee": 35,
+    "clean_singleton_budget_0": 64,
+    "clean_singleton_budget_1": 53,
+    "distance": {
+     "0": 68,
+     "1": 19,
+     "2": 315,
+     "3": 372,
+     "4": 251,
+     "5": 2135
+    },
+    "guard": [
+     "beta",
+     "gamma"
+    ],
+    "keep": [
+     0,
+     2,
+     3,
+     5,
+     6
+    ],
+    "mode": "raw"
+   },
+   {
+    "class_radius_one_guarantee": 4,
+    "clean_singleton_budget_0": 60,
+    "clean_singleton_budget_1": 32,
+    "distance": {
+     "0": 70,
+     "1": 50,
+     "2": 411,
+     "3": 584,
+     "4": 852,
+     "5": 1193
+    },
+    "guard": [
+     "beta",
+     "gamma"
+    ],
+    "keep": [
+     0,
+     2,
+     3,
+     5,
+     6
+    ],
+    "mode": "symbol"
+   },
+   {
+    "class_radius_one_guarantee": 35,
+    "clean_singleton_budget_0": 64,
+    "clean_singleton_budget_1": 53,
+    "distance": {
+     "0": 68,
+     "1": 19,
+     "2": 315,
+     "3": 372,
+     "4": 251,
+     "5": 2135
+    },
+    "guard": [
+     "gamma",
+     "alpha"
+    ],
+    "keep": [
+     1,
+     2,
+     4,
+     5,
+     8
+    ],
+    "mode": "raw"
+   },
+   {
+    "class_radius_one_guarantee": 4,
+    "clean_singleton_budget_0": 60,
+    "clean_singleton_budget_1": 32,
+    "distance": {
+     "0": 70,
+     "1": 50,
+     "2": 411,
+     "3": 584,
+     "4": 852,
+     "5": 1193
+    },
+    "guard": [
+     "gamma",
+     "alpha"
+    ],
+    "keep": [
+     1,
+     2,
+     4,
+     5,
+     8
+    ],
+    "mode": "symbol"
+   },
+   {
+    "class_radius_one_guarantee": 32,
+    "clean_singleton_budget_0": 61,
+    "clean_singleton_budget_1": 42,
+    "distance": {
+     "0": 81,
+     "1": 269,
+     "2": 115,
+     "3": 501,
+     "4": 2194
+    },
+    "guard": [
+     "gamma",
+     "beta"
+    ],
+    "keep": [
+     1,
+     4,
+     7,
+     8
+    ],
+    "mode": "raw"
+   },
+   {
+    "class_radius_one_guarantee": 0,
+    "clean_singleton_budget_0": 44,
+    "clean_singleton_budget_1": 13,
+    "distance": {
+     "0": 91,
+     "1": 292,
+     "2": 378,
+     "3": 1038,
+     "4": 1361
+    },
+    "guard": [
+     "gamma",
+     "beta"
+    ],
+    "keep": [
+     1,
+     4,
+     7,
+     8
+    ],
+    "mode": "symbol"
+   }
+  ],
+  "decoded_checks": 1920,
+  "equality_eligible_worlds": 0,
+  "full_rejections": 960,
+  "route": "guard-stable-subsets",
+  "scope": "All 80 classes; no evidence generator in solve. Probes simulated here only to test branch applicability.",
+  "source_sha": "1f90cd6933699cf5a69009162f0f9a217cc88e2deb7f3b9814da1e08211e24af"
+ }
+}
