@@ -1,0 +1,525 @@
+{
+  "atlas": {
+    "axes": {
+      "1": 36,
+      "2": 72,
+      "3": 36
+    },
+    "core": "14e8a9d28618a7c49cf8095fe142925c6a96f77f40c1c481a35539a9e0b43ff9",
+    "forward_checks": 20736,
+    "implications": 2442,
+    "passed": 5,
+    "rank_checks": 20736,
+    "route": "dimension_closure",
+    "source_sha": "e2a958239abd43c091cb1b3bb2a3d10e4d616c5805feab0554b2ef2ceed3f89e",
+    "systems": 144,
+    "test": "146a60ce2e8311650c78aa85595da35123d88c17db158f9b187acb06b7db8bde",
+    "unavoidable": {
+      "3": 18,
+      "4": 48,
+      "54": 36,
+      "6": 42
+    },
+    "unique": 26
+  },
+  "basis": "Arithmetic proofs and frozen TRAIN diagnostics only. Hashes refer to original run receipts; no original examples or per-item predictions included.",
+  "chart": {
+    "counts": {
+      "rows": 390,
+      "strict": 386
+    },
+    "ideal": {
+      "always_input_only": {
+        "base": 156,
+        "ceiling_gain": 27,
+        "matched_null": 209.8494583407507,
+        "oracle": 183,
+        "rows": 390,
+        "wrong_class_kept": 11579,
+        "wrong_class_total": 29897
+      },
+      "always_input_target": {
+        "base": 156,
+        "ceiling_gain": 103,
+        "matched_null": 315.93565343786395,
+        "oracle": 259,
+        "rows": 390,
+        "wrong_class_kept": 2665,
+        "wrong_class_total": 29897
+      },
+      "ever_input_only": {
+        "base": 186,
+        "ceiling_gain": 48,
+        "matched_null": 277.00176307939705,
+        "oracle": 234,
+        "rows": 390,
+        "wrong_class_kept": 2499,
+        "wrong_class_total": 10327
+      },
+      "ever_input_target": {
+        "base": 186,
+        "ceiling_gain": 104,
+        "matched_null": 329.4455632690509,
+        "oracle": 290,
+        "rows": 390,
+        "wrong_class_kept": 893,
+        "wrong_class_total": 10327
+      },
+      "point_input_only": {
+        "base": 179,
+        "ceiling_gain": 38,
+        "matched_null": 253.63193227826733,
+        "oracle": 217,
+        "rows": 390,
+        "wrong_class_kept": 3912,
+        "wrong_class_total": 13536
+      },
+      "point_input_target": {
+        "base": 179,
+        "ceiling_gain": 97,
+        "matched_null": 323.5911420595262,
+        "oracle": 276,
+        "rows": 390,
+        "wrong_class_kept": 1139,
+        "wrong_class_total": 13536
+      }
+    },
+    "point_by_kernel_dim": {
+      "1": {
+        "base": 48,
+        "ceiling_gain": 4,
+        "matched_null": 72.55577696843181,
+        "oracle": 52,
+        "rows": 101,
+        "wrong_class_kept": 757,
+        "wrong_class_total": 3082
+      },
+      "2": {
+        "base": 61,
+        "ceiling_gain": 54,
+        "matched_null": 139.46866522457734,
+        "oracle": 115,
+        "rows": 170,
+        "wrong_class_kept": 312,
+        "wrong_class_total": 6054
+      },
+      "3": {
+        "base": 70,
+        "ceiling_gain": 39,
+        "matched_null": 111.566699866517,
+        "oracle": 109,
+        "rows": 119,
+        "wrong_class_kept": 70,
+        "wrong_class_total": 4400
+      }
+    },
+    "raw_reader": {
+      "rotate": {
+        "abstain": 111,
+        "all_slots_known": 360,
+        "base": 179,
+        "correct": 90,
+        "fallback_correct": 147,
+        "gain": 8,
+        "goal_known": 217,
+        "loss": 97,
+        "n": 390,
+        "removed_target": 218
+      },
+      "rotate_strict": {
+        "abstain": 110,
+        "all_slots_known": 357,
+        "base": 179,
+        "correct": 90,
+        "fallback_correct": 147,
+        "gain": 8,
+        "goal_known": 216,
+        "loss": 97,
+        "n": 386,
+        "removed_target": 216
+      },
+      "slots": {
+        "abstain": 0,
+        "all_slots_known": 360,
+        "base": 179,
+        "correct": 146,
+        "fallback_correct": 146,
+        "gain": 8,
+        "goal_known": 0,
+        "loss": 41,
+        "n": 390,
+        "removed_target": 113
+      },
+      "slots_goal": {
+        "abstain": 93,
+        "all_slots_known": 360,
+        "base": 179,
+        "correct": 130,
+        "fallback_correct": 174,
+        "gain": 9,
+        "goal_known": 217,
+        "loss": 58,
+        "n": 390,
+        "removed_target": 157
+      },
+      "slots_goal_strict": {
+        "abstain": 92,
+        "all_slots_known": 357,
+        "base": 179,
+        "correct": 130,
+        "fallback_correct": 174,
+        "gain": 9,
+        "goal_known": 216,
+        "loss": 58,
+        "n": 386,
+        "removed_target": 155
+      },
+      "slots_strict": {
+        "abstain": 0,
+        "all_slots_known": 357,
+        "base": 179,
+        "correct": 146,
+        "fallback_correct": 146,
+        "gain": 8,
+        "goal_known": 0,
+        "loss": 41,
+        "n": 386,
+        "removed_target": 111
+      }
+    }
+  },
+  "diagnostic": {
+    "by": {
+      "blocked": {
+        "agreed_clear_solve": 0,
+        "both_solve": 0,
+        "dual_clear": 7,
+        "dual_clear_same": 7,
+        "ideal_but_raw_disagrees": 0,
+        "ideal_rescue": 0,
+        "mask_agreement": 9,
+        "n": 12,
+        "old_frame_allows": 7,
+        "old_frame_correct": 0,
+        "old_frame_empty": 2,
+        "rank_decision_agree": 9,
+        "source_admissible_both": 9,
+        "status_agreement": 10,
+        "usable": 7
+      },
+      "rescuable": {
+        "agreed_clear_solve": 8,
+        "both_solve": 10,
+        "dual_clear": 10,
+        "dual_clear_same": 10,
+        "ideal_but_raw_disagrees": 0,
+        "ideal_rescue": 12,
+        "mask_agreement": 12,
+        "n": 12,
+        "old_frame_allows": 6,
+        "old_frame_correct": 0,
+        "old_frame_empty": 3,
+        "rank_decision_agree": 12,
+        "source_admissible_both": 12,
+        "status_agreement": 12,
+        "usable": 10
+      }
+    },
+    "counts": {
+      "agreed_clear_solve": 8,
+      "both_solve": 10,
+      "dual_clear": 17,
+      "dual_clear_same": 17,
+      "ideal_but_raw_disagrees": 0,
+      "ideal_rescue": 12,
+      "mask_agreement": 21,
+      "n": 24,
+      "old_frame_allows": 13,
+      "old_frame_correct": 0,
+      "old_frame_empty": 5,
+      "rank_decision_agree": 21,
+      "source_admissible_both": 21,
+      "status_agreement": 22,
+      "usable": 17
+    },
+    "fully_usable_pairs": 5,
+    "trace": {
+      "all_four_necessary": 2,
+      "goal_necessary": 3,
+      "n": 8,
+      "no_goal_enough": 5,
+      "require_three_or_more": 6
+    }
+  },
+  "evidence_sha256": {
+    "atlas": "e6f26676e7fa25d8a43dc4bd7d739516e9c3c15d27fc10146cf0f1cad6f0a4e9",
+    "chart": "00a233889bee9e5807fee8102d703d5997370907fc30e8ea4bffd41ed875e398",
+    "diagnostic": "98e6f417a3f51d5311f80007091a6ce098874e5b91054a4424bafa1a37103789",
+    "graph": "4e0f09bc13198d189b8c797a085579f540a76d74926c3781e939027b78978029",
+    "options": "a1cbd7285c90e03766c5be07b9731cde0490e5323152df6ecec81bb37904e1c1",
+    "projection": "f301a8db24c37f0fa3bf0d652513bcf8dc6ec78dbbde47ba24d992fb2ba8f4c9"
+  },
+  "executor_sha256": "725743dbc54c55bc2a65eb64ba38dfac65c0f24697a4c85702a60bda91b63af3",
+  "files": {
+    "d12xar_dim_graph.py": "e2252f4d03924e2ff9c26c19ecf87d7468b348159a98fcd01b655ae6ac680dbb",
+    "d12xar_dim_options.py": "a48c24c7b196e32a4bd0391ee8760f419c559077c01e4d48b8d0c0a6df5dd305",
+    "d12xar_dim_project.py": "97a61710f1b0614400eb4e5e30b01afe698538a0d6c14a2ade05313a1548400d",
+    "d12xar_dimensions.py": "14e8a9d28618a7c49cf8095fe142925c6a96f77f40c1c481a35539a9e0b43ff9",
+    "test_d12xar_dim_options.py": "338587f81b73b91152b634c08c3fcf605d78334a8bcbebbef6a695c7cf79e579",
+    "test_d12xar_dimensions.py": "146a60ce2e8311650c78aa85595da35123d88c17db158f9b187acb06b7db8bde"
+  },
+  "graph": {
+    "full_rank_vs_all": [
+      [
+        1,
+        1,
+        1,
+        36
+      ],
+      [
+        2,
+        2,
+        2,
+        30
+      ],
+      [
+        2,
+        2,
+        5,
+        42
+      ],
+      [
+        3,
+        6,
+        11,
+        18
+      ],
+      [
+        3,
+        6,
+        14,
+        18
+      ]
+    ],
+    "generated_sets_per_system": {
+      "1": 19,
+      "3": 7
+    },
+    "min_tag_hist": [
+      [
+        1,
+        2,
+        36
+      ],
+      [
+        2,
+        2,
+        42
+      ],
+      [
+        2,
+        3,
+        30
+      ],
+      [
+        3,
+        3,
+        36
+      ]
+    ],
+    "observed_masks": 69,
+    "relations": [
+      [
+        1,
+        1,
+        1,
+        12,
+        0,
+        36
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        10,
+        72
+      ],
+      [
+        3,
+        4,
+        6,
+        0,
+        12,
+        36
+      ]
+    ],
+    "total": 4140
+  },
+  "graph_columns": {
+    "full_rank_vs_all": "kernel dimension, full-rank forms, all mask-achieving forms, number of paths",
+    "min_tag_hist": "kernel dimension, minimum tags for mask, number of paths",
+    "relations": "kernel dimension, generated forms, full-rank forms, forced cross-edge endpoint equalities, undetermined comparisons, number of paths"
+  },
+  "independent": {
+    "dim-options-independent": {
+      "counts": {
+        "complete_case_partitions": 181,
+        "conflicting_readings": 1,
+        "envelopes_replayed": 147,
+        "inconsistent_components_replayed": 7946,
+        "independent_one_unknown_complete_grids": 108,
+        "invalid_readings_rejected": 6,
+        "universal_affine_blockers_replayed": 5424,
+        "witnesses_replayed": 1269
+      },
+      "sha256": "3c698e1e020c056b075ac1b36a25593f4dc10f60f0242b5082dab2cbdb6f4d59"
+    },
+    "dim-review-independent": {
+      "counts": {
+        "conditional_agreed": 4,
+        "conditional_agreed_corrections": 2,
+        "joint_clear": 17,
+        "joint_clear_corrections": 8,
+        "mask_agreement": 21,
+        "n": 24,
+        "own_correct": 10,
+        "own_gold_removed": 3,
+        "peer_correct": 10,
+        "peer_gold_removed": 0,
+        "status_agreement": 22
+      },
+      "sha256": "25f0f6482d36324706f03292ae2345ffdf2a84c611fbefe5b78ab68249df7c7a"
+    },
+    "dim-subsets-independent": {
+      "counts": {
+        "independent_monotone_edges": 663552,
+        "independent_tree_mask_cells": 331776,
+        "new_oracle_rescues": 97,
+        "surjective_single_coordinate_proofs": 576
+      },
+      "sha256": "8efd48eccf63749a5ef1ce4bff2eb74ec9844c698721d682efcfe028ff5681f6"
+    },
+    "dimension-oracle-audit": {
+      "counts": {
+        "frozen_rows": 390,
+        "small_null_enumerations": 285
+      },
+      "sha256": "678ae6ad83ffa4814425e047196b33defc521f33b8c13b091378c97f257b7967"
+    },
+    "dimensions-independent": {
+      "counts": {
+        "exact_minor_checks": 2376,
+        "full_exact_span_forward_pairs": 20736,
+        "input_only_exact_span_pairs": 20736,
+        "partial_known_integer_completion_checks": 36864,
+        "physical_plan_systems": 144
+      },
+      "sha256": "6db0e68160d17de7fb078e53fd09d0dbf1655b805e8a17cf01708d35a168c41f"
+    }
+  },
+  "options": {
+    "components": 4608,
+    "n": 7,
+    "single_free_scalar": 108
+  },
+  "projection": {
+    "axis_order": [
+      "first",
+      "second",
+      "third",
+      "goal"
+    ],
+    "best_fixed": [
+      179,
+      179,
+      194,
+      217,
+      276
+    ],
+    "bitwise_nonempty": {
+      "admitted_by_bits": [
+        20736,
+        20736,
+        20736,
+        16128,
+        20736,
+        16128,
+        16128,
+        8640,
+        20736,
+        16128,
+        16128,
+        8646,
+        16128,
+        8646,
+        8646,
+        2442
+      ],
+      "monotone_edges": 663552,
+      "projection_cells": 331776
+    },
+    "inclusion_minimal_multiplicity": {
+      "1": 55,
+      "2": 11,
+      "3": 14,
+      "4": 8,
+      "5": 9
+    },
+    "mask_scores": [
+      179,
+      179,
+      179,
+      188,
+      179,
+      186,
+      187,
+      217,
+      179,
+      194,
+      188,
+      215,
+      191,
+      217,
+      216,
+      276
+    ],
+    "minimal_sets": {
+      "10": 9,
+      "11": 19,
+      "12": 12,
+      "13": 17,
+      "14": 21,
+      "15": 53,
+      "3": 9,
+      "5": 7,
+      "6": 8,
+      "7": 26,
+      "9": 15
+    },
+    "minimum_count": {
+      "2": 24,
+      "3": 20,
+      "4": 53
+    },
+    "necessary": [
+      60,
+      59,
+      61,
+      59
+    ],
+    "oracle_per_row": [
+      179,
+      179,
+      203,
+      223,
+      276
+    ],
+    "pivotal_counts_over_24_orders": [
+      588,
+      560,
+      580,
+      600
+    ]
+  }
+}
