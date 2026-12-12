@@ -1,0 +1,678 @@
+{
+  "d12xar-cone-decompose": {
+    "bank": "fac0ce97a5f20dd9d1100ae013c75f9850f3771e9eae35c50cc742e7bc05dc9b",
+    "counts": {
+      "eligible": 390,
+      "n": 409,
+      "old_to_rational_class": 0,
+      "old_to_rational_path": 0,
+      "old_to_sum_path": 0,
+      "old_to_unit_weight_path": 0,
+      "original": 198,
+      "stable": 159
+    },
+    "limits": "First three streams are independently standardized as in original; final two split the calibrated four-term dot product into two fixed signed offsets. Exact rationalization of these already-rounded binary64 values differs from runtime floating-point operations; source recomposition checked before interpretation.",
+    "max_reduction_error": 1.7763568394002505e-15,
+    "prior": "6a7dad2cbfce7232f0baafa2f90c583ea875a8976b7e58f5a411f4297a4927ca",
+    "route": "five_frozen_components",
+    "solver": "3da38e95344d797e724faa79ade84fe5c5392c622450b51ab1d2dc9ba0846f4b",
+    "source_sha": "196b9972284f622f4b601e31a5d20ba0559df421cdc207b6a0d7186d64932b07",
+    "start": "2026-12-12T15:11:44.868077+00:00",
+    "stop": "2026-12-12T15:11:52.644418+00:00",
+    "stream_order": [
+      "typed",
+      "pair",
+      "neural",
+      "calibrated_endpoint",
+      "calibrated_recipe"
+    ]
+  },
+  "d12xar-cone-proof": {
+    "counts": {
+      "common": {
+        "aliases_blocked": 204,
+        "blocked_by_direct_each": 56,
+        "different_live_path": 60,
+        "dual_size_1": 47,
+        "dual_size_2": 79,
+        "dual_size_3": 54,
+        "dual_size_4": 20,
+        "dual_size_5": 4,
+        "far_live_miss": 0,
+        "float_sensitive": 18,
+        "impossible": 94,
+        "live": 240,
+        "n": 390,
+        "near": 107,
+        "near_live": 51,
+        "new_mix_oracle": 67,
+        "new_strict": 127,
+        "new_strict_mix_only": 77,
+        "old": 159,
+        "old_miss_axis": 70,
+        "one_common_direct": 51,
+        "possible": 296,
+        "rounded": 244,
+        "some_axis": 217,
+        "some_strict_axis": 196,
+        "strict": 286,
+        "strict_live": 230,
+        "tie_only": 10
+      },
+      "point": {
+        "aliases_blocked": 198,
+        "blocked_by_direct_each": 49,
+        "different_live_path": 52,
+        "dual_size_1": 49,
+        "dual_size_2": 81,
+        "dual_size_3": 43,
+        "dual_size_4": 21,
+        "dual_size_5": 4,
+        "far_live_miss": 0,
+        "float_sensitive": 26,
+        "impossible": 81,
+        "live": 281,
+        "n": 409,
+        "near": 100,
+        "near_live": 53,
+        "new_mix_oracle": 61,
+        "new_strict": 121,
+        "new_strict_mix_only": 78,
+        "old": 198,
+        "old_miss_axis": 69,
+        "one_common_direct": 41,
+        "possible": 328,
+        "rounded": 287,
+        "some_axis": 258,
+        "some_strict_axis": 226,
+        "strict": 319,
+        "strict_live": 272,
+        "tie_only": 9
+      }
+    },
+    "decomposition": "5f73af1e90603428d772c1fd1c638d7cecfd8fdcb3ffe6c292f1fe2cdb62c35f",
+    "limits": "One set of nonnegative real weights summing to 1 may be chosen after seeing EACH GOLD. Five frozen binary64 streams rationalized exactly. Full signed integer functions, not raw answers. First-path tie order retained; strict asks positive clearance over every wrong class. Common tests every competitor co-legal somewhere with target on positive distinct triples (conditional, not universal all-input); audit original grouped float runtime and separately rounded dot product at ONE witness per attainable record. Near means exact normalized gap <=1e-10 for reporting only, not acceptance. Not a deployable model or out-of-distribution performance.",
+    "proof_sha": "925ca35a6b12bede72c4ce7849fdaa4d0f667c016451c66aca20ccd64918618b",
+    "route": "oracle_expert_weight_cone",
+    "source_sha": "8d7eedd07419a5172a657cedb870abd36d3bd9657822bc9f6391475590d0bd2d",
+    "start": "2026-12-12T15:13:04.108081+00:00",
+    "stop": "2026-12-12T15:13:10.983233+00:00",
+    "strata": {
+      "common_arity3": {
+        "n": 390,
+        "ok": 296,
+        "strict": 286
+      },
+      "common_fold0": {
+        "n": 129,
+        "ok": 91,
+        "strict": 90
+      },
+      "common_fold1": {
+        "n": 134,
+        "ok": 108,
+        "strict": 102
+      },
+      "common_fold2": {
+        "n": 127,
+        "ok": 97,
+        "strict": 94
+      },
+      "point_arity3": {
+        "n": 390,
+        "ok": 317,
+        "strict": 308
+      },
+      "point_arity4": {
+        "n": 17,
+        "ok": 10,
+        "strict": 10
+      },
+      "point_arity5": {
+        "n": 2,
+        "ok": 1,
+        "strict": 1
+      },
+      "point_fold0": {
+        "n": 134,
+        "ok": 100,
+        "strict": 99
+      },
+      "point_fold1": {
+        "n": 140,
+        "ok": 118,
+        "strict": 114
+      },
+      "point_fold2": {
+        "n": 135,
+        "ok": 110,
+        "strict": 106
+      }
+    }
+  },
+  "d12xar-cone-tests-v2": {
+    "cases": {
+      "alias": 1,
+      "alias_success": 1,
+      "binary": 1,
+      "binary_success": 1,
+      "exhaustive": 5103,
+      "exhaustive_success": 3842,
+      "fractional": 1440,
+      "fractional_success": 975,
+      "invalid": 6,
+      "nonzero": 1,
+      "nonzero_success": 0,
+      "singleton_negative": 1,
+      "singleton_negative_success": 0,
+      "tie": 2,
+      "tie_success": 1
+    },
+    "certificate_sizes": {
+      "1": 1766,
+      "2": 751,
+      "3": 193,
+      "4": 39,
+      "5": 7
+    },
+    "limits": "Exact rationalized finite binary floats; real weights normalized over nonnegative simplex. Not a float-runtime guarantee, trained router, global calibration or model gain.",
+    "max_pivots": 21,
+    "route": "exact_expert_feasibility",
+    "solver": "3da38e95344d797e724faa79ade84fe5c5392c622450b51ab1d2dc9ba0846f4b",
+    "source_sha": "609c753323e6616e28a6b77c1423f7bb083ecce63d845a05e49b0162450a1d30"
+  },
+  "d12xar-expert-screen": {
+    "adequate": false,
+    "gate": "Only proceed if >=2/3 individual streams gain >=10pp among high vs low own confidence within disagreement, >=30 per tail, plus >=30 original errors strictly recoverable only using mixtures within disagreement.",
+    "limits": "Disagreement means not all three base streams chose the same unmasked full function; rank by unmasked maximum over expert paths less best different full function. Outcomes measured on legal signed paths. Gap ties excluded at tercile boundaries. Priors excluded from classifier, included in strict-axis control. Descriptive exposed TRAIN screen only.",
+    "proof": "f2a68dc436ff6c762682516652b181d27fd0a0590186e1551392865ae11ec13f",
+    "route": "masked_expert_separation",
+    "source_sha": "9deb23af24e02bbf14a91831a208aaa0a9b6566ba712aa4da2623571274e3c7c",
+    "split_sha": "5bb387aa2d384811a00938919dae08ad1f7c4083012be29c4327173c0c91517a",
+    "start": "2026-12-12T15:19:25.445842+00:00",
+    "stop": "2026-12-12T15:19:26.250837+00:00",
+    "strata": {
+      "agreement": {
+        "confidence": 65,
+        "confidence_stable": 63,
+        "eligible": 101,
+        "expert0": 66,
+        "expert1": 66,
+        "expert2": 65,
+        "expert3": 14,
+        "expert4": 10,
+        "majority": 65,
+        "majority_stable": 63,
+        "mix_missed": 15,
+        "n": 103,
+        "old": 68,
+        "old_stable": 63,
+        "strict": 85
+      },
+      "all": {
+        "confidence": 161,
+        "confidence_stable": 142,
+        "eligible": 390,
+        "expert0": 157,
+        "expert1": 153,
+        "expert2": 158,
+        "expert3": 62,
+        "expert4": 16,
+        "majority": 164,
+        "majority_stable": 145,
+        "mix_missed": 78,
+        "n": 409,
+        "old": 198,
+        "old_stable": 159,
+        "strict": 319
+      },
+      "disagreement": {
+        "confidence": 96,
+        "confidence_stable": 79,
+        "eligible": 289,
+        "expert0": 91,
+        "expert1": 87,
+        "expert2": 93,
+        "expert3": 48,
+        "expert4": 6,
+        "majority": 99,
+        "majority_stable": 82,
+        "mix_missed": 63,
+        "n": 306,
+        "old": 130,
+        "old_stable": 96,
+        "strict": 234
+      },
+      "votes1": {
+        "confidence": 20,
+        "confidence_stable": 13,
+        "eligible": 121,
+        "expert0": 27,
+        "expert1": 21,
+        "expert2": 27,
+        "expert3": 22,
+        "expert4": 1,
+        "majority": 20,
+        "majority_stable": 13,
+        "mix_missed": 33,
+        "n": 133,
+        "old": 48,
+        "old_stable": 29,
+        "strict": 100
+      },
+      "votes2": {
+        "confidence": 76,
+        "confidence_stable": 66,
+        "eligible": 168,
+        "expert0": 64,
+        "expert1": 66,
+        "expert2": 66,
+        "expert3": 26,
+        "expert4": 5,
+        "majority": 79,
+        "majority_stable": 69,
+        "mix_missed": 30,
+        "n": 173,
+        "old": 82,
+        "old_stable": 67,
+        "strict": 134
+      },
+      "votes3": {
+        "confidence": 65,
+        "confidence_stable": 63,
+        "eligible": 101,
+        "expert0": 66,
+        "expert1": 66,
+        "expert2": 65,
+        "expert3": 14,
+        "expert4": 10,
+        "majority": 65,
+        "majority_stable": 63,
+        "mix_missed": 15,
+        "n": 103,
+        "old": 68,
+        "old_stable": 63,
+        "strict": 85
+      }
+    },
+    "terciles": [
+      {
+        "difference": 0.04901960784313725,
+        "high": [
+          34,
+          102
+        ],
+        "low": [
+          29,
+          102
+        ]
+      },
+      {
+        "difference": 0.13725490196078433,
+        "high": [
+          36,
+          102
+        ],
+        "low": [
+          22,
+          102
+        ]
+      },
+      {
+        "difference": 0.04901960784313725,
+        "high": [
+          33,
+          102
+        ],
+        "low": [
+          28,
+          102
+        ]
+      }
+    ]
+  },
+  "d12xar-maxmin-tests-v3": {
+    "exhaustive": 15625,
+    "max_pivots": 21,
+    "random": 432,
+    "route": "margin_game_certifier",
+    "sign": {
+      "negative": 9197,
+      "positive": 3285,
+      "tie": 3575
+    },
+    "solver": "eeef8eba9f1a986dc99705f4fe940e9f69883d50bd90f2ebb0345ef79852efd9",
+    "source_sha": "3b25bd63abcfe2d9ee26434a9a86e75ab0d16a92436d3a5682fe95a731d00cd4",
+    "support": {
+      "1": 9860,
+      "2": 5963,
+      "3": 133,
+      "4": 81,
+      "5": 18,
+      "6": 2
+    }
+  },
+  "d12xar-optimal-margin": {
+    "counts": {
+      "common": {
+        "changed_live_path": 14,
+        "dot": 296,
+        "far_error": 0,
+        "live": 296,
+        "live_changed_class": 0,
+        "mix": 290,
+        "n": 390,
+        "near": 55,
+        "negative": 49,
+        "negative_near": 0,
+        "opponent_count": 907,
+        "positive": 286,
+        "positive_live": 286,
+        "positive_mix": 246,
+        "positive_near": 0,
+        "realizable": 296,
+        "strict_corner_lost": 0,
+        "strict_corner_saved": 56,
+        "zero": 55
+      },
+      "point": {
+        "changed_live_path": 15,
+        "dot": 328,
+        "far_error": 0,
+        "live": 328,
+        "live_changed_class": 0,
+        "mix": 310,
+        "n": 409,
+        "near": 41,
+        "negative": 49,
+        "negative_near": 0,
+        "opponent_count": 920,
+        "positive": 319,
+        "positive_live": 319,
+        "positive_mix": 265,
+        "positive_near": 0,
+        "realizable": 328,
+        "strict_corner_lost": 0,
+        "strict_corner_saved": 47,
+        "zero": 41
+      }
+    },
+    "limits": "Point and legality-conditional exact max-min score gaps under input-specific simplex weights; arbitrary signed binary64 streams treated as exact reals. Zero may permit or forbid first-path success. FP64 recomposition checked at ONE optimizer per record only. Near means abs gap <=1e-10; empirical reporting not an error guarantee. No fitted router or new inference gain.",
+    "pins": [
+      "f2a68dc436ff6c762682516652b181d27fd0a0590186e1551392865ae11ec13f",
+      "4244fc1128d88d38ea5b11227ffa46f2691723588d1ea48fb455faf1162738e1"
+    ],
+    "receipts": "3a2ea24012233be4a22da4d6f60efcf9cd66728f9a1aaadef1a139d3825958be",
+    "route": "record_specific_expert_margin_game",
+    "source_sha": "7755491b2face2d8f9900cd56350a58a8c1a4c2a3615f15ef91a17e4c7f3f327",
+    "start": "2026-12-12T15:16:02.915763+00:00",
+    "stop": "2026-12-12T15:16:25.625305+00:00",
+    "strata": {
+      "common": {
+        "negative": {
+          "dot": 0,
+          "live": 0,
+          "multi_worst": 45,
+          "n": 49,
+          "near": 0,
+          "old": 0,
+          "one_worst": 4
+        },
+        "positive": {
+          "dot": 286,
+          "live": 286,
+          "multi_worst": 246,
+          "n": 286,
+          "near": 0,
+          "old": 159,
+          "one_worst": 40
+        },
+        "tie_lose": {
+          "dot": 0,
+          "live": 0,
+          "multi_worst": 20,
+          "n": 45,
+          "near": 45,
+          "old": 0,
+          "one_worst": 25
+        },
+        "tie_win": {
+          "dot": 10,
+          "live": 10,
+          "multi_worst": 5,
+          "n": 10,
+          "near": 10,
+          "old": 0,
+          "one_worst": 5
+        }
+      },
+      "point": {
+        "negative": {
+          "dot": 0,
+          "live": 0,
+          "multi_worst": 44,
+          "n": 49,
+          "near": 0,
+          "old": 0,
+          "one_worst": 5
+        },
+        "positive": {
+          "dot": 319,
+          "live": 319,
+          "multi_worst": 265,
+          "n": 319,
+          "near": 0,
+          "old": 198,
+          "one_worst": 54
+        },
+        "tie_lose": {
+          "dot": 0,
+          "live": 0,
+          "multi_worst": 12,
+          "n": 32,
+          "near": 32,
+          "old": 0,
+          "one_worst": 20
+        },
+        "tie_win": {
+          "dot": 9,
+          "live": 9,
+          "multi_worst": 2,
+          "n": 9,
+          "near": 9,
+          "old": 0,
+          "one_worst": 7
+        }
+      }
+    }
+  },
+  "d12xsr-cone-certificates-independent": {
+    "bank_sha": "fac0ce97a5f20dd9d1100ae013c75f9850f3771e9eae35c50cc742e7bc05dc9b",
+    "counts": {
+      "dual_block_receipts": 577,
+      "dual_support_1": 123,
+      "dual_support_2": 238,
+      "dual_support_3": 147,
+      "dual_support_4": 59,
+      "dual_support_5": 10,
+      "gold_alias_eligibility_and_old_path_rows": 409,
+      "primal_weight_receipts": 771
+    },
+    "end_utc": "2026-12-12T15:18:57.877102+00:00",
+    "generation": "r2",
+    "limits": [
+      "Every409 point and390 colegal feasibility record and all strict_checks independently replayed. No cone solver/problem/integral/reduceq/verify function is imported or trusted.",
+      "Exact Fraction conversion, denominator LCM and positive absolute-GCD reconstruction preserve signed inequalities. A primal witness uses nonnegative integer weights normalized by their sum; a dual is a nonnegative integer combination of margins, at least one strict, whose coefficient sum is coordinatewise nonpositive.",
+      "First-path tie priority is asymmetric. Correctness is a union over full exact-function aliases; other aliases may outrank the chosen anchor. Failed classifications require valid blockers for every gold alias.",
+      "Common tests positive pairwise-distinct integer worlds where the reference exact function is defined, using the independently audited co-legality catalog. This is not a general physical-language or all-input robustness result.",
+      "Feasible is a gold-informed per-item oracle capacity upper bound for these five fixed per-path streams and decoder, not one global calibrator, learned selector or deployable accuracy. Infeasible does not rule out new features, negative coefficients, nonlinear combination or different class aggregation.",
+      "Proofs concern exact reals of already rounded binary64 coefficients; runtime grouped and rounded dot arithmetic are separately reproduced at the stored witness, not assumed equivalent. No new fit, held data or performance selection."
+    ],
+    "max_observed_grouped_vs_dot_error": 8.881784197001252e-16,
+    "proof_sha": "925ca35a6b12bede72c4ce7849fdaa4d0f667c016451c66aca20ccd64918618b",
+    "route": "independent_all_expert_cone_certificates",
+    "start_utc": "2026-12-12T15:18:53.406025+00:00",
+    "statistics": {
+      "common": {
+        "blocked_by_direct_each": 56,
+        "far_live_miss": 0,
+        "float_sensitive": 18,
+        "impossible": 94,
+        "live": 240,
+        "n": 390,
+        "near": 107,
+        "old": 159,
+        "one_common_direct_exists": 56,
+        "one_common_direct_first_heuristic": 51,
+        "possible": 296,
+        "rounded": 244,
+        "some_axis": 217,
+        "some_strict_axis": 196,
+        "strict": 286,
+        "tie_only": 10
+      },
+      "point": {
+        "blocked_by_direct_each": 49,
+        "far_live_miss": 0,
+        "float_sensitive": 26,
+        "impossible": 81,
+        "live": 281,
+        "n": 409,
+        "near": 100,
+        "old": 198,
+        "one_common_direct_exists": 48,
+        "one_common_direct_first_heuristic": 41,
+        "possible": 328,
+        "rounded": 287,
+        "some_axis": 258,
+        "some_strict_axis": 226,
+        "strict": 319,
+        "tie_only": 9
+      }
+    },
+    "summary_sha": "f2a68dc436ff6c762682516652b181d27fd0a0590186e1551392865ae11ec13f"
+  },
+  "d12xsr-optimal-margin-independent": {
+    "bank_sha": "fac0ce97a5f20dd9d1100ae013c75f9850f3771e9eae35c50cc742e7bc05dc9b",
+    "counts": {
+      "alias_games_primal_equals_dual": 2412,
+      "dual_opponents_1": 485,
+      "dual_opponents_2": 1017,
+      "dual_opponents_3": 695,
+      "dual_opponents_4": 196,
+      "dual_opponents_5": 19
+    },
+    "end_utc": "2026-12-12T15:22:56.419715+00:00",
+    "generation": "r2",
+    "limits": [
+      "All409 point and390 common optimal-margin records replayed; every gold-alias game verifies a nonnegative integer primal strategy and nonnegative integer opponent strategy with exactly matching lower/upper bounds. No optimization solver is imported.",
+      "Original binary64 coefficients are exact Fractions under a shared denominator. Per-margin GCD scaling is deliberately not applied because it would change the max-min objective.",
+      "Class optimum is the maximum over all gold aliases. Positive margin ensures first-path success; zero may win or lose by index. Stored original tie witnesses are retained where needed and verified optimal.",
+      "Optimal weights are chosen with per-item gold knowledge; this is an oracle capacity/failure-localization result, not a learned router or new model accuracy. One weight vector per input, shared across paths.",
+      "Both grouped original FP64 recomposition and rounded five-column dot product were separately reproduced at one chosen optimum. Observed agreement there is not a uniform floating-point guarantee for arbitrary new inputs or optimizer witnesses.",
+      "No refit, new semantic labels, held data, negative mixture coefficients, alternate decoder or default change."
+    ],
+    "margin_receipt_sha": "3a2ea24012233be4a22da4d6f60efcf9cd66728f9a1aaadef1a139d3825958be",
+    "route": "independent_exact_maximum_margin_game",
+    "start_utc": "2026-12-12T15:22:52.926536+00:00",
+    "statistics": {
+      "common": {
+        "changed_live_path": 14,
+        "dot": 296,
+        "far_error": 0,
+        "live": 296,
+        "live_changed_class": 0,
+        "n": 390,
+        "near": 55,
+        "negative": 49,
+        "negative_near": 0,
+        "positive": 286,
+        "positive_live": 286,
+        "positive_near": 0,
+        "realizable": 296,
+        "strict_corner_lost": 0,
+        "strict_corner_saved": 56,
+        "zero": 55
+      },
+      "point": {
+        "changed_live_path": 15,
+        "dot": 328,
+        "far_error": 0,
+        "live": 328,
+        "live_changed_class": 0,
+        "n": 409,
+        "near": 41,
+        "negative": 49,
+        "negative_near": 0,
+        "positive": 319,
+        "positive_live": 319,
+        "positive_near": 0,
+        "realizable": 328,
+        "strict_corner_lost": 0,
+        "strict_corner_saved": 47,
+        "zero": 41
+      }
+    },
+    "strata": {
+      "common_negative": {
+        "dot": 0,
+        "live": 0,
+        "n": 49,
+        "old": 0
+      },
+      "common_positive": {
+        "dot": 286,
+        "live": 286,
+        "n": 286,
+        "old": 159
+      },
+      "common_tie_lose": {
+        "dot": 0,
+        "live": 0,
+        "n": 45,
+        "old": 0
+      },
+      "common_tie_win": {
+        "dot": 10,
+        "live": 10,
+        "n": 10,
+        "old": 0
+      },
+      "point_negative": {
+        "dot": 0,
+        "live": 0,
+        "n": 49,
+        "old": 0
+      },
+      "point_positive": {
+        "dot": 319,
+        "live": 319,
+        "n": 319,
+        "old": 198
+      },
+      "point_tie_lose": {
+        "dot": 0,
+        "live": 0,
+        "n": 32,
+        "old": 0
+      },
+      "point_tie_win": {
+        "dot": 9,
+        "live": 9,
+        "n": 9,
+        "old": 0
+      }
+    },
+    "summary_sha": "ad545c7774e94fefb36a53b79485db735aa7bf978eae7bdeecda46feac4ae48d"
+  },
+  "report_sha256": {
+    "d12xar-cone-decompose": "5f73af1e90603428d772c1fd1c638d7cecfd8fdcb3ffe6c292f1fe2cdb62c35f",
+    "d12xar-cone-proof": "f2a68dc436ff6c762682516652b181d27fd0a0590186e1551392865ae11ec13f",
+    "d12xar-cone-tests-v2": "cc79897185cee239e2e8f6baa0fa78e4eb36397cae45ba73efb4dcd9173749b2",
+    "d12xar-expert-screen": "73bfb8f4762e46c13f60f89b83f8afe7e16df028c30374d33e39ac93323db3c7",
+    "d12xar-maxmin-tests-v3": "4244fc1128d88d38ea5b11227ffa46f2691723588d1ea48fb455faf1162738e1",
+    "d12xar-optimal-margin": "ad545c7774e94fefb36a53b79485db735aa7bf978eae7bdeecda46feac4ae48d",
+    "d12xsr-cone-certificates-independent": "daf4d1ba99e663b7657e71652434fe4aba169d261e22b1a6edeae45d08950ab8",
+    "d12xsr-optimal-margin-independent": "756f8b0240b0198c2d807dcb2e35361be6ffcc340fae78c31ef07d08d14e7e73"
+  }
+}
